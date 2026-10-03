@@ -22,8 +22,10 @@ Une affirmation sans tag est interdite.
 Ne JAMAIS citer un PMID, DOI ou titre d'étude de mémoire.
 Avant d'écrire une référence, la vérifier via l'API PubMed : curl "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=PMID&retmode=json" et contrôler que le titre et les auteurs correspondent à l'affirmation.
 Si un MCP PubMed est disponible, l'utiliser en priorité.
+Contrôler aussi que le chiffre cité figure dans le résumé (ou dans le texte intégral, à préciser).
 Une référence non vérifiable est supprimée, et l'affirmation est retaguée [?].
 Sources exclues comme preuve : sites de marques, revendeurs, blogs, forums, avis clients.
+Exception : pour la composition (INCI), la concentration déclarée, le prix et les allégations d'un produit, les sites de marques et de revendeurs sont acceptés comme source de fait, jamais comme preuve d'efficacité (détail : methodologie.md).
 3. Contradictions
 
 Signaler explicitement quand un actif est vendu pour un effet alors que des études suggèrent l'inverse (ex. gingembre vendu "anti-chute" alors que le 6-gingérol inhibe la pousse du cheveu en préclinique). Section dédiée : ## Mythes marketing démontés.
@@ -31,6 +33,7 @@ Signaler explicitement quand un actif est vendu pour un effet alors que des étu
 4. Statut réglementaire
 
 Pour chaque actif/produit : statut en France/UE (cosmétique, médicament sur ordonnance, non autorisé), ANSM si pertinent, et statut AMA/WADA pour les substances concernées.
+Un fait réglementaire cite une source officielle (BDPM, ANSM, CosIng, liste AMA de l'année) avec sa date de consultation ; il ne porte pas de tag de preuve.
 
 5. Sécurité
 
@@ -51,21 +54,29 @@ Si les données manquent, l'écrire. Ne jamais combler un vide par une extrapola
 Arborescence
 /
 ├── CLAUDE.md
-├── README.md                 # index général + liens vers toutes les fiches
-├── methodologie.md           # explication de l'échelle de preuves
+├── README.md                 # tableau de bord « ce qui marche » + index général
+├── methodologie.md           # échelle de preuves, sources acceptées, fiche « terminée »
+├── scripts/verifier.py       # contrôle des liens, du frontmatter, des pieds de page et des PMID
 ├── cheveux/
 │   ├── _index.md
 │   ├── conditions/           # alopecie-androgenetique.md, effluvium-telogene.md…
-│   ├── actifs/               # minoxidil.md, ketoconazole.md, ghk-cu.md…
+│   ├── actifs/               # minoxidil.md, ketoconazole.md…
 │   ├── produits/             # kerastase-genesis-bain-de-force.md…
+│   ├── actes/                # greffe-capillaire.md, prp.md…
 │   └── protocoles/           # protocole-debutant.md, protocole-avance.md…
 ├── peau/                     # même structure
+├── cerveau/                  # conditions, actifs, protocoles
+├── recuperation/             # conditions, actifs, protocoles
+├── complements/              # actifs/ (creatine.md, omega-3.md…) et produits/
 ├── peptides/
-│   ├── topiques/
-│   ├── oraux/
-│   └── injectables/
-├── longevite/
-└── _templates/               # fiche-condition.md, fiche-actif.md, fiche-produit.md
+│   ├── topiques/             # ghk-cu.md…
+│   ├── injectables/          # bpc-157.md (jamais de protocole ni de fiche produit)
+│   └── produits/             # topiques uniquement
+├── mode-de-vie/              # sommeil.md, exercice-physique.md, alimentation.md (synthèse)
+└── _templates/               # fiche-condition.md, fiche-actif.md, fiche-produit.md, fiche-acte.md
+
+Une molécule ou un levier = une seule fiche, avec une section par indication : dans la catégorie de son usage principal, ou dans un dossier transversal (complements/, peptides/, mode-de-vie/) s'il sert plusieurs catégories. Les fiches produits vont dans le dossier produits/ de leur famille.
+Dossiers prévus, à créer au besoin : peptides/oraux/, longevite/.
 
 Noms de fichiers : minuscules, tirets, sans accents (alopecie-androgenetique.md).
 
@@ -73,13 +84,14 @@ Frontmatter YAML (toutes les fiches)
 yaml
 ---
 titre: "GHK-Cu"
-type: actif            # condition | actif | produit | protocole
-categorie: cheveux
-preuve_globale: C      # meilleur niveau de preuve disponible
-statut_fr: cosmetique
+type: actif            # condition | actif | produit | protocole | acte
+categorie: peptides    # = nom du dossier de premier niveau
+preuve_globale: C      # meilleur niveau de preuve disponible : A | B | C | D | M | ?
+statut_fr: cosmetique  # cosmetique | complement_alimentaire | aliment | medicament_sans_ordonnance | medicament_ordonnance | hors_amm | dispositif_medical | acte_medical | non_autorise | non_applicable | mixte (détail dans le corps)
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: true   # true | partielle | false (définitions dans methodologie.md)
 ---
+Produits : ajouter actif_principal, concentration, prix_mois_eur, prix_date. Actes : ajouter cout_eur, prix_date.
 Templates
 Fiche condition (ex. alopécie androgénétique)
 # [Condition]
@@ -107,10 +119,22 @@ Fiche produit (ex. Kérastase Genesis Bain de Force)
 # [Produit]
 ## Verdict en une phrase
 ## Composition : actifs clés + concentration si connue + preuve de chaque actif
+## Statut réglementaire
 ## Ce que dit la marque vs ce que disent les études
 ## Mode d'application
 ## Rapport preuve/prix + alternative moins chère à preuve équivalente ou supérieure
 ## Retours utilisateurs (tolérance/texture uniquement)
+## Sources
+Fiche acte (ex. greffe capillaire)
+# [Acte]
+## Verdict en une phrase
+## Ce que ça corrige / ne corrige pas
+## Preuves (efficacité, durabilité) avec tags
+## Complications et fréquences
+## Qui peut le pratiquer en France (réglementation)
+## Coût et durabilité
+## Alternatives moins invasives
+## Signaux d'alerte (praticien, tourisme médical, produits)
 ## Sources
 Top 3
 
@@ -123,6 +147,7 @@ Vérifier chaque référence (règle 2).
 Rédiger la fiche avec le frontmatter.
 Mettre à jour les liens croisés (actif ↔ produit ↔ condition ↔ protocole).
 Mettre à jour README.md et le _index.md de la catégorie.
+Lancer python3 scripts/verifier.py : 0 erreur avant tout commit.
 Terminer par un récapitulatif : affirmations taguées [?] et points à approfondir.
 Pied de page de chaque fiche
 
