@@ -3,9 +3,9 @@ titre: "Finastéride"
 type: actif
 categorie: cheveux
 preuve_globale: A
-statut_fr: médicament sur ordonnance (oral 1 mg) ; topique non vérifié
+statut_fr: medicament_ordonnance
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Finastéride
 
@@ -20,7 +20,7 @@ Inhibiteur de la 5α-réductase, réduit la DHT. Voir [alopécie androgénétiqu
 ## Preuves par indication
 - AGA homme, oral 1 mg : [A] (efficacité confirmée dans la revue PMID 42396141 comme « effective » ; ampleur non extraite).
 - Minoxidil + finastéride : [A] (PMID 41041440).
-- Topique : finastéride topique classé parmi les options efficaces en NMA [B] (PMID 42512824) ; 0,25 % moins d'effets sexuels [A/B] (PMID 42396141).
+- Topique : finastéride topique classé parmi les options efficaces en NMA [B] (PMID 42512824) ; 0,25 % : effets sexuels chez 2,8 % des patients contre 4,8 % sous finastéride oral [B, revue systématique ; nombre d'essais sur le topique non précisé dans le résumé] (PMID 42396141).
 
 ## Concentrations étudiées vs vendues
 Oral 1 mg ; topique 0,25 % étudié (statut commercial en France non vérifié).

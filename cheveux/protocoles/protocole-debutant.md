@@ -5,7 +5,7 @@ categorie: cheveux
 preuve_globale: A
 statut_fr: mixte
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Protocole débutant
 
@@ -17,5 +17,8 @@ sources_verifiees: true
 6. Photos standardisées tous les 3 mois.
 
 Plus avancé : [alopécie androgénétique](../conditions/alopecie-androgenetique.md).
+
+## Sources
+Chaque étape renvoie à sa fiche sourcée.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

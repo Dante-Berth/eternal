@@ -3,9 +3,9 @@ titre: "Récupération au quotidien (sommeil, fatigue, outils d'appoint)"
 type: condition
 categorie: recuperation
 preuve_globale: B
-statut_fr: mixte (compléments / dispositifs / pratiques)
+statut_fr: mixte
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Récupération au quotidien (sommeil, outils d'appoint)
 

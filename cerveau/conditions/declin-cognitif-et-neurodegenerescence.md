@@ -3,9 +3,9 @@ titre: "Déclin cognitif et neurodégénérescence"
 type: condition
 categorie: cerveau
 preuve_globale: A
-statut_fr: sans objet (condition) ; aucun traitement préventif médicamenteux ou complément validé dans cette fiche
+statut_fr: non_applicable
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Déclin cognitif et neurodégénérescence
 
@@ -21,13 +21,13 @@ Non revérifiés dans cette session (neurogenèse hippocampique adulte, réserve
 ## Traitements classés par niveau de preuve
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
-| [Exercice](../actifs/exercice-physique.md) | non extrait | [A] | libre | 0–40 € |
+| [Exercice](../../mode-de-vie/exercice-physique.md) | non extrait | [A] | libre | 0–40 € |
 | Entraînement cognitif (stratégies) | non extrait | [A] global (NMA) ; revue sur fonctions exécutives [B] | libre | 0 € |
 | [Alimentation (méditerranéen, cacao, multivitamine)](../actifs/alimentation.md) | non extrait | [B] patterns ; [A] cacao, multivitamine (effets petits) | libre | 0–50 € |
-| [Créatine](../actifs/creatine.md) | énergétique cérébrale (supposé) | [A] faible/modérée (16 RCT, n=492) | complément | ~10 € |
-| [Oméga-3](../actifs/omega-3.md) | anti-inflammatoire (supposé) | [A] très modeste | complément / médicament selon forme | 10–30 € |
+| [Créatine](../../complements/actifs/creatine.md) | énergétique cérébrale (supposé) | [A] faible/modérée (16 RCT, n=492) | complément | ~10 € |
+| [Oméga-3](../../complements/actifs/omega-3.md) | anti-inflammatoire (supposé) | [A] très modeste | complément / médicament selon forme | 10–30 € |
 | [Caféine](../actifs/cafeine.md) | non extrait | [A] aigu, privation de sommeil | alimentaire | <5 € |
-| [Sommeil](../actifs/sommeil.md) | — | [?] causalité non établie ici | — | 0 € |
+| [Sommeil](../../mode-de-vie/sommeil.md) | — | [?] causalité non établie ici | — | 0 € |
 
 ## Protocoles
 Voir [protocole débutant](../protocoles/protocole-debutant.md). Intermédiaire/avancé : non rédigés (données insuffisantes pour justifier une escalade).

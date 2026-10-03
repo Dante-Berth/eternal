@@ -3,9 +3,9 @@ titre: "Alopécie androgénétique"
 type: condition
 categorie: cheveux
 preuve_globale: A
-statut_fr: mixte (cosmétique / médicament / hors AMM)
+statut_fr: mixte
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Alopécie androgénétique (AGA)
 

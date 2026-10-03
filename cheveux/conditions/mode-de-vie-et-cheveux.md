@@ -3,9 +3,9 @@ titre: "Mode de vie, sport et cheveux"
 type: condition
 categorie: cheveux
 preuve_globale: B
-statut_fr: non applicable (habitudes de vie)
+statut_fr: non_applicable
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Mode de vie, sport et cheveux
 
@@ -45,7 +45,7 @@ Pas de protocole : ces leviers sont une hygiène de vie générale, pas un trait
 - Chez les hommes avec AGA, l'IMC était légèrement plus bas que chez les témoins (cliniquement non significatif) [B].
 
 ## Voir aussi
-[Alimentation et cheveux](../actifs/alimentation.md) · [Sommeil](../../cerveau/actifs/sommeil.md) · [Exercice](../../cerveau/actifs/exercice-physique.md) · [Mode de vie peau](../../peau/actifs/mode-de-vie-sport-sommeil-tabac.md)
+[Alimentation et cheveux](../actifs/alimentation.md) · [Sommeil](../../mode-de-vie/sommeil.md) · [Exercice](../../mode-de-vie/exercice-physique.md) · [Mode de vie peau](../../peau/conditions/mode-de-vie-et-peau.md)
 
 ## Quand consulter
 Chute brutale après un stress, une maladie, un régime ou un accouchement (effluvium télogène possible), ou si sommeil très perturbé/apnée suspectée.

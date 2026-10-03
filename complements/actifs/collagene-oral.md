@@ -1,11 +1,11 @@
 ---
 titre: "Collagène hydrolysé oral"
 type: actif
-categorie: peau
+categorie: complements
 preuve_globale: A
 statut_fr: complement_alimentaire
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Collagène hydrolysé oral
 
@@ -35,4 +35,4 @@ Aucun traité.
 - Pu SY et al., Nutrients 2023 — PMID 37432180 — [DOI](https://doi.org/10.3390/nu15092080)
 - Dewi DAR et al., Cureus 2023 — PMID 38192916 — [DOI](https://doi.org/10.7759/cureus.50231)
 
-*Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.*
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

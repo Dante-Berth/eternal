@@ -3,9 +3,9 @@ titre: "Alimentation et cerveau"
 type: actif
 categorie: cerveau
 preuve_globale: B
-statut_fr: aliments courants (aucune réglementation spécifique) ; multivitamines = compléments alimentaires
+statut_fr: aliment
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Alimentation et cerveau
 
@@ -27,7 +27,7 @@ Non extrait des sources lues ; je n'affirme aucun mécanisme (vasculaire, inflam
 | Noix, poisson, thé (cohorte chinoise) | associés positivement à la cognition ; fritures négativement (PMID 37105521) | [B] |
 | Ultra-transformés | quintile 5 vs 1 : démence HR 1,58 (IC 1,003–2,48) (PMID 42233196) ; –0,05 pt d'attention par +10 % d'UPF, indépendant du régime méditerranéen (PMID 42040885) | [B] |
 | Cacao / chocolat noir | TMT-B −13,1 s, fluence verbale +3,15 ; MMSE sans effet ; effet plus net à ≥500 mg flavanols/j et ≥8 sem. (16 RCT, n=2847, PMID 42641106) | [A] |
-| Chocolat (adultes sains) | temps exécutif réduit (7 essais, forte hétérogénéité) (PMID 37211619) | [A fragile] |
+| Chocolat (adultes sains) | temps exécutif réduit (7 essais, forte hétérogénéité) (PMID 37211619) | [A, fragile] |
 | Thé | risque de démence RR 0,84 (haut vs bas) ; certitude faible (PMID 39054894) ; baisse linéaire dans (PMID 41687346) | [B] |
 | Café | 1–3 tasses/j associées à un risque non plus élevé ; ≥3 tasses/j : risque ↑ dans une méta-analyse dose-réponse (PMID 41687346) ; non significatif dans une autre (PMID 39054894) | [B], résultats discordants |
 | Alcool | Léger-modéré RR 0,88 (démence), fort : RR 1,18 ; association globale nulle (RR 1,03) (PMID 41376207) | [B] |

@@ -13,10 +13,16 @@
 - [Dutastéride](actifs/dutasteride.md)
 - [Alimentation et cheveux](actifs/alimentation.md)
 
+## Produits
+À venir.
+
+## Actes
+À venir (greffe, PRP).
+
 ## Protocoles
 - [Débutant](protocoles/protocole-debutant.md)
 
-## Voir aussi (autres catégories)
-- [Sommeil](../cerveau/actifs/sommeil.md) · [Exercice](../cerveau/actifs/exercice-physique.md) · [Oméga-3](../cerveau/actifs/omega-3.md)
-- [Collagène oral](../peau/actifs/collagene-oral.md) · [Mode de vie peau](../peau/actifs/mode-de-vie-sport-sommeil-tabac.md)
-- [Protéines](../recuperation/actifs/proteines.md)
+## Fiches transversales
+- [Sommeil](../mode-de-vie/sommeil.md) · [Exercice physique](../mode-de-vie/exercice-physique.md) · [Alimentation : synthèse](../mode-de-vie/alimentation.md)
+- [Oméga-3](../complements/actifs/omega-3.md) · [Collagène oral](../complements/actifs/collagene-oral.md) · [Protéines](../complements/actifs/proteines.md)
+- [Mode de vie et peau](../peau/conditions/mode-de-vie-et-peau.md)

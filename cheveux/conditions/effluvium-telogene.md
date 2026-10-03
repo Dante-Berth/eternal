@@ -3,9 +3,9 @@ titre: "Effluvium télogène"
 type: condition
 categorie: cheveux
 preuve_globale: B
-statut_fr: pas de traitement spécifique (diagnostic médical)
+statut_fr: non_applicable
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Effluvium télogène (TE)
 

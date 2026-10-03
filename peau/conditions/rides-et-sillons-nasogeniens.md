@@ -3,7 +3,7 @@ titre: "Rides du visage, vieillissement cutané et sillons nasogéniens"
 type: condition
 categorie: peau
 preuve_globale: A
-statut_fr: variable
+statut_fr: mixte
 derniere_maj: 2026-10-03
 sources_verifiees: partielle
 ---
@@ -23,13 +23,13 @@ sources_verifiees: partielle
 | Option | Cible | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
 | Tretinoïne / rétinoïdes topiques | Rides fines, photo-dommage | [B] ici (1 RCT n=20 vérifié) ; littérature plus large non vérifiée ici | Tretinoïne : médicament sur ordonnance (à vérifier) ; rétinol : cosmétique | ? |
-| Filler AH injecté | Sillon nasogénien | [A] ([fiche](../actifs/acide-hyaluronique-filler.md)) | Dispositif médical, acte médical | ponctuel, ? |
-| Collagène hydrolysé oral | Hydratation, élasticité | [A] biaisée ([fiche](../actifs/collagene-oral.md)) | Complément alimentaire | ? |
+| Filler AH injecté | Sillon nasogénien | [A] ([fiche](../actes/acide-hyaluronique-filler.md)) | Dispositif médical, acte médical | ponctuel, ? |
+| Collagène hydrolysé oral | Hydratation, élasticité | [A] biaisée ([fiche](../../complements/actifs/collagene-oral.md)) | Complément alimentaire | ? |
 | Microneedling | Rides, texture | [B] (revue systématique, critères surtout déclaratifs) | Acte/dispositif | ? |
 | Peptides topiques (palmitoyl pentapeptide-4) | Rides | [B] (1 RCT n=21, pattes d'oie, 8 sem) | Cosmétique | ? |
 | Niacinamide topique | Hydratation, sébum ; rides | [B] hydratation ; rides : [?] (jugement subjectif seulement) | Cosmétique | ? |
 | Vitamine C topique | Photovieillissement | [?] : essais trouvés = formulations mixtes/post-laser, pas de preuve isolée vérifiée | Cosmétique | ? |
-| Mode de vie (sport, sommeil, alimentation, tabac) | Prévention globale | [B] revue narrative, causalité non établie ([fiche](../actifs/mode-de-vie-sport-sommeil-tabac.md)) | n/a | 0 |
+| Mode de vie (sport, sommeil, alimentation, tabac) | Prévention globale | [B] revue narrative, causalité non établie ([fiche](mode-de-vie-et-peau.md)) | n/a | 0 |
 | Acide hyaluronique topique (crème) | Hydratation de surface | [?] non vérifié | Cosmétique | ? |
 
 ## Protocoles
@@ -46,7 +46,7 @@ Pas de protocole rédigé pour les injectables (règle 7). Pour le topique : voi
 
 ## Ce que peu de gens savent (sourcé)
 - Lidocaïne dans le filler AH : pas de différence d'efficacité sur le sillon nasogénien (MD 0,08 ; IC −0,09 à 0,24), mais douleur nettement réduite [A] (PMID 39014236).
-- Complications sévères (infection, occlusion vasculaire) : 0,0041 % sur 290 307 injections dans une série rétrospective japonaise, dont 1 embolisation touchant sillon nasogénien + nez [B] (PMID 40358958). Des occlusions rétiniennes après injection du sillon nasogénien sont documentées (4 cas sur 12, série) [B] (PMID 22835509). Étude cadavérique : zones à risque du tiers moyen, anastomoses avec l'artère angulaire/dorsale nasale [C-anat.] (PMID 30327185).
+- Complications sévères (infection, occlusion vasculaire) : 0,0041 % sur 290 307 injections dans une série rétrospective japonaise, dont 1 embolisation touchant sillon nasogénien + nez [B] (PMID 40358958). Des occlusions rétiniennes après injection du sillon nasogénien sont documentées (4 cas sur 12, série) [B] (PMID 22835509). Étude cadavérique : zones à risque du tiers moyen, anastomoses avec l'artère angulaire/dorsale nasale [B, étude anatomique sur cadavres] (PMID 30327185).
 
 ## Quand consulter
 Tout projet d'injection (praticien médical formé uniquement) ; lésion cutanée suspecte parmi des « rides » ; douleur oculaire, baisse de vision, blanchiment ou douleur cutanée après injection = urgence.
@@ -66,4 +66,4 @@ Rétinoïdes : irritation, photosensibilité, **contre-indiqués pendant la gros
 9. Vergilio MM, Leonardi GR, Curr Med Chem 2025 — PMID 39171587 — [DOI](https://doi.org/10.2174/0109298673325125240813075250)
 10. Cinotti E et al., JEADV 2020 — PMID 32294278 — [DOI](https://doi.org/10.1111/jdv.16466)
 
-*Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.*
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

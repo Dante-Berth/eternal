@@ -3,7 +3,7 @@ titre: "Rétinoïdes (tretinoïne, rétinol, esters)"
 type: actif
 categorie: peau
 preuve_globale: B
-statut_fr: variable
+statut_fr: mixte
 derniere_maj: 2026-10-03
 sources_verifiees: partielle
 ---
@@ -34,4 +34,4 @@ Aucun traité.
 ## Sources
 Chien AL et al., JAMA Dermatol 2022, PMID 35675051 — [DOI](https://doi.org/10.1001/jamadermatol.2022.1891)
 
-*Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.*
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

@@ -3,9 +3,9 @@ titre: "Dutastéride"
 type: actif
 categorie: cheveux
 preuve_globale: A
-statut_fr: médicament sur ordonnance, hors AMM pour l'alopécie (non vérifié)
+statut_fr: hors_amm
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Dutastéride
 

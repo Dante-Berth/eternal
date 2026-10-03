@@ -3,9 +3,9 @@ titre: "Récupération musculaire post-effort (EIMD / DOMS)"
 type: condition
 categorie: recuperation
 preuve_globale: A
-statut_fr: mixte (alimentation / compléments / dispositifs / hors AMM)
+statut_fr: mixte
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Récupération musculaire post-effort (EIMD / DOMS)
 
@@ -24,17 +24,17 @@ sources_verifiees: true
 ## Traitements classés par niveau de preuve
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
-| [Protéines péri-effort](../actifs/proteines.md) | Substrat de réparation | [A] force préservée (MVC 96 h, isocinétique 24–72 h), CK↓ ; **pas d'effet sur courbatures** | Aliment/complément | à vérifier |
+| [Protéines péri-effort](../../complements/actifs/proteines.md) | Substrat de réparation | [A] force préservée (MVC 96 h, isocinétique 24–72 h), CK↓ ; **pas d'effet sur courbatures** | Aliment/complément | à vérifier |
 | [Immersion eau froide / cryothérapie](../actifs/immersion-froide.md) | Vasoconstriction, analgésie | [A] DOMS et CK↓ à court terme, effet qui s'estompe | Pratique non réglementée | faible |
-| [Oméga-3](../actifs/omega-3.md) | Pro-résolution de l'inflammation | [A] contradictoire : ↓ DOMS/CK selon une méta-analyse 2026, ↓ DOMS **sous le seuil clinique** selon une méta-analyse 2020 | Complément | à vérifier |
+| [Oméga-3](../../complements/actifs/omega-3.md) | Pro-résolution de l'inflammation | [A] contradictoire : ↓ DOMS/CK selon une méta-analyse 2026, ↓ DOMS **sous le seuil clinique** selon une méta-analyse 2020 | Complément | à vérifier |
 | [Cerise acide](../actifs/cerise-acide.md) | Polyphénols (anthocyanes) | [A] ↓ CRP ; pas d'effet poolé sur courbatures/CK dans la méta-analyse 2026 ; DOMS↓ dans une autre | Aliment/complément | à vérifier |
 | BCAA | Acides aminés | [A] CK et DOMS↓ (g = −0,8 à −1,8) ; LDH sans effet ; hétérogénéité, à comparer aux protéines complètes [?] | Complément | à vérifier |
 | Quercétine 1 g/j | Antioxydant | [A] DOMS, CK, stress oxydant↓ ; 249 participants, risque de biais « inquiétant » | Complément | — |
 | Jus de betterave | Nitrates/antioxydants | [A] CK↓, force↑ ; 7 essais, forte hétérogénéité | Aliment | — |
 | Magnésium | Cofacteur | [B] revue systématique de seulement 4 études | Complément | — |
-| [Créatine](../actifs/creatine.md) | Énergie cellulaire | [A] **contradictoire** : 2 méta-analyses, une favorable (CK, fonction), une sans effet sur force/courbatures | Complément | à vérifier |
+| [Créatine](../../complements/actifs/creatine.md) | Énergie cellulaire | [A] **contradictoire** : 2 méta-analyses, une favorable (CK, fonction), une sans effet sur force/courbatures | Complément | à vérifier |
 | Vitamine E | Antioxydant | [A] **aucun effet** (20 études, n = 298) | Complément | — |
-| [BPC-157](../actifs/bpc-157.md) | Cytoprotection supposée | [C] ; humain : séries niveau IV–V [B] très faible | Non autorisé | — |
+| [BPC-157](../../peptides/injectables/bpc-157.md) | Cytoprotection supposée | [C] ; humain : séries niveau IV–V [B] très faible | Non autorisé | — |
 
 Prix et statuts non vérifiés : à compléter (ANSM, base publique des médicaments).
 

@@ -1,11 +1,11 @@
 ---
 titre: "Protéines péri-effort"
 type: actif
-categorie: recuperation
+categorie: complements
 preuve_globale: A
-statut_fr: aliment / complément alimentaire
+statut_fr: complement_alimentaire
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Protéines péri-effort
 
@@ -14,7 +14,7 @@ sources_verifiees: true
 - **Aucun effet sur les courbatures** [A].
 - Protéines végétales (mélanges soja/pois) : signaux favorables mais petits échantillons, biais modéré à élevé, pas de méta-analyse [B].
 
-**Réserve** : une méta-analyse bayésienne (75 études, 1206 athlètes, PMID 41433039) trouve que tous les effets significatifs viennent d'essais à énergie non appariée : le bénéfice peut venir des calories/protéines totales, pas de la poudre [A]. Voir [alimentation](../conditions/alimentation-recuperation.md).
+**Réserve** : une méta-analyse bayésienne (75 études, 1206 athlètes, PMID 41433039) trouve que tous les effets significatifs viennent d'essais à énergie non appariée : le bénéfice peut venir des calories/protéines totales, pas de la poudre [A]. Voir [alimentation](../../recuperation/actifs/alimentation.md).
 
 ## Mécanisme
 Fourniture d'acides aminés pour la réparation : mécanisme plausible, non démontré par ces études [?].
@@ -41,6 +41,6 @@ Non revérifié ici : insuffisance rénale (avis médical), allergies (lait, soj
 À renseigner (/recuperation/produits).
 
 ## Sources
-PMID 36513777 (*Eur J Clin Nutr* 2022, doi:10.1038/s41430-022-01250-y) ; PMID 40806155 (*Nutrients* 2025, doi:10.3390/nu17152571).
+PMID 36513777 (*Eur J Clin Nutr* 2022, doi:10.1038/s41430-022-01250-y) ; PMID 40806155 (*Nutrients* 2025, doi:10.3390/nu17152571) ; PMID 41433039 (Zhao S. et al., *J Int Soc Sports Nutr* 2025, doi:10.1080/15502783.2025.2605338).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

@@ -3,9 +3,9 @@ titre: "Caféine"
 type: actif
 categorie: cerveau
 preuve_globale: A
-statut_fr: aliment/boisson courante ; statut AMA non vérifié
+statut_fr: aliment
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Caféine
 
@@ -28,7 +28,7 @@ Doses/timing optimaux : « à affiner » selon les auteurs, non extraits [?].
 Café, thé, comprimés, boissons énergisantes. Statut AMA : non vérifié [?].
 
 ## Sécurité
-Effets sur le sommeil (qui dégrade la cognition : voir [sommeil](sommeil.md)) ; anxiété, tachycardie, grossesse : non sourcés ici [?]. Exemple de contre-productivité : caféine tardive → moins de sommeil → plus de déficit.
+Effets sur le sommeil (qui dégrade la cognition : voir [sommeil](../../mode-de-vie/sommeil.md)) ; anxiété, tachycardie, grossesse : non sourcés ici [?]. Exemple de contre-productivité : caféine tardive → moins de sommeil → plus de déficit.
 
 ## Produits notables
 —

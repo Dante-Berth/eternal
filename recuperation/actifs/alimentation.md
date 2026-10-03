@@ -1,11 +1,11 @@
 ---
 titre: "Alimentation et récupération"
-type: condition
+type: actif
 categorie: recuperation
 preuve_globale: A
-statut_fr: aliments (pas de statut réglementaire particulier)
+statut_fr: aliment
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Alimentation et récupération
 
@@ -27,10 +27,10 @@ Glycogène : combustible rechargé par les glucides ; protéines : substrat de r
 | Protéines (aliments ou poudre) péri-effort | Force préservée, CK↓ ; pas de gain sur courbatures ; effet lié à l'énergie non appariée | [A] PMID 36513777, 41433039 |
 | Protéine du lait vs whey (adultes ≥ 60 ans, avec musculation) | Lait supérieur pour la masse maigre ; 10–15 g suffisent ; whey à même dose : effet négatif dans 4 études sur 5 | [A] PMID 34444975 (population âgée, pas extrapolable aux jeunes) |
 | Protéine « de qualité » (animale, riche en leucine) | Léger avantage sur synthèse protéique et force, pas sur masse maigre | [A] PMID 33851213 |
-| Cerise acide (jus) | CRP↓ ; courbatures/CK peu clairs | [A] voir [fiche](../actifs/cerise-acide.md) |
+| Cerise acide (jus) | CRP↓ ; courbatures/CK peu clairs | [A] voir [fiche](cerise-acide.md) |
 | Jus de betterave | CK↓, force↑ (7 essais) | [A] PMID 42583675 |
 | Plantes (aliments entiers) | Soulagement possible des courbatures, rien de constant sur la fonction | [A] PMID 42797032 |
-| Poissons gras (EPA/DHA) | Preuve sur compléments, pas sur l'aliment | [A] voir [oméga-3](../actifs/omega-3.md) |
+| Poissons gras (EPA/DHA) | Preuve sur compléments, pas sur l'aliment | [A] voir [oméga-3](../../complements/actifs/omega-3.md) |
 | Fenugreek (extrait) | 4 RCT sur 6 positifs, petits échantillons ; **risque de dopage et d'atteinte hépatique/rénale signalé** | [B] PMID 36983608 |
 
 ## Ce qu'on peut raisonnablement faire (hypothèse de travail, pas un protocole)

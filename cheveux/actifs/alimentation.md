@@ -3,9 +3,9 @@ titre: "Alimentation et cheveux"
 type: actif
 categorie: cheveux
 preuve_globale: B
-statut_fr: non applicable (alimentation) ; compléments = compléments alimentaires
+statut_fr: aliment
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Alimentation et cheveux
 
@@ -34,8 +34,8 @@ Non extraites des abstracts : aucune dose recommandée ici [?]. Un médecin ou d
 
 ## Aliments à privilégier (sur la base des associations ci-dessus)
 - Sources de fer (viande rouge, légumineuses, œufs…) et de vitamine D (poissons gras, œufs…) : liste issue de la nutrition générale, non sourcée par une étude cheveux [?]. L'objectif est d'éviter la carence, pas d'« booster » les cheveux.
-- Apports protéiques suffisants : cohérent avec la fiche [protéines](../../recuperation/actifs/proteines.md), mais pas testé sur les cheveux [?].
-- Poissons gras (oméga-3) : voir [oméga-3](../../cerveau/actifs/omega-3.md) ; effet cheveux seulement via l'essai de 120 femmes ci-dessus [B].
+- Apports protéiques suffisants : cohérent avec la fiche [protéines](../../complements/actifs/proteines.md), mais pas testé sur les cheveux [?].
+- Poissons gras (oméga-3) : voir [oméga-3](../../complements/actifs/omega-3.md) ; effet cheveux seulement via l'essai de 120 femmes ci-dessus [B].
 
 ## À limiter
 - Alcool et boissons sucrées [B].
@@ -48,7 +48,7 @@ Non extraites des abstracts : aucune dose recommandée ici [?]. Un médecin ou d
 - Fer : ne pas supplémenter sans dosage (non sourcé ici).
 
 ## Produits notables
-Nutrafol et autres : à traiter en fiches produit, avec la mention du conflit d'intérêts possible. Collagène : [collagène oral](../../peau/actifs/collagene-oral.md) ; seul un essai capillaire lu [B].
+Nutrafol et autres : à traiter en fiches produit, avec la mention du conflit d'intérêts possible. Collagène : [collagène oral](../../complements/actifs/collagene-oral.md) ; seul un essai capillaire lu [B].
 
 ## Sources
 - PMID 40836838 — Gomes N. et al., *Nutr Health* 2025. doi:10.1177/02601060251367206

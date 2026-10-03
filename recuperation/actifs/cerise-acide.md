@@ -3,9 +3,9 @@ titre: "Cerise acide (jus / extrait)"
 type: actif
 categorie: recuperation
 preuve_globale: A
-statut_fr: aliment / complément alimentaire
+statut_fr: aliment
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Cerise acide (Montmorency)
 

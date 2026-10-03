@@ -1,11 +1,13 @@
 ---
 titre: "Acide hyaluronique injectable (filler) — sillon nasogénien"
-type: actif
+type: acte
 categorie: peau
 preuve_globale: A
 statut_fr: dispositif_medical
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
+cout_eur: "?"
+prix_date: "?"
 ---
 # Acide hyaluronique injectable (sillon nasogénien)
 
@@ -20,7 +22,7 @@ Comblement volumique du pli. Preuves d'efficacité : échelles de sévérité cl
 - 19 RCT, événements indésirables fréquents mais surtout bénins (gonflement, douleur, érythème, ecchymoses, nodules…) ; différences selon la zone (sillon vs autres) [A] (PMID 37261136).
 - Complications sévères : 0,0041 % (12/290 307), série rétrospective monocentrique-réseau [B] (PMID 40358958).
 - Occlusion rétinienne après injection du sillon nasogénien : cas rapportés ; pronostic visuel mauvais surtout avec graisse autologue [B] (PMID 22835509).
-- Anatomie : anastomoses artère infraorbitaire / angulaire / dorsale nasale ; zones à risque [C-anat.] (PMID 30327185).
+- Anatomie : anastomoses artère infraorbitaire / angulaire / dorsale nasale ; zones à risque [B, étude anatomique sur cadavres] (PMID 30327185).
 
 ## Statut réglementaire
 Dispositif médical, acte médical (à vérifier ANSM). AMA : non concerné [?].
@@ -34,4 +36,4 @@ Produits/injecteurs non qualifiés : risques d'infection, de mauvais produit et 
 ## Sources
 Liu H 2024 (PMID 39014236), Colon J 2023 (PMID 37261136), Tamura T 2025 (PMID 40358958), Park SW 2012 (PMID 22835509), Hufschmidt K 2018 (PMID 30327185) — liens DOI dans la fiche condition.
 
-*Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.*
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

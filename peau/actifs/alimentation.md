@@ -3,7 +3,7 @@ titre: "Alimentation et rides : quels aliments ?"
 type: actif
 categorie: peau
 preuve_globale: A
-statut_fr: aliments_complements
+statut_fr: aliment
 derniere_maj: 2026-10-03
 sources_verifiees: partielle
 ---
@@ -26,7 +26,7 @@ Réduction du stress oxydatif / de la sensibilité aux UV. Pour le lycopène : b
 | Oméga-3 | Revue narrative sur les AGE (produits de glycation) chez le sujet âgé : surtout préclinique/biomarqueurs, peu d'essais sur la glycation cutanée (PMID 42523776). Rides : aucune donnée trouvée | [?] |
 | Polyphénols, probiotiques (axe intestin-cerveau-peau) | Revue : « études hétérogènes, évaluations intégrées limitées » (PMID 42589469) | [?] |
 | Régime végétal / antioxydant | Moins de rides et meilleure hydratation (observationnel, revue narrative PMID 42145807) | [B] |
-| Collagène hydrolysé | Voir [fiche](collagene-oral.md) | [A] hydratation/élasticité |
+| Collagène hydrolysé | Voir [fiche](../../complements/actifs/collagene-oral.md) | [A] hydratation/élasticité |
 
 ## Mythes marketing démontés
 - **« Mangez du chocolat pour protéger du soleil »** : un petit essai positif (n=30), un essai plus grand négatif (n=74) — le chocolat du commerce n'a de toute façon pas la teneur en flavanols testée (Williams 2009 dit que la fabrication courante détruit les flavanols) [B]. À ne pas utiliser comme photoprotection.
@@ -47,4 +47,4 @@ Lycopène en complément : doses des essais non extraites [?]. Chocolat : calori
 - Kim Y, Lee SJ, Int J Mol Sci 2026 — PMID 42589469 — [DOI](https://doi.org/10.3390/ijms27156814)
 - Nwaopara A, Woolery-Lloyd H, Am J Lifestyle Med 2026 — PMID 42145807
 
-*Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.*
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

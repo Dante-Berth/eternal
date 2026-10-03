@@ -3,9 +3,9 @@ titre: "Immersion en eau froide / cryothérapie"
 type: actif
 categorie: recuperation
 preuve_globale: A
-statut_fr: pratique non réglementée (dispositifs : cryothérapie corps entier = à vérifier)
+statut_fr: non_applicable
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Immersion en eau froide (CWI) / cryothérapie
 
@@ -36,6 +36,6 @@ Pratique libre en France. Dispositifs de cryothérapie : statut non vérifié.
 Non revérifiée ici [?] (risque cardio-vasculaire, Raynaud, hypothermie : avis médical).
 
 ## Sources
-PMID 42194413 (*Healthcare* 2026, doi:10.3390/healthcare14101321) ; PMID 42088589 (*Front Sports Act Living* 2026, doi:10.3389/fspor.2026.1819396) ; PMID 34636405 (*J Rehabil Med* 2022, doi:10.2340/jrm.v53.331).
+PMID 42194413 (*Healthcare* 2026, doi:10.3390/healthcare14101321) ; PMID 42088589 (*Front Sports Act Living* 2026, doi:10.3389/fspor.2026.1819396) ; PMID 34636405 (*J Rehabil Med* 2022, doi:10.2340/jrm.v53.331) ; PMID 42683395 (*Front Sports Act Living* 2026, doi:10.3389/fspor.2026.1876924).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

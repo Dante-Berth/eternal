@@ -3,9 +3,9 @@ titre: "Minoxidil"
 type: actif
 categorie: cheveux
 preuve_globale: A
-statut_fr: topique (voir détail) / oral hors AMM pour l'alopécie
+statut_fr: mixte
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Minoxidil
 

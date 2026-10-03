@@ -1,13 +1,15 @@
 ---
 titre: "Exercice physique"
 type: actif
-categorie: cerveau
+categorie: mode-de-vie
 preuve_globale: A
-statut_fr: libre (aucune réglementation)
+statut_fr: non_applicable
 derniere_maj: 2026-10-03
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Exercice physique
+
+Couverture actuelle : **cognition** uniquement. Longévité, mortalité, masse musculaire, chutes : pas encore traités [?].
 
 ## TL;DR
 - Umbrella review de 133 revues (2 724 RCT) : cognition globale SMD 0,42, mémoire 0,26, fonctions exécutives 0,24 [A].
