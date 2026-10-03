@@ -3,6 +3,8 @@
 ## Conditions
 - [Récupération musculaire post-effort](conditions/recuperation-musculaire.md)
 
+- [Récupération au quotidien (sommeil, outils d'appoint)](conditions/recuperation-quotidien.md)
+
 ## Actifs
 - [Protéines péri-effort](actifs/proteines.md)
 - [Créatine](actifs/creatine.md)

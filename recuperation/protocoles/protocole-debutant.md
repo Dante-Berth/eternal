@@ -18,6 +18,8 @@ Pas de dosage détaillé : doses, températures et timings ne sont pas établis 
 5. **À éviter** : peptides injectables du marché gris ([BPC-157](../actifs/bpc-157.md)).
 6. Suivre soi-même : douleur et performance à 48 h, pas les CK.
 
+Au quotidien : voir [récupération au quotidien](../conditions/recuperation-quotidien.md) (sommeil d'abord ; matériel de récupération sans bénéfice démontré sur la performance [A]).
+
 Voir [condition](../conditions/recuperation-musculaire.md).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

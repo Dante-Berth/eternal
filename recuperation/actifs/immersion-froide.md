@@ -14,6 +14,8 @@ sources_verifiees: true
 - NMA 2026 (cryothérapies) : cryothérapie corps entier (WBC) en tête sur CK à 48–72 h et saut vertical ; CWI en tête sur IL-6 [A].
 - NMA 2022 (DOMS) : **le chaud** arrive en tête de l'analgésie à < 24–48 h, devant contrast et froid ; qualité limitée [A].
 
+**Contrepoids** : chez les endurants de compétition (16 RCT, 273 participants), aucune modalité n'a battu la récupération passive, une immersion thermoneutre « placebo » faisant aussi bien (PMID 42683395, doi:10.3389/fspor.2026.1876924) [A, certitude très faible à faible] : l'effet sur les courbatures peut être en partie une attente.
+
 ## Mécanisme
 Analgésie, vasoconstriction : hypothèse des auteurs [?].
 
