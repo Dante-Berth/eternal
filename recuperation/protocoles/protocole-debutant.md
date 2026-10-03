@@ -11,6 +11,8 @@ sources_verifiees: true
 
 Pas de dosage détaillé : doses, températures et timings ne sont pas établis par les sources lues [?].
 
+0. **Sommeil** en premier : allonger la nuit ou faire une sieste est l'intervention la mieux étayée chez les sportifs [B] ([sommeil](../actifs/sommeil.md)).
+0. **Alimentation** : glucides rapides si séances rapprochées ; pas de gain à y ajouter des protéines pour le glycogène [A] ([alimentation](../conditions/alimentation-recuperation.md)).
 1. **Base** : apport protéique suffisant autour de l'effort ([protéines](../actifs/proteines.md)) : force préservée, CK↓ [A].
 2. **Si courbatures gênantes** : eau froide ou chaude [A, qualité limitée] ; effet court terme seulement ([immersion](../actifs/immersion-froide.md)).
 3. **Optionnel à bénéfice modeste/incertain** : [oméga-3](../actifs/omega-3.md), [cerise acide](../actifs/cerise-acide.md).
