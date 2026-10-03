@@ -1,0 +1,82 @@
+---
+titre: "Vitamine C topique (acide L-ascorbique)"
+type: actif
+categorie: peau
+preuve_globale: B
+statut_fr: cosmetique
+derniere_maj: 2026-10-03
+sources_verifiees: partielle
+---
+# Vitamine C topique (acide L-ascorbique)
+
+## TL;DR
+- Preuves cliniques **minces** : une poignée de petits essais contre excipient (10 à 50 personnes, 3 à 6 mois) montrent moins de rides fines et une peau plus lisse [B]. La revue systématique la plus récente ne regroupe que 7 publications et 139 volontaires [B] (PMID 37128827).
+- L'argument le plus solide est **photoprotecteur** : la formule 15 % acide L-ascorbique + 1 % vitamine E + 0,5 % acide férulique réduit érythème, cellules de coup de soleil et dimères de thymine sous UV chez l'humain [B] (PMID 18603326). Ce n'est pas un écran solaire : elle ne remplace pas un SPF.
+- Formulation décisive : pénétration seulement à pH < 3,5, plateau à 20 %, et les dérivés courants (phosphate de magnésium, palmitate d'ascorbyle) n'augmentent pas la vitamine C dans la peau [C] (PMID 11207686).
+- Taches : moins efficace que l'hydroquinone 4 % sur l'évaluation subjective mais mieux tolérée [B, ECR n=16].
+- Instable : s'oxyde à l'air et à la lumière (sérum qui brunit) ; prix très variable pour une formule comparable (de 12,50 € à plus de 160 € les 30 ml).
+
+## Mécanisme
+Antioxydant hydrosoluble et cofacteur de la synthèse du collagène. Sur peau de porc, 15 % acide L-ascorbique + 1 % α-tocophérol protège mieux de l'érythème et des cellules de coup de soleil que chaque vitamine seule (facteur de protection antioxydant ≈ 4) [C] (PMID 12789176) ; l'ajout de 0,5 % d'acide férulique stabilise la solution et double la photoprotection (≈ 8) [C] (PMID 16185284). Chez l'humain, la même formule appliquée 4 jours réduit l'érythème, les cellules de coup de soleil, les dimères de thymine et p53 après UV ; effectif « relativement petit » non précisé dans le résumé [B] (PMID 18603326). Hausse de l'ARNm du collagène I sur biopsies (4 patients) [B] (PMID 11896774).
+
+## Preuves par indication
+| Indication | Résultat | Preuve |
+|---|---|---|
+| Photovieillissement du visage, 12 sem., hémivisage | 19 sujets, sérum d'acide ascorbique (Cellex-C, concentration non donnée dans le résumé) : profilométrie améliorée (Ra et ombres +73,7 % vs excipient), rides fines, rugosité, teint (Traikovich 1999, PMID 10522500) | [B] |
+| Photovieillissement du visage, 12 sem., hémivisage | 10 sujets, 10 % acide ascorbique + 7 % tétrahexyldécyl ascorbate : joues et région péribuccale améliorées (p = 0,006 et 0,01) ; non randomisé selon l'indexation PubMed (Fitzpatrick 2002, PMID 11896774) | [B] |
+| Décolleté et bras, 6 mois | Femmes, crème 5 % vitamine C vs excipient : score global et microrelief améliorés ; effectif non donné dans le résumé (Humbert 2003, PMID 12823436) | [B] |
+| Synthèse photovieillissement + mélasma | 7 ECR, 139 volontaires : peau plus lisse, éclaircissement objectif ; hydratation identique au placebo ; concentration idéale inconnue (Correia 2023, PMID 37128827) | [B] |
+| Revue systématique « cosméceutiques anti-âge » | Rétinol et vitamine C notés « grade A » de recommandation (échelle Oxford) sur 32 études, 1 236 patients ; les auteurs signalent peu d'ECR et l'absence de données à long terme (Lau 2024, PMID 38758222) | [B] |
+| Mélasma | 16 femmes, 16 sem., hémivisage : bon/excellent 62,5 % (vitamine C 5 %) vs 93 % (hydroquinone 4 %) en subjectif, colorimétrie identique ; effets indésirables 6 % vs 69 % (Espinal-Perez 2004, PMID 15304189) | [B, ECR n=16] |
+| Photoprotection (en complément d'un écran) | Voir mécanisme : humain [B], porc [C] | [B] |
+| Prévention des rides à long terme | Aucun essai trouvé | [?] |
+
+Lecture honnête : aucun essai de plus de 50 personnes, souvent hémivisage, avec des produits de marque fournis pour l'essai (Cellex-C dans PMID 10522500) ; affiliations et financements des autres essais non contrôlés ici [?]. Le cumul de petits essais positifs justifie [B], pas [A].
+
+## Concentrations étudiées vs concentrations vendues
+- Étudiées : 5 % (crème), 10 % (+ 7 % dérivé lipophile), 15 % (+ vitamine E + férulique), sérum Cellex-C (non précisé).
+- Pénétration (peau de porc) : seulement à pH < 3,5 ; maximum à 20 % (au-delà, pas de gain) ; saturation tissulaire après 3 applications, demi-vie ≈ 4 jours [C] (PMID 11207686).
+- Dérivés : phosphate d'ascorbyle de magnésium et palmitate d'ascorbyle n'ont pas augmenté le taux de vitamine C cutanée [C] (PMID 11207686). Les autres dérivés (glucoside d'ascorbyle, éthyl ascorbique, tétrahexyldécyl ascorbate) ont surtout des essais de formulation ou associés à d'autres actifs [?].
+- Vendu : 10 à 25 % d'acide L-ascorbique dans les sérums « purs » ; de nombreux produits « vitamine C » contiennent uniquement des dérivés, parfois à concentration non déclarée [M].
+
+## Formes disponibles (topique, oral, injectable) et statut de chacune
+- Topique : cosmétique (règlement (CE) n° 1223/2009) ; l'acide ascorbique ne figure pas parmi les substances restreintes des règlements 2022/1176 et 2024/996 consultés (EUR-Lex, consulté le 2026-10-03). Statut CosIng détaillé non consulté [?].
+- Oral : complément ou aliment ; effet cutané hors sujet de cette fiche.
+- Injectable (« mésothérapie », perfusions « éclat ») : pas d'essai d'efficacité cutanée revu ici [?] ; non traité (règle 7).
+- AMA : sans objet.
+
+## Sécurité, interactions, incompatibilités
+- Tolérance : picotements possibles à pH bas ; effets indésirables 1/16 sous vitamine C 5 % vs 11/16 sous hydroquinone [B] (PMID 15304189) ; pas d'inflammation dans l'essai hémivisage [B] (PMID 11896774).
+- Ex vivo, une formule commerciale à 15 % (non nommée) a réduit la viabilité de la peau humaine en culture, effet attribué à l'excipient, pas observé avec une autre formule à 20 % [D] (PMID 32307865). Pertinence clinique inconnue [?].
+- Oxydation : brunissement = conversion en formes moins actives ; aucune étude clinique trouvée sur l'efficacité d'un sérum oxydé [?]. Conserver fermé, à l'abri de la lumière, respecter la durée après ouverture.
+- **Vitamine C + niacinamide** : l'idée qu'ils « s'annulent » ou forment de l'acide nicotinique irritant n'a aucune étude clinique trouvée [?] ; voir [niacinamide](niacinamide.md#sécurité-interactions-incompatibilités). L'interdiction affichée par certaines marques est une précaution de formulation, pas une donnée clinique [M].
+- **Vitamine C + rétinoïde** : cumul d'irritation plausible (pH acide), aucun essai d'interaction trouvé [?]. Usage courant : vitamine C le matin sous l'écran, rétinoïde le soir (convention, pas une preuve).
+- **Vitamine C + peptides de cuivre (GHK-Cu)** : incompatibilité souvent citée (règle 5 de CLAUDE.md) ; aucune étude sur peau humaine trouvée [?].
+
+## Mythes marketing démontés
+- **« Plus de vitamine C = plus d'effet » (sérums 25-30 %)** : la pénétration plafonne à 20 % sur peau de porc [C] (PMID 11207686) ; aucun essai clinique ne compare 15 % et 25 % [?].
+- **« Vitamine C stable » à base de dérivés** : les dérivés testés n'augmentent pas la vitamine C cutanée [C] (PMID 11207686) ; leur efficacité anti-âge propre n'est pas démontrée par des essais contre excipient trouvés [M].
+- **« Protection 8× » ou « remplace la crème solaire »** : le facteur 8 est mesuré sur peau de porc [C] ; chez l'humain la formule s'ajoute à un écran, elle ne le remplace pas [B] (PMID 18603326).
+- **« Anti-rides cliniquement prouvé +36 % »** (allégation SkinCeuticals) : étude du fabricant non publiée sur PubMed [M].
+
+## Produits notables
+Top 3 (critères : preuve de l'actif, concentration efficace, prix, tolérance) :
+1. [Geek & Gorgeous C-Glow](../produits/geek-gorgeous-c-glow.md) : même trio que la formule testée (15 % acide L-ascorbique + vitamine E + acide férulique, pH 3–3,4), 12,50–14,99 € les 30 ml ; proportions de vitamine E et de férulique non déclarées.
+2. [SkinCeuticals C E Ferulic](../produits/skinceuticals-c-e-ferulic.md) : la formule exacte de l'essai humain (15 % / 1 % / 0,5 %) [B], mais 128 à 179 € les 30 ml, soit environ 10 fois le prix pour une preuve équivalente.
+3. Aucun troisième retenu : les sérums à dérivés (glucoside d'ascorbyle, etc.) n'ont pas la preuve de l'acide L-ascorbique [?].
+
+## Sources
+1. Traikovich SS, Arch Otolaryngol Head Neck Surg 1999 — PMID 10522500 — [DOI](https://doi.org/10.1001/archotol.125.10.1091)
+2. Fitzpatrick RE, Rostan EF, Dermatol Surg 2002 — PMID 11896774 — [DOI](https://doi.org/10.1046/j.1524-4725.2002.01129.x)
+3. Humbert PG et al., Exp Dermatol 2003 — PMID 12823436 — [DOI](https://doi.org/10.1034/j.1600-0625.2003.00008.x)
+4. Correia G, Magina S, J Cosmet Dermatol 2023 — PMID 37128827 — [DOI](https://doi.org/10.1111/jocd.15748)
+5. Lau M et al., Arch Dermatol Res 2024 — PMID 38758222 — [DOI](https://doi.org/10.1007/s00403-024-02908-2)
+6. Espinal-Perez LE et al., Int J Dermatol 2004 — PMID 15304189 — [DOI](https://doi.org/10.1111/j.1365-4632.2004.02134.x)
+7. Pinnell SR et al., Dermatol Surg 2001 — PMID 11207686 — [DOI](https://doi.org/10.1046/j.1524-4725.2001.00264.x)
+8. Lin JY et al., J Am Acad Dermatol 2003 — PMID 12789176 — [DOI](https://doi.org/10.1067/mjd.2003.425)
+9. Lin FH et al., J Invest Dermatol 2005 — PMID 16185284 — [DOI](https://doi.org/10.1111/j.0022-202X.2005.23768.x)
+10. Murray JC et al., J Am Acad Dermatol 2008 — PMID 18603326 — [DOI](https://doi.org/10.1016/j.jaad.2008.05.004)
+11. Romana-Souza B et al., J Cosmet Dermatol 2020 — PMID 32307865 — [DOI](https://doi.org/10.1111/jocd.13413)
+12. Règlements (UE) 2022/1176 et 2024/996 — [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/996/oj) (consulté le 2026-10-03)
+
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
