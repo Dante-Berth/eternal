@@ -26,7 +26,7 @@ Non revérifié ici [?].
 | Mémoire / exécutif | [A] 0,26 / 0,24 (PMID 40049759) |
 | Âgés sans trouble cognitif | [A] SMD 0,14 (PMID 41016407) |
 | Exercice + entraînement cognitif | [A] SMD 0,26, meilleur résultat (PMID 41016407) |
-| Parkinson (symptômes moteurs, pas cognition) | [A] bénéfice, peu de différences entre types (PMID 36602886) |
+| Parkinson (symptômes moteurs, pas cognition) | [A] Cochrane, 156 ECR : bénéfice de la plupart des types d'exercice (danse : −10,3 points UPDRS-M, confiance élevée), peu de différences entre types (PMID 36602886) |
 
 Effets plus forts chez enfants/adolescents et TDAH que chez adultes ; plus forts à intensité faible-modérée et cures de 1–3 mois [A] (PMID 40049759). Incidence de démence : [?] non couverte par ces sources.
 

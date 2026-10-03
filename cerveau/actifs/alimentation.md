@@ -24,15 +24,15 @@ Non extrait des sources lues ; je n'affirme aucun mécanisme (vasculaire, inflam
 | Régime méditerranéen | Risque : troubles cognitifs HR 0,82 ; démence HR 0,89 ; Alzheimer HR 0,70, forte hétérogénéité (PMID 39797935) | [B] |
 | Régime méditerranéen (autre MA, 45 études) | Alzheimer OR 0,92, MCI RR 0,93 ; pas d'association pour la démence ni la progression MCI→démence (PMID 41259881) | [B] |
 | Régime MIND | +0,042 unité z de cognition globale par écart-type de score ; ralentissement du déclin non significatif (IC −0,001 à 0,021) (PMID 37105521) | [B] |
-| Noix, poisson, thé (cohorte chinoise) | associés positivement à la cognition ; fritures négativement (PMID 37105521) | [B] |
-| Ultra-transformés | quintile 5 vs 1 : démence HR 1,58 (IC 1,003–2,48) (PMID 42233196) ; –0,05 pt d'attention par +10 % d'UPF, indépendant du régime méditerranéen (PMID 42040885) | [B] |
-| Cacao / chocolat noir | TMT-B −13,1 s, fluence verbale +3,15 ; MMSE sans effet ; effet plus net à ≥500 mg flavanols/j et ≥8 sem. (16 RCT, n=2847, PMID 42641106) | [A] |
+| Noix, poisson, viande rouge, thé (cohorte chinoise) | associés positivement à la cognition ; fritures négativement (PMID 37105521) | [B] |
+| Ultra-transformés | quintile 5 vs 1 : démence HR 1,58 (IC 1,003–2,48, tendance non significative p = 0,50), troubles cognitifs sans démence HR 1,46 (PMID 42233196) ; –0,05 pt d'attention par +10 % d'UPF, indépendant du régime méditerranéen (PMID 42040885) | [B] |
+| Cacao / chocolat noir | TMT-B −13,1 s, fluence verbale +3,15 ; MMSE sans effet ; effet plus net à ≥500 mg flavanols/j et ≥8 sem. (16 RCT, n=2847, qualité GRADE modérée à élevée, PMID 42641106) | [A] |
 | Chocolat (adultes sains) | temps exécutif réduit (7 essais, forte hétérogénéité) (PMID 37211619) | [A, fragile] |
 | Thé | risque de démence RR 0,84 (haut vs bas) ; certitude faible (PMID 39054894) ; baisse linéaire dans (PMID 41687346) | [B] |
-| Café | 1–3 tasses/j associées à un risque non plus élevé ; ≥3 tasses/j : risque ↑ dans une méta-analyse dose-réponse (PMID 41687346) ; non significatif dans une autre (PMID 39054894) | [B], résultats discordants |
+| Café | 1–3 tasses/j associées à un risque non plus élevé ; ≥3 tasses/j : risque ↑ dans une méta-analyse dose-réponse (PMID 41687346) ; non significatif en catégorie haute vs basse dans une autre, qui trouve une association protectrice à 1–3 tasses/j (PMID 39054894) | [B], résultats discordants |
 | Alcool | Léger-modéré RR 0,88 (démence), fort : RR 1,18 ; association globale nulle (RR 1,03) (PMID 41376207) | [B] |
 | Multivitamine-minéraux | cognition globale +0,07 unité d'écart-type, mémoire épisodique +0,06 (COSMOS, 3 sous-études, ≥60 ans) (PMID 38244989) | [A] |
-| Vitamines B après AVC | effet négatif (SMD −0,40) (PMID 40355028) | [A], population AVC seulement |
+| Vitamines B après AVC | SMD −0,40 (IC −0,72 à −0,08), que les auteurs résument pourtant comme « aucun effet » (PMID 40355028) | [A], population AVC seulement |
 | Protéines-énergie après AVC | SMD +0,62 (PMID 40355028) | [A], population AVC seulement |
 
 ## Doses étudiées vs vendues

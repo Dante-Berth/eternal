@@ -21,12 +21,12 @@ Non revérifiés dans cette session (neurogenèse hippocampique adulte, réserve
 ## Traitements classés par niveau de preuve
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
-| [Exercice](../../mode-de-vie/exercice-physique.md) | non extrait | [A] | libre | 0–40 € |
-| Entraînement cognitif (stratégies) | non extrait | [A] global (NMA) ; revue sur fonctions exécutives [B] | libre | 0 € |
-| [Alimentation (méditerranéen, cacao, multivitamine)](../actifs/alimentation.md) | non extrait | [B] patterns ; [A] cacao, multivitamine (effets petits) | libre | 0–50 € |
-| [Créatine](../../complements/actifs/creatine.md) | énergétique cérébrale (supposé) | [A] faible/modérée (16 RCT, n=492) | complément | ~10 € |
-| [Oméga-3](../../complements/actifs/omega-3.md) | anti-inflammatoire (supposé) | [A] très modeste | complément / médicament selon forme | 10–30 € |
-| [Caféine](../actifs/cafeine.md) | non extrait | [A] aigu, privation de sommeil | alimentaire | <5 € |
+| [Exercice](../../mode-de-vie/exercice-physique.md) | non extrait | [A] | libre | 0 € sans équipement |
+| Entraînement cognitif (stratégies) | non extrait | [A] global (NMA, PMID 41016407) | libre | 0 € |
+| [Alimentation (méditerranéen, cacao, multivitamine)](../actifs/alimentation.md) | non extrait | [B] patterns ; [A] cacao, multivitamine (effets petits) | libre | ? |
+| [Créatine](../../complements/actifs/creatine.md) | énergétique cérébrale (supposé) | [A] faible/modérée (16 RCT, n=492) | complément | ? |
+| [Oméga-3](../../complements/actifs/omega-3.md) | anti-inflammatoire (supposé) | [A] très modeste | complément / médicament selon forme | ? |
+| [Caféine](../actifs/cafeine.md) | non extrait | [A] aigu, privation de sommeil | alimentaire | ? |
 | [Sommeil](../../mode-de-vie/sommeil.md) | — | [?] causalité non établie ici | — | 0 € |
 
 ## Protocoles
@@ -35,15 +35,15 @@ Voir [protocole débutant](../protocoles/protocole-debutant.md). Intermédiaire/
 ## Erreurs fréquentes
 - Confondre association observationnelle (ex. sommeil ≥ 8 h associé au MCI en cohorte rurale chinoise, PMID 41428471) et causalité [B].
 - Se fier à un aliment « miracle » : voir [alimentation](../actifs/alimentation.md).
-- Empiler des compléments à la place d'exercice, seule intervention avec méta-analyse robuste.
+- Empiler des compléments à la place de l'exercice, l'intervention la mieux étayée (avec l'entraînement cognitif).
 
 ## Mythes marketing démontés
 - « Boost de BDNF / neurogenèse » par complément : [M] ; BDNF non modifié dans la NMA MCI (PMID 42137868).
-- Vitamines B après AVC : méta-analyse d'effet **négatif** sur la cognition globale (SMD −0,40) [A] (PMID 40355028) — population AVC uniquement, non extrapolable.
+- Vitamines B après AVC : méta-analyse d'effet **négatif** sur la cognition globale (SMD −0,40) [A] (PMID 40355028), résumé par les auteurs comme « aucun effet » ; population AVC uniquement, non extrapolable.
 - « Plus c'est complet mieux c'est » : faux pour les programmes multidomaines [A] (PMID 41016407).
 
 ## Ce que peu de gens savent (sourcé uniquement)
-- Les effets de l'exercice sur la cognition sont généralement plus grands à intensité faible/modérée et sur cures courtes (1–3 mois) dans l'umbrella review [A] (PMID 40049759) — probablement en partie un artefact de méthode ; ne pas en conclure qu'il faut peu s'entraîner.
+- Les effets de l'exercice sur la cognition sont généralement plus grands à intensité faible/modérée et sur cures courtes (1–3 mois) dans l'umbrella review [A] (PMID 40049759) — peut-être en partie un artefact de méthode (interprétation non testée) ; ne pas en conclure qu'il faut peu s'entraîner.
 - Biais de publication suspecté dans la NMA multidomaine pour les comparaisons vs éducation à la santé ; 40 % des essais à risque de biais élevé [A] (PMID 41016407).
 - Dans FINGER (n=1259), l'effet de l'intervention n'était pas significativement modulé par le score génétique Alzheimer ; analyse exploratoire [B] (PMID 40747850).
 

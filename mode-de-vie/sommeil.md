@@ -21,7 +21,7 @@ Non revérifié (clairance glymphatique, hormones, inflammation) : non affirmé 
 ## Preuves par indication
 
 ### Cerveau et déclin cognitif
-- Sommeil et MCI/Alzheimer : [B] NMA d'études surtout transversales (PMID 41985272). Les auteurs suggèrent que cibler le sommeil « pourrait » ralentir la progression : hypothèse non testée ici [?].
+- Sommeil et MCI/Alzheimer : [B] NMA comparant des groupes à différents stades, sans intervention (PMID 41985272). Les auteurs suggèrent que cibler le sommeil « pourrait » ralentir la progression : hypothèse non testée ici [?].
 - Dormir ≥ 8 h/nuit est associé à plus de MCI dans une cohorte rurale chinoise : pas une raison de dormir moins, la causalité inverse est plausible [B] (PMID 41428471).
 - Manque de sommeil : la caféine compense en partie (vigilance SMD 0,73 vs placebo) [A] (PMID 42761483).
 - Interventions sur le sommeil et incidence de la démence : [?] non trouvées.

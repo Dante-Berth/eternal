@@ -12,7 +12,7 @@ sources_verifiees: partielle
 ## TL;DR
 - Compense la perte de sommeil : vigilance SMD 0,73, cognition complexe 0,54 vs placebo (7 RCT, militaires) [A, petit nombre d'essais] (PMID 42761483).
 - C'est une **réparation** d'un déficit, pas un gain au-delà de la baseline : cette méta-analyse n'étudie que la privation de sommeil [?] pour l'effet chez l'individu reposé.
-- Adolescents athlètes : cognition basée sur 2 études seulement, très incertaine ; pas de soutien à un usage routinier chez les jeunes [?] (PMID 42588143).
+- Adolescents sportifs : petit effet sur la performance physique (g = 0,33) ; cognition évaluée dans 2 groupes d'études seulement, très incertaine ; les auteurs ne soutiennent pas un usage routinier chez les jeunes [A, faible certitude] (PMID 42588143).
 
 ## Mécanisme
 Non revérifié ici [?].
