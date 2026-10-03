@@ -1,0 +1,23 @@
+---
+titre: "Protocole débutant — récupération musculaire"
+type: protocole
+categorie: recuperation
+preuve_globale: A
+statut_fr: sans prescription
+derniere_maj: 2026-10-03
+sources_verifiees: true
+---
+# Protocole débutant — récupération musculaire
+
+Pas de dosage détaillé : doses, températures et timings ne sont pas établis par les sources lues [?].
+
+1. **Base** : apport protéique suffisant autour de l'effort ([protéines](../actifs/proteines.md)) : force préservée, CK↓ [A].
+2. **Si courbatures gênantes** : eau froide ou chaude [A, qualité limitée] ; effet court terme seulement ([immersion](../actifs/immersion-froide.md)).
+3. **Optionnel à bénéfice modeste/incertain** : [oméga-3](../actifs/omega-3.md), [cerise acide](../actifs/cerise-acide.md).
+4. **Inutile ou non démontré pour la récupération** : vitamine E [A], [créatine](../actifs/creatine.md) dans ce but [A, contradictoire].
+5. **À éviter** : peptides injectables du marché gris ([BPC-157](../actifs/bpc-157.md)).
+6. Suivre soi-même : douleur et performance à 48 h, pas les CK.
+
+Voir [condition](../conditions/recuperation-musculaire.md).
+
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

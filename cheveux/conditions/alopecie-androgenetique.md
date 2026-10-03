@@ -62,6 +62,9 @@ Pas de protocole détaillé de dosage ici. Orientation :
 - Effets sexuels du finastéride 1 mg en RCT : 1,9–6,7 % vs 0,9–3,9 % sous placebo, surtout réversibles à l'arrêt ; le finastéride topique 0,25 % en provoque moins [A] (revue systématique, PMID 42396141).
 - Les mesures de « densité » et de « nombre de cheveux » ne donnent pas toujours les mêmes classements entre traitements [A].
 
+## Sport, sommeil, quotidien
+Voir [mode-de-vie-et-cheveux.md](mode-de-vie-et-cheveux.md) : aucune preuve forte hair-spécifique.
+
 ## Quand consulter
 Perte rapide ou diffuse, plaques, démangeaisons/inflammation, cheveux perdus chez une femme avec signes d'hyperandrogénie, ou avant tout traitement systémique.
 

@@ -2,6 +2,7 @@
 
 ## Conditions
 - [Alopécie androgénétique](conditions/alopecie-androgenetique.md)
+- [Mode de vie, sport et cheveux](conditions/mode-de-vie-et-cheveux.md)
 
 ## Actifs
 - [Minoxidil](actifs/minoxidil.md)
