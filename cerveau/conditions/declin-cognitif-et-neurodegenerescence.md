@@ -23,6 +23,7 @@ Non revérifiés dans cette session (neurogenèse hippocampique adulte, réserve
 |---|---|---|---|---|
 | [Exercice](../actifs/exercice-physique.md) | non extrait | [A] | libre | 0–40 € |
 | Entraînement cognitif (stratégies) | non extrait | [A] global (NMA) ; revue sur fonctions exécutives [B] | libre | 0 € |
+| [Alimentation (méditerranéen, cacao, multivitamine)](../actifs/alimentation.md) | non extrait | [B] patterns ; [A] cacao, multivitamine (effets petits) | libre | 0–50 € |
 | [Créatine](../actifs/creatine.md) | énergétique cérébrale (supposé) | [A] faible/modérée (16 RCT, n=492) | complément | ~10 € |
 | [Oméga-3](../actifs/omega-3.md) | anti-inflammatoire (supposé) | [A] très modeste | complément / médicament selon forme | 10–30 € |
 | [Caféine](../actifs/cafeine.md) | non extrait | [A] aigu, privation de sommeil | alimentaire | <5 € |
@@ -33,6 +34,7 @@ Voir [protocole débutant](../protocoles/protocole-debutant.md). Intermédiaire/
 
 ## Erreurs fréquentes
 - Confondre association observationnelle (ex. sommeil ≥ 8 h associé au MCI en cohorte rurale chinoise, PMID 41428471) et causalité [B].
+- Se fier à un aliment « miracle » : voir [alimentation](../actifs/alimentation.md).
 - Empiler des compléments à la place d'exercice, seule intervention avec méta-analyse robuste.
 
 ## Mythes marketing démontés

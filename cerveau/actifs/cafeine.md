@@ -19,7 +19,7 @@ Non revérifié ici [?].
 
 ## Preuves par indication
 - Vigilance en privation/restriction de sommeil : [A] (PMID 42761483).
-- Neuroprotection / baisse du risque de démence par le café : [?] ; association observationnelle en post-AVC (café lié à meilleure cognition) [B] sans causalité (PMID 40355028).
+- Café et démence : 1–3 tasses/j sans sur-risque, ≥3 tasses/j possible sur-risque ; thé : baisse linéaire du risque ; certitude faible, observationnel [B] (PMID 41687346, 39054894). Causalité : [?]. Post-AVC : association observationnelle en post-AVC (café lié à meilleure cognition) [B] sans causalité (PMID 40355028).
 
 ## Doses étudiées vs vendues
 Doses/timing optimaux : « à affiner » selon les auteurs, non extraits [?].
@@ -34,6 +34,6 @@ Effets sur le sommeil (qui dégrade la cognition : voir [sommeil](sommeil.md)) ;
 —
 
 ## Sources
-PMID 42761483, 42588143, 40355028.
+PMID 42761483, 42588143, 40355028, 41687346, 39054894.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
