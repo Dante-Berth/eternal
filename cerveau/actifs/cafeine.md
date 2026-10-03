@@ -1,0 +1,39 @@
+---
+titre: "Caféine"
+type: actif
+categorie: cerveau
+preuve_globale: A
+statut_fr: aliment/boisson courante ; statut AMA non vérifié
+derniere_maj: 2026-10-03
+sources_verifiees: true
+---
+# Caféine
+
+## TL;DR
+- Compense la perte de sommeil : vigilance SMD 0,73, cognition complexe 0,54 vs placebo (7 RCT, militaires) [A, petit nombre d'essais] (PMID 42761483).
+- C'est une **réparation** d'un déficit, pas un gain au-delà de la baseline : cette méta-analyse n'étudie que la privation de sommeil [?] pour l'effet chez l'individu reposé.
+- Adolescents athlètes : cognition basée sur 2 études seulement, très incertaine ; pas de soutien à un usage routinier chez les jeunes [?] (PMID 42588143).
+
+## Mécanisme
+Non revérifié ici [?].
+
+## Preuves par indication
+- Vigilance en privation/restriction de sommeil : [A] (PMID 42761483).
+- Neuroprotection / baisse du risque de démence par le café : [?] ; association observationnelle en post-AVC (café lié à meilleure cognition) [B] sans causalité (PMID 40355028).
+
+## Doses étudiées vs vendues
+Doses/timing optimaux : « à affiner » selon les auteurs, non extraits [?].
+
+## Formes et statut
+Café, thé, comprimés, boissons énergisantes. Statut AMA : non vérifié [?].
+
+## Sécurité
+Effets sur le sommeil (qui dégrade la cognition : voir [sommeil](sommeil.md)) ; anxiété, tachycardie, grossesse : non sourcés ici [?]. Exemple de contre-productivité : caféine tardive → moins de sommeil → plus de déficit.
+
+## Produits notables
+—
+
+## Sources
+PMID 42761483, 42588143, 40355028.
+
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

@@ -5,3 +5,4 @@ Voir [CLAUDE.md](CLAUDE.md) pour les règles et [methodologie.md](methodologie.m
 - [Cheveux](cheveux/_index.md)
 - [Récupération](recuperation/_index.md)
 - [Peau](peau/_index.md)
+- [Cerveau](cerveau/_index.md)
