@@ -30,7 +30,8 @@ Réduction du stress oxydatif / de la sensibilité aux UV. Pour le lycopène : b
 
 ## Mythes marketing démontés
 - **« Mangez du chocolat pour protéger du soleil »** : un petit essai positif (n=30), un essai plus grand négatif (n=74) — le chocolat du commerce n'a de toute façon pas la teneur en flavanols testée (Williams 2009 dit que la fabrication courante détruit les flavanols) [B]. À ne pas utiliser comme photoprotection.
-- **« La tomate remplace la crème solaire »** : le méta-analyse parle de photoprotection endogène modeste ; elle ne dispense pas de protection solaire [A, extrapolation prudente]. Ampleur de l'effet en SPF équivalent : non vérifiée [?].
+- **« La tomate remplace la crème solaire »** : la méta-analyse parle de « photoprotection endogène » mesurée sur des marqueurs (érythème, dose érythémale minimale), sans aucune comparaison avec un écran solaire ; ampleur en SPF équivalent non rapportée [?]. L'écran solaire, lui, a réduit le vieillissement cutané dans un essai randomisé de 903 adultes [B, ECR unique n=903] (PMID 23732711).
+- **« Les caroténoïdes en complément protègent du vieillissement »** : dans ce même essai, 30 mg/j de bêta-carotène (un autre caroténoïde que le lycopène) n'a eu aucun effet global sur le vieillissement cutané en 4,5 ans [B, ECR unique n=903] (PMID 23732711).
 - **« Évitez le sucre, il glyque votre visage »** : preuve de dégâts par le sucre en préclinique seulement [C] ; humain [?].
 
 ## Conseil pratique (honnête)
@@ -46,5 +47,6 @@ Lycopène en complément : doses des essais non extraites [?]. Chocolat : calori
 - Cortesi A et al., Front Aging 2026 — PMID 42523776 — [DOI](https://doi.org/10.3389/fragi.2026.1872170)
 - Kim Y, Lee SJ, Int J Mol Sci 2026 — PMID 42589469 — [DOI](https://doi.org/10.3390/ijms27156814)
 - Nwaopara A, Woolery-Lloyd H, Am J Lifestyle Med 2026 — PMID 42145807
+- Hughes MC et al., Ann Intern Med 2013 — PMID 23732711 — [DOI](https://doi.org/10.7326/0003-4819-158-11-201306040-00002)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

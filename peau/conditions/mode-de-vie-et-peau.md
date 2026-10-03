@@ -20,8 +20,8 @@ Stress oxydatif, inflammation, sénescence, atteinte microvasculaire, dégradati
 - **Exercice** : favorise l'épaisseur dermique, la synthèse de collagène, réduit l'inflammation [?] (niveau de preuve des études sous-jacentes non identifiable depuis le résumé de la revue). Effet sur les rides visibles : [?].
 - **Sommeil et stress chronique** : altèrent la récupération de la barrière, réduisent l'expression de gènes liés au collagène, associés à un vieillissement visible accéléré [B]. L'essai trouvé sur le sommeil (huile de Melaleuca) est industriel, in vitro/ex vivo + cliniques non lisibles → [M], ignoré.
 - **Tabac, alcool fort, stimulants** : fortement associés au vieillissement prématuré [B] (observationnel).
-- **Nuance** : chez 93 patients thaïlandais BPCO (transversal, 90 % d'hommes), le tabagisme cumulé n'était **pas** associé à la sévérité des rides après ajustement ; seul l'âge l'était [B] (PMID 42488405) → population très spécifique, ne contredit pas l'ensemble mais montre que l'effet n'est pas universel.
-- **Soleil (UV)** : contraste photo-exposé vs photo-protégé visible au microscope confocal sur 209 volontaires âgés (visage plus de sillons linéaires, collagène grossier) [B] (PMID 32294278). Étude cofinancée par LVMH Research ; pas d'essai de protection solaire vérifié ici → [?].
+- **Nuance** : chez 93 patients thaïlandais BPCO (transversal, 90 % d'hommes), le tabagisme cumulé n'était **pas** associé à la sévérité des rides après ajustement ; l'âge était le seul prédicteur constant, l'IMC n'étant inversement associé qu'à la mesure objective [B] (PMID 42488405) → population très spécifique, ne contredit pas l'ensemble mais montre que l'effet n'est pas universel.
+- **Soleil (UV)** : contraste photo-exposé vs photo-protégé visible au microscope confocal sur 209 volontaires âgés (visage plus de sillons linéaires, collagène grossier) [B] (PMID 32294278). Un des laboratoires d'affiliation des auteurs est LVMH Research. Essai de protection solaire : dans l'essai randomisé de Nambour (903 adultes), un écran quotidien a réduit de 24 % le vieillissement cutané sur 4,5 ans [B, ECR unique n=903] (PMID 23732711) ; voir [rides](rides-et-sillons-nasogeniens.md).
 
 ## Ce qui ne marche probablement pas
 Rien de vérifié sur : « face yoga », position de sommeil, patchs anti-rides, gouttes de sérum « sommeil » → [?].
@@ -33,5 +33,6 @@ Sport et sommeil : pas de risque spécifique relevé ; effets du sport excessif 
 - Nwaopara A, Woolery-Lloyd H, Am J Lifestyle Med 2026 — PMID 42145807 — [DOI](https://doi.org/10.1177/15598276261450495)
 - Suchonwanit P et al., Int J Chron Obstruct Pulmon Dis 2026 — PMID 42488405 — [DOI](https://doi.org/10.2147/COPD.S618288)
 - Cinotti E et al., JEADV 2020 — PMID 32294278 — [DOI](https://doi.org/10.1111/jdv.16466)
+- Hughes MC et al., Ann Intern Med 2013 — PMID 23732711 — [DOI](https://doi.org/10.7326/0003-4819-158-11-201306040-00002)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
