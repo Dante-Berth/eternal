@@ -10,7 +10,7 @@ sources_verifiees: partielle
 # Cerise acide (Montmorency)
 
 ## TL;DR
-- MA 2026 chez des athlètes : CRP↓ (post, 24 h, 48 h) ; **pas d'effet poolé** sur courbatures, CK, IL-6, TNF-α, ROM ; résultats sensibles à des études isolées, certitude très faible à modérée [A].
+- MA 2026 chez des athlètes (19 essais) : récupération de la force maximale améliorée à tous les temps (ES 0,63 à 4,82, hétérogénéité I² 69–93 %), saut vertical à 48 h, CRP↓ jusqu'à 48 h ; **pas d'effet poolé** sur courbatures, CK, IL-6, TNF-α, amplitude ; plusieurs résultats dépendent d'études isolées, certitude très faible à modérée [A, faible certitude] (PMID 41945263).
 - Une autre MA 2026 sur les polyphénols : la cerise acide montre le profil le plus cohérent pour réduire les courbatures (DOMS à 24 h et 72 h), certitude faible [A].
 - Revue systématique sur les produits végétaux : aucun produit, dose ou timing ne peut être recommandé [A].
 
@@ -22,7 +22,7 @@ Anthocyanes antioxydantes/anti-inflammatoires : hypothèse [?].
 |---|---|
 | CRP post-effort | [A] PMID 41945263 |
 | Courbatures | [A] contradictoire (PMID 41945263 vs PMID 42666369) |
-| Force/fonction | [A] sous-groupes seulement, fragile |
+| Force/fonction | [A, forte hétérogénéité] force maximale améliorée dans l'analyse principale, saut à 48 h seulement (PMID 41945263) ; aucun avantage net sur la force à 48 h dans une NMA de 30 essais (PMID 42666369) |
 
 ## Doses étudiées vs vendues
 Hétérogènes ; non extraites ici [?]. Teneur réelle en anthocyanes des produits vendus : inconnue [?].

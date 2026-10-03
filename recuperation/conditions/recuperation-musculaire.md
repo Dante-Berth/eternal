@@ -28,9 +28,9 @@ sources_verifiees: partielle
 | [Immersion eau froide / cryothérapie](../actifs/immersion-froide.md) | Vasoconstriction, analgésie | [A] DOMS et CK↓ à court terme, effet qui s'estompe | Pratique non réglementée | faible |
 | [Oméga-3](../../complements/actifs/omega-3.md) | Pro-résolution de l'inflammation | [A] contradictoire : ↓ DOMS/CK selon une méta-analyse 2026, ↓ DOMS **sous le seuil clinique** selon une méta-analyse 2020 | Complément | à vérifier |
 | [Cerise acide](../actifs/cerise-acide.md) | Polyphénols (anthocyanes) | [A] ↓ CRP ; pas d'effet poolé sur courbatures/CK dans la méta-analyse 2026 ; DOMS↓ dans une autre | Aliment/complément | à vérifier |
-| BCAA | Acides aminés | [A] CK et DOMS↓ (g = −0,8 à −1,8) ; LDH sans effet ; hétérogénéité, à comparer aux protéines complètes [?] | Complément | à vérifier |
-| Quercétine 1 g/j | Antioxydant | [A] DOMS, CK, stress oxydant↓ ; 249 participants, risque de biais « inquiétant » | Complément | — |
-| Jus de betterave | Nitrates/antioxydants | [A] CK↓, force↑ ; 7 essais, forte hétérogénéité | Aliment | — |
+| BCAA | Acides aminés | [A] 18 ECR : CK g −0,44 (immédiat) et −0,99 (72 h) ; courbatures g −0,82 à −1,82 (24–96 h) ; LDH sans effet ; comparaison avec des protéines complètes non faite [?] (PMID 38625669) | Complément | à vérifier |
+| Quercétine 1 g/j | Antioxydant | [A] DOMS, CK, stress oxydant↓ ; 249 participants, « quelques inquiétudes » de risque de biais pour toutes les études (PMID 37398956) | Complément | — |
+| Jus de betterave | Nitrates/antioxydants | [A, forte hétérogénéité] 7 essais : CK↓, force↑, aucun effet sur CRP, IL-6, TNF-α (PMID 42583675) | Aliment | — |
 | Magnésium | Cofacteur | [B] revue systématique de seulement 4 études | Complément | — |
 | [Créatine](../../complements/actifs/creatine.md) | Énergie cellulaire | [A] **contradictoire** : 2 méta-analyses, une favorable (CK, fonction), une sans effet sur force/courbatures | Complément | à vérifier |
 | Vitamine E | Antioxydant | [A] **aucun effet** (20 études, n = 298) | Complément | — |
