@@ -44,6 +44,9 @@ Pas de protocole : ces leviers sont une hygiène de vie générale, pas un trait
 - Le massage a été testé avec un appareil standardisé (4 min/jour) dans l'étude pilote, soit bien moins que le protocole des sondés [B].
 - Chez les hommes avec AGA, l'IMC était légèrement plus bas que chez les témoins (cliniquement non significatif) [B].
 
+## Voir aussi
+[Alimentation et cheveux](../actifs/alimentation.md) · [Sommeil](../../cerveau/actifs/sommeil.md) · [Exercice](../../cerveau/actifs/exercice-physique.md) · [Mode de vie peau](../../peau/actifs/mode-de-vie-sport-sommeil-tabac.md)
+
 ## Quand consulter
 Chute brutale après un stress, une maladie, un régime ou un accouchement (effluvium télogène possible), ou si sommeil très perturbé/apnée suspectée.
 

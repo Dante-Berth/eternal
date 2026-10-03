@@ -14,6 +14,8 @@ sources_verifiees: true
 - **Aucun effet sur les courbatures** [A].
 - Protéines végétales (mélanges soja/pois) : signaux favorables mais petits échantillons, biais modéré à élevé, pas de méta-analyse [B].
 
+**Réserve** : une méta-analyse bayésienne (75 études, 1206 athlètes, PMID 41433039) trouve que tous les effets significatifs viennent d'essais à énergie non appariée : le bénéfice peut venir des calories/protéines totales, pas de la poudre [A]. Voir [alimentation](../conditions/alimentation-recuperation.md).
+
 ## Mécanisme
 Fourniture d'acides aminés pour la réparation : mécanisme plausible, non démontré par ces études [?].
 

@@ -11,6 +11,12 @@
 - [Minoxidil](actifs/minoxidil.md)
 - [Finastéride](actifs/finasteride.md)
 - [Dutastéride](actifs/dutasteride.md)
+- [Alimentation et cheveux](actifs/alimentation.md)
 
 ## Protocoles
 - [Débutant](protocoles/protocole-debutant.md)
+
+## Voir aussi (autres catégories)
+- [Sommeil](../cerveau/actifs/sommeil.md) · [Exercice](../cerveau/actifs/exercice-physique.md) · [Oméga-3](../cerveau/actifs/omega-3.md)
+- [Collagène oral](../peau/actifs/collagene-oral.md) · [Mode de vie peau](../peau/actifs/mode-de-vie-sport-sommeil-tabac.md)
+- [Protéines](../recuperation/actifs/proteines.md)

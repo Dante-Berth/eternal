@@ -39,6 +39,9 @@ Pas de protocole cosmétique validé. Consultation → bilan → correction de l
 ## Ce que peu de gens savent (sourcé uniquement)
 - La ferritine, dans l'AGA avec apnée du sommeil, varie avec la sévérité de l'apnée : les marqueurs du fer ne se lisent pas toujours de façon linéaire [B] (PMID 41214906, petit échantillon).
 
+## Voir aussi
+[Alimentation et cheveux](../actifs/alimentation.md)
+
 ## Quand consulter
 Chute > 6 mois, perte de poids rapide, signes thyroïdiens, ou traitement GLP-1 en cours avec chute importante.
 
