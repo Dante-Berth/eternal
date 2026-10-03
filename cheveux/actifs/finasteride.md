@@ -21,7 +21,6 @@ Inhibiteur de la 5α-réductase, réduit la DHT. Voir [alopécie androgénétiqu
 - AGA homme, oral 1 mg : [A] (efficacité confirmée dans la revue PMID 42396141 comme « effective » ; ampleur non extraite).
 - Minoxidil + finastéride : [A] (PMID 41041440).
 - Topique : finastéride topique classé parmi les options efficaces en NMA [B] (PMID 42512824) ; 0,25 % moins d'effets sexuels [A/B] (PMID 42396141).
-- Micrograft autologue + finastéride : méta-analyse existante (PMID 42377704), non lue.
 
 ## Concentrations étudiées vs vendues
 Oral 1 mg ; topique 0,25 % étudié (statut commercial en France non vérifié).

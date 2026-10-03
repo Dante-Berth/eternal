@@ -54,9 +54,9 @@ Pas de protocole détaillé de dosage ici. Orientation :
 ## Mythes marketing démontés
 - **Microneedling « booste » le minoxidil** : un RCT récent (245 femmes) ne trouve aucun gain additionnel à 24 semaines [B].
 - **PRP épaissit le cheveu** : la méta-analyse trouve un effet sur la densité, pas sur l'épaisseur [A].
-- **Exosomes** : revue systématique mêlant préclinique et études cliniques ; preuves insuffisantes pour conclure [C]/[B].
+- **Exosomes** : revue systématique de 39 études (2019-2025) : mécanismes démontrés surtout en préclinique [C] ; études cliniques précoces rapportant +8 à 20 % de densité, mais petits effectifs, designs rétrospectifs, sans groupe témoin [B] ; fabrication non standardisée et cadre réglementaire manquant selon les auteurs (PMID 42377704).
 - **Caféine, romarin, ceramides, shampooings anti-chute « naturels »** : classés « non recommandés » par le consensus canadien [B].
-- **Gingembre « anti-chute »** : le 6-gingérol inhibe la pousse du cheveu en préclinique [C] (cité dans CLAUDE.md, source non revérifiée ici).
+- **Gingembre « anti-chute »** : des shampooings au gingembre sont vendus « anti-chute » sans preuve. Le 6-gingérol, principal composé du gingembre, freine l'allongement de la tige sur follicules humains en culture [D] et la pousse du poil chez la souris [C] (PMID 23437345, 29267793). Aucun essai humain : cela ne prouve pas qu'un shampooing fasse tomber les cheveux, mais l'allégation inverse n'a aucune base.
 
 ## Ce que peu de gens savent (sourcé uniquement)
 - Effets sexuels du finastéride 1 mg en RCT : 1,9–6,7 % vs 0,9–3,9 % sous placebo, surtout réversibles à l'arrêt ; le finastéride topique 0,25 % en provoque moins [A] (revue systématique, PMID 42396141).
@@ -81,5 +81,8 @@ Perte rapide ou diffuse, plaques, démangeaisons/inflammation, cheveux perdus ch
 - PMID 42057730 — El Ammari C. et al., *J Dermatolog Treat*, polyphénols. doi:10.1080/09546634.2026.2654112
 - PMID 41367323 — Almeziny A. et al., *J Cosmet Dermatol*, dutastéride intralésionnel. doi:10.1111/jocd.70560
 - PMID 41561175 — Zhou L. et al., *Front Nutr*, compléments (NMA). doi:10.3389/fnut.2025.1719711
+- PMID 42377704 — Malih et al., *Mol Biol Rep* 2026, exosomes (revue systématique). doi:10.1007/s11033-026-12255-2
+- PMID 23437345 — Miao Y. et al., *PLoS One* 2013, 6-gingérol (follicules humains en culture, souris). doi:10.1371/journal.pone.0057226
+- PMID 29267793 — Hou C. et al., *An Acad Bras Cienc* 2017, 6-gingérol (souris). doi:10.1590/0001-3765201720170354
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

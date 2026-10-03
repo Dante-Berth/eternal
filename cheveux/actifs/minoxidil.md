@@ -26,7 +26,7 @@ Vasodilatateur initialement antihypertenseur ; mécanisme capillaire exact [?] n
 | AGA femmes, + microneedling | [B] pas de gain à 24 sem. (PMID 42190753) |
 | Minoxidil + spironolactone / flutamide | [A] rang élevé mais « peu d'études » (PMID 42168420) |
 | Oral faible dose | [?] non vérifié ici (revues existent sur alopécie areata, PMID 41367121) |
-| Ongles | revue systématique existe (PMID 41051009 non lu) |
+| Monothérapies classiques vs produits sans ordonnance (homme) | [A] NMA bayésienne de 24 essais (densité à 24 sem.) : confirme minoxidil topique/oral, finastéride oral/topique, dutastéride oral ; situe mélatonine et huile de romarin topiques par rapport à eux, rangs non donnés dans le résumé (PMID 41051009) |
 
 ## Concentrations étudiées vs vendues
 2 % et 5 % étudiées [A]. Les produits « boostés » (nanocarriers, etc.) : revue systématique de préclinique/clinique existante (PMID 42398233), conclusions non lues → [?].
@@ -41,6 +41,6 @@ Non revérifiée ici : irritation, hypertrichose, effets cardiovasculaires en or
 À renseigner (/cheveux/produits).
 
 ## Sources
-PMID 42512824, 41041440, 40826200, 42190753, 42168420 (voir [alopécie androgénétique](../conditions/alopecie-androgenetique.md)).
+PMID 42512824, 41041440, 40826200, 42190753, 42168420, 41051009, 41367121, 42398233 (voir [alopécie androgénétique](../conditions/alopecie-androgenetique.md)).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

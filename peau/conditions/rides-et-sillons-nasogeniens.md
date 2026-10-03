@@ -42,7 +42,7 @@ Pas de protocole rédigé pour les injectables (règle 7). Pour le topique : voi
 ## Mythes marketing démontés
 - **« Peptides = effet botox / lifting »** [M] : le seul RCT vérifié est minuscule (21 sujets, 8 sem, pattes d'oie, population indonésienne, groupe placebo ~7) et conclut lui-même qu'il faut un échantillon plus grand [B].
 - **« Collagène oral = rides effacées »** [M] : les méta-analyses portent surtout sur hydratation et élasticité ; elles signalent des biais dans les RCT inclus [A].
-- **Sérums « clinically proven »** : beaucoup d'essais trouvés sont financés par le fabricant (ex. étude niacinamide/HPT par L'Oréal) → à lire avec prudence.
+- **Sérums « clinically proven »** : une partie des études cosmétiques est conduite ou cofinancée par l'industrie (ex. étude de microscopie cutanée cofinancée par LVMH Research, PMID 32294278) → vérifier les affiliations avant de croire un chiffre.
 
 ## Ce que peu de gens savent (sourcé)
 - Lidocaïne dans le filler AH : pas de différence d'efficacité sur le sillon nasogénien (MD 0,08 ; IC −0,09 à 0,24), mais douleur nettement réduite [A] (PMID 39014236).
@@ -64,5 +64,6 @@ Rétinoïdes : irritation, photosensibilité, **contre-indiqués pendant la gros
 7. Foppiani JA et al., Aesthetic Plast Surg 2025 — PMID 40542236 — [DOI](https://doi.org/10.1007/s00266-025-04972-z)
 8. Aruan RR et al., J Clin Aesthet Dermatol 2023 — PMID 36909866
 9. Vergilio MM, Leonardi GR, Curr Med Chem 2025 — PMID 39171587 — [DOI](https://doi.org/10.2174/0109298673325125240813075250)
+10. Cinotti E et al., JEADV 2020 — PMID 32294278 — [DOI](https://doi.org/10.1111/jdv.16466)
 
 *Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.*
