@@ -11,8 +11,8 @@ sources_verifiees: partielle
 
 ## TL;DR
 - Chute diffuse non cicatricielle, cause la plus fréquente de chute diffuse chez la femme [B] (PMID 39950230).
-- Déclencheurs : médicaments, stress physique/émotionnel, carences [B].
-- La ferritine est basse plus souvent chez les femmes avec TE : 24,3 vs 44,8 ng/mL chez les témoins (100 femmes) [B].
+- Déclencheurs : médicaments, traumatisme, stress physique ou émotionnel ; carences fréquentes au bilan [B] (PMID 39950230).
+- Ferritine plus basse chez les femmes avec TE : 24,3 vs 44,8 ng/mL chez les témoins ; < 15 ng/mL chez 28 % des cas et aucun témoin (étude transversale, 100 femmes) [B] (PMID 41607990).
 - Aucun essai randomisé de traitement lu [?] ; le traitement est d'abord la correction de la cause.
 
 ## Mécanismes
@@ -37,7 +37,7 @@ Pas de protocole cosmétique validé. Consultation → bilan → correction de l
 - **« Cure de compléments anti-chute en 1 mois »** : aucun essai randomisé lu pour le TE [?].
 
 ## Ce que peu de gens savent (sourcé uniquement)
-- La ferritine, dans l'AGA avec apnée du sommeil, varie avec la sévérité de l'apnée : les marqueurs du fer ne se lisent pas toujours de façon linéaire [B] (PMID 41214906, petit échantillon).
+- Dans une cohorte brésilienne (AGA auto-déclarée, 80 paires appariées dont 17 de femmes), la ferritine augmentait avec la sévérité de l'apnée du sommeil chez les femmes [B] (PMID 41214906). Petit échantillon ; causalité et portée pratique non établies.
 
 ## Voir aussi
 [Alimentation et cheveux](../actifs/alimentation.md)
@@ -46,10 +46,10 @@ Pas de protocole cosmétique validé. Consultation → bilan → correction de l
 Chute > 6 mois, perte de poids rapide, signes thyroïdiens, ou traitement GLP-1 en cours avec chute importante.
 
 ## Sources
-- PMID 41607990 — *Cureus* 2025. doi:10.7759/cureus.100249
-- PMID 39950230 — *J Cosmet Dermatol* 2025. doi:10.1111/jocd.70037
-- PMID 42210891 — *Dermatol Surg* 2026. doi:10.1097/DSS.0000000000005176
-- PMID 41535530 — *Dermatol Ther* 2026. doi:10.1007/s13555-025-01641-6
-- PMID 41214906 — *J Sleep Res* 2025. doi:10.1111/jsr.70236
+- PMID 41607990 — Thamotharan et al., *Cureus* 2025, ferritine et TE (100 femmes). doi:10.7759/cureus.100249
+- PMID 39950230 — Karakoyun et al., *J Cosmet Dermatol* 2025, 2851 femmes avec TE (rétrospectif). doi:10.1111/jocd.70037
+- PMID 42210891 — Zarabian et al., *Dermatol Surg* 2026, GLP-1 et chute (revue de portée). doi:10.1097/DSS.0000000000005176
+- PMID 41535530 — Boghosian T. et al., *Dermatol Ther (Heidelb)* 2026, sommeil et chute (revue systématique). doi:10.1007/s13555-025-01641-6
+- PMID 41214906 — Xerfan et al., *J Sleep Res* 2025, fer et apnée du sommeil dans l'AGA. doi:10.1111/jsr.70236
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

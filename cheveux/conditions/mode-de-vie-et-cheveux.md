@@ -16,17 +16,17 @@ sources_verifiees: partielle
 - Ne remplace pas un traitement validé : voir [alopécie androgénétique](alopecie-androgenetique.md).
 
 ## Mécanismes proposés
-Oxydation, inflammation, rythme circadien, axe hormonal et stress mécanique sont avancés dans une revue narrative sur le mode de vie et l'AGA (PMID 41717597). Cette revue note elle-même que les études sont « limitées et fragmentées ».
+Une revue narrative examine l'alimentation, le sommeil, les UV, l'exercice et les coiffures dans l'AGA, et note elle-même que les études sont « limitées et fragmentées » (PMID 41717597) ; les mécanismes qu'elle avance ne sont pas détaillés dans son résumé [?].
 
 ## Traitements classés par niveau de preuve
 | Levier | Mécanisme proposé | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
 | Sport / activité physique | Hormonal, circulation (hypothèse) | [?] aucune donnée hair-spécifique lue (recherche PubMed : résultats hors sujet) | — | 0 |
-| Sommeil | Rythme circadien, hormones, hypoxie (apnée) | [B] revue systématique de 29 études : sommeil perturbé plus fréquent dans AA, AGA, TE ; qualité faible à modérée, surtout transversal ; relation probablement bidirectionnelle | — | 0 |
-| Stress psychologique | Axe HPA, inflammation | [B] méta-analyse de 13 études : les patients AGA ont plus de stress perçu (SMD −1,09), anxiété, dépression ; sens de la causalité non établi (la perte de cheveux peut causer le stress) | — | 0 |
-| Tabac / alcool | Stress oxydatif | [B] contradictoire : cas-témoins de 256 hommes sans lien significatif ; analyse de randomisation mendélienne suggère un lien oxydatif (détail non exploitable via l'abstract) | — | 0 |
-| Massage du cuir chevelu | Étirement des papilles dermiques | [B] 9 hommes, 4 min/jour, 24 sem. : 0,085 → 0,092 mm ; [D] cellules étirées in vitro | — | 0 |
-| Alimentation / carences | Fer, zinc, vitamine D… | [?] aucune revue systématique trouvée avec ma recherche ; NMA compléments : voir fiche AGA | Compléments | variable |
+| Sommeil | Rythme circadien, hormones, hypoxie (apnée) | [B] revue systématique de 29 études : sommeil perturbé plus fréquent dans AA, AGA, TE ; qualité faible à modérée, surtout transversal ; relation probablement bidirectionnelle (PMID 41535530) | — | 0 |
+| Stress psychologique | Axe HPA, inflammation | [B] méta-analyse de 13 études observationnelles : les patients AGA ont plus de stress perçu (SMD −1,09), d'anxiété et de dépression ; sens de la causalité non établi, la perte de cheveux pouvant causer le stress (PMID 41383986) | — | 0 |
+| Tabac / alcool | Stress oxydatif | [B, contradictoire] cas-témoins de 256 hommes : pas de différence de tabac, narguilé ni alcool (PMID 32104040) ; une randomisation mendélienne relie des gènes du stress oxydatif à l'AGA, sans établir dans son résumé l'effet du tabac ou de l'alcool (PMID 40865676) | — | 0 |
+| Massage du cuir chevelu | Étirement des papilles dermiques | [B] 9 hommes sans groupe témoin, 4 min/jour, 24 sem. : 0,085 → 0,092 mm ; [D] cellules étirées in vitro (PMID 26904154) | — | 0 |
+| Alimentation / carences | Fer, zinc, vitamine D… | [B] revue systématique de 17 études (97 % de femmes) : vitamine D et fer plus élevés associés à moins d'alopécie, alcool et boissons sucrées à plus de chute ; causalité non établie (PMID 40836838). Voir [alimentation et cheveux](../actifs/alimentation.md) | Compléments | variable |
 
 ## Protocoles
 Pas de protocole : ces leviers sont une hygiène de vie générale, pas un traitement capillaire prouvé. Un bilan sanguin (ferritine, TSH…) relève d'un médecin.
@@ -58,6 +58,7 @@ Chute brutale après un stress, une maladie, un régime ou un accouchement (effl
 - PMID 40865676 — Zhu Y. et al., *J Invest Dermatol*. doi:10.1016/j.jid.2025.08.014
 - PMID 26904154 — Koyama T. et al., *Eplasty* (massage, 9 hommes)
 - PMID 30671883 — English R.S. & Barazesh J.M., *Dermatol Ther*. doi:10.1007/s13555-019-0281-6
+- PMID 40836838 — Gomes N. et al., *Nutr Health* 2025, alimentation et cheveux (revue systématique). doi:10.1177/02601060251367206
 - PMID 42710827 — Pierce W.G. & Mackrill J.J., *Biochimie*. doi:10.1016/j.biochi.2026.09.002
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

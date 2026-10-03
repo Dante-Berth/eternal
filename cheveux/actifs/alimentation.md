@@ -16,16 +16,16 @@ sources_verifiees: partielle
 - Danger inverse : trop de sélénium, zinc, niacine ou biotine peut nuire (alopécie, fausse lecture des analyses) [B].
 
 ## Mécanisme
-Carences (fer, vitamine D, zinc) et déséquilibres perturbent le cycle du follicule ; pas d'effet démontré sur la miniaturisation androgénique par l'alimentation seule [?].
+Les carences (fer, vitamine D, minéraux) jouent un rôle dans la chute selon une revue narrative [B] (PMID 40627570) ; aucun effet démontré de l'alimentation seule sur la miniaturisation androgénique [?].
 
 ## Preuves par indication
 | Levier | Indication | Preuve |
 |---|---|---|
 | Vitamine D / fer élevés | Alopécie en général | [B] association inverse (PMID 40836838) |
 | Alcool, boissons sucrées | Chute | [B] association positive (PMID 40836838) |
-| Vitamine D et zinc bas | Alopécie areata | [A] méta-analyse de 34 articles, 4931 participants : sérums plus bas chez les patients ; carence en vitamine D OR 2,48 pour le risque d'AA ; ne prouve pas que supplémenter guérit (PMID 39739356) |
+| Vitamine D et zinc bas | Alopécie areata | [A, méta-analyse d'études observationnelles] 34 articles, 4931 participants : vitamine D et zinc sériques plus bas chez les patients ; carence en vitamine D OR 2,48 pour le risque d'AA ; ne prouve pas que supplémenter guérit (PMID 39739356) |
 | Vitamine D topique/intralésionnelle | Alopécie areata | [A] méta-analyse : taux de succès ~54 % ; petit nombre d'essais randomisés ; ce n'est pas de l'alimentation (PMID 40814988) |
-| Oméga 3&6 + antioxydants | Alopécie féminine | [B] 1 RCT de 120 femmes, 6 mois, ↑ densité et ↓ télogène ; essai publié par une équipe d'un laboratoire commercial (affiliation Innéov) : biais possible (PMID 25573272) |
+| Oméga 3&6 + antioxydants | Alopécie féminine | [B, ECR unique n=120] 6 mois, densité ↑ et télogène ↓ vs un groupe témoin non décrit comme placebo ; essai mené par le fabricant (Laboratoires Innéov) : biais possible (PMID 25573272) |
 | Huile de graines de courge, palmier nain, extraits (Nutrafol, tocotriénols…) | AGA | [A] NMA de 19 RCT (1658 patients), 16 compléments : amélioration de la densité mais « futurs essais de qualité nécessaires » ; ce sont des compléments, pas des aliments (PMID 41561175) |
 | Probiotiques | Peau/cheveux | [B] « preuves préliminaires » seulement pour l'alopécie (PMID 41317036) |
 
@@ -39,7 +39,7 @@ Non extraites des abstracts : aucune dose recommandée ici [?]. Un médecin ou d
 
 ## À limiter
 - Alcool et boissons sucrées [B].
-- Régimes « viraux » (cétogène strict, carnivore, vegan cru) : liés à la chute de cheveux dans une revue narrative ; surtout cas rapportés [B] (PMID 40688823).
+- Régimes « viraux » (cétogène strict, carnivore, vegan cru) : liés à la chute de cheveux dans une revue narrative, niveau des études sous-jacentes non précisé dans le résumé [B] (PMID 40688823).
 - Perte de poids rapide : association avec l'effluvium télogène, notamment sous GLP-1 [B] (voir [effluvium télogène](../conditions/effluvium-telogene.md)).
 
 ## Sécurité, interactions, incompatibilités
