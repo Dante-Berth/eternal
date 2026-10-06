@@ -64,6 +64,7 @@ Top 3 (critères : preuve de l'actif, concentration efficace, prix, tolérance) 
 1. [Geek & Gorgeous C-Glow](../produits/geek-gorgeous-c-glow.md) : même trio que la formule testée (15 % acide L-ascorbique + vitamine E + acide férulique, pH 3–3,4), 12,50–14,99 € les 30 ml ; proportions de vitamine E et de férulique non déclarées.
 2. [SkinCeuticals C E Ferulic](../produits/skinceuticals-c-e-ferulic.md) : la formule exacte de l'essai humain (15 % / 1 % / 0,5 %) [B], mais 128 à 179 € les 30 ml, soit environ 10 fois le prix pour une preuve équivalente.
 3. Aucun troisième retenu : les sérums à dérivés (glucoside d'ascorbyle, etc.) n'ont pas la preuve de l'acide L-ascorbique [?].
+- Hors classement : [The Ordinary Vitamin C Suspension 23 %](../produits/the-ordinary-vitamin-c-suspension-23-ha-spheres-2.md) : 23 % d'acide L-ascorbique en suspension anhydre, ≈ 9,8 € les 30 ml ; pénétration non étudiée pour cette forme [?].
 
 ## Sources
 1. Traikovich SS, Arch Otolaryngol Head Neck Surg 1999 — PMID 10522500 — [DOI](https://doi.org/10.1001/archotol.125.10.1091)

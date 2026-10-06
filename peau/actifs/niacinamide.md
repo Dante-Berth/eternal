@@ -57,6 +57,7 @@ Limite générale : les deux essais majeurs durent 12 semaines, sans suivi aprè
 
 ## Produits notables (liens vers /produits)
 - [The Ordinary Niacinamide 10% + Zinc 1%](../produits/the-ordinary-niacinamide-10-zinc-1.md) : 5,59 à 6,00 € les 30 ml à 10 %, la formule la moins chère relevée ; aucun sérum à 4-5 % comparé ici.
+- Contexte routine : [protocole débutant](../protocoles/protocole-debutant.md) ; produit associé au rétinol : [La Roche-Posay Rétinol B3 sérum](../produits/la-roche-posay-retinol-b3-serum.md) (niacinamide + rétinol, doses non déclarées).
 
 ## Mythes marketing démontés
 - « 10 % = plus efficace » : aucune donnée comparative lue ; les essais sont à 4-5 % [?].
