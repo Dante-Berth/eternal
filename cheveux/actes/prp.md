@@ -26,6 +26,7 @@ Le PRP augmente modestement la densité capillaire dans l'alopécie androgénét
 - **Résultats contradictoires sur l'épaisseur** : une méta-analyse de 2020 (10 ECR) concluait à une hausse de la densité **et** de l'épaisseur [A, contradictoire] (PMID 32410524). Les analyses plus récentes et plus larges ne retrouvent pas l'effet sur l'épaisseur.
 - **Biais de design** : dans les essais « demi-tête » (split-scalp), le côté placebo perd beaucoup moins de cheveux que le groupe placebo des essais « tête entière » (≈ 37 cheveux/cm² d'écart à 6 mois), sans doute par diffusion du PRP vers le côté témoin ; cela brouille les conclusions [B, synthèse quantitative] (PMID 35100488).
 - **Méta-analyse en réseau 2018** : PRP à peu près équivalent à finastéride et minoxidil sur le nombre de cheveux, mais qualité de la comparaison PRP vs placebo « très faible » [A, très faible certitude] (PMID 29797431).
+- **PRP vs minoxidil topique, méta-analyse 2025 (9 ECR, 451 participants)** : pas de différence significative sur la densité ; satisfaction plus élevée sous PRP (OR 2,77 ; IC95 1,53-5,04) ; hétérogénéité élevée ; les auteurs concluent à l'absence d'avantage clair du PRP [A, faible certitude] (PMID 41219547).
 - **PRP vs minoxidil 5 %** : revue systématique 2026, 4 ECR, 226 patients, surtout des hommes, suivi 6 mois, préparations trop différentes pour une méta-analyse ; aucune monothérapie ne domine ; l'association PRP + minoxidil donne les résultats les plus favorables [A, faible certitude] (PMID 42799286).
 - **Long terme** : Gentile 2026, 234 patients AGA (135 hommes, 99 femmes), 3 séances de PRP non activé : +31,4 % de densité, +26,8 % d'épaisseur et +29,7 % de nombre de cheveux à 12 mois **par rapport à l'état initial** ; +24,1 % à 36 mois, +17,3 % à 60 mois, +11,2 % à 120 mois chez les patients en entretien. Le titre annonce un essai « randomisé, évaluateur en aveugle », mais le résumé ne décrit **aucun groupe témoin** : c'est une comparaison avant/après [B, avant/après] (PMID 42682108). Inclusions de 2015 à 2025 alors qu'un suivi de 120 mois est rapporté : seule une partie des patients peut l'avoir atteint. Auteur unique. Cette étude ne porte pas sur la greffe.
 - **PRP après greffe** : 3 études (2 ECR), 217 participants, résultats favorables mais non standardisés [B] (PMID 41069573). Voir [greffe capillaire](greffe-capillaire.md).
@@ -45,7 +46,7 @@ Le PRP augmente modestement la densité capillaire dans l'alopécie androgénét
 
 ## Alternatives moins invasives
 - Minoxidil topique 5 % [A], finastéride chez l'homme [A] : moins chers et mieux prouvés. Voir [alopécie androgénétique](../conditions/alopecie-androgenetique.md) et [minoxidil](../actifs/minoxidil.md).
-- LLLT (laser basse intensité) [A] : voir la fiche condition.
+- LLLT (laser basse intensité) [A, hétérogène] : voir [laser basse intensité](../actifs/laser-basse-intensite.md).
 
 ## Signaux d'alerte (praticien, tourisme médical, produits)
 - PRP proposé en institut de beauté ou par un non-médecin : illégal (prélèvement sanguin et injection = actes médicaux).
@@ -65,6 +66,7 @@ Le PRP augmente modestement la densité capillaire dans l'alopécie androgénét
 - Papakonstantinou M et al., *Plast Reconstr Surg* 2022 — PMID 36729475 — [DOI](https://doi.org/10.1097/PRS.0000000000010076)
 - Gupta AK et al., *J Cosmet Dermatol* 2022 — PMID 35100488 — [DOI](https://doi.org/10.1111/jocd.14813)
 - Gupta AK et al., *JEADV* 2018 — PMID 29797431 — [DOI](https://doi.org/10.1111/jdv.15081)
+- Umar M. et al., *Aesthetic Plast Surg* 2025 — PMID 41219547 — [DOI](https://doi.org/10.1007/s00266-025-05394-7)
 - Garcia Prado AI et al., *Cureus* 2026 — PMID 42799286 — [DOI](https://doi.org/10.7759/cureus.115244)
 - Gentile P, *Aesthet Surg J* 2026 — PMID 42682108 — [DOI](https://doi.org/10.1093/asj/sjag181)
 - Sindhusen S et al., *Cureus* 2025 — PMID 41069573 — [DOI](https://doi.org/10.7759/cureus.94116)

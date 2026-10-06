@@ -30,9 +30,9 @@ sources_verifiees: partielle
 | [Dutastéride](../actifs/dutasteride.md) oral | Inhibiteur 5α-réductase I+II | [A] efficacité confirmée en NMA (PMID 41051009) ; en nombre de cheveux, classé derrière PRP + facteurs de croissance ± minoxidil (PMID 42168420) | Hors AMM pour l'AGA (non vérifié) | — |
 | Dutastéride intralésionnel | Local | [B] revue systématique : densité et épaisseur améliorées, mais études hétérogènes, sans grand essai de qualité (PMID 41367323) | Non autorisé (non vérifié) | — |
 | Minoxidil oral faible dose | Systémique | [A] efficacité confirmée en NMA chez l'homme (PMID 41051009) ; recommandé par le consensus canadien (PMID 40986632) | Hors AMM | — |
-| LLLT (laser basse intensité) | Photobiomodulation | [A] +18,56 poils/cm² et +10,62 µm vs appareil factice (PMID 42339398) ; ajouté au minoxidil : +6,62 (7 ECR, PMID 40826200) à +11,75 poils/cm² (PMID 42339398) vs minoxidil seul | Dispositif médical/cosmétique | variable |
+| [LLLT (laser basse intensité)](../actifs/laser-basse-intensite.md) | Photobiomodulation | [A] +18,56 poils/cm² et +10,62 µm vs appareil factice (PMID 42339398) ; ajouté au minoxidil : +6,62 (7 ECR, PMID 40826200) à +11,75 poils/cm² (PMID 42339398) vs minoxidil seul | Dispositif médical/cosmétique | variable |
 | Lasers fractionnés (± minoxidil/PRP) | Microlésions | [A, prudence] +102 poils/cm² en monothérapie selon une méta-analyse de 37 études : effet inhabituellement grand, designs non détaillés dans le résumé (PMID 42339398) | Actes médicaux | — |
-| PRP | Facteurs de croissance autologues | [A] 43 ECR, 1877 participants : densité ↑ (PRP activé), pas d'effet significatif sur l'épaisseur ; le PRP non activé donne plus d'effets indésirables (PMID 40944844) | Acte médical | — |
+| [PRP](../actes/prp.md) | Facteurs de croissance autologues | [A] 43 ECR, 1877 participants : densité ↑ (PRP activé), pas d'effet significatif sur l'épaisseur ; le PRP non activé donne plus d'effets indésirables (PMID 40944844) | Acte médical | — |
 | Microneedling + minoxidil | Microperforation | [B, contradictoire] ECR ouvert monocentrique de 245 femmes : aucun bénéfice ajouté au minoxidil 2 % à 24 sem. (PMID 42190753), alors qu'une NMA classait l'association 1re chez la femme (SUCRA 87 %, PMID 41041440) | Dispositif | — |
 | Polyphénols (oral/topique) | Antioxydants, anti-inflammatoires | [A, forte hétérogénéité] 32 ECR, 2183 participants, toutes alopécies non cicatricielles (pas seulement l'AGA) : densité SMD 0,90 ; pas de différence vs minoxidil en nombre de cheveux (PMID 42057730) | Compléments/cosmétiques | — |
 | Compléments alimentaires (réseau) | Variés | [A, essais petits et hétérogènes] NMA de 19 ECR (1658 patients), 16 compléments : Nutrafol, extrait de pomme, tocotriénols, huile de pépins de courge et MK-R7 améliorent la densité vs placebo ; certitude GRADE non donnée dans le résumé ; « essais de qualité nécessaires » (PMID 41561175) | Compléments | — |
@@ -44,7 +44,7 @@ Prix et statuts non vérifiés : à compléter via sources officielles (ANSM, ba
 Pas de protocole détaillé de dosage ici. Orientation :
 - **Débutant** : minoxidil topique + shampooing kétoconazole [?] (preuve non vérifiée dans cette session ; le consensus canadien le place « quasi-consensus »).
 - **Intermédiaire** : consultation dermato pour ajouter un 5-ARI (hommes) ; LLLT en complément [A].
-- **Avancé** : discussion médicale sur dutastéride, minoxidil oral, PRP. Voir [protocole-debutant](../protocoles/protocole-debutant.md).
+- **Avancé** : discussion médicale sur dutastéride, [minoxidil oral](../actifs/minoxidil-oral.md), [PRP](../actes/prp.md), [greffe](../actes/greffe-capillaire.md). Voir [protocole-debutant](../protocoles/protocole-debutant.md).
 
 ## Erreurs fréquentes
 - Arrêter à 2-3 mois : les mesures des études sont à ≥ 6 mois [A].
@@ -54,7 +54,7 @@ Pas de protocole détaillé de dosage ici. Orientation :
 ## Mythes marketing démontés
 - **Microneedling « booste » le minoxidil** : un RCT récent (245 femmes) ne trouve aucun gain additionnel à 24 semaines [B].
 - **PRP épaissit le cheveu** : la méta-analyse trouve un effet sur la densité, pas sur l'épaisseur [A].
-- **Exosomes** : revue systématique de 39 études (2019-2025) : mécanismes démontrés surtout en préclinique [C] ; études cliniques précoces rapportant +8 à 20 % de densité, mais petits effectifs, designs rétrospectifs, sans groupe témoin [B] ; fabrication non standardisée et cadre réglementaire manquant selon les auteurs (PMID 42377704).
+- **Exosomes** (voir [exosomes et mésothérapie](../actes/exosomes-et-mesotherapie.md)) : revue systématique de 39 études (2019-2025) : mécanismes démontrés surtout en préclinique [C] ; études cliniques précoces rapportant +8 à 20 % de densité, mais petits effectifs, designs rétrospectifs, sans groupe témoin [B] ; fabrication non standardisée et cadre réglementaire manquant selon les auteurs (PMID 42377704).
 - **Caféine, huile de romarin, céramides, formules à base de plantes, shampooings et lotions « anti-chute »** : classés « non recommandés » par le consensus canadien (PMID 40986632). Divergence à connaître : ce consensus rejette aussi la cétirizine topique, qu'une NMA classe parmi les options à bénéfice potentiel (PMID 42512824).
 - **Gingembre « anti-chute »** : des shampooings au gingembre sont vendus « anti-chute » sans preuve. Le 6-gingérol, principal composé du gingembre, freine l'allongement de la tige sur follicules humains en culture [D] et la pousse du poil chez la souris [C] (PMID 23437345, 29267793). Aucun essai humain : cela ne prouve pas qu'un shampooing fasse tomber les cheveux, mais l'allégation inverse n'a aucune base.
 

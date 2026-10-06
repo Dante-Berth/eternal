@@ -12,7 +12,7 @@ sources_verifiees: partielle
 ## TL;DR
 - Stimule la pousse de follicules humains en culture et contrecarre l'effet freinateur de la testostérone [D].
 - Chez l'humain : une lotion à 0,2 % s'est montrée « non inférieure » au minoxidil 5 % sur la proportion de cheveux en anagène, dans un essai ouvert de 210 hommes [B, ECR ouvert n=210] ; aucun essai solide avec comptage sur zone tatouée [B].
-- Les shampooings à la caféine (Alpecin…) n'ont pas d'essai propre publié en monothérapie vs placebo trouvé ; le seul ECR de shampooing associe caféine et un autre actif [B].
+- Shampooings à la caféine : trois ECR de shampooings contenant de la caféine ont été trouvés (femmes AGA 6 mois, hommes 24 sem.), tous avec un critère de chute (test de traction) et des mélanges d'actifs ; aucun n'a testé Alpecin ni isolé la caféine [B].
 - Un consensus d'experts canadien classe la caféine « non recommandée » (avis d'experts).
 - Sans danger notable en usage topique ; concentration rarement déclarée sur les produits.
 
@@ -26,6 +26,8 @@ sources_verifiees: partielle
 | AGA homme, lotion caféine 0,2 % vs minoxidil 5 %, 6 mois | Anagènes +10,59 % vs +11,68 % (différence 1,09 %) ; conclu « non inférieur ». Ouvert, critère = trichogramme (pas de comptage de densité) | [B, ECR ouvert n=210] (PMID 29055953) |
 | Shampooing diméthylglycine sodique + caféine vs placebo, 24 sem. | Moins de cheveux au test de traction (−2,8 vs +0,6) ; phototrichogramme sur 30 sujets seulement ; impossible d'isoler la caféine | [B, ECR n=154] (PMID 40820949) |
 | Régime shampooing + lotion (piroctone olamine, pyrithione de zinc, niacinamide, panthénol, caféine…) | Moins de chute et plus de cheveux vs shampooing placebo ; mélange, effet de la caféine non isolable | [B, ECR] (PMID 34424558) |
+| Shampooing « phyto-caféine » vs shampooing témoin, femmes AGA, 6 mois | Moins de cheveux au test de traction (−3,1 vs −0,5 ; p<0,001) ; critères secondaires majoritairement améliorés ; bien toléré ; extrait végétal, pas de caféine pure | [B, ECR double aveugle] (PMID 29512972) |
+| Shampooing caféine + adénosine, 77 sujets, 3 mois | Densité capillaire accrue vs l'état initial, diamètre inchangé ; comparaison à l'état initial (le résumé ne mentionne pas de groupe placebo) ; mélange d'actifs | [B, série non contrôlée d'après le résumé] (PMID 38764299) |
 | Revue systématique (9 études, dont 5 ECR) | Effet « constant » rapporté, peu d'effets indésirables, mais aucune étude n'a compté les cheveux sur zone marquée ou tatouée | [B] (PMID 41187241) |
 | Revue narrative | Candidat « prometteur » ; pas de conclusion d'efficacité clinique | [B] (PMID 32599587) |
 | Recommandation d'experts | Caféine « non recommandée », de même que les shampooings et lotions à base de papaye et mangoustan fermentés et caféine (consensus canadien) | Avis d'experts (PMID 40986632) |
@@ -41,11 +43,11 @@ sources_verifiees: partielle
 
 ## Sécurité, interactions, incompatibilités
 - Effets indésirables minimes dans les études topiques [B] (PMID 41187241). Pas d'interaction documentée avec le minoxidil.
-- Les shampooings associent souvent menthol, parfums et conservateurs, sources possibles d'irritation chez les cuirs chevelus sensibles [?].
+- Tolérance « très bonne » dans l'ECR phyto-caféine, sans différence avec le shampooing témoin [B] (PMID 29512972).
 
 ## Mythes marketing démontés
 - **« Le shampooing à la caféine fait repousser / remplace le minoxidil »** : l'essai de non-infériorité portait sur une lotion sans rinçage à 0,2 %, en ouvert, avec un critère indirect (anagènes) ; il ne dit rien d'un shampooing rincé après 2 minutes [B].
-- **« Caféine = dopage du cheveu, prouvé en laboratoire »** : les preuves de laboratoire portent sur des follicules en culture [D] ; aucune étude n'a mesuré l'effet clinique d'un shampooing caféine seul contre placebo [?].
+- **« Caféine = dopage du cheveu, prouvé en laboratoire »** : les preuves de laboratoire portent sur des follicules en culture [D] ; les ECR cliniques de shampooings portent sur des mélanges (caféine + diméthylglycine, adénosine, antioxydants) ou un extrait végétal, jamais sur la caféine seule [B].
 
 ## Produits notables
 Top 3 (preuve de l'actif, concentration, prix, tolérance) :
@@ -62,6 +64,8 @@ Top 3 (preuve de l'actif, concentration, prix, tolérance) :
 - PMID 34424558 — Davis M.G. et al., *Int J Cosmet Sci* 2021. doi:10.1111/ics.12734
 - PMID 41187241 — Ly N. et al., *J Drugs Dermatol* 2025, revue systématique. doi:10.36849/JDD.8902
 - PMID 32599587 — Völker J.M. et al., *Skin Pharmacol Physiol* 2020. doi:10.1159/000508228
+- PMID 29512972 — Bussoletti C. et al., *G Ital Dermatol Venereol* 2018. doi:10.23736/S0392-0488.18.05499-8
+- PMID 38764299 — Chen D. et al., *J Cosmet Dermatol* 2024. doi:10.1111/jocd.16347
 - PMID 40986632 — Landells I. et al., *J Cutan Med Surg* 2025. doi:10.1177/12034754251368849
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
