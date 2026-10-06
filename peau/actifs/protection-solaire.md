@@ -65,6 +65,7 @@ Top 3 (critères : preuve de l'actif, concentration efficace, prix, tolérance).
 2. [La Roche-Posay Anthelios UVMune 400 fluide invisible](../produits/la-roche-posay-anthelios-uvmune-400-fluide.md) : sans octocrylène, filtre UVA long, ≈ 6–8 €/mois ; contient de l'alcool (texture sèche, possible inconfort sur peau sensible).
 3. [Bioderma Photoderm Aquafluide SPF50+](../produits/bioderma-photoderm-aquafluide-spf50.md) : texture légère mais le plus cher (≈ 8–12 €/mois) et contient de l'octocrylène (à éviter après photoallergie au kétoprofène).
 - Hors classement : [Garnier Ambre Solaire Super UV Aqua Fluide Invisible SPF50](../produits/garnier-ambre-solaire-super-uv-aqua-fluide-invisible.md) : SPF 50 (pas 50+), texture sans fini blanc, ≈ 10–13 €/mois.
+- Hors classement : [Nivea Sun Protect & Hydrate SPF 50+](../produits/nivea-sun-protect-hydrate-spf50.md) : spray de supermarché, 2-3 €/mois, filtres modernes, parfumé.
 
 ## Sources
 1. Hughes MC et al., Ann Intern Med 2013 — PMID 23732711 — [DOI](https://doi.org/10.7326/0003-4819-158-11-201306040-00002)

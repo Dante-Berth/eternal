@@ -21,6 +21,7 @@
 ## Produits
 - [Minoxidil Cooper 5 %](produits/minoxidil-cooper-5-solution.md)
 - [Alostil 5 % mousse](produits/alostil-5-mousse.md)
+- [Regaine 5 % mousse (import)](produits/regaine-minoxidil-5-mousse.md)
 - [Ketoderm 2 %](produits/ketoderm-2-shampooing.md)
 - [Alpecin C1](produits/alpecin-c1-shampooing-cafeine.md)
 - [Pranarôm romarin](produits/pranarom-huile-essentielle-romarin.md)

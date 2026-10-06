@@ -17,6 +17,7 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [Collagène Peptan Nutrimuscle](produits/collagene-peptan-nutrimuscle.md)
 - [Whey native Nutrimuscle](produits/whey-native-nutrimuscle.md)
 - [Uvedose 100 000 UI](produits/uvedose-100000-ui.md)
+- [Zymad 10 000 UI/ml gouttes](produits/zymad-vitamine-d3.md)
 - [Vitamine D3 Nutri&Co](produits/vitamine-d3-nutri-and-co-lanoline.md)
 - [Magnésium Nutri&Co bisglycinate-malate](produits/magnesium-nutri-and-co-bisglycinate-malate-liposome.md)
 - [Oméga-3 EPAX Nutrimuscle](produits/omega-3-epax-nutrimuscle.md)

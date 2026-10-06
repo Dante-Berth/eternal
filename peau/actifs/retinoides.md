@@ -95,6 +95,7 @@ Top 3 (critères : preuve de l'actif, concentration efficace, prix, tolérance) 
 2. [Differine 0,1 % gel (adapalène)](../produits/differine-adapalene-0-1.md) : preuve [B] seulement mais stable à la lumière et mieux toléré, 4,82 € ; ordonnance, hors AMM.
 3. Rétinal cosmétique : voir la fiche produit dédiée (en cours) ; preuve [B, ECR unique n=125] sans ordonnance.
 - Hors classement : [La Roche-Posay Rétinol B3 sérum](../produits/la-roche-posay-retinol-b3-serum.md) : rétinol cosmétique à concentration non déclarée, preuve [B] sur d'autres formules, 31 à 35 € les 30 ml sans ordonnance.
+- Hors classement : [Medik8 Crystal Retinal 3](../produits/medik8-crystal-retinal-3.md) : rétinal 0,03 % déclaré, preuve [B] à 0,05 % seulement, 16-22 €/mois.
 - Routine complète : [protocole débutant](../protocoles/protocole-debutant.md).
 
 ## Sources

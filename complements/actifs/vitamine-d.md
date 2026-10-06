@@ -59,6 +59,7 @@ Limite : VITAL a testé 2000 UI/j sur 5,3 ans chez des sujets ≥ 50 ans (hommes
 ## Produits notables (liens vers /produits)
 - [Uvedose 100 000 UI](../produits/uvedose-100000-ui.md) : médicament sur ordonnance, remboursé à 65 %, ≈ 0,8 €/mois.
 - [Vitamine D3 Nutri&Co (gouttes)](../produits/vitamine-d3-nutri-and-co-lanoline.md) : complément, 1 000 UI par goutte, ≈ 1 €/mois.
+- [Zymad 10 000 UI/ml (gouttes)](../produits/zymad-vitamine-d3.md) : médicament remboursé à 65 %, 300 UI par goutte, ≈ 0,8 €/mois.
 
 ## Sources
 - PMID 30293909 — Bolland MJ, Grey A, Avenell A, *Lancet Diabetes Endocrinol* 2018. doi:10.1016/S2213-8587(18)30265-1
