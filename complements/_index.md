@@ -10,6 +10,7 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [Vitamine D](actifs/vitamine-d.md)
 - [Magnésium](actifs/magnesium.md)
 - [L-carnitine (LCLT, acétyl-L-carnitine)](actifs/l-carnitine.md)
+- [Astaxanthine](actifs/astaxanthine.md)
 
 ## Produits
 - [Créapure Nutrimuscle](produits/creatine-creapure-nutrimuscle.md)
@@ -17,6 +18,7 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [Omacor 1000 mg](produits/omacor-1000-mg.md)
 - [Collagène Peptan Nutrimuscle](produits/collagene-peptan-nutrimuscle.md)
 - [Whey native Nutrimuscle](produits/whey-native-nutrimuscle.md)
+- [Sports Research Astaxanthin 12 mg (import US)](produits/sports-research-astaxanthin-triple-strength-12-mg.md)
 - [Uvedose 100 000 UI](produits/uvedose-100000-ui.md)
 - [Zymad 10 000 UI/ml gouttes](produits/zymad-vitamine-d3.md)
 - [Vitamine D3 Nutri&Co](produits/vitamine-d3-nutri-and-co-lanoline.md)
