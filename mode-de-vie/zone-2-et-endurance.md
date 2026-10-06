@@ -1,0 +1,88 @@
+---
+titre: "Zone 2 et entraînement d'endurance"
+type: actif
+categorie: mode-de-vie
+preuve_globale: B
+statut_fr: non_applicable
+derniere_maj: 2026-10-06
+sources_verifiees: partielle
+---
+# Zone 2 et entraînement d'endurance
+
+« Zone 2 » est devenu un slogan. L'endurance à intensité faible à modérée améliore bien la capacité aérobie ; en revanche, aucune étude trouvée ne montre que la zone 2 en tant que telle est la meilleure intensité pour la longévité. Voir aussi [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md), [myokines.md](myokines.md), [exercice-physique.md](exercice-physique.md).
+
+## TL;DR
+- La zone 2 n'a pas de définition unique : selon l'étude, c'est 60-70 % de la FC max (PMID 42703626), ou un intervalle défini par seuils ventilatoires (PMID 42318265), ou le « zone 2 » d'un modèle à 3 zones (PMID 38717713). Un chiffre « zone 2 » seul ne dit rien sans la méthode.
+- **VO2max et mortalité** : association forte et graduée, sans plafond observé [B, cohorte] (PMID 19454641, PMID 30646252). Cela ne montre pas que la zone 2 soit la façon d'augmenter le VO2max.
+- **Mitochondries** : l'entraînement continu à intensité faible ou modérée augmente le contenu mitochondrial musculaire de 23 ± 5 %, similaire à HIT (27 ± 5 %) et SIT (27 ± 7 %) à fréquence égale [A, méta-régression] (PMID 39390310). Par heure d'exercice, SIT et HIT sont plus efficaces.
+- **Répartition d'intensité** (polarisée vs autres) : pas de différence sur VO2max ni chronos chez des athlètes en réseau de méta-analyses [A] (PMID 39888556) ; sur-représenter la zone 2 ne se justifie pas par ces essais.
+- **Mortalité spécifique zone 2** : aucune donnée comparative trouvée [?].
+
+## Mécanisme
+Un effort continu à faible lactatémie sollicite surtout l'oxydation des substrats dans les fibres lentes ; l'augmentation du contenu mitochondrial et de la capillarisation est mesurée chez l'humain (PMID 39390310). Le lien « zone 2 = meilleure flexibilité métabolique » proposé en vulgarisation n'est pas établi par les sources lues [?].
+
+### Définitions
+- Zone 2 « pop-science » : intensité où le lactate reste stable, environ le premier seuil (LT1/VT1), « on peut parler en phrases ».
+- FC % max : zone 2 parfois 60-70 % de la FC max pour l'âge, utilisée comme intensité cible dans une étude pédiatrique (PMID 42703626). La FC max estimée par l'âge est une formule, pas une mesure.
+- Une étude équine a comparé 3 méthodes pour placer le seuil lactique et trouvé que le seuil tombait en zone 2, 3 ou 4 selon la méthode (PMID 41302017) : illustration sur animal [C] que la zone dépend de la méthode, pas transposable telle quelle à l'humain.
+
+## Preuves par indication
+
+### VO2max et mortalité (cohortes)
+| Source | Résultat | Preuve |
+|---|---|---|
+| 33 études, 102 980 pers. | par MET en plus : mortalité toute cause RR 0,87 (0,84-0,90) ; faible vs haute condition RR 1,70 (PMID 19454641) | [B, méta-analyse de cohortes] |
+| 122 007 patients référés pour test d'effort | élite vs faible : HR ajusté 0,20 (0,16-0,24) ; « aucune limite supérieure observée » (PMID 30646252) | [B, cohorte rétrospective monocentrique] |
+Association ; état de santé de base et génétique confondent. Ces études mesurent la condition physique, pas un type d'entraînement.
+
+### Mitochondries et capillaires
+Méta-régression de 353 articles (5 973 participants, mitochondries) : gains similaires avec endurance faible-modérée (23 %), HIT (27 %), SIT (27 %), non influencés par âge, sexe ou maladie ; fréquence plus élevée (6 > 4 > 2 séances/sem) associée à de plus grands gains ; capillaires par mm² : plus d'augmentation avec l'endurance (+13 %) qu'avec HIT/SIT (PMID 39390310). [A, méta-régression, études hétérogènes]. Les gains sont plus grands chez les moins entraînés.
+
+### Santé métabolique
+- RCT femmes obèses sédentaires (n=40, 10 semaines) : polarisé, HIIT et seuil améliorent tous VO2max, glycémie à jeun, LDL, masse grasse ; le groupe polarisé fait mieux sur plusieurs critères [B, ECR unique n=40] (PMID 42318265). Petit effectif, jeunes femmes, supervisé.
+- Cochrane sur HIIT chez sédentaires : voir [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md) pour la comparaison avec l'entraînement continu modéré (PMID 41810896).
+
+### Répartition de l'intensité (athlètes)
+| Étude | Résultat | Preuve |
+|---|---|---|
+| 17 études, n=437 | polarisé > autres sur VO2peak : SMD 0,24 (0,01-0,48), seulement < 12 semaines et athlètes très entraînés ; pas de différence sur chrono, TTE, vitesse au seuil (PMID 38717713) | [A, effet faible] |
+| 13 études, 348 athlètes, réseau sur données individuelles | polarisé vs pyramidal : VO2 SMD -0,06 (p=0,68), chrono SMD -0,05 (p=0,34) ; compétiteurs peut-être mieux en polarisé, récréatifs en pyramidal (PMID 39888556) | [A, hétérogène] |
+| 32 joueurs de tennis de table, 8 semaines | polarisé > seuil sur seuils ventilatoires ; pas de différence de VO2 absolu (PMID 42688525) | [B, ECR unique n=32] |
+
+### Volumes réellement étudiés
+- Dans une revue sur nageurs de haut niveau 10 km, répartition rapportée : ~77 % zone 1, ~18 % zone 2, ~5 % zone 3 [B] (PMID 41344319) : athlètes d'élite, pas la population générale.
+- Aucun ECR trouvé testant « X heures de zone 2 par semaine » contre mortalité ou vieillissement chez l'adulte non athlète [?]. Les repères de volumes populaires (3-4 h/sem) ne sont pas sourcés ici [?].
+
+## Ce qui est vendu vs démontré (Mythes marketing démontés)
+- **« Zone 2 = la zone magique de la longévité »** : la mortalité est associée à la condition physique (cohortes), pas à une zone d'entraînement testée [B]. Pas de comparaison zone 2 vs autres intensités sur la mortalité [?].
+- **« Zone 2 pour construire les mitochondries, le HIIT non »** : faux d'après la méta-régression : HIT et SIT augmentent le contenu mitochondrial autant, plus par heure d'exercice [A] (PMID 39390310).
+- **« Le HIIT détruit le cortisol/les articulations, la zone 2 est sûre »** : non étayé par les sources lues [?] ; voir sécurité dans [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md).
+- **« Zone 2 = 180 moins l'âge » (ou 220 moins l'âge)** : formules approximatives ; le seuil individuel varie, la zone dépend de la méthode (PMID 41302017, animal). Un test lactate ou ventilatoire donne la valeur réelle ; non quantifié ici [?].
+- **« Lactate zone 2 entre 1,7 et 2 mmol/L »** : valeur non vérifiée dans mes sources [?].
+- **Montres connectées et FC max** : la précision des estimations n'a pas été vérifiée ici [?].
+
+## Sécurité, contre-indications
+- Risque faible en intensité modérée chez l'adulte sain, mais la littérature cardiologique signale, pour les fortes charges d'endurance et les intensités vigoureuses, un risque de fibrillation auriculaire et de calcifications coronaires (relation en U ou J inversé) [B, déclaration de société savante] (PMID 32100573).
+- Reprise progressive après sédentarité : l'effort inhabituel et intense chez le sédentaire porteur de maladie cardiaque est associé à des événements aigus (PMID 34574843, revue).
+- Douleur thoracique, syncope, essoufflement anormal : arrêt et avis médical.
+
+## Quand consulter un médecin
+Avant de démarrer si sédentaire de longue date et d'âge moyen ou plus, diabète, hypertension, maladie cardiaque connue, antécédents familiaux de mort subite, ou traitements bêta-bloquants (la FC cible n'est alors plus fiable). Un test d'effort avec mesure des échanges gazeux est la seule façon d'établir ses seuils [?, non lu en détail].
+
+## Sources
+Résumés lus via PubMed MCP. Les chiffres sont ceux des résumés.
+- PMID 39390310 : Mølmen KS et al. Exercise Training on Mitochondrial and Capillary Growth in Human Skeletal Muscle, méta-régression.
+- PMID 19454641 : Kodama S et al. Cardiorespiratory fitness as a quantitative predictor of all-cause mortality (JAMA 2009).
+- PMID 30646252 : Mandsager K et al. Association of CRF with long-term mortality among adults undergoing exercise treadmill testing.
+- PMID 38717713 : Silva Oliveira et al. Polarized vs other TID, méta-analyse.
+- PMID 39888556 : Rosenblat et al. TID réseau de méta-analyse sur données individuelles.
+- PMID 42318265 : Zhou C et al. Polarized vs HIIT vs THR chez femmes obèses sédentaires (ECR).
+- PMID 42688525 : Wang W et al. Polarized vs threshold, tennis de table (ECR).
+- PMID 42703626 : Grady MF et al. Step test zone 2 FC, commotion pédiatrique (utilisé uniquement pour la définition 60-70 % FC max).
+- PMID 41302017 : Zuluaga-Cabrera AM et al. Lactate threshold et zones de FC chez le cheval Paso colombien (animal).
+- PMID 41344319 : Fernández-Asensio JM et al. Nageurs 10 km d'élite, revue systématique.
+- PMID 41810896 : Strauss JA et al. HIIT, Cochrane, sédentaires.
+- PMID 32100573 : Franklin BA et al. AHA scientific statement, risques de l'exercice.
+- PMID 34574843 : Franklin BA et al. Chronic stress, exercise and CVD (revue).
+
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

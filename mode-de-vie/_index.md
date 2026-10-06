@@ -6,3 +6,13 @@ Leviers transversaux, qui servent toutes les catégories.
 - [Exercice physique](exercice-physique.md)
 - [Alimentation : synthèse transversale](alimentation.md)
 - [Jeûne intermittent et restriction calorique](jeune-intermittent-et-restriction-calorique.md)
+
+## Sport en détail
+- [Entraînement en résistance](entrainement-en-resistance.md)
+- [Zone 2 et endurance](zone-2-et-endurance.md)
+- [HIIT, zone 5 et VO2max](hiit-et-zone-5-vo2max.md)
+- [Pas quotidiens et sédentarité](pas-quotidiens-et-neat.md)
+- [Équilibre, mobilité et prévention des chutes](equilibre-mobilite-et-prevention-chutes.md)
+- [Types de sports : comparatif](types-de-sports.md)
+- [Entraînement concurrent et périodisation](entrainement-concurrent-et-periodisation.md)
+- [Myokines](myokines.md)

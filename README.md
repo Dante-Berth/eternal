@@ -32,7 +32,7 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 - [Longévité : metformine, rapamycine, NMN, urolithine A, bilans…](longevite/_index.md)
 - [Compléments alimentaires](complements/_index.md)
 - [Peptides](peptides/_index.md)
-- [Mode de vie : sommeil, exercice, alimentation](mode-de-vie/_index.md)
+- [Mode de vie : sommeil, exercice, alimentation, sport en détail (zone 2, HIIT, résistance, myokines)](mode-de-vie/_index.md)
 
 ## Contrôle qualité
 `python3 scripts/verifier.py` : liens, frontmatter, pieds de page, PMID. `--dette` liste les fiches à compléter.
