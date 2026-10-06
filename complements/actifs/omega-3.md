@@ -92,7 +92,8 @@ Top 3 selon les critères de CLAUDE.md (preuve de l'actif, concentration, prix, 
 
 1. [Nutri&Co Oméga 3 EPAX](../produits/nutri-and-co-omega-3-epax.md) : forme triglycéride, TOTOX publié (< 10 à la production), ~0,55–0,64 € par gramme d'EPA+DHA ; mais très riche en DHA (ratio 1:5), peu adapté si l'on vise l'EPA.
 2. [Omacor 1000 mg](../produits/omacor-1000-mg.md) : médicament, teneur contrôlée (840 mg d'EPA+DHA par capsule), ~0,58–1,11 €/g ; forme ester éthylique, et dose de l'étiquette (2–4 capsules) qui entre dans la zone de risque de fibrillation atriale > 1 g/j.
-3. Manger du poisson gras 2 fois par semaine : pas un produit, mais aucune donnée ne montre qu'un complément fasse mieux chez le sujet sain [?] ; voir [alimentation](../../mode-de-vie/alimentation.md).
+3. [Oméga 3 Epax Nutrimuscle](../produits/omega-3-epax-nutrimuscle.md) : EPA:DHA 2:1, ≈ 0,45 €/g d'EPA+DHA ; dose de l'étiquette > 1 g/j pour 2 capsules ou plus.
+4. Manger du poisson gras 2 fois par semaine : pas un produit, mais aucune donnée ne montre qu'un complément fasse mieux chez le sujet sain [?] ; voir [alimentation](../../mode-de-vie/alimentation.md).
 
 ## Sources
 - PMID 32114706 — Abdelhamid AS et al., *Cochrane Database Syst Rev* 2020 (prévention cardiovasculaire). doi:10.1002/14651858.CD003177.pub5

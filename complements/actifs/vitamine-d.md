@@ -57,7 +57,8 @@ Limite : VITAL a testé 2000 UI/j sur 5,3 ans chez des sujets ≥ 50 ans (hommes
 - **« 4000-6000 UI/j pour un taux 40-70 ng/mL »** : proposition d'une revue narrative d'auteurs plaidant pour des seuils élevés (PMID 39861407) ; aucun ECR de ce travail ne démontre un bénéfice clinique à ces doses [?].
 
 ## Produits notables (liens vers /produits)
-Aucune fiche produit à ce jour.
+- [Uvedose 100 000 UI](../produits/uvedose-100000-ui.md) : médicament sur ordonnance, remboursé à 65 %, ≈ 0,8 €/mois.
+- [Vitamine D3 Nutri&Co (gouttes)](../produits/vitamine-d3-nutri-and-co-lanoline.md) : complément, 1 000 UI par goutte, ≈ 1 €/mois.
 
 ## Sources
 - PMID 30293909 — Bolland MJ, Grey A, Avenell A, *Lancet Diabetes Endocrinol* 2018. doi:10.1016/S2213-8587(18)30265-1

@@ -63,6 +63,7 @@ Repères d'apport avancés par une revue narrative : 1,0-1,2 g/kg/j chez l'âgé
 
 ## Produits notables
 - [Whey Native Nutrimuscle](../produits/whey-native-nutrimuscle.md).
+- [Isolat de protéine de pois Bulk](../produits/proteine-pois-isolat-bulk.md) : alternative végétale, ≈ 12,5 €/kg de protéines.
 - Autres produits récupération : voir /recuperation/produits.
 - Fiches voisines : [vitamine D](vitamine-d.md), [magnésium](magnesium.md), [créatine](creatine.md).
 

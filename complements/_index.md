@@ -16,3 +16,14 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [Omacor 1000 mg](produits/omacor-1000-mg.md)
 - [Collagène Peptan Nutrimuscle](produits/collagene-peptan-nutrimuscle.md)
 - [Whey native Nutrimuscle](produits/whey-native-nutrimuscle.md)
+- [Uvedose 100 000 UI](produits/uvedose-100000-ui.md)
+- [Vitamine D3 Nutri&Co](produits/vitamine-d3-nutri-and-co-lanoline.md)
+- [Magnésium Nutri&Co bisglycinate-malate](produits/magnesium-nutri-and-co-bisglycinate-malate-liposome.md)
+- [Oméga-3 EPAX Nutrimuscle](produits/omega-3-epax-nutrimuscle.md)
+- [Créatine monohydrate Decathlon](produits/creatine-monohydrate-decathlon.md)
+- [Protéine de pois isolat Bulk](produits/proteine-pois-isolat-bulk.md)
+
+## Top 3 preuve/prix (produits)
+1. [Créatine monohydrate Decathlon](produits/creatine-monohydrate-decathlon.md) : actif le mieux prouvé [A], environ 2 €/mois ; traçabilité et antidopage non vérifiés.
+2. [Uvedose 100 000 UI](produits/uvedose-100000-ui.md) : environ 0,8 €/mois, remboursé ; utile seulement si une carence est documentée (pas de bénéfice chez le non-carencé [A]).
+3. [Oméga-3 EPAX Nutrimuscle](produits/omega-3-epax-nutrimuscle.md) : le moins cher au gramme d'EPA+DHA ; preuve cardiovasculaire faible en prévention [A], et la dose d'étiquette dépasse 1 g/j dès 2 capsules.
