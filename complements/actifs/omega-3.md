@@ -69,7 +69,7 @@ Voir [récupération musculaire](../../recuperation/conditions/recuperation-musc
   - Les arômes faussent le test à l'anisidine (PMID 27827947) : un produit aromatisé peut masquer une huile oxydée (déduction des auteurs, non quantifiée).
 
 ## Formes disponibles et statut
-- **Compléments alimentaires** (huile de poisson, de krill, d'algue) : allégations autorisées ci-dessus (règlement (UE) n° 432/2012). Pas de limite maximale française vérifiée ici pour l'EPA/DHA [?].
+- **Compléments alimentaires** (huile de poisson, de krill, d'algue) : allégations autorisées ci-dessus (règlement (UE) n° 432/2012). Pas de limite réglementaire française trouvée pour l'EPA/DHA ; repère de sécurité : l'EFSA ne voit pas de problème de sécurité jusqu'à ~5 g/j d'EPA+DHA en complément (1,8 g/j d'EPA seul ; 1 g/j de DHA seul) chez l'adulte (avis EFSA 2012, doi:10.2903/j.efsa.2012.2815, résumé relu via recherche web, consulté le 2026-10-06). Ce seuil de sécurité n'est pas une dose recommandée, et la fibrillation atriale (voir plus bas) apparaît dès > 1 g/j dans les ECR.
 - **Médicament sans ordonnance** : Omacor 1000 mg (esters éthyliques d'oméga-3 : EPA 460 mg + DHA 380 mg par capsule), indiqué dans l'hypertriglycéridémie endogène en complément du régime ; non soumis à prescription, non remboursable, prix libre (BDPM, consulté le 2026-10-03).
 - **Médicament sur prescription** : Vazkepa (icosapent d'éthyle, EPA purifié), AMM européenne (EMA) ; avis HAS favorable au remboursement seulement en prévention secondaire chez des patients sous statine avec hypertriglycéridémie modérée (HAS, consulté le 2026-10-03). Commercialisation effective en France non contrôlée sur la BDPM [?].
 - **AMA** : les oméga-3 ne sont pas une substance interdite ; liste 2026 non chargée par mes outils (wada-ama.org, tentative le 2026-10-03), à confirmer.
@@ -114,5 +114,6 @@ Top 3 selon les critères de CLAUDE.md (preuve de l'actif, concentration, prix, 
 - HAS, avis VAZKEPA (icosapent éthyl), consulté le 2026-10-03 ; EMA, EPAR Vazkepa, consulté le 2026-10-03.
 - EFSA, Scientific Opinion on the Tolerable Upper Intake Level of EPA, DHA and DPA (EFSA Journal 2012;10(7):2815), consulté le 2026-10-03.
 - Règlement (UE) n° 432/2012 (registre UE des allégations, export officiel), consulté le 2026-10-03.
+- EFSA, *EFSA Journal* 2012;10(7):2815, avis sur la limite supérieure de sécurité de l'EPA, du DHA et du DPA (doi:10.2903/j.efsa.2012.2815), consulté le 2026-10-06.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
