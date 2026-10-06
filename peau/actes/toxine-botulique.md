@@ -16,7 +16,7 @@ L'acte esthétique le mieux prouvé pour les rides d'expression du tiers supéri
 
 ## Ce que ça corrige / ne corrige pas
 - **Corrige** : rides dynamiques (dues à la contraction) de la glabelle, des pattes d'oie, du front [A] (PMID 34224576). Indications de l'AMM du Vistabel : rides intersourcilières, pattes d'oie, rides du front, chez l'adulte, quand leur sévérité a un retentissement psychologique important (BDPM, consulté le 2026-10-03).
-- **Ne corrige pas** : rides statiques profondes, perte de volume, sillon nasogénien (voir [filler](acide-hyaluronique-filler.md)), relâchement cutané (voir [lifting](lifting-cervico-facial.md)).
+- **Ne corrige pas** : rides statiques profondes, perte de volume, sillon nasogénien (voir [filler](acide-hyaluronique-filler.md)), relâchement cutané (voir lifting (chirurgie, fiche non écrite)).
 - **« Micro-botox » / effet « lifting »** : revue systématique de 372 patients, définitions et sites d'injection très variables, évaluations patient/médecin très discordantes ; aucune conclusion possible [B] (PMID 35560135).
 
 ## Preuves (efficacité, durabilité) avec tags

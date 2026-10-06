@@ -16,7 +16,7 @@ Seule option avec méta-analyses d'essais randomisés pour combler le sillon nas
 
 ## Ce que ça corrige / ne corrige pas
 - **Corrige** : la perte de volume du pli nasogénien, mesurée par des échelles de sévérité dans les ECR [A] (PMID 39014236, 37261136).
-- **Ne corrige pas** : le relâchement cutané important et la ptose des tissus du tiers moyen (relèvent plutôt du [lifting](lifting-cervico-facial.md)) ; les rides dynamiques du front et de la glabelle (relèvent de la [toxine botulique](toxine-botulique.md)) ; la qualité de peau (voir [lasers fractionnés](lasers-fractionnes.md), [peelings](peelings.md)).
+- **Ne corrige pas** : le relâchement cutané important et la ptose des tissus du tiers moyen (relèvent plutôt du lifting (chirurgie, fiche non écrite)) ; les rides dynamiques du front et de la glabelle (relèvent de la [toxine botulique](toxine-botulique.md)) ; la qualité de peau (voir [lasers fractionnés](lasers-fractionnes.md), [peelings](peelings.md)).
 - Pas de protocole d'injection ici (règle 7).
 
 ## Preuves (efficacité, durabilité) avec tags
@@ -45,7 +45,7 @@ Seule option avec méta-analyses d'essais randomisés pour combler le sillon nas
 ## Alternatives moins invasives
 - Aucune alternative topique ne comble un sillon : seules les données d'injection existent [A] (voir [rides et sillons](../conditions/rides-et-sillons-nasogeniens.md)).
 - Pour la qualité de peau : [rétinoïdes](../actifs/retinoides.md), [microneedling](microneedling.md) [B], [lasers fractionnés](lasers-fractionnes.md).
-- Pour un relâchement important : avis chirurgical ([lifting](lifting-cervico-facial.md)).
+- Pour un relâchement important : avis chirurgical (lifting (chirurgie, fiche non écrite)).
 
 ## Signaux d'alerte (praticien, tourisme médical, produits)
 - Injecteur non médecin, injection en institut, à domicile, lors de « soirées » ; produit acheté en ligne ou sans boîte, sans étiquette de traçabilité ; stylo sans aiguille (interdit, ANSM 2021).

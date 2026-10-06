@@ -16,7 +16,7 @@ Les lasers fractionnés améliorent texture, ridules et cicatrices d'acné dans 
 
 ## Ce que ça corrige / ne corrige pas
 - **Peut améliorer** : texture, ridules, photovieillissement, taches, cicatrices d'acné atrophiques [A, faible certitude] (PMID 32472427, 42429955).
-- **Ne corrige pas** : relâchement important et excès de peau (relève de la chirurgie : [lifting](lifting-cervico-facial.md), [blépharoplastie](blepharoplastie.md)), perte de volume ([filler](acide-hyaluronique-filler.md)), rides dynamiques ([toxine botulique](toxine-botulique.md)).
+- **Ne corrige pas** : relâchement important et excès de peau (relève de la chirurgie : lifting (chirurgie, fiche non écrite), blépharoplastie (fiche non écrite)), perte de volume ([filler](acide-hyaluronique-filler.md)), rides dynamiques ([toxine botulique](toxine-botulique.md)).
 - Deux familles : **ablatifs** (CO2 10 600 nm, erbium:YAG 2 940 nm : vaporisent des colonnes de peau) et **non ablatifs** (erbium:glass 1 540-1 550 nm, thulium 1 927 nm : chauffent sans enlever l'épiderme).
 
 ## Preuves (efficacité, durabilité) avec tags

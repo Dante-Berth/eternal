@@ -4,20 +4,21 @@ type: actif
 categorie: peptides
 preuve_globale: B
 statut_fr: mixte
-derniere_maj: 2026-10-03
+derniere_maj: 2026-10-06
 sources_verifiees: partielle
 ---
 # GHK-Cu (glycyl-histidyl-lysine cuivre, INCI : Copper Tripeptide-1)
 
 ## TL;DR
 - Beaucoup d'effets en culture cellulaire et chez l'animal [D] [C], presque rien chez l'humain : une revue de 2024 relève une « absence surprenante d'études cliniques » sur le GHK-Cu en anti-rides (PMID 39963574).
-- Seul essai randomisé trouvé : 13 patients après laser CO2, **aucune différence objective** sur rides, rougeur ou qualité de peau ; seule la satisfaction déclarée était meilleure [B, ECR unique n=13] (PMID 16847171).
+- Seul essai randomisé identifié par ma recherche (une revue systématique de 2026 évoque « la plupart des essais randomisés, petits », sans que je les aie identifiés ; PMID 42787770) : 13 patients après laser CO2, **aucune différence objective** sur rides, rougeur ou qualité de peau ; seule la satisfaction déclarée était meilleure [B, ECR unique n=13] (PMID 16847171).
 - Cheveux : aucun essai humain du GHK-Cu seul trouvé [?] ; données ex vivo sur un analogue (AHK-Cu) [D].
 - Pénétration : à travers une peau humaine intacte, presque aucun peptide ni cuivre ne passe in vitro [D] (PMID 25690343).
 - Incompatibilité « vitamine C / acides » : **hypothèse chimique et consigne de marque, aucune étude** sur peau ou formule [?]. Détail plus bas.
 - Le GHK-Cu **injectable** vendu en ligne est visé nommément par la mise en garde de l'ANSM (2026) ; le cosmétique ne l'est pas.
 
 ## Mécanisme
+- Revues récentes : « surprenante absence » d'essais cliniques (PMID 39963574) et des essais humains « maigres et fragmentés » face à plus de 40 ans de données précliniques (PMID 42787770, revue systématique 2026, résumé lu).
 - Tripeptide présent dans le plasma, qui forme un complexe avec Cu2+ ; présenté comme stimulant la synthèse et la dégradation du collagène et des glycosaminoglycanes, et modulant métalloprotéinases et leurs inhibiteurs [D] (PMID 26236730).
 - Ces revues, très favorables (« reset » de 4 000 gènes), sont signées par L. Pickart, affilié à Skin Biology R&D (affiliation industrielle) (PMID 26236730, 29986520) : à lire comme plaidoyer, pas comme synthèse indépendante.
 - Le Cu(II)GHK est réduit en Cu(I) par le glutathion, réducteur physiologique [D, chimie en solution] (PMID 34781677).
@@ -29,7 +30,7 @@ sources_verifiees: partielle
 | Soins après laser CO2 péri-buccal | 13 patients : pas de différence d'érythème, de rides ni de qualité de peau (évaluateurs en aveugle, analyse informatique) ; satisfaction déclarée meilleure (p = 0,04) | [B, ECR unique n=13] (PMID 16847171) |
 | Cicatrisation (animal) | Plaies ischémiques chez le rat (n=24) : surface réduite de 64,5 % à J13 vs 45,6 % (excipient) et 28,2 % (témoin), gel Iamin 2 % du fabricant ProCyte | [C] (PMID 14648529) |
 | Synthèse de collagène, élastase | Effets en culture ; inhibition de l'élastase de 49 % in vitro (liposomes) | [D] (PMID 37896245) |
-| Chute de cheveux (GHK-Cu seul) | Aucun essai humain trouvé | [?] |
+| Chute de cheveux (GHK-Cu seul) | Aucun essai humain trouvé (nouvelle recherche PubMed 2026-10-06 : seule une revue systématique 2026 réclame des essais en alopécie androgénétique, PMID 42787770) | [?] |
 | Analogue AHK-Cu sur follicules humains | Allongement des follicules ex vivo, prolifération des cellules de la papille | [D] (PMID 17703734) |
 | Complexe 5-ALA + GHK (sans cuivre), alopécie masculine | ECR n=45, 6 mois : nombre de cheveux augmenté vs placebo, pas de différence de longueur ni d'épaisseur | [B, ECR unique n=45] (PMID 27489425) |
 
@@ -38,10 +39,10 @@ La série japonaise de 18 918 hommes (finastéride + minoxidil + injections d'un
 ## Concentrations étudiées vs concentrations vendues
 - Essais humains : concentrations non données dans le résumé de l'unique ECR (PMID 16847171) [?].
 - Ex vivo : effet de l'AHK-Cu entre 10⁻¹² et 10⁻⁹ M (PMID 17703734) [D] ; aucune correspondance établie avec un % cosmétique.
-- Vendu : « 1 % » (The Ordinary, sans préciser s'il s'agit du peptide pur ou d'une solution commerciale), « 2 % » (Nooance). Aucune étude ne relie ces % à un résultat clinique [?].
+- Vendu : « 1 % de peptides de cuivre » (The Ordinary, sans préciser s'il s'agit du peptide pur ou d'une solution commerciale), « 2 % de peptide de cuivre » dans un complexe à 9 % de peptides (Nooance, consulté le 2026-10-06). Aucune étude ne relie ces % à un résultat clinique [?].
 
 ## Formes disponibles et statut de chacune
-- **Topique cosmétique** : ingrédient INCI « Copper Tripeptide-1 » utilisé dans des cosmétiques vendus en France (étiquettes des produits ci-dessous). La fiche CosIng (base UE) n'a pas pu être consultée depuis cette session (page en JavaScript) : fonctions et éventuelles restrictions à vérifier.
+- **Topique cosmétique** : ingrédient INCI « Copper Tripeptide-1 » utilisé dans des cosmétiques vendus en France (étiquettes des produits ci-dessous). La fiche CosIng (base UE) reste inaccessible depuis cette session (page en JavaScript, API refusée, nouvel essai le 2026-10-06) : fonctions et éventuelles restrictions à vérifier à la main [?].
 - **Injectable** : l'ANSM cite le « GHK-Cu » parmi les « produits proposés sans autorisation des autorités sanitaires » ; « Ces produits n'ont pas été évalués par les autorités de santé et ne sont pas autorisés » (ANSM, actualité du 2026-07-02 mise à jour le 2026-08-31, consultée le 2026-10-03). Règle 7 : pas de détail sur cet usage.
 - **AMA** : GHK et peptides de cuivre ne sont pas nommés dans la Liste des interdictions 2026 (décret n° 2025-1226 du 15 décembre 2025, Légifrance, consulté le 2026-10-03). Un usage injecté pourrait relever de la clause générale S0 (substances sans autorisation thérapeutique) : à faire confirmer par l'AFLD.
 
@@ -83,5 +84,6 @@ Top selon CLAUDE.md (1. preuve de l'actif principal, 2. concentration efficace, 
 13. Tanaka Y et al. *J Clin Aesthet Dermatol* 2018 — PMID 30057663 (pas de DOI)
 14. ANSM, « “Peptides” vendus en ligne : ne les utilisez pas, ils peuvent être dangereux », 2026-07-02, mis à jour 2026-08-31 — https://ansm.sante.fr/actualites/peptides-vendus-en-ligne-ne-les-utilisez-pas-ils-peuvent-etre-dangereux (consulté le 2026-10-03)
 15. Décret n° 2025-1226 du 15 décembre 2025 (Liste des interdictions 2026) — https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053036083 (consulté le 2026-10-03)
+16. Najafi N et al. *Arch Intern Med Res* 2026 — PMID 42787770 — [DOI](https://doi.org/10.26502/aimr.0255)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
