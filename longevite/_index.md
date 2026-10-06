@@ -17,5 +17,8 @@ Périmètre : ce qui est proposé pour « ralentir le vieillissement ». Règle 
 - [Resvératrol](actifs/resveratrol.md)
 - [Tadalafil (Cialis)](actifs/tadalafil.md)
 
+## Protocoles
+- [Auto-expérimentation (N-of-1)](protocoles/auto-experimentation.md)
+
 ## Fiches transversales
 - [Créatine](../complements/actifs/creatine.md) · [Oméga-3 (EPA/DHA)](../complements/actifs/omega-3.md) · [Vitamine D](../complements/actifs/vitamine-d.md) · [Protéines](../complements/actifs/proteines.md)
