@@ -33,7 +33,7 @@ sources_verifiees: partielle
 
 ## Concentrations étudiées vs concentrations vendues
 - Étudiée dans l'AGA : 2 % en shampooing, 2 à 4 fois par semaine [B] (PMID 41051009, tableau des essais).
-- Vendue en France : 2 % (Kétoderm gel en sachet de 6 g, soit 120 mg ; génériques Viatris, Zentiva…) ; aucune spécialité à 1 % relevée sur la BDPM [?].
+- Vendue en France : 2 % (Kétoderm gel en sachet de 6 g, soit 120 mg ; générique Viatris ; le générique Zentiva est arrêté depuis le 14/02/2025 selon Vidal) ; aucune spécialité à 1 % relevée sur la BDPM [?].
 
 ## Formes disponibles et statut
 | Forme | Statut France (BDPM, consulté le 2026-10-03) |
@@ -53,8 +53,9 @@ AMA : le kétoconazole n'est pas cité dans les communications 2026 consultées 
 ## Produits notables
 Top 3 (preuve de l'actif, concentration, prix, tolérance) :
 1. [Kétoderm 2 % gel en sachet](../produits/ketoderm-2-shampooing.md) : seule concentration étudiée, environ 6 € la boîte, remboursé à 30 % sur ordonnance.
-2. Génériques kétoconazole 2 % (Viatris, Zentiva) : même actif, même concentration, prix voisin ; pas de fiche.
+2. Génériques kétoconazole 2 % (Viatris) : même actif, même concentration, prix voisin  : [fiche](../produits/ketoconazole-viatris-2-gel-sachet.md).
 3. Aucun troisième choix défendable : les shampooings « anti-chute » cosmétiques ne contiennent pas de kétoconazole.
+Autre générique : [Kétoconazole Viatris 2 %](../produits/ketoconazole-viatris-2-gel-sachet.md) (le générique Zentiva est supprimé depuis le 14/02/2025, Vidal).
 
 ## Sources
 - PMID 9669136 — Piérard-Franchimont C. et al., *Dermatology* 1998. doi:10.1159/000017954

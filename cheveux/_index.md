@@ -24,6 +24,14 @@
 - [Ketoderm 2 %](produits/ketoderm-2-shampooing.md)
 - [Alpecin C1](produits/alpecin-c1-shampooing-cafeine.md)
 - [Pranarôm romarin](produits/pranarom-huile-essentielle-romarin.md)
+- [Minoxidil Bailleul 2 %](produits/minoxidil-bailleul-2-solution.md)
+- [Finastéride Zydus 1 mg](produits/finasteride-zydus-1mg-comprime.md)
+- [Kétoconazole Viatris 2 %](produits/ketoconazole-viatris-2-gel-sachet.md)
+
+## Top 3 preuve/prix (produits)
+1. [Minoxidil Cooper 5 %](produits/minoxidil-cooper-5-solution.md) : actif [A] à la dose la plus étudiée chez l'homme, 5-8 €/mois.
+2. [Minoxidil Bailleul 2 %](produits/minoxidil-bailleul-2-solution.md) : seul dosage autorisé chez la femme, environ 3 €/mois ; propylène glycol.
+3. [Finastéride Zydus 1 mg](produits/finasteride-zydus-1mg-comprime.md) : preuve la plus forte chez l'homme, 12-28 €/mois, risques sexuels et psychiatriques ; sur ordonnance, à discuter avec un médecin.
 
 ## Actes
 - [Greffe capillaire](actes/greffe-capillaire.md)
@@ -32,6 +40,8 @@
 
 ## Protocoles
 - [Débutant](protocoles/protocole-debutant.md)
+- [Intermédiaire](protocoles/protocole-intermediaire.md)
+- [Avancé](protocoles/protocole-avance.md)
 
 ## Fiches transversales
 - [Sommeil](../mode-de-vie/sommeil.md) · [Exercice physique](../mode-de-vie/exercice-physique.md) · [Alimentation : synthèse](../mode-de-vie/alimentation.md)

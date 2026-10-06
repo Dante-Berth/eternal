@@ -75,6 +75,7 @@ Top 3 (critères : preuve de l'actif, concentration efficace, prix, tolérance) 
 1. [Minoxidil Cooper 5 % solution](../produits/minoxidil-cooper-5-solution.md) : actif [A] à la concentration la plus étudiée chez l'homme, environ 5 à 8 €/mois, et sans propylène glycol.
 2. [Alostil 5 % mousse](../produits/alostil-5-mousse.md) : même actif et même dose, sans propylène glycol, sèche plus vite ; mais environ 13 à 17 €/mois.
 3. Solution 2 % générique (femme, ou homme intolérant au 5 %) : seule concentration autorisée chez la femme en France, efficacité comparable au 5 % chez la femme [A, faible certitude] ; pas de fiche produit.
+Autres fiches : [Minoxidil Bailleul 2 %](../produits/minoxidil-bailleul-2-solution.md) (femme et homme, environ 3 €/mois, avec propylène glycol).
 
 ## Sources
 - PMID 14996087 — Messenger A.G., Rundegren J., *Br J Dermatol* 2004, mécanismes. doi:10.1111/j.1365-2133.2004.05785.x
