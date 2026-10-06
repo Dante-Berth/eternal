@@ -4,7 +4,7 @@ type: actif
 categorie: peau
 preuve_globale: B
 statut_fr: cosmetique
-derniere_maj: 2026-10-03
+derniere_maj: 2026-10-06
 sources_verifiees: partielle
 ---
 # Vitamine C topique (acide L-ascorbique)
@@ -36,7 +36,7 @@ Lecture honnête : aucun essai de plus de 50 personnes, souvent hémivisage, ave
 ## Concentrations étudiées vs concentrations vendues
 - Étudiées : 5 % (crème), 10 % (+ 7 % dérivé lipophile), 15 % (+ vitamine E + férulique), sérum Cellex-C (non précisé).
 - Pénétration (peau de porc) : seulement à pH < 3,5 ; maximum à 20 % (au-delà, pas de gain) ; saturation tissulaire après 3 applications, demi-vie ≈ 4 jours [C] (PMID 11207686).
-- Dérivés : phosphate d'ascorbyle de magnésium et palmitate d'ascorbyle n'ont pas augmenté le taux de vitamine C cutanée [C] (PMID 11207686). Les autres dérivés (glucoside d'ascorbyle, éthyl ascorbique, tétrahexyldécyl ascorbate) ont surtout des essais de formulation ou associés à d'autres actifs [?].
+- Dérivés : phosphate d'ascorbyle de magnésium et palmitate d'ascorbyle n'ont pas augmenté le taux de vitamine C cutanée [C] (PMID 11207686). Contre-exemples cliniques sur d'autres dérivés : ECR en hémivisage, 3 groupes de 23 femmes, crèmes 1, 2 ou 3 % de tétra-isopalmitoyl ascorbate contre placebo, 8 semaines : rides périorbitaires améliorées ; les deux auteurs sont d'un groupe cosmétique (Nikkol), effet fonction de la dose, chiffres absents du résumé [B] (PMID 34910367). ECR 44 sujets, tétrahexyldécyl ascorbate 5 % + acétyl zingérone 1 % vs THDA 5 % seul, 8 semaines : moins de rides (−3,72 % vs +4,48 %) et de rougeur ; pas de groupe excipient, donc l'effet de la vitamine C dérivée seule n'est pas isolé, un co-auteur est d'une société d'ingrédients (Sytheon) [B] (PMID 38525606). Glucoside d'ascorbyle, éthyl ascorbique : aucun ECR cutané trouvé par la recherche PubMed ciblée [?].
 - Vendu : 10 à 25 % d'acide L-ascorbique dans les sérums « purs » ; de nombreux produits « vitamine C » contiennent uniquement des dérivés, parfois à concentration non déclarée [M].
 
 ## Formes disponibles (topique, oral, injectable) et statut de chacune
@@ -78,6 +78,8 @@ Top 3 (critères : preuve de l'actif, concentration efficace, prix, tolérance) 
 9. Lin FH et al., J Invest Dermatol 2005 — PMID 16185284 — [DOI](https://doi.org/10.1111/j.0022-202X.2005.23768.x)
 10. Murray JC et al., J Am Acad Dermatol 2008 — PMID 18603326 — [DOI](https://doi.org/10.1016/j.jaad.2008.05.004)
 11. Romana-Souza B et al., J Cosmet Dermatol 2020 — PMID 32307865 — [DOI](https://doi.org/10.1111/jocd.13413)
-12. Règlements (UE) 2022/1176 et 2024/996 — [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/996/oj) (consulté le 2026-10-03)
+12. Yokota M, Yahagi S, J Cosmet Dermatol 2021 — PMID 34910367 — [DOI](https://doi.org/10.1111/jocd.14604)
+13. Afzal N et al., J Cosmet Dermatol 2024 — PMID 38525606 — [DOI](https://doi.org/10.1111/jocd.16292)
+14. Règlements (UE) 2022/1176 et 2024/996 — [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/996/oj) (consulté le 2026-10-03)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

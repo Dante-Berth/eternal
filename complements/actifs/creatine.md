@@ -4,7 +4,7 @@ type: actif
 categorie: complements
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-03
+derniere_maj: 2026-10-06
 sources_verifiees: partielle
 ---
 # Créatine monohydrate
@@ -69,7 +69,7 @@ Hétérogénéité I² > 75 %. Voir [récupération musculaire](../../recuperati
 - Femmes ménopausées : bénéfice avec ≥ 5 g/j et musculation, rien à ≤ 3 g/j sans musculation (PMID 42141930).
 - Allégations UE : bénéfice « obtenu avec 3 g par jour » (voir statut).
 - **Vendu en France** : un complément alimentaire ne peut pas dépasser 3 g par portion journalière recommandée (arrêté du 26 septembre 2016, Légifrance, consulté le 2026-10-03). Les étiquettes françaises indiquent donc 3 g/j, en dessous des doses de nombreux essais positifs chez l'âgé. Aucune dose recommandée ici : à discuter avec un médecin.
-- Forme : monohydrate, seule forme des 16 ECR cognition (PMID 39070254) et des essais chez l'âgé cités. Les formes « améliorées » (HCl, ester éthylique, tamponnée) n'ont pas de supériorité démontrée dans les sources lues [?].
+- Forme : monohydrate, seule forme des 16 ECR cognition (PMID 39070254) et des essais chez l'âgé cités. Les formes « améliorées » (HCl, ester éthylique, tamponnée) n'ont pas de supériorité solidement démontrée : un seul petit ECR (40 footballeurs, 4 semaines) rapporte un gain supérieur pour l'ester éthylique et le HCl vs monohydrate [B, ECR n=40] (PMID 42720250), non répliqué ici ; aucune donnée trouvée pour la forme tamponnée [?].
 
 ## Formes disponibles et statut
 - **France** : substance à but nutritionnel ou physiologique autorisée dans les compléments alimentaires, quantité par portion journalière recommandée ≤ 3 000 mg (arrêté du 26 septembre 2016, annexe I, en vigueur depuis le 01/01/2017 ; Légifrance, consulté le 2026-10-03).
@@ -87,14 +87,14 @@ Hétérogénéité I² > 75 %. Voir [récupération musculaire](../../recuperati
 - **Insuffisance rénale connue, grossesse** : données insuffisantes ; la prudence est recommandée par une revue de 2025 [B, revue narrative] (PMID 41404326). Avis médical obligatoire.
 - **Femmes** (29 études, 951 participantes) : pas d'événement grave, pas plus d'effets indésirables, de troubles digestifs, de prise de poids ni d'anomalie rénale ou hépatique [A] (PMID 32549301).
 - **Digestif** : diarrhée chez 56 % des footballeurs prenant 10 g en une prise, contre 29 % avec 2 × 5 g et 35 % sous placebo [B, ECR n=59] (PMID 18373286).
-- **Poids** : une prise de poids de 1 à 2 kg est classique en phase de charge (non mesurée dans les sources lues [?]) ; à faible dose (~2,3 g/j, 6 semaines), ni prise de poids ni hausse de l'eau corporelle totale [B, ECR n=20] (PMID 20591625).
+- **Poids** : une prise de poids est rapportée en phase de charge, ampleur non chiffrée ici [?] (ECR croisé, n=12, charge 20 g/j 3 jours puis 5 g/j : masse maigre, eau corporelle totale et poids significativement augmentés [B] (PMID 17957000), sans chiffre en kg dans le résumé ; chez 30 femmes, 5 jours de charge sans variation de poids vs placebo, mais eau totale en hausse en phase lutéale [B, ECR n=30] (PMID 36678300)) ; à faible dose (~2,3 g/j, 6 semaines), ni prise de poids ni hausse de l'eau corporelle totale [B, ECR n=20] (PMID 20591625).
 - **Cheveux / DHT** : un essai de 3 semaines (rugbymen, n=20) a trouvé une DHT +56 % après la charge [B] (PMID 19741313) ; un ECR de 12 semaines à 5 g/j (n=45, 38 analysés) ne trouve aucune différence de DHT, de rapport DHT/testostérone ni de paramètres capillaires [B, ECR n=45] (PMID 40265319). Aucun essai ne mesure la chute de cheveux chez des hommes prédisposés sur plusieurs années [?]. Voir [alopécie androgénétique](../../cheveux/conditions/alopecie-androgenetique.md).
 - **Position ISSN** : jusqu'à 30 g/j pendant 5 ans « sûr et bien toléré » chez le sujet sain (PMID 28615996) ; revue narrative de société savante, dont plusieurs auteurs ont des affiliations industrielles (nutrition sportive) : poids de preuve [B].
-- **Interactions** : aucune interaction médicamenteuse documentée dans les sources lues [?]. Prudence logique avec les médicaments néphrotoxiques (AINS au long cours, etc.), non étudiée [?].
+- **Interactions** : aucune interaction médicamenteuse documentée dans les sources lues [?] ; à noter, un cas rapporté de créatinine sérique élevée sous ester éthylique (pas sous monohydrate) chez un greffé rénal, la créatinine cessant alors d'être un marqueur fiable du DFG [B, cas clinique] (PMID 31384454). Prudence logique avec les médicaments néphrotoxiques (AINS au long cours, etc.), non étudiée [?].
 
 ## Mythes marketing démontés
 - **« La créatine booste le cerveau »** : l'EFSA a refusé l'allégation en 2024 (PMID 39564533) et les méta-analyses favorables contiennent un double comptage (PMID 42039906, 36644917) [A, contradictoire].
-- **« Les formes HCl, Kre-Alkalyn, ester éthylique sont plus efficaces »** : toutes les preuves citées ici portent sur le monohydrate ; aucune supériorité démontrée dans les sources lues [?].
+- **« Les formes HCl, Kre-Alkalyn, ester éthylique sont plus efficaces »** : toutes les preuves citées ici portent sur le monohydrate ; un seul petit ECR (n=40) en faveur de l'ester éthylique et du HCl [B] (PMID 42720250), non répliqué ; le monohydrate reste la forme de référence des ECR cités.
 - **« La créatine accélère la récupération »** : non démontré [A, contradictoire] (PMID 33631721).
 - **« La créatine abîme les reins »** (mythe inverse) : la hausse de créatinine est un artefact de dosage chez le sujet sain [A] (PMID 42507286). Ne vaut pas pour l'insuffisant rénal.
 
@@ -125,6 +125,10 @@ Top 3 selon les critères de CLAUDE.md (preuve de l'actif, concentration efficac
 - PMID 41404326 — Longobardi I et al., *Front Nutr* 2025 (revue, sécurité). doi:10.3389/fnut.2025.1682746
 - PMID 18373286 — Ostojic SM, Ahmetovic Z, *Res Sports Med* 2008 (troubles digestifs). doi:10.1080/15438620701693280
 - PMID 20591625 — Rawson ES et al., *Nutrition* 2011 (faible dose, poids). doi:10.1016/j.nut.2010.04.001
+- PMID 17957000 — Safdar A et al., *Physiol Genomics* 2008 (ECR croisé n=12, charge, poids et eau totale). doi:10.1152/physiolgenomics.00157.2007
+- PMID 36678300 — Moore SR et al., *Nutrients* 2023 (ECR n=30, femmes, charge, fluides). doi:10.3390/nu15020429
+- PMID 42720250 — Duan C et al., *J Int Soc Sports Nutr* 2026 (ECR n=40, formes de créatine, footballeurs). doi:10.1080/15502783.2026.2721147
+- PMID 31384454 — Law JP et al., *Clin Kidney J* 2019 (cas clinique, ester éthylique et créatinine sérique). doi:10.1093/ckj/sfy101
 - PMID 19741313 — van der Merwe J et al., *Clin J Sport Med* 2009 (DHT). doi:10.1097/JSM.0b013e3181b8b52f
 - PMID 40265319 — Lak M et al., *J Int Soc Sports Nutr* 2025 (cheveux, ECR 12 sem.). doi:10.1080/15502783.2025.2495229
 - PMID 28615996 — Kreider RB et al., *J Int Soc Sports Nutr* 2017 (position ISSN). doi:10.1186/s12970-017-0173-z

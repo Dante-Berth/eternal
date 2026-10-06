@@ -4,7 +4,7 @@ type: actif
 categorie: complements
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-03
+derniere_maj: 2026-10-06
 sources_verifiees: partielle
 ---
 # Collagène hydrolysé oral
@@ -28,6 +28,7 @@ Proposé : des di- et tripeptides absorbés (riches en hydroxyproline) stimulera
 | 19 études, 1 125 sujets (20–70 ans, 95 % de femmes) | hydratation, élasticité **et rides** améliorées (PMID 33742704) | [A] |
 | 14 études, 967 sujets (2017–2023) | hydratation et élasticité améliorées, cure de 12 semaines (PMID 38192916) | [A] |
 | **23 ECR, 1 474 sujets, analyse par financement et qualité** | effet global positif, mais **nul** dans les essais non financés par l'industrie et dans les essais de bonne qualité ; seuls les essais de faible qualité montrent un gain d'élasticité (PMID 40324552) | [A, contradictoire] |
+| Peptides oraux et topiques confondus : 19 ECR, 1 341 sujets (méta-analyse 2026, pas spécifique au collagène) | hydratation et brillance améliorées, effet modeste sur les rides (MD = 0,27 ; p = 0,04), porté par les polypeptides oraux (MD = 1,5 ; p = 0,01) ; élasticité et densité incohérentes ; financement non analysé dans le résumé (PMID 41924746) | [A] |
 | Verisol 2,5 ou 5 g/j, 8 semaines, 69 femmes de 35–55 ans | élasticité améliorée vs placebo ; hydratation non significative ; cosigné par le Collagen Research Institute (Kiel) (PMID 23949208) | [B, ECR n=69] |
 | Peptan, 2 essais contre placebo | hydratation à 8 semaines, densité du collagène dermique à 4 semaines ; dernier auteur salarié de Rousselot (fabricant) ; dose non indiquée dans le résumé (PMID 26362110) | [B] |
 | Cellulite, Verisol 2,5 g/j, 6 mois, 105 femmes | baisse du degré de cellulite chez les femmes de poids normal, moins nette en surpoids ; auteurs du Collagen Research Institute (PMID 26561784) | [B, ECR n=105] |
@@ -51,7 +52,7 @@ Un seul essai capillaire mentionné dans la fiche [alimentation et cheveux](../.
 | Peptan | Rousselot | non indiquée dans le résumé [?] (PMID 26362110) | hydratation, densité dermique |
 | Peptides de collagène (essai muscle) | non précisé dans le résumé | 15 g/j (PMID 26353786) | masse maigre avec musculation |
 
-Les méta-analyses agrègent des produits, doses (souvent 2,5 à 10 g/j, non extraites ici [?]) et durées (8 à 12 semaines) différents. Un produit vendu ne reproduit un essai que s'il contient le même peptide à la même dose.
+Les méta-analyses agrègent des produits, doses (souvent 2,5 à 10 g/j, non extraites ici ; les résumés lus ne donnent pas les doses [?]) et durées (8 à 12 semaines) différents. Un produit vendu ne reproduit un essai que s'il contient le même peptide à la même dose.
 
 ## Formes disponibles et statut
 - **France/UE** : complément alimentaire ou aliment. Aucune allégation de santé autorisée : les allégations « maintien d'articulations normales » pour le collagène et l'hydrolysat de collagène ont été refusées (registre UE des allégations, avis EFSA 2011;9(6):2247, consulté le 2026-10-03).
@@ -79,6 +80,7 @@ Top 3 selon les critères de CLAUDE.md (preuve de l'actif, concentration efficac
 
 ## Sources
 - PMID 40324552 — Myung SK, Park Y, *Am J Med* 2025 (méta-analyse par financement et qualité). doi:10.1016/j.amjmed.2025.04.034
+- PMID 41924746 — Nukaly HY et al., *Front Med* 2026. doi:10.3389/fmed.2026.1618306
 - PMID 37432180 — Pu SY et al., *Nutrients* 2023. doi:10.3390/nu15092080
 - PMID 33742704 — de Miranda RB et al., *Int J Dermatol* 2021. doi:10.1111/ijd.15518
 - PMID 38192916 — Dewi DAR et al., *Cureus* 2023. doi:10.7759/cureus.50231
