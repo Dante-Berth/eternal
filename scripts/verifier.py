@@ -26,7 +26,7 @@ CLES_TYPE = {
 }
 ENUMS = {
     "type": {"condition", "actif", "produit", "protocole", "acte"},
-    "categorie": {"cheveux", "peau", "cerveau", "recuperation", "complements", "peptides", "mode-de-vie"},
+    "categorie": {"cheveux", "peau", "cerveau", "recuperation", "longevite", "complements", "peptides", "mode-de-vie"},
     "preuve_globale": {"A", "B", "C", "D", "M", "?"},
     "sources_verifiees": {"true", "partielle", "false"},
     "statut_fr": {"cosmetique", "complement_alimentaire", "aliment", "medicament_sans_ordonnance",

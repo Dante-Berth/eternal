@@ -17,6 +17,8 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 - **Huile de romarin « = minoxidil »** : un seul essai contre minoxidil 2 % [B] ; minoxidil 5 % supérieur en méta-analyse en réseau [A, faible certitude] → [Romarin](cheveux/actifs/romarin.md).
 - **Shampooings à la caféine** : aucun essai n'a isolé la caféine ni testé Alpecin [B] → [Caféine topique](cheveux/actifs/cafeine-topique.md).
 - **GHK-Cu topique, Argireline** : surtout in vitro/animal ; pénétration cutanée douteuse ; essais humains petits ou non isolant l'actif [B] → [GHK-Cu](peptides/topiques/ghk-cu.md), [Argireline](peptides/topiques/acetyl-hexapeptide-8.md).
+- **Urolithine A, NMN/NR, spermidine, resvératrol** : les hausses de biomarqueurs (NAD+ sanguin…) ne sont pas des bénéfices cliniques ; urolithine A : deux essais pivots sans résultat sur le critère principal, cosignés par le fabricant ; spermidine : essai de 12 mois négatif [B] ; resvératrol : peut atténuer les gains de l'entraînement chez l'homme âgé [B] → [Longévité](longevite/_index.md).
+- **Metformine, rapamycine « anti-âge »** : aucune donnée humaine de longévité ; la metformine a freiné les gains musculaires dans MASTERS [B] → [Metformine](longevite/actifs/metformine.md), [Rapamycine](longevite/actifs/rapamycine.md).
 - **Jeûne intermittent pour vieillir** : pas mieux qu'un conseil diététique classique pour le poids [A] ; aucune donnée de longévité humaine → [Jeûne et restriction calorique](mode-de-vie/jeune-intermittent-et-restriction-calorique.md).
 
 ## Actes : à savoir avant
@@ -27,6 +29,7 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 - [Peau](peau/_index.md)
 - [Cerveau](cerveau/_index.md)
 - [Récupération](recuperation/_index.md)
+- [Longévité : metformine, rapamycine, NMN, urolithine A, bilans…](longevite/_index.md)
 - [Compléments alimentaires](complements/_index.md)
 - [Peptides](peptides/_index.md)
 - [Mode de vie : sommeil, exercice, alimentation](mode-de-vie/_index.md)
