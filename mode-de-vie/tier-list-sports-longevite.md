@@ -36,10 +36,17 @@ sources_verifiees: partielle
 | ? | Escalade, sports de combat | Aucune donnée solide de santé à long terme chez l'adulte | [?] | [types-de-sports.md](types-de-sports.md) |
 
 ## Pourquoi ce classement
-- **Musculation en S** : seule modalité avec un bénéfice fonctionnel démontré par ECR et un lien avec les chutes et la perte de masse. Le critère « longévité » n'est pas prouvé par ECR, mais la force et la condition physique sont associées à la mortalité en cohortes [B].
+- **Musculation en S** : seule modalité avec un bénéfice fonctionnel démontré par ECR (force chez ≥ 60 ans [A]). C'est un critère de fonction, pas de mortalité : le lien force-mortalité n'est vérifié ici que par le test de se relever du sol (HR 3,84 mortalité naturelle, mesure aussi souplesse et équilibre) [B] (PMID 40569873) ; pour la force de préhension, seule une cohorte de diabétiques a été trouvée [?]. Sur la mortalité, le VO2max est mieux étayé (RR 0,87 par MET [B], PMID 19454641) : un classement sur ce seul critère placerait cardio intense (rameur, course, vélo, HIIT) au niveau de la musculation, voire au-dessus.
 - **Raquette en A** : plus forte baisse de mortalité en cohortes, mais biais de sélection (santé de base, revenu, lien social).
 - **Natation et vélo en B** : bons pour le cœur, mais sans effet démontré sur l'os ; les deux cohortes ne les départagent pas.
 - **Rameur en B** : choix prudent, faute de données. Une cohorte d'olympiens rameurs (SMR 0,58) n'est pas distincte des autres cohortes olympiques (voir [rameur-aviron.md](rameur-aviron.md)).
+
+## Deux axes, pas un seul rang
+| Critère | Mieux étayé | Preuve |
+|---|---|---|
+| Mortalité (association) | VO2max élevé : cardio intense, course, rameur, vélo, HIIT | [B] cohortes |
+| Fonction, force, chutes | Musculation, équilibre | [A] ECR |
+Les deux ne se substituent pas. Le rang S de la musculation vaut pour la fonction, pas pour la survie. Les rameurs d'élite ont un meilleur VO2max que les pratiquants de musculation : attendu, car sélectionnés et entraînés pour ça ; cela ne prouve pas que le rameur est supérieur pour la longévité.
 
 ## Limites
 - Biais de sélection et de santé de base : qui joue au tennis à 60 ans est déjà en meilleure santé.
@@ -58,6 +65,8 @@ Voir les fiches liées. Avis médical avant d'augmenter l'intensité passé 40 a
 - PMID 42570706 : résistance et force spécifique, ≥ 60 ans (voir [exercice-physique.md](exercice-physique.md)).
 - PMID 36001316 (NIH-AARP) et PMID 27895075 (cohorte britannique) : mortalité par sport, repris de [types-de-sports.md](types-de-sports.md).
 - PMID 25402483 : rameurs olympiques français (voir [rameur-aviron.md](rameur-aviron.md)).
+- PMID 19454641 : VO2max estimé et mortalité, méta-analyse de cohortes (voir [exercice-physique.md](exercice-physique.md)).
+- PMID 40569873 : Araújo CGS et al., test de se relever du sol, Eur J Prev Cardiol 2026, [DOI](https://doi.org/10.1093/eurjpc/zwaf325).
 - Autres références : voir les fiches liées.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
