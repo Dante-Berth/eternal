@@ -4,7 +4,7 @@ type: actif
 categorie: mode-de-vie
 preuve_globale: B
 statut_fr: aliment
-derniere_maj: 2026-10-03
+derniere_maj: 2026-10-06
 sources_verifiees: partielle
 ---
 # Alimentation : synthèse transversale
@@ -28,6 +28,20 @@ Quatre fiches détaillent l'alimentation par objectif : [cerveau](../cerveau/act
 | Ultra-transformés, sucre | [B] démence HR 1,58, quintile 5 vs 1 (PMID 42233196) | [C] dégâts du sucre surtout précliniques | [B] boissons sucrées et chute (PMID 40836838) | — |
 | Poissons gras, oméga-3 | voir [oméga-3](../complements/actifs/omega-3.md) | [?] rides | [B] un seul essai repéré, industriel | [A, contradictoire] |
 
+## Régime méditerranéen, jeûne, restriction, protéines : état des preuves
+| Sujet | Résultat | Preuve |
+|---|---|---|
+| Méditerranéen, prévention secondaire CV (22 cohortes, 104 386 pers.) | adhésion maximale : mortalité toute cause HR 0,71 (0,65-0,78) ; 2 ECR : mortalité CV RR 0,40 (0,19-0,83) ; biais élevé pour 52 % des cohortes (PMID 42134945) | [B, cohortes ; ECR peu nombreux] |
+| Idem, cohortes seules | mortalité toute cause 0,74 (0,65-0,84), événements récurrents 0,60 (0,39-0,92) ; hétérogénéité moyenne à forte (PMID 42463337) | [B] |
+| Maladie coronarienne : méditerranéen vs régime pauvre en graisses | MACE HR 0,72 (0,54-0,96), certitude modérée (essais) ; cohortes : mortalité 0,74 (PMID 42654169) | [A, peu d'essais ; cohortes en [B]] |
+| Régime MIND | moins de cancers et de mortalité toute cause/CV ; pas de lien net avec HTA ou maladies CV ; hétérogénéité forte, biais de publication (PMID 42135789) | [B] |
+| Jeûne intermittent, restriction calorique | voir [jeûne intermittent et restriction calorique](jeune-intermittent-et-restriction-calorique.md) | [A] perte de poids ; [?] longévité |
+| Protéines et sarcopénie du senior | apport < 0,8 g/kg/j associé à plus de sarcopénie et de faible force de préhension chez des Coréens âgés (OR 1,31) ; apport ≥ 1,0 g/kg/j associé à une meilleure performance des membres inférieurs ; associations (PMID 39770971, 30235845) | [B, observationnel] |
+| Protéines au petit-déjeuner chez le senior | pas d'amélioration de masse ou de force, preuve très incertaine (PMID 42502805) | [A, faible certitude] |
+| Protéines + entraînement en force | effet sur la masse maigre démontré, mais petit (voir [exercice physique](exercice-physique.md)) | [A] |
+
+Limite : l'étude PREDIMED (essai fondateur du régime méditerranéen) n'a pas pu être retrouvée par le moteur de recherche ; elle n'est donc pas citée [?]. L'adhésion au régime dans les cohortes va de pair avec d'autres comportements sains.
+
 ## Ce que les données autorisent concrètement
 Une direction, pas une liste d'aliments miracles [B] :
 - base méditerranéenne : légumes, fruits, légumineuses, céréales complètes, poisson, huile d'olive, noix ;
@@ -42,6 +56,13 @@ Commencer à boire de l'alcool « pour le cerveau » : aucune base, l'associatio
 - PMID 42145807 — Nwaopara A., Woolery-Lloyd H., *Am J Lifestyle Med* 2026 (mode de vie et vieillissement cutané). doi:10.1177/15598276261450495
 - PMID 40836838 — Gomes N. et al., *Nutr Health* 2025 (alimentation et cheveux). doi:10.1177/02601060251367206
 - PMID 40688823 — Parga A.D., Coven H., *Cureus* 2025 (régimes à la mode et peau). doi:10.7759/cureus.86334
+- PMID 42134945 — Goldberg et al., *Br J Gen Pract* 2026. doi:10.3399/bjgp26X745221
+- PMID 42463337 — Gitsi et al., *Nutr Metab Cardiovasc Dis* 2026. doi:10.1016/j.numecd.2026.104854
+- PMID 42654169 — Mo et al., *Nutrients* 2026. doi:10.3390/nu18162589
+- PMID 42135789 — Ahmadirad et al., *Nutr Metab (Lond)* 2026. doi:10.1186/s12986-026-01135-y
+- PMID 39770971 — Han et al., *Nutrients* 2024. doi:10.3390/nu16244350
+- PMID 30235845 — Coelho-Júnior et al., *Nutrients* 2018. doi:10.3390/nu10091330
+- PMID 42502805 — Ikeda et al., *Food Sci Nutr* 2026. doi:10.1002/fsn3.72171
 - PMID 41433039 — Zhao S. et al., *J Int Soc Sports Nutr* 2025 (protéines, méta-analyse bayésienne). doi:10.1080/15502783.2025.2605338
 - PMID 42641106 — Arabpour et al., *Nutr Rev* 2026 (cacao et cognition). doi:10.1093/nutrit/nuaf286
 - PMID 19735513 — Williams S. et al., *J Cosmet Dermatol* 2009 (chocolat et UV). doi:10.1111/j.1473-2165.2009.00448.x
