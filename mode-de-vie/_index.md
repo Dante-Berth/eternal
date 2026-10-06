@@ -23,3 +23,6 @@ Leviers transversaux, qui servent toutes les catégories.
 - [Entraînement de puissance et vitesse](entrainement-de-puissance-et-vitesse.md)
 - [Entraînement moteur-cognitif et coordination](entrainement-moteur-cognitif-et-coordination.md)
 - [Rameur et aviron](rameur-aviron.md)
+- [Natation](natation.md)
+- [Exercices polyarticulaires](exercices-polyarticulaires.md)
+- [Tier list des sports pour la longévité](tier-list-sports-longevite.md)
