@@ -48,6 +48,14 @@ Voir [protéines](../complements/actifs/proteines.md). Réseau de méta-analyses
 - « Charge légère = même résultat » : vrai pour l'hypertrophie chez le non-entraîné, pas démontré pour la force maximale [A, faible puissance] (PMID 25530577, 29043659).
 - « Plus il y a de volume mieux c'est » : rendements décroissants documentés (PMID 41343037).
 
+## Fibres de type II (rapides) et vieillissement
+- **Pourquoi elles comptent** : chez les personnes âgées, les fibres rapides sont dénervées en premier puis réinnervées par des motoneurones lents ; le muscle se « lentifie » et perd en puissance [B] (PMID 35234025, revue ; lien avec l'exercice de longue date chez des seniors de 70 ans).
+- **Forme des fibres** : sur 265 biopsies (20-97 ans), la déformation des fibres II augmente avec l'âge (R = 0,38 ; fibres I : 0,20) ; 3-4 mois de musculation lourde, 3 fois par semaine, la réduisent chez jeunes et âgés [B] (PMID 38123165).
+- **Hypertrophie des fibres II** : 12 semaines de musculation chez des hommes âgés (n=30) augmentent force et puissance (+10 à +36 %) ; le réentraînement après pause est associé à +29 % de surface des fibres II (biopsie sur 6 sujets) [B] (PMID 32017951).
+- **Limite de l'entraînement à vie** : 24 sprinters vétérans (48-85 ans) gardent leurs fibres sur 10 ans mais perdent 21 % de force et 9,5 % de puissance de saut [B] (PMID 40289323) ; une sprinteuse de 91 ans a une dénervation faible mais des fibres II petites [B, cas unique] (PMID 42090218).
+- **Comparaison directe HIIT vs musculation sur les fibres II** : aucune étude trouvée [?]. Que le HIIT ou la zone 5 recrutent ces fibres est plausible mais non vérifié [?].
+- **Conséquence** : c'est l'intervention la mieux étayée pour ces fibres ; la zone 5 ([hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md)) ne la remplace pas.
+
 ## Sécurité, contre-indications
 - Risque de blessure musculo-squelettique, plus élevé avec charge excessive ou technique médiocre ; incidence non sourcée dans cette fiche [?].
 - Manœuvre de Valsalva : pic de pression artérielle ; prudence en cas d'hypertension non contrôlée ou de pathologie cardiaque (avis médical) ; non sourcé [?].
@@ -57,6 +65,11 @@ Voir [protéines](../complements/actifs/proteines.md). Réseau de méta-analyses
 Douleur thoracique, syncope, essoufflement anormal, douleur articulaire persistante, urines foncées après effort intense (rhabdomyolyse), maladie cardiovasculaire ou ostéoporose connue avant de charger lourd.
 
 ## Sources
+- PMID 35234025 : Coletti C et al., Eur J Transl Myol 2022, [DOI](https://doi.org/10.4081/ejtm.2022.10416) (revue, réinnervation).
+- PMID 38123165 : Soendenbroe C et al., J Cachexia Sarcopenia Muscle 2023, [DOI](https://doi.org/10.1002/jcsm.13405).
+- PMID 32017951 : Blocquiaux S et al., Exp Gerontol 2020, [DOI](https://doi.org/10.1016/j.exger.2020.110860).
+- PMID 40289323 : Hendrickse PW et al., J Cachexia Sarcopenia Muscle 2025, [DOI](https://doi.org/10.1002/jcsm.13822).
+- PMID 42090218 : Colosio M et al., J Appl Physiol 2026, [DOI](https://doi.org/10.1152/japplphysiol.00280.2026).
 - PMID 41343037 — Pelland J.C. et al., *Sports Med* 2025 (volume et fréquence). doi:10.1007/s40279-025-02344-w
 - PMID 38970765 — Robinson Z.P. et al., *Sports Med* 2024 (proximité de l'échec). doi:10.1007/s40279-024-02069-2
 - PMID 25530577 — Schoenfeld B.J. et al., *Eur J Sport Sci* 2014 (charges légères vs lourdes). doi:10.1080/17461391.2014.989922

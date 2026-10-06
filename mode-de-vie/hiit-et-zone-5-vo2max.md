@@ -58,6 +58,14 @@ Avantage du HIIT sur le VO2max faible mais répété ; équivalence sur tension,
 - **« La zone 2 seule suffit » (ou l'inverse)** : aucune étude comparative sur la mortalité [?].
 - **Boost d'irisine/BDNF par HIIT** : voir [myokines.md](myokines.md) ; marqueurs sanguins, pas de bénéfice clinique démontré.
 
+## Fibres de type II (rapides) et vieillissement
+- **Pourquoi elles comptent** : chez les personnes âgées, les fibres rapides sont dénervées en premier puis réinnervées par des motoneurones lents ; le muscle se « lentifie » et perd en puissance [B] (PMID 35234025, revue ; lien avec l'exercice de longue date chez des seniors de 70 ans).
+- **Forme des fibres** : sur 265 biopsies (20-97 ans), la déformation des fibres II augmente avec l'âge (R = 0,38 ; fibres I : 0,20) ; 3-4 mois de musculation lourde, 3 fois par semaine, la réduisent chez jeunes et âgés [B] (PMID 38123165).
+- **Hypertrophie des fibres II** : 12 semaines de musculation chez des hommes âgés (n=30) augmentent force et puissance (+10 à +36 %) ; le réentraînement après pause est associé à +29 % de surface des fibres II (biopsie sur 6 sujets) [B] (PMID 32017951).
+- **Limite de l'entraînement à vie** : 24 sprinters vétérans (48-85 ans) gardent leurs fibres sur 10 ans mais perdent 21 % de force et 9,5 % de puissance de saut [B] (PMID 40289323) ; une sprinteuse de 91 ans a une dénervation faible mais des fibres II petites [B, cas unique] (PMID 42090218).
+- **Comparaison directe HIIT vs musculation sur les fibres II** : aucune étude trouvée [?]. Que le HIIT ou la zone 5 recrutent ces fibres est plausible mais non vérifié [?].
+- **Conséquence** : pour les fibres II, l'outil étayé est la musculation lourde ou rapide ([entrainement-en-resistance.md](entrainement-en-resistance.md)) ; la zone 5 est un complément pour le VO2max, pas un substitut.
+
 ## Sécurité, contre-indications
 - L'effort vigoureux peut augmenter transitoirement le risque de mort subite et d'infarctus chez les personnes prédisposées, surtout peu entraînées ; les fortes charges d'endurance/vigoureuses sont associées à fibrillation auriculaire, calcification coronaire, fibrose myocardique (relation en U) [B, déclaration AHA] (PMID 32100573).
 - Les ECR ne rapportent souvent pas systématiquement les événements indésirables (Cochrane : « aucun événement rapporté », monitoring incertain ; tous supervisés) (PMID 41810896).
@@ -68,6 +76,11 @@ Avantage du HIIT sur le VO2max faible mais répété ; équivalence sur tension,
 Avant tout HIIT si : sédentaire de longue date et d'âge moyen ou plus (seuil d'âge non sourcé ici), maladie cardiovasculaire, diabète, hypertension, antécédents familiaux de mort subite, palpitations, malaise à l'effort. Arrêt immédiat et avis urgent devant douleur thoracique, syncope ou dyspnée disproportionnée. Un test d'effort médical est le moyen de mesurer VO2max et de dépister une ischémie.
 
 ## Sources
+- PMID 35234025 : Coletti C et al., Eur J Transl Myol 2022, [DOI](https://doi.org/10.4081/ejtm.2022.10416) (revue, réinnervation).
+- PMID 38123165 : Soendenbroe C et al., J Cachexia Sarcopenia Muscle 2023, [DOI](https://doi.org/10.1002/jcsm.13405).
+- PMID 32017951 : Blocquiaux S et al., Exp Gerontol 2020, [DOI](https://doi.org/10.1016/j.exger.2020.110860).
+- PMID 40289323 : Hendrickse PW et al., J Cachexia Sarcopenia Muscle 2025, [DOI](https://doi.org/10.1002/jcsm.13822).
+- PMID 42090218 : Colosio M et al., J Appl Physiol 2026, [DOI](https://doi.org/10.1152/japplphysiol.00280.2026).
 Résumés lus via PubMed MCP ; chiffres tirés des résumés.
 - PMID 41810896 : Strauss JA et al. HIIT for reducing cardiometabolic syndrome in healthy but sedentary populations, Cochrane 2026.
 - PMID 42730846 : Mattioni Maturana et al. Dose response of exercise duration on CRF following HIIT and MICT.
