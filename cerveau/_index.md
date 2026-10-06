@@ -6,6 +6,7 @@
 ## Actifs
 - [Alimentation et cerveau](actifs/alimentation.md)
 - [Caféine](actifs/cafeine.md)
+- [L-théanine](actifs/l-theanine.md)
 
 ## Protocoles
 - [Débutant](protocoles/protocole-debutant.md)
