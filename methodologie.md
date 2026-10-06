@@ -29,6 +29,7 @@
   - `partielle` : tout le reste ;
   - `false` : références non contrôlées.
 - `python3 scripts/verifier.py` avant chaque commit ; `--dette` liste les fiches à compléter, `--pmid` interroge PubMed.
+- `python3 scripts/verifier_sources.py` (réseau) : contrôle croisé des PMID via Europe PMC et OpenAlex (PMID introuvable, article rétracté ou retiré, DOI discordant, texte intégral libre ; `--texte` liste les PMCID). À lancer avant un gros commit de références ; ne prouve pas que le chiffre cité figure dans l'article.
 
 ## Ordre de recherche
 1. Les preuves de référence d'abord : revues Cochrane, plus grosses méta-analyses, essais pivots (ceux qui ont servi aux AMM), recommandations (HAS, SFD, EADV, ISSN…).

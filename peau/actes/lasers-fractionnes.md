@@ -24,7 +24,7 @@ Les lasers fractionnés améliorent texture, ridules et cicatrices d'acné dans 
 - **Ablatif vs non ablatif** : 3 séances d'erbium 1 540 nm cliniquement équivalentes à 1 séance d'erbium 2 940 nm à 3 mois [B, ECR hémi-visage n=18] (PMID 24770501).
 - **Laser vs microneedling** : erbium:YAG fractionné et microneedling d'efficacité comparable sur l'aspect du visage, la dyschromie et les rides périorbitaires ; récupération plus courte avec le microneedling [B, ECR hémi-visage n=24] (PMID 32359018).
 - **Durabilité** : 301 patients après une séance de CO2 fractionné sur photovieillissement : amélioration à 3 et 6 mois, résultat stable à 24 mois, sans complication grave à long terme [B, série rétrospective sans témoin] (PMID 22622960).
-- **Cicatrices d'acné** : méta-analyse en réseau de 56 ECR (1 488 patients, surtout hémi-visage) : les associations font mieux que les monothérapies ; CO2 fractionné + subcision ou + PRP les plus constants [A, faible certitude] (PMID 42429955). Revue de 30 études sur le CO2 fractionné (18 ECR) : traitement efficace, paramètres à individualiser [A, faible certitude] (PMID 29304516). La revue Cochrane de 2001 ne trouvait aucun ECR exploitable (antérieure aux lasers fractionnés) (PMID 11279732).
+- **Cicatrices d'acné** : méta-analyse en réseau de 56 ECR (1 488 patients, surtout hémi-visage) : les associations font mieux que les monothérapies ; CO2 fractionné + subcision ou + PRP les plus constants [A, faible certitude] (PMID 42429955). Revue de 30 études sur le CO2 fractionné (18 ECR) : traitement efficace, paramètres à individualiser [A, faible certitude] (PMID 29304516).
 - Pas de revue Cochrane récente sur le photovieillissement trouvée [?].
 
 ## Complications et fréquences
@@ -60,7 +60,6 @@ Les lasers fractionnés améliorent texture, ridules et cicatrices d'acné dans 
 - Tretti Clementoni M et al., *Lasers Med Sci* 2012 — PMID 22622960 — [DOI](https://doi.org/10.1007/s10103-012-1116-1)
 - Ou Y et al., *Aesthetic Plast Surg* 2026 — PMID 42429955 — [DOI](https://doi.org/10.1007/s00266-026-06165-8)
 - Xu Y et al., *Facial Plast Surg* 2018 — PMID 29304516 — [DOI](https://doi.org/10.1055/s-0037-1606096)
-- Jordan RE et al., *Cochrane Database Syst Rev* 2001 — PMID 11279732 — [DOI](https://doi.org/10.1002/14651858.CD001866)
 - Zhorov I et al., *Lasers Med Sci* 2026 — PMID 41968192 — [DOI](https://doi.org/10.1007/s10103-026-04862-z)
 - Ochi H et al., *Dermatol Surg* 2017 — PMID 28746258 — [DOI](https://doi.org/10.1097/DSS.0000000000001219)
 - Graber EM et al., *Dermatol Surg* 2008 — PMID 18190541 — [DOI](https://doi.org/10.1111/j.1524-4725.2007.34062.x)

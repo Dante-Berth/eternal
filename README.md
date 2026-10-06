@@ -36,3 +36,4 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 
 ## Contrôle qualité
 `python3 scripts/verifier.py` : liens, frontmatter, pieds de page, PMID. `--dette` liste les fiches à compléter.
+`python3 scripts/verifier_sources.py` : contrôle croisé Europe PMC / OpenAlex (rétractations, DOI, texte intégral libre).
