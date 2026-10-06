@@ -22,3 +22,4 @@ Leviers transversaux, qui servent toutes les catégories.
 - [Adaptations neurales et force maximale](adaptations-neurales-et-force-maximale.md)
 - [Entraînement de puissance et vitesse](entrainement-de-puissance-et-vitesse.md)
 - [Entraînement moteur-cognitif et coordination](entrainement-moteur-cognitif-et-coordination.md)
+- [Rameur et aviron](rameur-aviron.md)
