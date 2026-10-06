@@ -9,6 +9,7 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [Protéines](actifs/proteines.md)
 - [Vitamine D](actifs/vitamine-d.md)
 - [Magnésium](actifs/magnesium.md)
+- [L-carnitine (LCLT, acétyl-L-carnitine)](actifs/l-carnitine.md)
 
 ## Produits
 - [Créapure Nutrimuscle](produits/creatine-creapure-nutrimuscle.md)
