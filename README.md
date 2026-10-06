@@ -3,13 +3,24 @@
 Fiches personnelles pour savoir ce qui marche vraiment pour mieux vieillir, et avec quel niveau de preuve. Règles : [CLAUDE.md](CLAUDE.md). Échelle de preuves, sources acceptées et définition d'une fiche terminée : [methodologie.md](methodologie.md).
 
 ## Ce qui marche vraiment
-En construction : rempli une fois les actifs mis à niveau et les fiches produits écrites.
+Synthèse des fiches (détail, chiffres et références dans chacune) ; état au 2026-10-06.
+- **Musculation** : meilleur levier sur la force chez les 60 ans et plus [A, forte hétérogénéité] → [Exercice physique](mode-de-vie/exercice-physique.md). Marche quotidienne et condition cardio-respiratoire : liées à la mortalité, mais en cohortes [B] (association, pas causalité prouvée).
+- **Protection solaire quotidienne** : seul essai long de prévention anti-âge, vieillissement cutané 24 % moindre [B, ECR unique n=903] → [Protection solaire](peau/actifs/protection-solaire.md).
+- **Trétinoïne topique** : seul actif anti-photovieillissement avec plusieurs grands essais [A] ; gain modeste → [Rétinoïdes](peau/actifs/retinoides.md).
+- **Minoxidil topique** (et finastéride sur ordonnance) : références de l'alopécie androgénétique [A] ; effet suspensif → [Minoxidil](cheveux/actifs/minoxidil.md), [Finastéride](cheveux/actifs/finasteride.md).
+- **Créatine + musculation** : petit gain de masse maigre chez l'adulte âgé [A] ; sans entraînement, peu d'effet → [Créatine](complements/actifs/creatine.md).
+- **Protéines et sommeil** : voir [Protéines](complements/actifs/proteines.md) et [Sommeil](mode-de-vie/sommeil.md).
 
 ## Argent gaspillé
-En construction.
+- **Collagène oral pour la peau** : le petit effet disparaît dans les essais non financés par l'industrie et de bonne qualité [A] → [Collagène oral](complements/actifs/collagene-oral.md).
+- **Vitamine D chez l'adulte non carencé** : ni fractures ni chutes évitées (81 ECR) [A] ; la correction d'une carence relève d'un dosage et d'un médecin → [Vitamine D](complements/actifs/vitamine-d.md).
+- **Huile de romarin « = minoxidil »** : un seul essai contre minoxidil 2 % [B] ; minoxidil 5 % supérieur en méta-analyse en réseau [A, faible certitude] → [Romarin](cheveux/actifs/romarin.md).
+- **Shampooings à la caféine** : aucun essai n'a isolé la caféine ni testé Alpecin [B] → [Caféine topique](cheveux/actifs/cafeine-topique.md).
+- **GHK-Cu topique, Argireline** : surtout in vitro/animal ; pénétration cutanée douteuse ; essais humains petits ou non isolant l'actif [B] → [GHK-Cu](peptides/topiques/ghk-cu.md), [Argireline](peptides/topiques/acetyl-hexapeptide-8.md).
+- **Jeûne intermittent pour vieillir** : pas mieux qu'un conseil diététique classique pour le poids [A] ; aucune donnée de longévité humaine → [Jeûne et restriction calorique](mode-de-vie/jeune-intermittent-et-restriction-calorique.md).
 
 ## Actes : à savoir avant
-En construction.
+[Greffe capillaire](cheveux/actes/greffe-capillaire.md) · [PRP](cheveux/actes/prp.md) · [Exosomes et mésothérapie](cheveux/actes/exosomes-et-mesotherapie.md) · [Filler](peau/actes/acide-hyaluronique-filler.md) · [Toxine botulique](peau/actes/toxine-botulique.md) · [Lasers fractionnés](peau/actes/lasers-fractionnes.md) · [Microneedling](peau/actes/microneedling.md) · [Peelings](peau/actes/peelings.md). Chaque fiche liste complications, qui peut pratiquer en France et signaux d'alerte.
 
 ## Catégories
 - [Cheveux](cheveux/_index.md)
