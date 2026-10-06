@@ -33,7 +33,7 @@ Les produits « longévité » sont souvent préparés en pharmacie (préparatio
 ## Formes disponibles et statut
 - Sirolimus : médicament sur ordonnance dans le cadre de la transplantation ; autres indications à vérifier en BDPM (non consulté pour cette fiche).
 - Usage longévité : hors AMM ; pas de recommandation officielle [?].
-- AMA/WADA : liste 2026 non consultée, à vérifier.
+- AMA/WADA  : liste 2026 inaccessible (wada-ama.org, page et PDF, tentatives 2026-10-06) ; statut non vérifié, à contrôler avant toute compétition [?].
 - Circuits de vente en ligne ou « peptides » : risque de produit non conforme.
 
 ## Sécurité, interactions, incompatibilités

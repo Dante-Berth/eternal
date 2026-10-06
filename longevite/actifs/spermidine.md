@@ -35,15 +35,15 @@ sources_verifiees: partielle
 
 ## Concentrations étudiées vs concentrations vendues
 - Essai cognitif : 0,9 mg/j (germe de blé). Essai de sécurité : 40 mg/j de spermidine pure (étude distincte, usage non autorisé voir plus bas).
-- Spécification UE de l'extrait de germe de blé : spermidine 0,8 à 2,4 mg/g d'extrait (règlement d'exécution (UE) 2020/443, annexe) ; **plafond journalier** pour compléments : annoncé à 6 mg/j par une source secondaire (NutraIngredients, 2026-02-02), non retrouvé dans le texte officiel consulté [?].
+- Spécification UE de l'extrait de germe de blé : spermidine 0,8 à 2,4 mg/g d'extrait (règlement d'exécution (UE) 2020/443, annexe) ; **plafond journalier** pour compléments : annoncé à 6 mg/j par une source secondaire (NutraIngredients, 2026-02-02), non retrouvé dans le règlement 2020/443 (qui ne fixe que des spécifications) ni vérifiable dans la liste de l'Union : ne pas citer 6 mg/j comme fait [?].
 - Étiquettes de produits vendus en France : non relevées [?].
 - Teneurs des aliments courants : non relevées dans cette session [?]. Voir [alimentation](../../mode-de-vie/alimentation.md).
 
 ## Formes disponibles et statut
 Faits réglementaires (consultés le 2026-10-06) :
-- **Extrait de germe de blé riche en spermidine (Triticum aestivum)** : nouvel aliment autorisé en UE, spécifications modifiées par le règlement d'exécution (UE) 2020/443 du 25 mars 2020 (le texte, tel qu'archivé sur legislation.gov.uk, est « revoked » pour le Royaume-Uni depuis 2025 : cette abrogation ne concerne pas l'UE). Texte officiel EUR-Lex inaccessible depuis cet environnement ; contenu lu sur la copie UK du texte adopté.
+- **Extrait de germe de blé riche en spermidine (Triticum aestivum)** : nouvel aliment autorisé en UE, spécifications modifiées par le règlement d'exécution (UE) 2020/443 du 25 mars 2020 (le texte, tel qu'archivé sur legislation.gov.uk, est « revoked » pour le Royaume-Uni depuis 2025 : cette abrogation ne concerne pas l'UE). Texte FR/EN du règlement 2020/443 relu sur EUR-Lex le 2026-10-06 : il fixe des spécifications (spermidine 0,8–2,4 mg/g, spermine 0,4–1,2 mg/g, putrescine < 0,3 mg/g, cadavérine ≤ 16,0 µg/g) et **ne mentionne aucune dose journalière maximale** ; autorisation initiale au titre de l'art. 5 du règlement (CE) n° 258/97 pour la population adulte hors femmes enceintes et allaitantes (extrait EUR-Lex via recherche web, non relu en intégralité). Les conditions d'emploi et plafonds éventuels figurent dans l'entrée de la liste de l'Union (règlement d'exécution (UE) 2017/2470, consolidé) : non lisible ici, plafond non vérifié.
 - **Spermidine pure (trichlorhydrate, etc.)** : aucune autorisation retrouvée ; produits vendus en ligne à doses élevées : statut non établi [?].
-- France : DGCCRF et ANSES non consultées pour cette molécule ; la liste AMA 2026 n'a pas été consultée [?].
+- France : DGCCRF et ANSES non consultées pour cette molécule ; liste AMA 2026 : site wada-ama.org inaccessible le 2026-10-06 [?].
 
 ## Sécurité, interactions, incompatibilités
 - Pas d'événement indésirable lié au produit dans les deux essais cités [B] (PMID 35616942, 39405978) ; durée maximale 12 mois à faible dose, 28 jours à 40 mg.

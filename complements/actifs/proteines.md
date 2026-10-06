@@ -51,7 +51,7 @@ Repères d'apport avancés par une revue narrative : 1,0-1,2 g/kg/j chez l'âgé
 
 ## Formes et statut
 - En France : aliment (laitier) ou complément alimentaire ; pas de médicament. Aucun texte officiel (DGCCRF/BDPM) relu pour cette fiche [?].
-- AMA : les protéines ne sont pas des substances interdites en tant que telles ; liste 2026 non relue ici [?]. Risque de contamination des compléments non certifiés (mélanges, stimulants ajoutés) [?]. Un contrôle tiers (type Informed Sport) est un indice, pas une garantie.
+- AMA : les protéines ne sont pas des substances interdites en tant que telles ; liste 2026 inaccessible (wada-ama.org, 2026-10-06) [?]. Risque de contamination des compléments non certifiés (mélanges, stimulants ajoutés) [?]. Un contrôle tiers (type Informed Sport) est un indice, pas une garantie.
 
 ## Sécurité, interactions
 - **Rein sain** : revue systématique de 26 études (13 ECR sur le DFG) : le DFG est souvent un peu plus élevé sous apport élevé, dans la norme ; pas d'effet sur les marqueurs sanguins ; toutes les études sont à risque de biais modéré à élevé et la plupart durent < 6 mois [A, faible certitude] (PMID 30032227). Un auteur est affilié à la National Cattlemen's Beef Association (financement filière viande).

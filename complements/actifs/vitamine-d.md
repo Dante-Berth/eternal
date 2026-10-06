@@ -42,7 +42,7 @@ Limite : VITAL a testé 2000 UI/j sur 5,3 ans chez des sujets ≥ 50 ans (hommes
 - **Médicament** : des spécialités à base de vitamine D existent (ampoules, flacons), sur prescription ou non selon la présentation ; liste, statut et remboursement non vérifiés sur la BDPM [?].
 - Comparaison D2 vs D3, formes en spray : non étudiée ici [?].
 - Topique, injectable : sans objet dans cette fiche.
-- Dopage : statut AMA non vérifié (liste 2026 non relue) [?].
+- Dopage : statut AMA non vérifié (wada-ama.org inaccessible, 2026-10-06) [?].
 
 ## Sécurité, interactions, incompatibilités
 - **Surdosage** : toxicité définie dans des recommandations pédiatriques indiennes par une 25(OH)D > 100 ng/mL avec hypercalcémie et/ou hypercalciurie (PMID 34969941, population pédiatrique, avis de comité) [?]. VITAL (2000 UI/j, 5,3 ans) : aucun excès d'hypercalcémie ni d'autres événements indésirables [B, ECR unique n=25871] (PMID 30415629). Au-dessus de la limite de 100 µg/j : pas de bénéfice démontré, risque non quantifié ici [?].

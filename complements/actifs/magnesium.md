@@ -41,7 +41,7 @@ Cofacteur d'enzymes impliquées dans l'énergie, la contraction musculaire et l'
 - **Complément alimentaire** oral : statut ci-dessus ; la composition et les formes autorisées en France n'ont pas été revérifiées (arrêté du 9 mai 2006) [?].
 - **Médicament** (spécialités à base de magnésium) : non vérifié sur la BDPM [?].
 - Injectable (hospitalier), topique (« huile de magnésium ») : non étudiés ici [?].
-- AMA : statut non vérifié (liste 2026 non relue) [?].
+- AMA : statut non vérifié (wada-ama.org inaccessible, 2026-10-06) [?].
 
 ## Sécurité, interactions, incompatibilités
 - **Effets digestifs** : diarrhée chez 11 % (10 % sous placebo) à 37 % (14 % sous placebo) selon les essais ; plus d'effets mineurs sous magnésium (RR 1,51, IC 0,98-2,33, faible certitude) (PMID 32956536). Effets majeurs non différents du placebo.

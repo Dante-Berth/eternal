@@ -36,7 +36,7 @@ Dans MASTERS, la dose était celle d'un traitement antidiabétique, sous surveil
 ## Formes disponibles et statut
 - Comprimés : médicament sur ordonnance (diabète de type 2). Statut et indications à confirmer en BDPM (non consulté pour cette fiche).
 - Prescription pour la longévité : hors AMM, à la discrétion d'un médecin ; aucune recommandation officielle de l'utiliser pour le vieillissement [?].
-- AMA/WADA : liste 2026 non consultée pour cette fiche ; à vérifier avant toute compétition.
+- AMA/WADA  : liste 2026 inaccessible (wada-ama.org, page et PDF, tentatives 2026-10-06) ; statut non vérifié, à contrôler avant toute compétition [?].
 - Vente en ligne « sans ordonnance » : circuit illégitime, risque de qualité et de contrefaçon.
 
 ## Sécurité, interactions, incompatibilités

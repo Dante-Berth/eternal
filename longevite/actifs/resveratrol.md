@@ -45,8 +45,8 @@ sources_verifiees: partielle
 
 ## Formes disponibles et statut
 Faits réglementaires (consultés le 2026-10-06) :
-- **Trans-resvératrol de synthèse** : nouvel aliment autorisé par la décision d'exécution (UE) 2016/1190 du 19 juillet 2016 (règlement (CE) n° 258/97) : compléments en gélules/comprimés, adultes, 150 mg/j maximum ; avis EFSA du 11 décembre 2015 (EFSA Journal 2016;14:4368) (EUR-Lex et legislation.gov.uk, via extraits de recherche ; texte intégral non relu).
-- Statut en France : DGCCRF, ANSES et liste AMA 2026 non consultées [?].
+- **Trans-resvératrol de synthèse** : nouvel aliment autorisé par la décision d'exécution (UE) 2016/1190 du 19 juillet 2016 (règlement (CE) n° 258/97) : compléments en gélules/comprimés, adultes, 150 mg/j maximum ; avis EFSA du 11 décembre 2015 (EFSA Journal 2016;14:4368) (décision relue sur EUR-Lex le 2026-10-06 : capsules ou comprimés uniquement, adultes, 150 mg/j, étiquetage « les personnes qui prennent des médicaments ne doivent consommer le produit que sous surveillance médicale » ; dates confirmées : demande 2012-11-08, avis EFSA 2015-12-11, décision 2016-07-19 ; **confirmé**).
+- Statut en France : DGCCRF, ANSES non consultées ; liste AMA 2026 inaccessible (wada-ama.org, 2026-10-06) [?].
 - Médicament : aucun usage autorisé du resvératrol.
 
 ## Sécurité, interactions, incompatibilités

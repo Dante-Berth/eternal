@@ -33,7 +33,7 @@ Les formes en vente libre varient d'un produit à l'autre ; la Cochrane notait d
 - Circadin 2 mg, libération prolongée : prescription, liste II ; insomnie primaire de courte durée chez les 55 ans et plus, jusqu'à 13 semaines ; SMR faible (BDPM, consulté le 2026-10-06 via recherche web).
 - Génériques de mélatonine LP 2 mg (Arrow, Zentiva, Viatris, Veniparm) : même statut (BDPM, consulté le 2026-10-06).
 - Compléments alimentaires : autorisés sous certaines conditions de dose et d'étiquetage ; texte exact non consulté.
-- AMA/WADA : liste 2026 non consultée ; à vérifier.
+- AMA/WADA  : liste 2026 inaccessible (wada-ama.org, page et PDF, tentatives 2026-10-06) ; statut non vérifié, à contrôler avant toute compétition [?].
 
 ## Sécurité, interactions, incompatibilités
 - Cochrane jet lag : peu d'effets secondaires ; cas rapportés de risque chez les épileptiques et avec la warfarine (PMID 12076414) [B, cas].

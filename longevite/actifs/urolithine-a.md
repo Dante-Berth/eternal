@@ -44,7 +44,8 @@ Légende : **S** = biomarqueur de substitution ; **C** = critère clinique ou fo
 - **Aliments sources de précurseurs** (grenade, noix, framboises) : aliments ordinaires ; la conversion en urolithine A varie selon l'individu.
 - **Statut réglementaire** (consulté le 2026-10-06) :
   - Nouvel aliment : un dossier Amazentis figure parmi les demandes en cours listées par la Commission européenne (« ongoing applications », fiche 2018-0538, document PDF non lisible automatiquement). Presse spécialisée : avis EFSA positif et autorisation « en cours » (NutraIngredients, 2026-02-02, source secondaire) ; **l'avis EFSA et un règlement d'exécution n'ont pas pu être retrouvés dans une source officielle** [?]. Tant qu'aucun acte d'autorisation n'est publié au catalogue Novel Food UE, la commercialisation comme complément en UE n'est pas couverte (`non_autorise`). Vérifier le catalogue avant toute mise à jour.
-  - France : DGCCRF, ANSES et liste AMA 2026 : non consultés pour cette molécule dans cette session [?].
+  - Page « Union list of novel foods » de la Commission relue le 2026-10-06 : elle ne mentionne pas l'urolithine A (elle renvoie au règlement 2017/2470 consolidé, non lisible ici) ; absence d'autorisation non confirmée dans la liste elle-même [?].
+  - France : DGCCRF, ANSES non consultés ; liste AMA 2026 inaccessible (wada-ama.org, 2026-10-06) [?].
 
 ## Sécurité, interactions, incompatibilités
 - Tolérance : pas de différence significative d'événements indésirables vs placebo dans les ECR cités (PMID 35050355, 32694802) [B] ; durée maximale 4 mois, populations souvent < 100 participants.
