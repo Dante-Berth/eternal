@@ -4,6 +4,8 @@ Périmètre : ce qui est proposé pour « ralentir le vieillissement ». Règle 
 
 ## Conditions
 - [Bilans biologiques de prévention](conditions/bilans-biologiques.md)
+- [Télomères](conditions/telomeres.md)
+- [Mitochondries](conditions/mitochondries.md)
 
 ## Actifs
 - [Metformine (usage longévité)](actifs/metformine.md)
