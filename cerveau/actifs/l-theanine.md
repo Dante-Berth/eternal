@@ -74,6 +74,8 @@ Seule : [?] aucun ECR de théanine seule trouvé sur la force ou l'endurance. Av
 - **« Le thé donne un coup de fouet doux grâce à la théanine »** : [?] non démontré à des doses de thé.
 - **« Boosteur de mémoire »** : [?].
 
+Voir aussi : [ashwagandha](../../complements/actifs/ashwagandha.md).
+
 ## Sources
 - doi:10.1093/nutrit/nuaf054 — Payne et al., *Nutr Rev* 2025 (méta-analyse ECR). PubMed 40314930.
 - doi:10.1111/nure.12120 — Camfield DA et al., *Nutr Rev* 2014. PubMed 24946991.

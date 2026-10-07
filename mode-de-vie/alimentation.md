@@ -51,6 +51,8 @@ Une direction, pas une liste d'aliments miracles [B] :
 
 Commencer à boire de l'alcool « pour le cerveau » : aucune base, l'association protectrice est observationnelle et sujette à la causalité inverse [B].
 
+Voir aussi : [sémaglutide et GLP-1](../longevite/actifs/semaglutide-et-glp1.md).
+
 ## Sources
 - PMID 39797935 — Fekete et al., *Geroscience* 2025 (régime méditerranéen et cognition). doi:10.1007/s11357-024-01488-3
 - PMID 42145807 — Nwaopara A., Woolery-Lloyd H., *Am J Lifestyle Med* 2026 (mode de vie et vieillissement cutané). doi:10.1177/15598276261450495

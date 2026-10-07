@@ -48,6 +48,8 @@ Entraînement des réactions posturales, de la force des membres inférieurs et 
 ## Quand consulter
 Chute (a fortiori avec blessure), peur de tomber limitant l'activité, vertiges, troubles de la marche, médicaments sédatifs : bilan médical et kinésithérapie ; ne pas attendre une fracture.
 
+Voir aussi : [sarcopénie](../longevite/conditions/sarcopenie.md).
+
 ## Sources
 - PMID 30703272 — Sherrington C. et al., *Cochrane Database Syst Rev* 2019. doi:10.1002/14651858.CD012424.pub2
 - PMID 41110662 — Cheng M. et al., *Ageing Res Rev* 2025 (méta-analyse en réseau). doi:10.1016/j.arr.2025.102924

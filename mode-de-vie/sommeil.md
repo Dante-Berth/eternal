@@ -68,6 +68,8 @@ Hygiène du sommeil, TCC de l'insomnie, mélatonine, hypnotiques : TCC-I documen
 ## Sécurité
 Insomnie chronique, ronflements, apnées : consultation. Apnée du sommeil et biomarqueurs d'Alzheimer : associations compartiment-dépendantes, certitude faible à très faible, hypothèse non conclusive [B] (PMID 42834920). Hypnotiques de type benzodiazépines/Z-drugs chez le senior : chutes et déclin cognitif [A, faible certitude] (PMID 42813493). Contre-indications et interactions de la mélatonine : [?].
 
+Voir aussi : [ashwagandha](../complements/actifs/ashwagandha.md).
+
 ## Sources
 - PMID 37462808 — Cunha L.A. et al., *Sports Med Open* 2023 (interventions de sommeil chez l'athlète). doi:10.1186/s40798-023-00599-z
 - PMID 41985272 — Zhang et al., *Sleep Med Rev* 2026 (sommeil et stades de la maladie d'Alzheimer, NMA). doi:10.1016/j.smrv.2026.102289

@@ -10,6 +10,7 @@ Substances non autorisées : mécanisme, état réel des preuves, risques et alt
 - [BPC-157](injectables/bpc-157.md)
 - [TB-500](injectables/tb-500.md)
 - [Épitalon](injectables/epitalon.md)
+- [Rétatrutide (marché gris)](injectables/retatrutide.md)
 
 ## Produits (topiques uniquement)
 - [The Ordinary Multi-Peptide Copper Peptides 1 %](produits/the-ordinary-multi-peptide-copper-peptides-1.md)

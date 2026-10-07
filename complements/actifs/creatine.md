@@ -106,6 +106,8 @@ Top 3 selon les critères de CLAUDE.md (preuve de l'actif, concentration efficac
 3. [Créatine monohydrate Decathlon](../produits/creatine-monohydrate-decathlon.md) : fiche du générique cité au rang 2, ≈ 2 €/mois ; page produit inaccessible, prix à revérifier.
 4. Gélules de créatine : même actif, mais prix au gramme plusieurs fois plus élevé et nombreuses gélules pour 3 g ; rang 3 pour le prix (pas de fiche).
 
+Voir aussi : [sarcopénie](../../longevite/conditions/sarcopenie.md).
+
 ## Sources
 - PMID 29138605 — Chilibeck PD et al., *Open Access J Sports Med* 2017 (méta-analyse, âgés, musculation). doi:10.2147/OAJSM.S123529
 - PMID 24576864 — Devries MC, Phillips SM, *Med Sci Sports Exerc* 2014 (méta-analyse, âgés). doi:10.1249/MSS.0000000000000220

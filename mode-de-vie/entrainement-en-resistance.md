@@ -64,6 +64,8 @@ Voir [protéines](../complements/actifs/proteines.md). Réseau de méta-analyses
 ## Quand consulter
 Douleur thoracique, syncope, essoufflement anormal, douleur articulaire persistante, urines foncées après effort intense (rhabdomyolyse), maladie cardiovasculaire ou ostéoporose connue avant de charger lourd.
 
+Voir aussi : [sarcopénie](../longevite/conditions/sarcopenie.md).
+
 ## Sources
 - PMID 35234025 : Coletti C et al., Eur J Transl Myol 2022, [DOI](https://doi.org/10.4081/ejtm.2022.10416) (revue, réinnervation).
 - PMID 38123165 : Soendenbroe C et al., J Cachexia Sarcopenia Muscle 2023, [DOI](https://doi.org/10.1002/jcsm.13405).

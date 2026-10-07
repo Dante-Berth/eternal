@@ -72,7 +72,7 @@ Sans objet (règle 7 : pas de posologie). Les études in vitro utilisent des con
 ## Produits notables
 Aucun (règle 7).
 
-Voir aussi : [télomères](../../longevite/conditions/telomeres.md).
+Voir aussi : [télomères](../../longevite/conditions/telomeres.md), [rétatrutide](retatrutide.md).
 
 ## Sources
 1. Araj SK et al. *Int J Mol Sci* 2025 — PMID 40141333 — [DOI](https://doi.org/10.3390/ijms26062691)

@@ -9,6 +9,7 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 - **Trétinoïne topique** : seul actif anti-photovieillissement avec plusieurs grands essais [A] ; gain modeste → [Rétinoïdes](peau/actifs/retinoides.md).
 - **Minoxidil topique** (et finastéride sur ordonnance) : références de l'alopécie androgénétique [A] ; effet suspensif → [Minoxidil](cheveux/actifs/minoxidil.md), [Finastéride](cheveux/actifs/finasteride.md).
 - **Créatine + musculation** : petit gain de masse maigre chez l'adulte âgé [A] ; sans entraînement, peu d'effet → [Créatine](complements/actifs/creatine.md).
+- **Sarcopénie** : la musculation (avec équilibre et apport protéique) est le traitement de référence [A] ; aucun médicament autorisé → [Sarcopénie](longevite/conditions/sarcopenie.md).
 - **Protéines et sommeil** : voir [Protéines](complements/actifs/proteines.md) et [Sommeil](mode-de-vie/sommeil.md).
 
 ## Argent gaspillé
@@ -21,6 +22,8 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 - **Metformine, rapamycine « anti-âge »** : aucune donnée humaine de longévité ; la metformine a freiné les gains musculaires dans MASTERS [B] → [Metformine](longevite/actifs/metformine.md), [Rapamycine](longevite/actifs/rapamycine.md).
 - **« Allonger ses télomères » (TA-65, épitalon, kits de mesure)** : télomères génétiquement longs associés à plus de cancers [B] ; TA-65 : petits essais liés au fabricant, sans gain fonctionnel [B] ; épitalon : injectable non autorisé, preuves cellulaires et animales d'une seule équipe [C] → [Télomères](longevite/conditions/telomeres.md), [Épitalon](peptides/injectables/epitalon.md).
 - **Compléments « mitochondries » et antioxydants à forte dose** : CoQ10, MitoQ sans bénéfice fonctionnel net ; vitamines C + E à forte dose bloquent des adaptations mitochondriales à l'entraînement [B] ; l'entraînement reste le levier démontré [A] → [Mitochondries](longevite/conditions/mitochondries.md).
+- **Ashwagandha** : effets sur le stress et le sommeil de certitude faible, atteintes du foie décrites ; l'ANSES recommande de s'en abstenir dans plusieurs populations (2024) → [Ashwagandha](complements/actifs/ashwagandha.md).
+- **Rétatrutide et « peptides » minceur achetés en ligne** : non autorisés, hospitalisations signalées à l'ANSM ; les GLP-1 autorisés (sémaglutide, tirzépatide) n'ont de bénéfice démontré qu'en cas d'obésité ou de maladie cardiovasculaire [A] → [Rétatrutide](peptides/injectables/retatrutide.md), [Sémaglutide et GLP-1](longevite/actifs/semaglutide-et-glp1.md).
 - **Jeûne intermittent pour vieillir** : pas mieux qu'un conseil diététique classique pour le poids [A] ; aucune donnée de longévité humaine → [Jeûne et restriction calorique](mode-de-vie/jeune-intermittent-et-restriction-calorique.md).
 
 ## Actes : à savoir avant
@@ -31,7 +34,7 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 - [Peau](peau/_index.md)
 - [Cerveau](cerveau/_index.md)
 - [Récupération](recuperation/_index.md)
-- [Longévité : metformine, rapamycine, NMN, urolithine A, bilans, télomères, mitochondries, auto-expérimentation…](longevite/_index.md)
+- [Longévité : metformine, rapamycine, NMN, urolithine A, bilans, télomères, mitochondries, sarcopénie, GLP-1, auto-expérimentation…](longevite/_index.md)
 - [Compléments alimentaires](complements/_index.md)
 - [Peptides](peptides/_index.md)
 - [Mode de vie : sommeil, exercice, alimentation, sport en détail (zone 2, HIIT, résistance, myokines)](mode-de-vie/_index.md)

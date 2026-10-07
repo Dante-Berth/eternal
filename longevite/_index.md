@@ -6,6 +6,7 @@ Périmètre : ce qui est proposé pour « ralentir le vieillissement ». Règle 
 - [Bilans biologiques de prévention](conditions/bilans-biologiques.md)
 - [Télomères](conditions/telomeres.md)
 - [Mitochondries](conditions/mitochondries.md)
+- [Sarcopénie](conditions/sarcopenie.md)
 
 ## Actifs
 - [Metformine (usage longévité)](actifs/metformine.md)
@@ -16,6 +17,7 @@ Périmètre : ce qui est proposé pour « ralentir le vieillissement ». Règle 
 - [Spermidine](actifs/spermidine.md)
 - [Resvératrol](actifs/resveratrol.md)
 - [Tadalafil (Cialis)](actifs/tadalafil.md)
+- [Sémaglutide, tirzépatide et GLP-1](actifs/semaglutide-et-glp1.md)
 
 ## Protocoles
 - [Auto-expérimentation (N-of-1)](protocoles/auto-experimentation.md)

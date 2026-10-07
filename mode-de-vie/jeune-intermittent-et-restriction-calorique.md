@@ -42,6 +42,8 @@ Non revérifié ici [?]. Les revues citées décrivent le JI comme une restricti
 ## Sécurité, populations à risque
 Effets indésirables du JI : preuve très incertaine (RR 1,45 vs conseil, IC 0,64-3,28, 7 études) [A, très faible certitude] (PMID 41692034). Troubles du comportement alimentaire, grossesse, diabète traité, sujets âgés dénutris ou sarcopéniques : populations non couvertes par les résumés lus ; avis médical [?].
 
+Voir aussi : [sémaglutide et GLP-1](../longevite/actifs/semaglutide-et-glp1.md).
+
 ## Sources
 - PMID 41692034 — Garegnani L.I. et al., *Cochrane Database Syst Rev* 2026. doi:10.1002/14651858.CD015610.pub2
 - PMID 40367516 — Wu X. et al., *Nutr Rev* 2026. doi:10.1093/nutrit/nuaf056

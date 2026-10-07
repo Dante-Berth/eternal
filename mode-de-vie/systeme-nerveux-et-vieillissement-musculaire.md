@@ -104,6 +104,8 @@ Limites du CAF : en dépit de la méta-analyse, la corrélation avec l'âge est 
 - Faiblesse progressive ou asymétrique, crampes avec fasciculations, chutes répétées, perte de force plus rapide que la masse : médecin, puis neurologue si besoin d'EMG.
 - Avant de reprendre un entraînement intensif après 60 ans avec cardiopathie, diabète ou ostéoporose : avis médical.
 
+Voir aussi : [sarcopénie](../longevite/conditions/sarcopenie.md).
+
 ## Sources
 Références lues contre leur résumé PubMed (MCP) ; chiffres issus des résumés (sources_verifiees: partielle car les textes intégraux n'ont pas été lus et le chapitre sécurité renvoie à d'autres fiches).
 - PMID 26486316 : Piasecki M et al. Age-related neuromuscular changes affecting human vastus lateralis. J Physiol 2016. DOI 10.1113/JP271087.

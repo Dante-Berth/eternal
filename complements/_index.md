@@ -13,6 +13,7 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [Astaxanthine](actifs/astaxanthine.md)
 - [Thé et santé](actifs/the-et-sante.md)
 - [EGCG et extraits de thé vert](actifs/egcg-et-extraits-de-the-vert.md)
+- [Ashwagandha](actifs/ashwagandha.md)
 
 ## Produits
 - [Créapure Nutrimuscle](produits/creatine-creapure-nutrimuscle.md)
