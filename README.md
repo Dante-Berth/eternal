@@ -3,7 +3,7 @@
 Fiches personnelles pour savoir ce qui marche vraiment pour mieux vieillir, et avec quel niveau de preuve. Règles : [CLAUDE.md](CLAUDE.md). Échelle de preuves, sources acceptées et définition d'une fiche terminée : [methodologie.md](methodologie.md).
 
 ## Ce qui marche vraiment
-Synthèse des fiches (détail, chiffres et références dans chacune) ; état au 2026-10-06.
+Synthèse des fiches (détail, chiffres et références dans chacune) ; état au 2026-10-07.
 - **Musculation** : meilleur levier sur la force chez les 60 ans et plus [A, forte hétérogénéité] → [Exercice physique](mode-de-vie/exercice-physique.md). Marche quotidienne et condition cardio-respiratoire : liées à la mortalité, mais en cohortes [B] (association, pas causalité prouvée).
 - **Protection solaire quotidienne** : seul essai long de prévention anti-âge, vieillissement cutané 24 % moindre [B, ECR unique n=903] → [Protection solaire](peau/actifs/protection-solaire.md).
 - **Trétinoïne topique** : seul actif anti-photovieillissement avec plusieurs grands essais [A] ; gain modeste → [Rétinoïdes](peau/actifs/retinoides.md).
@@ -19,6 +19,8 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 - **GHK-Cu topique, Argireline** : surtout in vitro/animal ; pénétration cutanée douteuse ; essais humains petits ou non isolant l'actif [B] → [GHK-Cu](peptides/topiques/ghk-cu.md), [Argireline](peptides/topiques/acetyl-hexapeptide-8.md).
 - **Urolithine A, NMN/NR, spermidine, resvératrol** : les hausses de biomarqueurs (NAD+ sanguin…) ne sont pas des bénéfices cliniques ; urolithine A : deux essais pivots sans résultat sur le critère principal, cosignés par le fabricant ; spermidine : essai de 12 mois négatif [B] ; resvératrol : peut atténuer les gains de l'entraînement chez l'homme âgé [B] → [Longévité](longevite/_index.md).
 - **Metformine, rapamycine « anti-âge »** : aucune donnée humaine de longévité ; la metformine a freiné les gains musculaires dans MASTERS [B] → [Metformine](longevite/actifs/metformine.md), [Rapamycine](longevite/actifs/rapamycine.md).
+- **« Allonger ses télomères » (TA-65, épitalon, kits de mesure)** : télomères génétiquement longs associés à plus de cancers [B] ; TA-65 : petits essais liés au fabricant, sans gain fonctionnel [B] ; épitalon : injectable non autorisé, preuves cellulaires et animales d'une seule équipe [C] → [Télomères](longevite/conditions/telomeres.md), [Épitalon](peptides/injectables/epitalon.md).
+- **Compléments « mitochondries » et antioxydants à forte dose** : CoQ10, MitoQ sans bénéfice fonctionnel net ; vitamines C + E à forte dose bloquent des adaptations mitochondriales à l'entraînement [B] ; l'entraînement reste le levier démontré [A] → [Mitochondries](longevite/conditions/mitochondries.md).
 - **Jeûne intermittent pour vieillir** : pas mieux qu'un conseil diététique classique pour le poids [A] ; aucune donnée de longévité humaine → [Jeûne et restriction calorique](mode-de-vie/jeune-intermittent-et-restriction-calorique.md).
 
 ## Actes : à savoir avant
@@ -29,7 +31,7 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 - [Peau](peau/_index.md)
 - [Cerveau](cerveau/_index.md)
 - [Récupération](recuperation/_index.md)
-- [Longévité : metformine, rapamycine, NMN, urolithine A, bilans…](longevite/_index.md)
+- [Longévité : metformine, rapamycine, NMN, urolithine A, bilans, télomères, mitochondries, auto-expérimentation…](longevite/_index.md)
 - [Compléments alimentaires](complements/_index.md)
 - [Peptides](peptides/_index.md)
 - [Mode de vie : sommeil, exercice, alimentation, sport en détail (zone 2, HIIT, résistance, myokines)](mode-de-vie/_index.md)

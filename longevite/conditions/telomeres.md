@@ -4,7 +4,7 @@ type: condition
 categorie: longevite
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-10-06
+derniere_maj: 2026-10-07
 sources_verifiees: partielle
 ---
 # Télomères
@@ -13,7 +13,7 @@ sources_verifiees: partielle
 - La longueur des télomères leucocytaires (LTL) baisse avec l'âge et prédit faiblement la mortalité en cohorte (HR 1,23 pour le quintile le plus court vs le plus long) [B] ; ce n'est pas un test individuel utile.
 - Randomisation mendélienne : télomères génétiquement plus longs = **plus** de cancers (gliome, poumon, mélanome…), moins de maladie coronaire [B] : « allonger ses télomères » n'est pas un objectif sans risque.
 - Leviers humains : exercice (effet inconstant, très hétérogène), vitamine D 2000 UI/j (+140 pb sur 4 ans, ECR unique) ; oméga-3, méditation, alimentation : non démontré.
-- TA-65 : une méta-analyse annonce un allongement sans gain fonctionnel [A, réserves] ; kits grand public : aucune étude de validité retrouvée [?].
+- TA-65 : quelques petits ECR, souvent liés au fabricant, résultats incohérents (la faible dose allonge, la forte dose non) ; aucun gain fonctionnel démontré [B] ; kits grand public : aucune étude de validité retrouvée [?].
 
 ## Mécanismes
 - Les télomères sont des séquences répétées protégeant les extrémités des chromosomes ; ils raccourcissent à chaque division cellulaire. Quand ils deviennent critiques, la cellule entre en sénescence ou en apoptose. La télomérase (sous-unité catalytique TERT) les rallonge ; elle est active dans les cellules souches et réactivée dans la plupart des cancers. Ces notions de biologie générale ne sont pas re-sourcées ici (pas de référence PubMed lue pour ce paragraphe) [?].
@@ -42,7 +42,7 @@ Limites de la randomisation mendélienne : les instruments génétiques (variant
 | Exercice extrême ou épuisant | raccourcissement (g = -0,44, IC95 -0,83 à -0,03), avec hausse de 8-OHdG et d'IL-6 (31 études) (PMID 41739222) | [A, hétérogène] | non_applicable |
 | Vitamine D3 2000 UI/j | ECR VITAL Telomere (1 031 participants, 4 ans, qPCR) : attrition réduite de 0,14 kb (IC95 0,007-0,27 ; p = 0,039) (PMID 40409468) ; voir [vitamine D](../../complements/actifs/vitamine-d.md) | [B, ECR unique n=1 031] | complément alimentaire |
 | Oméga-3 marins 1 g/j | **aucun effet significatif** sur la LTL à 2 ou 4 ans dans le même essai (PMID 40409468) ; voir [oméga-3](../../complements/actifs/omega-3.md) | [B, ECR unique n=1 031] | complément alimentaire |
-| TA-65 (activateur de télomérase) | méta-analyse de 8 ECR (n = 750, âge moyen 63 ans) : SMD 0,47 (0,31-0,62) sur la LTL, mais **pas de gain** de fragilité (SMD 0,09, p = 0,15) ni d'inflammation ; essais financés par l'industrie : effet plus grand (0,63 vs 0,40) ; effets digestifs légers, pas d'événement grave à 12 mois (PMID 41286474) | [A, réserves : biais industriel, source unique, aucune réplique lue] | statut non vérifié [?] |
+| TA-65 (activateur de télomérase, dérivé d'astragale) | **ECR indexés dans PubMed** (recherche du 2026-10-07) : 4 essais, ~285 participants. (1) 117 sujets de 53-87 ans, 12 mois : la **faible** dose allonge la LTL (+530 ± 180 pb vs −290 pb sous placebo), la **forte** dose non significative ; auteurs liés au fabricant T.A. Sciences (PMID 26950204). (2) Syndrome métabolique, croisé n = 40, 12 semaines : HDL plus haut, TNF-α plus bas ; LTL non rapportée dans le résumé (PMID 29546832). (3) Post-infarctus > 65 ans, n = 90, 12 mois : **critère principal négatif** (lymphocytes CD8+ TEMRA inchangés) ; lymphocytes totaux et hsCRP (−62 %) améliorés en critères secondaires (PMID 37086366). (4) DMLA débutante, n = 38, pilote : sensibilité maculaire +0,97 dB (PMID 26869760). La méta-analyse de 2025 annonce **8 ECR et 750 participants** (SMD 0,47 sur la LTL, aucun gain de fragilité ni d'inflammation, effet plus fort dans les essais industriels) (PMID 41286474) : effectif non retrouvé dans les essais indexés, essais inclus non identifiables dans le résumé ; à considérer avec prudence | [B, petits ECR, conflits d'intérêts, dose-réponse inversée] | statut non vérifié [?] |
 | Méditation | revue systématique : 2 ECR et 3 cas-témoins, résultats positifs mais non tous significatifs, « effet incertain » (PMID 34020720) | [B] | non_applicable |
 | Alimentation méditerranéenne | aucun ECR sur la LTL retenu. Randomisation mendélienne de 38 phénotypes alimentaires : vin (blanc/champagne, rouge) associé à des télomères plus courts, noix à des télomères plus longs, rien d'autre (PMID 41305752) | [B, génétique ; un seul article, revue par les pairs de qualité inconnue] | non_applicable |
 | Aliments ultra-transformés | aucune donnée retenue | [?] | non_applicable |
@@ -65,7 +65,7 @@ Pas de protocole « télomères » : aucun levier n'a de bénéfice clinique dé
 
 ## Mythes marketing démontés
 - **« Kit de mesure des télomères = âge biologique »** : la mesure varie selon la méthode et le laboratoire (PMID 28593741, 34083495) ; prédiction individuelle de santé non validée [?]. Prix et marques de kits non relevés pour cette fiche.
-- **« TA-65 rajeunit »** : la méta-analyse retrouve un allongement de la LTL mais aucun bénéfice fonctionnel ou inflammatoire, et un effet plus fort dans les essais industriels (PMID 41286474) [A, réserves].
+- **« TA-65 rajeunit »** : l'essai pivot sur les télomères (n = 117) trouve un allongement avec la faible dose mais pas avec la forte, ce qui ne ressemble pas à un effet pharmacologique robuste (PMID 26950204) ; l'essai post-infarctus manque son critère principal (PMID 37086366) ; la méta-analyse de 2025 ne trouve aucun bénéfice fonctionnel (PMID 41286474) [B].
 - **« Télomères longs = longévité »** : le MR associe télomères longs à plus de cancers (PMID 28241208, 41668119).
 - **« Le vin rouge protège les télomères »** : c'est l'inverse dans une étude de randomisation mendélienne (PMID 41305752) [B].
 - **« Exercice intense = télomères plus longs »** : l'exercice épuisant est associé à un raccourcissement (PMID 41739222).
@@ -77,14 +77,18 @@ Pas de protocole « télomères » : aucun levier n'a de bénéfice clinique dé
 
 ## Quand consulter
 - Anémie inexpliquée, fibrose pulmonaire, cirrhose précoce ou antécédents familiaux : des télomèropathies existent (mutations de TERT, etc.) et se diagnostiquent par flow-FISH en centre spécialisé (PMID 28593741, usage hématologique) ; pas via un kit grand public.
-- Avant toute prise de TA-65 ou de produit « anti-télomérase » avec antécédent de cancer.
+- Avant toute prise de TA-65 ou de produit « activateur de télomérase » avec antécédent de cancer.
 
 ## Sources
 - PMID 40642293, Sun L et al., exercice, télomères et télomérase, méta-analyse d'ECR, Front Physiol 2025, doi:10.3389/fphys.2025.1627292 (résumé relu).
 - PMID 38194261, Sánchez-González JL et al., JMIR Public Health Surveill 2024, doi:10.2196/46019 (résumé relu).
 - PMID 39846264, Sánchez-González JL et al., revue parapluie, JMIR Aging 2025, doi:10.2196/64539 (résumé relu).
 - PMID 41739222, Bao Z et al., exercice épuisant et biomarqueurs du vieillissement, Biogerontology 2026, doi:10.1007/s10522-026-10411-6 (résumé relu).
-- PMID 41286474, Su X et al., TA-65, Cell Biol Toxicol 2025, doi:10.1007/s10565-025-10115-6 (résumé relu).
+- PMID 41286474, Su X et al., TA-65, Cell Biol Toxicol 2025, doi:10.1007/s10565-025-10115-6 (résumé relu ; effectif total incohérent avec les ECR indexés, voir tableau).
+- PMID 26950204, Salvador L et al., TA-65 et télomères, Rejuvenation Res 2016, doi:10.1089/rej.2015.1793 (résumé relu).
+- PMID 29546832, Fernandez ML et al., TA-65 et syndrome métabolique, Curr Pharm Des 2018, doi:10.2174/1381612824666180316114832 (résumé relu).
+- PMID 37086366, Bawamia B et al., TA-65 après infarctus, Geroscience 2023, doi:10.1007/s11357-023-00794-6 (résumé relu).
+- PMID 26869760, Dow CT, Harley CB, TA-65 et DMLA, Clin Ophthalmol 2016, doi:10.2147/OPTH.S100042 (résumé relu).
 - PMID 40409468, Zhu H et al., VITAL Telomere, Am J Clin Nutr 2025, doi:10.1016/j.ajcnut.2025.05.003 (résumé relu).
 - PMID 28459963, Mons U et al., LTL et mortalité, Am J Epidemiol 2017, doi:10.1093/aje/kww210 (résumé relu).
 - PMID 28241208, Haycock PC et al., MR télomères et cancers, JAMA Oncol 2017, doi:10.1001/jamaoncol.2016.5945 (résumé relu).

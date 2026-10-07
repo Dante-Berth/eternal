@@ -69,6 +69,8 @@ Méta-régression de 353 articles (5 973 participants, mitochondries) : gains si
 ## Quand consulter un médecin
 Avant de démarrer si sédentaire de longue date et d'âge moyen ou plus, diabète, hypertension, maladie cardiaque connue, antécédents familiaux de mort subite, ou traitements bêta-bloquants (la FC cible n'est alors plus fiable). Un test d'effort avec mesure des échanges gazeux est la seule façon d'établir ses seuils [?, non lu en détail].
 
+Voir aussi : [mitochondries et vieillissement](../longevite/conditions/mitochondries.md).
+
 ## Sources
 Résumés lus via PubMed MCP. Les chiffres sont ceux des résumés.
 - PMID 39390310 : Mølmen KS et al. Exercise Training on Mitochondrial and Capillary Growth in Human Skeletal Muscle, méta-régression.

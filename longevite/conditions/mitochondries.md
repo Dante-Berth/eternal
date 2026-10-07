@@ -4,7 +4,7 @@ type: condition
 categorie: longevite
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-06
+derniere_maj: 2026-10-07
 sources_verifiees: partielle
 ---
 # Mitochondries et vieillissement
@@ -25,7 +25,7 @@ sources_verifiees: partielle
 | Levier | Résultat humain | Preuve | Statut FR |
 |---|---|---|---|
 | Entraînement : endurance, HIIT, sprints | méta-régression (353 études mitochondries, 5 973 participants au total) : contenu mitochondrial +23 ± 5 % (endurance), +27 ± 5 % (HIIT), +27 ± 7 % (SIT) ; fréquence 6 > 4 > 2 séances/semaine ; par heure d'exercice, SIT ~2,3 fois plus efficace que HIIT, ~3,9 fois plus que l'endurance (PMID 39390310). Voir [HIIT et zone 5](../../mode-de-vie/hiit-et-zone-5-vo2max.md), [zone 2](../../mode-de-vie/zone-2-et-endurance.md) | [A, méta-régression de petites études] | non_applicable |
-| Entraînement en résistance | non inclus dans la méta-régression ; aucune donnée mitochondriale relue ici | [?] | non_applicable |
+| Entraînement en résistance | non inclus dans la méta-régression ; effet de la musculation seule sur le contenu mitochondrial : aucune méta-analyse relue [?]. Ajouter de la musculation à l'endurance (entraînement concurrent) **ne freine pas** les marqueurs mitochondriaux (citrate synthase, respiration état 3, ARNm de PGC-1α) par rapport à l'endurance seule ; le VO2max progresse moins seulement si la part d'endurance est réduite, chez les non-entraînés (méta-analyse, PMID 42732577) | [A, méta-analyse, nombre d'études non donné dans le résumé] | non_applicable |
 | Restriction calorique | ECR n = 36, 6 mois : ADN mitochondrial musculaire +35 ± 5 % (CR) et +21 ± 4 % (CR + exercice), expression de PPARGC1A, TFAM, SIRT1 en hausse ; activité de la citrate synthase, de la HADH et de la COX II **inchangée** (PMID 17341128). CALERIE (12 % de CR sur 2 ans, 90 participants, transcriptome musculaire) : gènes de biogenèse mitochondriale modulés ; qualité musculaire préservée (PMID 37823711) | [B] | non_applicable |
 | Jeûne intermittent | voir [jeûne intermittent et restriction calorique](../../mode-de-vie/jeune-intermittent-et-restriction-calorique.md) ; aucune mesure mitochondriale lue dans cette fiche | [?] | non_applicable |
 | Urolithine A | signatures de biomarqueurs, critères principaux manqués dans les deux essais pivots ; voir [urolithine A](../actifs/urolithine-a.md) | [B] | non_autorise (voir fiche) |
@@ -36,8 +36,9 @@ sources_verifiees: partielle
 | L-carnitine | voir [L-carnitine](../../complements/actifs/l-carnitine.md) ; effet mitochondrial non revu ici | [?] | voir fiche |
 | PQQ | aucun ECR sur la fonction mitochondriale retenu ; un ECR de 60 jeunes sportifs (20 mg PQQ avant un test d'effort) ne mesure que l'intéroception (PMID 41651893) | [?] | statut non vérifié |
 | Acide alpha-lipoïque | aucun ECR sur la fonction mitochondriale chez l'adulte sain retenu ; méta-analyses retrouvées sur autres critères (fertilité masculine, PMID 40327515) | [?] | statut non vérifié |
+| Antioxydants à forte dose (vitamine C 1 g + vitamine E 235-400 mg ou 400 UI/j) pendant l'entraînement | **Effet inverse de l'objectif.** ECR en double aveugle, 54 jeunes adultes, 11 semaines d'endurance : COX4 +59 % et PGC-1α +19 % sous placebo, **pas de hausse** sous vitamines C+E ; VO2max (+8 %) et performance identiques dans les deux groupes (PMID 24492839). ECR, 39 hommes, 4 semaines : le gain de sensibilité à l'insuline et la hausse de PGC-1α induits par l'exercice ne surviennent qu'**en l'absence** d'antioxydants (PMID 19433800). ECR n = 11 : citrate synthase, COX IV et VO2pic non affectés, mais hausse de SOD2 et de TFAM bloquée (PMID 26482865) | [B, petits ECR concordants sur les marqueurs, pas sur la performance] | complément alimentaire |
 | Vitamines B, oméga-3 | aucune donnée mitochondriale humaine lue ; voir [oméga-3](../../complements/actifs/omega-3.md) | [?] | complément alimentaire |
-| Froid / chaleur | ECR de 12 hommes entraînés : 3 h à 7 °C ou 33 °C sans effet sur l'expression des gènes de biogenèse mitochondriale musculaire (PMID 28177744) ; exercice nécessaire pour observer des différences. Données animales sur le froid : surexpression de complexes mitochondriaux, mais stress oxydant accru (PMID 42464793) | [B] pour l'humain ; [C] pour l'animal | non_applicable |
+| Froid / chaleur | ECR de 12 hommes entraînés : 3 h à 7 °C ou 33 °C sans effet sur l'expression des gènes de biogenèse mitochondriale musculaire (PMID 28177744) ; exercice nécessaire pour observer des différences. Données animales sur le froid : surexpression de complexes mitochondriaux, mais stress oxydant accru (PMID 42464793) | [B] pour l'humain ; [C] pour l'animal (revue de 5 études chez le rat) | non_applicable |
 | Sommeil | aucune donnée mitochondriale humaine lue ; voir [sommeil](../../mode-de-vie/sommeil.md) | [?] | non_applicable |
 
 ## Marqueurs mesurables en pratique
@@ -55,13 +56,14 @@ Aucun complément n'est un prérequis ; aucune posologie de complément n'est re
 ## Erreurs fréquentes
 - Acheter un complément pour « les mitochondries » avant d'avoir une pratique d'endurance régulière.
 - Confondre hausse d'un biomarqueur (NAD+, expression génique, CoQ10 sanguine) et amélioration de la fonction.
-- Cumuler antioxydants et entraînement : MitoQ n'a pas modifié les réponses à l'exercice, mais l'effet des antioxydants à fortes doses sur l'adaptation à l'entraînement n'est pas revu ici [?].
+- Prendre des antioxydants à forte dose (vitamines C + E) autour de l'entraînement : ils bloquent la hausse des marqueurs de biogenèse mitochondriale et le gain de sensibilité à l'insuline dans deux ECR (PMID 24492839, 19433800) [B]. MitoQ, antioxydant ciblé, n'a pas modifié les réponses redox à l'exercice (PMID 41308251) [B].
 
 ## Mythes marketing démontés
 - **« Booster ses mitochondries »** : pas de test grand public validé ; la méthode qui fonctionne est l'entraînement (PMID 39390310).
 - **« CoQ10 = énergie »** : la CoQ10 sanguine monte, la performance reste petite et instable (PMID 41457257).
 - **« MitoQ antioxydant ciblé inverse le vieillissement musculaire »** : bénéfice chez la souris âgée [C], pas de bénéfice convaincant chez l'adulte âgé en bonne santé (PMID 41733122, 41308251).
 - **« NAD+ restaure les mitochondries »** : voir [NMN et NAD](../actifs/nmn-et-nad.md) ; hausse sanguine sans hausse musculaire dans les essais cités par la fiche.
+- **« Les antioxydants protègent les mitochondries »** : à forte dose pendant l'entraînement, les vitamines C + E suppriment une partie des adaptations mitochondriales (PMID 24492839) [B]. Le stress oxydant transitoire de l'exercice fait partie du signal d'adaptation (hypothèse de « mitohormèse » des auteurs, PMID 19433800).
 - **« Froid et sauna pour les mitochondries »** : pas d'effet de l'exposition passive en 3 h (PMID 28177744).
 
 ## Ce que peu de gens savent (sourcé uniquement)
@@ -84,6 +86,10 @@ Aucun complément n'est un prérequis ; aucune posologie de complément n'est re
 - PMID 42420763, Stute NL et al., MitoQ et reins, Am J Physiol Renal Physiol 2026, doi:10.1152/ajprenal.00174.2026 (résumé relu).
 - PMID 28177744, Zak RB et al., chaud et froid, Appl Physiol Nutr Metab 2017, doi:10.1139/apnm-2016-0415 (résumé relu).
 - PMID 42464793, Quiblier SPH et al., hypoxie et froid chez le rat, Animal Model Exp Med 2026, doi:10.1002/ame2.70248 (résumé relu).
+- PMID 24492839, Paulsen G et al., vitamines C et E et endurance, J Physiol 2014, doi:10.1113/jphysiol.2013.267419 (résumé relu).
+- PMID 19433800, Ristow M et al., antioxydants et effets de l'exercice, PNAS 2009, doi:10.1073/pnas.0903485106 (résumé relu).
+- PMID 26482865, Morrison D et al., vitamines C et E et entraînement, Free Radic Biol Med 2015, doi:10.1016/j.freeradbiomed.2015.10.412 (résumé relu).
+- PMID 42732577, Zhao YC et al., entraînement concurrent, J Sports Sci 2026, doi:10.1080/02640414.2026.2732611 (résumé relu).
 - PMID 41651893, Zhao C et al., PQQ et NMN, Sci Rep 2026, doi:10.1038/s41598-025-34191-0 (résumé relu).
 - PMID 40327515, Pires IZ et al., acide alpha-lipoïque et spermatozoïdes, Int Braz J Urol 2025, doi:10.1590/S1677-5538.IBJU.2024.0614 (résumé relu).
 - Fiches du repo : [urolithine A](../actifs/urolithine-a.md), [NMN et NAD](../actifs/nmn-et-nad.md), [créatine](../../complements/actifs/creatine.md), [L-carnitine](../../complements/actifs/l-carnitine.md).

@@ -95,6 +95,8 @@ Top 3 selon les critères de CLAUDE.md (preuve de l'actif, concentration, prix, 
 3. [Oméga 3 Epax Nutrimuscle](../produits/omega-3-epax-nutrimuscle.md) : EPA:DHA 2:1, ≈ 0,45 €/g d'EPA+DHA ; dose de l'étiquette > 1 g/j pour 2 capsules ou plus.
 4. Manger du poisson gras 2 fois par semaine : pas un produit, mais aucune donnée ne montre qu'un complément fasse mieux chez le sujet sain [?] ; voir [alimentation](../../mode-de-vie/alimentation.md).
 
+Voir aussi : [télomères](../../longevite/conditions/telomeres.md) (essai VITAL Telomere), [auto-expérimentation](../../longevite/protocoles/auto-experimentation.md).
+
 ## Sources
 - PMID 32114706 — Abdelhamid AS et al., *Cochrane Database Syst Rev* 2020 (prévention cardiovasculaire). doi:10.1002/14651858.CD003177.pub5
 - PMID 34612056 — Gencer B et al., *Circulation* 2021 (fibrillation atriale). doi:10.1161/CIRCULATIONAHA.121.055654

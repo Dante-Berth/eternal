@@ -53,6 +53,8 @@ Non applicable. Fréquence et contenu : décision médicale.
 ## Quand consulter
 Tout bilan sur indication clinique ; antécédents familiaux cardiovasculaires précoces (pour la Lp(a) et les lipides) ; symptômes.
 
+Voir aussi : [télomères](telomeres.md) (kits de mesure), [auto-expérimentation](../protocoles/auto-experimentation.md) (variation biologique, changement minimal détectable).
+
 ## Sources
 - PMID 31591002 — ESC/EAS Guidelines dyslipidaemias 2019, *Atherosclerosis* 2019. doi:10.1016/j.atherosclerosis.2019.08.014 (résumé non disponible).
 - PMID 37188555 — Kronenberg F et al., *Atherosclerosis* 2023. doi:10.1016/j.atherosclerosis.2023.04.012

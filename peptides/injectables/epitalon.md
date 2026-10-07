@@ -4,7 +4,7 @@ type: actif
 categorie: peptides
 preuve_globale: C
 statut_fr: non_autorise
-derniere_maj: 2026-10-06
+derniere_maj: 2026-10-07
 sources_verifiees: partielle
 ---
 # Épitalon (épithalone, Ala-Glu-Asp-Gly)
@@ -14,7 +14,7 @@ sources_verifiees: partielle
 - Les « preuves » de longévité sont **animales** : chez la souris SHR, l'épitalon n'a **pas modifié la durée de vie moyenne** ; il a augmenté de 12,3 % la durée de vie maximale [C] (PMID 14501183). Pas d'essai de durée de vie chez l'humain [?].
 - Les données de survie humaines citées en ligne portent sur l'**épithalamine** (extrait), pas sur l'épitalon, dans des essais de la même équipe, sur de petites cohortes de patients coronariens russes/ukrainiens [B]. Aucun ECR indépendant sur l'épitalon trouvé dans PubMed.
 - « Rallonge les télomères » : démontré **in vitro** (fibroblastes fœtaux, lignées) [D]. Aucune donnée humaine sur la longueur des télomères [?].
-- Non autorisé en France (ni médicament, ni complément) ; marché gris sans contrôle de qualité.
+- Non autorisé en France (ni médicament, ni complément) ; marché gris sans contrôle de qualité. Aux États-Unis, la FDA l'a classé en 2023 parmi les substances à « risques de sécurité significatifs » pour la préparation magistrale (immunogénicité, impuretés, aucune donnée de sécurité humaine).
 
 ## Mécanisme proposé
 - **Régulation pinéale / mélatonine** : l'épitalon est présenté comme normalisant la synthèse de mélatonine ; la revue de 2025 note qu'un effet direct sur la synthèse de mélatonine est décrit, mais qu'on ne sait pas si c'est le mécanisme unique (PMID 40141333) [C] ; effet sur la mélatonine chez l'humain : aucune donnée contrôlée trouvée [?].
@@ -29,10 +29,10 @@ sources_verifiees: partielle
 | Durée de vie, souris SHR femelles (n=54 par groupe) | Durée de vie moyenne **inchangée** ; durée de vie maximale +12,3 % ; +13,3 % pour les 10 % de survivantes les plus âgées ; leucémies ÷6, tumeurs totales inchangées ; essai de l'équipe d'Anisimov/Khavinson | [C] (PMID 14501183) |
 | Durée de vie, mouches, rongeurs, avec **épithalamine** (extrait, pas l'épitalon) | Durée de vie moyenne +11 à 31 % selon l'espèce (drosophile, souris SHR et C3H/Sn, rats) ; mortalité inchangée chez les SHR | [C] (PMID 9701766) |
 | Revue de l'équipe sur l'épitalon (souris, drosophile, singes rhésus âgés) | Allégations de hausse de durée de vie et de rétablissement des rythmes mélatonine/cortisol ; revue d'auteur, chiffres non vérifiés ici | [C, revue de l'équipe] (PMID 12374906) |
-| Survie humaine, patients coronariens âgés, **épithalamine** (extrait) | ECR 12 ans : mortalité totale −28 % vs témoin, mortalité cardiovasculaire ÷2 ; effectifs non précisés dans le résumé ; essai cosigné par Khavinson ; la publication de suivi à 15 ans porte sur 39 + 40 patients | [B, ECR de petite taille, non indépendant] (PMID 17426848, PMID 22451889) |
+| Survie humaine, patients coronariens âgés, **épithalamine** (extrait) | ECR 12 ans : mortalité totale −28 % vs témoin, mortalité cardiovasculaire ÷2 ; effectifs non précisés dans le résumé ; essai cosigné par Khavinson. La publication « 15 ans » (mêmes auteurs, même population de coronariens à « vieillissement accéléré ») porte sur 39 + 40 patients ; il s'agit très probablement de la **même cohorte**, pas d'un second essai. Son titre PubMed parle d'un peptide de l'« hypophyse » (pituitary) alors que le résumé décrit l'épithalamine, extrait pinéal : erreur de titre | [B, un seul petit ECR, non indépendant] (PMID 17426848, PMID 22451889) |
 | Survie humaine, 266 sujets âgés, **épithalamine ± thymaline** | Mortalité ÷1,6 à ÷1,8 avec l'épithalamine seule ; tout le bénéfice annoncé vient d'une publication de l'équipe elle-même ; extrapolation à l'épitalon non démontrée | [B, non indépendant] (PMID 14523363) |
 | Rétinite pigmentaire, **épitalon** (humain) | « Effet clinique positif dans 90 % des cas » ; essai contrôlé non randomisé selon la classification PubMed, effectif non donné dans le résumé ; auteurs de l'équipe | [B, non indépendant] (PMID 12195242) |
-| Télomères humains in vivo | Aucune étude identifiée | [?] |
+| Télomères humains in vivo | Aucune étude identifiée (PubMed « epitalon OR epithalamin » + « telomere », recherche du 2026-10-07 : seules des études cellulaires et des revues de l'équipe) | [?] |
 | Cancer du sein (rongeurs) | Revue : l'épitalon inhibe la cancérogenèse mammaire chez le rongeur ; revue de Anisimov, auteur du modèle | [C] (PMID 12791421) |
 | Sommeil, mélatonine, cognition, peau, cheveux (humain) | Aucune donnée contrôlée trouvée | [?] |
 
@@ -45,7 +45,7 @@ Sans objet (règle 7 : pas de posologie). Les études in vitro utilisent des con
 - **France / UE** : aucune autorisation de mise sur le marché ni statut de complément alimentaire trouvés ; pas de fiche dans les bases consultées (recherche non exhaustive : BDPM et base EMA non interrogées depuis cette session) [?]. Un peptide injectable de ce type est, en pratique, un produit non autorisé.
 - **ANSM** : la mise en garde « “Peptides” vendus en ligne : ne les utilisez pas, ils peuvent être dangereux » (2026-07-02, mise à jour 2026-08-31) cite comme exemples le rétatrutide, le BP180, le TB500, le GH, le GHK-Cu, le BPC-157, le NAD+, « etc. » ; l'épitalon ne figure pas dans la liste d'exemples reprise dans [TB-500](tb-500.md) et [BPC-157](bpc-157.md) ; le message général (produits non évalués, non autorisés) s'applique à l'ensemble des « peptides » vendus en ligne (ANSM, consulté 2026-10-03 via les fiches du dépôt ; page non relue pour cette fiche).
 - **AMA** : statut de l'épitalon sur la Liste des interdictions 2026 **non vérifié** (liste non consultée pour cette fiche) [?]. Pour un sportif, un peptide non autorisé relève de la clause S0 (substances non approuvées) ou d'une catégorie voisine : à confirmer sur la liste de l'année avant toute décision. Détention : voir l'arrêté cité dans [TB-500](tb-500.md), dont la liste n'a pas été relue pour l'épitalon [?].
-- **USA** : la revue de pharmacie de 2026 mentionne l'épitalon parmi les peptides examinés par le comité consultatif de la FDA sur la préparation magistrale (PCAC) ; conclusion non extraite du résumé (PMID 42752426) [?].
+- **USA** : la FDA a placé l'épitalon en **catégorie 2** des substances nominées pour la préparation magistrale (« risques de sécurité significatifs ») le 29 septembre 2023 ; motif : risque d'immunogénicité lié à l'agrégation et aux impuretés peptidiques, et absence de données de sécurité pour la voie proposée (« l'agence ne dispose pas d'informations suffisantes pour savoir si le produit nuirait à l'humain »). Sur la page mise à jour le 2026-04-22, l'épitalon figure parmi les substances dont la nomination a été **retirée** par le demandeur, avec BPC-157, GHK-Cu, TB-4 fragment et d'autres : ce retrait est procédural, ce n'est **pas** une autorisation ni une levée des réserves de sécurité (FDA, « Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks », consulté le 2026-10-07). La revue de pharmacie de 2026 discute ces recommandations du PCAC ; conclusion non extraite du résumé (PMID 42752426).
 
 ## Sécurité, interactions, incompatibilités
 - Souris : pas d'effet sur le poids ni la prise alimentaire dans l'étude de longue durée ; les auteurs en concluent « la sécurité de l'administration prolongée chez la souris » (PMID 14501183) [C]. Conclusion des auteurs qui ont conçu la molécule ; non transposable à l'humain.
@@ -72,6 +72,8 @@ Sans objet (règle 7 : pas de posologie). Les études in vitro utilisent des con
 ## Produits notables
 Aucun (règle 7).
 
+Voir aussi : [télomères](../../longevite/conditions/telomeres.md).
+
 ## Sources
 1. Araj SK et al. *Int J Mol Sci* 2025 — PMID 40141333 — [DOI](https://doi.org/10.3390/ijms26062691)
 2. Anisimov VN et al. *Biogerontology* 2003 — PMID 14501183 — [DOI](https://doi.org/10.1023/a:1025114230714)
@@ -92,5 +94,6 @@ Aucun (règle 7).
 17. Janvier S et al. *Talanta* 2018 — PMID 30029448 — [DOI](https://doi.org/10.1016/j.talanta.2018.06.023)
 18. Reichel C et al. *Drug Test Anal* 2019 — PMID 31758732 — [DOI](https://doi.org/10.1002/dta.2741)
 19. ANSM, « “Peptides” vendus en ligne : ne les utilisez pas, ils peuvent être dangereux », 2026-07-02, mis à jour 2026-08-31 — https://ansm.sante.fr/actualites/peptides-vendus-en-ligne-ne-les-utilisez-pas-ils-peuvent-etre-dangereux (consulté le 2026-10-03, via les fiches du dépôt)
+20. FDA, « Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks », mis à jour 2026-04-22 — https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks (consulté le 2026-10-07)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

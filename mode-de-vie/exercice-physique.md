@@ -96,6 +96,8 @@ Aérobie, renforcement, équilibre, danse, HIIT, multicomposante. Aucun statut r
 ## À approfondir
 Mécanismes ; consignes HAS/ANSES ; zone 2 vs HIIT sur critères durs ; essais randomisés de longue durée sur la mortalité (rares, ex. Generation 100 non recherché) ; Cochrane sur l'entraînement en résistance chez le senior (recherche sans résultat exploitable ici).
 
+Voir aussi : [télomères](../longevite/conditions/telomeres.md), [mitochondries](../longevite/conditions/mitochondries.md), [auto-expérimentation](../longevite/protocoles/auto-experimentation.md) (répondeurs et non-répondeurs).
+
 ## Sources
 - PMID 42570706 — Ohta T. et al., *Ageing Res Rev* 2026 (force spécifique, 41 ECR). doi:10.1016/j.arr.2026.103271
 - PMID 42712944 — Gou et al., *Front Med (Lausanne)* 2026 (exercice, femmes sarcopéniques, NMA). doi:10.3389/fmed.2026.1938860

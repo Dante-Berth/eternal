@@ -75,6 +75,8 @@ Avantage du HIIT sur le VO2max faible mais répété ; équivalence sur tension,
 ## Quand consulter un médecin
 Avant tout HIIT si : sédentaire de longue date et d'âge moyen ou plus (seuil d'âge non sourcé ici), maladie cardiovasculaire, diabète, hypertension, antécédents familiaux de mort subite, palpitations, malaise à l'effort. Arrêt immédiat et avis urgent devant douleur thoracique, syncope ou dyspnée disproportionnée. Un test d'effort médical est le moyen de mesurer VO2max et de dépister une ischémie.
 
+Voir aussi : [mitochondries et vieillissement](../longevite/conditions/mitochondries.md).
+
 ## Sources
 - PMID 35234025 : Coletti C et al., Eur J Transl Myol 2022, [DOI](https://doi.org/10.4081/ejtm.2022.10416) (revue, réinnervation).
 - PMID 38123165 : Soendenbroe C et al., J Cachexia Sarcopenia Muscle 2023, [DOI](https://doi.org/10.1002/jcsm.13405).
