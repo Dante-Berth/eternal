@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Graphe des fiches</title>
+<style>
+:root{--bg:#f7f7f8;--fg:#1d1d1f;--muted:#6b6b72;--panel:#fff;--line:#d7d7dd;--edge:rgba(60,60,75,.16);--edgehi:rgba(25,25,35,.7);--dash:rgba(150,90,200,.45);--halo:#111}
+@media (prefers-color-scheme:dark){:root{--bg:#131316;--fg:#ececf0;--muted:#9c9ca6;--panel:#1c1c21;--line:#33333b;--edge:rgba(225,225,240,.12);--edgehi:rgba(245,245,255,.8);--dash:rgba(200,150,255,.5);--halo:#fff}}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--fg);display:flex;flex-direction:column}
+header{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--panel)}
+header h1{font-size:15px;margin:0 6px 0 0}
+input[type=search]{font:inherit;padding:4px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);width:200px;max-width:100%}
+.groupe{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.groupe span.lbl{color:var(--muted);font-size:12px;margin-right:2px}
+.puce{display:inline-flex;align-items:center;gap:5px;font-size:12px;padding:2px 8px;border:1px solid var(--line);border-radius:999px;cursor:pointer;user-select:none;background:var(--bg);color:var(--fg)}
+.puce i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.puce.off{opacity:.35}
+label.opt{font-size:12px;color:var(--muted);display:flex;gap:4px;align-items:center;cursor:pointer}
+select{font:inherit;font-size:12px;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:2px 4px}
+main{flex:1;display:flex;min-height:0}
+#zone{flex:1;min-width:0;position:relative}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+aside{width:340px;max-width:42vw;overflow:auto;border-left:1px solid var(--line);padding:12px 14px;background:var(--panel)}
+aside h2{font-size:16px;margin:0 0 4px}
+aside h3{font-size:13px;margin:14px 0 4px;color:var(--muted);font-weight:600}
+aside .meta{font-size:12px;color:var(--muted)}
+aside ul{list-style:none;padding:0;margin:0}
+aside li button{all:unset;cursor:pointer;display:block;padding:2px 0;font-size:13px}
+aside li button:hover{text-decoration:underline}
+aside a{color:inherit}
+.badge{display:inline-block;font-size:11px;font-weight:600;padding:0 6px;border-radius:4px;color:#fff;margin-right:4px}
+@media (max-width:720px){main{flex-direction:column}aside{width:auto;max-width:none;height:42vh;border-left:0;border-top:1px solid var(--line)}input[type=search]{width:100%}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Graphe des fiches</h1>
+  <input type="search" id="q" placeholder="Chercher une fiche…">
+  <div class="groupe" id="cats"><span class="lbl">Catégories</span></div>
+  <div class="groupe" id="preuves"><span class="lbl">Preuve</span></div>
+  <label class="opt">Couleur <select id="couleur"><option value="cat">catégorie</option><option value="preuve">preuve</option></select></label>
+  <label class="opt"><input type="checkbox" id="communs"> PMID communs (pointillés)</label>
+</header>
+<main>
+  <div id="zone"><canvas id="c"></canvas></div>
+  <aside id="panneau"></aside>
+</main>
+<script>
+const D = /*DONNEES*/null;
+const COUL = {cerveau:'#4e79a7',cheveux:'#f28e2b',complements:'#59a14f',longevite:'#e15759','mode-de-vie':'#76b7b2',peau:'#d4b106',peptides:'#b07aa1',recuperation:'#ff8fa0',sexualite:'#9c755f'};
+const PREUVE = {A:'#2e7d32',B:'#7cb342',C:'#f9a825',D:'#ef6c00',M:'#c62828','?':'#9e9e9e'};
+const AUTRES = ['#17becf','#bcbd22','#8c564b','#e377c2','#7f7f7f'];
+
+const noeuds = D.noeuds.map(n => ({...n, out:[], in:[], com:[]}));
+const parId = new Map(noeuds.map(n => [n.id, n]));
+const liens = D.liens.map(l => ({s:parId.get(l.s), t:parId.get(l.t)}));
+const communs = D.communs.map(l => ({s:parId.get(l.s), t:parId.get(l.t), n:l.n}));
+liens.forEach(l => { l.s.out.push(l.t); l.t.in.push(l.s); });
+communs.forEach(l => { l.s.com.push([l.t, l.n]); l.t.com.push([l.s, l.n]); });
+const cats = [...new Set(noeuds.map(n => n.cat))].sort();
+cats.forEach((c, i) => { if (!COUL[c]) COUL[c] = AUTRES[i % AUTRES.length]; });
+noeuds.forEach(n => n.r = 6 + Math.sqrt(n.in.length) * 3);
+
+// --- État de l'interface ---
+const catsOff = new Set(), preuvesOff = new Set();
+let requete = '', modeCouleur = 'cat', voirCommuns = false, choisi = null, survol = null;
+let glisse = null, pan = null, bouge = false;
+const visible = n => !catsOff.has(n.cat) && !preuvesOff.has(n.preuve);
+const couleur = n => modeCouleur === 'cat' ? COUL[n.cat] : (PREUVE[n.preuve] || '#999');
+
+// --- Disposition : forces simples, regroupement doux par catégorie ---
+const centres = {};
+cats.forEach((c, i) => { const a = 2 * Math.PI * i / cats.length; centres[c] = {x: 360 * Math.cos(a), y: 360 * Math.sin(a)}; });
+noeuds.forEach(n => { const c = centres[n.cat]; n.x = c.x + (Math.random() - .5) * 120; n.y = c.y + (Math.random() - .5) * 120; n.vx = n.vy = 0; });
+let alpha = 1;
+function pas() {
+  const vis = noeuds.filter(visible);
+  for (let i = 0; i < vis.length; i++) {
+    const a = vis[i];
+    for (let j = i + 1; j < vis.length; j++) {
+      const b = vis[j];
+      const dx = b.x - a.x, dy = b.y - a.y, d2 = dx * dx + dy * dy + .01;
+      if (d2 > 360000) continue;
+      let f = 900 / d2 * alpha;
+      const min = a.r + b.r + 6;
+      if (d2 < min * min) f += .08;
+      a.vx -= dx * f; a.vy -= dy * f; b.vx += dx * f; b.vy += dy * f;
+    }
+  }
+  for (const l of liens) {
+    if (!visible(l.s) || !visible(l.t)) continue;
+    const dx = l.t.x - l.s.x, dy = l.t.y - l.s.y, d = Math.sqrt(dx * dx + dy * dy) + .01;
+    const f = (d - 70) * .015 * alpha / d;
+    l.s.vx += dx * f; l.s.vy += dy * f; l.t.vx -= dx * f; l.t.vy -= dy * f;
+  }
+  for (const n of vis) {
+    const c = centres[n.cat];
+    n.vx += (c.x - n.x) * .008 * alpha; n.vy += (c.y - n.y) * .008 * alpha;
+    n.vx *= .6; n.vy *= .6;
+    if (n !== glisse) { n.x += n.vx; n.y += n.vy; }
+  }
+  alpha = Math.max(alpha * .985, .0);
+}
+for (let i = 0; i < 350; i++) pas();
+alpha = .05;
+
+// --- Dessin ---
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+let vue = {k: 1, x: 0, y: 0}, css = {};
+function lireCss() { const s = getComputedStyle(document.documentElement); ['edge','edgehi','dash','fg','muted','halo','bg'].forEach(v => css[v] = s.getPropertyValue('--' + v).trim()); }
+lireCss();
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { lireCss(); dessiner(); });
+function taille() {
+  const r = cv.getBoundingClientRect(), dpr = devicePixelRatio || 1;
+  cv.width = r.width * dpr; cv.height = r.height * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+function cadrer() {
+  const vis = noeuds.filter(visible); if (!vis.length) return;
+  const r = cv.getBoundingClientRect();
+  // Cadrage sur les 94 % centraux : quelques nœuds isolés ne doivent pas tout dézoomer
+  const xs = vis.map(n => n.x).sort((a, b) => a - b), ys = vis.map(n => n.y).sort((a, b) => a - b);
+  const q = (arr, f) => arr[Math.min(arr.length - 1, Math.floor(f * arr.length))];
+  const x0 = q(xs, .03), x1 = q(xs, .97), y0 = q(ys, .03), y1 = q(ys, .97);
+  vue.k = Math.min(r.width / (x1 - x0 + 120), r.height / (y1 - y0 + 120), 2.5);
+  vue.x = r.width / 2 - vue.k * (x0 + x1) / 2; vue.y = r.height / 2 - vue.k * (y0 + y1) / 2;
+}
+const voisins = n => new Set([n, ...n.out, ...n.in, ...(voirCommuns ? n.com.map(c => c[0]) : [])]);
+const correspond = n => requete && (n.titre.toLowerCase().includes(requete) || n.id.includes(requete));
+function dessiner() {
+  const r = cv.getBoundingClientRect();
+  ctx.clearRect(0, 0, r.width, r.height);
+  ctx.save(); ctx.translate(vue.x, vue.y); ctx.scale(vue.k, vue.k);
+  const foyer = choisi || survol, proches = foyer ? voisins(foyer) : null;
+  const eteint = n => (proches && !proches.has(n)) || (requete && !proches && !correspond(n));
+  ctx.lineWidth = 1 / vue.k;
+  if (voirCommuns) {
+    ctx.setLineDash([4 / vue.k, 4 / vue.k]); ctx.strokeStyle = css.dash;
+    for (const l of communs) {
+      if (!visible(l.s) || !visible(l.t)) continue;
+      if (foyer && l.s !== foyer && l.t !== foyer) continue;
+      ctx.lineWidth = Math.min(l.n, 8) * .4 / vue.k;
+      ctx.beginPath(); ctx.moveTo(l.s.x, l.s.y); ctx.lineTo(l.t.x, l.t.y); ctx.stroke();
+    }
+    ctx.setLineDash([]); ctx.lineWidth = 1 / vue.k;
+  }
+  for (const l of liens) {
+    if (!visible(l.s) || !visible(l.t)) continue;
+    const hi = foyer && (l.s === foyer || l.t === foyer);
+    if (foyer && !hi) continue;
+    ctx.strokeStyle = hi ? css.edgehi : css.edge;
+    ctx.beginPath(); ctx.moveTo(l.s.x, l.s.y); ctx.lineTo(l.t.x, l.t.y); ctx.stroke();
+    if (hi) { // flèche vers la cible
+      const a = Math.atan2(l.t.y - l.s.y, l.t.x - l.s.x), x = l.t.x - Math.cos(a) * (l.t.r + 2), y = l.t.y - Math.sin(a) * (l.t.r + 2), s = 6 / vue.k;
+      ctx.fillStyle = css.edgehi; ctx.beginPath(); ctx.moveTo(x, y);
+      ctx.lineTo(x - s * Math.cos(a - .4), y - s * Math.sin(a - .4)); ctx.lineTo(x - s * Math.cos(a + .4), y - s * Math.sin(a + .4)); ctx.fill();
+    }
+  }
+  for (const n of noeuds) {
+    if (!visible(n)) continue;
+    ctx.globalAlpha = eteint(n) ? .15 : 1;
+    ctx.fillStyle = couleur(n);
+    ctx.beginPath(); ctx.arc(n.x, n.y, Math.max(n.r, 4 / vue.k), 0, 2 * Math.PI); ctx.fill();
+    if (n === choisi || correspond(n)) { ctx.strokeStyle = css.halo; ctx.lineWidth = 2 / vue.k; ctx.stroke(); ctx.lineWidth = 1 / vue.k; }
+  }
+  ctx.globalAlpha = 1;
+  ctx.font = `${12 / vue.k}px system-ui,sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+  for (const n of noeuds) {
+    if (!visible(n) || eteint(n)) continue;
+    const montrer = (proches && proches.has(n)) || correspond(n) || n.in.length >= 10 || vue.k > 1.7;
+    if (!montrer) continue;
+    const t = n.titre.length > 42 ? n.titre.slice(0, 40) + '…' : n.titre;
+    ctx.lineWidth = 3 / vue.k; ctx.strokeStyle = css.bg; ctx.strokeText(t, n.x, n.y + n.r + 2);
+    ctx.fillStyle = css.fg; ctx.fillText(t, n.x, n.y + n.r + 2);
+  }
+  ctx.restore();
+}
+function boucle() { if (alpha > .003) { pas(); dessiner(); } requestAnimationFrame(boucle); }
+
+// --- Interactions : déplacer la vue, glisser un nœud, zoomer, choisir ---
+const monde = e => { const r = cv.getBoundingClientRect(); return {x: (e.clientX - r.left - vue.x) / vue.k, y: (e.clientY - r.top - vue.y) / vue.k}; };
+function toucher(p) {
+  let best = null, bd = Infinity;
+  for (const n of noeuds) { if (!visible(n)) continue; const d = Math.hypot(n.x - p.x, n.y - p.y); if (d < n.r + 4 / vue.k && d < bd) { best = n; bd = d; } }
+  return best;
+}
+cv.addEventListener('pointerdown', e => {
+  cv.setPointerCapture(e.pointerId); bouge = false;
+  const n = toucher(monde(e));
+  if (n) glisse = n; else pan = {x: e.clientX - vue.x, y: e.clientY - vue.y};
+});
+cv.addEventListener('pointermove', e => {
+  if (glisse) { const p = monde(e); glisse.x = p.x; glisse.y = p.y; bouge = true; alpha = Math.max(alpha, .08); dessiner(); return; }
+  if (pan) { vue.x = e.clientX - pan.x; vue.y = e.clientY - pan.y; bouge = true; dessiner(); return; }
+  const n = toucher(monde(e));
+  if (n !== survol) { survol = n; cv.style.cursor = n ? 'pointer' : 'grab'; dessiner(); }
+});
+cv.addEventListener('pointerup', e => {
+  if (!bouge) { const n = toucher(monde(e)); choisir(n); }
+  glisse = null; pan = null;
+});
+cv.addEventListener('dblclick', () => { cadrer(); dessiner(); });
+cv.addEventListener('pointerleave', () => { if (survol) { survol = null; dessiner(); } });
+cv.addEventListener('wheel', e => {
+  e.preventDefault();
+  const r = cv.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top, f = Math.exp(-e.deltaY * .0015);
+  const k = Math.min(Math.max(vue.k * f, .15), 8);
+  vue.x = mx - (mx - vue.x) * k / vue.k; vue.y = my - (my - vue.y) * k / vue.k; vue.k = k; dessiner();
+}, {passive: false});
+
+// --- Panneau latéral ---
+const P = document.getElementById('panneau');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const badge = (txt, c) => `<span class="badge" style="background:${c}">${esc(txt)}</span>`;
+function liste(titre, items) {
+  if (!items.length) return `<h3>${titre} (0)</h3><div class="meta">aucun</div>`;
+  return `<h3>${titre} (${items.length})</h3><ul>` + items.map(([n, extra]) =>
+    `<li><button data-id="${esc(n.id)}">${badge(n.preuve || '–', PREUVE[n.preuve] || '#999')}${esc(n.titre)}${extra ? ` <span class="meta">${esc(extra)}</span>` : ''}</button></li>`).join('') + '</ul>';
+}
+function accueil() {
+  const nbCom = communs.length;
+  P.innerHTML = `<h2>${noeuds.length} fiches, ${liens.length} liens</h2>
+  <p class="meta">Taille d'un nœud : nombre de liens entrants. Survoler pour voir les voisins, cliquer pour le détail. Glisser pour déplacer, molette pour zoomer, double-clic pour recentrer. Lien direct : graphe.html#nom-de-fiche.</p>
+  <p class="meta">Pointillés : ${nbCom} paires de fiches qui citent au moins 3 PMID en commun ; celles sans lien direct sont des liens croisés probablement manquants.</p>
+  <h3>Les plus citées</h3><ul>` + [...noeuds].sort((a, b) => b.in.length - a.in.length).slice(0, 12)
+    .map(n => `<li><button data-id="${esc(n.id)}">${badge(n.in.length, COUL[n.cat])}${esc(n.titre)}</button></li>`).join('') + '</ul>';
+}
+function choisir(n) {
+  choisi = n; dessiner();
+  if (!n) return accueil();
+  const lie = new Set([...n.out, ...n.in]);
+  P.innerHTML = `<h2>${esc(n.titre)}</h2>
+  <div class="meta">${esc(n.id)}</div>
+  <p>${badge('preuve ' + (n.preuve || '?'), PREUVE[n.preuve] || '#999')}${badge(n.cat, COUL[n.cat])}${badge(n.type, '#666')}</p>
+  <div class="meta">Statut FR : ${esc(n.statut)} · sources vérifiées : ${esc(n.sv)} · mise à jour : ${esc(n.maj)} · ${n.npmid} PMID</div>
+  <p><a href="../${esc(n.id)}">Ouvrir la fiche</a></p>` +
+  liste('Liens entrants', n.in.map(m => [m])) +
+  liste('Liens sortants', n.out.map(m => [m])) +
+  liste('PMID communs, sans lien direct', n.com.filter(([m]) => !lie.has(m)).sort((a, b) => b[1] - a[1]).map(([m, k]) => [m, k + ' PMID']));
+}
+P.addEventListener('click', e => { const b = e.target.closest('button[data-id]'); if (b) choisir(parId.get(b.dataset.id)); });
+
+// --- En-tête : filtres ---
+function puce(parent, cle, txt, coul, ensemble) {
+  const s = document.createElement('span'); s.className = 'puce'; s.innerHTML = `<i style="background:${coul}"></i>${esc(txt)}`;
+  s.onclick = () => { ensemble.has(cle) ? ensemble.delete(cle) : ensemble.add(cle); s.classList.toggle('off'); alpha = Math.max(alpha, .3); dessiner(); };
+  parent.appendChild(s);
+}
+cats.forEach(c => puce(document.getElementById('cats'), c, `${c} (${noeuds.filter(n => n.cat === c).length})`, COUL[c], catsOff));
+Object.keys(PREUVE).forEach(p => { const k = noeuds.filter(n => n.preuve === p).length; if (k) puce(document.getElementById('preuves'), p, `${p} (${k})`, PREUVE[p], preuvesOff); });
+document.getElementById('q').addEventListener('input', e => {
+  requete = e.target.value.trim().toLowerCase(); dessiner();
+  const m = noeuds.filter(n => visible(n) && correspond(n));
+  if (m.length === 1) choisir(m[0]);
+});
+document.getElementById('couleur').onchange = e => { modeCouleur = e.target.value; dessiner(); };
+document.getElementById('communs').onchange = e => { voirCommuns = e.target.checked; dessiner(); if (choisi) choisir(choisi); };
+
+addEventListener('resize', () => { taille(); dessiner(); });
+taille(); cadrer(); accueil();
+// Ouvrir directement une fiche : graphe.html#minoxidil
+const cible = decodeURIComponent(location.hash.slice(1)).toLowerCase();
+if (cible) choisir(noeuds.find(n => n.id.toLowerCase().includes(cible)) || null);
+dessiner(); boucle();
+</script>
+</body>
+</html>

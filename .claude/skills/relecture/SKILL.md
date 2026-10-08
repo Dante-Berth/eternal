@@ -16,6 +16,8 @@ Pour chaque PMID (MCP PubMed `get_article_metadata`, plusieurs PMID par appel) :
 - le tag correspond au type d'étude (méta-analyse d'ECR = A ; ECR unique = `[B, ECR unique n=…]` ; cohorte = B ; animal = C ; in vitro = D) ;
 - l'étude dit bien ce que la phrase lui fait dire (population, dose, critère principal vs secondaire, association vs causalité).
 
+Une étude citée dans d'autres fiches (`python3 scripts/graphe.py --pmid <n>`) : vérifier que chiffre et tag concordent partout. `--tags` liste les écarts de tag entre fiches.
+
 Corriger sur place : chiffre faux → chiffre du résumé ; PMID qui ne correspond pas → chercher la bonne étude, sinon supprimer la référence et retaguer [?].
 
 ## 3. Réduire la dette
@@ -26,6 +28,6 @@ Corriger sur place : chiffre faux → chiffre du résumé ; PMID qui ne correspo
 
 ## 4. Clore
 - `derniere_maj` = date du jour ; `sources_verifiees: true` seulement si plus aucun « non vérifié » ni référence non relue.
-- Répercuter les changements de conclusion dans les fiches liées, le `_index.md` (Top 3) et le README.
+- Répercuter les changements de conclusion dans les fiches liées (`python3 scripts/graphe.py --fiche <nom>` : liens entrants), le `_index.md` (Top 3) et le README.
 - `python3 scripts/verifier.py` : 0 erreur, puis commit si demandé (`Catégorie : relecture …`).
 - Message final : corrections faites (avec les PMID concernés), références supprimées, [?] restants.

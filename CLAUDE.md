@@ -57,7 +57,8 @@ Si les données manquent, l'écrire. Ne jamais combler un vide par une extrapola
 ├── scripts/
 │   ├── verifier.py        # liens, frontmatter, pied de page, Sources, index ; --dette, --pmid
 │   ├── verifier_sources.py # PMID croisés Europe PMC / OpenAlex (rétractations, DOI)
-│   └── deplacer.py        # déplacer une fiche en réécrivant tous les liens
+│   ├── deplacer.py        # déplacer une fiche en réécrivant tous les liens
+│   └── graphe.py          # carte des fiches → graphe/ (non versionné) ; --fiche, --pmid, --suggestions, --tags
 ├── _templates/            # fiche-condition, fiche-actif, fiche-produit, fiche-acte, fiche-protocole
 ├── cheveux/  peau/        # conditions/ actifs/ produits/ actes/ protocoles/
 ├── cerveau/  recuperation/  # conditions/ actifs/ protocoles/
@@ -69,6 +70,12 @@ Si les données manquent, l'écrire. Ne jamais combler un vide par une extrapola
 ```
 
 Chaque catégorie a un `_index.md` qui liste toutes ses fiches ; le README lie chaque catégorie. `verifier.py` le contrôle. Dossier prévu, à créer au besoin : `peptides/oraux/`.
+
+## Carte du dépôt (graphe)
+`python3 scripts/graphe.py` génère `graphe/graphe.json` (par fiche : frontmatter, liens entrants et sortants, PMID) et `graphe/graphe.html` (carte interactive). Le graphe ne contient que les liens, le frontmatter et les PMID écrits dans les fiches : aucune relation déduite.
+- Avant d'explorer le dépôt à la main : `--fiche <nom>` donne les voisins d'une fiche, `--pmid <n>` les fiches et les lignes qui citent une étude.
+- Quand une conclusion change : mettre à jour les fiches listées en liens entrants, et les autres fiches qui citent le même PMID.
+- `--suggestions` : fiches qui partagent ≥ 3 PMID sans lien entre elles (liens croisés probablement manquants). `--tags` : même PMID tagué sans lettre commune d'une fiche à l'autre (à examiner, pas forcément une erreur).
 
 ## Où ranger une fiche
 - Une molécule ou un levier = une seule fiche, avec une section par indication. Avant de créer, chercher si elle existe déjà.

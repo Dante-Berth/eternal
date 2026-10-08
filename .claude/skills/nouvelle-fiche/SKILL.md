@@ -10,6 +10,7 @@ Les règles 1 à 8 du CLAUDE.md s'appliquent à chaque ligne. Cette procédure d
 ## 1. Cadrer
 - Lire `methodologie.md` et le template `_templates/fiche-<type>.md`.
 - Chercher si la molécule ou le levier a déjà une fiche (`grep -ril "<nom>" --include=*.md .`). Si oui : ajouter une section d'indication à la fiche existante, ne pas créer de doublon.
+- Repérer les fiches voisines à relier : `python3 scripts/graphe.py --fiche <sujet proche>`.
 - Choisir l'emplacement avec la section « Où ranger une fiche » du CLAUDE.md. Nom de fichier : minuscules, tirets, sans accents.
 
 ## 2. Rechercher (ordre de methodologie.md)
@@ -34,6 +35,7 @@ Les règles 1 à 8 du CLAUDE.md s'appliquent à chaque ligne. Cette procédure d
 
 ## 5. Relier
 - Liens croisés : actif ↔ produit ↔ condition ↔ protocole, et depuis les fiches transversales concernées (sommeil, exercice, alimentation…).
+- Une étude déjà citée ailleurs (`python3 scripts/graphe.py --pmid <n>`) : reprendre le même chiffre et le même tag, ou expliquer l'écart. `--suggestions` signale les fiches qui partagent ≥ 3 PMID sans lien.
 - Ajouter la fiche au `_index.md` de sa catégorie (le vérificateur l'exige). Produit : revoir le Top 3 preuve/prix de la catégorie (critères : preuve de l'actif, concentration efficace, prix, tolérance ; une ligne de justification chacun).
 - README : mettre à jour « Ce qui marche vraiment » ou « Argent gaspillé » si la fiche change la synthèse, avec la date de l'état.
 - Nouvelle catégorie : dossier de premier niveau + `_index.md` + lien dans la section Catégories du README.

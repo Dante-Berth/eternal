@@ -45,4 +45,5 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 `python3 scripts/verifier.py` : liens, frontmatter, pieds de page, PMID. `--dette` liste les fiches à compléter.
 `python3 scripts/verifier_sources.py` : contrôle croisé Europe PMC / OpenAlex (rétractations, DOI, texte intégral libre).
 `python3 scripts/deplacer.py ancien.md nouveau.md` : déplace une fiche et réécrit tous les liens.
+`python3 scripts/graphe.py` : carte interactive des fiches (`graphe/graphe.html`, à ouvrir dans un navigateur) et index `graphe/graphe.json`. Dans VS Code, l'extension Foam (recommandée par le dépôt) affiche aussi le graphe et les liens entrants.
 Avec Claude Code : `/nouvelle-fiche` et `/relecture` (procédures dans `.claude/skills/`).
