@@ -59,7 +59,7 @@ Faits réglementaires (consultés le 2026-10-06) :
 - **« Naturel donc sans risque »** : absence de données de long terme à forte dose ; un statut de nouvel aliment ne vaut pas preuve d'efficacité.
 
 ## Produits notables
-Aucune fiche produit dans ce repo. Voir aussi [urolithine A](urolithine-a.md), [NMN et NAD+](nmn-et-nad.md), [jeûne intermittent et restriction calorique](../../mode-de-vie/jeune-intermittent-et-restriction-calorique.md).
+Aucune fiche produit dans ce repo. Voir aussi [urolithine A](urolithine-a.md), [NMN et NAD+](nmn-et-nad.md), [jeûne intermittent et restriction calorique](../../mode-de-vie/nutrition/jeune-intermittent-et-restriction-calorique.md).
 
 ## Sources
 - PMID 29955838, Kiechl S et al., « Higher spermidine intake is linked to lower mortality: a prospective population-based study », 2018 (résumé relu).

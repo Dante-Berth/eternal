@@ -9,14 +9,14 @@ sources_verifiees: partielle
 ---
 # Myokines (irisine, IL-6, BDNF, cathepsine B, apeline)
 
-Les myokines sont des molécules sécrétées par le muscle qui contracte. Le concept est solide ; la plupart des effets attribués à chaque molécule ne sont pas démontrés chez l'humain. À lire avec [exercice-physique.md](exercice-physique.md), [zone-2-et-endurance.md](zone-2-et-endurance.md) et [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md).
+Les myokines sont des molécules sécrétées par le muscle qui contracte. Le concept est solide ; la plupart des effets attribués à chaque molécule ne sont pas démontrés chez l'humain. À lire avec [exercice-physique.md](../exercice-physique.md), [zone-2-et-endurance.md](zone-2-et-endurance.md) et [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md).
 
 ## TL;DR
 - Le muscle sécrète des facteurs qui communiquent avec le cerveau, le foie, la graisse et l'os : concept décrit par des revues, surtout appuyé par des données précliniques [C] (PMID 30837717).
 - **Irisine** : découverte présentée comme brûleuse de graisse (brunissement du tissu adipeux) ; chez l'humain, rôle contesté, et des auteurs mettent en doute la fiabilité des dosages ELISA et même l'existence de l'hormone [B, controversé] (PMID 28211512, PMID 26008878).
 - **BDNF circulant** : les méta-analyses d'ECR sont hétérogènes et le BDNF sanguin n'est pas un résultat clinique. Dans un MCI, les effets sur le BDNF sont « inconclusifs » (2 études) [A, non concluant] (PMID 42835081).
 - **Cathepsine B, apeline** : aucune donnée humaine d'intervention solide trouvée dans ma recherche [?].
-- Un taux de myokine mesuré après l'effort ne prouve ni bénéfice ni mécanisme. L'exercice a des bénéfices démontrés (voir [exercice-physique.md](exercice-physique.md)) indépendamment de ces molécules.
+- Un taux de myokine mesuré après l'effort ne prouve ni bénéfice ni mécanisme. L'exercice a des bénéfices démontrés (voir [exercice-physique.md](../exercice-physique.md)) indépendamment de ces molécules.
 
 ## Mécanisme
 Revue (Pedersen) : le muscle sécrète des myokines qui participeraient à la régulation de la fonction de l'hippocampe ; la cathepsine B franchirait la barrière hémato-encéphalique pour augmenter la production de BDNF ; l'exercice augmenterait l'expression neuronale de FNDC5 ; l'IL-6 augmente avec l'exercice et pourrait contribuer à la suppression centrale de la prise alimentaire [C] (PMID 30837717). Le résumé ne précise pas quelle part de ces mécanismes est établie chez l'humain ; je ne l'extrapole pas [?].
@@ -47,7 +47,7 @@ Point de méthode : une revue narrative de 2026 sur l'axe muscle-cerveau liste i
 ## Sécurité, contre-indications
 - Aucune des myokines n'est utilisable comme traitement ; pas de forme pharmaceutique disponible ici. Toute vente de « peptide irisine » ou équivalent relève de la zone grise : se référer aux règles du dépôt sur les substances non autorisées, aucune posologie.
 - Le risque est indirect : remplacer un traitement ou un suivi par un « boost de myokines ».
-- Voir les contre-indications cardiaques et de reprise dans [exercice-physique.md](exercice-physique.md) et [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md).
+- Voir les contre-indications cardiaques et de reprise dans [exercice-physique.md](../exercice-physique.md) et [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md).
 
 ## Quand consulter un médecin
 Avant une reprise de l'exercice intense en cas de maladie cardiaque, diabète, âge avancé ou sédentarité longue ; devant un déclin cognitif (consulter plutôt que de chercher un « booster de BDNF ») ; avant d'acheter un « dosage de myokines » ou un complément à cette promesse.

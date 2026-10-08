@@ -9,7 +9,7 @@ sources_verifiees: partielle
 ---
 # Entraînement en résistance (musculation)
 
-Complément ciblé de [exercice-physique.md](exercice-physique.md). Les gains de force et de masse musculaire sont démontrés par essais randomisés ; le lien avec la mortalité ne vient que de cohortes. Les paramètres fins (volume, proximité de l'échec) reposent sur des méta-régressions exploratoires, surtout chez des adultes jeunes.
+Complément ciblé de [exercice-physique.md](../exercice-physique.md). Les gains de force et de masse musculaire sont démontrés par essais randomisés ; le lien avec la mortalité ne vient que de cohortes. Les paramètres fins (volume, proximité de l'échec) reposent sur des méta-régressions exploratoires, surtout chez des adultes jeunes.
 
 ## TL;DR
 - **Volume** : plus de séries hebdomadaires = plus de force et d'hypertrophie, avec des rendements décroissants, nettement plus marqués pour la force (67 études, 2058 participants, âge moyen ~25 ans) [A, méta-régression, adultes jeunes] (PMID 41343037).
@@ -40,7 +40,7 @@ Tension mécanique répétée, activation des motoneurones et synthèse protéiq
 Limites : l'essentiel des méta-régressions concerne des hommes jeunes (79 % d'hommes, âge moyen ~25 ans) ; extrapolation aux femmes et aux plus de 60 ans non démontrée par ces analyses.
 
 ## Apport protéique associé
-Voir [protéines](../complements/actifs/proteines.md). Réseau de méta-analyses récent (36 ECR, 1552 participants) : whey +1,24 kg de masse maigre vs placebo (IC crédible 0,61-1,87), plateau estimé à 30-35 g/j, analyse décrite comme exploratoire ; sous-groupe ≥ 65 ans basé sur 9 essais, classement instable [A, qualité faible à très faible pour les protéines végétales] (PMID 42625626).
+Voir [protéines](../../complements/actifs/proteines.md). Réseau de méta-analyses récent (36 ECR, 1552 participants) : whey +1,24 kg de masse maigre vs placebo (IC crédible 0,61-1,87), plateau estimé à 30-35 g/j, analyse décrite comme exploratoire ; sous-groupe ≥ 65 ans basé sur 9 essais, classement instable [A, qualité faible à très faible pour les protéines végétales] (PMID 42625626).
 
 ## Vendu vs démontré (mythes marketing démontés)
 - « Il faut aller à l'échec à chaque série » : l'échec n'est pas nécessaire pour la force ; pour l'hypertrophie, la relation est monotone mais le RIR a été estimé par les revues, donc approximatif [A, exploratoire] (PMID 38970765).
@@ -59,12 +59,12 @@ Voir [protéines](../complements/actifs/proteines.md). Réseau de méta-analyses
 ## Sécurité, contre-indications
 - Risque de blessure musculo-squelettique, plus élevé avec charge excessive ou technique médiocre ; incidence non sourcée dans cette fiche [?].
 - Manœuvre de Valsalva : pic de pression artérielle ; prudence en cas d'hypertension non contrôlée ou de pathologie cardiaque (avis médical) ; non sourcé [?].
-- Dépistage avant reprise après 60 ans ou maladie cardiovasculaire : voir la fiche [exercice-physique.md](exercice-physique.md).
+- Dépistage avant reprise après 60 ans ou maladie cardiovasculaire : voir la fiche [exercice-physique.md](../exercice-physique.md).
 
 ## Quand consulter
 Douleur thoracique, syncope, essoufflement anormal, douleur articulaire persistante, urines foncées après effort intense (rhabdomyolyse), maladie cardiovasculaire ou ostéoporose connue avant de charger lourd.
 
-Voir aussi : [sarcopénie](../longevite/conditions/sarcopenie.md).
+Voir aussi : [sarcopénie](../../longevite/conditions/sarcopenie.md).
 
 ## Sources
 - PMID 35234025 : Coletti C et al., Eur J Transl Myol 2022, [DOI](https://doi.org/10.4081/ejtm.2022.10416) (revue, réinnervation).

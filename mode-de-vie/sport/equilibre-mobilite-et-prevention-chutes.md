@@ -9,7 +9,7 @@ sources_verifiees: partielle
 ---
 # Équilibre, mobilité et prévention des chutes
 
-Complément de [exercice-physique.md](exercice-physique.md) (section chutes) et de [entraînement en résistance](entrainement-en-resistance.md). C'est l'un des rares sujets de la série où la preuve [A] porte sur un critère dur (chutes) et pas seulement sur un substitut.
+Complément de [exercice-physique.md](../exercice-physique.md) (section chutes) et de [entraînement en résistance](entrainement-en-resistance.md). C'est l'un des rares sujets de la série où la preuve [A] porte sur un critère dur (chutes) et pas seulement sur un substitut.
 
 ## TL;DR
 - Cochrane (108 ECR, 23 407 personnes ≥ 60 ans vivant à domicile, âge moyen 76) : l'exercice réduit le taux de chutes de 23 % (RaR 0,77 ; 0,71-0,83) et le nombre de chuteurs de 15 % (RR 0,85) [A, Cochrane, certitude élevée] (PMID 30703272).
@@ -48,7 +48,7 @@ Entraînement des réactions posturales, de la force des membres inférieurs et 
 ## Quand consulter
 Chute (a fortiori avec blessure), peur de tomber limitant l'activité, vertiges, troubles de la marche, médicaments sédatifs : bilan médical et kinésithérapie ; ne pas attendre une fracture.
 
-Voir aussi : [sarcopénie](../longevite/conditions/sarcopenie.md).
+Voir aussi : [sarcopénie](../../longevite/conditions/sarcopenie.md).
 
 ## Sources
 - PMID 30703272 — Sherrington C. et al., *Cochrane Database Syst Rev* 2019. doi:10.1002/14651858.CD012424.pub2

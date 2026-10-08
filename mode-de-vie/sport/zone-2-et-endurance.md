@@ -9,7 +9,7 @@ sources_verifiees: partielle
 ---
 # Zone 2 et entraînement d'endurance
 
-« Zone 2 » est devenu un slogan. L'endurance à intensité faible à modérée améliore bien la capacité aérobie ; en revanche, aucune étude trouvée ne montre que la zone 2 en tant que telle est la meilleure intensité pour la longévité. Voir aussi [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md), [myokines.md](myokines.md), [exercice-physique.md](exercice-physique.md).
+« Zone 2 » est devenu un slogan. L'endurance à intensité faible à modérée améliore bien la capacité aérobie ; en revanche, aucune étude trouvée ne montre que la zone 2 en tant que telle est la meilleure intensité pour la longévité. Voir aussi [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md), [myokines.md](myokines.md), [exercice-physique.md](../exercice-physique.md).
 
 ## TL;DR
 - La zone 2 n'a pas de définition unique : selon l'étude, c'est 60-70 % de la FC max (PMID 42703626), ou un intervalle défini par seuils ventilatoires (PMID 42318265), ou le « zone 2 » d'un modèle à 3 zones (PMID 38717713). Un chiffre « zone 2 » seul ne dit rien sans la méthode.
@@ -69,7 +69,7 @@ Méta-régression de 353 articles (5 973 participants, mitochondries) : gains si
 ## Quand consulter un médecin
 Avant de démarrer si sédentaire de longue date et d'âge moyen ou plus, diabète, hypertension, maladie cardiaque connue, antécédents familiaux de mort subite, ou traitements bêta-bloquants (la FC cible n'est alors plus fiable). Un test d'effort avec mesure des échanges gazeux est la seule façon d'établir ses seuils [?, non lu en détail].
 
-Voir aussi : [mitochondries et vieillissement](../longevite/conditions/mitochondries.md).
+Voir aussi : [mitochondries et vieillissement](../../longevite/conditions/mitochondries.md).
 
 ## Sources
 Résumés lus via PubMed MCP. Les chiffres sont ceux des résumés.

@@ -54,6 +54,6 @@ Prix ÷ nombre de mois d'utilisation selon la posologie de l'étiquette. Relever
 - Statut FR/UE (et AMA si pertinent) sourcé et daté.
 - Sécurité sourcée : effets indésirables, contre-indications, grossesse, interactions.
 - Toutes les références relues contre leur résumé : `sources_verifiees: true`.
-- Liens croisés à jour (actif ↔ produit ↔ condition ↔ protocole) et `scripts/verifier.py` sans erreur.
+- Liens croisés à jour (actif ↔ produit ↔ condition ↔ protocole), fiche listée dans le `_index.md` de sa catégorie, et `scripts/verifier.py` sans erreur.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

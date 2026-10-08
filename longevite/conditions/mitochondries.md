@@ -24,10 +24,10 @@ sources_verifiees: partielle
 ## Traitements et leviers classés par niveau de preuve
 | Levier | Résultat humain | Preuve | Statut FR |
 |---|---|---|---|
-| Entraînement : endurance, HIIT, sprints | méta-régression (353 études mitochondries, 5 973 participants au total) : contenu mitochondrial +23 ± 5 % (endurance), +27 ± 5 % (HIIT), +27 ± 7 % (SIT) ; fréquence 6 > 4 > 2 séances/semaine ; par heure d'exercice, SIT ~2,3 fois plus efficace que HIIT, ~3,9 fois plus que l'endurance (PMID 39390310). Voir [HIIT et zone 5](../../mode-de-vie/hiit-et-zone-5-vo2max.md), [zone 2](../../mode-de-vie/zone-2-et-endurance.md) | [A, méta-régression de petites études] | non_applicable |
+| Entraînement : endurance, HIIT, sprints | méta-régression (353 études mitochondries, 5 973 participants au total) : contenu mitochondrial +23 ± 5 % (endurance), +27 ± 5 % (HIIT), +27 ± 7 % (SIT) ; fréquence 6 > 4 > 2 séances/semaine ; par heure d'exercice, SIT ~2,3 fois plus efficace que HIIT, ~3,9 fois plus que l'endurance (PMID 39390310). Voir [HIIT et zone 5](../../mode-de-vie/sport/hiit-et-zone-5-vo2max.md), [zone 2](../../mode-de-vie/sport/zone-2-et-endurance.md) | [A, méta-régression de petites études] | non_applicable |
 | Entraînement en résistance | non inclus dans la méta-régression ; effet de la musculation seule sur le contenu mitochondrial : aucune méta-analyse relue [?]. Ajouter de la musculation à l'endurance (entraînement concurrent) **ne freine pas** les marqueurs mitochondriaux (citrate synthase, respiration état 3, ARNm de PGC-1α) par rapport à l'endurance seule ; le VO2max progresse moins seulement si la part d'endurance est réduite, chez les non-entraînés (méta-analyse, PMID 42732577) | [A, méta-analyse, nombre d'études non donné dans le résumé] | non_applicable |
 | Restriction calorique | ECR n = 36, 6 mois : ADN mitochondrial musculaire +35 ± 5 % (CR) et +21 ± 4 % (CR + exercice), expression de PPARGC1A, TFAM, SIRT1 en hausse ; activité de la citrate synthase, de la HADH et de la COX II **inchangée** (PMID 17341128). CALERIE (12 % de CR sur 2 ans, 90 participants, transcriptome musculaire) : gènes de biogenèse mitochondriale modulés ; qualité musculaire préservée (PMID 37823711) | [B] | non_applicable |
-| Jeûne intermittent | voir [jeûne intermittent et restriction calorique](../../mode-de-vie/jeune-intermittent-et-restriction-calorique.md) ; aucune mesure mitochondriale lue dans cette fiche | [?] | non_applicable |
+| Jeûne intermittent | voir [jeûne intermittent et restriction calorique](../../mode-de-vie/nutrition/jeune-intermittent-et-restriction-calorique.md) ; aucune mesure mitochondriale lue dans cette fiche | [?] | non_applicable |
 | Urolithine A | signatures de biomarqueurs, critères principaux manqués dans les deux essais pivots ; voir [urolithine A](../actifs/urolithine-a.md) | [B] | non_autorise (voir fiche) |
 | NMN / NR | hausse du NAD+ sanguin, pas de hausse du NAD+ musculaire ni de la respiration mitochondriale dans les essais d'obésité ; voir [NMN et NAD](../actifs/nmn-et-nad.md) | [B] | mixte (voir fiche) |
 | CoQ10 / ubiquinol | méta-analyse de 24 études : la CoQ10 sanguine augmente de façon constante, mais l'effet sur la performance est petit, instable après exclusion des valeurs aberrantes ; certitude très faible à faible (PMID 41457257). Aucune mesure de fonction mitochondriale chez la personne âgée en bonne santé retenue | [A, très faible certitude] | complément alimentaire (statut non vérifié) |
@@ -49,7 +49,7 @@ sources_verifiees: partielle
 
 ## Protocoles : débutant / intermédiaire / avancé
 - Débutant : marche rapide et séances régulières, 2 séances par semaine au minimum (gain mitochondrial proportionnel à la fréquence) [A] (PMID 39390310).
-- Intermédiaire : ajouter 1 séance de HIIT ; voir [HIIT et zone 5](../../mode-de-vie/hiit-et-zone-5-vo2max.md).
+- Intermédiaire : ajouter 1 séance de HIIT ; voir [HIIT et zone 5](../../mode-de-vie/sport/hiit-et-zone-5-vo2max.md).
 - Avancé : 4 à 6 séances par semaine mêlant zone 2 et intervalles ; le bénéfice marginal décroît avec la condition physique initiale élevée (PMID 39390310).
 Aucun complément n'est un prérequis ; aucune posologie de complément n'est recommandée par cette fiche.
 

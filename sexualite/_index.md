@@ -9,7 +9,7 @@ Dossier ouvert le 2026-10-08 ; premières fiches seulement. Hors périmètre ici
 
 ## Actifs
 - [Flibansérine](actifs/flibanserine.md)
-- [Tadalafil](../longevite/actifs/tadalafil.md) (fiche existante, dossier longévité)
+- [Tadalafil](actifs/tadalafil.md)
 
 ## À écrire (non commencé)
 Sildénafil/vardénafil/avanafil en fiches séparées, testostérone en fiche actif, brémélanotide (PT-141, injectable : fiche sans protocole), ménopause et sécheresse vaginale, éjaculation précoce, compléments « libido » (maca, tribulus, fenugrec, ginseng), effets de l'exercice et du sommeil sur la fonction sexuelle, sexothérapie et TCC, effets sexuels des antidépresseurs et du finastéride.

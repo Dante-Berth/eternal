@@ -1,10 +1,10 @@
 ---
 titre: "Mélatonine"
 type: actif
-categorie: longevite
+categorie: complements
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-06
+derniere_maj: 2026-10-08
 sources_verifiees: partielle
 ---
 # Mélatonine

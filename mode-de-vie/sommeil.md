@@ -60,7 +60,7 @@ Le sommeil est auto-déclaré dans ces cohortes ; une durée longue peut reflét
 - Digital CBT-I vs contrôle, 96 ECR (18 419 pers.), méta-analyse en réseau : ISI −4,24 points (certitude modérée) ; latence d'endormissement −12,6 min, efficacité du sommeil +7,3 % (certitude faible) ; qualité des essais : 79 « réserves », 15 « risque élevé » ; plusieurs critères sous le seuil de pertinence clinique [A] (PMID 42806363).
 - Senior : TCC-I en présentiel, 14 ECR, amélioration cliniquement significative d'après les auteurs ; antagonistes de l'orexine (suvorexant, lemborexant, daridorexant) : latence subjective SMD −0,28 ; benzodiazépines et Z-drugs : risque de chute RR ~1,47, déclin cognitif [A, faible certitude, 22 études, forte hétérogénéité sur certaines mesures] (PMID 42813493).
 - Aide à l'arrêt des Z-drugs/benzodiazépines par TCC-I : pas de preuve de certitude élevée sur l'arrêt complet ; réduction de dose possible (3 petits essais) [A, faible certitude] (PMID 42751933).
-- Durée de la TCC-I, moments de la journée : non couverts [?]. Mélatonine : voir [melatonine.md](../longevite/actifs/melatonine.md) (jet lag [A], insomnie [A, faible certitude], « anti-âge » sans donnée humaine [?]).
+- Durée de la TCC-I, moments de la journée : non couverts [?]. Mélatonine : voir [melatonine.md](../complements/actifs/melatonine.md) (jet lag [A], insomnie [A, faible certitude], « anti-âge » sans donnée humaine [?]).
 
 ## Formes et statut
 Hygiène du sommeil, TCC de l'insomnie, mélatonine, hypnotiques : TCC-I documentée ci-dessus ; mélatonine et autres hypnotiques non couverts [?]. Statut réglementaire des hypnotiques (liste I/II, ANSM) : non vérifié [?].

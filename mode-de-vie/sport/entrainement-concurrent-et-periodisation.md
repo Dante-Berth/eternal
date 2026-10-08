@@ -9,7 +9,7 @@ sources_verifiees: partielle
 ---
 # Entraînement concurrent et périodisation
 
-Combiner force et endurance (« entraînement concurrent ») : l'**effet d'interférence** existe, mais il est petit pour un amateur. Détails de chaque pilier : [entrainement-en-resistance.md](entrainement-en-resistance.md), [zone-2-et-endurance.md](zone-2-et-endurance.md), [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md) ; effets systémiques du muscle : [myokines.md](myokines.md) ; cadre général : [exercice-physique.md](exercice-physique.md) ; choix du sport : [types-de-sports.md](types-de-sports.md).
+Combiner force et endurance (« entraînement concurrent ») : l'**effet d'interférence** existe, mais il est petit pour un amateur. Détails de chaque pilier : [entrainement-en-resistance.md](entrainement-en-resistance.md), [zone-2-et-endurance.md](zone-2-et-endurance.md), [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md) ; effets systémiques du muscle : [myokines.md](myokines.md) ; cadre général : [exercice-physique.md](../exercice-physique.md) ; choix du sport : [types-de-sports.md](types-de-sports.md).
 
 ## TL;DR
 - Adultes sains, 17 méta-analyses (144 études, 1 492 pers.) : l'entraînement concurrent améliore la capacité aérobie autant que l'endurance seule et la force plus que l'endurance seule (SMD 0,59) ; **force, puissance et hypertrophie comparables à la musculation seule** [A, sujets récréatifs ; athlètes entraînés peu étudiés].
@@ -40,7 +40,7 @@ Lecture : l'interférence est un phénomène de sportifs visant le maximum de fo
 - **Définitions** : le surmenage fonctionnel (*functional overreaching*) précède une amélioration après récupération ; le surmenage non fonctionnel puis le syndrome de surentraînement (« maladaptation prolongée ») surviennent quand l'équilibre charge/récupération est rompu. Le diagnostic est d'exclusion (maladie organique, infection, déficit énergétique, carence en fer ou magnésium…) ; **aucun marqueur** (hormonal, biochimique, immunitaire, psychologique) ne répond à tous les critères d'usage général (PMID 23247672) [B, consensus d'experts].
 - **Récupération** : la déclaration de consensus de Munich fournit définitions et cadres théoriques ; elle souligne la forte variabilité interindividuelle des réponses à la charge et à la récupération (PMID 29345524) [B, consensus d'experts].
 - **Charge** : le ratio charge aiguë/chronique élevé est associé à un risque de blessure accru (g 0,35 [0,16-0,54], I² 95,8 %) mais « ne soutient pas son usage comme modèle prédictif ou causal isolé » (PMID 42662491) [A, hétérogénéité très forte, sports collectifs]. Le dogme des « +10 % par semaine » n'a pas été recherché [?].
-- Sommeil et nutrition comme leviers de récupération : voir [sommeil.md](sommeil.md) et [alimentation.md](alimentation.md) ; données quantifiées sur la récupération entre séances de force et d'endurance : non extraites [?].
+- Sommeil et nutrition comme leviers de récupération : voir [sommeil.md](../sommeil.md) et [alimentation.md](../alimentation.md) ; données quantifiées sur la récupération entre séances de force et d'endurance : non extraites [?].
 
 ## Répartition hebdomadaire réaliste (amateur, objectif longévité)
 **Ceci n'est pas un protocole validé par essai** : aucun essai randomisé trouvé comparant des répartitions hebdomadaires sur la mortalité ou le vieillissement [?]. C'est une façon de traduire des faits vérifiés en planning :

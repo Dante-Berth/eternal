@@ -3,13 +3,14 @@
 Fiches personnelles pour savoir ce qui marche vraiment pour mieux vieillir, et avec quel niveau de preuve. Règles : [CLAUDE.md](CLAUDE.md). Échelle de preuves, sources acceptées et définition d'une fiche terminée : [methodologie.md](methodologie.md).
 
 ## Ce qui marche vraiment
-Synthèse des fiches (détail, chiffres et références dans chacune) ; état au 2026-10-07.
+Synthèse des fiches (détail, chiffres et références dans chacune) ; état au 2026-10-08.
 - **Musculation** : meilleur levier sur la force chez les 60 ans et plus [A, forte hétérogénéité] → [Exercice physique](mode-de-vie/exercice-physique.md). Marche quotidienne et condition cardio-respiratoire : liées à la mortalité, mais en cohortes [B] (association, pas causalité prouvée).
 - **Protection solaire quotidienne** : seul essai long de prévention anti-âge, vieillissement cutané 24 % moindre [B, ECR unique n=903] → [Protection solaire](peau/actifs/protection-solaire.md).
 - **Trétinoïne topique** : seul actif anti-photovieillissement avec plusieurs grands essais [A] ; gain modeste → [Rétinoïdes](peau/actifs/retinoides.md).
 - **Minoxidil topique** (et finastéride sur ordonnance) : références de l'alopécie androgénétique [A] ; effet suspensif → [Minoxidil](cheveux/actifs/minoxidil.md), [Finastéride](cheveux/actifs/finasteride.md).
 - **Créatine + musculation** : petit gain de masse maigre chez l'adulte âgé [A] ; sans entraînement, peu d'effet → [Créatine](complements/actifs/creatine.md).
 - **Sarcopénie** : la musculation (avec équilibre et apport protéique) est le traitement de référence [A] ; aucun médicament autorisé → [Sarcopénie](longevite/conditions/sarcopenie.md).
+- **Inhibiteurs PDE5 (sildénafil, tadalafil…) dans la dysfonction érectile** : 83 essais contre placebo, n=6029 [A] ; sur ordonnance → [Dysfonction érectile](sexualite/conditions/dysfonction-erectile.md), [Tadalafil](sexualite/actifs/tadalafil.md).
 - **Protéines et sommeil** : voir [Protéines](complements/actifs/proteines.md) et [Sommeil](mode-de-vie/sommeil.md).
 
 ## Argent gaspillé
@@ -24,7 +25,7 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 - **Compléments « mitochondries » et antioxydants à forte dose** : CoQ10, MitoQ sans bénéfice fonctionnel net ; vitamines C + E à forte dose bloquent des adaptations mitochondriales à l'entraînement [B] ; l'entraînement reste le levier démontré [A] → [Mitochondries](longevite/conditions/mitochondries.md).
 - **Ashwagandha** : effets sur le stress et le sommeil de certitude faible, atteintes du foie décrites ; l'ANSES recommande de s'en abstenir dans plusieurs populations (2024) → [Ashwagandha](complements/actifs/ashwagandha.md).
 - **Rétatrutide et « peptides » minceur achetés en ligne** : non autorisés, hospitalisations signalées à l'ANSM ; les GLP-1 autorisés (sémaglutide, tirzépatide) n'ont de bénéfice démontré qu'en cas d'obésité ou de maladie cardiovasculaire [A] → [Rétatrutide](peptides/injectables/retatrutide.md), [Sémaglutide et GLP-1](longevite/actifs/semaglutide-et-glp1.md).
-- **Jeûne intermittent pour vieillir** : pas mieux qu'un conseil diététique classique pour le poids [A] ; aucune donnée de longévité humaine → [Jeûne et restriction calorique](mode-de-vie/jeune-intermittent-et-restriction-calorique.md).
+- **Jeûne intermittent pour vieillir** : pas mieux qu'un conseil diététique classique pour le poids [A] ; aucune donnée de longévité humaine → [Jeûne et restriction calorique](mode-de-vie/nutrition/jeune-intermittent-et-restriction-calorique.md).
 
 ## Actes : à savoir avant
 [Greffe capillaire](cheveux/actes/greffe-capillaire.md) · [PRP](cheveux/actes/prp.md) · [Exosomes et mésothérapie](cheveux/actes/exosomes-et-mesotherapie.md) · [Filler](peau/actes/acide-hyaluronique-filler.md) · [Toxine botulique](peau/actes/toxine-botulique.md) · [Lasers fractionnés](peau/actes/lasers-fractionnes.md) · [Microneedling](peau/actes/microneedling.md) · [Peelings](peau/actes/peelings.md). Chaque fiche liste complications, qui peut pratiquer en France et signaux d'alerte.
@@ -38,8 +39,10 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 - [Sexualité : érection, désir homme et femme, testostérone, flibansérine](sexualite/_index.md)
 - [Compléments alimentaires](complements/_index.md)
 - [Peptides](peptides/_index.md)
-- [Mode de vie : sommeil, exercice, alimentation, sport en détail (zone 2, HIIT, résistance, myokines)](mode-de-vie/_index.md)
+- [Mode de vie : sommeil, exercice, alimentation (synthèses), puis sport/ et nutrition/ en détail](mode-de-vie/_index.md)
 
 ## Contrôle qualité
 `python3 scripts/verifier.py` : liens, frontmatter, pieds de page, PMID. `--dette` liste les fiches à compléter.
 `python3 scripts/verifier_sources.py` : contrôle croisé Europe PMC / OpenAlex (rétractations, DOI, texte intégral libre).
+`python3 scripts/deplacer.py ancien.md nouveau.md` : déplace une fiche et réécrit tous les liens.
+Avec Claude Code : `/nouvelle-fiche` et `/relecture` (procédures dans `.claude/skills/`).

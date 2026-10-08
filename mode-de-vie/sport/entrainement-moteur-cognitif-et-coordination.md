@@ -76,7 +76,7 @@ Temps de réaction, coordination, agilité, double tâche, exergames/réalité v
 - **Chutes** : les exercices de pas, de double tâche et d'équilibre dynamique augmentent la probabilité de perdre l'équilibre ; supervision, appui à proximité, progression graduelle. Effets indésirables non détaillés dans les résumés lus [?].
 - **VR/exergames** : mal des transports, désorientation, chutes pendant le jeu ; aucune donnée chiffrée de sécurité lue ici [?].
 - **Arts martiaux, sports de raquette** : risque traumatique (chute, choc, tendinopathie) ; aucun taux de blessure sourcé ici [?].
-- **Effort intense (HIIT/zone 5)** : voir contre-indications cardiaques dans [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md) et [exercice-physique.md](exercice-physique.md). Les données HIIT sur la cognition chez le senior ne justifient pas d'imposer cette intensité.
+- **Effort intense (HIIT/zone 5)** : voir contre-indications cardiaques dans [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md) et [exercice-physique.md](../exercice-physique.md). Les données HIIT sur la cognition chez le senior ne justifient pas d'imposer cette intensité.
 - **Trouble cognitif ou parkinsonien** : l'apprentissage moteur peut être plus lent (PMID 40372622) ; doubler la tâche (marcher en comptant) peut augmenter le risque de chute à l'effort initial ; l'encadrement par un kinésithérapeute est préférable [?, point de prudence non documenté dans les résumés lus].
 - Statut réglementaire : non applicable (pas un produit). Les dispositifs médicaux logiciels (VR thérapeutique) ne sont pas évalués ici [?].
 

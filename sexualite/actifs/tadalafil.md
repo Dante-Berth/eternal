@@ -1,16 +1,19 @@
 ---
-titre: "Tadalafil (usage muscle, performance, longévité)"
+titre: "Tadalafil"
 type: actif
-categorie: longevite
-preuve_globale: B
+categorie: sexualite
+preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-10-06
+derniere_maj: 2026-10-08
 sources_verifiees: partielle
 ---
-# Tadalafil (usage muscle, performance, longévité)
+# Tadalafil
+
+Indication principale : dysfonction érectile (détail dans [la fiche condition](../conditions/dysfonction-erectile.md)). L'essentiel de cette fiche examine les usages hors AMM vendus en ligne : muscle, performance, longévité.
 
 ## TL;DR
 - Inhibiteur de la PDE5 (Cialis, Adcirca, génériques), médicament sur ordonnance. Utilisé pour la dysfonction érectile, l'hypertrophie bénigne de la prostate (HBP) et l'hypertension artérielle pulmonaire ; tout usage « muscle / longévité » est hors AMM.
+- Dysfonction érectile : méta-analyse en réseau de 83 essais en double aveugle contre placebo (n=6029), tadalafil 20 mg à la demande OR 7,13 pour une fonction érectile satisfaisante ; le moins d'effets indésirables des 4 inhibiteurs PDE5 [A] (PMID 42296271 ; deux coauteurs salariés de Viatris).
 - Muscle : aucun essai randomisé trouvé montrant un gain de masse ou de force chez l'adulte sain ou âgé [?]. Dans la dystrophie de Duchenne, l'essai de phase 3 (n=331) est négatif sur la marche [B, ECR unique n=331] (PMID 28972192).
 - Vasculaire : méta-analyse d'ECR (63 études, n=3242, tous inhibiteurs PDE5) : baisse de la tension systolique de 2,8 mmHg et gain de dilatation flux-dépendante de 2,47 % [A] (PMID 41469737). Effets modestes, marqueurs de substitution.
 - Cohortes : moindre mortalité chez les utilisateurs d'inhibiteurs PDE5 (RR 0,70) [B, observationnel, biais d'indication] (PMID 38777751). Ne prouve pas que le médicament allonge la vie.
@@ -23,6 +26,7 @@ Cellules musculaires humaines fœtales en culture : le tadalafil active des gèn
 ## Preuves par indication
 | Indication | Niveau | Ce que dit la donnée |
 |---|---|---|
+| Dysfonction érectile (AMM) | [A] | Tadalafil 20 mg OR 7,13 et 10 mg OR 3,14 vs placebo (IIEF > 26) ; sildénafil 100 mg OR 9,06. Intervalles larges pour certaines comparaisons (PMID 42296271). Voir [dysfonction érectile](../conditions/dysfonction-erectile.md). |
 | Masse / force musculaire, sujet sain ou âgé | [?] | Aucun ECR d'entraînement ou de sarcopénie trouvé dans PubMed (recherches « tadalafil skeletal muscle », « older adults exercise », « sarcopenia »). |
 | Muscle, biologie chez l'adulte de 50-60 ans | [B, n=16] | Étude exploratoire multi-omique, sildenafil ou tadalafil 1 mois : après tadalafil, aucun gène différentiellement exprimé dans le muscle ; signal plus net avec le sildénafil. Aucun critère clinique (PMID 42765427, doi:10.14814/phy2.71104). |
 | Récupération / dommages musculaires | [B, ECR croisé, volontaires sains] | Tadalafil 20 mg/j avant effort exhaustif : marqueurs de dommage (CK +75 %, LDH +36 %) et d'oxydation plus élevés, pas moindres (PMID 25381629). Défavorable à l'argument « récupération ». |
@@ -71,6 +75,7 @@ Indication réelle (dysfonction érectile, symptômes urinaires), antécédents 
 Aucune fiche produit (médicament sur ordonnance).
 
 ## Sources
+- PMID 42296271 — Salonia A et al., *J Sex Med* 2026 (méta-analyse en réseau, 83 essais, n=6029). doi:10.1093/jsxmed/qdag176
 - PMID 28972192 — Victor RG et al., *Neurology* 2017, essai de phase 3 Duchenne. doi:10.1212/WNL.0000000000004570
 - PMID 40217158 — Cox D et al., *BMC Cardiovasc Disord* 2025. doi:10.1186/s12872-025-04727-3
 - PMID 30352768 — Dombernowsky NW et al., *Neuromuscul Disord* 2018 (revue). doi:10.1016/j.nmd.2018.09.001

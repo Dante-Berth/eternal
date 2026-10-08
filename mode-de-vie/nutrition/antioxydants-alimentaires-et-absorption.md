@@ -46,10 +46,10 @@ Autres points couramment avancés (lait dans le thé, poivre noir et curcumine, 
 Aliments : libres. Gélules d'antioxydants : compléments alimentaires, évaluation du risque par l'ANSES (non consultée ici) [?].
 
 ## Sécurité, interactions, incompatibilités
-Bêta-carotène chez les fumeurs, vitamine E à forte dose, vitamine A à forte dose : surmortalité dans les essais [A] (PMID 22419320) ; la dose de vitamine A est liée à la mortalité (RR 1,0006 par unité de dose). Antioxydants à forte dose et entraînement : voir [mitochondries](../longevite/conditions/mitochondries.md).
+Bêta-carotène chez les fumeurs, vitamine E à forte dose, vitamine A à forte dose : surmortalité dans les essais [A] (PMID 22419320) ; la dose de vitamine A est liée à la mortalité (RR 1,0006 par unité de dose). Antioxydants à forte dose et entraînement : voir [mitochondries](../../longevite/conditions/mitochondries.md).
 
 ## Produits notables
-Voir [EGCG et thé vert](../complements/actifs/egcg-et-extraits-de-the-vert.md), [astaxanthine](../complements/actifs/astaxanthine.md), [thé et santé](../complements/actifs/the-et-sante.md), [alimentation, synthèse](alimentation.md).
+Voir [EGCG et thé vert](../../complements/actifs/egcg-et-extraits-de-the-vert.md), [astaxanthine](../../complements/actifs/astaxanthine.md), [thé et santé](../../complements/actifs/the-et-sante.md), [alimentation, synthèse](../alimentation.md).
 
 ## Sources
 - PMID 22419320 — Bjelakovic et al., Cochrane Database Syst Rev 2012 (78 ECR, n=296 707).

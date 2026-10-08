@@ -56,7 +56,7 @@ Financement : de nombreux ECR testent des extraits de marque (KSM-66, Sensoril, 
 ## Mythes marketing démontés
 - **« Adaptogène naturel, donc sans risque »** : atteintes hépatiques documentées, dont des formes graves en cas de maladie du foie (PMID 42367407) ; l'ANSES juge impossible de fixer une dose sans risque (ANSES 2024).
 - **« Réduit le stress de 50 % »** : les méta-analyses donnent des effets dont la taille même est un signal d'alerte (SMD −5,9), avec une certitude faible (PMID 41644067, 36017529) [A, faible certitude].
-- **« Booste la testostérone et le muscle »** : petite hausse hormonale sans effet ressenti dans un ECR (PMID 30854916) ; gain de force qui ne résiste pas à une analyse prudente (PMID 42738987). Pour le muscle, voir [créatine](creatine.md) et [entraînement en résistance](../../mode-de-vie/entrainement-en-resistance.md).
+- **« Booste la testostérone et le muscle »** : petite hausse hormonale sans effet ressenti dans un ECR (PMID 30854916) ; gain de force qui ne résiste pas à une analyse prudente (PMID 42738987). Pour le muscle, voir [créatine](creatine.md) et [entraînement en résistance](../../mode-de-vie/sport/entrainement-en-resistance.md).
 - **« Améliore le sommeil comme un somnifère »** : effet petit (SMD −0,59) (PMID 34559859) ; voir [sommeil](../../mode-de-vie/sommeil.md) et [L-théanine](../../cerveau/actifs/l-theanine.md).
 
 ## Produits notables

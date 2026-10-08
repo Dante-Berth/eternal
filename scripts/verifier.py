@@ -6,7 +6,9 @@ Usage :
   python3 scripts/verifier.py --dette   # + tableau de dette par fiche
   python3 scripts/verifier.py --pmid    # + vérification des PMID via l'API eutils (réseau requis)
 
-Code de sortie 1 en cas d'erreur (liens, frontmatter, noms de fichiers, pied de page, Sources).
+Code de sortie 1 en cas d'erreur (liens, frontmatter, noms de fichiers, pied de page, Sources,
+fiche absente du _index.md de sa catégorie, catégorie absente du README).
+Une catégorie = un dossier de premier niveau qui contient un _index.md.
 """
 import json
 import os
@@ -26,7 +28,7 @@ CLES_TYPE = {
 }
 ENUMS = {
     "type": {"condition", "actif", "produit", "protocole", "acte"},
-    "categorie": {"cheveux", "peau", "cerveau", "recuperation", "longevite", "sexualite", "complements", "peptides", "mode-de-vie"},
+    "categorie": {d for d in os.listdir(RACINE) if os.path.isfile(os.path.join(RACINE, d, "_index.md"))},
     "preuve_globale": {"A", "B", "C", "D", "M", "?"},
     "sources_verifiees": {"true", "partielle", "false"},
     "statut_fr": {"cosmetique", "complement_alimentaire", "aliment", "medicament_sans_ordonnance",
@@ -75,6 +77,12 @@ def pmids(texte):
             ligne = re.sub(r"(doi:|https?://)\S+|10\.\d{4,9}/\S+", "", ligne)
             res.update(re.findall(r"\b\d{7,8}\b", ligne))
     return res
+
+
+def liens_de(c, texte):
+    """Chemins (relatifs à la racine) des fichiers liés depuis c."""
+    return {os.path.normpath(os.path.join(os.path.dirname(c), l.partition("#")[0]))
+            for l in RE_LIEN.findall(texte) if not re.match(r"[a-z]+:|#", l)}
 
 
 def fichiers_md():
@@ -180,6 +188,16 @@ def main():
     for c in textes:
         if est_fiche(c) and cibles[c] == 0:
             avert.append(f"{c} : fiche orpheline (aucun lien entrant)")
+
+    # Rangement : chaque fiche dans l'index de sa catégorie, chaque catégorie dans le README
+    for cat in sorted(ENUMS["categorie"]):
+        index = os.path.join(cat, "_index.md")
+        lies = liens_de(index, textes.get(index, ""))
+        for c in textes:
+            if est_fiche(c) and c.split(os.sep)[0] == cat and c not in lies:
+                erreurs.append(f"{c} : absente de {index}")
+        if index not in liens_de("README.md", textes.get("README.md", "")):
+            erreurs.append(f"README.md : catégorie {cat} non liée")
 
     for e in erreurs:
         print("ERREUR", e)

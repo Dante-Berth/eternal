@@ -9,7 +9,7 @@ sources_verifiees: partielle
 ---
 # HIIT, sprint intervals et zone 5 (VO2max)
 
-Le HIIT augmente le VO2max de façon démontrée par ECR ; l'avantage sur l'entraînement continu modéré est petit et de faible certitude. Le bénéfice sur la mortalité n'est pas prouvé par ECR. Voir [zone-2-et-endurance.md](zone-2-et-endurance.md), [myokines.md](myokines.md), [exercice-physique.md](exercice-physique.md).
+Le HIIT augmente le VO2max de façon démontrée par ECR ; l'avantage sur l'entraînement continu modéré est petit et de faible certitude. Le bénéfice sur la mortalité n'est pas prouvé par ECR. Voir [zone-2-et-endurance.md](zone-2-et-endurance.md), [myokines.md](myokines.md), [exercice-physique.md](../exercice-physique.md).
 
 ## TL;DR
 - **VO2max vs sédentaires** : +5,98 mL/min/kg vs non-exercice, 16 études, certitude modérée [A] (PMID 41810896, Cochrane).
@@ -75,7 +75,7 @@ Avantage du HIIT sur le VO2max faible mais répété ; équivalence sur tension,
 ## Quand consulter un médecin
 Avant tout HIIT si : sédentaire de longue date et d'âge moyen ou plus (seuil d'âge non sourcé ici), maladie cardiovasculaire, diabète, hypertension, antécédents familiaux de mort subite, palpitations, malaise à l'effort. Arrêt immédiat et avis urgent devant douleur thoracique, syncope ou dyspnée disproportionnée. Un test d'effort médical est le moyen de mesurer VO2max et de dépister une ischémie.
 
-Voir aussi : [mitochondries et vieillissement](../longevite/conditions/mitochondries.md).
+Voir aussi : [mitochondries et vieillissement](../../longevite/conditions/mitochondries.md).
 
 ## Sources
 - PMID 35234025 : Coletti C et al., Eur J Transl Myol 2022, [DOI](https://doi.org/10.4081/ejtm.2022.10416) (revue, réinnervation).

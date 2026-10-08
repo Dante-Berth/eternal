@@ -9,7 +9,7 @@ sources_verifiees: partielle
 ---
 # Pas quotidiens et NEAT
 
-Complément de [exercice-physique.md](exercice-physique.md). Toute la preuve sur les pas et la mortalité est observationnelle : [B] au maximum, même avec des méta-analyses (une méta-analyse de cohortes reste une association).
+Complément de [exercice-physique.md](../exercice-physique.md). Toute la preuve sur les pas et la mortalité est observationnelle : [B] au maximum, même avec des méta-analyses (une méta-analyse de cohortes reste une association).
 
 ## TL;DR
 - Méta-analyse dose-réponse (57 études, 35 cohortes ; GRADE modérée) : inflexion de la courbe vers 5 000-7 000 pas/j pour la mortalité toutes causes, l'incidence cardiovasculaire, la démence et les chutes. 7 000 vs 2 000 pas/j : HR 0,53 (0,46-0,60) pour la mortalité toutes causes ; 0,75 pour les événements CV ; 0,62 pour la démence ; 0,72 pour les chutes [B, méta-analyse de cohortes] (PMID 40713949).

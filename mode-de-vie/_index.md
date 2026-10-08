@@ -1,30 +1,35 @@
 # Mode de vie
 
-Leviers transversaux, qui servent toutes les catégories.
+Leviers transversaux, qui servent toutes les catégories. Trois fiches de synthèse à la racine, le détail dans `sport/` et `nutrition/`.
 
+## Synthèses
 - [Sommeil](sommeil.md)
 - [Exercice physique](exercice-physique.md)
-- [Alimentation : synthèse transversale](alimentation.md)
-- [Jeûne intermittent et restriction calorique](jeune-intermittent-et-restriction-calorique.md)
-- [Antioxydants alimentaires et absorption](antioxydants-alimentaires-et-absorption.md)
-- [Vitamines : aliments et absorption](vitamines-aliments-et-absorption.md)
+- [Alimentation : synthèse transversale](alimentation.md) (renvoie aux fiches alimentation de chaque catégorie)
 
-## Sport en détail
-- [Entraînement en résistance](entrainement-en-resistance.md)
-- [Zone 2 et endurance](zone-2-et-endurance.md)
-- [HIIT, zone 5 et VO2max](hiit-et-zone-5-vo2max.md)
-- [Pas quotidiens et sédentarité](pas-quotidiens-et-neat.md)
-- [Équilibre, mobilité et prévention des chutes](equilibre-mobilite-et-prevention-chutes.md)
-- [Types de sports : comparatif](types-de-sports.md)
-- [Entraînement concurrent et périodisation](entrainement-concurrent-et-periodisation.md)
-- [Myokines](myokines.md)
+## Nutrition
+- [Jeûne intermittent et restriction calorique](nutrition/jeune-intermittent-et-restriction-calorique.md)
+- [Antioxydants alimentaires et absorption](nutrition/antioxydants-alimentaires-et-absorption.md)
+- [Vitamines : aliments et absorption](nutrition/vitamines-aliments-et-absorption.md)
 
-## Système nerveux et sport
-- [Système nerveux et vieillissement musculaire](systeme-nerveux-et-vieillissement-musculaire.md)
-- [Adaptations neurales et force maximale](adaptations-neurales-et-force-maximale.md)
-- [Entraînement de puissance et vitesse](entrainement-de-puissance-et-vitesse.md)
-- [Entraînement moteur-cognitif et coordination](entrainement-moteur-cognitif-et-coordination.md)
-- [Rameur et aviron](rameur-aviron.md)
-- [Natation](natation.md)
-- [Exercices polyarticulaires](exercices-polyarticulaires.md)
-- [Tier list des sports pour la longévité](tier-list-sports-longevite.md)
+## Sport : choisir
+- [Types de sports : comparatif](sport/types-de-sports.md)
+- [Tier list des sports pour la longévité](sport/tier-list-sports-longevite.md)
+- [Rameur et aviron](sport/rameur-aviron.md)
+- [Natation](sport/natation.md)
+
+## Sport : méthodes d'entraînement
+- [Entraînement en résistance](sport/entrainement-en-resistance.md)
+- [Exercices polyarticulaires](sport/exercices-polyarticulaires.md)
+- [Zone 2 et endurance](sport/zone-2-et-endurance.md)
+- [HIIT, zone 5 et VO2max](sport/hiit-et-zone-5-vo2max.md)
+- [Entraînement de puissance et vitesse](sport/entrainement-de-puissance-et-vitesse.md)
+- [Entraînement concurrent et périodisation](sport/entrainement-concurrent-et-periodisation.md)
+- [Pas quotidiens et sédentarité](sport/pas-quotidiens-et-neat.md)
+
+## Sport : système nerveux, fonction et vieillissement
+- [Système nerveux et vieillissement musculaire](sport/systeme-nerveux-et-vieillissement-musculaire.md)
+- [Adaptations neurales et force maximale](sport/adaptations-neurales-et-force-maximale.md)
+- [Entraînement moteur-cognitif et coordination](sport/entrainement-moteur-cognitif-et-coordination.md)
+- [Équilibre, mobilité et prévention des chutes](sport/equilibre-mobilite-et-prevention-chutes.md)
+- [Myokines](sport/myokines.md)

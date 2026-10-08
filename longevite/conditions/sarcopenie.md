@@ -16,7 +16,7 @@ sources_verifiees: partielle
 - Protéines, créatine et HMB n'ajoutent qu'un petit effet à l'entraînement, avec des preuves de faible qualité [A, faible certitude]. Aucun médicament n'est autorisé pour la sarcopénie ; le bimagrumab augmente la masse maigre sans améliorer la fonction [B] (PMID 33074327).
 
 ## Mécanismes
-- Avec l'âge, la force baisse 2 à 5 fois plus vite que la masse : la perte d'unités motrices et une réinnervation insuffisante y contribuent (voir [système nerveux et vieillissement musculaire](../../mode-de-vie/systeme-nerveux-et-vieillissement-musculaire.md)) [B].
+- Avec l'âge, la force baisse 2 à 5 fois plus vite que la masse : la perte d'unités motrices et une réinnervation insuffisante y contribuent (voir [système nerveux et vieillissement musculaire](../../mode-de-vie/sport/systeme-nerveux-et-vieillissement-musculaire.md)) [B].
 - C'est pour cette raison qu'EWGSOP2 a fait de la **force** le critère d'entrée, et non plus la masse : la masse sert à confirmer, la performance (vitesse de marche ≤ 0,8 m/s) mesure la sévérité (PMID 30312372, tableau des seuils lu dans le texte intégral).
 - La définition mondiale GLIS (2024, consensus Delphi de 107 experts de 29 pays) retient trois composantes : la masse, la force et la force rapportée à la masse (« force spécifique ») (PMID 38520141). Les seuils opérationnels GLIS ne figurent pas dans ce résumé [?].
 - Facteurs proposés : sédentarité, apport protéique bas, inflammation chronique, maladies chroniques, baisse des hormones anaboliques. Leur poids respectif chez l'humain n'est pas chiffré par les références lues ici [?].
@@ -50,9 +50,9 @@ Lecture : prendre de la masse ne suffit pas à mieux fonctionner (bimagrumab), e
 
 ## Protocoles : débutant / intermédiaire / avancé
 Repères tirés des fiches existantes, sans posologie médicamenteuse :
-- **Débutant** : 2 séances de renforcement par semaine sur les grands groupes musculaires, plus des exercices d'équilibre ; voir [entraînement en résistance](../../mode-de-vie/entrainement-en-resistance.md), [exercices polyarticulaires](../../mode-de-vie/exercices-polyarticulaires.md) et [équilibre et prévention des chutes](../../mode-de-vie/equilibre-mobilite-et-prevention-chutes.md).
+- **Débutant** : 2 séances de renforcement par semaine sur les grands groupes musculaires, plus des exercices d'équilibre ; voir [entraînement en résistance](../../mode-de-vie/sport/entrainement-en-resistance.md), [exercices polyarticulaires](../../mode-de-vie/sport/exercices-polyarticulaires.md) et [équilibre et prévention des chutes](../../mode-de-vie/sport/equilibre-mobilite-et-prevention-chutes.md).
 - **Intermédiaire** : apport protéique suffisant à chaque repas (repères chiffrés dans la fiche [protéines](../../complements/actifs/proteines.md), issus d'avis d'experts [?]) ; créatine si l'entraînement est régulier.
-- **Avancé** : progression des charges, travail de puissance et de vitesse (voir [entraînement de puissance et vitesse](../../mode-de-vie/entrainement-de-puissance-et-vitesse.md)) ; suivi par la force de préhension et le test de lever de chaise.
+- **Avancé** : progression des charges, travail de puissance et de vitesse (voir [entraînement de puissance et vitesse](../../mode-de-vie/sport/entrainement-de-puissance-et-vitesse.md)) ; suivi par la force de préhension et le test de lever de chaise.
 - Un kinésithérapeute ou un enseignant en activité physique adaptée (APA) peut encadrer un programme ; l'APA peut être prescrite par un médecin en France (règle de prescription non relue pour cette fiche [?]).
 
 ## Erreurs fréquentes

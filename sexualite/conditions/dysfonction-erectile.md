@@ -23,7 +23,7 @@ Non extraits dans cette session [?]. Les PDE5i bloquent la dégradation du GMPc 
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
 | Sildénafil | PDE5i | [A] OR 9,06 (100 mg), 7,90 (50 mg) | médicament sur ordonnance | non relevé |
-| [Tadalafil](../../longevite/actifs/tadalafil.md) | PDE5i, demi-vie longue | [A] OR 7,13 (20 mg), 3,14 (10 mg) ; le moins d'effets indésirables des 4 | médicament sur ordonnance | non relevé |
+| [Tadalafil](../actifs/tadalafil.md) | PDE5i, demi-vie longue | [A] OR 7,13 (20 mg), 3,14 (10 mg) ; le moins d'effets indésirables des 4 | médicament sur ordonnance | non relevé |
 | Vardénafil | PDE5i | [A] OR 7,78 (10 mg) ; le plus d'effets indésirables | médicament sur ordonnance | non relevé |
 | Avanafil | PDE5i | [A] OR 3,42 (200 mg), 1,75 (100 mg) | médicament sur ordonnance | non relevé |
 | Alprostadil intra-urétral, vacuum, ondes de choc | autres | [A, faible certitude] seulement associés au tadalafil après prostatectomie | non vérifié | non relevé |

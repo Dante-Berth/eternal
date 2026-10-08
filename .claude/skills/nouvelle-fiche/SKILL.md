@@ -1,0 +1,45 @@
+---
+name: nouvelle-fiche
+description: Créer une ou plusieurs fiches (condition, actif, produit, protocole, acte) dans ce dépôt santé/anti-âge, de la recherche PubMed au commit. À utiliser dès qu'on demande une nouvelle fiche, un nouveau sujet, un nouveau produit ou un nouveau dossier.
+---
+
+# Nouvelle fiche
+
+Les règles 1 à 8 du CLAUDE.md s'appliquent à chaque ligne. Cette procédure dit dans quel ordre travailler.
+
+## 1. Cadrer
+- Lire `methodologie.md` et le template `_templates/fiche-<type>.md`.
+- Chercher si la molécule ou le levier a déjà une fiche (`grep -ril "<nom>" --include=*.md .`). Si oui : ajouter une section d'indication à la fiche existante, ne pas créer de doublon.
+- Choisir l'emplacement avec la section « Où ranger une fiche » du CLAUDE.md. Nom de fichier : minuscules, tirets, sans accents.
+
+## 2. Rechercher (ordre de methodologie.md)
+1. Preuves de référence : Cochrane, grosses méta-analyses, essais pivots, recommandations (HAS, EADV, ISSN…). MCP PubMed `search_articles` avec filtres `Meta-Analysis[pt]`, `Randomized Controlled Trial[pt]`, tri par pertinence.
+2. Publications récentes pour mettre à jour.
+3. Réglementaire et produits sur le web : BDPM, ANSM, CosIng, catalogue Novel Food, ANSES, liste AMA de l'année ; pour un produit, site de la marque et au moins 2 vendeurs français (prix, INCI, concentration déclarée).
+
+## 3. Vérifier chaque référence avant de l'écrire
+- `get_article_metadata` (MCP PubMed) ou eutils : titre, premier auteur, année, revue, DOI.
+- Le chiffre cité doit être dans le résumé. Sinon : texte intégral (`get_full_text_article`) et le préciser, ou ne pas citer le chiffre.
+- Noter les conflits d'intérêts visibles (affiliations industrielles, financement fabricant) : ils changent la lecture.
+- Référence invérifiable : pas de référence, affirmation taguée [?].
+
+## 4. Rédiger
+- Frontmatter complet (spécification dans le CLAUDE.md), `derniere_maj` = date du jour.
+- `sources_verifiees: true` seulement si toutes les références ont été relues contre leur résumé et qu'il ne reste aucun « non vérifié » ; sinon `partielle`.
+- Chaque affirmation d'efficacité taguée ; tag au format `[A]` ou `[B, ECR unique n=…]` (jamais `[A/B]`).
+- Faits réglementaires et prix : source officielle ou vendeur + « (consulté le AAAA-MM-JJ) », sans tag.
+- Ce qu'on n'a pas cherché ou pas trouvé : l'écrire (« non recherché » / [?]), jamais extrapoler.
+- Injectable non autorisé : aucune dose, reconstitution ou voie d'injection ; section « Ce qu'un médecin pourrait évaluer » et alternatives autorisées. Jamais de fiche produit.
+- Sections du template dans l'ordre ; pied de page exact en dernière ligne.
+
+## 5. Relier
+- Liens croisés : actif ↔ produit ↔ condition ↔ protocole, et depuis les fiches transversales concernées (sommeil, exercice, alimentation…).
+- Ajouter la fiche au `_index.md` de sa catégorie (le vérificateur l'exige). Produit : revoir le Top 3 preuve/prix de la catégorie (critères : preuve de l'actif, concentration efficace, prix, tolérance ; une ligne de justification chacun).
+- README : mettre à jour « Ce qui marche vraiment » ou « Argent gaspillé » si la fiche change la synthèse, avec la date de l'état.
+- Nouvelle catégorie : dossier de premier niveau + `_index.md` + lien dans la section Catégories du README.
+
+## 6. Contrôler et livrer
+- `python3 scripts/verifier.py` : 0 erreur. Traiter aussi les avertissements introduits (PMID hors Sources, tag hors échelle, fiche orpheline).
+- Gros lot de références : `python3 scripts/verifier_sources.py` (rétractations, DOI discordants).
+- Commit si demandé, message au format du dépôt : `Catégorie : ce qui change` (ex. `Peau : fiche niacinamide et produit The Ordinary`).
+- Message final : fiches créées, affirmations restées [?], points à approfondir (dont statuts réglementaires non consultés).

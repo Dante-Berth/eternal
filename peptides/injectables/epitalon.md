@@ -65,7 +65,7 @@ Sans objet (règle 7 : pas de posologie). Les études in vitro utilisent des con
 
 ## Ce qu'un médecin pourrait évaluer / alternatives autorisées
 - Si la motivation est le **vieillissement** : bilan cardiovasculaire, glycémique, lipidique, activité physique et sommeil, qui ont des preuves bien supérieures ; voir [exercice physique](../../mode-de-vie/exercice-physique.md).
-- Si la motivation est le **sommeil** : évaluation médicale d'une insomnie, mélatonine dans ses indications (voir [mélatonine](../../longevite/actifs/melatonine.md)) plutôt qu'un peptide non autorisé.
+- Si la motivation est le **sommeil** : évaluation médicale d'une insomnie, mélatonine dans ses indications (voir [mélatonine](../../complements/actifs/melatonine.md)) plutôt qu'un peptide non autorisé.
 - Si la motivation est une **dégénérescence rétinienne** : suivi ophtalmologique spécialisé ; ne pas remplacer une prise en charge par un peptide.
 - Pas de protocole de dosage, de reconstitution ou d'injection, pas de fiche produit (règle 7).
 

@@ -33,7 +33,7 @@ Non revérifié ici [?]. Les revues citées décrivent le JI comme une restricti
 - Même cohorte, âge biologique par organe : effet modéré, plus net pour métabolisme, cardiovasculaire, immunité, âge global ; plus la RC réellement atteinte est forte, plus l'effet est marqué [B, post hoc] (PMID 41895150).
 - La reprise de poids après perte importante annule une partie des bénéfices sur l'axe insuline-IGF-1 ; une perte modérée et durable est plus favorable [B, post hoc] (PMID 41838032).
 - Fer, anémie : 2 ans de RC sans malnutrition n'altèrent pas le statut en fer (prévalence d'anémie > 5 % dans les deux groupes) [B] (PMID 41825741).
-- Effets sur la masse musculaire et osseuse du senior : non extraits [?]. À mettre en regard de la sarcopénie : voir [exercice physique](exercice-physique.md).
+- Effets sur la masse musculaire et osseuse du senior : non extraits [?]. À mettre en regard de la sarcopénie : voir [exercice physique](../exercice-physique.md).
 
 ## Mythes marketing démontés
 - « Le jeûne 16:8 est plus efficace que manger moins » : non, à déficit égal l'effet est comparable [A] (PMID 40367516).
@@ -42,7 +42,7 @@ Non revérifié ici [?]. Les revues citées décrivent le JI comme une restricti
 ## Sécurité, populations à risque
 Effets indésirables du JI : preuve très incertaine (RR 1,45 vs conseil, IC 0,64-3,28, 7 études) [A, très faible certitude] (PMID 41692034). Troubles du comportement alimentaire, grossesse, diabète traité, sujets âgés dénutris ou sarcopéniques : populations non couvertes par les résumés lus ; avis médical [?].
 
-Voir aussi : [sémaglutide et GLP-1](../longevite/actifs/semaglutide-et-glp1.md).
+Voir aussi : [sémaglutide et GLP-1](../../longevite/actifs/semaglutide-et-glp1.md).
 
 ## Sources
 - PMID 41692034 — Garegnani L.I. et al., *Cochrane Database Syst Rev* 2026. doi:10.1002/14651858.CD015610.pub2

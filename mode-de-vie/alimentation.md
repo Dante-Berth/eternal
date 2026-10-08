@@ -35,7 +35,7 @@ Quatre fiches détaillent l'alimentation par objectif : [cerveau](../cerveau/act
 | Idem, cohortes seules | mortalité toute cause 0,74 (0,65-0,84), événements récurrents 0,60 (0,39-0,92) ; hétérogénéité moyenne à forte (PMID 42463337) | [B] |
 | Maladie coronarienne : méditerranéen vs régime pauvre en graisses | MACE HR 0,72 (0,54-0,96), certitude modérée (essais) ; cohortes : mortalité 0,74 (PMID 42654169) | [A, peu d'essais ; cohortes en [B]] |
 | Régime MIND | moins de cancers et de mortalité toute cause/CV ; pas de lien net avec HTA ou maladies CV ; hétérogénéité forte, biais de publication (PMID 42135789) | [B] |
-| Jeûne intermittent, restriction calorique | voir [jeûne intermittent et restriction calorique](jeune-intermittent-et-restriction-calorique.md) | [A] perte de poids ; [?] longévité |
+| Jeûne intermittent, restriction calorique | voir [jeûne intermittent et restriction calorique](nutrition/jeune-intermittent-et-restriction-calorique.md) | [A] perte de poids ; [?] longévité |
 | Protéines et sarcopénie du senior | apport < 0,8 g/kg/j associé à plus de sarcopénie et de faible force de préhension chez des Coréens âgés (OR 1,31) ; apport ≥ 1,0 g/kg/j associé à une meilleure performance des membres inférieurs ; associations (PMID 39770971, 30235845) | [B, observationnel] |
 | Protéines au petit-déjeuner chez le senior | pas d'amélioration de masse ou de force, preuve très incertaine (PMID 42502805) | [A, faible certitude] |
 | Protéines + entraînement en force | effet sur la masse maigre démontré, mais petit (voir [exercice physique](exercice-physique.md)) | [A] |

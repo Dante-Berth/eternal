@@ -110,7 +110,7 @@ Seule constante : la musculation est en tête dès que la fonction compte ; elle
 ### 3. Force et masse musculaire
 | Sport | Effet | Preuve | Tier |
 |---|---|---|---|
-| Musculation | force spécifique ≥ 60 ans SMD 0,65 (IC 0,22-1,09), I² 83,5 % (PMID 42570706) ; masse en sarcopénie, combiné résistance + aérobie + équilibre + nutrition SMD 1,41 (voir [exercice-physique.md](exercice-physique.md)) | [A, forte hétérogénéité] | S |
+| Musculation | force spécifique ≥ 60 ans SMD 0,65 (IC 0,22-1,09), I² 83,5 % (PMID 42570706) ; masse en sarcopénie, combiné résistance + aérobie + équilibre + nutrition SMD 1,41 (voir [exercice-physique.md](../exercice-physique.md)) | [A, forte hétérogénéité] | S |
 | Natation | exercice aquatique ≥ 60 ans : force ES 1,14 vs contrôle, pas de différence avec le terrestre, I² > 90 % (PMID 42603704) ; entraînement aquatique, pas la nage | [A, transposé] | B |
 | Golf | caddies : gains de force ; joueurs : lean mass (PMID 35932428) | [B, hétérogène] | B |
 | Course, vélo, marche rapide | aérobie ≥ 60 ans : effet non significatif sur la force spécifique du muscle (PMID 42570706) | [A] | C |
@@ -215,15 +215,15 @@ Combiner : de la musculation avec polyarticulaires, une activité d'impact ou de
 Voir les fiches liées et le tableau de blessures ci-dessus. Avis médical avant d'augmenter l'intensité passé 40 ans ou avec facteurs de risque cardiovasculaire. Sports de combat à contact : commotions documentées dans les études de boxe et de MMA [B].
 
 ## Sources
-- PMID 42570706 : résistance et force spécifique, ≥ 60 ans (voir [exercice-physique.md](exercice-physique.md)).
+- PMID 42570706 : résistance et force spécifique, ≥ 60 ans (voir [exercice-physique.md](../exercice-physique.md)).
 - PMID 35228201 : renforcement musculaire et mortalité, méta-analyse de cohortes (voir [entrainement-en-resistance.md](entrainement-en-resistance.md)).
 - PMID 36001316 (NIH-AARP) et PMID 27895075 (cohorte britannique) : mortalité par sport, repris de [types-de-sports.md](types-de-sports.md).
 - PMID 38658416 : santé et sports récréatifs, méta-analyse de 76 études (2,6 millions), Sports Med Open 2024, [DOI](https://doi.org/10.1186/s40798-024-00692-x).
 - PMID 42235862 : yoga, Pilates et mortalité, cohorte NHIS, Am J Prev Med 2026, [DOI](https://doi.org/10.1016/j.amepre.2026.108461).
 - PMID 35380607 : tai-chi et mortalité, cohorte de Singapour, Age Ageing.
-- PMID 40713949 et PMID 42117327 : pas quotidiens (voir [pas-quotidiens-et-neat.md](pas-quotidiens-et-neat.md)) ; PMID 39384238 : revue parapluie sur les pas (voir [exercice-physique.md](exercice-physique.md)).
+- PMID 40713949 et PMID 42117327 : pas quotidiens (voir [pas-quotidiens-et-neat.md](pas-quotidiens-et-neat.md)) ; PMID 39384238 : revue parapluie sur les pas (voir [exercice-physique.md](../exercice-physique.md)).
 - PMID 33028588 : Generation 100 ; PMID 41810896 : Cochrane HIIT ; PMID 41859736 : HIIT chez les femmes, Front Physiol 2026, [DOI](https://doi.org/10.3389/fphys.2026.1778052) (voir [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md)).
-- PMID 39390310 : mitochondries et VO2max, endurance, HIT, SIT (voir [zone-2-et-endurance.md](zone-2-et-endurance.md)) ; PMID 19454641 : VO2max estimé et mortalité (voir [exercice-physique.md](exercice-physique.md)).
+- PMID 39390310 : mitochondries et VO2max, endurance, HIT, SIT (voir [zone-2-et-endurance.md](zone-2-et-endurance.md)) ; PMID 19454641 : VO2max estimé et mortalité (voir [exercice-physique.md](../exercice-physique.md)).
 - PMID 26210229 et PMID 31989457 : football, VO2max et petits jeux ; PMID 27476628 : natation, vélo et DMO ; PMID 32210834 : sports non élites et os (voir [types-de-sports.md](types-de-sports.md)).
 - PMID 41617082, PMID 42578477 (Menopause 2026) et PMID 41733627 (Osteoporos Int 2026), PMID 41302103 (Life 2026) : exercice, tai-chi et DMO.
 - PMID 41762472, PMID 42780494, PMID 42111473, PMID 42822168 : tai-chi, yoga et modalités chez les aînés, cardio-métabolique.

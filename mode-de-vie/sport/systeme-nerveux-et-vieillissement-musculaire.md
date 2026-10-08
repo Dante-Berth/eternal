@@ -86,7 +86,7 @@ Limites du CAF : en dépit de la méta-analyse, la corrélation avec l'âge est 
 - Biais de sélection (les athlètes masters sont une population survivante et génétiquement favorisée) : à garder en tête avant d'extrapoler.
 
 ## Ce qui est vendu vs démontré (Mythes marketing démontés)
-- **Créatine, « force nerveuse »** : requête PubMed « créatine + unité motrice / NMJ / dénervation » sans résultat exploitable pour l'humain âgé [?]. La fiche créatine traite du muscle et de la force, pas d'un effet neural démontré : voir [../complements/actifs/creatine.md](../complements/actifs/creatine.md).
+- **Créatine, « force nerveuse »** : requête PubMed « créatine + unité motrice / NMJ / dénervation » sans résultat exploitable pour l'humain âgé [?]. La fiche créatine traite du muscle et de la force, pas d'un effet neural démontré : voir [../complements/actifs/creatine.md](../../complements/actifs/creatine.md).
 - **« Boosters de système nerveux », nootropiques, « régénération des nerfs »** : aucun essai humain trouvé sur la réinnervation du muscle âgé [M].
 - **Vitamine D contre l'instabilité de la NMJ** : en ECR chez des femmes ménopausées (n = 44), 50 000 UI toutes les 2 semaines pendant 12 semaines n'a rien ajouté à la force ; CAF et NT-3 inchangés [B] (PMID 38036018). Une étude de 2012 (n = 69, avec vitamine D3 donnée à tous) associe vitamine D et exercice à moins de CAF, sans groupe sans vitamine D [B] (PMID 22683512).
 - **Losartan** : élève le CAF (+7-9 % à 16 semaines) sans que le sens clinique soit connu [B] (PMID 40464208). Médicament sur ordonnance : aucun usage dans ce but.
@@ -104,7 +104,7 @@ Limites du CAF : en dépit de la méta-analyse, la corrélation avec l'âge est 
 - Faiblesse progressive ou asymétrique, crampes avec fasciculations, chutes répétées, perte de force plus rapide que la masse : médecin, puis neurologue si besoin d'EMG.
 - Avant de reprendre un entraînement intensif après 60 ans avec cardiopathie, diabète ou ostéoporose : avis médical.
 
-Voir aussi : [sarcopénie](../longevite/conditions/sarcopenie.md).
+Voir aussi : [sarcopénie](../../longevite/conditions/sarcopenie.md).
 
 ## Sources
 Références lues contre leur résumé PubMed (MCP) ; chiffres issus des résumés (sources_verifiees: partielle car les textes intégraux n'ont pas été lus et le chapitre sécurité renvoie à d'autres fiches).

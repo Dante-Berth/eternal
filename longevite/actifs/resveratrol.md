@@ -57,7 +57,7 @@ Faits réglementaires (consultés le 2026-10-06) :
 - Tolérance : nausées, diarrhée, perte de poids à forte dose (PMID 26362286). Grossesse, allaitement, cancers hormono-dépendants : [?].
 
 ## Mythes marketing démontés
-- **« Active les sirtuines et mime la restriction calorique »** : activation de SIRT1 démontrée comme artefact de substrat [D] (PMID 15684413, 20061378) ; aucun gain de durée de vie humain [?]. Voir [jeûne intermittent et restriction calorique](../../mode-de-vie/jeune-intermittent-et-restriction-calorique.md).
+- **« Active les sirtuines et mime la restriction calorique »** : activation de SIRT1 démontrée comme artefact de substrat [D] (PMID 15684413, 20061378) ; aucun gain de durée de vie humain [?]. Voir [jeûne intermittent et restriction calorique](../../mode-de-vie/nutrition/jeune-intermittent-et-restriction-calorique.md).
 - **« Le paradoxe français »** : association alimentaire, non causale ; aucun ECR de critère dur [?].
 - **« Meilleur avec l'exercice »** : l'inverse dans le seul essai randomisé chez l'homme âgé (PMID 23878368).
 - **« Protège le cerveau »** : un essai positif sur un test de mots (n=46), un essai négatif (n=60), un essai Alzheimer avec plus de perte de volume cérébral sous traitement (PMID 24899709, 29548848, 26362286).

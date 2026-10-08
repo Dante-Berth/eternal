@@ -9,7 +9,7 @@ sources_verifiees: partielle
 ---
 # Types de sports : comparatif
 
-Complète [exercice-physique.md](exercice-physique.md) (doses, recommandations OMS, mortalité par volume). Ici : **quel sport pour quel bénéfice**. Constat central : la comparaison directe entre sports sur la mortalité ne repose que sur des cohortes (au mieux [B]) ; les essais randomisés comparent des *modalités* (aérobie, résistance, tai-chi…) sur des critères intermédiaires (tension, équilibre, densité osseuse), pas des sports sur la survie.
+Complète [exercice-physique.md](../exercice-physique.md) (doses, recommandations OMS, mortalité par volume). Ici : **quel sport pour quel bénéfice**. Constat central : la comparaison directe entre sports sur la mortalité ne repose que sur des cohortes (au mieux [B]) ; les essais randomisés comparent des *modalités* (aérobie, résistance, tai-chi…) sur des critères intermédiaires (tension, équilibre, densité osseuse), pas des sports sur la survie.
 
 ## TL;DR
 - **Mortalité** : dans deux grosses cohortes, raquette, course et natation sont associées aux plus fortes baisses, mais les classements diffèrent entre cohortes (la course est non significative dans l'une) [B].
@@ -70,7 +70,7 @@ Lecture : pour l'os, préférer des sports de charge (marche rapide, course, sau
 - **Aquatique (≥ 60 ans, 31 études)** : équilibre ES 1,16, force ES 1,14 vs contrôle ; pas de différence significative avec l'entraînement à terre ; I² > 90 %, qualité méthodologique inégale (PMID 42603704) [A, hétérogénéité très forte]. Utile pour l'articulaire douloureux, pas démontré supérieur.
 - **Tai-chi et humeur** (23 ECR, mind-body, ≥ 60 ans) : rang SUCRA tai-chi 83 % ; Pilates repose sur 2 essais ; plusieurs IC englobent 0 (PMID 42741013) [A, faible certitude ; le rang n'est pas un effet mesuré].
 - **Tai-chi numérique** : cognition globale SMD 0,64 (10 ECR, 907 pers., certitude très faible à modérée) (PMID 42326926), mais pas d'avantage net sur force et mobilité (PMID 41929899) [A, faible certitude].
-- **Chutes** (Cochrane, certitude élevée : équilibre et exercices fonctionnels ; effet incertain de la danse et de la marche seules) : voir [exercice-physique.md](exercice-physique.md) (PMID 30703272, déjà référencé).
+- **Chutes** (Cochrane, certitude élevée : équilibre et exercices fonctionnels ; effet incertain de la danse et de la marche seules) : voir [exercice-physique.md](../exercice-physique.md) (PMID 30703272, déjà référencé).
 - **Cognition par sport** (hors recommandations générales d'exercice-physique.md) : pas de comparaison sport par sport fiable trouvée [?].
 
 ### Autres sports
@@ -126,6 +126,6 @@ Douleur thoracique ou palpitations à l'effort, syncope, essoufflement anormal ;
 - PMID 42662491 — Ding et al., *Front Public Health* 2026 (ACWR). 
 - PMID 30703272 — voir exercice-physique.md.
 
-Voir aussi : [exercice-physique.md](exercice-physique.md), [entrainement-concurrent-et-periodisation.md](entrainement-concurrent-et-periodisation.md), [entrainement-en-resistance.md](entrainement-en-resistance.md), [zone-2-et-endurance.md](zone-2-et-endurance.md), [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md).
+Voir aussi : [exercice-physique.md](../exercice-physique.md), [entrainement-concurrent-et-periodisation.md](entrainement-concurrent-et-periodisation.md), [entrainement-en-resistance.md](entrainement-en-resistance.md), [zone-2-et-endurance.md](zone-2-et-endurance.md), [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

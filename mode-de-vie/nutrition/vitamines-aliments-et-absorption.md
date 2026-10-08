@@ -29,7 +29,7 @@ Vitamines liposolubles (A, D, E, K) : absorption couplée à celle des graisses 
 | Vitamine D, chutes en maison de retraite | taux de chutes RaR 0,63 (0,46–0,86), population à vitamine D basse (PMID 40832852) | [A, certitude modérée] |
 | Vitamine C, COVID-19 | mortalité non réduite dans une méta-analyse (PMID 41174501), un résultat favorable (RR 0,84) dans une autre, incohérent selon les critères (PMID 38732592) | [A, contradictoire] |
 
-Le dosage biologique avant supplémentation reste la logique de base : voir [vitamine D](../complements/actifs/vitamine-d.md) pour l'adulte non carencé.
+Le dosage biologique avant supplémentation reste la logique de base : voir [vitamine D](../../complements/actifs/vitamine-d.md) pour l'adulte non carencé.
 
 ## Concentrations étudiées vs concentrations vendues
 Non évalué par produit [?]. L'essai de la vitamine D3 utilisait 50 000 UI en dose unique, très au-dessus d'un usage quotidien : le chiffre de +32 % ne se transpose pas tel quel.
