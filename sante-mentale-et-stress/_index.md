@@ -1,0 +1,11 @@
+# Santé mentale et stress
+
+Périmètre : stress chronique et cortisol, anxiété, dépression, et ce qui est vendu pour les « soigner ». Les fiches distinguent un marqueur (cortisol salivaire) d'un résultat clinique (symptômes, rechutes). Fiches liées : [Ashwagandha](../complements/actifs/ashwagandha.md), [L-théanine](../cerveau/actifs/l-theanine.md), [Sommeil](../mode-de-vie/sommeil.md), [Exercice physique](../mode-de-vie/exercice-physique.md).
+
+## Conditions
+- [Stress chronique et cortisol : le mesurer, le réduire](conditions/stress-chronique-et-cortisol.md)
+- [Anxiété](conditions/anxiete.md)
+- [Dépression](conditions/depression.md)
+
+## À écrire (non commencé)
+Psychothérapies (TCC, pleine conscience) en fiche acte, antidépresseurs et anxiolytiques (benzodiazépines : dépendance), burn-out, solitude et lien social, millepertuis, oméga-3 et dépression, psychédéliques (non autorisés), TDAH.
