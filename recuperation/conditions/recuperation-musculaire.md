@@ -4,7 +4,7 @@ type: condition
 categorie: recuperation
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-03
+derniere_maj: 2026-10-08
 sources_verifiees: partielle
 ---
 # Récupération musculaire post-effort (EIMD / DOMS)
@@ -39,7 +39,7 @@ sources_verifiees: partielle
 Prix et statuts non vérifiés : à compléter (ANSM, base publique des médicaments).
 
 ## Protocoles
-Voir [protocole débutant](../protocoles/protocole-debutant.md). Pas de protocole pour substances non autorisées.
+Voir [protocole débutant](../protocoles/protocole-debutant.md) et [alimentation et récupération](../actifs/alimentation.md). Pas de protocole pour substances non autorisées.
 
 ## Erreurs fréquentes
 - Juger une stratégie sur les CK : c'est un marqueur biologique, pas la sensation ni la performance suivante [A].

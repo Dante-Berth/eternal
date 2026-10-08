@@ -11,7 +11,7 @@ sources_verifiees: partielle
 
 ## TL;DR
 - Seule la flibansérine a un grand corpus d'essais : 8 essais, n=7906 [A] ; gain de 0,69 rapport satisfaisant par mois par rapport au placebo chez la préménopausée.
-- Elle n'est autorisée dans aucun État de l'UE (résumé web, EMA non consulté directement) → hors du circuit légal en France.
+- Aucune spécialité à base de flibansérine dans la BDPM ni dans le rapport EMA des médicaments (EPAR) (consulté le 2026-10-08) : hors du circuit légal en France. Seul document EMA trouvé : une dérogation pédiatrique de 2008. Absence aux États de l'UE autres que la France : non vérifiée procédure par procédure.
 - Les effets indésirables (vertiges, somnolence, nausées, fatigue, insomnie) sont plus fréquents que sous placebo [A].
 - Compléments « libido féminine », hormones (ménopause), bupropion, sexothérapie : non recherchés dans cette session [?].
 
@@ -21,9 +21,9 @@ Non extraits [?]. Un désir bas est souvent multifactoriel (relation, santé men
 ## Traitements classés par niveau de preuve
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
-| [Flibansérine](../actifs/flibanserine.md) | non extrait | [A] effet modeste | non autorisé UE | non applicable |
-| Testostérone chez la femme, tibolone, DHEA | — | [?] non recherché | non vérifié | — |
-| Brémélanotide (PT-141, injectable) | agoniste mélanocortine | [?] non recherché ; fiche à écrire sans protocole | non vérifié | — |
+| [Flibansérine](../actifs/flibanserine.md) | non extrait | [A] effet modeste | absente de la BDPM et de l'EPAR EMA | non applicable |
+| Testostérone chez la femme, tibolone, DHEA | — | [?] non recherché | tibolone : Livial, liste I (BDPM) ; prastérone (DHEA) vaginale : Intrarosa, liste I (BDPM, indication non vérifiée) ; testostérone : spécialités BDPM à indication masculine, aucune spécialité féminine trouvée ; Intrinsa (testostérone, EMA) cité dans le rapport EMA comme médicament centralisé, statut non lu | — |
+| Brémélanotide (PT-141, injectable) | agoniste mélanocortine | [?] non recherché ; fiche à écrire sans protocole | absent de la BDPM et du rapport EMA (consulté le 2026-10-08) ; AMA non vérifié | — |
 | TCC / sexothérapie | — | [?] non recherché | acte libre | — |
 
 ## Protocoles : débutant / intermédiaire / avancé
@@ -44,5 +44,9 @@ Baisse de désir gênante, douleurs aux rapports, ménopause, ou changement apr�
 ## Sources
 - PMID 38905407 — Kamrul-Hasan et al., Medicine (Baltimore) 2024 (8 RCT, n=7906).
 - PMID 27663307 — Terrier et al., Prog Urol 2016 (revue, 4 essais).
+- BDPM (fichiers de téléchargement), https://base-donnees-publique.medicaments.gouv.fr/telechargement — consulté le 2026-10-08 : aucune spécialité flibansérine ni brémélanotide ; Livial, Intrarosa présents.
+- EMA, rapport des médicaments : https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx — consulté le 2026-10-08.
+- EMA, décision pédiatrique P/20/2008 : https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/flibanserin — consulté le 2026-10-08.
+- Non vérifiés : liste AMA 2026, indications de Livial/Intrarosa, statut de l'Intrinsa.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

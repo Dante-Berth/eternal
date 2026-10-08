@@ -111,6 +111,7 @@ Critères, dans cet ordre : 1) preuve de l'actif principal, 2) concentration eff
 
 ## Avant tout commit
 - `python3 scripts/verifier.py` : 0 erreur.
+- Un hook git (`.githooks/pre-commit`) refuse le commit s'il y a une erreur. Après un clone : `git config core.hooksPath .githooks`.
 - Message de commit : `Catégorie : ce qui change` (ex. `Longévité : relecture télomères`).
 - Terminer par un récapitulatif : affirmations taguées [?] et points à approfondir.
 

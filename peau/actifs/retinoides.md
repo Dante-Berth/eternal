@@ -4,8 +4,8 @@ type: actif
 categorie: peau
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-03
-sources_verifiees: partielle
+derniere_maj: 2026-10-08
+sources_verifiees: true
 ---
 # Rétinoïdes topiques
 
@@ -34,7 +34,7 @@ sources_verifiees: partielle
 | Trétinoïne 0,1 % vs 0,025 %, 48 sem. | Efficacité identique, irritation plus forte à 0,1 % (Griffiths 1995, PMID 7544967) | [B, ECR unique n=99] |
 | Synthèse (revue Cochrane 2005) | 8 essais : trétinoïne ≥ 0,02 % supérieure au placebo ; 0,05 % à 24 sem. RR d'amélioration 1,73 (IC 1,39–2,14 ; 3 essais) ; relation dose-effet pour l'efficacité et l'irritation (Samuel 2005, PMID 15674885). **Revue retirée en 2015** pour non-respect de la politique de Cochrane sur les conflits d'intérêts (une autrice employée par AstraZeneca), pas pour erreur de données ; jamais mise à jour (PMID 26035235) | [A] |
 | Tazarotène 0,01 à 0,1 % crème, 24 sem. | 349 sujets : succès 67 % (0,1 %), 55 % (trétinoïne 0,05 %), 22 % (excipient) ; évaluateur masqué (Kang 2001, PMID 11735710) | [A] |
-| Tazarotène 0,1 %, 52 sem. | 563 sujets : supérieur à l'excipient sur 10 signes à 24 sem. ; arrêts pour effets indésirables 20/283 vs 1/280 (Phillips 2002, PMID 12437455) | [A] |
+| Tazarotène 0,1 %, 52 sem. | 563 sujets : supérieur à l'excipient sur 9 critères cliniques à 24 sem. (rides fines, taches, lentigos, élastose, pores, dépigmentation, rugosité, rides profondes, évaluation globale) ; arrêts pour effets indésirables 20/283 vs 1/280 (Phillips 2002, PMID 12437455) | [A] |
 | Adapalène 0,1 % et 0,3 % gel, 9 mois | 90 sujets (kératoses actiniques + lentigos) : lentigos éclaircis 57 % et 59 % vs 36 % ; amélioration des rides seulement sur évaluation rétrospective de photos (Kang 2003, PMID 12833014) | [B] |
 | Adapalène 0,3 % vs trétinoïne 0,05 %, 24 sem. | Non-infériorité, tolérance similaire ; effectif non donné dans le résumé (Bagatin 2018, PMID 30105991). Le 0,3 % seul n'existe pas en France (voir statut) | [B] |
 | Adapalène 0,1 % crème vs absence de traitement, 6 mois | 58 femmes : score de vieillissement −5,40 (IC −7,26 à −3,54) ; pas d'excipient, monocentrique (Tran 2025, PMID 40990960) | [B] |
@@ -49,7 +49,7 @@ sources_verifiees: partielle
 | Rétinol 0,1 % « stabilisé », 52 sem. | 62 sujets visage : supérieur à l'excipient à toutes les visites ; essai d'industriel du soin (Randhawa 2015, PMID 25738849) | [B] |
 | Mélange rétinol/acétate/palmitate 1,1 % vs trétinoïne 0,02 %, 24 sem. | 20 femmes analysées : pas de différence (score de Griffiths, médiane 4 vs 5 ; IC −2 à 1) ; érythème 11 % vs 64 %. **Absence de preuve de différence, pas preuve d'équivalence** (Chien 2022, PMID 35675051) | [B] |
 | Revue systématique « trétinoïne vs autres topiques » | 25 études : comparateur meilleur dans 7, équivalent dans 13, moins bon dans 3 ; études surtout de mauvaise qualité ou biaisées ; rétinal en option de 2e intention (Siddiqui 2024, PMID 39348007) | [B] |
-| Sérum cosmétique « anti-âge » avec palmitate de rétinyle + peptides, 6 mois | 60 sujets : rides améliorées 43 % vs 22 %, **différence entre groupes non significative** (p = 0,10) ; bénéfice seulement après 6 mois de phase ouverte (Watson 2009, PMID 19438432) | [B] |
+| Produit cosmétique « anti-âge » (palmitate de rétinyle, peptides, ascorbyl phosphate, tocophérol, extraits ; texte intégral), 6 mois | 60 sujets : rides améliorées 43 % vs 22 %, **différence entre groupes non significative** (p = 0,10) ; le « bénéfice significatif » à 12 mois (70 % vs 33 %) compare le groupe traité à un excipient *projeté*, après 6 mois de phase ouverte sans témoin concurrent (Watson 2009, PMID 19438432) | [B] |
 
 ### Autres indications
 - Taches (lentigos) : éclaircissement sous trétinoïne et adapalène [B] (PMID 2229490, 12833014).
@@ -59,16 +59,16 @@ sources_verifiees: partielle
 | Molécule | Étudiée (efficace) | Vendue en France |
 |---|---|---|
 | Trétinoïne | 0,02 à 0,1 % ; 0,01 % et moins = excipient (PMID 1552056) | 0,05 % crème (Effederm, Ketrel) ; Retacnyl 0,025 % et 0,05 % arrêtés (BDPM, consulté le 2026-10-03) |
-| Adapalène | 0,1 % et 0,3 % | 0,1 % gel ou crème (BDPM) ; 0,3 % seulement associé au peroxyde de benzoyle (non revu) |
+| Adapalène | 0,1 % et 0,3 % | 0,1 % gel ou crème (BDPM) ; 0,3 % seulement associé au peroxyde de benzoyle à 2,5 % (Bailleul, Zentiva ; fichier CIS_bdpm du 29/09/2026, consulté le 2026-10-08) |
 | Tazarotène | 0,05 à 0,1 % | Aucune spécialité (BDPM) |
 | Rétinal | 0,05 % | 0,05 à 0,1 % selon les cosmétiques (voir fiches produits) |
 | Rétinol | 0,04 à 0,4 % | Plafond légal 0,3 % ER visage (2024/996) ; concentration souvent non déclarée [M] |
 
 ## Formes disponibles et statut
-- **Trétinoïne crème 0,05 %** : médicament, liste I (ordonnance), AMM acné. Effederm 0,05 % : commercialisé, 30 g à 3,39 € honoraire compris, remboursé à 30 % ; Ketrel 0,050 % : commercialisé, prix libre, non remboursable ; Retacnyl 0,05 % : arrêt de commercialisation déclaré le 10/10/2024 ; Retacnyl 0,025 % : arrêt déclaré le 30/04/2026 (BDPM, consulté le 2026-10-03).
+- **Trétinoïne crème 0,05 %** : médicament, liste I (ordonnance), AMM acné. Effederm 0,05 % : commercialisé, 30 g à 3,39 € honoraire compris, remboursé à 30 % ; Ketrel 0,050 % : commercialisé, prix libre, non remboursable ; Retacnyl 0,05 % : arrêt de commercialisation déclaré le 10/10/2024 ; Retacnyl 0,025 % : arrêt déclaré le 30/04/2026 (BDPM, consulté le 2026-10-03 ; statuts de commercialisation revérifiés dans le fichier CIS_bdpm du 29/09/2026, consulté le 2026-10-08 : Effederm 0,05 % et Ketrel commercialisés, Retacnyl 0,025 % et 0,05 % non commercialisés).
 - **Adapalène 0,1 %** : médicament, liste I, AMM acné. Differine 0,1 % gel : commercialisé, 30 g à 4,82 € honoraire compris, remboursé à 30 % ; Adapalène Zentiva 0,1 % crème : commercialisé, 4,44 €, remboursé à 30 % (BDPM, consulté le 2026-10-03).
 - **Trifarotène** (Aklief 50 µg/g crème) : liste I, AMM acné, prix libre, non remboursable ; pas d'essai anti-âge revu ici [?] (BDPM, consulté le 2026-10-03).
-- **Tazarotène** : la fiche BDPM de Zorac renvoie « Le médicament demandé n'existe pas ou il n'entre pas dans le périmètre de la base de données publique sur le médicament » (BDPM, consulté le 2026-10-03) : pas disponible en France.
+- **Tazarotène** : la fiche BDPM de Zorac renvoie « Le médicament demandé n'existe pas ou il n'entre pas dans le périmètre de la base de données publique sur le médicament » (BDPM, consulté le 2026-10-03) ; aucune spécialité à base de tazarotène dans le fichier CIS_bdpm du 29/09/2026 (consulté le 2026-10-08) : pas disponible en France.
 - **Usage anti-âge** de la trétinoïne ou de l'adapalène : hors AMM (les indications BDPM sont l'acné, et pour Effederm aussi les troubles de la kératinisation et les verrues planes). Prescription possible par un médecin, non remboursée pour cet usage.
 - **Rétinol, acétate et palmitate de rétinyle (cosmétiques)** : depuis le règlement (UE) 2024/996 de la Commission du 3 avril 2024, maximum 0,05 % ER dans les lotions pour le corps et 0,3 % ER dans les autres produits ; mention obligatoire « Contient de la vitamine A. Tenez compte de votre apport quotidien avant utilisation ». Produits non conformes interdits de mise sur le marché depuis le 1er novembre 2025 et de mise à disposition à partir du 1er mai 2027 (EUR-Lex, JO L du 4.4.2024, consulté le 2026-10-03). Le rétinal n'est pas cité dans ce règlement.
 - **AMA** : sans objet (actifs dermatologiques et cosmétiques topiques, hors substances visées par la règle 4 de CLAUDE.md).
@@ -78,7 +78,7 @@ sources_verifiees: partielle
 - **Commencer bas** : 0,025 % donne le même résultat que 0,1 % avec moins d'irritation [B, ECR unique n=99] (PMID 7544967).
 - **Grossesse** : tous les RCP français consultés (Effederm, Ketrel, Retacnyl, Differine, Adapalène Zentiva, Aklief) contre-indiquent l'usage chez la femme enceinte ou qui planifie une grossesse (BDPM, consulté le 2026-10-03). Données d'exposition accidentelle au 1er trimestre : pas de hausse des malformations majeures (RR 0,83 ; IC 0,64–1,07) ni des fausses couches (RR 0,99) sur 8 études et 3,6 millions de grossesses, résultat porté surtout par un grand registre [A, études observationnelles] (PMID 42564875) ; méta-analyse antérieure (654 exposées) sans signal mais puissance insuffisante « pour justifier l'usage pendant la grossesse » [A, études observationnelles] (PMID 26215715) ; pas d'excès de malformations mineures typiques de l'embryopathie rétinoïque (106 exposées) [B] (PMID 15940677). Conclusion : rassurant en cas d'exposition accidentelle, pas une raison de l'utiliser enceinte.
 - **Rétinol cosmétique et vitamine A totale** : le CSSC juge la vitamine A cosmétique sûre jusqu'à 0,3 % ER, mais préoccupante pour les 5 % les plus exposés par l'alimentation et les compléments (règlement 2024/996, considérant 2).
-- **Mortalité dans l'essai VATTC** : chez 1 131 vétérans (71 ans en moyenne) traités par trétinoïne 0,1 % deux fois par jour, essai arrêté 6 mois plus tôt pour excès de décès ; les auteurs jugent un lien causal improbable [B, ECR unique n=1131, critère non prévu] (PMID 19153339). Revue systématique : pas de lien clair entre trétinoïne topique et effets indésirables non cutanés [B] (PMID 21550137).
+- **Mortalité dans l'essai VATTC** : chez 1 131 vétérans (71 ans en moyenne) traités par trétinoïne 0,1 % deux fois par jour, essai arrêté 6 mois plus tôt pour excès de décès ; l'écart de mortalité reste significatif après ajustement sur âge, comorbidité et tabac, mais les auteurs jugent un lien causal improbable [B, ECR unique n=1131, critère non prévu] (PMID 19153339). Revue systématique : pas de lien clair entre trétinoïne topique et effets indésirables non cutanés [B] (PMID 21550137).
 - **Photosensibilité et stabilité** : la trétinoïne est dégradée par la lumière ; mélangée au peroxyde de benzoyle sous lumière, plus de 50 % est détruite en 2 h et 95 % en 24 h, alors que l'adapalène reste stable [D] (PMID 9990414) → trétinoïne le soir, jamais mélangée au peroxyde de benzoyle. Photoprotection quotidienne pendant le traitement : consigne de bon sens, non testée en essai [?] ; voir [protection solaire](protection-solaire.md).
 - **Avec AHA/BHA, vitamine C acide, gommages** : cumul d'irritation plausible ; aucun essai d'interaction trouvé [?]. Les alterner (soirs différents) est une précaution, pas une donnée.
 - **Rétinol + niacinamide** : souvent associés dans les cosmétiques ; aucune incompatibilité documentée trouvée [?]. Voir [niacinamide](niacinamide.md).
@@ -87,7 +87,7 @@ sources_verifiees: partielle
 - **« Rétinol = trétinoïne sans irritation »** [M] : les essais directs sont minuscules (20 sujets) ou de mauvaise qualité ; l'absence de différence significative n'est pas une équivalence [B] (PMID 35675051, 39348007).
 - **« Plus c'est concentré, mieux c'est »** : 0,025 % = 0,1 % en efficacité, avec moins d'irritation [B, ECR unique n=99] (PMID 7544967). Les rétinols « 1 % » ne sont de toute façon plus autorisés dans l'UE pour les nouveaux produits depuis novembre 2025 (2024/996).
 - **« Bakuchiol, le rétinol naturel »** : un seul ECR de 44 personnes sur 12 semaines contre rétinol 0,5 %, sans excipient [B] (PMID 29947134). Ne remplace pas les essais de la trétinoïne.
-- **Esters de rétinyle (palmitate) en tête de liste** : l'essai le plus cité d'un sérum à base de palmitate n'a pas battu son excipient à 6 mois (p = 0,10) [B] (PMID 19438432).
+- **Esters de rétinyle (palmitate) en tête de liste** : l'essai le plus cité d'un produit contenant du palmitate de rétinyle (avec peptides et autres actifs) n'a pas battu son excipient à 6 mois (p = 0,10) ; le bénéfice à 12 mois repose sur un comparateur projeté [B] (PMID 19438432).
 
 ## Produits notables
 Top 3 (critères : preuve de l'actif, concentration efficace, prix, tolérance) :

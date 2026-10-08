@@ -1,0 +1,3 @@
+#!/bin/sh
+# Bloque le commit si scripts/verifier.py trouve une erreur. Activation : git config core.hooksPath .githooks
+python3 scripts/verifier.py > /tmp/verifier.out 2>&1 || { grep -E "^ERREUR" /tmp/verifier.out | head -20; echo "Commit refusé : python3 scripts/verifier.py doit donner 0 erreur."; exit 1; }

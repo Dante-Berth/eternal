@@ -4,7 +4,7 @@ type: actif
 categorie: complements
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-03
+derniere_maj: 2026-10-08
 sources_verifiees: partielle
 ---
 # Oméga-3 (EPA/DHA)
@@ -26,7 +26,9 @@ Baisse des triglycérides démontrée chez l'humain (−15 %, dose-dépendante) 
 | Indication | Preuve |
 |---|---|
 | Mortalité totale | [A] pas ou peu d'effet, RR 0,97 (IC 0,93–1,01), certitude élevée (PMID 32114706) |
+| Mortalité cardiovasculaire | [A, certitude modérée] RR 0,92 (IC 0,86–0,99), baisse faible (PMID 32114706) |
 | Événements cardiovasculaires, AVC | [A] pas ou peu d'effet, RR 0,96 et 1,02 (PMID 32114706) |
+| Arythmies (toutes) | [A, faible certitude] RR 0,99 (IC 0,92–1,06) dans la même revue, en apparente contradiction avec la hausse de fibrillation atriale des ECR cardiovasculaires (PMID 32114706, 34612056) : critères et essais inclus différents |
 | Événements coronariens | [A, faible certitude] RR 0,91, 1 évité pour 167 traités (PMID 32114706) |
 | Triglycérides | [A] −15 % environ, effet dose-dépendant, certitude élevée (PMID 32114706) |
 | EPA purifié sur ordonnance vs mélanges EPA+DHA | [A] bénéfice cardiovasculaire surtout porté par l'EPA ester éthylique sur prescription ; mélanges EPA+DHA moins nets (PMID 36103100) |
@@ -71,8 +73,8 @@ Voir [récupération musculaire](../../recuperation/conditions/recuperation-musc
 ## Formes disponibles et statut
 - **Compléments alimentaires** (huile de poisson, de krill, d'algue) : allégations autorisées ci-dessus (règlement (UE) n° 432/2012). Pas de limite réglementaire française trouvée pour l'EPA/DHA ; repère de sécurité : l'EFSA ne voit pas de problème de sécurité jusqu'à ~5 g/j d'EPA+DHA en complément (1,8 g/j d'EPA seul ; 1 g/j de DHA seul) chez l'adulte (avis EFSA 2012, doi:10.2903/j.efsa.2012.2815, résumé relu via recherche web, consulté le 2026-10-06). Ce seuil de sécurité n'est pas une dose recommandée, et la fibrillation atriale (voir plus bas) apparaît dès > 1 g/j dans les ECR.
 - **Médicament sans ordonnance** : Omacor 1000 mg (esters éthyliques d'oméga-3 : EPA 460 mg + DHA 380 mg par capsule), indiqué dans l'hypertriglycéridémie endogène en complément du régime ; non soumis à prescription, non remboursable, prix libre (BDPM, consulté le 2026-10-03).
-- **Médicament sur prescription** : Vazkepa (icosapent d'éthyle, EPA purifié), AMM européenne du 2021-03-26, adjuvant des statines pour réduire le risque cardiovasculaire chez l'adulte à triglycérides élevés avec maladie cardiovasculaire établie ou diabète + facteur de risque (EMA, page EPAR Vazkepa, consulté le 2026-10-06) ; avis HAS favorable au remboursement seulement en prévention secondaire chez des patients sous statine avec hypertriglycéridémie modérée (HAS, consulté le 2026-10-03). Commercialisation effective en France non contrôlée sur la BDPM [?].
-- **AMA** : les oméga-3 ne sont pas une substance interdite ; liste 2026 inaccessible (wada-ama.org, tentatives les 2026-10-03 et 2026-10-06), à confirmer [?].
+- **Médicament sur prescription** : Vazkepa (icosapent d'éthyle, EPA purifié), AMM européenne du 2021-03-26, adjuvant des statines pour réduire le risque cardiovasculaire chez l'adulte à triglycérides élevés avec maladie cardiovasculaire établie ou diabète + facteur de risque (EMA, page EPAR Vazkepa, consulté le 2026-10-06) ; avis HAS favorable au remboursement seulement en prévention secondaire chez des patients sous statine avec hypertriglycéridémie modérée (HAS, consulté le 2026-10-03). Vazkepa est absent du fichier BDPM (CIS_bdpm, mis à jour le 29/09/2026 ; les spécialités à AMM centralisée y figurent normalement) : pas de spécialité commercialisée en France dans la base (BDPM, consulté le 2026-10-08). Omacor 1000 mg (BASF) : autorisation active, commercialisée (BDPM, consulté le 2026-10-08).
+- **AMA** : les oméga-3 ne sont pas une substance interdite ; liste 2026 inaccessible (wada-ama.org, tentatives les 2026-10-03, 2026-10-06 et 2026-10-08 : page protégée, PDF de la liste inaccessible), à confirmer [?].
 
 ## Sécurité, interactions, incompatibilités
 - **Fibrillation atriale** : 7 grands ECR (81 210 patients, 4,9 ans) : HR 1,25 (IC 1,07–1,46) ; 1,49 au-delà de 1 g/j, 1,12 à ≤ 1 g/j ; +11 % par gramme supplémentaire [A] (PMID 34612056). Même signal dans une autre méta-analyse (RR 1,25) [A] (PMID 36103100). Le RCP d'Omacor mentionne un risque de fibrillation atriale dose-dépendant chez les patients cardiaques (BDPM, consulté le 2026-10-03). Populations étudiées : âge moyen 65 ans, à risque cardiovasculaire ; le risque chez le jeune en bonne santé n'est pas mesuré [?].

@@ -19,7 +19,7 @@ from collections import defaultdict
 from itertools import combinations
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from verifier import RACINE, RE_LIEN, RE_TAG, est_fiche, fichiers_md, frontmatter, pmids  # noqa: E402
+from verifier import RACINE, RE_DETTE, RE_LIEN, RE_TAG, est_fiche, fichiers_md, frontmatter, pmids  # noqa: E402
 
 SORTIE = os.path.join(RACINE, "graphe")
 SEUIL_SUGGESTION = 3
@@ -50,6 +50,7 @@ def lire():
             "preuve": fm.get("preuve_globale", ""), "statut": fm.get("statut_fr", ""),
             "sources_verifiees": fm.get("sources_verifiees", ""), "maj": fm.get("derniere_maj", ""),
             "sortants": sortants, "pmid": pmids(t), "citations": citations,
+            "dette_q": len(re.findall(r"\[\?\]", t)), "dette_nv": len(RE_DETTE.findall(t)),
         }
     for f in fiches.values():
         f["sortants"] = sorted(d for d in f["sortants"] if d in fiches)
@@ -96,7 +97,7 @@ def ecrire(fiches, par_pmid, paires):
 
     noeuds = [{"id": c, "titre": f["titre"], "type": f["type"], "cat": f["categorie"], "preuve": f["preuve"],
                "statut": f["statut"], "sv": f["sources_verifiees"], "maj": f["maj"],
-               "npmid": len(f["pmid"]), "entrants": len(f["entrants"])} for c, f in sorted(fiches.items())]
+               "npmid": len(f["pmid"]), "entrants": len(f["entrants"]), "q": f["dette_q"], "nv": f["dette_nv"]} for c, f in sorted(fiches.items())]
     liens = [{"s": c, "t": d} for c, f in sorted(fiches.items()) for d in f["sortants"]]
     communs = [{"s": a, "t": b, "n": n} for (a, b), n in sorted(paires.items()) if n >= SEUIL_SUGGESTION]
     modele = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "graphe_modele.html"),

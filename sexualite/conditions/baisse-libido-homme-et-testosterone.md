@@ -21,8 +21,8 @@ Non extraits dans cette session [?].
 ## Traitements classés par niveau de preuve
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
-| Testostérone (substitution) | apport exogène | [A, faible certitude] fonction érectile, obèses ; libido meilleure que clomifène | médicament sur ordonnance (non vérifié BDPM) ; dopage : liste AMA non consultée | non relevé |
-| Clomifène | SERM, stimule la production endogène | [A, faible certitude] ; hors AMM pour cet usage (non vérifié) | non vérifié | non relevé |
+| Testostérone (substitution) | apport exogène | [A, faible certitude] fonction érectile, obèses ; libido meilleure que clomifène | médicament sur ordonnance (liste I) : AndroGel, Testavan, Nebido, Testostérone Besins/Desma ; prescription initiale réservée à certains spécialistes (endocrinologie, urologie, diabétologie, gynécologie, nutrition, andrologie) ; injectables Besins et Desma remboursés 65 %, gels et Nebido sans taux renseigné (BDPM, consulté le 2026-10-08) ; dopage : liste AMA 2026 non ouverte à la source, non vérifié | non relevé |
+| Clomifène | SERM, stimule la production endogène | [A, faible certitude] ; hors AMM pour cet usage | Clomid 50 mg : liste I, remboursé 65 % ; l'avis HAS 2019 cite des indications d'induction de l'ovulation, de stérilité par anovulation et d'aménorrhée, aucune indication masculine (BDPM, HAS, consulté le 2026-10-08) ; AMA non vérifié | non relevé |
 | Mode de vie structuré (poids, exercice) | — | [A, faible certitude] dans la NMA, seul ou combiné | libre | 0 € |
 | Agonistes GLP-1 | perte de poids | inclus dans la NMA, résultat sexuel non extrait [?] | voir [GLP-1](../../longevite/actifs/semaglutide-et-glp1.md) | — |
 
@@ -48,6 +48,7 @@ Baisse de désir persistante, avec fatigue, perte de masse musculaire ou trouble
 - PMID 42704281 — Yang et al., J Sex Med 2026 (NMA, 23 essais, n=1899, hypogonadisme fonctionnel de l'obèse).
 - PMID 42836912 — Qin et al., Endocrine 2026 (31 essais, n=9437, sécurité cardiovasculaire).
 - PMID 42435198 — Constantinou et al., Eur J Clin Pharmacol 2026 (clomifène vs testostérone, 11 études, n=1512).
-- Statut réglementaire, AMA : non consultés [?].
+- - BDPM (fichiers de téléchargement), https://base-donnees-publique.medicaments.gouv.fr/telechargement — consulté le 2026-10-08 : testostérone (Besins, Desma, AndroGel, Testavan, Nebido) et Clomid ; avis de la Commission de la transparence (testostérone Besins, 2023-12-06 : SMR important dans le traitement substitutif des hypogonadismes masculins confirmés cliniquement et biologiquement ; Clomid, 2019-05-22).
+- Non vérifiés : liste AMA 2026 (accès au site refusé le 2026-10-08) ; critères diagnostiques de l'hypogonadisme.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

@@ -4,7 +4,7 @@ type: actif
 categorie: cheveux
 preuve_globale: B
 statut_fr: cosmetique
-derniere_maj: 2026-10-03
+derniere_maj: 2026-10-08
 sources_verifiees: partielle
 ---
 # Romarin (huile essentielle, extraits)
@@ -46,7 +46,7 @@ sources_verifiees: partielle
 - Interaction avec le minoxidil : aucune étude trouvée.
 
 ## Mythes marketing démontés
-- **« Le romarin marche aussi bien que le minoxidil »** : comparé au minoxidil 2 %, pas au 5 % de référence chez l'homme ; essai unique, simple aveugle, gains faibles des deux côtés [B] ; le 5 % le dépasse en NMA [A, faible certitude] (PMID 42512824).
+- **« Le romarin marche aussi bien que le minoxidil »** (références chez l'homme : [alopécie androgénétique](../conditions/alopecie-androgenetique.md)) : comparé au minoxidil 2 %, pas au 5 % de référence chez l'homme ; essai unique, simple aveugle, gains faibles des deux côtés [B] ; le 5 % le dépasse en NMA [A, faible certitude] (PMID 42512824).
 - **« Naturel donc sans effet indésirable »** : allergènes de contact et irritation possibles [D] (PMID 27427817).
 - **Viralité** : une revue qualitative de la désinformation en ligne sur l'alopécie classe l'huile de romarin parmi les remèdes « naturels » présentés sans fondement [B] (PMID 40176994).
 

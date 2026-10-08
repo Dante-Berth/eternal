@@ -42,23 +42,25 @@ Cellules musculaires humaines fœtales en culture : le tadalafil active des gèn
 Limites des cohortes : biais d'indication (l'homme qui reçoit un inhibiteur PDE5 est en meilleure santé sexuelle et générale, plus suivi, plus actif : effet « utilisateur en bonne santé »), comparateurs différents d'une étude à l'autre, confusion résiduelle, hétérogénéité, très peu de données propres au tadalafil, population quasi exclusivement masculine (99,4 % dans PMID 38777751). Aucune cohorte n'établit de causalité ; le niveau reste B au maximum.
 
 ## Concentrations étudiées vs concentrations vendues
-Les doses varient selon l'indication (Duchenne : 0,3 et 0,6 mg/kg/j ; exercice : 20 mg ; insuffisance cardiaque : cible 40 mg). Les posologies AMM sont à lire dans le RCP (BDPM, non consulté). Aucune posologie « muscle » ou « longévité » validée n'existe [?]. Aucune posologie n'est donnée ici.
+Les doses varient selon l'indication (Duchenne : 0,3 et 0,6 mg/kg/j ; exercice : 20 mg ; insuffisance cardiaque : cible 40 mg). Les posologies AMM sont à lire dans le RCP (RCP européen Cialis, EMA, consulté le 2026-10-08). Aucune posologie « muscle » ou « longévité » validée n'existe [?]. Aucune posologie n'est donnée ici.
 Les produits vendus en ligne ont un dosage non garanti (voir mythes marketing).
 
 ## Formes disponibles et statut
-- Comprimés, médicament sur ordonnance en France (dysfonction érectile, HBP, hypertension artérielle pulmonaire sous des spécialités distinctes comme Cialis et Adcirca). Spécialités, indications et conditions de prescription exactes : à confirmer en BDPM et RCP, non consultés pour cette fiche. Remboursement : non vérifié.
+- Comprimés. Cialis (2,5 ; 5 ; 10 ; 20 mg) : autorisation européenne centralisée, accordée le 12 novembre 2002 ; indications : dysfonction érectile et hyperplasie bénigne de la prostate (EMA, EPAR Cialis, consulté le 2026-10-08). Adcirca 20 mg (hypertension artérielle pulmonaire) : autorisation active, prescription hospitalière réservée aux spécialistes de médecine interne, cardiologie et pneumologie (BDPM, consulté le 2026-10-08).
+- BDPM (fichiers de téléchargement, consulté le 2026-10-08) : 68 spécialités à base de tadalafil recensées (dont 5 autorisations abrogées, 1 archivée), dont Cialis 2,5/5/10/20 mg, des génériques et Kronalis, Talmanco ; Cialis et ses génériques sont inscrits sur la liste I (ordonnance obligatoire). La vente sans ordonnance est donc hors cadre légal.
+- Remboursement : aucun taux de remboursement n'est renseigné pour les présentations Cialis dans la BDPM (consulté le 2026-10-08), soit non remboursé d'après cette base ; l'avis de la Commission de la transparence (HAS, 2005) rapporte un SMR « important » pour la dysfonction érectile marquée dans des situations précises (paraplégie, tétraplégie, etc.), sans que le taux de prise en charge actuel soit lisible dans les données ouvertes consultées. Prise en charge Adcirca : présentation agréée aux collectivités (hôpital).
 - Usage pour muscle, récupération, longévité : hors AMM, aucune recommandation officielle [?].
-- AMA/WADA : liste des interdictions 2026 non consultée ; statut non vérifié, à contrôler avant toute compétition [?].
+- AMA/WADA : liste des interdictions 2026 non ouverte à la source (le site wada-ama.org a refusé l'accès automatisé le 2026-10-08) ; statut non vérifié, à contrôler sur la liste officielle avant toute compétition [?].
 - Vente en ligne sans ordonnance : illégale pour un médicament sur ordonnance, contrefaçons possibles.
 
 ## Sécurité, interactions, contre-indications
-Éléments ci-dessous issus de la connaissance générale du médicament, non relus contre le RCP/BDPM sauf mention ; à confirmer par un médecin ou pharmacien.
-- Nitrates (dérivés nitrés, donneurs de NO) : contre-indication absolue (chute de tension sévère). Non vérifié en RCP ici.
-- Alpha-bloquants et antihypertenseurs : risque d'hypotension additive. Non vérifié en RCP ici ; la méta-analyse note une baisse de tension de 2,8 mmHg (PMID 41469737).
-- Inhibiteurs puissants du CYP3A4 (par exemple certains antifongiques et antiviraux) : élévation de l'exposition au tadalafil. Non vérifié en RCP ici.
-- Effets fréquemment décrits : céphalées, bouffées vasomotrices, dyspepsie, myalgies et lombalgies. Non vérifié en RCP ici.
-- Neuropathie optique ischémique antérieure non artéritique (NAION) : méta-analyse sans surrisque démontré (OR 1,16 ; IC95 0,89-1,52 ; hétérogénéité 62,6 %), qualité des cas rapportés faible (PMID 31559705). Perte auditive soudaine et priapisme : décrits dans les RCP, non vérifiés ici [?].
-- Populations à risque : maladie coronarienne ou infarctus récent, insuffisance cardiaque, hypotension, insuffisance rénale ou hépatique, antécédent de mélanome ou facteurs de risque (PMID 40478908). Contre-indications détaillées : non vérifiées.
+Les éléments réglementaires et de sécurité ci-dessous sont relus contre le RCP européen de Cialis (EMA, sections 4.3 à 4.8, consulté le 2026-10-08) sauf mention contraire ; à confirmer par un médecin ou pharmacien.
+- Nitrates (toute forme de dérivé nitré organique) : contre-indiqués ; contre-indication aussi avec les stimulateurs de la guanylate cyclase comme le riociguat (RCP Cialis, 4.3, EMA, consulté le 2026-10-08).
+- Alpha-bloquants : association tadalafil + doxazosine « non recommandée » (effet hypotenseur d'au moins 12 h, syncopes possibles) ; avec alfuzosine et tamsulosine, effet non retrouvé chez un petit nombre de volontaires, mais prudence, surtout chez le sujet âgé, démarrage à dose minimale. Antihypertenseurs : baisse de tension possible, adaptation éventuelle du traitement (RCP 4.4 et 4.5, EMA, consulté le 2026-10-08). La méta-analyse note une baisse de tension de 2,8 mmHg (PMID 41469737).
+- Inhibiteurs puissants du CYP3A4 (ritonavir, saquinavir, kétoconazole, itraconazole, érythromycine) : prudence ; kétoconazole 400 mg/j multiplie l'exposition (ASC) du tadalafil 20 mg par 4 (RCP 4.4 et 4.5, EMA, consulté le 2026-10-08).
+- Effets les plus fréquents : céphalées, dyspepsie, lombalgies, myalgies, plus fréquents à doses élevées (EPAR Cialis, EMA, consulté le 2026-10-08) ; le RCP classe aussi accident vasculaire cérébral et syncope parmi les effets rares (4.8).
+- Neuropathie optique ischémique antérieure non artéritique (NAION) : méta-analyse sans surrisque démontré (OR 1,16 ; IC95 0,89-1,52 ; hétérogénéité 62,6 %), qualité des cas rapportés faible (PMID 31559705). Le RCP contre-indique le tadalafil après perte de vision d'un œil par NAION, même sans lien avec un inhibiteur PDE5 (4.3). Perte auditive soudaine (arrêt et avis médical urgent) et priapisme (érection prolongée, urgence) : mentionnés dans le RCP, 4.4 (EMA, consulté le 2026-10-08).
+- Contre-indications cardiovasculaires (RCP 4.3) : infarctus < 90 jours, angor instable ou survenant lors des rapports, insuffisance cardiaque NYHA ≥ 2 dans les 6 derniers mois, arythmie non contrôlée, hypotension < 90/50 mmHg ou hypertension non contrôlée, AVC < 6 mois, et cardiopathie rendant l'activité sexuelle déconseillée. Insuffisance rénale sévère : 10 mg maximum, prise quotidienne non recommandée ; insuffisance hépatique : dose > 10 mg non recommandée (RCP 4.2). Mélanome : antécédent ou facteurs de risque (PMID 40478908), non contrôlé au RCP.
 - Sujet sain : bénéfice/risque non établi pour muscle ou longévité [?].
 
 ## Mythes marketing démontés
@@ -95,6 +97,9 @@ Aucune fiche produit (médicament sur ordonnance).
 - PMID 31559705 — Penedones A et al., *Acta Ophthalmol* 2019. doi:10.1111/aos.14253
 - PMID 36235271 — Jairoun AA et al., *Molecules* 2022. doi:10.3390/molecules27196737
 - PMID 27338710 — Skalicka-Woźniak K et al., *Food Chem Toxicol* 2016. doi:10.1016/j.fct.2016.06.018
-- Statut réglementaire (BDPM, RCP, ANSM, liste AMA 2026) : non consultés, à vérifier.
+- EMA, EPAR Cialis (statut, indications) : https://www.ema.europa.eu/en/medicines/human/EPAR/cialis — consulté le 2026-10-08.
+- EMA, Cialis, annexe I (RCP) : https://www.ema.europa.eu/en/documents/product-information/cialis-epar-product-information_en.pdf — consulté le 2026-10-08.
+- BDPM (fichiers CIS_bdpm, CIS_COMPO, CIS_CPD, CIS_CIP, CIS_HAS_SMR) : https://base-donnees-publique.medicaments.gouv.fr/telechargement — consulté le 2026-10-08.
+- Non vérifiés : liste AMA 2026 (accès refusé), ANSM.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

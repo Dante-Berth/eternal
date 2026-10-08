@@ -4,7 +4,7 @@ type: condition
 categorie: cheveux
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-03
+derniere_maj: 2026-10-08
 sources_verifiees: partielle
 ---
 # Épaissir le cheveu (diamètre de la tige)
@@ -25,7 +25,7 @@ Miniaturisation (AGA) = diamètre ↓ ; inverser cette tendance demande de prolo
 | LLLT | +10,62 µm vs placebo | [A] (PMID 42339398) |
 | Laser fractionné + minoxidil / PRP / facteurs | +11,22 µm | [A] (PMID 42339398) |
 | LLLT + minoxidil vs minoxidil seul | +0,01 mm | [A] (PMID 40826200) |
-| PRP | non significatif en méta-analyse | [A] (PMID 40944844) |
+| [PRP](../actes/prp.md) | non significatif en méta-analyse | [A] (PMID 40944844) |
 | PRP non activé, protocole standardisé | +26,8 % à 12 mois vs état initial, sans groupe témoin décrit | [B] (PMID 42682108) |
 | PRP + minoxidil 5 % | plus favorable que chaque monothérapie ; jusqu'à +66,7 % de diamètre dans un essai ; préparations trop variables pour une méta-analyse | [B] (PMID 42799286) |
 | Minoxidil 5 % | « épaisseur stable » sur le long terme (revue de 4 RCT, 226 patients) | [A, 4 ECR non poolés] (PMID 42799286) |

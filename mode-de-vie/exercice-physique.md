@@ -4,7 +4,7 @@ type: actif
 categorie: mode-de-vie
 preuve_globale: A
 statut_fr: non_applicable
-derniere_maj: 2026-10-06
+derniere_maj: 2026-10-08
 sources_verifiees: partielle
 ---
 # Exercice physique
@@ -53,7 +53,7 @@ Limites : toutes ces données sont observationnelles. La condition physique dép
 - Entraînement « zone 2 » stricto sensu et mortalité/vieillissement : aucune donnée comparative trouvée [?].
 
 ### Chutes et fonction
-Exercice vs contrôle chez les seniors vivant à domicile : réduction du taux de chutes et du nombre de personnes qui chutent [A, Cochrane, certitude élevée]. Efficaces : équilibre et exercices fonctionnels ; probablement efficaces : combinés avec résistance ; effet incertain de la résistance seule, de la danse et de la marche (PMID 30703272). Les interventions multifactorielles ne font pas mieux que l'exercice seul [A, Cochrane 2026] (PMID 42764178).
+Exercice vs contrôle chez les seniors vivant à domicile : réduction du taux de chutes et du nombre de personnes qui chutent [A, Cochrane, certitude élevée]. Efficaces : équilibre et exercices fonctionnels ; probablement efficaces : combinés avec résistance ; effet incertain de la résistance seule, de la danse et de la marche (PMID 30703272). Taux de chutes : exercice vs contrôle RaR 0,77 (IC 0,71-0,83), équilibre/fonctionnel RaR 0,76, combiné avec résistance RaR 0,66 (PMID 30703272). Interventions à composantes multiples vs exercice : peu ou pas d'effet (RaR 0,91, IC 0,80-1,04) ; interventions multifactorielles vs exercice : effet très incertain (certitude très faible) [A, Cochrane 2026] (PMID 42764178). Pas de preuve qu'elles fassent mieux que l'exercice seul.
 
 ### Cognition
 | Indication | Preuve |
@@ -61,7 +61,7 @@ Exercice vs contrôle chez les seniors vivant à domicile : réduction du taux d
 | Cognition globale, toutes populations | [A] SMD 0,42 (PMID 40049759) |
 | Mémoire / exécutif | [A] 0,26 / 0,24 (PMID 40049759) |
 | Âgés sans trouble cognitif | [A] SMD 0,14 (PMID 41016407) |
-| Exercice + entraînement cognitif | [A] SMD 0,26, meilleur résultat (PMID 41016407) |
+| Exercice + entraînement cognitif | [A] SMD 0,26 vs éducation santé, meilleur résultat (exercice seul : 0,14) (PMID 41016407) |
 | Parkinson (symptômes moteurs, pas cognition) | [A] Cochrane, 156 ECR : bénéfice de la plupart des types d'exercice (danse : −10,3 points UPDRS-M, confiance élevée), peu de différences entre types (PMID 36602886) |
 
 Umbrella review de 133 revues (2 724 RCT) : effets maintenus après exclusion des revues de basse qualité, mais méta-méta-analyses avec hétérogénéité des protocoles. Effets plus forts chez enfants/adolescents et TDAH que chez adultes ; plus forts à intensité faible-modérée et cures de 1-3 mois [A] (PMID 40049759). Incidence de démence par l'exercice (essais) : [?].
@@ -73,7 +73,7 @@ Umbrella review de 133 revues (2 724 RCT) : effets maintenus après exclusion de
 ## Doses : ce que les données disent vs ce qu'on lit partout
 - « 10 000 pas » : repère de marketing historique ; les cohortes montrent l'essentiel du gain vers 5 000-7 000 pas, la relation continuant d'être favorable au-delà pour certaines issues (PMID 40713949, 38901742) [B].
 - « Plus de renforcement = mieux » : la relation en J suggère un bénéfice maximal vers 30-60 min/sem, sans gain démontré au-delà (PMID 35228201) [B].
-- Dose optimale pour la cognition : non extraite [?]. En EHPAD, effet maximal sur la fonction physique vers 110-225 min/sem (PMID 37182530) : ne pas transposer à la cognition.
+- Dose optimale pour la cognition : non extraite [?]. En EHPAD, effet maximal sur la fonction physique vers 110-225 min/sem (maximum de l'association à 110-225 min/sem, gain le plus fort à 170 min/sem, SMD 0,36 ; PMID 37182530) : ne pas transposer à la cognition.
 
 ## Mythes marketing démontés
 - « Il faut des séances extrêmes pour ralentir le vieillissement » : les gains de mortalité les plus nets en cohorte portent sur le passage de l'inactivité à une activité modeste (2 000 → 5 000-7 000 pas) [B].
@@ -84,8 +84,8 @@ Umbrella review de 133 revues (2 724 RCT) : effets maintenus après exclusion de
 Aérobie, renforcement, équilibre, danse, HIIT, multicomposante. Aucun statut réglementaire. Dopage : sans objet.
 
 ## Sécurité, contre-indications
-- Risque d'événement cardiovasculaire à l'effort chez l'adulte apparemment sain : très faible (bien en dessous de 0,01 pour 10 000 heures-participant), croît avec l'âge et l'intensité ; la plupart des morts subites à l'effort surviennent sur une cardiopathie non diagnostiquée, et l'exercice régulier réduit ce risque de 25-50 % chez les habitués selon une revue systématique de 2011 [B, revue de séries et cohortes] (PMID 27017149, 21800940). Le questionnaire PAR-Q est proposé pour repérer les sujets à risque (PMID 21800940).
-- Cardiomyopathie hypertrophique : 8 études (2 217 pers.), pas d'excès d'événements cardiaques majeurs (RR 1,01) [B, petits effectifs, preuve modérée à très faible] (PMID 41907051). Avis cardiologique avant toute activité intense en cas de cardiopathie connue, de douleur thoracique, de syncope ou d'antécédent familial de mort subite.
+- Risque d'événement cardiovasculaire à l'effort chez l'adulte apparemment sain : très faible (bien en dessous de 0,01 pour 10 000 heures-participant), croît avec l'âge et l'intensité ; la plupart des morts subites à l'effort surviennent sur une cardiopathie non diagnostiquée, et l'exercice régulier réduit ce risque de 25-50 % chez les habitués selon une revue systématique de 2011 [B, revue de séries et cohortes] (PMID 21800940). Risque de mort subite ou d'événement non fatal pendant/après l'effort « bien en dessous de 0,01 pour 10 000 heures-participant » (PMID 27017149). La part de cardiopathies non diagnostiquées et la hausse avec l'âge/l'intensité ne sont pas dans les résumés relus [?]. Le questionnaire PAR-Q est proposé pour repérer les sujets à risque (PMID 21800940).
+- Cardiomyopathie hypertrophique : 8 études (2 217 pers.), pas d'excès d'événements cardiaques majeurs (RR 1,01) [B, méta-analyse de 8 études ; certitude non précisée dans le résumé] (PMID 41907051). Avis cardiologique avant toute activité intense en cas de cardiopathie connue, de douleur thoracique, de syncope ou d'antécédent familial de mort subite.
 - Blessures musculo-squelettiques, arthrose (signal méniscal à ≥ 10 000 pas : une étude, PMID 39384238) : progression graduelle recommandée ; les auteurs de la NMA sarcopénie préconisent d'augmenter la dose selon la tolérance (PMID 42712944).
 - Parkinson : chutes (18 études) et douleurs rapportées, preuve très incertaine [?] (PMID 36602886).
 - Population peu étudiée : seniors fragiles très âgés, hommes (la plupart des méta-analyses ci-dessus portent sur femmes ou mélange) [?].
@@ -119,6 +119,11 @@ Voir aussi : [télomères](../longevite/conditions/telomeres.md), [mitochondries
 - PMID 27017149 — Goodman J.M. et al., *Can J Cardiol* 2016 (risques aigus de l'exercice). doi:10.1016/j.cjca.2016.01.019
 - PMID 21800940 — Goodman J.M. et al., *Appl Physiol Nutr Metab* 2011 (évaluation du risque). doi:10.1139/h11-048
 - PMID 41907051 — Borrelli F. et al., *Front Cardiovasc Med* 2026 (cardiomyopathie hypertrophique). doi:10.3389/fcvm.2025.1739956
-- PMID 40049759, 41016407, 36602886, 37182530 — références cognition/Parkinson/EHPAD déjà en place (non revérifiées dans cette passe).
+- PMID 40049759 — Singh B. et al., *Br J Sports Med* 2025 (exercice et cognition, revue parapluie). doi:10.1136/bjsports-2024-108589
+- PMID 41016407 — Mendes et al., *Lancet Healthy Longev* 2025 (interventions de mode de vie, NMA). doi:10.1016/j.lanhl.2025.100762
+- PMID 36602886 — Ernst M. et al., *Cochrane Database Syst Rev* 2023 (exercice et Parkinson, NMA). doi:10.1002/14651858.CD013856.pub2
+- PMID 37182530 — Valenzuela T. et al., *Lancet Healthy Longev* 2023 (exercice en établissement, NMA). doi:10.1016/S2666-7568(23)00057-0
+
+Relecture 2026-10-08 : tous les PMID ci-dessus relus sur PubMed (titre, auteur, année, chiffres du résumé).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

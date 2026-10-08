@@ -4,7 +4,7 @@ type: actif
 categorie: complements
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-06
+derniere_maj: 2026-10-08
 sources_verifiees: partielle
 ---
 # Créatine monohydrate
@@ -12,8 +12,8 @@ sources_verifiees: partielle
 ## TL;DR
 - **Force et masse maigre avec musculation** : c'est l'usage principal, et le mieux étayé. Chez l'adulte âgé, la créatine ajoutée à la musculation donne environ +1,4 kg de masse maigre et un petit gain de force (SMD 0,24 à 0,35) par rapport à la musculation seule [A] (PMID 29138605). L'effet est petit, et inégal selon les méta-analyses (voir plus bas).
 - **Sans musculation, peu ou pas d'effet sur la masse** [A] (PMID 42027564, 42141930). La créatine amplifie l'entraînement, elle ne le remplace pas.
-- **Os** : aucun effet sur la densité minérale osseuse dans l'essai de 2 ans (n=237) [B, ECR unique n=237] (PMID 37144634).
-- **Reins** : la créatinine sanguine monte (+0,13 à 0,14 mg/dL), ce qui fait baisser le DFG *estimé*, mais le DFG *mesuré* ne change pas : artefact de dosage, pas une atteinte rénale [A] (PMID 42507286, 42035842). Insuffisance rénale connue : données insuffisantes, avis médical.
+- **Os** : aucun effet sur la densité minérale osseuse dans l'essai de 2 ans (n=237), seulement un maintien de paramètres de géométrie du col fémoral (critères secondaires) [B, ECR unique n=237] (PMID 37144634) ; l'essai de 12 mois (47 randomisées, 33 analysées) qui suggérait une moindre perte au col fémoral n'a pas été confirmé [B, ECR petit] (PMID 25386713).
+- **Reins** : la créatinine sanguine monte (+0,13 à 0,14 mg/dL), ce qui fait baisser le DFG *estimé*, mais le DFG *mesuré* ne change pas significativement : artefact de dosage, pas une atteinte rénale [A] (PMID 42507286, 42035842). Insuffisance rénale connue : données insuffisantes, avis médical.
 - **Cognition** : effet sur la mémoire incertain (erreurs statistiques dans les méta-analyses favorables) ; l'EFSA a refusé l'allégation en 2024 [A, contradictoire].
 - **Récupération musculaire** : deux méta-analyses divergent [A, contradictoire].
 - **France** : complément alimentaire plafonné à **3 g/jour** par portion journalière (arrêté du 26 septembre 2016). Hors liste antidopage.
@@ -38,12 +38,13 @@ Les études « force » mesurent souvent du 1RM sur quelques semaines ; l'effet 
 | Population | Résultat | Preuve |
 |---|---|---|
 | 22 ECR, 721 adultes de 57–70 ans en moyenne, musculation 7–52 sem. | masse maigre +1,37 kg (IC 0,97–1,76) ; développé SMD 0,35 ; presse SMD 0,24 | [A] (PMID 29138605) |
-| 357 adultes âgés, ~12 sem. | masse maigre, développé et presse en hausse ; test de lever de chaise (30 s) amélioré ; pas d'effet sur l'extension de jambe ni le couple isocinétique | [A] (PMID 24576864) |
-| 8 ECR, 482 sujets âgés | presse SMD 0,29 (IC 0,00–0,57), masse maigre SMD 0,27 ; haut du corps non significatif | [A] (PMID 41388441) |
+| 357 adultes âgés, ~12 sem. (63–64 ans en moyenne) | masse maigre, développé et presse en hausse ; test de lever de chaise (30 s) amélioré ; pas d'effet sur l'extension de jambe ni le couple isocinétique | [A] (PMID 24576864) |
+| 8 ECR, 482 sujets âgés | presse SMD 0,29 (IC 0,00–0,57 ; p = 0,05, limite), masse maigre SMD 0,27 (IC 0,02–0,53) ; haut du corps non significatif | [A] (PMID 41388441) |
 | Sous-groupe « âgés » de la méta-analyse de 69 ECR | gains de force significatifs chez les jeunes, **pas chez les âgés** | [A] (PMID 40944139) |
 | Stratégies de dose chez l'âgé | bénéfice global ; mais sans les essais avec phase de charge (≥ 20 g/j), plus de supériorité sur la force | [A] (PMID 34199420) |
 | Femmes ménopausées (7 ECR, n=608) | masse maigre +0,37 kg, presse +7,5 kg ; bénéfice avec ≥ 5 g/j **et** musculation ; ≤ 3 g/j sans musculation : aucun effet mesurable | [A] (PMID 42141930) |
-| Femmes ménopausées, 2 ans (n=237), musculation + marche | densité osseuse inchangée ; force (1RM) inchangée ; marche sur 80 m un peu plus rapide (−1,5 s) ; masse maigre en hausse seulement chez les participantes assidues | [B, ECR unique n=237] (PMID 37144634) |
+| Femmes ménopausées, 2 ans (n=237), musculation + marche | densité osseuse inchangée (critère principal) mais section modulus et buckling ratio du col fémoral mieux maintenus (secondaires) ; force (1RM) inchangée ; marche sur 80 m un peu plus rapide (−1,5 s) ; masse maigre en hausse seulement chez les participantes assidues | [B, ECR unique n=237] (PMID 37144634) |
+| Femmes ménopausées, 12 mois, musculation (47 randomisées, 33 analysées) | perte de DMO au col fémoral −1,2 % vs −3,9 % sous placebo ; largeur sous-périostée de la diaphyse fémorale préservée ; pas de différence sur les autres critères ; petit effectif, effet DMO non retrouvé à 2 ans | [B] (PMID 25386713) |
 
 Lecture honnête : un bénéfice existe, mais il est petit (de l'ordre de 1 kg de masse maigre, qui inclut une part d'eau intracellulaire non séparée dans ces études [?]) et moins net chez le sujet âgé dans les analyses les plus récentes. Plusieurs méta-analyses favorables sont signées par les mêmes chercheurs (Candow, Chilibeck, Forbes), aussi auteurs d'essais inclus ; aucune méta-analyse indépendante n'a été trouvée qui contredise la direction de l'effet. Aucune donnée sur les chutes ou les fractures [?]. La musculation reste le levier principal : voir [exercice physique](../../mode-de-vie/exercice-physique.md).
 
@@ -77,17 +78,17 @@ Hétérogénéité I² > 75 %. Voir [récupération musculaire](../../recuperati
   - « La créatine améliore les capacités physiques en cas de séries successives d'exercices très intenses de courte durée » : 3 g/j, adultes pratiquant un exercice très intense (règlement (UE) n° 432/2012 ; EUR-Lex et registre UE des allégations, consultés le 2026-10-03).
   - « La consommation quotidienne de créatine peut renforcer l'effet de la pratique de la musculation sur la force musculaire chez les adultes âgés de plus de 55 ans » : 3 g/j avec musculation au moins 3 fois par semaine à 65–75 % du 1RM (règlement d'exécution (UE) 2017/672 ; EUR-Lex, consulté le 2026-10-03).
   - Refusées : endurance, « performance mentale » (registre UE des allégations, consulté le 2026-10-03), cognition (EFSA 2024, PMID 39564533).
-- **AMA/antidopage** : la créatine ne figure pas sur la liste des interdictions ; la page de la liste 2026 n'a pas pu être chargée par mes outils (wada-ama.org, tentative le 2026-10-03), statut à confirmer sur la liste en vigueur. Le risque réel pour un sportif contrôlé est la **contamination** du produit par des substances interdites : préférer un produit conforme à la norme NF V94-001, remplacée par NF EN 17444 (AFNOR, consulté le 2026-10-03).
+- **AMA/antidopage** : la créatine ne figure pas sur la liste des interdictions ; la liste 2026 n'a pas pu être chargée (wada-ama.org : page protégée et PDF inaccessible, tentatives les 2026-10-03 et 2026-10-08), statut à confirmer sur la liste en vigueur. Le risque réel pour un sportif contrôlé est la **contamination** du produit par des substances interdites : préférer un produit conforme à la norme NF V94-001, remplacée par NF EN 17444 (AFNOR, consulté le 2026-10-03).
 
 ## Sécurité, interactions, incompatibilités
 - **Reins (sujet sain)** :
-  - 26 études (1 036 sujets, sains et insuffisants rénaux) : créatinine +0,14 mg/dL, DFG estimé par la créatinine −10,8 mL/min, mais DFG mesuré au Cr-EDTA inchangé, ni urée, ni albuminurie, ni protéinurie : modification du métabolisme de la créatinine, pas une atteinte rénale [A] (PMID 42507286).
+  - 26 études (1 036 sujets, sains et insuffisants rénaux) : créatinine +0,14 mg/dL, DFG estimé par la créatinine −10,8 mL/min, mais DFG mesuré au Cr-EDTA sans différence significative (+5,9 mL/min, IC −0,3 à 12,1, peu d'études), ni urée, ni albuminurie, ni protéinurie : modification du métabolisme de la créatinine, pas une atteinte rénale [A] (PMID 42507286).
   - 19 ECR : créatinine +0,13 mg/dL, urée et DFG estimé non différents ; les auteurs demandent des essais de plus d'un an [A] (PMID 42035842).
   - Conséquence pratique : prévenir le médecin avant un bilan sanguin, sinon un DFG estimé faussement bas peut être interprété comme une insuffisance rénale (déduction des deux méta-analyses ci-dessus).
 - **Insuffisance rénale connue, grossesse** : données insuffisantes ; la prudence est recommandée par une revue de 2025 [B, revue narrative] (PMID 41404326). Avis médical obligatoire.
 - **Femmes** (29 études, 951 participantes) : pas d'événement grave, pas plus d'effets indésirables, de troubles digestifs, de prise de poids ni d'anomalie rénale ou hépatique [A] (PMID 32549301).
 - **Digestif** : diarrhée chez 56 % des footballeurs prenant 10 g en une prise, contre 29 % avec 2 × 5 g et 35 % sous placebo [B, ECR n=59] (PMID 18373286).
-- **Poids** : une prise de poids est rapportée en phase de charge, ampleur non chiffrée ici [?] (ECR croisé, n=12, charge 20 g/j 3 jours puis 5 g/j : masse maigre, eau corporelle totale et poids significativement augmentés [B] (PMID 17957000), sans chiffre en kg dans le résumé ; chez 30 femmes, 5 jours de charge sans variation de poids vs placebo, mais eau totale en hausse en phase lutéale [B, ECR n=30] (PMID 36678300)) ; à faible dose (~2,3 g/j, 6 semaines), ni prise de poids ni hausse de l'eau corporelle totale [B, ECR n=20] (PMID 20591625).
+- **Poids** : chez la femme, méta-analyse de 29 études : prise de poids non significative (+1,24 à +1,37 kg, IC incluant 0) [A] (PMID 32549301) ; chez l'homme jeune en phase de charge, ampleur non chiffrée ici [?] (ECR croisé, n=12, charge 20 g/j 3 jours puis 5 g/j : masse maigre, eau corporelle totale et poids significativement augmentés [B] (PMID 17957000), sans chiffre en kg dans le résumé ; chez 30 femmes, 5 jours de charge sans variation de poids vs placebo, mais eau totale en hausse en phase lutéale [B, ECR n=30] (PMID 36678300)) ; à faible dose (~2,3 g/j, 6 semaines), ni prise de poids ni hausse de l'eau corporelle totale [B, ECR n=20] (PMID 20591625).
 - **Cheveux / DHT** : un essai de 3 semaines (rugbymen, n=20) a trouvé une DHT +56 % après la charge [B] (PMID 19741313) ; un ECR de 12 semaines à 5 g/j (n=45, 38 analysés) ne trouve aucune différence de DHT, de rapport DHT/testostérone ni de paramètres capillaires [B, ECR n=45] (PMID 40265319). Aucun essai ne mesure la chute de cheveux chez des hommes prédisposés sur plusieurs années [?]. Voir [alopécie androgénétique](../../cheveux/conditions/alopecie-androgenetique.md).
 - **Position ISSN** : jusqu'à 30 g/j pendant 5 ans « sûr et bien toléré » chez le sujet sain (PMID 28615996) ; revue narrative de société savante, dont plusieurs auteurs ont des affiliations industrielles (nutrition sportive) : poids de preuve [B].
 - **Interactions** : aucune interaction médicamenteuse documentée dans les sources lues [?] ; à noter, un cas rapporté de créatinine sérique élevée sous ester éthylique (pas sous monohydrate) chez un greffé rénal, la créatinine cessant alors d'être un marqueur fiable du DFG [B, cas clinique] (PMID 31384454). Prudence logique avec les médicaments néphrotoxiques (AINS au long cours, etc.), non étudiée [?].

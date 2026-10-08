@@ -4,7 +4,7 @@ type: actif
 categorie: cheveux
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-03
+derniere_maj: 2026-10-08
 sources_verifiees: partielle
 ---
 # Minoxidil
@@ -39,8 +39,8 @@ sources_verifiees: partielle
 | Durée : mousse 5 % sur 104 sem. (ouvert) | Gains au front jusqu'à 52–76 sem., puis valeurs revenues proches de l'initial à 104 sem. ; les auteurs parlent de « stabilisation » | [B, extension ouverte n=45] (PMID 26387973) |
 | Oral 5 mg/j vs topique 5 %, homme, 24 sem. | Pas de supériorité de l'oral sur la densité ; supériorité seulement sur photos du vertex (p = 0,04) ; hypertrichose 49 %, céphalées 14 % | [B, ECR unique n=90] (PMID 38598226) |
 | Oral 1 mg/j vs topique 5 % (H et F), 6 mois | Pas de différence significative entre les groupes | [B, ECR unique n=65] (PMID 38031516) |
-| + finastéride | Meilleure évaluation photographique que chaque monothérapie ; pas de différence de densité (5 ECR) | [A, faible certitude] (PMID 32166351) ; meilleur sous-groupe homme en NMA (SUCRA 80,18 %) (PMID 41041440) |
-| + LLLT vs minoxidil seul | Contradictoire : +6,62 cheveux/cm² (7 ECR, I² 56 %) dans une méta-analyse, aucune différence (4 ECR) dans une autre | [A, contradictoire] (PMID 40826200, 39828269) |
+| + [finastéride](finasteride.md) | Meilleure évaluation photographique que chaque monothérapie ; pas de différence de densité (5 ECR) | [A, faible certitude] (PMID 32166351) ; meilleur sous-groupe homme en NMA (SUCRA 80,18 %) (PMID 41041440) |
+| + [LLLT](laser-basse-intensite.md) vs minoxidil seul | Contradictoire : +6,62 cheveux/cm² (7 ECR, I² 56 %) dans une méta-analyse, aucune différence (4 ECR) dans une autre | [A, contradictoire] (PMID 40826200, 39828269) |
 | + microneedling (femme, minoxidil 2 %) | Aucun bénéfice additionnel à 24 sem. | [B, ECR unique n=245] (PMID 42190753) |
 | + spironolactone / flutamide | Rang SUCRA élevé, « peu d'études », pas de différence de densité entre interventions | [A, faible certitude] (PMID 42168420) |
 

@@ -4,7 +4,7 @@ type: actif
 categorie: mode-de-vie
 preuve_globale: A
 statut_fr: non_applicable
-derniere_maj: 2026-10-06
+derniere_maj: 2026-10-08
 sources_verifiees: partielle
 ---
 # Entraînement en résistance (musculation)
@@ -44,14 +44,14 @@ Voir [protéines](../../complements/actifs/proteines.md). Réseau de méta-analy
 
 ## Vendu vs démontré (mythes marketing démontés)
 - « Il faut aller à l'échec à chaque série » : l'échec n'est pas nécessaire pour la force ; pour l'hypertrophie, la relation est monotone mais le RIR a été estimé par les revues, donc approximatif [A, exploratoire] (PMID 38970765).
-- « Les méthodes avancées (drop sets, etc.) sont supérieures » : une méta-analyse en réseau bayésienne note qu'il n'existe pas de preuve claire de supériorité des méthodes avancées sur les approches traditionnelles (PMID 41951916). Aucun chiffre du résumé retenu ici [A, hétérogène].
+- « Les méthodes avancées (drop sets, etc.) sont supérieures » : une méta-analyse en réseau bayésienne note qu'il n'existe pas de preuve claire de supériorité des méthodes avancées sur les approches traditionnelles (PMID 41951916). Résumé : force et puissance similaires entre méthodes (tous les IC crédibles incluent 0) ; aucune méthode n'est constamment supérieure pour l'hypertrophie ; avantage possible du flywheel sur le saut seulement [A, hétérogène].
 - « Charge légère = même résultat » : vrai pour l'hypertrophie chez le non-entraîné, pas démontré pour la force maximale [A, faible puissance] (PMID 25530577, 29043659).
 - « Plus il y a de volume mieux c'est » : rendements décroissants documentés (PMID 41343037).
 
 ## Fibres de type II (rapides) et vieillissement
 - **Pourquoi elles comptent** : chez les personnes âgées, les fibres rapides sont dénervées en premier puis réinnervées par des motoneurones lents ; le muscle se « lentifie » et perd en puissance [B] (PMID 35234025, revue ; lien avec l'exercice de longue date chez des seniors de 70 ans).
-- **Forme des fibres** : sur 265 biopsies (20-97 ans), la déformation des fibres II augmente avec l'âge (R = 0,38 ; fibres I : 0,20) ; 3-4 mois de musculation lourde, 3 fois par semaine, la réduisent chez jeunes et âgés [B] (PMID 38123165).
-- **Hypertrophie des fibres II** : 12 semaines de musculation chez des hommes âgés (n=30) augmentent force et puissance (+10 à +36 %) ; le réentraînement après pause est associé à +29 % de surface des fibres II (biopsie sur 6 sujets) [B] (PMID 32017951).
+- **Forme des fibres** : sur 265 biopsies (197 sujets, 20-97 ans), la déformation des fibres II augmente avec l'âge (R = 0,38 ; fibres I : 0,20) ; 3-4 mois de musculation lourde, 3 fois par semaine (sous-groupe n=59), réduisent la déformation des fibres II chez jeunes et âgés [B] (PMID 38123165).
+- **Hypertrophie des fibres II** : 12 semaines de musculation chez des hommes âgés (n=30) augmentent force et puissance (+10 à +36 %) ; le réentraînement après pause est associé à +29 % de surface des fibres II (p = 0,050, limite ; sous-ensemble biopsié) [B] (PMID 32017951).
 - **Limite de l'entraînement à vie** : 24 sprinters vétérans (48-85 ans) gardent leurs fibres sur 10 ans mais perdent 21 % de force et 9,5 % de puissance de saut [B] (PMID 40289323) ; une sprinteuse de 91 ans a une dénervation faible mais des fibres II petites [B, cas unique] (PMID 42090218).
 - **Comparaison directe HIIT vs musculation sur les fibres II** : aucune étude trouvée [?]. Que le HIIT ou la zone 5 recrutent ces fibres est plausible mais non vérifié [?].
 - **Conséquence** : c'est l'intervention la mieux étayée pour ces fibres ; la zone 5 ([hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md)) ne la remplace pas.
@@ -79,6 +79,8 @@ Voir aussi : [sarcopénie](../../longevite/conditions/sarcopenie.md).
 - PMID 42570706 — Ohta T. et al., *Ageing Res Rev* 2026 (force spécifique, sénior). doi:10.1016/j.arr.2026.103271
 - PMID 35228201 — Momma H. et al., *Br J Sports Med* 2022 (renforcement musculaire et mortalité). doi:10.1136/bjsports-2021-105061
 - PMID 42625626 — Li Y. et al., *Front Nutr* 2026 (protéines + résistance). doi:10.3389/fnut.2026.1860234
-- PMID 41951916 — Cowley N. et al., *Sports Med* (méthodes avancées, méta-analyse en réseau). doi non relevé ici.
+- PMID 41951916 — Cowley N. et al., *Sports Med* 2026 (méthodes avancées, méta-analyse en réseau). doi:10.1007/s40279-026-02428-1
+
+Relecture 2026-10-08 : tous les PMID ci-dessus relus sur PubMed (titre, auteur, année, chiffres du résumé).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
