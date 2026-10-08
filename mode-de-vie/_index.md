@@ -7,6 +7,7 @@ Leviers transversaux, qui servent toutes les catégories.
 - [Alimentation : synthèse transversale](alimentation.md)
 - [Jeûne intermittent et restriction calorique](jeune-intermittent-et-restriction-calorique.md)
 - [Antioxydants alimentaires et absorption](antioxydants-alimentaires-et-absorption.md)
+- [Vitamines : aliments et absorption](vitamines-aliments-et-absorption.md)
 
 ## Sport en détail
 - [Entraînement en résistance](entrainement-en-resistance.md)
