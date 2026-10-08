@@ -62,6 +62,8 @@ Financement : de nombreux ECR testent des extraits de marque (KSM-66, Sensoril, 
 ## Produits notables
 Aucune fiche produit pour l'instant. Avant tout achat : vérifier la partie de plante (racine), l'extrait standardisé et les avertissements d'étiquetage, et relire les contre-indications ci-dessus.
 
+Voir aussi : [Stress chronique et cortisol](../../sante-mentale-et-stress/conditions/stress-chronique-et-cortisol.md) · [Anxiété](../../sante-mentale-et-stress/conditions/anxiete.md).
+
 ## Sources
 - PMID 36017529 — Akhgarjand C et al., *Phytother Res* 2022. doi:10.1002/ptr.7598 (résumé relu).
 - PMID 41644067 — Alsanie SA et al., *Complement Ther Med* 2026. doi:10.1016/j.ctim.2026.103325 (résumé relu).

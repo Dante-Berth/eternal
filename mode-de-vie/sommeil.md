@@ -72,6 +72,8 @@ Voir aussi : [ashwagandha](../complements/actifs/ashwagandha.md).
 
 Voir aussi : [Glycémie et prédiabète](../cardio-metabolique/conditions/glycemie-et-prediabete.md) · [Tabac et alcool](../prevention-et-depistage/conditions/tabac-et-alcool.md).
 
+À voir aussi : [Stress chronique et cortisol](../sante-mentale-et-stress/conditions/stress-chronique-et-cortisol.md) · [Anxiété](../sante-mentale-et-stress/conditions/anxiete.md) · [Dépression](../sante-mentale-et-stress/conditions/depression.md).
+
 ## Sources
 - PMID 37462808 — Cunha L.A. et al., *Sports Med Open* 2023 (interventions de sommeil chez l'athlète). doi:10.1186/s40798-023-00599-z
 - PMID 41985272 — Zhang et al., *Sleep Med Rev* 2026 (sommeil et stades de la maladie d'Alzheimer, NMA). doi:10.1016/j.smrv.2026.102289

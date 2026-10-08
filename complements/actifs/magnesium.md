@@ -60,6 +60,8 @@ Cofacteur d'enzymes impliquées dans l'énergie, la contraction musculaire et l'
 
 Voir aussi : [Tension artérielle](../../cardio-metabolique/conditions/tension-arterielle.md).
 
+À voir aussi : [Stress chronique et cortisol](../../sante-mentale-et-stress/conditions/stress-chronique-et-cortisol.md) · [Anxiété](../../sante-mentale-et-stress/conditions/anxiete.md) · [Audition et perte auditive](../../sens-et-bouche/conditions/audition-et-perte-auditive.md).
+
 ## Sources
 - PMID 32956536 — Garrison SR et al., *Cochrane Database Syst Rev* 2020. doi:10.1002/14651858.CD009402.pub3
 - PMID 41812583 — Patil S et al., *Int Dent J* 2026. doi:10.1016/j.identj.2026.109488

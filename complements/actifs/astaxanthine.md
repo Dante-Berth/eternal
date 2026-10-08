@@ -107,6 +107,8 @@ Lecture : le « effet photoprotecteur » repose sur un petit essai industriel ; 
 Classement selon CLAUDE.md (preuve de l'actif principal, concentration efficace, prix, tolérance). Un seul produit fiché :
 1. [Sports Research Astaxanthin Triple Strength 12 mg](../produits/sports-research-astaxanthin-triple-strength-12-mg.md) : même actif, 12 mg (supérieur au plafond UE de 8 mg), produit américain ; une dose de 4 mg suffit pour les effets étudiés sur la peau et les yeux.
 
+Voir aussi : [Vue : DMLA et cataracte](../../sens-et-bouche/conditions/vue-dmla-et-cataracte.md).
+
 ## Sources
 - PMID 34578794 — Zhou X et al., *Nutrients* 2021 (méta-analyse peau). doi:10.3390/nu13092917
 - PMID 40761858 — Yang Q et al., *Front Med* 2025 (compléments, photovieillissement). doi:10.3389/fmed.2025.1582946

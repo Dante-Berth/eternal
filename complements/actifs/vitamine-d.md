@@ -63,6 +63,8 @@ Limite : VITAL a testé 2000 UI/j sur 5,3 ans chez des sujets ≥ 50 ans (hommes
 
 Voir aussi : [télomères](../../longevite/conditions/telomeres.md) (essai VITAL Telomere), [auto-expérimentation](../../longevite/protocoles/auto-experimentation.md) (variation biologique du dosage de 25-OH vitamine D).
 
+À voir aussi : [Dépression](../../sante-mentale-et-stress/conditions/depression.md) · [Dents et parodontite](../../sens-et-bouche/conditions/dents-et-parodontite.md).
+
 ## Sources
 - PMID 30293909 — Bolland MJ, Grey A, Avenell A, *Lancet Diabetes Endocrinol* 2018. doi:10.1016/S2213-8587(18)30265-1
 - PMID 24768505 — Bolland MJ et al., *Lancet Diabetes Endocrinol* 2014. doi:10.1016/S2213-8587(14)70068-3

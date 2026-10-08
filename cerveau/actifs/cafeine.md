@@ -97,6 +97,8 @@ Revue narrative : adaptation (baisse des récepteurs de l'adénosine), toléranc
 - **« Booster cognitif »** : surtout une compensation de fatigue (voir cognition).
 - **« Pré-workout = énergie »** : doses ≈ 217 mg, à ≥ 13 h du coucher pour préserver le sommeil [A].
 
+Voir aussi : [Anxiété](../../sante-mentale-et-stress/conditions/anxiete.md).
+
 ## Sources
 - doi:10.1136/bjsports-2018-100278 — Grgic J et al., *Br J Sports Med* 2019 (parapluie, 21 méta-analyses). PubMed 30926628.
 - doi:10.1016/j.smrv.2023.101764 — Gardiner C et al., *Sleep Med Rev* 2023. PubMed 36870101.

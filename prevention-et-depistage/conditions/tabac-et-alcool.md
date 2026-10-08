@@ -104,6 +104,8 @@ Non rédigés : les médicaments d'aide à l'arrêt et au sevrage (varénicline,
 ## Liens utiles
 - [Déclin cognitif et neurodégénérescence](../../cerveau/conditions/declin-cognitif-et-neurodegenerescence.md) ; [sommeil](../../mode-de-vie/sommeil.md) ; [alimentation](../../mode-de-vie/alimentation.md) ; [mode de vie et peau](../../peau/conditions/mode-de-vie-et-peau.md).
 
+Voir aussi : [Anxiété](../../sante-mentale-et-stress/conditions/anxiete.md) · [Dépression](../../sante-mentale-et-stress/conditions/depression.md) · [Vue : DMLA et cataracte](../../sens-et-bouche/conditions/vue-dmla-et-cataracte.md) · [Audition et perte auditive](../../sens-et-bouche/conditions/audition-et-perte-auditive.md) · [Dents et parodontite](../../sens-et-bouche/conditions/dents-et-parodontite.md).
+
 ## Sources
 - PMID 37696529 — Lindson et al., Cochrane Database Syst Rev 2023 (NMA par composantes, 319 ECR, 157 179 participants ; 118 études financées par l'industrie).
 - PMID 42642048 — Lindson et al., Cochrane Database Syst Rev 2026, e-cigarettes (80 ECR, 29 861 participants ; Cancer Research UK, NIH/FDA CTP).

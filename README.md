@@ -36,6 +36,8 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 - [Cardio-métabolique : tension, lipides (ApoB), glycémie](cardio-metabolique/_index.md)
 - [Prévention et dépistage : cancers, tabac, alcool, vaccins](prevention-et-depistage/_index.md)
 - [Cerveau](cerveau/_index.md)
+- [Santé mentale et stress : cortisol, anxiété, dépression](sante-mentale-et-stress/_index.md)
+- [Sens et bouche : vue, audition, dents](sens-et-bouche/_index.md)
 - [Récupération](recuperation/_index.md)
 - [Longévité : metformine, rapamycine, NMN, urolithine A, bilans, télomères, mitochondries, sarcopénie, GLP-1, auto-expérimentation…](longevite/_index.md)
 - [Sexualité : érection, désir homme et femme, testostérone, flibansérine](sexualite/_index.md)
