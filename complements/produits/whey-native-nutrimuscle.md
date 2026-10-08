@@ -2,6 +2,7 @@
 titre: "Whey Native — Nutrimuscle"
 type: produit
 categorie: complements
+cibles: [muscle-os]
 preuve_globale: A
 statut_fr: complement_alimentaire
 derniere_maj: 2026-10-06

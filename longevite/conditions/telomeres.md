@@ -2,6 +2,7 @@
 titre: "Télomères"
 type: condition
 categorie: longevite
+cibles: [longevite]
 preuve_globale: B
 statut_fr: non_applicable
 derniere_maj: 2026-10-07

@@ -2,6 +2,7 @@
 titre: "Dysfonction érectile"
 type: condition
 categorie: sexualite
+cibles: [hormones-sexualite]
 preuve_globale: A
 statut_fr: mixte
 derniere_maj: 2026-10-08

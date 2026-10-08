@@ -2,6 +2,7 @@
 titre: "Tier list des sports pour la longévité"
 type: actif
 categorie: mode-de-vie
+cibles: [muscle-os, coeur-metabolisme, longevite]
 preuve_globale: B
 statut_fr: non_applicable
 derniere_maj: 2026-10-06

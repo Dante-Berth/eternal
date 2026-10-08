@@ -2,6 +2,7 @@
 titre: "Greffe capillaire (FUE, FUT)"
 type: acte
 categorie: cheveux
+cibles: [cheveux]
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-10-03

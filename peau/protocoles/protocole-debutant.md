@@ -2,6 +2,7 @@
 titre: "Protocole débutant — routine anti-âge minimale"
 type: protocole
 categorie: peau
+cibles: [peau]
 preuve_globale: A
 statut_fr: mixte
 derniere_maj: 2026-10-06

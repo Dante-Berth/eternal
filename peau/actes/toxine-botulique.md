@@ -2,6 +2,7 @@
 titre: "Toxine botulique à visée esthétique (rides d'expression)"
 type: acte
 categorie: peau
+cibles: [peau]
 preuve_globale: A
 statut_fr: acte_medical
 derniere_maj: 2026-10-03

@@ -2,6 +2,7 @@
 titre: "Sommeil"
 type: actif
 categorie: mode-de-vie
+cibles: [cerveau, sante-mentale, coeur-metabolisme]
 preuve_globale: B
 statut_fr: non_applicable
 derniere_maj: 2026-10-06

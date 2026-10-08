@@ -2,6 +2,7 @@
 titre: "Vitamine C topique (acide L-ascorbique)"
 type: actif
 categorie: peau
+cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique
 derniere_maj: 2026-10-06

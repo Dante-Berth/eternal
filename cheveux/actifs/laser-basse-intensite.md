@@ -2,6 +2,7 @@
 titre: "Laser et LED basse intensité (LLLT)"
 type: actif
 categorie: cheveux
+cibles: [cheveux]
 preuve_globale: A
 statut_fr: dispositif_medical
 derniere_maj: 2026-10-06

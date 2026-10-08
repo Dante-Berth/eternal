@@ -2,6 +2,7 @@
 titre: "Differine 0,1 % gel (adapalène)"
 type: produit
 categorie: peau
+cibles: [peau]
 preuve_globale: B
 statut_fr: medicament_ordonnance
 derniere_maj: 2026-10-03

@@ -2,6 +2,7 @@
 titre: "Peelings chimiques (AHA, BHA, TCA)"
 type: acte
 categorie: peau
+cibles: [peau]
 preuve_globale: A
 statut_fr: mixte          # peelings superficiels cosmétiques en vente libre ; peelings moyens/profonds = acte médical (détail dans le corps)
 derniere_maj: 2026-10-06

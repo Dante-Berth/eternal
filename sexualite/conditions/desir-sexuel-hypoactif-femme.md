@@ -2,6 +2,7 @@
 titre: "Trouble du désir sexuel hypoactif chez la femme"
 type: condition
 categorie: sexualite
+cibles: [hormones-sexualite]
 preuve_globale: A
 statut_fr: non_autorise
 derniere_maj: 2026-10-08

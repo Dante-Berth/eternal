@@ -2,6 +2,7 @@
 titre: "Uvedose 100 000 UI (vitamine D3, médicament)"
 type: produit
 categorie: complements
+cibles: [muscle-os, prevention]
 preuve_globale: A
 statut_fr: medicament_ordonnance
 derniere_maj: 2026-10-06

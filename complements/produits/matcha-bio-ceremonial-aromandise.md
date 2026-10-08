@@ -2,6 +2,7 @@
 titre: "Matcha de cérémonie bio Premium — Aromandise"
 type: produit
 categorie: complements
+cibles: [coeur-metabolisme, cerveau]
 preuve_globale: B
 statut_fr: aliment
 derniere_maj: 2026-10-06

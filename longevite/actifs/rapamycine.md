@@ -2,6 +2,7 @@
 titre: "Rapamycine (sirolimus)"
 type: actif
 categorie: longevite
+cibles: [longevite]
 preuve_globale: B
 statut_fr: hors_amm
 derniere_maj: 2026-10-06

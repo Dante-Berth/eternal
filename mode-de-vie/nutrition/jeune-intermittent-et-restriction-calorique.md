@@ -2,6 +2,7 @@
 titre: "Jeûne intermittent et restriction calorique"
 type: actif
 categorie: mode-de-vie
+cibles: [coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: non_applicable
 derniere_maj: 2026-10-06

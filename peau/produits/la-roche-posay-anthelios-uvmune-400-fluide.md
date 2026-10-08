@@ -2,6 +2,7 @@
 titre: "La Roche-Posay Anthelios UVMune 400 Fluide invisible SPF50+ (50 ml)"
 type: produit
 categorie: peau
+cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique
 derniere_maj: 2026-10-03

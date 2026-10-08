@@ -2,6 +2,7 @@
 titre: "Dépistage du cancer de la prostate par dosage du PSA"
 type: condition
 categorie: prevention-et-depistage
+cibles: [prevention]
 preuve_globale: A
 statut_fr: mixte
 derniere_maj: 2026-10-08

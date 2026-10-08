@@ -21,11 +21,13 @@ RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PIED = ("Fiche éducative à usage personnel. Pas un avis médical. "
         "Consulter un médecin ou un dermatologue avant tout traitement.")
 
-CLES = ["titre", "type", "categorie", "preuve_globale", "statut_fr", "derniere_maj", "sources_verifiees"]
+CLES = ["titre", "type", "categorie", "cibles", "preuve_globale", "statut_fr", "derniere_maj", "sources_verifiees"]
 CLES_TYPE = {
     "produit": ["actif_principal", "concentration", "prix_mois_eur", "prix_date"],
     "acte": ["cout_eur", "prix_date"],
 }
+CIBLES = {"cheveux", "peau", "cerveau", "sante-mentale", "muscle-os", "coeur-metabolisme",
+          "hormones-sexualite", "sens-bouche", "prevention", "longevite"}
 ENUMS = {
     "type": {"condition", "actif", "produit", "protocole", "acte"},
     "categorie": {d for d in os.listdir(RACINE) if os.path.isfile(os.path.join(RACINE, d, "_index.md"))},
@@ -157,6 +159,11 @@ def main():
         for k, valeurs in ENUMS.items():
             if fm.get(k) and fm[k] not in valeurs:
                 erreurs.append(f"{c} : {k} = '{fm[k]}' hors liste")
+        if fm.get("cibles"):
+            liste = [x.strip() for x in fm["cibles"].strip("[]").split(",") if x.strip()]
+            hors = [x for x in liste if x not in CIBLES]
+            if not liste or hors or len(set(liste)) != len(liste):
+                erreurs.append(f"{c} : cibles invalides ({fm['cibles']}) ; valeurs permises : {', '.join(sorted(CIBLES))}")
         if fm.get("derniere_maj") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", fm["derniere_maj"]):
             erreurs.append(f"{c} : derniere_maj au mauvais format")
         if fm.get("categorie") and fm["categorie"] != c.split(os.sep)[0]:

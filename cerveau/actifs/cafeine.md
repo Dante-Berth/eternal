@@ -2,6 +2,7 @@
 titre: "Caféine"
 type: actif
 categorie: cerveau
+cibles: [cerveau]
 preuve_globale: A
 statut_fr: aliment
 derniere_maj: 2026-10-06

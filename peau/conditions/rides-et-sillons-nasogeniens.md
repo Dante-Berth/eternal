@@ -2,6 +2,7 @@
 titre: "Rides du visage, vieillissement cutané et sillons nasogéniens"
 type: condition
 categorie: peau
+cibles: [peau]
 preuve_globale: A
 statut_fr: mixte
 derniere_maj: 2026-10-03

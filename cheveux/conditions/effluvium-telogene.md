@@ -2,6 +2,7 @@
 titre: "Effluvium télogène"
 type: condition
 categorie: cheveux
+cibles: [cheveux]
 preuve_globale: B
 statut_fr: non_applicable
 derniere_maj: 2026-10-03

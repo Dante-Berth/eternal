@@ -2,6 +2,7 @@
 titre: "Stress chronique et cortisol : comment le réduire"
 type: condition
 categorie: sante-mentale-et-stress
+cibles: [sante-mentale]
 preuve_globale: A
 statut_fr: mixte
 derniere_maj: 2026-10-08

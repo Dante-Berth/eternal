@@ -2,6 +2,7 @@
 titre: "Sémaglutide, tirzépatide et GLP-1 (usage « longévité »)"
 type: actif
 categorie: longevite
+cibles: [coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: medicament_ordonnance
 derniere_maj: 2026-10-07

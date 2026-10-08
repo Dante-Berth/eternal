@@ -2,6 +2,7 @@
 titre: "Acide hyaluronique injectable (filler) — sillon nasogénien"
 type: acte
 categorie: peau
+cibles: [peau]
 preuve_globale: A
 statut_fr: dispositif_medical
 derniere_maj: 2026-10-03

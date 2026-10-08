@@ -2,6 +2,7 @@
 titre: "Tabac et alcool"
 type: condition
 categorie: prevention-et-depistage
+cibles: [prevention, cerveau, coeur-metabolisme]
 preuve_globale: A
 statut_fr: mixte
 derniere_maj: 2026-10-08

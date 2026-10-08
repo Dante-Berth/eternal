@@ -2,6 +2,7 @@
 titre: "Déclin cognitif et neurodégénérescence"
 type: condition
 categorie: cerveau
+cibles: [cerveau]
 preuve_globale: A
 statut_fr: non_applicable
 derniere_maj: 2026-10-03

@@ -2,6 +2,7 @@
 titre: "Créatine monohydrate"
 type: actif
 categorie: complements
+cibles: [muscle-os, cerveau]
 preuve_globale: A
 statut_fr: complement_alimentaire
 derniere_maj: 2026-10-08

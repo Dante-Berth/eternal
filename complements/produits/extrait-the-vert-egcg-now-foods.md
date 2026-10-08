@@ -2,6 +2,7 @@
 titre: "EGCg extrait de thé vert 400 mg — NOW Foods"
 type: produit
 categorie: complements
+cibles: [coeur-metabolisme, cerveau]
 preuve_globale: B
 statut_fr: complement_alimentaire
 derniere_maj: 2026-10-06

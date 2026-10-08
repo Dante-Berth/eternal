@@ -2,6 +2,7 @@
 titre: "Système nerveux et vieillissement musculaire (unités motrices, jonction neuromusculaire)"
 type: actif
 categorie: mode-de-vie
+cibles: [muscle-os]
 preuve_globale: B
 statut_fr: non_applicable
 derniere_maj: 2026-10-06

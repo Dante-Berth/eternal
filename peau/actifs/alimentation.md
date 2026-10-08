@@ -2,6 +2,7 @@
 titre: "Alimentation et rides : quels aliments ?"
 type: actif
 categorie: peau
+cibles: [peau]
 preuve_globale: A
 statut_fr: aliment
 derniere_maj: 2026-10-03

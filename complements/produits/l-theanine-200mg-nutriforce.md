@@ -2,6 +2,7 @@
 titre: "L-théanine 200 mg — Nutriforce"
 type: produit
 categorie: complements
+cibles: [cerveau, sante-mentale]
 preuve_globale: B
 statut_fr: complement_alimentaire
 derniere_maj: 2026-10-06

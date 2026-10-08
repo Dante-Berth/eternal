@@ -2,6 +2,7 @@
 titre: "Alimentation : ce qui revient partout"
 type: actif
 categorie: mode-de-vie
+cibles: [coeur-metabolisme, cerveau, peau, longevite]
 preuve_globale: B
 statut_fr: aliment
 derniere_maj: 2026-10-06

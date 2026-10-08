@@ -2,6 +2,7 @@
 titre: "Récupération au quotidien (sommeil, fatigue, outils d'appoint)"
 type: condition
 categorie: recuperation
+cibles: [muscle-os, sante-mentale]
 preuve_globale: B
 statut_fr: mixte
 derniere_maj: 2026-10-03

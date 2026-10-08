@@ -2,6 +2,7 @@
 titre: "Cerise acide (jus / extrait)"
 type: actif
 categorie: recuperation
+cibles: [muscle-os]
 preuve_globale: A
 statut_fr: aliment
 derniere_maj: 2026-10-03

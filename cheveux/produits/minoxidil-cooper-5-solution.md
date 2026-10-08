@@ -2,6 +2,7 @@
 titre: "Minoxidil Cooper 5 %, solution pour application cutanée"
 type: produit
 categorie: cheveux
+cibles: [cheveux]
 preuve_globale: A
 statut_fr: medicament_sans_ordonnance
 derniere_maj: 2026-10-03

@@ -2,6 +2,7 @@
 titre: "Vitamine D3 lanoline en gouttes — Nutri&Co"
 type: produit
 categorie: complements
+cibles: [muscle-os, prevention]
 preuve_globale: A
 statut_fr: complement_alimentaire
 derniere_maj: 2026-10-06

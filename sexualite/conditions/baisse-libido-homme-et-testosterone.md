@@ -2,6 +2,7 @@
 titre: "Baisse de désir chez l'homme et testostérone"
 type: condition
 categorie: sexualite
+cibles: [hormones-sexualite]
 preuve_globale: A
 statut_fr: medicament_ordonnance
 derniere_maj: 2026-10-08

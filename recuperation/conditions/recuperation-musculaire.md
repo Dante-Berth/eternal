@@ -2,6 +2,7 @@
 titre: "Récupération musculaire post-effort (EIMD / DOMS)"
 type: condition
 categorie: recuperation
+cibles: [muscle-os]
 preuve_globale: A
 statut_fr: mixte
 derniere_maj: 2026-10-08

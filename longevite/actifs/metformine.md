@@ -2,6 +2,7 @@
 titre: "Metformine (usage longévité)"
 type: actif
 categorie: longevite
+cibles: [coeur-metabolisme, longevite]
 preuve_globale: C
 statut_fr: hors_amm
 derniere_maj: 2026-10-06

@@ -2,6 +2,7 @@
 titre: "Mélatonine"
 type: actif
 categorie: complements
+cibles: [cerveau, sante-mentale]
 preuve_globale: A
 statut_fr: mixte
 derniere_maj: 2026-10-08

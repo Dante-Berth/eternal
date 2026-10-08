@@ -2,6 +2,7 @@
 titre: "Alimentation et cheveux"
 type: actif
 categorie: cheveux
+cibles: [cheveux]
 preuve_globale: B
 statut_fr: aliment
 derniere_maj: 2026-10-03

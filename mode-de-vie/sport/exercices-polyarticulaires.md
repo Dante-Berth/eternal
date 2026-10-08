@@ -2,6 +2,7 @@
 titre: "Exercices polyarticulaires (squat, soulevé de terre, développé, tractions, rowing, fentes)"
 type: actif
 categorie: mode-de-vie
+cibles: [muscle-os]
 preuve_globale: B
 statut_fr: non_applicable
 derniere_maj: 2026-10-06

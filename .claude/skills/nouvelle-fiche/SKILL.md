@@ -25,7 +25,7 @@ Les règles 1 à 8 du CLAUDE.md s'appliquent à chaque ligne. Cette procédure d
 - Référence invérifiable : pas de référence, affirmation taguée [?].
 
 ## 4. Rédiger
-- Frontmatter complet (spécification dans le CLAUDE.md), `derniere_maj` = date du jour.
+- Frontmatter complet (spécification dans le CLAUDE.md, dont `cibles:`), `derniere_maj` = date du jour.
 - `sources_verifiees: true` seulement si toutes les références ont été relues contre leur résumé et qu'il ne reste aucun « non vérifié » ; sinon `partielle`.
 - Chaque affirmation d'efficacité taguée ; tag au format `[A]` ou `[B, ECR unique n=…]` (jamais `[A/B]`).
 - Faits réglementaires et prix : source officielle ou vendeur + « (consulté le AAAA-MM-JJ) », sans tag.

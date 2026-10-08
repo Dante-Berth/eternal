@@ -2,7 +2,8 @@
 """Graphe des fiches : liens, frontmatter et PMID partagés (bibliothèque standard uniquement).
 
 Usage :
-  python3 scripts/graphe.py                    # écrit graphe/graphe.json et graphe/graphe.html
+  python3 scripts/graphe.py                    # écrit graphe/graphe.json, graphe/graphe.html et cibles.md
+  python3 scripts/graphe.py --cible muscle-os  # fiches d'une cible (champ « cibles » du frontmatter)
   python3 scripts/graphe.py --fiche minoxidil  # voisins d'une fiche : entrants, sortants, PMID partagés
   python3 scripts/graphe.py --pmid 23732711    # fiches et lignes qui citent ce PMID
   python3 scripts/graphe.py --suggestions      # fiches qui partagent ≥ 3 PMID sans lien entre elles
@@ -47,6 +48,7 @@ def lire():
                 citations[p].append(ligne.strip())
         fiches[c] = {
             "titre": fm.get("titre", c), "type": fm.get("type", ""), "categorie": c.split(os.sep)[0],
+            "cibles": [x.strip() for x in fm.get("cibles", "").strip("[]").split(",") if x.strip()],
             "preuve": fm.get("preuve_globale", ""), "statut": fm.get("statut_fr", ""),
             "sources_verifiees": fm.get("sources_verifiees", ""), "maj": fm.get("derniere_maj", ""),
             "sortants": sortants, "pmid": pmids(t), "citations": citations,
@@ -85,7 +87,33 @@ def trouver(fiches, motif):
     return res
 
 
+ORDRE_TYPES = [("condition", "Conditions"), ("actif", "Actifs"), ("produit", "Produits"),
+               ("acte", "Actes"), ("protocole", "Protocoles")]
+
+
+def ecrire_cibles(fiches):
+    """cibles.md : index par cible (une fiche apparaît sous chacune de ses cibles)."""
+    par = defaultdict(list)
+    for c, f in fiches.items():
+        for cible in f["cibles"]:
+            par[cible].append(c)
+    lignes = ["# Fiches par cible", "",
+              "Fichier généré par `python3 scripts/graphe.py` à partir du champ `cibles` du frontmatter : ne pas l'éditer à la main. "
+              "Une fiche figure sous chacune de ses cibles ; le dossier est celui de son usage principal.", ""]
+    for cible in sorted(par):
+        lignes += [f"## {cible} ({len(par[cible])})", ""]
+        for t, titre in ORDRE_TYPES:
+            fs = sorted((c for c in par[cible] if fiches[c]["type"] == t), key=lambda c: fiches[c]["titre"].lower())
+            if fs:
+                lignes.append(f"**{titre}** : " + " · ".join(
+                    f"[{fiches[c]['titre']}]({c}) [{fiches[c]['preuve']}]" for c in fs))
+                lignes.append("")
+    with open(os.path.join(RACINE, "cibles.md"), "w", encoding="utf-8") as fh:
+        fh.write("\n".join(lignes))
+
+
 def ecrire(fiches, par_pmid, paires):
+    ecrire_cibles(fiches)
     os.makedirs(SORTIE, exist_ok=True)
     donnees = {
         "fiches": {c: {k: v for k, v in f.items() if k != "citations"} | {"pmid": sorted(f["pmid"])}
@@ -97,7 +125,7 @@ def ecrire(fiches, par_pmid, paires):
 
     noeuds = [{"id": c, "titre": f["titre"], "type": f["type"], "cat": f["categorie"], "preuve": f["preuve"],
                "statut": f["statut"], "sv": f["sources_verifiees"], "maj": f["maj"],
-               "npmid": len(f["pmid"]), "entrants": len(f["entrants"]), "q": f["dette_q"], "nv": f["dette_nv"]} for c, f in sorted(fiches.items())]
+               "cibles": f["cibles"], "npmid": len(f["pmid"]), "entrants": len(f["entrants"]), "q": f["dette_q"], "nv": f["dette_nv"]} for c, f in sorted(fiches.items())]
     liens = [{"s": c, "t": d} for c, f in sorted(fiches.items()) for d in f["sortants"]]
     communs = [{"s": a, "t": b, "n": n} for (a, b), n in sorted(paires.items()) if n >= SEUIL_SUGGESTION]
     modele = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "graphe_modele.html"),
@@ -107,7 +135,7 @@ def ecrire(fiches, par_pmid, paires):
     with open(os.path.join(SORTIE, "graphe.html"), "w", encoding="utf-8") as fh:
         fh.write(html)
     print(f"{len(noeuds)} fiches, {len(liens)} liens, {len(donnees['pmid_partages'])} PMID partagés, "
-          f"{len(communs)} paires à ≥ {SEUIL_SUGGESTION} PMID communs → graphe/graphe.json, graphe/graphe.html")
+          f"{len(communs)} paires à ≥ {SEUIL_SUGGESTION} PMID communs → graphe/graphe.json, graphe/graphe.html, cibles.md")
 
 
 def main(args):
@@ -124,6 +152,14 @@ def main(args):
             print("sortants :", ", ".join(f["sortants"]) or "aucun")
             voisins = sorted(((n, b if a == c else a) for (a, b), n in paires.items() if c in (a, b)), reverse=True)
             print("PMID communs :", ", ".join(f"{d} ({n})" for n, d in voisins[:12]) or "aucun")
+    elif "--cible" in args:
+        cible = args[args.index("--cible") + 1]
+        res = sorted(c for c, f in fiches.items() if cible in f["cibles"])
+        if not res:
+            sys.exit(f"Aucune fiche pour la cible « {cible} ».")
+        for c in res:
+            f = fiches[c]
+            print(f"{f['type']:9} [{f['preuve']}] {c} — {f['titre']}  (cibles : {', '.join(f['cibles'])})")
     elif "--pmid" in args:
         p = args[args.index("--pmid") + 1]
         for c in sorted(par_pmid.get(p, [])):

@@ -2,6 +2,7 @@
 titre: "PRP (plasma riche en plaquettes) du cuir chevelu"
 type: acte
 categorie: cheveux
+cibles: [cheveux]
 preuve_globale: A
 statut_fr: acte_medical
 derniere_maj: 2026-10-03

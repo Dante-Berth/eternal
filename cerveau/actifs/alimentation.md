@@ -2,6 +2,7 @@
 titre: "Alimentation et cerveau"
 type: actif
 categorie: cerveau
+cibles: [cerveau]
 preuve_globale: B
 statut_fr: aliment
 derniere_maj: 2026-10-03

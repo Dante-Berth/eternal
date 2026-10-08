@@ -2,6 +2,7 @@
 titre: "Omacor 1000 mg (oméga-3 esters éthyliques)"
 type: produit
 categorie: complements
+cibles: [coeur-metabolisme, cerveau]
 preuve_globale: A
 statut_fr: medicament_sans_ordonnance
 derniere_maj: 2026-10-03

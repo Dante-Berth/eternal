@@ -2,6 +2,7 @@
 titre: "Spermidine"
 type: actif
 categorie: longevite
+cibles: [longevite]
 preuve_globale: B
 statut_fr: complement_alimentaire
 derniere_maj: 2026-10-06

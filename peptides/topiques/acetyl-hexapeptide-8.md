@@ -2,6 +2,7 @@
 titre: "Acétyl hexapeptide-8 (Argireline)"
 type: actif
 categorie: peptides
+cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique
 derniere_maj: 2026-10-06

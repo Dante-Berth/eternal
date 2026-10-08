@@ -2,6 +2,7 @@
 titre: "Oméga-3 (EPA/DHA)"
 type: actif
 categorie: complements
+cibles: [coeur-metabolisme, cerveau]
 preuve_globale: A
 statut_fr: mixte
 derniere_maj: 2026-10-08

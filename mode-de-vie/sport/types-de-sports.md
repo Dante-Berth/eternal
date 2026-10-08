@@ -2,6 +2,7 @@
 titre: "Types de sports : comparatif"
 type: actif
 categorie: mode-de-vie
+cibles: [muscle-os, coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: non_applicable
 derniere_maj: 2026-10-06

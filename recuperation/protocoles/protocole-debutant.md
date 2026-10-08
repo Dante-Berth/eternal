@@ -2,6 +2,7 @@
 titre: "Protocole débutant — récupération musculaire"
 type: protocole
 categorie: recuperation
+cibles: [muscle-os]
 preuve_globale: A
 statut_fr: mixte
 derniere_maj: 2026-10-03

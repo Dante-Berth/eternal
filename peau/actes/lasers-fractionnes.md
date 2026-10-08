@@ -2,6 +2,7 @@
 titre: "Lasers fractionnés (CO2, erbium) — rajeunissement et cicatrices"
 type: acte
 categorie: peau
+cibles: [peau]
 preuve_globale: A
 statut_fr: acte_medical
 derniere_maj: 2026-10-03

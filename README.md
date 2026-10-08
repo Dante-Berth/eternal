@@ -31,6 +31,8 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 [Greffe capillaire](cheveux/actes/greffe-capillaire.md) · [PRP](cheveux/actes/prp.md) · [Exosomes et mésothérapie](cheveux/actes/exosomes-et-mesotherapie.md) · [Filler](peau/actes/acide-hyaluronique-filler.md) · [Toxine botulique](peau/actes/toxine-botulique.md) · [Lasers fractionnés](peau/actes/lasers-fractionnes.md) · [Microneedling](peau/actes/microneedling.md) · [Peelings](peau/actes/peelings.md). Chaque fiche liste complications, qui peut pratiquer en France et signaux d'alerte.
 
 ## Catégories
+Vue par sujet (muscle, cœur et métabolisme, cerveau…), toutes catégories confondues : [cibles.md](cibles.md).
+
 - [Cheveux](cheveux/_index.md)
 - [Peau](peau/_index.md)
 - [Cardio-métabolique : tension, lipides (ApoB), glycémie](cardio-metabolique/_index.md)

@@ -2,6 +2,7 @@
 titre: "Romarin (huile essentielle et extraits)"
 type: actif
 categorie: cheveux
+cibles: [cheveux]
 preuve_globale: B
 statut_fr: cosmetique
 derniere_maj: 2026-10-08

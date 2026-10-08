@@ -2,6 +2,7 @@
 titre: "CeraVe Baume Hydratant (peaux sèches à très sèches, pot 454 g)"
 type: produit
 categorie: peau
+cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique
 derniere_maj: 2026-10-06

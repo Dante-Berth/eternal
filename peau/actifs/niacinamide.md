@@ -2,6 +2,7 @@
 titre: "Niacinamide topique (nicotinamide, vitamine B3)"
 type: actif
 categorie: peau
+cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique
 derniere_maj: 2026-10-06

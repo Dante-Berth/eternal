@@ -2,6 +2,7 @@
 titre: "Mode de vie, sport et cheveux"
 type: condition
 categorie: cheveux
+cibles: [cheveux, longevite]
 preuve_globale: B
 statut_fr: non_applicable
 derniere_maj: 2026-10-03

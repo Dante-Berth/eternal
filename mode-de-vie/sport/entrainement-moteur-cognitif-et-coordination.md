@@ -2,6 +2,7 @@
 titre: "Entraînement moteur-cognitif, coordination et double tâche"
 type: actif
 categorie: mode-de-vie
+cibles: [cerveau, muscle-os]
 preuve_globale: A
 statut_fr: non_applicable
 derniere_maj: 2026-10-06

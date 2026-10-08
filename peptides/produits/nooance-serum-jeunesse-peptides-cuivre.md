@@ -2,6 +2,7 @@
 titre: "Nooance Sérum Jeunesse 2 % Peptides de Cuivre"
 type: produit
 categorie: peptides
+cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique
 derniere_maj: 2026-10-06

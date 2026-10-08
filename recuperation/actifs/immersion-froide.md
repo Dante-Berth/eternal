@@ -2,6 +2,7 @@
 titre: "Immersion en eau froide / cryothérapie"
 type: actif
 categorie: recuperation
+cibles: [muscle-os]
 preuve_globale: A
 statut_fr: non_applicable
 derniere_maj: 2026-10-03

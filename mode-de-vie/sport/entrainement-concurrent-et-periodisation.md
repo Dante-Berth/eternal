@@ -2,6 +2,7 @@
 titre: "Entraînement concurrent et périodisation"
 type: actif
 categorie: mode-de-vie
+cibles: [muscle-os]
 preuve_globale: A
 statut_fr: non_applicable
 derniere_maj: 2026-10-06

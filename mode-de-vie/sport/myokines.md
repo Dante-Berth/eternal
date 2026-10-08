@@ -2,6 +2,7 @@
 titre: "Myokines (irisine, IL-6, BDNF, cathepsine B, apeline)"
 type: actif
 categorie: mode-de-vie
+cibles: [muscle-os]
 preuve_globale: C
 statut_fr: non_applicable
 derniere_maj: 2026-10-06

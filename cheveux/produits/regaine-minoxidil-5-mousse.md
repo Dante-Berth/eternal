@@ -2,6 +2,7 @@
 titre: "Regaine Homme 5 % mousse (minoxidil, princeps Kenvue)"
 type: produit
 categorie: cheveux
+cibles: [cheveux]
 preuve_globale: A
 statut_fr: mixte
 derniere_maj: 2026-10-06

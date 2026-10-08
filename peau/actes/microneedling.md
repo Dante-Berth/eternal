@@ -2,6 +2,7 @@
 titre: "Microneedling (dermapen, dermaroller, radiofréquence microneedling)"
 type: acte
 categorie: peau
+cibles: [peau]
 preuve_globale: A
 statut_fr: acte_medical
 derniere_maj: 2026-10-06

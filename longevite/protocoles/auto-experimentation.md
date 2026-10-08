@@ -2,6 +2,7 @@
 titre: "Auto-expérimentation : tester soi-même un complément ou un entraînement"
 type: protocole
 categorie: longevite
+cibles: [longevite]
 preuve_globale: B
 statut_fr: non_applicable
 derniere_maj: 2026-10-07

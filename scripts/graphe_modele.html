@@ -40,8 +40,9 @@ aside a{color:inherit}
   <h1>Graphe des fiches</h1>
   <input type="search" id="q" placeholder="Chercher une fiche…">
   <div class="groupe" id="cats"><span class="lbl">Catégories</span></div>
+  <div class="groupe" id="cibles"><span class="lbl">Cibles</span></div>
   <div class="groupe" id="preuves"><span class="lbl">Preuve</span></div>
-  <label class="opt">Couleur <select id="couleur"><option value="cat">catégorie</option><option value="preuve">preuve</option><option value="dette">dette ([?] + non vérifié)</option></select></label>
+  <label class="opt">Couleur <select id="couleur"><option value="cat">catégorie</option><option value="preuve">preuve</option><option value="cible">cible (première)</option><option value="dette">dette ([?] + non vérifié)</option></select></label>
   <label class="opt"><input type="checkbox" id="communs"> PMID communs (pointillés)</label>
 </header>
 <main>
@@ -52,6 +53,7 @@ aside a{color:inherit}
 const D = /*DONNEES*/null;
 const COUL = {cerveau:'#4e79a7',cheveux:'#f28e2b',complements:'#59a14f',longevite:'#e15759','mode-de-vie':'#76b7b2',peau:'#d4b106',peptides:'#b07aa1',recuperation:'#ff8fa0',sexualite:'#9c755f'};
 const PREUVE = {A:'#2e7d32',B:'#7cb342',C:'#f9a825',D:'#ef6c00',M:'#c62828','?':'#9e9e9e'};
+const COULC = {cheveux:'#f28e2b',peau:'#d4b106',cerveau:'#4e79a7','sante-mentale':'#8e6bbf','muscle-os':'#59a14f','coeur-metabolisme':'#e15759','hormones-sexualite':'#9c755f','sens-bouche':'#17becf',prevention:'#7f7f7f',longevite:'#76b7b2'};
 const AUTRES = ['#17becf','#bcbd22','#8c564b','#e377c2','#7f7f7f'];
 
 const noeuds = D.noeuds.map(n => ({...n, out:[], in:[], com:[]}));
@@ -65,13 +67,13 @@ cats.forEach((c, i) => { if (!COUL[c]) COUL[c] = AUTRES[i % AUTRES.length]; });
 noeuds.forEach(n => n.r = 6 + Math.sqrt(n.in.length) * 3);
 
 // --- État de l'interface ---
-const catsOff = new Set(), preuvesOff = new Set();
+const catsOff = new Set(), preuvesOff = new Set(), ciblesOff = new Set();
 let requete = '', modeCouleur = 'cat', voirCommuns = false, choisi = null, survol = null;
 let glisse = null, pan = null, bouge = false;
-const visible = n => !catsOff.has(n.cat) && !preuvesOff.has(n.preuve);
+const visible = n => !catsOff.has(n.cat) && !preuvesOff.has(n.preuve) && (n.cibles.length === 0 || n.cibles.some(c => !ciblesOff.has(c)));
 const dette = n => n.q + n.nv;
 const echelleDette = d => d === 0 ? '#2e7d32' : d < 5 ? '#9ccc65' : d < 10 ? '#f9a825' : d < 20 ? '#ef6c00' : '#c62828';
-const couleur = n => modeCouleur === 'cat' ? COUL[n.cat] : modeCouleur === 'dette' ? echelleDette(dette(n)) : (PREUVE[n.preuve] || '#999');
+const couleur = n => modeCouleur === 'cat' ? COUL[n.cat] : modeCouleur === 'dette' ? echelleDette(dette(n)) : modeCouleur === 'cible' ? (COULC[n.cibles[0]] || '#999') : (PREUVE[n.preuve] || '#999');
 
 // --- Disposition : forces simples, regroupement doux par catégorie ---
 const centres = {};
@@ -238,6 +240,7 @@ function choisir(n) {
   P.innerHTML = `<h2>${esc(n.titre)}</h2>
   <div class="meta">${esc(n.id)}</div>
   <p>${badge('preuve ' + (n.preuve || '?'), PREUVE[n.preuve] || '#999')}${badge(n.cat, COUL[n.cat])}${badge(n.type, '#666')}</p>
+  <div class="meta">Cibles : ${esc(n.cibles.join(', '))}</div>
   <div class="meta">Dette : ${n.q} [?], ${n.nv} « non vérifié »</div>
   <div class="meta">Statut FR : ${esc(n.statut)} · sources vérifiées : ${esc(n.sv)} · mise à jour : ${esc(n.maj)} · ${n.npmid} PMID</div>
   <p><a href="../${esc(n.id)}">Ouvrir la fiche</a></p>` +
@@ -254,6 +257,7 @@ function puce(parent, cle, txt, coul, ensemble) {
   parent.appendChild(s);
 }
 cats.forEach(c => puce(document.getElementById('cats'), c, `${c} (${noeuds.filter(n => n.cat === c).length})`, COUL[c], catsOff));
+Object.keys(COULC).forEach(c => { const k = noeuds.filter(n => n.cibles.includes(c)).length; if (k) puce(document.getElementById('cibles'), c, `${c} (${k})`, COULC[c], ciblesOff); });
 Object.keys(PREUVE).forEach(p => { const k = noeuds.filter(n => n.preuve === p).length; if (k) puce(document.getElementById('preuves'), p, `${p} (${k})`, PREUVE[p], preuvesOff); });
 document.getElementById('q').addEventListener('input', e => {
   requete = e.target.value.trim().toLowerCase(); dessiner();

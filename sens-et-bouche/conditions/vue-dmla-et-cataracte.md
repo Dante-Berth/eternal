@@ -2,6 +2,7 @@
 titre: "Vue : DMLA, cataracte et vieillissement de l'œil"
 type: condition
 categorie: sens-et-bouche
+cibles: [sens-bouche]
 preuve_globale: A
 statut_fr: mixte
 derniere_maj: 2026-10-08

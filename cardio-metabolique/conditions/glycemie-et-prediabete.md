@@ -2,6 +2,7 @@
 titre: "Glycémie et prédiabète"
 type: condition
 categorie: cardio-metabolique
+cibles: [coeur-metabolisme]
 preuve_globale: A
 statut_fr: mixte
 derniere_maj: 2026-10-08

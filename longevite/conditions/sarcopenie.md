@@ -2,6 +2,7 @@
 titre: "Sarcopénie"
 type: condition
 categorie: longevite
+cibles: [muscle-os, longevite]
 preuve_globale: A
 statut_fr: mixte
 derniere_maj: 2026-10-07

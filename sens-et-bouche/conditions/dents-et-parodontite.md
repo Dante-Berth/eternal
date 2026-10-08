@@ -2,6 +2,7 @@
 titre: "Dents et parodontite (caries, gencives)"
 type: condition
 categorie: sens-et-bouche
+cibles: [sens-bouche]
 preuve_globale: A
 statut_fr: mixte
 derniere_maj: 2026-10-08

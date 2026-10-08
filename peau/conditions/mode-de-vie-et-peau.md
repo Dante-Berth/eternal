@@ -2,6 +2,7 @@
 titre: "Mode de vie et rides : sport, sommeil, alimentation, tabac, alcool"
 type: condition
 categorie: peau
+cibles: [peau, longevite]
 preuve_globale: B
 statut_fr: non_applicable
 derniere_maj: 2026-10-03

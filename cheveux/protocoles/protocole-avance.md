@@ -2,6 +2,7 @@
 titre: "Protocole avancé — alopécie androgénétique"
 type: protocole
 categorie: cheveux
+cibles: [cheveux]
 preuve_globale: B
 statut_fr: mixte
 derniere_maj: 2026-10-06
