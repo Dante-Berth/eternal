@@ -29,6 +29,8 @@ Rien de vérifié sur : « face yoga », position de sommeil, patchs anti-rides,
 ## Sécurité
 Sport et sommeil : pas de risque spécifique relevé ; effets du sport excessif ou du bronzage-sport en plein air non documentés ici [?]. Statut AMA : non concerné.
 
+Voir aussi : [Tabac et alcool](../../prevention-et-depistage/conditions/tabac-et-alcool.md).
+
 ## Sources (PubMed)
 - Nwaopara A, Woolery-Lloyd H, Am J Lifestyle Med 2026 — PMID 42145807 — [DOI](https://doi.org/10.1177/15598276261450495)
 - Suchonwanit P et al., Int J Chron Obstruct Pulmon Dis 2026 — PMID 42488405 — [DOI](https://doi.org/10.2147/COPD.S618288)

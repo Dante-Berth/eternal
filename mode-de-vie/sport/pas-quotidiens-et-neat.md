@@ -45,6 +45,8 @@ Faible risque de blessure rapporté (PMID 42117327). Augmenter progressivement e
 ## Quand consulter
 Douleur thoracique ou essoufflement à l'effort, douleurs de genou/hanche persistantes, chutes répétées (voir [équilibre et chutes](equilibre-mobilite-et-prevention-chutes.md)).
 
+Voir aussi : [Glycémie et prédiabète](../../cardio-metabolique/conditions/glycemie-et-prediabete.md).
+
 ## Sources
 - PMID 40713949 — Ding D. et al., *Lancet Public Health* 2025. doi:10.1016/S2468-2667(25)00164-1
 - PMID 42117327 — Shah S. et al., *Am J Health Promot* 2026 (≥ 65 ans). doi:10.1177/08901171261438402

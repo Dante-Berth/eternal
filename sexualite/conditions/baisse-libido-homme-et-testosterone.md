@@ -44,6 +44,8 @@ Non rédigés : ni dosage ni schéma de substitution (médicament prescrit).
 ## Quand consulter
 Baisse de désir persistante, avec fatigue, perte de masse musculaire ou troubles de l'érection : bilan médical ; aussi si un antidépresseur, le finastéride ou un opiacé est en cours.
 
+Voir aussi : [Dépistage du cancer de la prostate (PSA)](../../prevention-et-depistage/conditions/depistage-cancer-prostate-psa.md) · [Tabac et alcool](../../prevention-et-depistage/conditions/tabac-et-alcool.md).
+
 ## Sources
 - PMID 42704281 — Yang et al., J Sex Med 2026 (NMA, 23 essais, n=1899, hypogonadisme fonctionnel de l'obèse).
 - PMID 42836912 — Qin et al., Endocrine 2026 (31 essais, n=9437, sécurité cardiovasculaire).

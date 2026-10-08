@@ -56,6 +56,8 @@ Glycémie à jeun et HbA1c, fonction rénale, objectifs réels (prédiabète ? o
 ## Produits notables
 Aucune fiche produit (médicament sur ordonnance).
 
+Voir aussi : [Glycémie et prédiabète](../../cardio-metabolique/conditions/glycemie-et-prediabete.md).
+
 ## Sources
 - PMID 31557380 — Walton RG et al., *Aging Cell*, MASTERS.
 - PMID 28441958 — Long DE et al., *Trials*, protocole MASTERS.

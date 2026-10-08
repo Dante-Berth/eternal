@@ -50,6 +50,8 @@ Pas de protocole : ces leviers sont une hygiène de vie générale, pas un trait
 ## Quand consulter
 Chute brutale après un stress, une maladie, un régime ou un accouchement (effluvium télogène possible), ou si sommeil très perturbé/apnée suspectée.
 
+Voir aussi : [Tabac et alcool](../../prevention-et-depistage/conditions/tabac-et-alcool.md).
+
 ## Sources (vérifiées via PubMed MCP)
 - PMID 41717597 — Huang F. et al., *Front Public Health*. doi:10.3389/fpubh.2026.1739298
 - PMID 41535530 — Boghosian T. et al., *Dermatol Ther*. doi:10.1007/s13555-025-01641-6

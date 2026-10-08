@@ -52,6 +52,8 @@ Perte de mémoire gênant le quotidien, changement de personnalité, désorienta
 
 Voir aussi : [sémaglutide et GLP-1](../../longevite/actifs/semaglutide-et-glp1.md) (essais Alzheimer négatifs).
 
+Voir aussi : [Tabac et alcool](../../prevention-et-depistage/conditions/tabac-et-alcool.md).
+
 ## Sources
 - PMID 41016407 — Mendes et al., Lancet Healthy Longev 2025 (NMA, 109 RCT, 23 010 participants).
 - PMID 40049759 — Singh et al., Br J Sports Med 2025 (umbrella review).

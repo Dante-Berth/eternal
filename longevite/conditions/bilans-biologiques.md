@@ -55,6 +55,8 @@ Tout bilan sur indication clinique ; antécédents familiaux cardiovasculaires p
 
 Voir aussi : [télomères](telomeres.md) (kits de mesure), [auto-expérimentation](../protocoles/auto-experimentation.md) (variation biologique, changement minimal détectable).
 
+Voir aussi : [Tension artérielle](../../cardio-metabolique/conditions/tension-arterielle.md) · [ApoB, lipides et statines](../../cardio-metabolique/conditions/apob-lipides-et-statines.md) · [Glycémie et prédiabète](../../cardio-metabolique/conditions/glycemie-et-prediabete.md) · [Dépistage du cancer colorectal](../../prevention-et-depistage/conditions/depistage-cancer-colorectal.md) · [Dépistage du cancer de la prostate (PSA)](../../prevention-et-depistage/conditions/depistage-cancer-prostate-psa.md) · [Tabac et alcool](../../prevention-et-depistage/conditions/tabac-et-alcool.md).
+
 ## Sources
 - PMID 31591002 — ESC/EAS Guidelines dyslipidaemias 2019, *Atherosclerosis* 2019. doi:10.1016/j.atherosclerosis.2019.08.014 (résumé non disponible).
 - PMID 37188555 — Kronenberg F et al., *Atherosclerosis* 2023. doi:10.1016/j.atherosclerosis.2023.04.012

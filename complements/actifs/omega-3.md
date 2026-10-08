@@ -99,6 +99,8 @@ Top 3 selon les critères de CLAUDE.md (preuve de l'actif, concentration, prix, 
 
 Voir aussi : [télomères](../../longevite/conditions/telomeres.md) (essai VITAL Telomere), [auto-expérimentation](../../longevite/protocoles/auto-experimentation.md).
 
+Voir aussi : [ApoB, lipides et statines](../../cardio-metabolique/conditions/apob-lipides-et-statines.md).
+
 ## Sources
 - PMID 32114706 — Abdelhamid AS et al., *Cochrane Database Syst Rev* 2020 (prévention cardiovasculaire). doi:10.1002/14651858.CD003177.pub5
 - PMID 34612056 — Gencer B et al., *Circulation* 2021 (fibrillation atriale). doi:10.1161/CIRCULATIONAHA.121.055654

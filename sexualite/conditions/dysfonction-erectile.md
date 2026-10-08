@@ -46,6 +46,8 @@ Non rédigés. Les doses d'un médicament sur ordonnance relèvent du prescripte
 ## Quand consulter
 D'emblée : l'origine est souvent vasculaire, hormonale, médicamenteuse ou psychologique, et un médecin la cherche. Urgence si érection douloureuse prolongée sous traitement (priapisme) [?].
 
+Voir aussi : [Tabac et alcool](../../prevention-et-depistage/conditions/tabac-et-alcool.md).
+
 ## Sources
 - PMID 42296271 — Salonia et al., J Sex Med 2026 (NMA, 83 essais, n=6029 ; auteurs dont des salariés Viatris).
 - PMID 42557727 — Eshetie et al., World J Mens Health 2026 (NMA, 41 études, n=4157, après traitement du cancer de la prostate).

@@ -53,6 +53,8 @@ Commencer à boire de l'alcool « pour le cerveau » : aucune base, l'associatio
 
 Voir aussi : [sémaglutide et GLP-1](../longevite/actifs/semaglutide-et-glp1.md).
 
+Voir aussi : [Tension artérielle](../cardio-metabolique/conditions/tension-arterielle.md) · [ApoB, lipides et statines](../cardio-metabolique/conditions/apob-lipides-et-statines.md) · [Glycémie et prédiabète](../cardio-metabolique/conditions/glycemie-et-prediabete.md) · [Tabac et alcool](../prevention-et-depistage/conditions/tabac-et-alcool.md).
+
 ## Sources
 - PMID 39797935 — Fekete et al., *Geroscience* 2025 (régime méditerranéen et cognition). doi:10.1007/s11357-024-01488-3
 - PMID 42145807 — Nwaopara A., Woolery-Lloyd H., *Am J Lifestyle Med* 2026 (mode de vie et vieillissement cutané). doi:10.1177/15598276261450495

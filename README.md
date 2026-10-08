@@ -33,6 +33,8 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 ## Catégories
 - [Cheveux](cheveux/_index.md)
 - [Peau](peau/_index.md)
+- [Cardio-métabolique : tension, lipides (ApoB), glycémie](cardio-metabolique/_index.md)
+- [Prévention et dépistage : cancers, tabac, alcool, vaccins](prevention-et-depistage/_index.md)
 - [Cerveau](cerveau/_index.md)
 - [Récupération](recuperation/_index.md)
 - [Longévité : metformine, rapamycine, NMN, urolithine A, bilans, télomères, mitochondries, sarcopénie, GLP-1, auto-expérimentation…](longevite/_index.md)

@@ -51,7 +51,7 @@ AMA : non cité dans les communications 2026 consultées (AFLD) ; texte intégra
 ## Sécurité, interactions, incompatibilités
 - Sexuels : dysfonction érectile, baisse de libido, troubles de l'éjaculation, gynécomastie, qui « peuvent persister » après l'arrêt (RCP Avodart). En ECR dans l'AGA, effets sexuels 4,1 à 12,0 % sous 0,5 mg vs 4,0 à 5,0 % sous placebo [A] (PMID 42396141) ; pas de différence vs finastéride [A] (PMID 30863034).
 - Humeur : dépression et idées suicidaires rapportées avec la classe (RCP). Cohorte suédoise (hommes de 50 à 90 ans) : dépression HR 1,68, pas d'excès de suicide [B] (PMID 36547981).
-- PSA : baisse d'environ 50 % ; refaire un PSA de référence après 6 mois de traitement (RCP).
+- PSA : baisse d'environ 50 % ; refaire un PSA de référence après 6 mois de traitement (RCP) ; voir [dépistage du cancer de la prostate](../../prevention-et-depistage/conditions/depistage-cancer-prostate-psa.md).
 - Femmes, enfants, adolescents : éviter tout contact avec des capsules endommagées (passage cutané ; risque pour un fœtus masculin) (RCP).
 - Demi-vie longue (3 à 5 semaines) : imprégnation et effets prolongés après l'arrêt (RCP).
 - Contre-indications : insuffisance hépatique sévère ; allergie au soja ou à l'arachide (excipient) (RCP).

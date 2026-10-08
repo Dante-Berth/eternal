@@ -58,6 +58,8 @@ Cofacteur d'enzymes impliquées dans l'énergie, la contraction musculaire et l'
 ## Produits notables (liens vers /produits)
 - [Magnésium bisglycinate, malate et liposomé — Nutri&Co](../produits/magnesium-nutri-and-co-bisglycinate-malate-liposome.md) : mélange de trois formes, 300 mg pour 3 gélules, ≈ 10-15 €/mois ; comparaison avec un citrate dans la fiche.
 
+Voir aussi : [Tension artérielle](../../cardio-metabolique/conditions/tension-arterielle.md).
+
 ## Sources
 - PMID 32956536 — Garrison SR et al., *Cochrane Database Syst Rev* 2020. doi:10.1002/14651858.CD009402.pub3
 - PMID 41812583 — Patil S et al., *Int Dent J* 2026. doi:10.1016/j.identj.2026.109488

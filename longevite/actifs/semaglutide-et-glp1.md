@@ -68,6 +68,8 @@ Les deux essais d'obésité et l'essai SELECT sont financés par les fabricants 
 ## Produits notables
 Aucune fiche produit : médicaments sur ordonnance, à discuter avec un médecin. Pour la version non autorisée vendue en ligne, voir [rétatrutide](../../peptides/injectables/retatrutide.md).
 
+Voir aussi : [Glycémie et prédiabète](../../cardio-metabolique/conditions/glycemie-et-prediabete.md).
+
 ## Sources
 - PMID 33567185 — Wilding JPH et al., STEP 1, *N Engl J Med* 2021. doi:10.1056/NEJMoa2032183 (résumé relu).
 - PMID 35658024 — Jastreboff AM et al., SURMOUNT-1, *N Engl J Med* 2022. doi:10.1056/NEJMoa2206038 (résumé relu).

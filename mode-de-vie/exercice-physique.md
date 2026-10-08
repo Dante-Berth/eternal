@@ -98,6 +98,8 @@ Mécanismes ; consignes HAS/ANSES ; zone 2 vs HIIT sur critères durs ; essais r
 
 Voir aussi : [télomères](../longevite/conditions/telomeres.md), [mitochondries](../longevite/conditions/mitochondries.md), [auto-expérimentation](../longevite/protocoles/auto-experimentation.md) (répondeurs et non-répondeurs), [sarcopénie](../longevite/conditions/sarcopenie.md).
 
+Voir aussi : [Tension artérielle](../cardio-metabolique/conditions/tension-arterielle.md) · [ApoB, lipides et statines](../cardio-metabolique/conditions/apob-lipides-et-statines.md) · [Glycémie et prédiabète](../cardio-metabolique/conditions/glycemie-et-prediabete.md).
+
 ## Sources
 - PMID 42570706 — Ohta T. et al., *Ageing Res Rev* 2026 (force spécifique, 41 ECR). doi:10.1016/j.arr.2026.103271
 - PMID 42712944 — Gou et al., *Front Med (Lausanne)* 2026 (exercice, femmes sarcopéniques, NMA). doi:10.3389/fmed.2026.1938860
