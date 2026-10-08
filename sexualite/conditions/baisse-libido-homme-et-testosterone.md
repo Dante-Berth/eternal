@@ -1,0 +1,53 @@
+---
+titre: "Baisse de désir chez l'homme et testostérone"
+type: condition
+categorie: sexualite
+preuve_globale: A
+statut_fr: medicament_ordonnance
+derniere_maj: 2026-10-08
+sources_verifiees: partielle
+---
+# Baisse de désir chez l'homme et testostérone
+
+## TL;DR
+- Une testostérone basse n'explique pas toute baisse de libido : le traitement n'a de sens que si un hypogonadisme est confirmé par un médecin [?] (critères diagnostiques non vérifiés ici).
+- Chez l'homme obèse avec hypogonadisme fonctionnel, testostérone + programme de mode de vie : gain minime sur l'IIEF (différence moyenne 1,29, IC 0,07–2,50) [A, faible certitude] ; confiance faible ou très faible dans la plupart des comparaisons.
+- Testostérone : hausse de l'hématocrite [A] ; signal d'arythmie (OR 1,58, IC 1,21–2,05) dans une méta-analyse de 31 essais [A], signification clinique incertaine.
+- Clomifène vs testostérone : testostérone sérique comparable avec le gel, mais libido (ADAM) moindre sous clomifène [A, faible certitude].
+
+## Mécanismes
+Non extraits dans cette session [?].
+
+## Traitements classés par niveau de preuve
+| Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
+|---|---|---|---|---|
+| Testostérone (substitution) | apport exogène | [A, faible certitude] fonction érectile, obèses ; libido meilleure que clomifène | médicament sur ordonnance (non vérifié BDPM) ; dopage : liste AMA non consultée | non relevé |
+| Clomifène | SERM, stimule la production endogène | [A, faible certitude] ; hors AMM pour cet usage (non vérifié) | non vérifié | non relevé |
+| Mode de vie structuré (poids, exercice) | — | [A, faible certitude] dans la NMA, seul ou combiné | libre | 0 € |
+| Agonistes GLP-1 | perte de poids | inclus dans la NMA, résultat sexuel non extrait [?] | voir [GLP-1](../../longevite/actifs/semaglutide-et-glp1.md) | — |
+
+## Protocoles : débutant / intermédiaire / avancé
+Non rédigés : ni dosage ni schéma de substitution (médicament prescrit).
+
+## Erreurs fréquentes
+- Se doser ou se traiter sans bilan : [?].
+- Utiliser des « boosters de testostérone » vendus en complément : non évalué ici [?].
+- Ignorer fertilité : la testostérone exogène supprime la spermatogenèse (résumé de PMID 42435198).
+
+## Mythes marketing démontés
+À compléter (tribulus, fenugrec, ashwagandha pour la libido) : non recherché. Voir [ashwagandha](../../complements/actifs/ashwagandha.md) pour la sécurité.
+
+## Ce que peu de gens savent (sourcé uniquement)
+- Le classement de la NMA n'est pas définitif : ses auteurs concluent qu'aucune stratégie n'est supérieure sur tous les critères (PMID 42704281).
+- La testostérone a diminué cholestérol total, LDL et triglycérides dans la méta-analyse cardiovasculaire, mais la durée des essais va de 40 jours à 36 mois [A] (PMID 42836912).
+
+## Quand consulter
+Baisse de désir persistante, avec fatigue, perte de masse musculaire ou troubles de l'érection : bilan médical ; aussi si un antidépresseur, le finastéride ou un opiacé est en cours.
+
+## Sources
+- PMID 42704281 — Yang et al., J Sex Med 2026 (NMA, 23 essais, n=1899, hypogonadisme fonctionnel de l'obèse).
+- PMID 42836912 — Qin et al., Endocrine 2026 (31 essais, n=9437, sécurité cardiovasculaire).
+- PMID 42435198 — Constantinou et al., Eur J Clin Pharmacol 2026 (clomifène vs testostérone, 11 études, n=1512).
+- Statut réglementaire, AMA : non consultés [?].
+
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

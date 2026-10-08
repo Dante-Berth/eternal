@@ -35,6 +35,7 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 - [Cerveau](cerveau/_index.md)
 - [Récupération](recuperation/_index.md)
 - [Longévité : metformine, rapamycine, NMN, urolithine A, bilans, télomères, mitochondries, sarcopénie, GLP-1, auto-expérimentation…](longevite/_index.md)
+- [Sexualité : érection, désir homme et femme, testostérone, flibansérine](sexualite/_index.md)
 - [Compléments alimentaires](complements/_index.md)
 - [Peptides](peptides/_index.md)
 - [Mode de vie : sommeil, exercice, alimentation, sport en détail (zone 2, HIIT, résistance, myokines)](mode-de-vie/_index.md)
