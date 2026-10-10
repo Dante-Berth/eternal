@@ -75,7 +75,7 @@ Repères tirés des fiches existantes, sans posologie médicamenteuse :
 
 ## Quand consulter
 - Préhension faible, lever de chaise difficile, chutes, perte de poids involontaire, vitesse de marche lente : bilan en médecine générale ou en gériatrie (recherche d'une dénutrition, d'une maladie chronique, d'un médicament en cause).
-- Avant un programme de musculation en cas de maladie cardiovasculaire, d'ostéoporose fracturaire ou de douleurs articulaires importantes.
+- Avant un programme de musculation en cas de maladie cardiovasculaire, d'[ostéoporose](osteoporose-et-densite-osseuse.md) fracturaire ou de douleurs articulaires importantes.
 - Avant toute testostérone : bilan hormonal et prostatique, indication médicale uniquement.
 
 ## Sources

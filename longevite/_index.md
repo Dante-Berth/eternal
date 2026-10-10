@@ -7,6 +7,7 @@ Périmètre : ce qui est proposé pour « ralentir le vieillissement ». Règle 
 - [Télomères](conditions/telomeres.md)
 - [Mitochondries](conditions/mitochondries.md)
 - [Sarcopénie](conditions/sarcopenie.md)
+- [Ostéoporose et densité osseuse](conditions/osteoporose-et-densite-osseuse.md)
 
 ## Actifs
 - [Metformine (usage longévité)](actifs/metformine.md)
