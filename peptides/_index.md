@@ -11,6 +11,7 @@ Substances non autorisées : mécanisme, état réel des preuves, risques et alt
 - [TB-500](injectables/tb-500.md)
 - [Épitalon](injectables/epitalon.md)
 - [Rétatrutide (marché gris)](injectables/retatrutide.md)
+- [Sécrétagogues de la GH (MK-677, ipamoréline, CJC-1295, sermoréline, tésamoréline)](injectables/secretagogues-gh.md)
 
 ## Produits (topiques uniquement)
 - [The Ordinary Multi-Peptide Copper Peptides 1 %](produits/the-ordinary-multi-peptide-copper-peptides-1.md)
