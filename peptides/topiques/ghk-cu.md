@@ -5,7 +5,7 @@ categorie: peptides
 cibles: [peau]
 preuve_globale: B
 statut_fr: mixte
-derniere_maj: 2026-10-06
+derniere_maj: 2026-10-10
 sources_verifiees: partielle
 ---
 # GHK-Cu (glycyl-histidyl-lysine cuivre, INCI : Copper Tripeptide-1)
@@ -35,6 +35,8 @@ sources_verifiees: partielle
 | Analogue AHK-Cu sur follicules humains | Allongement des follicules ex vivo, prolifération des cellules de la papille | [D] (PMID 17703734) |
 | Complexe 5-ALA + GHK (sans cuivre), alopécie masculine | ECR n=45, 6 mois : nombre de cheveux augmenté vs placebo, pas de différence de longueur ni d'épaisseur | [B, ECR unique n=45] (PMID 27489425) |
 
+Revue systématique 2026 (20 études, dont 18 précliniques et 2 ECR) : au niveau clinique, satisfaction meilleure après laser et « réduction significative du volume et de la profondeur des rides par rapport aux témoins » ; limites reconnues par les auteurs : variabilité méthodologique, très peu d'essais bien conçus (PMID 42619529) [B, revue]. Le second ECR n'est pas nommé dans le résumé et je ne l'ai pas retrouvé dans PubMed (recherches du 2026-10-10) : cette phrase reste invérifiée [?].
+
 La série japonaise de 18 918 hommes (finastéride + minoxidil + injections d'un cocktail contenant notamment du « copper tripeptide ») ne permet aucune conclusion sur le cuivre : association de traitements, pas de groupe témoin [B] (PMID 30057663).
 
 ## Concentrations étudiées vs concentrations vendues
@@ -57,6 +59,11 @@ La série japonaise de 18 918 hommes (finastéride + minoxidil + injections d'un
   - The Ordinary déconseille d'associer son sérum avec « vitamine C directe, acides directs, rétinoïdes » [M].
 - **Acides AHA/BHA** : aucune étude trouvée sur la stabilité du GHK-Cu en milieu acide cosmétique ni sur l'association clinique [?]. L'idée que le pH acide décroche le cuivre du peptide est une hypothèse de chimie de coordination, non vérifiée ici.
 - **Bilan sur l'exemple de CLAUDE.md** : « GHK-Cu incompatible avec la vitamine C pure ou les acides » = hypothèse chimique [D] + consigne fabricant [M], sans preuve clinique [?]. Précaution raisonnable : ne pas mélanger dans le même geste ; alterner (matin/soir) n'a jamais été montré nocif.
+
+## Retours d'utilisateurs (Reddit, avis produits) et « répondeurs »
+- Règle du dépôt : un avis est un indicateur secondaire (tolérance, texture), jamais une preuve d'efficacité. Raisons concrètes ici : biais de sélection (les satisfaits postent, les déçus abandonnent), pas de groupe témoin (la peau s'améliore aussi avec un hydratant, du soleil en moins, un rétinoïde pris en parallèle), effet placebo fort sur des critères subjectifs, et conflits d'intérêts (codes affiliés, marques). Dans l'unique ECR, la satisfaction déclarée était meilleure alors que les mesures objectives étaient identiques (PMID 16847171) : c'est exactement l'écart que les avis ne peuvent pas démêler.
+- L'hypothèse « la majorité ne répond pas, une minorité répond très bien » est plausible mais se teste par des analyses de sous-groupes dans des essais contrôlés, pas par des témoignages. Aucune analyse de répondeurs trouvée pour le GHK-Cu [?].
+- Les posts Reddit ne sont pas ici une source d'efficacité ; ils ne sont pas non plus analysés [?] (non recherché).
 
 ## Mythes marketing démontés
 - **« Les peptides de cuivre régénèrent la peau / effacent les rides »** [M] : le seul ECR trouvé ne montre aucune différence objective (PMID 16847171) ; la revue 2024 constate l'absence d'études cliniques (PMID 39963574).
@@ -86,5 +93,6 @@ Top selon CLAUDE.md (1. preuve de l'actif principal, 2. concentration efficace, 
 14. ANSM, « “Peptides” vendus en ligne : ne les utilisez pas, ils peuvent être dangereux », 2026-07-02, mis à jour 2026-08-31 — https://ansm.sante.fr/actualites/peptides-vendus-en-ligne-ne-les-utilisez-pas-ils-peuvent-etre-dangereux (consulté le 2026-10-03)
 15. Décret n° 2025-1226 du 15 décembre 2025 (Liste des interdictions 2026) — https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053036083 (consulté le 2026-10-03)
 16. Najafi N et al. *Arch Intern Med Res* 2026 — PMID 42787770 — [DOI](https://doi.org/10.26502/aimr.0255)
+17. Mokhtar J et al. *Aesthet Surg J* 2026 — PMID 42619529 (résumé lu, 2026-10-10)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
