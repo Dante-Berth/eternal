@@ -22,7 +22,7 @@ Passage prématuré de follicules en phase télogène, avec chute excessive [B] 
 ## Traitements classés par niveau de preuve
 | Levier | Preuve | Notes |
 |---|---|---|
-| Corriger une carence en fer | [?] aucun essai de supplémentation lu ; association ferritine basse–TE [B] | Cross-sectionnel, n=100 : association ne prouve pas la causalité |
+| Corriger une carence en fer (voir [fer et ferritine](../../complements/actifs/fer-et-ferritine.md)) | [?] aucun essai de supplémentation lu ; association ferritine basse–TE [B] | Cross-sectionnel, n=100 : association ne prouve pas la causalité |
 | Bilan biologique (ferritine, TSH, B12) | [B] rétrospectif de 2851 femmes : ferritine basse chez 46,5 %, carence en fer 29,5 %, B12 5,8 % ; hémoglobine basse 11,1 % | Étude monocentrique rétrospective, pas de groupe témoin |
 | Arrêt du médicament en cause | [?] | À décider avec le prescripteur |
 | GLP-1 (sémaglutide, tirzépatide) | [B] revue de portée : lien possible avec TE, risque ↑ avec la perte de poids et la dose ; preuves conflictuelles | Contexte : perte de poids rapide |

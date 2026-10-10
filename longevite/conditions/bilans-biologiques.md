@@ -30,7 +30,7 @@ Ce n'est pas un traitement ; tableau des examens.
 | Lp(a) | Facteur de risque génétique, causal | [B, consensus] mesure une fois dans la vie (PMID 37128734, 37188555) | Les thérapies spécifiques étaient en développement lors du consensus. |
 | HbA1c / glycémie à jeun | Dépistage prédiabète et diabète | Recommandation HAS de dépistage ciblé : non consultée | Voir [metformine](../actifs/metformine.md) : pas d'usage longévité prouvé. |
 | 25-OH vitamine D | Si indication (peu ou pas d'exposition solaire, chutes répétées, ostéoporose) | HAS, note de cadrage 2013 (consultée le 2026-10-06) | Pas de dépistage systématique. |
-| Ferritine | Carence en fer, surcharge | Non sourcé ici | Selon symptômes, sexe, règles, alimentation. |
+| Ferritine | Carence en fer, surcharge | Seuil de carence ≤ 30 ng/mL selon l'ASH 2026 ; voir [fer et ferritine](../../complements/actifs/fer-et-ferritine.md) | Selon symptômes, sexe, règles, alimentation. |
 | TSH | Dysthyroïdie | Non sourcé ici | Selon symptômes ; pas de dépistage de masse documenté ici. |
 | Fonction rénale, ALAT, NFS | Sécurité des traitements, dépistage | Non sourcé ici | Prescrit au besoin. |
 
