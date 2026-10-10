@@ -27,7 +27,7 @@ La DOMS est multifactorielle (inflammation, sensibilisation nerveuse, propriocep
 | Foam rolling | DOMS SMD −0,34 (revue narrative, effets non poolés pour la plupart) | [B]/[A] à confirmer | Matériel |
 | Acupuncture | DOMS SMD −0,89 (même revue) | [B] | Acte |
 | Magnésium (sommeil) | Latence −17 min, sommeil total non significatif | [A] faible qualité | Complément |
-| Mélatonine | Sommeil subjectif amélioré, hétérogénéité 79 % | [A] | Complément/médicament selon dose (non vérifié) |
+| Mélatonine | Sommeil subjectif amélioré, hétérogénéité 79 % | [A] | Complément sous 2 mg/j, médicament sur ordonnance à 2 mg LP (voir [mélatonine](../../complements/actifs/melatonine.md)) |
 | Vitamine D | Idem, hétérogénéité 85 % ; probablement surtout utile si carence [?] | [A] | Complément |
 | Acides aminés (type glycine) | Sommeil subjectif amélioré, I² 0 % | [A] petit nombre d'essais [?] | Complément |
 
