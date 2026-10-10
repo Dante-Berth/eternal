@@ -2,9 +2,9 @@
 
 Fichier généré par `python3 scripts/graphe.py` à partir du champ `cibles` du frontmatter : ne pas l'éditer à la main. Une fiche figure sous chacune de ses cibles ; le dossier est celui de son usage principal.
 
-## cerveau (23)
+## cerveau (24)
 
-**Conditions** : [Déclin cognitif et neurodégénérescence](cerveau/conditions/declin-cognitif-et-neurodegenerescence.md) [A] · [Tabac et alcool](prevention-et-depistage/conditions/tabac-et-alcool.md) [A]
+**Conditions** : [Déclin cognitif et neurodégénérescence](cerveau/conditions/declin-cognitif-et-neurodegenerescence.md) [A] · [Insomnie chronique](sante-mentale-et-stress/conditions/insomnie.md) [A] · [Tabac et alcool](prevention-et-depistage/conditions/tabac-et-alcool.md) [A]
 
 **Actifs** : [Alimentation : ce qui revient partout](mode-de-vie/alimentation.md) [B] · [Alimentation et cerveau](cerveau/actifs/alimentation.md) [B] · [Caféine](cerveau/actifs/cafeine.md) [A] · [Créatine monohydrate](complements/actifs/creatine.md) [A] · [EGCG et extraits de thé vert (catéchines)](complements/actifs/egcg-et-extraits-de-the-vert.md) [A] · [Entraînement moteur-cognitif, coordination et double tâche](mode-de-vie/sport/entrainement-moteur-cognitif-et-coordination.md) [A] · [Exercice physique](mode-de-vie/exercice-physique.md) [A] · [L-théanine](cerveau/actifs/l-theanine.md) [A] · [Mélatonine](complements/actifs/melatonine.md) [A] · [Oméga-3 (EPA/DHA)](complements/actifs/omega-3.md) [A] · [Sommeil](mode-de-vie/sommeil.md) [B] · [Thé et santé (vert, noir, oolong, matcha, pu-erh)](complements/actifs/the-et-sante.md) [B]
 
@@ -76,9 +76,9 @@ Fichier généré par `python3 scripts/graphe.py` à partir du champ `cibles` du
 
 **Produits** : [Uvedose 100 000 UI (vitamine D3, médicament)](complements/produits/uvedose-100000-ui.md) [A] · [Vitamine D3 lanoline en gouttes — Nutri&Co](complements/produits/vitamine-d3-nutri-and-co-lanoline.md) [A] · [Zymad 10 000 UI/ml, gouttes (vitamine D3, médicament)](complements/produits/zymad-vitamine-d3.md) [A]
 
-## sante-mentale (11)
+## sante-mentale (12)
 
-**Conditions** : [Anxiété et troubles anxieux (anxiété généralisée)](sante-mentale-et-stress/conditions/anxiete.md) [A] · [Dépression caractérisée de l'adulte](sante-mentale-et-stress/conditions/depression.md) [A] · [Récupération au quotidien (sommeil, fatigue, outils d'appoint)](recuperation/conditions/recuperation-quotidien.md) [B] · [Stress chronique et cortisol : comment le réduire](sante-mentale-et-stress/conditions/stress-chronique-et-cortisol.md) [A]
+**Conditions** : [Anxiété et troubles anxieux (anxiété généralisée)](sante-mentale-et-stress/conditions/anxiete.md) [A] · [Dépression caractérisée de l'adulte](sante-mentale-et-stress/conditions/depression.md) [A] · [Insomnie chronique](sante-mentale-et-stress/conditions/insomnie.md) [A] · [Récupération au quotidien (sommeil, fatigue, outils d'appoint)](recuperation/conditions/recuperation-quotidien.md) [B] · [Stress chronique et cortisol : comment le réduire](sante-mentale-et-stress/conditions/stress-chronique-et-cortisol.md) [A]
 
 **Actifs** : [Ashwagandha (Withania somnifera)](complements/actifs/ashwagandha.md) [A] · [L-théanine](cerveau/actifs/l-theanine.md) [A] · [Magnésium](complements/actifs/magnesium.md) [A] · [Mélatonine](complements/actifs/melatonine.md) [A] · [Sommeil](mode-de-vie/sommeil.md) [B]
 

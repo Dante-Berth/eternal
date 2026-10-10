@@ -67,7 +67,7 @@ Le sommeil est auto-déclaré dans ces cohortes ; une durée longue peut reflét
 Hygiène du sommeil, TCC de l'insomnie, mélatonine, hypnotiques : TCC-I documentée ci-dessus ; mélatonine : complément sous 2 mg/j, médicament sur ordonnance à 2 mg LP (voir [melatonine.md](../complements/actifs/melatonine.md)) ; autres hypnotiques non couverts [?]. Statut réglementaire des hypnotiques (liste I/II, ANSM) : non vérifié [?].
 
 ## Sécurité
-Insomnie chronique, ronflements, apnées : consultation. Apnée du sommeil et biomarqueurs d'Alzheimer : associations compartiment-dépendantes, certitude faible à très faible, hypothèse non conclusive [B] (PMID 42834920). Hypnotiques de type benzodiazépines/Z-drugs chez le senior : chutes et déclin cognitif [A, faible certitude] (PMID 42813493). Contre-indications et interactions de la mélatonine (populations déconseillées par l'ANSES, warfarine, épilepsie, glycémie) : voir [melatonine.md](../complements/actifs/melatonine.md).
+Insomnie chronique, ronflements, apnées : consultation ; détail traitements, sécurité et apnée dans [insomnie chronique](../sante-mentale-et-stress/conditions/insomnie.md). Apnée du sommeil et biomarqueurs d'Alzheimer : associations compartiment-dépendantes, certitude faible à très faible, hypothèse non conclusive [B] (PMID 42834920). Hypnotiques de type benzodiazépines/Z-drugs chez le senior : chutes et déclin cognitif [A, faible certitude] (PMID 42813493). Contre-indications et interactions de la mélatonine (populations déconseillées par l'ANSES, warfarine, épilepsie, glycémie) : voir [melatonine.md](../complements/actifs/melatonine.md).
 
 Voir aussi : [ashwagandha](../complements/actifs/ashwagandha.md).
 

@@ -6,6 +6,7 @@ Périmètre : stress chronique et cortisol, anxiété, dépression, et ce qui es
 - [Stress chronique et cortisol : le mesurer, le réduire](conditions/stress-chronique-et-cortisol.md)
 - [Anxiété](conditions/anxiete.md)
 - [Dépression](conditions/depression.md)
+- [Insomnie chronique](conditions/insomnie.md)
 
 ## À écrire (non commencé)
 Psychothérapies (TCC, pleine conscience) en fiche acte, antidépresseurs et anxiolytiques (benzodiazépines : dépendance), burn-out, solitude et lien social, millepertuis, oméga-3 et dépression, psychédéliques (non autorisés), TDAH.

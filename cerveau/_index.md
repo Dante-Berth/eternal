@@ -2,6 +2,7 @@
 
 ## Conditions
 - [Déclin cognitif et neurodégénérescence](conditions/declin-cognitif-et-neurodegenerescence.md)
+- [Insomnie chronique](../sante-mentale-et-stress/conditions/insomnie.md)
 
 ## Actifs
 - [Alimentation et cerveau](actifs/alimentation.md)
