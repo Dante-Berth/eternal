@@ -15,6 +15,7 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [EGCG et extraits de thé vert](actifs/egcg-et-extraits-de-the-vert.md)
 - [Ashwagandha](actifs/ashwagandha.md)
 - [Mélatonine](actifs/melatonine.md)
+- [Taurine](actifs/taurine.md)
 - [Fer et ferritine](actifs/fer-et-ferritine.md)
 
 ## Produits
