@@ -10,9 +10,10 @@ Dossier ouvert le 2026-10-08 ; premières fiches seulement. Hors périmètre ici
 ## Actifs
 - [Flibansérine](actifs/flibanserine.md)
 - [Tadalafil](actifs/tadalafil.md)
+- [Brémélanotide (PT-141) et mélanotan](../peptides/injectables/melanotan-et-bremelanotide.md)
 
 ## À écrire (non commencé)
-Sildénafil/vardénafil/avanafil en fiches séparées, testostérone en fiche actif, brémélanotide (PT-141, injectable : fiche sans protocole), ménopause et sécheresse vaginale, éjaculation précoce, compléments « libido » (maca, tribulus, fenugrec, ginseng), effets de l'exercice et du sommeil sur la fonction sexuelle, sexothérapie et TCC, effets sexuels des antidépresseurs et du finastéride.
+Sildénafil/vardénafil/avanafil en fiches séparées, testostérone en fiche actif, ménopause et sécheresse vaginale, éjaculation précoce, compléments « libido » (maca, tribulus, fenugrec, ginseng), effets de l'exercice et du sommeil sur la fonction sexuelle, sexothérapie et TCC, effets sexuels des antidépresseurs et du finastéride.
 
 ## Fiches transversales
 - [Exercice physique](../mode-de-vie/exercice-physique.md) · [Sommeil](../mode-de-vie/sommeil.md) · [Alimentation : synthèse](../mode-de-vie/alimentation.md)

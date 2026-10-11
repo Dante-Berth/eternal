@@ -4,6 +4,7 @@
 - [GHK-Cu](topiques/ghk-cu.md)
 - [Palmitoyl pentapeptide-4 (Matrixyl)](topiques/palmitoyl-pentapeptide-4.md)
 - [Acétyl hexapeptide-8 (Argireline)](topiques/acetyl-hexapeptide-8.md)
+- [Peptides capillaires (Capixyl, Procapil) et Redensyl, Baicapil](topiques/peptides-capillaires.md)
 
 ## Injectables
 Substances non autorisées : mécanisme, état réel des preuves, risques et alternatives autorisées. Jamais de protocole de dosage, de reconstitution ou d'injection (règle 7), ni de fiche produit.
@@ -12,7 +13,9 @@ Substances non autorisées : mécanisme, état réel des preuves, risques et alt
 - [Épitalon](injectables/epitalon.md)
 - [Rétatrutide (marché gris)](injectables/retatrutide.md)
 - [Sécrétagogues de la GH (MK-677, ipamoréline, CJC-1295, sermoréline, tésamoréline)](injectables/secretagogues-gh.md)
+- [Mélanotan I/II, afamélanotide, brémélanotide (PT-141)](injectables/melanotan-et-bremelanotide.md)
 
 ## Produits (topiques uniquement)
 - [The Ordinary Multi-Peptide Copper Peptides 1 %](produits/the-ordinary-multi-peptide-copper-peptides-1.md)
 - [Nooance sérum jeunesse peptides de cuivre](produits/nooance-serum-jeunesse-peptides-cuivre.md)
+- [The Ordinary Multi-Peptide Serum for Hair Density](produits/the-ordinary-multi-peptide-serum-hair-density.md)

@@ -15,6 +15,7 @@
 - [Kétoconazole](actifs/ketoconazole.md)
 - [Caféine topique](actifs/cafeine-topique.md)
 - [Romarin](actifs/romarin.md)
+- [Peptides capillaires (Capixyl, Procapil, Redensyl)](../peptides/topiques/peptides-capillaires.md)
 - [Laser basse intensité](actifs/laser-basse-intensite.md)
 - [Alimentation et cheveux](actifs/alimentation.md)
 
