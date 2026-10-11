@@ -16,6 +16,7 @@
 - [Caféine topique](actifs/cafeine-topique.md)
 - [Romarin](actifs/romarin.md)
 - [Peptides capillaires (Capixyl, Procapil, Redensyl)](../peptides/topiques/peptides-capillaires.md)
+- [Pyrilutamide et clascotérone (antiandrogènes topiques)](actifs/pyrilutamide-et-clascoterone.md)
 - [Laser basse intensité](actifs/laser-basse-intensite.md)
 - [Alimentation et cheveux](actifs/alimentation.md)
 
