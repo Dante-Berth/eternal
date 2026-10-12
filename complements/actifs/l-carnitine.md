@@ -104,7 +104,7 @@ Lecture honnête : effet réel mais petit ; la carnitine ne remplace pas un trai
 - **« Sans effet secondaire, c'est naturel »** : le TMAO augmente sous LCLT [B] (PMID 37533033).
 
 ## Produits notables
-Aucune fiche produit dans ce dépôt pour la L-carnitine. Aucun classement établi : produits non relevés [?].
+[Carnitine Carnipure® Nutrimuscle](../produits/l-carnitine-carnipure-nutrimuscle.md) ; autres produits non relevés [?].
 
 ## Sources
 Recherche menée uniquement via PubMed (MCP), résumés lus ; 2026-10-06.
