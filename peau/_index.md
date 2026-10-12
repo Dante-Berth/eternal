@@ -7,6 +7,7 @@
 ## Actifs
 - [Rétinoïdes](actifs/retinoides.md)
 - [Niacinamide](actifs/niacinamide.md)
+- [Acide azélaïque](actifs/acide-azelaique.md)
 - [Vitamine C](actifs/vitamine-c.md)
 - [Protection solaire](actifs/protection-solaire.md)
 - [Alimentation et rides](actifs/alimentation.md)
