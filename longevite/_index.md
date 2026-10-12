@@ -18,6 +18,7 @@ Périmètre : ce qui est proposé pour « ralentir le vieillissement ». Règle 
 - [Resvératrol](actifs/resveratrol.md)
 - [Sémaglutide, tirzépatide et GLP-1](actifs/semaglutide-et-glp1.md)
 - [DHEA (prastérone)](actifs/dhea.md)
+- [Traitement hormonal de la ménopause (THM)](actifs/traitement-hormonal-menopause.md)
 
 ## Protocoles
 - [Auto-expérimentation (N-of-1)](protocoles/auto-experimentation.md)
