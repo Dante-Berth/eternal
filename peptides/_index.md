@@ -18,6 +18,8 @@ Substances non autorisées : mécanisme, état réel des preuves, risques et alt
 - [Selank et Semax](injectables/selank-et-semax.md)
 - [MOTS-c et SS-31 (élamipretide)](injectables/mots-c-et-ss-31.md)
 - [Ocytocine intranasale](injectables/ocytocine-intranasale.md)
+- [Kisspeptine](injectables/kisspeptine.md)
+- [DSIP (delta sleep-inducing peptide)](injectables/dsip.md)
 
 ## Produits (topiques uniquement)
 - [The Ordinary Multi-Peptide Copper Peptides 1 %](produits/the-ordinary-multi-peptide-copper-peptides-1.md)

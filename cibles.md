@@ -2,11 +2,11 @@
 
 Fichier généré par `python3 scripts/graphe.py` à partir du champ `cibles` du frontmatter : ne pas l'éditer à la main. Une fiche figure sous chacune de ses cibles ; le dossier est celui de son usage principal.
 
-## cerveau (28)
+## cerveau (29)
 
 **Conditions** : [Déclin cognitif et neurodégénérescence](cerveau/conditions/declin-cognitif-et-neurodegenerescence.md) [A] · [Insomnie chronique](sante-mentale-et-stress/conditions/insomnie.md) [A] · [Tabac et alcool](prevention-et-depistage/conditions/tabac-et-alcool.md) [A]
 
-**Actifs** : [Alimentation : ce qui revient partout](mode-de-vie/alimentation.md) [B] · [Alimentation et cerveau](cerveau/actifs/alimentation.md) [B] · [Caféine](cerveau/actifs/cafeine.md) [A] · [Créatine monohydrate](complements/actifs/creatine.md) [A] · [Curcumine (curcuma)](complements/actifs/curcumine.md) [A] · [EGCG et extraits de thé vert (catéchines)](complements/actifs/egcg-et-extraits-de-the-vert.md) [A] · [Entraînement moteur-cognitif, coordination et double tâche](mode-de-vie/sport/entrainement-moteur-cognitif-et-coordination.md) [A] · [Exercice physique](mode-de-vie/exercice-physique.md) [A] · [Glycine (et GlyNAC)](complements/actifs/glycine.md) [B] · [L-théanine](cerveau/actifs/l-theanine.md) [A] · [Mélatonine](complements/actifs/melatonine.md) [A] · [Oméga-3 (EPA/DHA)](complements/actifs/omega-3.md) [A] · [Selank et Semax (peptides « nootropiques » russes)](peptides/injectables/selank-et-semax.md) [B] · [Sommeil](mode-de-vie/sommeil.md) [B] · [Thé et santé (vert, noir, oolong, matcha, pu-erh)](complements/actifs/the-et-sante.md) [B]
+**Actifs** : [Alimentation : ce qui revient partout](mode-de-vie/alimentation.md) [B] · [Alimentation et cerveau](cerveau/actifs/alimentation.md) [B] · [Caféine](cerveau/actifs/cafeine.md) [A] · [Créatine monohydrate](complements/actifs/creatine.md) [A] · [Curcumine (curcuma)](complements/actifs/curcumine.md) [A] · [DSIP (delta sleep-inducing peptide)](peptides/injectables/dsip.md) [C] · [EGCG et extraits de thé vert (catéchines)](complements/actifs/egcg-et-extraits-de-the-vert.md) [A] · [Entraînement moteur-cognitif, coordination et double tâche](mode-de-vie/sport/entrainement-moteur-cognitif-et-coordination.md) [A] · [Exercice physique](mode-de-vie/exercice-physique.md) [A] · [Glycine (et GlyNAC)](complements/actifs/glycine.md) [B] · [L-théanine](cerveau/actifs/l-theanine.md) [A] · [Mélatonine](complements/actifs/melatonine.md) [A] · [Oméga-3 (EPA/DHA)](complements/actifs/omega-3.md) [A] · [Selank et Semax (peptides « nootropiques » russes)](peptides/injectables/selank-et-semax.md) [B] · [Sommeil](mode-de-vie/sommeil.md) [B] · [Thé et santé (vert, noir, oolong, matcha, pu-erh)](complements/actifs/the-et-sante.md) [B]
 
 **Produits** : [Circadin 2 mg (mélatonine à libération prolongée)](complements/produits/circadin-2-mg.md) [A] · [Créatine (Creapure) en poudre — Nutrimuscle](complements/produits/creatine-creapure-nutrimuscle.md) [A] · [Créatine monohydrate neutre 500 g — Decathlon](complements/produits/creatine-monohydrate-decathlon.md) [A] · [EGCg extrait de thé vert 400 mg — NOW Foods](complements/produits/extrait-the-vert-egcg-now-foods.md) [B] · [L-théanine 200 mg — Nutriforce](complements/produits/l-theanine-200mg-nutriforce.md) [B] · [Matcha de cérémonie bio Premium — Aromandise](complements/produits/matcha-bio-ceremonial-aromandise.md) [B] · [Omacor 1000 mg (oméga-3 esters éthyliques)](complements/produits/omacor-1000-mg.md) [A] · [Oméga 3 EPAX — Nutri&Co](complements/produits/nutri-and-co-omega-3-epax.md) [A] · [Oméga 3 Epax — Nutrimuscle](complements/produits/omega-3-epax-nutrimuscle.md) [A]
 
@@ -32,11 +32,11 @@ Fichier généré par `python3 scripts/graphe.py` à partir du champ `cibles` du
 
 **Produits** : [Carnitine Carnipure® en gélules — Nutrimuscle](complements/produits/l-carnitine-carnipure-nutrimuscle.md) [B] · [EGCg extrait de thé vert 400 mg — NOW Foods](complements/produits/extrait-the-vert-egcg-now-foods.md) [B] · [Matcha de cérémonie bio Premium — Aromandise](complements/produits/matcha-bio-ceremonial-aromandise.md) [B] · [Omacor 1000 mg (oméga-3 esters éthyliques)](complements/produits/omacor-1000-mg.md) [A] · [Oméga 3 EPAX — Nutri&Co](complements/produits/nutri-and-co-omega-3-epax.md) [A] · [Oméga 3 Epax — Nutrimuscle](complements/produits/omega-3-epax-nutrimuscle.md) [A] · [Taurine en gélules — Nutrimuscle](complements/produits/taurine-nutrimuscle-gelules.md) [A]
 
-## hormones-sexualite (7)
+## hormones-sexualite (8)
 
 **Conditions** : [Baisse de désir chez l'homme et testostérone](sexualite/conditions/baisse-libido-homme-et-testosterone.md) [A] · [Dysfonction érectile](sexualite/conditions/dysfonction-erectile.md) [A] · [Trouble du désir sexuel hypoactif chez la femme](sexualite/conditions/desir-sexuel-hypoactif-femme.md) [A]
 
-**Actifs** : [Flibansérine](sexualite/actifs/flibanserine.md) [A] · [Mélanotan I/II, afamélanotide et brémélanotide (PT-141)](peptides/injectables/melanotan-et-bremelanotide.md) [A] · [Ocytocine intranasale (« hormone de l'amour »)](peptides/injectables/ocytocine-intranasale.md) [A] · [Tadalafil](sexualite/actifs/tadalafil.md) [A]
+**Actifs** : [Flibansérine](sexualite/actifs/flibanserine.md) [A] · [Kisspeptine (kisspeptine-10)](peptides/injectables/kisspeptine.md) [B] · [Mélanotan I/II, afamélanotide et brémélanotide (PT-141)](peptides/injectables/melanotan-et-bremelanotide.md) [A] · [Ocytocine intranasale (« hormone de l'amour »)](peptides/injectables/ocytocine-intranasale.md) [A] · [Tadalafil](sexualite/actifs/tadalafil.md) [A]
 
 ## longevite (35)
 
