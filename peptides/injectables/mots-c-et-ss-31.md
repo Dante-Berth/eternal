@@ -39,7 +39,7 @@ Sans objet (règle 7 : pas de posologie). Le contenu réel des flacons « SS-31 
 - AMA : classification 2026 non vérifiée ; la revue de médecine du sport (PMID 41966639) discute le statut réglementaire de ces peptides, non relu en détail [?].
 
 ## Sécurité, interactions, incompatibilités
-- Élamipretide : bien toléré dans MMPOWER-3 (effets surtout légers à modérés) et en extension de Barth, où les réactions au point d'injection sont les plus fréquentes (PMID 37268435, PMID 38602181) [A/B] ; données chez le sujet sain : aucune.
+- Élamipretide : bien toléré dans MMPOWER-3 (effets surtout légers à modérés) et en extension de Barth, où les réactions au point d'injection sont les plus fréquentes (PMID 37268435 [A] ; PMID 38602181 [B]) ; données chez le sujet sain : aucune.
 - MOTS-c : en cellules sénescentes, augmentation de l'IL-6, IL-1β, IL-8, TNF-α (PMID 30058454) [D] ; effet à long terme chez l'humain inconnu [?].
 - Grossesse, enfants, interactions : aucune donnée pour les produits du marché gris [?].
 
