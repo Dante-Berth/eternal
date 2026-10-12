@@ -54,7 +54,7 @@ Dose et schéma (quotidien, un jour sur deux) relèvent du médecin ou du pharma
 Cause de la carence (règles abondantes, alimentation, saignement digestif, maladie cœliaque), ferritine + CRP + saturation, choix oral ou intraveineux ; voir [bilans biologiques](../../longevite/conditions/bilans-biologiques.md).
 
 ## Produits notables
-Aucune fiche produit.
+[Tardyferon 80 mg](../produits/tardyferon-80-mg.md) (médicament remboursé).
 
 ## Sources
 - PMID 27087396 — Low MS et al., *Cochrane Database Syst Rev* 2016. doi:10.1002/14651858.CD009747.pub2

@@ -46,6 +46,7 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [Amoseeds Ashwagandha KSM-66 Bio](produits/amoseeds-ashwagandha-ksm-66-bio.md)
 - [Taurine en gélules Nutrimuscle](produits/taurine-nutrimuscle-gelules.md)
 - [Carnitine Carnipure® Nutrimuscle](produits/l-carnitine-carnipure-nutrimuscle.md)
+- [Tardyferon 80 mg (sulfate ferreux)](produits/tardyferon-80-mg.md)
 
 ## Top 3 preuve/prix (produits)
 1. [Créatine monohydrate Decathlon](produits/creatine-monohydrate-decathlon.md) : actif le mieux prouvé [A], environ 2 €/mois ; traçabilité et antidopage non vérifiés.

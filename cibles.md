@@ -68,13 +68,13 @@ Fichier généré par `python3 scripts/graphe.py` à partir du champ `cibles` du
 
 **Protocoles** : [Protocole débutant — routine anti-âge minimale](peau/protocoles/protocole-debutant.md) [A]
 
-## prevention (12)
+## prevention (13)
 
 **Conditions** : [Bilans biologiques de prévention](longevite/conditions/bilans-biologiques.md) [B] · [Dépistage du cancer colorectal](prevention-et-depistage/conditions/depistage-cancer-colorectal.md) [A] · [Dépistage du cancer de la prostate par dosage du PSA](prevention-et-depistage/conditions/depistage-cancer-prostate-psa.md) [A] · [Ostéoporose et densité osseuse](longevite/conditions/osteoporose-et-densite-osseuse.md) [A] · [Tabac et alcool](prevention-et-depistage/conditions/tabac-et-alcool.md) [A]
 
 **Actifs** : [Fer et ferritine](complements/actifs/fer-et-ferritine.md) [A] · [N-acétylcystéine (NAC)](complements/actifs/n-acetylcysteine.md) [A] · [Vitamine D](complements/actifs/vitamine-d.md) [A] · [Zinc](complements/actifs/zinc.md) [A]
 
-**Produits** : [Uvedose 100 000 UI (vitamine D3, médicament)](complements/produits/uvedose-100000-ui.md) [A] · [Vitamine D3 lanoline en gouttes — Nutri&Co](complements/produits/vitamine-d3-nutri-and-co-lanoline.md) [A] · [Zymad 10 000 UI/ml, gouttes (vitamine D3, médicament)](complements/produits/zymad-vitamine-d3.md) [A]
+**Produits** : [Tardyferon 80 mg (sulfate ferreux)](complements/produits/tardyferon-80-mg.md) [A] · [Uvedose 100 000 UI (vitamine D3, médicament)](complements/produits/uvedose-100000-ui.md) [A] · [Vitamine D3 lanoline en gouttes — Nutri&Co](complements/produits/vitamine-d3-nutri-and-co-lanoline.md) [A] · [Zymad 10 000 UI/ml, gouttes (vitamine D3, médicament)](complements/produits/zymad-vitamine-d3.md) [A]
 
 ## sante-mentale (15)
 
