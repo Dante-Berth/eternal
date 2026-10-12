@@ -98,7 +98,7 @@ Essais cités : 0,5 à 6 g/j (PMID 38755142), 1,6 g/j (PMID 26781281), 2,4 g/j (
 Tension, glycémie et HbA1c, bilan lipidique, avant de chercher un complément ; traitements antihypertenseurs et antidiabétiques déjà en cours ; antécédents d'épilepsie, de maladie thyroïdienne ou d'hémopathie. Alternatives mieux étayées : activité physique, alimentation et traitements antihypertenseurs ou antidiabétiques selon l'indication. Pour le sport, la [créatine](creatine.md) a des preuves nettement plus solides.
 
 ## Produits notables
-Aucune fiche produit.
+[Taurine en gélules Nutrimuscle](../produits/taurine-nutrimuscle-gelules.md).
 
 ## Voir aussi
 [Longévité](../../longevite/_index.md), [Mitochondries](../../longevite/conditions/mitochondries.md), [Thé et santé](the-et-sante.md) (caféine), [Créatine](creatine.md), [L-carnitine](l-carnitine.md).

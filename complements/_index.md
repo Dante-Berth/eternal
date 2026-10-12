@@ -44,6 +44,7 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [Protéine de pois isolat Bulk](produits/proteine-pois-isolat-bulk.md)
 - [Circadin 2 mg (mélatonine LP, ordonnance)](produits/circadin-2-mg.md)
 - [Amoseeds Ashwagandha KSM-66 Bio](produits/amoseeds-ashwagandha-ksm-66-bio.md)
+- [Taurine en gélules Nutrimuscle](produits/taurine-nutrimuscle-gelules.md)
 
 ## Top 3 preuve/prix (produits)
 1. [Créatine monohydrate Decathlon](produits/creatine-monohydrate-decathlon.md) : actif le mieux prouvé [A], environ 2 €/mois ; traçabilité et antidopage non vérifiés.
