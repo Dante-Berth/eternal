@@ -24,6 +24,7 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [Coenzyme Q10](actifs/coenzyme-q10.md)
 - [Curcumine (curcuma)](actifs/curcumine.md)
 - [Vitamine K2 (MK-4, MK-7)](actifs/vitamine-k2.md)
+- [Probiotiques](actifs/probiotiques.md)
 
 ## Produits
 - [Créapure Nutrimuscle](produits/creatine-creapure-nutrimuscle.md)

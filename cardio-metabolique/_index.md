@@ -7,5 +7,8 @@ Périmètre : ce qui pèse le plus sur la mortalité et la durée de vie en bonn
 - [ApoB, lipides et statines](conditions/apob-lipides-et-statines.md)
 - [Glycémie et prédiabète](conditions/glycemie-et-prediabete.md)
 
+## Actifs
+- [Statines](actifs/statines.md)
+
 ## À écrire (non commencé)
-Fiche actif statines détaillée, ézétimibe et inhibiteurs de PCSK9, lipoprotéine(a), obésité et perte de poids, MASLD (foie gras), apnée du sommeil, sel et potassium, score de risque cardiovasculaire.
+Ézétimibe et inhibiteurs de PCSK9, lipoprotéine(a), obésité et perte de poids, MASLD (foie gras), apnée du sommeil, sel et potassium, score de risque cardiovasculaire.
