@@ -22,6 +22,7 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [Berbérine](actifs/berberine.md)
 - [N-acétylcystéine (NAC)](actifs/n-acetylcysteine.md)
 - [Coenzyme Q10](actifs/coenzyme-q10.md)
+- [Curcumine (curcuma)](actifs/curcumine.md)
 
 ## Produits
 - [Créapure Nutrimuscle](produits/creatine-creapure-nutrimuscle.md)
