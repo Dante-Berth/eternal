@@ -32,11 +32,11 @@ Fichier généré par `python3 scripts/graphe.py` à partir du champ `cibles` du
 
 **Produits** : [Carnitine Carnipure® en gélules — Nutrimuscle](complements/produits/l-carnitine-carnipure-nutrimuscle.md) [B] · [EGCg extrait de thé vert 400 mg — NOW Foods](complements/produits/extrait-the-vert-egcg-now-foods.md) [B] · [Matcha de cérémonie bio Premium — Aromandise](complements/produits/matcha-bio-ceremonial-aromandise.md) [B] · [Omacor 1000 mg (oméga-3 esters éthyliques)](complements/produits/omacor-1000-mg.md) [A] · [Oméga 3 EPAX — Nutri&Co](complements/produits/nutri-and-co-omega-3-epax.md) [A] · [Oméga 3 Epax — Nutrimuscle](complements/produits/omega-3-epax-nutrimuscle.md) [A] · [Taurine en gélules — Nutrimuscle](complements/produits/taurine-nutrimuscle-gelules.md) [A]
 
-## hormones-sexualite (6)
+## hormones-sexualite (7)
 
 **Conditions** : [Baisse de désir chez l'homme et testostérone](sexualite/conditions/baisse-libido-homme-et-testosterone.md) [A] · [Dysfonction érectile](sexualite/conditions/dysfonction-erectile.md) [A] · [Trouble du désir sexuel hypoactif chez la femme](sexualite/conditions/desir-sexuel-hypoactif-femme.md) [A]
 
-**Actifs** : [Flibansérine](sexualite/actifs/flibanserine.md) [A] · [Mélanotan I/II, afamélanotide et brémélanotide (PT-141)](peptides/injectables/melanotan-et-bremelanotide.md) [A] · [Tadalafil](sexualite/actifs/tadalafil.md) [A]
+**Actifs** : [Flibansérine](sexualite/actifs/flibanserine.md) [A] · [Mélanotan I/II, afamélanotide et brémélanotide (PT-141)](peptides/injectables/melanotan-et-bremelanotide.md) [A] · [Ocytocine intranasale (« hormone de l'amour »)](peptides/injectables/ocytocine-intranasale.md) [A] · [Tadalafil](sexualite/actifs/tadalafil.md) [A]
 
 ## longevite (35)
 
@@ -76,11 +76,11 @@ Fichier généré par `python3 scripts/graphe.py` à partir du champ `cibles` du
 
 **Produits** : [Tardyferon 80 mg (sulfate ferreux)](complements/produits/tardyferon-80-mg.md) [A] · [Uvedose 100 000 UI (vitamine D3, médicament)](complements/produits/uvedose-100000-ui.md) [A] · [Vitamine D3 lanoline en gouttes — Nutri&Co](complements/produits/vitamine-d3-nutri-and-co-lanoline.md) [A] · [Zymad 10 000 UI/ml, gouttes (vitamine D3, médicament)](complements/produits/zymad-vitamine-d3.md) [A]
 
-## sante-mentale (16)
+## sante-mentale (17)
 
 **Conditions** : [Anxiété et troubles anxieux (anxiété généralisée)](sante-mentale-et-stress/conditions/anxiete.md) [A] · [Dépression caractérisée de l'adulte](sante-mentale-et-stress/conditions/depression.md) [A] · [Insomnie chronique](sante-mentale-et-stress/conditions/insomnie.md) [A] · [Récupération au quotidien (sommeil, fatigue, outils d'appoint)](recuperation/conditions/recuperation-quotidien.md) [B] · [Stress chronique et cortisol : comment le réduire](sante-mentale-et-stress/conditions/stress-chronique-et-cortisol.md) [A]
 
-**Actifs** : [Ashwagandha (Withania somnifera)](complements/actifs/ashwagandha.md) [A] · [L-théanine](cerveau/actifs/l-theanine.md) [A] · [Magnésium](complements/actifs/magnesium.md) [A] · [Mélatonine](complements/actifs/melatonine.md) [A] · [N-acétylcystéine (NAC)](complements/actifs/n-acetylcysteine.md) [A] · [Selank et Semax (peptides « nootropiques » russes)](peptides/injectables/selank-et-semax.md) [B] · [Sommeil](mode-de-vie/sommeil.md) [B]
+**Actifs** : [Ashwagandha (Withania somnifera)](complements/actifs/ashwagandha.md) [A] · [L-théanine](cerveau/actifs/l-theanine.md) [A] · [Magnésium](complements/actifs/magnesium.md) [A] · [Mélatonine](complements/actifs/melatonine.md) [A] · [N-acétylcystéine (NAC)](complements/actifs/n-acetylcysteine.md) [A] · [Ocytocine intranasale (« hormone de l'amour »)](peptides/injectables/ocytocine-intranasale.md) [A] · [Selank et Semax (peptides « nootropiques » russes)](peptides/injectables/selank-et-semax.md) [B] · [Sommeil](mode-de-vie/sommeil.md) [B]
 
 **Produits** : [Amoseeds Ashwagandha KSM-66 Bio 5 % withanolides](complements/produits/amoseeds-ashwagandha-ksm-66-bio.md) [A] · [Circadin 2 mg (mélatonine à libération prolongée)](complements/produits/circadin-2-mg.md) [A] · [L-théanine 200 mg — Nutriforce](complements/produits/l-theanine-200mg-nutriforce.md) [B] · [Magnésium bisglycinate, malate et liposomé — Nutri&Co](complements/produits/magnesium-nutri-and-co-bisglycinate-malate-liposome.md) [B]
 
