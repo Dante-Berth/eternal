@@ -8,6 +8,7 @@
 - [Rétinoïdes](actifs/retinoides.md)
 - [Niacinamide](actifs/niacinamide.md)
 - [Acide azélaïque](actifs/acide-azelaique.md)
+- [AHA et BHA (glycolique, salicylique…)](actifs/aha-bha.md)
 - [Vitamine C](actifs/vitamine-c.md)
 - [Protection solaire](actifs/protection-solaire.md)
 - [Alimentation et rides](actifs/alimentation.md)
