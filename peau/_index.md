@@ -51,6 +51,7 @@
 - [Lasers fractionnés](actes/lasers-fractionnes.md)
 - [Microneedling](actes/microneedling.md)
 - [Peelings](actes/peelings.md)
+- [LED et photobiomodulation](actes/led-photobiomodulation-peau.md)
 
 ## Protocoles
 - [Débutant](protocoles/protocole-debutant.md)
