@@ -76,13 +76,13 @@ Fichier généré par `python3 scripts/graphe.py` à partir du champ `cibles` du
 
 **Produits** : [Uvedose 100 000 UI (vitamine D3, médicament)](complements/produits/uvedose-100000-ui.md) [A] · [Vitamine D3 lanoline en gouttes — Nutri&Co](complements/produits/vitamine-d3-nutri-and-co-lanoline.md) [A] · [Zymad 10 000 UI/ml, gouttes (vitamine D3, médicament)](complements/produits/zymad-vitamine-d3.md) [A]
 
-## sante-mentale (14)
+## sante-mentale (15)
 
 **Conditions** : [Anxiété et troubles anxieux (anxiété généralisée)](sante-mentale-et-stress/conditions/anxiete.md) [A] · [Dépression caractérisée de l'adulte](sante-mentale-et-stress/conditions/depression.md) [A] · [Insomnie chronique](sante-mentale-et-stress/conditions/insomnie.md) [A] · [Récupération au quotidien (sommeil, fatigue, outils d'appoint)](recuperation/conditions/recuperation-quotidien.md) [B] · [Stress chronique et cortisol : comment le réduire](sante-mentale-et-stress/conditions/stress-chronique-et-cortisol.md) [A]
 
 **Actifs** : [Ashwagandha (Withania somnifera)](complements/actifs/ashwagandha.md) [A] · [L-théanine](cerveau/actifs/l-theanine.md) [A] · [Magnésium](complements/actifs/magnesium.md) [A] · [Mélatonine](complements/actifs/melatonine.md) [A] · [N-acétylcystéine (NAC)](complements/actifs/n-acetylcysteine.md) [A] · [Sommeil](mode-de-vie/sommeil.md) [B]
 
-**Produits** : [Circadin 2 mg (mélatonine à libération prolongée)](complements/produits/circadin-2-mg.md) [A] · [L-théanine 200 mg — Nutriforce](complements/produits/l-theanine-200mg-nutriforce.md) [B] · [Magnésium bisglycinate, malate et liposomé — Nutri&Co](complements/produits/magnesium-nutri-and-co-bisglycinate-malate-liposome.md) [B]
+**Produits** : [Amoseeds Ashwagandha KSM-66 Bio 5 % withanolides](complements/produits/amoseeds-ashwagandha-ksm-66-bio.md) [A] · [Circadin 2 mg (mélatonine à libération prolongée)](complements/produits/circadin-2-mg.md) [A] · [L-théanine 200 mg — Nutriforce](complements/produits/l-theanine-200mg-nutriforce.md) [B] · [Magnésium bisglycinate, malate et liposomé — Nutri&Co](complements/produits/magnesium-nutri-and-co-bisglycinate-malate-liposome.md) [B]
 
 ## sens-bouche (5)
 
