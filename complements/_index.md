@@ -42,6 +42,7 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [Oméga-3 EPAX Nutrimuscle](produits/omega-3-epax-nutrimuscle.md)
 - [Créatine monohydrate Decathlon](produits/creatine-monohydrate-decathlon.md)
 - [Protéine de pois isolat Bulk](produits/proteine-pois-isolat-bulk.md)
+- [Circadin 2 mg (mélatonine LP, ordonnance)](produits/circadin-2-mg.md)
 
 ## Top 3 preuve/prix (produits)
 1. [Créatine monohydrate Decathlon](produits/creatine-monohydrate-decathlon.md) : actif le mieux prouvé [A], environ 2 €/mois ; traçabilité et antidopage non vérifiés.
