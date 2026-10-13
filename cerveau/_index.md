@@ -8,6 +8,13 @@
 - [Alimentation et cerveau](actifs/alimentation.md)
 - [Caféine](actifs/cafeine.md)
 - [L-théanine](actifs/l-theanine.md)
+- [Citicoline (CDP-choline)](actifs/citicoline.md)
+- [Alpha-GPC (choline alfoscerate)](actifs/alpha-gpc.md)
+- [Bacopa (Bacopa monnieri)](actifs/bacopa.md)
+- [Phosphatidylsérine](actifs/phosphatidylserine.md)
+- [Huperzine A](actifs/huperzine-a.md)
+- [Ginkgo biloba](actifs/ginkgo.md)
+- [Lithium à faible dose (carbonate, orotate)](actifs/lithium-faible-dose.md)
 
 ## Protocoles
 - [Débutant](protocoles/protocole-debutant.md)
