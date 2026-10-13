@@ -51,7 +51,7 @@ sources_verifiees: partielle
 - « Validé par l'EFSA » : aucune allégation citrulline n'est autorisée dans l'UE (registre de la Commission européenne, version 2013).
 
 ## Produits notables (liens vers /produits)
-Aucune fiche produit à ce jour.
+- [Citrulline (L-citrulline base) en poudre Nutrimuscle](../produits/citrulline-base-nutrimuscle-poudre.md)
 
 Voir aussi : [créatine](creatine.md), [bêta-alanine](beta-alanine.md), [taurine](taurine.md).
 

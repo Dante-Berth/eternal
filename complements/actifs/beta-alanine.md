@@ -53,7 +53,7 @@ sources_verifiees: partielle
 - « Synergie avec la créatine » : réseau de méta-analyse de 52 RCT, la créatine seule améliore sprint, saut et sprints répétés, la bêta-alanine seule donne des effets non significatifs ou propres à la tâche, et l'association n'apporte aucun bénéfice de plus que la créatine seule [A] (PMID 42384726).
 
 ## Produits notables (liens vers /produits)
-Aucune fiche produit à ce jour.
+- [Bêta-Alanine Carnosyn® en poudre Nutrimuscle](../produits/beta-alanine-carnosyn-nutrimuscle-poudre.md)
 
 Voir aussi : [créatine](creatine.md), [taurine](taurine.md), [L-carnitine](l-carnitine.md), [protéines](proteines.md).
 

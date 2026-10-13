@@ -50,6 +50,8 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [Taurine en gélules Nutrimuscle](produits/taurine-nutrimuscle-gelules.md)
 - [Carnitine Carnipure® Nutrimuscle](produits/l-carnitine-carnipure-nutrimuscle.md)
 - [Tardyferon 80 mg (sulfate ferreux)](produits/tardyferon-80-mg.md)
+- [Citrulline (L-citrulline base) en poudre Nutrimuscle](produits/citrulline-base-nutrimuscle-poudre.md)
+- [Bêta-Alanine Carnosyn® en poudre Nutrimuscle](produits/beta-alanine-carnosyn-nutrimuscle-poudre.md)
 
 ## Top 3 preuve/prix (produits)
 1. [Créatine monohydrate Decathlon](produits/creatine-monohydrate-decathlon.md) : actif le mieux prouvé [A], environ 2 €/mois ; traçabilité et antidopage non vérifiés.
