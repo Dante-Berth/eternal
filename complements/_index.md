@@ -3,6 +3,7 @@
 Une molécule = une fiche, avec une section par indication (cerveau, récupération, peau, cheveux). Les fiches produits (marques, teneur réelle, prix par mois) vont dans `produits/`.
 
 ## Actifs
+- [Bêta-alanine](actifs/beta-alanine.md)
 - [Créatine monohydrate](actifs/creatine.md)
 - [Oméga-3 (EPA/DHA)](actifs/omega-3.md)
 - [Collagène hydrolysé oral](actifs/collagene-oral.md)
