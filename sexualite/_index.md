@@ -11,6 +11,7 @@ Dossier ouvert le 2026-10-08 ; premières fiches seulement. Hors périmètre ici
 - [Flibansérine](actifs/flibanserine.md)
 - [Tadalafil](actifs/tadalafil.md)
 - [Testostérone (TRT)](actifs/testosterone.md)
+- [SARMs et stéroïdes anabolisants (prise de muscle, réduction des risques)](actifs/sarms-et-anabolisants.md)
 - [Brémélanotide (PT-141) et mélanotan](../peptides/injectables/melanotan-et-bremelanotide.md)
 
 ## À écrire (non commencé)
