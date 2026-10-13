@@ -74,7 +74,7 @@ Limite : pour la plupart des ingrédients, les essais durent de quelques jours �
 Pour le muscle : [protéines](proteines.md), [créatine](creatine.md), [leucine, EAA et BCAA](leucine-eaa-et-bcaa.md), [entraînement en résistance](../../mode-de-vie/sport/entrainement-en-resistance.md), [sommeil](../../mode-de-vie/sommeil.md). Sur le lien réel entre testostérone, récepteurs androgéniques et gain de muscle : [musculation et récepteurs androgéniques](../../mode-de-vie/sport/musculation-et-recepteurs-androgeniques.md). Pour des symptômes de déficit (libido, fatigue, perte de masse) : dosage de la testostérone et avis médical, voir [testostérone](../../sexualite/actifs/testosterone.md).
 
 ## Produits notables
-Aucune fiche produit « booster de testostérone » dans le dépôt.
+Aucune fiche produit « booster de testostérone » dans le dépôt. Fiches dédiées aux ingrédients populaires hors de cette revue : [tongkat ali](tongkat-ali.md) (avis EFSA défavorable sur la sécurité), [fadogia agrestis](fadogia-agrestis.md) (aucune donnée humaine), [ecdystérone](ecdysterone.md) (surveillée par l'AMA).
 
 ## Sources
 - PMID 37697053 — Morgado et al., *Int J Impot Res* 2024. doi:10.1038/s41443-023-00763-9

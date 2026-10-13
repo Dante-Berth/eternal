@@ -44,7 +44,7 @@ Limite générale : les deux essais majeurs durent 12 semaines, sans suivi aprè
 
 ## Formes disponibles et statut
 - **Topique** : cosmétique. Statut_fr : cosmétique (règlement (CE) n° 1223/2009). Entrée CosIng (Commission européenne) non consultée directement (base inaccessible à la lecture automatique le 2026-10-06) ; restrictions éventuelles en annexes II à VI non vérifiées [?]. Le rapport CIR 2005 indique que la niacinamide est acceptée en cosmétique dans l'UE et au Japon (PMID 16596767).
-- **Oral** : nicotinamide orale, supplément alimentaire, autre sujet (non traité ici). Hors périmètre de cette fiche [?].
+- **Oral** : nicotinamide orale (prévention des cancers cutanés chez les patients à haut risque, supplément alimentaire) : voir [nicotinamide orale](nicotinamide-orale.md). Hors périmètre de cette fiche.
 - **AMA** : non concerné.
 
 ## Sécurité, interactions, incompatibilités

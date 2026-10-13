@@ -1,0 +1,73 @@
+---
+titre: "Ecdystérone (20-hydroxyecdysone, turkesterone)"
+type: actif
+categorie: complements
+cibles: [muscle-os]
+preuve_globale: B
+statut_fr: complement_alimentaire
+derniere_maj: 2026-10-14
+sources_verifiees: partielle
+---
+# Ecdystérone (20-hydroxyecdysone, turkesterone)
+
+## TL;DR
+- Stéroïde végétal (épinard, quinoa, *Leuzea*, *Cyanotis*, *Ajuga*) vendu comme « anabolisant naturel sans effet hormonal ». **Un seul essai chez des sportifs a trouvé un gain de masse et de force** (n = 46, 10 semaines, hommes jeunes) ; il est de petite taille et son abstract ne précise ni randomisation ni aveugle [B, essai contrôlé unique n=46] (PMID 31123801).
+- **Le seul ECR en double aveugle sur un produit du commerce est négatif** : 12 semaines, 28 hommes, aucun effet de groupe sur force, masse maigre ni épaisseur musculaire ; le dosage des gélules a trouvé **moins de 1 % de l'ecdystérone annoncée** [B, ECR unique n=28] (PMID 40781783).
+- Mécanisme proposé (récepteur oestrogénique bêta) démontré chez le rat et en cellules, pas chez l'humain [C] (PMID 24974955).
+- **AMA : non interdite, mais sur le Programme de suivi 2026** (en et hors compétition) : surveillée, pas bannie. Peut basculer en interdiction.
+- Turkesterone (très vendue) : **aucune donnée humaine trouvée** dans PubMed [?].
+
+## Mécanisme
+- Chez le rat, l'ecdystérone augmente la taille des fibres, l'IGF-1 sérique, et baisse corticostérone et œstradiol ; en cellules C2C12, l'hypertrophie est bloquée par un anti-œstrogène mais pas par un anti-androgène, et l'ecdystérone active un gène rapporteur via les récepteurs ER alpha et ER bêta [C] (PMID 24974955). Elle n'agit donc pas, selon ces données, par le récepteur aux androgènes : cela explique l'argument « sans effet androgénique », mais aucun effet à long terme sur l'humain n'est documenté [?].
+- Pharmacocinétique humaine : l'ecdystérone purifiée (BIO101) est absorbée par voie orale et produit deux métabolites majeurs (14-désoxy-20-hydroxyecdysone, 14-désoxypostérone) [B, phase 1] (PMID 37057316). Biodisponibilité faible : non chiffrée dans les extraits lus [?].
+
+## Preuves par indication (avec tags)
+| Contexte | Résultat | Preuve |
+|---|---|---|
+| Hommes jeunes, musculation, 10 semaines (n = 46) | gain de masse musculaire et de développé couché 1RM significativement supérieur dans les groupes ecdystérone ; pas de hausse des marqueurs hépatiques ou rénaux ; absence de stéroïdes interdits contrôlée dans le produit (PMID 31123801). Taille d'effet, doses, randomisation et aveugle : non lisibles dans le résumé [?] | [B, essai contrôlé unique n=46] |
+| Hommes entraînés, 12 semaines, produit commercial 20E + diosgénine (n = 28, 24 analysés) | progression de 1RM squat/développé couché et de la masse maigre dans les deux groupes (effet du temps), **sans effet de groupe** ; le produit contenait < 1 % de la 20E annoncée et 10,4 % de la diosgénine annoncée ; aucune activité biologique en cellules (PMID 40781783) | [B, ECR unique n=28] : résultat nul sur un produit sous-dosé, pas un test valide de l'ecdystérone à dose réelle |
+| 20E d'asperge 30 mg/j, 12 semaines, 20 hommes entraînés | masse grasse (bras, jambes, abdomen), insuline à jeun et acides gras libres en baisse et oxydation des graisses en hausse dans le groupe 20E ; seule la différence avec le placebo sur la masse grasse du bras est significative ; critères de force et de masse musculaire non rapportés dans le résumé (PMID 41485968) | [B, ECR n=20] |
+| Sarcopénie, 233 seniors, BIO101 (20E purifiée ≥ 97 %) 350 mg 2 fois/j, 6 à 9 mois | marche de 400 m : +0,07 m/s vs placebo, **non significatif** en population complète ; +0,09 m/s en per-protocol (p = 0,008) ; 55 % des évaluations perdues à cause du COVID-19 (PMID 40026058) | [B, ECR phase 2b, critère principal non atteint] |
+| Prise de masse chez le non-entraîné, femmes, athlètes de force de haut niveau, effet à long terme | aucune donnée trouvée | [?] |
+
+Limites : tous les essais chez le sportif ont moins de 50 participants et durent 10-12 semaines ; une réplication indépendante en double aveugle avec produit titré manque. Le seul gros essai (sarcopénie) concerne une molécule pharmaceutique, pas un complément.
+
+## Concentrations étudiées vs concentrations vendues
+- Essais : 30 mg/j d'extrait d'asperge (PMID 41485968) ; 350 mg 2 fois/j de 20E purifiée en phase 2b (PMID 40026058) ; 100 à 1 400 mg en dose unique en phase 1 (PMID 37057316) ; doses du premier essai sportif : non lues dans le résumé [?].
+- Vendu : mélanges « ecdystérone + turkesterone + diosgénine ». Dans l'essai de 2025, la gélule contenait moins de 1 % de la dose étiquetée de 20E (PMID 40781783) : **la teneur d'étiquette n'est pas fiable**. Contrôle analytique d'autres produits : non recherché [?].
+
+## Formes disponibles et statut
+- **Compléments alimentaires** (extraits de *Leuzea carthamoides*, *Cyanotis vaga*, spinach, asperge) : voir Réglementaire.
+- **BIO101 (20E purifiée)** : médicament expérimental en sarcopénie (phase 2b), non autorisé.
+
+## Réglementaire
+- **AMA / WADA** : l'ecdystérone ne figure pas dans le texte de la Liste des interdictions 2026 (recherche du radical « ecdyst » dans le texte intégral de la Liste, aucune occurrence, y compris en S1.2 « autres agents anabolisants »). Elle est inscrite sur le **Programme de suivi 2026** (« Anabolic Agents : In and Out-of-Competition : Ecdysterone »), lu sur une copie du document hébergée par une fédération (tennisireland.ie), consulté le 2026-10-14 ; le site wada-ama.org est inaccessible depuis cet environnement (réponse vide, 2026-10-14). Suivi depuis 2020 selon un article de chimie analytique (PMID 37778393). Une substance du Programme de suivi n'est pas interdite.
+- **France/UE** : statut des plantes sources dans les compléments (arrêté du 24 juin 2014), éventuelle qualification de nouvel aliment : non vérifiés ; Légifrance et catalogue Novel Food non consultés [?]. Aucun médicament à base d'ecdystérone n'est autorisé (BDPM non consultée pour cette substance [?]).
+- Les auteurs du premier essai concluent qu'elle devrait être interdite en S1.2 (PMID 31123801) : c'est une opinion, pas une décision de l'AMA.
+
+## Sécurité, interactions, incompatibilités
+- Phase 1 (BIO101, 14 jours jusqu'à 450 mg 2 fois/j chez 10 sujets âgés, doses uniques jusqu'à 1 400 mg) : bonne tolérance [B] (PMID 37057316). Essai de 10 semaines chez le sportif : pas de hausse des marqueurs hépatiques ou rénaux [B] (PMID 31123801). Phase 2b, 233 seniors : sécurité évaluée comme objectif, détail non relu [?] (PMID 40026058).
+- Données au-delà de 9 mois, sur la fertilité, le profil hormonal à long terme, la grossesse, l'allaitement, les interactions médicamenteuses : aucune trouvée [?]. Un mécanisme via les récepteurs oestrogéniques justifie la prudence en cas de cancer hormono-dépendant (raisonnement du dépôt, non testé [?]).
+- Produits : dosage douteux (cf. ci-dessus). Dopage : le risque pour un sportif soumis aux contrôles est celui d'une substance surveillée, plus la contamination possible des compléments par des substances interdites (non quantifiée ici [?]). Détails sur la détection et l'origine alimentaire (épinard) : PMID 37161586, 36480213.
+
+## Mythes marketing démontés
+- **« Plus anabolique que les stéroïdes »** : l'affirmation vient d'un modèle rat [C] ; le seul essai humain positif a 46 sujets sur 10 semaines (PMID 31123801) ; l'essai en double aveugle sur produit commercial est nul (PMID 40781783).
+- **« Pas d'effets hormonaux »** : l'action passe, d'après les modèles, par les récepteurs oestrogéniques [C] (PMID 24974955) ; absence d'effet endocrinien chez l'humain à long terme : non étudiée [?].
+- **« Turkesterone plus puissante »** : aucune donnée humaine trouvée [?].
+- **« Légale donc sans risque pour un sportif »** : surveillée par l'AMA depuis 2020 ; son statut peut changer.
+
+## Produits notables
+Aucune fiche produit dans ce dépôt. Voir les boosters concurrents : [boosters de testostérone](boosters-de-testosterone.md), la mécanique : [musculation et récepteurs androgéniques](../../mode-de-vie/sport/musculation-et-recepteurs-androgeniques.md), et la catégorie interdite : [SARMs et anabolisants](../../sexualite/actifs/sarms-et-anabolisants.md) ; référence validée pour la masse musculaire : [créatine](creatine.md), [protéines](proteines.md).
+
+## Sources
+- PMID 31123801, Isenmann et al., « Ecdysteroids as non-conventional anabolic agent: performance enhancement by ecdysterone supplementation in humans », Arch Toxicol 2019 (résumé relu).
+- PMID 40781783, Dissemond et al., « How reliable is the labeling of a commercial phytosteroid product? A 12-week randomized double-blind training study », J Int Soc Sports Nutr 2025 (résumé relu).
+- PMID 41485968, Sripinyowanich et al., 20-hydroxyecdysone d'*Asparagus officinalis* chez des hommes entraînés, J Nutr Sci Vitaminol 2025 (résumé relu en partie ; critères musculaires non lus).
+- PMID 40026058, Fielding et al., « BIO101 in Sarcopenic Seniors at Risk of Mobility Disability », J Cachexia Sarcopenia Muscle 2025 (résumé relu).
+- PMID 37057316, Dioh et al., phase 1 de sécurité et pharmacocinétique de BIO101, J Cachexia Sarcopenia Muscle 2023 (résumé relu).
+- PMID 24974955, Parr et al., « Estrogen receptor beta is involved in skeletal muscle hypertrophy induced by the phytoecdysteroid ecdysterone », Mol Nutr Food Res 2014 (résumé relu).
+- PMID 37778393, Piper et al., métabolisme humain de l'ecdystérone, Drug Test Anal 2023 (résumé relu ; cité pour le suivi AMA depuis 2020).
+- PMID 37161586 (Yuliandra, excrétion urinaire après épinards, 2023) et PMID 36480213 (Kwiatkowska, origines possibles dans l'urine, 2024) : titres vérifiés, résumés non relus.
+- AMA, Programme de suivi 2026, copie sur tennisireland.ie, consulté le 2026-10-14 ; Liste des interdictions 2026, texte intégral (copie locale du PDF officiel obtenue le 2026-10-13), recherche effectuée le 2026-10-14.
+
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

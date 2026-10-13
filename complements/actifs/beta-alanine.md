@@ -55,7 +55,7 @@ sources_verifiees: partielle
 ## Produits notables (liens vers /produits)
 - [Bêta-Alanine Carnosyn® en poudre Nutrimuscle](../produits/beta-alanine-carnosyn-nutrimuscle-poudre.md)
 
-Voir aussi : [créatine](creatine.md), [taurine](taurine.md), [L-carnitine](l-carnitine.md), [protéines](proteines.md).
+Voir aussi : [carnosine et ansérine](carnosine-et-anserine.md) (le dipeptide lui-même, preuves cognitives et métaboliques), [créatine](creatine.md), [taurine](taurine.md), [L-carnitine](l-carnitine.md), [protéines](proteines.md).
 
 ## Sources
 1. Gu J et al. *Front Nutr* 2026 — PMID 42370349 — [DOI](https://doi.org/10.3389/fnut.2026.1857513)

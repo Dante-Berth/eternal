@@ -20,6 +20,7 @@ Périmètre : ce qui est proposé pour « ralentir le vieillissement ». Règle 
 - [DHEA (prastérone)](actifs/dhea.md)
 - [Inhibiteurs de la myostatine et de l'activine (bimagrumab, apitegromab…)](actifs/inhibiteurs-de-la-myostatine-et-de-lactivine.md)
 - [Traitement hormonal de la ménopause (THM)](actifs/traitement-hormonal-menopause.md)
+- [Fisétine](actifs/fisetine.md)
 
 ## Protocoles
 - [Auto-expérimentation (N-of-1)](protocoles/auto-experimentation.md)

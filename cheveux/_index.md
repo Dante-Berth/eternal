@@ -21,6 +21,7 @@
 - [Pyrilutamide et clascotérone (antiandrogènes topiques)](actifs/pyrilutamide-et-clascoterone.md)
 - [Laser basse intensité](actifs/laser-basse-intensite.md)
 - [Alimentation et cheveux](actifs/alimentation.md)
+- [Serenoa (palmier de Floride) et huile de graines de courge](../complements/actifs/serenoa-et-graines-de-courge.md)
 
 ## Produits
 - [Minoxidil Cooper 5 %](produits/minoxidil-cooper-5-solution.md)

@@ -1,0 +1,74 @@
+---
+titre: "Carnosine et ansérine"
+type: actif
+categorie: complements
+cibles: [cerveau, coeur-metabolisme, longevite]
+preuve_globale: A
+statut_fr: complement_alimentaire
+derniere_maj: 2026-10-14
+sources_verifiees: partielle
+---
+# Carnosine (L-carnosine) et ansérine
+
+## TL;DR
+- Dipeptides à base d'histidine, présents dans la viande et le poisson, vendus pour « l'anti-glycation », la cognition et le vieillissement. Les preuves humaines existent mais sont **petites, à faible certitude, et souvent d'une seule équipe**.
+- **Cognition** : l'association ansérine/carnosine (1 g/j, 3 mois) préserve la mémoire verbale logique chez des personnes âgées dans plusieurs ECR de la **même équipe japonaise** ; la méta-analyse de ces 3 ECR trouve +1,70 point au WMS-LM2 (IC 0,19-3,2 ; I² 58 %), pas sur LM1 ; la revue de 2026 conclut à une **faible force de preuve** [A, faible certitude, équipe unique] (PMID 42123986, 26682691, 29088099).
+- **Lipides, glycémie** : carnosine et dipeptides à histidine : triglycérides −0,14 mmol/L et cholestérol total −0,32 mmol/L (études à faible risque de biais, n = 401), LDL et HDL inchangés [A, petits essais] (PMID 32594145). Prédiabète/diabète de type 2 : glycémie à jeun SMD −0,53 ; HbA1c SMD −0,36 (8 ECR, 377 participants, carnosine ou bêta-alanine) [A] (PMID 40999397).
+- **Cataracte** : les collyres d'N-acétylcarnosine **n'ont pas de preuve convaincante** d'inverser ou d'empêcher la cataracte (Cochrane) [A] (PMID 28245346).
+- Chez le sportif, voir [bêta-alanine](beta-alanine.md) : la carnosine musculaire monte surtout via la bêta-alanine.
+
+## Mécanisme
+- Tampon de pH, piège de radicaux, chélateur de métaux, anti-glycation : propriétés de laboratoire et d'animal [D] en laboratoire, [C] chez l'animal ; rôle clinique chez l'humain non démontré [?]. Les mécanismes dans l'essai chez le sujet âgé sont mesurés par des marqueurs (chimiokines CCL2, IL-8, CCL24, débit cérébral par IRM) [B] (PMID 26682691, 29088099).
+- Questions ouvertes : l'ingestion orale de carnosine atteint-elle le cerveau ou le muscle sous forme intacte ? La carnosine est dégradée dans le sang chez l'humain (carnosinase) : non vérifiée dans les sources lues [?].
+
+## Preuves par indication (avec tags)
+| Indication | Résultat | Preuve |
+|---|---|---|
+| Mémoire, personnes âgées saines | 39 sujets de 60-78 ans, 1 g/j d'ansérine/carnosine (3:1), 3 mois : rappel différé du WMS-LM préservé (p = 0,0128), cytokines inflammatoires (CCL-2, IL-8) en baisse, déclin du débit sanguin du cortex cingulaire postérieur freiné (IRM) (PMID 26682691) ; 60 sujets, mêmes doses : CCL24 réduit, mémoire verbale préservée surtout dans les tranches 60 et 70 ans (PMID 29088099) | [B, ECR n=39 et n=60, même équipe] |
+| Troubles cognitifs légers (MCI) | 54 sujets, 750 mg d'ansérine + 250 mg de carnosine, 12 semaines : score CDR global amélioré (p = 0,023), pas d'effet sur MMSE, mémoire de Wechsler, ADAS ; chez les APOE4 positifs : MMSE (p = 0,025) et CDR (p = 0,026) en amélioration (PMID 31319510) | [B, ECR n=54] ; analyse en sous-groupes |
+| Cognition/humeur, revue 2026 | 13 études (12 ECR), pas de bénéfice net de la L-carnosine seule sur les mesures cognitives vs placebo ; méta-analyse de 3 ECR d'une seule équipe : WMS-LM2 +1,70 (IC 0,19-3,2) ; MMSE +0,62 (IC 0,23-1,01) avec ansérine ou antioxydants ; humeur et qualité de vie : peu d'effet ; « faible force de preuve » (PMID 42123986) | [A, faible certitude] |
+| Lipides | 21 études (18 poolées, n = 913) : dans les 6 ECR à faible risque de biais (n = 401), cholestérol total −0,32 mmol/L (IC −0,57 à −0,07), triglycérides −0,14 mmol/L (IC −0,20 à −0,08) ; pas d'effet sur LDL, HDL, tension (PMID 32594145) | [A, petits essais] |
+| Prédiabète et diabète de type 2 | 8 ECR, 377 participants : glycémie à jeun SMD −0,53 (IC −0,75 à −0,31) ; HbA1c SMD −0,36 (IC −0,59 à −0,12) ; cholestérol total plus bas ; HOMA-β amélioré ; HOMA-IR non significatif ; mélange carnosine et bêta-alanine (PMID 40999397) | [A, hétérogène] |
+| Cataracte (N-acétylcarnosine, collyre) | pas de preuve convaincante d'inversion ni de prévention de la progression (PMID 28245346) | [A] négatif |
+| Performance sportive | via la bêta-alanine, voir [bêta-alanine](beta-alanine.md) ; la carnosine orale directe : non recherchée ici | [?] |
+| Longévité, anti-glycation clinique, peau, foie | aucune donnée humaine retenue | [?] |
+
+Limites : essais cognitifs financés ou co-signés par une équipe unique ; sujets sains ou MCI ; 12 semaines ; compléments de marque ; pas de critère clinique dur (démence, événements CV).
+
+## Concentrations étudiées vs concentrations vendues
+- Cognition : 1 g/j (ansérine 750 mg + carnosine 250 mg) pendant 3 mois (PMID 26682691, 31319510). Lipides, glycémie : doses et durées hétérogènes dans les méta-analyses, non relevées dans les résumés [?].
+- Vendu : L-carnosine 500 mg, zinc-carnosine (usage gastrique, hors périmètre ici), extraits de poulet ou de poisson riches en ansérine ; teneur réelle non vérifiée [?]. La L-carnosine seule n'a pas montré de bénéfice cognitif net dans la revue de 2026 (PMID 42123986).
+
+## Formes disponibles et statut
+Compléments alimentaires (L-carnosine, extraits d'ansérine) ; collyres à l'N-acétylcarnosine (non évalués comme médicament ici). Pas de médicament.
+
+## Réglementaire
+- Statut des compléments en France/UE (carnosine, extraits), allégations de santé : **non vérifiés** (Légifrance, registre UE non consultés) [?]. Allégation « carnosine/bêta-alanine » : voir la fiche [bêta-alanine](beta-alanine.md), qui cite le registre UE de 2013 (allégations bêta-alanine non autorisées).
+- N-acétylcarnosine collyre : statut (dispositif/cosmétique/médicament) non recherché [?].
+- AMA : non recherché ; non connue comme interdite [?].
+
+## Sécurité, interactions, incompatibilités
+- Essais lus (3 à 12 semaines) : pas d'événement grave rapporté dans les résumés ; sécurité non évaluée en objectif principal [B].
+- La carnosine contient de l'histidine ; grossesse, allaitement, insuffisance rénale, interactions médicamenteuses : aucune donnée trouvée [?].
+- Les effets sur la glycémie (SMD −0,53) imposent de prévenir un médecin en cas de traitement antidiabétique [A] (PMID 40999397).
+- Collyre N-acétylcarnosine : retarder une chirurgie de la cataracte indiquée sur un collyre sans preuve est le risque principal ; la Cochrane note l'absence de preuve convaincante (PMID 28245346).
+
+## Mythes marketing démontés
+- **« Anti-âge, anti-glycation prouvé »** : propriétés de laboratoire [D] ou [C] ; essais humains sur des marqueurs ou des scores cognitifs, souvent d'une équipe, faible certitude [A] (PMID 42123986).
+- **« Efface la cataracte »** : la Cochrane ne trouve aucune preuve convaincante (PMID 28245346).
+- **« La carnosine seule améliore la mémoire »** : la revue 2026 ne trouve pas de différence nette pour la L-carnosine seule ; les effets viennent d'associations avec l'ansérine ou des antioxydants (PMID 42123986).
+- **« Baisse le cholestérol LDL »** : triglycérides et cholestérol total, pas le LDL (PMID 32594145).
+
+## Produits notables
+Voir [carnosine topique](../../peptides/topiques/carnosine-topique.md) (voie cutanée, autre question), [bêta-alanine](beta-alanine.md) et [Bêta-Alanine Carnosyn en poudre Nutrimuscle](../produits/beta-alanine-carnosyn-nutrimuscle-poudre.md) pour la voie sportive. Autres : [taurine](taurine.md), [ergothionéine](ergothioneine.md), [coenzyme Q10](coenzyme-q10.md) (autres « antioxydants longévité » aux preuves comparables), [glycémie et prédiabète](../../cardio-metabolique/conditions/glycemie-et-prediabete.md).
+
+## Sources
+- PMID 26682691, Hisatsune et al., « Effect of Anserine/Carnosine Supplementation on Verbal Episodic Memory in Elderly People », J Alzheimers Dis 2016 (résumé relu).
+- PMID 29088099, Katakura et al., « Anserine/Carnosine Supplementation Suppresses the Expression of the Inflammatory Chemokine CCL24 in Peripheral Blood Mononuclear Cells from Elderly People », Nutrients 2017 (résumé relu).
+- PMID 31319510, Masuoka et al., « Effects of Anserine/Carnosine Supplementation on Mild Cognitive Impairment with APOE4 », Nutrients 2019 (résumé relu).
+- PMID 42123986, Hsiao et al., « The Effects of Carnosine on Cognitive Function and Mental Health – A Systematic Review and Meta-Analysis », Nutrients 2026 (résumé relu).
+- PMID 32594145, Menon et al., « Carnosine and histidine-containing dipeptides improve dyslipidemia », Nutr Rev 2020 (résumé relu).
+- PMID 40999397, Li et al., carnosine ou bêta-alanine dans le prédiabète et le diabète de type 2, BMC Endocr Disord 2025 (résumé relu).
+- PMID 28245346, Dubois et al., « N-acetylcarnosine (NAC) drops for age-related cataract », Cochrane Database Syst Rev 2017 (résumé relu).
+
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
