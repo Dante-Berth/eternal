@@ -11,6 +11,7 @@ Leviers transversaux, qui servent toutes les catégories. Trois fiches de synth�
 - [Jeûne intermittent et restriction calorique](nutrition/jeune-intermittent-et-restriction-calorique.md)
 - [Antioxydants alimentaires et absorption](nutrition/antioxydants-alimentaires-et-absorption.md)
 - [Vitamines : aliments et absorption](nutrition/vitamines-aliments-et-absorption.md)
+- [Prise de masse : surplus calorique, recomposition, protéines et déficit](nutrition/prise-de-masse-surplus-calorique-et-recomposition.md)
 
 ## Sport : choisir
 - [Types de sports : comparatif](sport/types-de-sports.md)
@@ -21,6 +22,8 @@ Leviers transversaux, qui servent toutes les catégories. Trois fiches de synth�
 ## Sport : méthodes d'entraînement
 - [Entraînement en résistance](sport/entrainement-en-resistance.md)
 - [Exercices polyarticulaires](sport/exercices-polyarticulaires.md)
+- [Hypertrophie : volume, fréquence, proximité de l'échec, charge, tempo et repos](sport/hypertrophie-volume-frequence-et-proximite-de-lechec.md)
+- [Sommeil et croissance musculaire](sport/sommeil-recuperation-et-croissance-musculaire.md)
 - [Zone 2 et endurance](sport/zone-2-et-endurance.md)
 - [HIIT, zone 5 et VO2max](sport/hiit-et-zone-5-vo2max.md)
 - [Entraînement de puissance et vitesse](sport/entrainement-de-puissance-et-vitesse.md)

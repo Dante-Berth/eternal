@@ -45,7 +45,7 @@ Voir [protocole débutant](../protocoles/protocole-debutant.md) et [alimentation
 ## Erreurs fréquentes
 - Juger une stratégie sur les CK : c'est un marqueur biologique, pas la sensation ni la performance suivante [A].
 - Empiler antioxydants (vitamine E, etc.) : aucun bénéfice démontré sur la récupération [A].
-- Ignorer le sommeil et l'apport calorique/protéique global : non étudiés ici [?], mais prérequis logiques à toute « astuce ».
+- Ignorer le sommeil et l'apport calorique/protéique global : non étudiés ici [?], mais prérequis logiques à toute « astuce » ; voir [sommeil et croissance musculaire](../../mode-de-vie/sport/sommeil-recuperation-et-croissance-musculaire.md) et [prise de masse et déficit](../../mode-de-vie/nutrition/prise-de-masse-surplus-calorique-et-recomposition.md).
 
 ## Mythes marketing démontés
 - **« La créatine accélère la récupération musculaire »** : une méta-analyse d'essais randomisés ne trouve aucun effet sur force, courbatures, amplitude ou inflammation, et seulement CK↓ à 48 h ; une autre conclut favorablement mais signale forte hétérogénéité [A, contradictoire]. Son intérêt prouvé est ailleurs (performance), non traité ici.

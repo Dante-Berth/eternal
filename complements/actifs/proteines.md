@@ -19,6 +19,8 @@ sources_verifiees: partielle
 
 **Réserve** : une méta-analyse bayésienne (75 études, 1206 athlètes, PMID 41433039) trouve que tous les effets significatifs viennent d'essais à énergie non appariée : le bénéfice peut venir des calories/protéines totales, pas de la poudre [A]. Voir [alimentation](../../recuperation/actifs/alimentation.md).
 
+Voir aussi : [prise de masse, surplus calorique et recomposition](../../mode-de-vie/nutrition/prise-de-masse-surplus-calorique-et-recomposition.md) (apport total, déficit, répartition en repas).
+
 ## Mécanisme
 Fourniture d'acides aminés pour la réparation et la synthèse musculaire. L'hypothèse « la whey stimule plus la synthèse protéique aiguë grâce à sa teneur en leucine » est admise par les auteurs d'une méta-analyse, mais les essais longs (≥ 6 semaines) ne montrent pas de supériorité sur la masse maigre ni la force (PMID 29722584) [A]. Le lien entre synthèse aiguë et gain à long terme reste une inférence [?].
 

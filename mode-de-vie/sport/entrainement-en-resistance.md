@@ -65,7 +65,7 @@ Voir [protéines](../../complements/actifs/proteines.md). Réseau de méta-analy
 ## Quand consulter
 Douleur thoracique, syncope, essoufflement anormal, douleur articulaire persistante, urines foncées après effort intense (rhabdomyolyse), maladie cardiovasculaire ou ostéoporose connue avant de charger lourd.
 
-Voir aussi : [sarcopénie](../../longevite/conditions/sarcopenie.md).
+Voir aussi : [sarcopénie](../../longevite/conditions/sarcopenie.md) · [hypertrophie : volume, échec, charge, tempo, repos](hypertrophie-volume-frequence-et-proximite-de-lechec.md) · [prise de masse et surplus calorique](../nutrition/prise-de-masse-surplus-calorique-et-recomposition.md) · [sommeil et croissance musculaire](sommeil-recuperation-et-croissance-musculaire.md).
 
 ## Sources
 - PMID 35234025 : Coletti C et al., Eur J Transl Myol 2022, [DOI](https://doi.org/10.4081/ejtm.2022.10416) (revue, réinnervation).
