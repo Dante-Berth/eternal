@@ -12,6 +12,7 @@
 - [Finastéride](actifs/finasteride.md)
 - [Dutastéride](actifs/dutasteride.md)
 - [Minoxidil oral](actifs/minoxidil-oral.md)
+- [Biotine](actifs/biotine.md)
 - [Kétoconazole](actifs/ketoconazole.md)
 - [Caféine topique](actifs/cafeine-topique.md)
 - [Romarin](actifs/romarin.md)
