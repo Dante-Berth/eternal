@@ -50,7 +50,7 @@ sources_verifiees: partielle
 - « Remplace la trétinoïne » : non comparé [?].
 
 ## Produits notables (liens vers /produits)
-Aucune fiche produit à ce jour.
+- [Sérum concentré Bakuchiol (Aroma-Zone)](../produits/aroma-zone-serum-bakuchiol.md) : 1 % déclaré, 7,95 € les 30 ml, preuve [B] sur l'actif (pas sur le produit).
 
 Voir aussi : [rétinoïdes](retinoides.md), [vitamine C](vitamine-c.md), [niacinamide](niacinamide.md), [protection solaire](protection-solaire.md).
 

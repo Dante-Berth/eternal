@@ -22,6 +22,9 @@
 - [Photoderm Aquafluide SPF50 (Bioderma)](produits/bioderma-photoderm-aquafluide-spf50.md)
 - [Intense Protect SPF50 (Avène)](produits/avene-intense-protect-spf50.md)
 - [Différine adapalène 0,1 %](produits/differine-adapalene-0-1.md)
+- [Cutacnyl 5 % (peroxyde de benzoyle)](produits/cutacnyl-peroxyde-de-benzoyle-5.md)
+- [Epiduo 0,1 %/2,5 % (adapalène + peroxyde de benzoyle)](produits/epiduo-adapalene-peroxyde-0-1-2-5.md)
+- [Sérum concentré Bakuchiol (Aroma-Zone)](produits/aroma-zone-serum-bakuchiol.md)
 - [Nivea Sun Protect & Hydrate SPF 50 (SPF bon marché)](produits/nivea-sun-protect-hydrate-spf50.md)
 - [Medik8 Crystal Retinal 3](produits/medik8-crystal-retinal-3.md)
 - [Effederm trétinoïne 0,05 %](produits/effederm-tretinoine-0-05.md)
@@ -44,6 +47,10 @@
 1. Effederm 0,05 % (trétinoïne) : seule preuve [A] avec plusieurs grands essais, 3,39 € le tube, ordonnance, hors AMM pour l'anti-âge.
 2. Différine 0,1 % (adapalène) : preuve [B], mieux toléré, 4,82 €, ordonnance.
 3. La Roche-Posay Rétinol B3 : sans ordonnance, preuve [B] sur d'autres formules, dose non déclarée, 15-18 €/mois.
+
+**Acné (peroxyde de benzoyle)** (hors anti-âge ; actif [A, faible certitude])
+1. Epiduo 0,1 %/2,5 % : association la mieux classée [A], mais prix libre non vérifié [?], non remboursé, grossesse contre-indiquée.
+2. Cutacnyl 5 % : peroxyde seul [A], 3,16 € remboursé à 30 %, ordonnance ; la plus économique, sans gain démontré du 5 % sur le 2,5 %.
 
 **Vitamine C**
 1. Geek & Gorgeous C-Glow : même trio que la formule testée chez l'humain, 4-5 €/mois.

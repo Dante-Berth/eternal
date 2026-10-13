@@ -51,7 +51,9 @@ sources_verifiees: partielle
 - « Les probiotiques font aussi bien » : 5 RCT, 332 patients, aucune réduction significative des lésions face au placebo ou au peroxyde (PMID 41853869).
 
 ## Produits notables (liens vers /produits)
-Aucune fiche produit sur le peroxyde seul ; voir [Différine adapalène 0,1 %](../produits/differine-adapalene-0-1.md) pour l'association possible.
+- [Cutacnyl 5 %](../produits/cutacnyl-peroxyde-de-benzoyle-5.md) : peroxyde seul, ordonnance, 3,16 € remboursé à 30 %.
+- [Epiduo 0,1 %/2,5 %](../produits/epiduo-adapalene-peroxyde-0-1-2-5.md) : association adapalène + peroxyde, prix libre non remboursé.
+- Association libre possible avec [Différine adapalène 0,1 %](../produits/differine-adapalene-0-1.md).
 
 Voir aussi : [rétinoïdes](retinoides.md), [AHA et BHA](aha-bha.md), [acide azélaïque](acide-azelaique.md).
 
