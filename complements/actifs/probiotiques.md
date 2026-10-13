@@ -56,6 +56,8 @@ Aucune fiche produit à ce jour.
 
 Voir aussi : [dépression](../../sante-mentale-et-stress/conditions/depression.md), [anxiété](../../sante-mentale-et-stress/conditions/anxiete.md), [alimentation](../../mode-de-vie/alimentation.md).
 
+Voir aussi : [aliments fermentés (yaourt, kéfir, kimchi)](../../mode-de-vie/nutrition/aliments-fermentes-kefir-yaourt-kimchi.md).
+
 ## Sources
 1. Goodman C et al. *BMJ Open* 2021 — PMID 34385227 — [DOI](https://doi.org/10.1136/bmjopen-2020-043054)
 2. Hempel S et al. *JAMA* 2012 — PMID 22570464 — [DOI](https://doi.org/10.1001/jama.2012.3507)

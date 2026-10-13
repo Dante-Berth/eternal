@@ -1,0 +1,68 @@
+---
+titre: "Cacao et chocolat noir"
+type: actif
+categorie: mode-de-vie
+cibles: [coeur-metabolisme, cerveau]
+preuve_globale: A
+statut_fr: aliment
+derniere_maj: 2026-10-14
+sources_verifiees: partielle
+---
+# Cacao et chocolat noir
+
+## TL;DR
+- **Les flavanols du cacao baissent un peu la tension, de façon cohérente mais petite.** Cochrane (35 essais, 40 comparaisons, 1 804 participants surtout sains, durée moyenne 9 semaines) : systolique -1,76 mmHg (-3,09 à -0,43), diastolique -1,76 (-2,57 à -0,94) ; environ -4 mmHg en systolique chez les hypertendus ; preuve de certitude modérée ; l'exclusion des essais d'auteurs employés par l'industrie réduit un peu l'effet [A] (PMID 28439881). Une mise à jour 2026 (25 essais, n=1 167) trouve systolique -2,73 mmHg, diastolique -1,85, dilatation flux-dépendante +1,31 point de pourcentage [A] (PMID 42679502).
+- **Le seul grand essai sur les événements cliniques est négatif sur son critère principal.** COSMOS (21 442 adultes âgés, extrait de cacao 500 mg de flavanols/j dont 80 mg d'épicatéchine, suivi médian 3,6 ans) : événements CV totaux HR 0,90 (0,78-1,02), non significatif ; mortalité CV HR 0,73 (0,54-0,98) ; mortalité toutes causes HR 0,89 (0,77-1,03) ; analyse per-protocole HR 0,85 (0,72-0,99) [B, ECR unique n=21 442, critère principal négatif] (PMID 35294962).
+- **Cognition** : 16 ECR (n=2 847) de chocolat noir ou cacao : test TMT-B -13,1 s (-17,73 à -8,47), fluence verbale +3,15 ; MMSE sans effet ; 8 études sur 16 avec effet sur au moins un domaine ; effet plus net à ≥ 500 mg de flavanols/j et ≥ 8 semaines [A] (PMID 42641106). Voir aussi [alimentation et cerveau](../../cerveau/actifs/alimentation.md).
+- **Cohortes** : plus de chocolat, mortalité plus basse (ATBC, 27 111 hommes, 30 ans) et risque CV un peu plus bas (par 5 g/j RR 0,98) [B] (PMID 35460393). Association, avec biais possible (mangeurs de chocolat plus sains).
+- **Piège : la tablette du commerce n'est pas l'extrait standardisé des essais**, et peut apporter des métaux lourds (voir Sécurité).
+
+## Mécanisme
+Hypothèse : les flavanols augmentent la formation d'oxyde nitrique endothélial et la vasodilatation (rappelée dans la Cochrane, PMID 28439881) ; cohérent avec la hausse de la dilatation flux-dépendante dans la méta-analyse de 2026 (PMID 42679502), qui reste un marqueur. Dans la cohorte ATBC, 4,3 % de l'association avec la mortalité passerait par la baisse de tension (analyse de médiation) [B] (PMID 35460393).
+
+## Preuves par indication
+| Question | Résultat | Preuve |
+|---|---|---|
+| Tension artérielle | Cochrane 2017 : SBP -1,76, DBP -1,76 mmHg ; hypertendus SBP ≈ -4 mmHg ; hétérogénéité non expliquée, certitude abaissée à modérée (PMID 28439881) ; mise à jour 2026 : SBP -2,73, DBP -1,85 (PMID 42679502) | [A] |
+| Fonction vasculaire | FMD +1,31 pt (1,04-1,59), vitesse d'onde de pouls -0,20 m/s (PMID 42679502) | [A, critères intermédiaires] |
+| Événements CV, extrait de cacao | COSMOS : CV total HR 0,90 (0,78-1,02), mortalité CV HR 0,73 (0,54-0,98) ; per-protocole HR 0,85 (0,72-0,99) ; pas de problème de sécurité (PMID 35294962) | [B, ECR unique, critère principal négatif] |
+| Cognition | TMT-A -4,51 s, TMT-B -13,1 s, fluence verbale +3,15 (PMID 42641106) ; adultes sains : temps de fonction exécutive réduit, 7 essais, hétérogénéité (PMID 37211619) | [A, fragile] |
+| Mortalité, cohortes | ATBC : HR 0,88-0,91 selon la catégorie vs la plus basse, mortalité CV -13 %, cancer -12 % ; méta-analyse (908 390 personnes) : risque CV par 5 g/j RR 0,98 (PMID 35460393) | [B] |
+| Photoprotection de la peau, LDL, humeur | essais contradictoires ou non lus dans cette fiche [?] (voir [alimentation et peau](../../peau/actifs/alimentation.md)) | [?] |
+
+## Concentrations étudiées vs concentrations vendues
+- **Cochrane** : 30 à 1 218 mg de flavanols (moyenne 670 mg) dans 1,4 à 105 g de produits du cacao par jour (PMID 28439881). **Méta-analyse 2026** : 10,6 à 1 680 mg/j (PMID 42679502). **COSMOS** : 500 mg de flavanols dont 80 mg d'épicatéchine en extrait standardisé (PMID 35294962). **Cognition** : effet plus net à ≥ 500 mg/j et ≥ 8 semaines (PMID 42641106).
+- **Vendu** : la plupart des chocolats n'indiquent pas leur teneur en flavanols ; elle dépend de la variété, de la fermentation, du procédé (« dutching ») ; non vérifiée sur les produits français [?]. Un pourcentage de cacao élevé ne donne pas la teneur en flavanols [?].
+
+## Formes disponibles et statut
+- Aliment (chocolat noir, poudre de cacao, nibs). Extraits de cacao standardisés : compléments alimentaires ; statut et allégations autorisées non consultés [?].
+- **Teneur maximale en cadmium (règlement (UE) 2023/915)** : chocolat avec ≥ 50 % de matière sèche de cacao : 0,80 mg/kg ; chocolat < 50 % de cacao : 0,30 mg/kg ; poudre de cacao vendue au consommateur : 0,60 mg/kg (EUR-Lex, consulté le 2026-10-14).
+
+## Sécurité, interactions, incompatibilités
+- **Métaux lourds** : sur 72 produits cacaotés américains (2014-2022), 43 % dépassaient la limite californienne (Prop 65) pour le plomb et 35 % pour le cadmium, 0 % pour l'arsenic ; médianes sous les limites, avec des valeurs aberrantes ; **les produits « bio » étaient plus souvent plus riches en plomb et cadmium** ; plusieurs portions par jour cumulées à d'autres sources peuvent dépasser les limites [B, une série de produits américains] (PMID 39144282). Données sur le marché français : non recherchées [?].
+- **Sucre, calories, graisses saturées** : l'effet du chocolat à 70-85 % vs 50 % sur le poids ou la glycémie : non recherché [?].
+- **Théobromine, caféine, sommeil, anxiété** : teneurs non extraites ; voir [caféine](../../cerveau/actifs/cafeine.md) [?].
+- Interactions médicamenteuses : non recherchées [?]. Effets indésirables du cacao dans la Cochrane : troubles digestifs et nausées chez 1 % des participants sous cacao vs 0,4 % sous contrôle [A] (PMID 28439881).
+
+## Produits notables
+Fiche d'aliment générique, aucun produit fiché.
+
+## Mythes marketing démontés
+- **« Le chocolat noir protège le cœur »** : -2 mmHg en moyenne [A] (PMID 28439881) ; COSMOS négatif sur le critère principal [B] (PMID 35294962) ; cohortes : association [B] (PMID 35460393). Vrai pour des flavanols à dose précise, pas pour une tablette quelconque [M].
+- **« Plus le pourcentage de cacao est élevé, plus il y a de flavanols »** : la teneur en flavanols n'est pas déduite du pourcentage [?].
+- **« Le chocolat bio est plus sain »** : dans une série de 72 produits, les « bio » avaient plus de plomb et de cadmium [B] (PMID 39144282).
+- **« Le chocolat améliore la mémoire »** : effets sur des tests précis (TMT, fluence), pas sur le MMSE [A, fragile] (PMID 42641106).
+
+Voir aussi : [alimentation : synthèse](../alimentation.md) · [alimentation et cerveau](../../cerveau/actifs/alimentation.md) · [tension artérielle](../../cardio-metabolique/conditions/tension-arterielle.md) · [thé et santé](../../complements/actifs/the-et-sante.md) · [caféine](../../cerveau/actifs/cafeine.md).
+
+## Sources
+- PMID 28439881 — Ried et al., *Cochrane Database Syst Rev* 2017 (cacao et tension). doi:10.1002/14651858.CD008893.pub3
+- PMID 42679502 — Sakuda et al., *J Nutr Health Aging* 2026 (flavanols, tension et fonction vasculaire). doi:10.1016/j.jnha.2026.100966
+- PMID 35294962 — Sesso et al., *Am J Clin Nutr* 2022 (COSMOS, extrait de cacao). doi:10.1093/ajcn/nqac055
+- PMID 42641106 — Arabpour et al., *Nutr Rev* 2026 (cacao et cognition, 16 ECR). doi:10.1093/nutrit/nuaf286
+- PMID 37211619 — Shateri et al., *Phytother Res* 2023 (chocolat, adultes sains). doi:10.1002/ptr.7896
+- PMID 35460393 — Zhao et al., *Eur J Epidemiol* 2022 (chocolat et mortalité, ATBC). doi:10.1007/s10654-022-00858-5
+- PMID 39144282 — Hands et al., *Front Nutr* 2024 (72 produits, métaux lourds). doi:10.3389/fnut.2024.1366231
+- Règlement (UE) 2023/915, annexe (EUR-Lex, consulté le 2026-10-14).
+
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

@@ -13,6 +13,22 @@ Leviers transversaux, qui servent toutes les catégories. Trois fiches de synth�
 - [Vitamines : aliments et absorption](nutrition/vitamines-aliments-et-absorption.md)
 - [Prise de masse : surplus calorique, recomposition, protéines et déficit](nutrition/prise-de-masse-surplus-calorique-et-recomposition.md)
 
+## Nutrition : aliments
+Café et thé : voir [caféine](../cerveau/actifs/cafeine.md) et [thé et santé](../complements/actifs/the-et-sante.md).
+- [Huile d'olive vierge extra](nutrition/huile-olive-vierge-extra.md)
+- [Noix et fruits à coque](nutrition/noix-et-fruits-a-coque.md)
+- [Baies, myrtilles et anthocyanes](nutrition/baies-myrtilles-et-anthocyanes.md)
+- [Crucifères (brocoli, chou) et sulforaphane](nutrition/cruciferes-brocoli-et-sulforaphane.md)
+- [Champignons comestibles et ergothionéine](nutrition/champignons-et-ergothioneine.md)
+- [Poissons gras : oméga-3 alimentaires, mercure et polluants](nutrition/poissons-gras-omega-3-et-mercure.md)
+- [Légumineuses](nutrition/legumineuses.md)
+- [Aliments fermentés (yaourt, kéfir, kimchi, choucroute)](nutrition/aliments-fermentes-kefir-yaourt-kimchi.md)
+- [Cacao et chocolat noir](nutrition/cacao-et-chocolat-noir.md)
+- [Œufs](nutrition/oeufs.md)
+- [Ail et oignon](nutrition/ail-et-oignon.md)
+- [Grenade](nutrition/grenade.md)
+- [Betterave et nitrates alimentaires](nutrition/betterave-et-nitrates.md)
+
 ## Sport : choisir
 - [Types de sports : comparatif](sport/types-de-sports.md)
 - [Tier list des sports pour la longévité](sport/tier-list-sports-longevite.md)

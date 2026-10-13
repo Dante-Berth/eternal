@@ -52,6 +52,8 @@ Bêta-carotène chez les fumeurs, vitamine E à forte dose, vitamine A à forte 
 ## Produits notables
 Voir [EGCG et thé vert](../../complements/actifs/egcg-et-extraits-de-the-vert.md), [astaxanthine](../../complements/actifs/astaxanthine.md), [thé et santé](../../complements/actifs/the-et-sante.md), [alimentation, synthèse](../alimentation.md).
 
+Voir aussi : [baies et anthocyanes](baies-myrtilles-et-anthocyanes.md) · [crucifères et sulforaphane](cruciferes-brocoli-et-sulforaphane.md) · [grenade](grenade.md) · [cacao](cacao-et-chocolat-noir.md) · [champignons et ergothionéine](champignons-et-ergothioneine.md).
+
 ## Sources
 - PMID 22419320 — Bjelakovic et al., Cochrane Database Syst Rev 2012 (78 ECR, n=296 707).
 - PMID 40621159 — Tabatabaei et al., J Cancer Prev 2025.

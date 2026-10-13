@@ -104,6 +104,8 @@ Voir aussi : [ApoB, lipides et statines](../../cardio-metabolique/conditions/apo
 
 À voir aussi : [Stress chronique et cortisol](../../sante-mentale-et-stress/conditions/stress-chronique-et-cortisol.md) · [Dépression](../../sante-mentale-et-stress/conditions/depression.md) · [Vue : DMLA et cataracte](../../sens-et-bouche/conditions/vue-dmla-et-cataracte.md).
 
+Voir aussi : [poissons gras, oméga-3 alimentaires et mercure](../../mode-de-vie/nutrition/poissons-gras-omega-3-et-mercure.md).
+
 ## Sources
 - PMID 32114706 — Abdelhamid AS et al., *Cochrane Database Syst Rev* 2020 (prévention cardiovasculaire). doi:10.1002/14651858.CD003177.pub5
 - PMID 34612056 — Gencer B et al., *Circulation* 2021 (fibrillation atriale). doi:10.1161/CIRCULATIONAHA.121.055654

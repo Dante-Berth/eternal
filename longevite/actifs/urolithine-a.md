@@ -65,6 +65,8 @@ Aucune fiche produit dans ce repo à ce jour.
 
 Voir aussi : [mitochondries et vieillissement](../conditions/mitochondries.md).
 
+Voir aussi : [grenade](../../mode-de-vie/nutrition/grenade.md) (source d'ellagitanins, production d'urolithines variable selon le microbiote).
+
 ## Sources
 - PMID 32694802, Andreux PA et al., « The mitophagy activator urolithin A is safe and induces a molecular signature of improved mitochondrial and cellular health in humans », 2019 (résumé relu).
 - PMID 35050355, Liu S et al., « Effect of Urolithin A Supplementation on Muscle Endurance and Mitochondrial Health in Older Adults », JAMA Netw Open 2022 (résumé relu).

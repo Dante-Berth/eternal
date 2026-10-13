@@ -116,6 +116,8 @@ Sources : BDPM (base-donnees-publique.medicaments.gouv.fr), fiches de spécialit
 
 Voir aussi : [Stress chronique et cortisol](../../sante-mentale-et-stress/conditions/stress-chronique-et-cortisol.md) · [Audition et perte auditive](../../sens-et-bouche/conditions/audition-et-perte-auditive.md).
 
+Voir aussi, aliments étudiés : [betterave et nitrates](../../mode-de-vie/nutrition/betterave-et-nitrates.md) · [cacao](../../mode-de-vie/nutrition/cacao-et-chocolat-noir.md) · [ail et oignon](../../mode-de-vie/nutrition/ail-et-oignon.md) · [grenade](../../mode-de-vie/nutrition/grenade.md) · [légumineuses](../../mode-de-vie/nutrition/legumineuses.md).
+
 ## Sources
 - PMID 26724178 — Ettehad D et al., *Lancet* 2016. doi:10.1016/S0140-6736(15)01225-8 (résumé relu).
 - PMID 33933205 — Blood Pressure Lowering Treatment Trialists' Collaboration, *Lancet* 2021. doi non relevé dans la sortie ; titre « Pharmacological blood pressure lowering for primary and secondary prevention of cardiovascular disease across different levels of blood pressure » (résumé relu).

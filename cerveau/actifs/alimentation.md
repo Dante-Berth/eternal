@@ -64,6 +64,8 @@ Aliments libres. Multivitamines : compléments alimentaires. Statut AMA : non co
 - « Chocolat = cerveau » : vrai pour des flavanols à dose précise, pas pour une tablette quelconque [M].
 - « Un verre de vin protège » : observationnel, fragile [B].
 
+Voir aussi, fiches par aliment : [huile d'olive](../../mode-de-vie/nutrition/huile-olive-vierge-extra.md) · [noix](../../mode-de-vie/nutrition/noix-et-fruits-a-coque.md) · [baies](../../mode-de-vie/nutrition/baies-myrtilles-et-anthocyanes.md) · [poissons gras](../../mode-de-vie/nutrition/poissons-gras-omega-3-et-mercure.md) · [champignons](../../mode-de-vie/nutrition/champignons-et-ergothioneine.md) · [cacao](../../mode-de-vie/nutrition/cacao-et-chocolat-noir.md).
+
 ## Sources
 PMID 39797935 (Fekete 2025), 41259881 (Zuliani 2025), 37105521 (Huang 2023), 42233196 (HRS 2026), 42040885 (Australie 2026), 42641106 (Nutr Rev 2026), 37211619 (Phytother Res 2023), 39054894 (Food Funct 2024), 41687346 (J Epidemiol Popul Health 2026), 41376207 (Intern Med J 2025), 38244989 (Am J Clin Nutr 2024, COSMOS), 40355028.
 

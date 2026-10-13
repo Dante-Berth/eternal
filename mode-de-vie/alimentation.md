@@ -41,7 +41,7 @@ Quatre fiches détaillent l'alimentation par objectif : [cerveau](../cerveau/act
 | Protéines au petit-déjeuner chez le senior | pas d'amélioration de masse ou de force, preuve très incertaine (PMID 42502805) | [A, faible certitude] |
 | Protéines + entraînement en force | effet sur la masse maigre démontré, mais petit (voir [exercice physique](exercice-physique.md)) | [A] |
 
-Limite : l'étude PREDIMED (essai fondateur du régime méditerranéen) n'a pas pu être retrouvée par le moteur de recherche ; elle n'est donc pas citée [?]. L'adhésion au régime dans les cohortes va de pair avec d'autres comportements sains.
+PREDIMED (essai fondateur du régime méditerranéen enrichi en huile d'olive vierge extra ou en noix, 7 447 personnes à haut risque CV) : événements CV majeurs HR 0,69 (0,53-0,91) avec l'huile et HR 0,72 (0,54-0,95) avec les noix vs régime pauvre en graisses ; publication de 2013 retirée pour déviations de protocole, ré-analysée en 2018 [B, ECR unique n=7447] (PMID 29897866) ; détail dans [huile d'olive](nutrition/huile-olive-vierge-extra.md) et [noix](nutrition/noix-et-fruits-a-coque.md). L'adhésion au régime dans les cohortes va de pair avec d'autres comportements sains.
 
 ## Ce que les données autorisent concrètement
 Une direction, pas une liste d'aliments miracles [B] :
@@ -51,6 +51,10 @@ Une direction, pas une liste d'aliments miracles [B] :
 - sportif avec séances rapprochées : glucides d'abord, protéines pour l'apport total de la journée (voir [alimentation et récupération](../recuperation/actifs/alimentation.md)).
 
 Commencer à boire de l'alcool « pour le cerveau » : aucune base, l'association protectrice est observationnelle et sujette à la causalité inverse [B].
+
+## Fiches par aliment
+Détail des quantités étudiées, des risques et du marketing, aliment par aliment (cohortes : association ≠ causalité) :
+[huile d'olive vierge extra](nutrition/huile-olive-vierge-extra.md) · [noix et fruits à coque](nutrition/noix-et-fruits-a-coque.md) · [baies et anthocyanes](nutrition/baies-myrtilles-et-anthocyanes.md) · [crucifères et sulforaphane](nutrition/cruciferes-brocoli-et-sulforaphane.md) · [champignons et ergothionéine](nutrition/champignons-et-ergothioneine.md) · [poissons gras, oméga-3 et mercure](nutrition/poissons-gras-omega-3-et-mercure.md) · [légumineuses](nutrition/legumineuses.md) · [aliments fermentés](nutrition/aliments-fermentes-kefir-yaourt-kimchi.md) · [cacao et chocolat noir](nutrition/cacao-et-chocolat-noir.md) · [œufs](nutrition/oeufs.md) · [ail et oignon](nutrition/ail-et-oignon.md) · [grenade](nutrition/grenade.md) · [betterave et nitrates](nutrition/betterave-et-nitrates.md). Boissons : [café et caféine](../cerveau/actifs/cafeine.md), [thé](../complements/actifs/the-et-sante.md).
 
 Voir aussi : [sémaglutide et GLP-1](../longevite/actifs/semaglutide-et-glp1.md).
 
@@ -76,5 +80,6 @@ Voir aussi : [Tension artérielle](../cardio-metabolique/conditions/tension-arte
 - PMID 24970388 — Mogollon J.A. et al., *Nutr J* 2014 (flavanols et photoprotection). doi:10.1186/1475-2891-13-66
 - PMID 41376207 — Zhang et al., *Intern Med J* 2025 (alcool et démence). doi:10.1111/imj.70288
 - PMID 42233196 — Lee et al., *Am J Public Health* 2026 (ultra-transformés et démence). doi:10.2105/AJPH.2026.308505
+- PMID 29897866 — Estruch et al., *N Engl J Med* 2018 (PREDIMED, publication corrigée). doi:10.1056/NEJMoa1800389
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
