@@ -74,7 +74,8 @@ Lecture : la spironolactone est un traitement plausible et très utilisé, mais 
 - **« Version topique sans effets secondaires »** : une revue conclut à moins d'effets indésirables en topique, mais sur de petites études hétérogènes, sans spécialité autorisée en France [B] (PMID 36923692).
 
 ## Produits notables
-Médicament sur ordonnance, à discuter avec un médecin. Aucune fiche produit : aucun produit autorisé dans cette indication, et le choix d'un générique relève du prescripteur.
+Médicament sur ordonnance, à discuter avec un médecin. Aucun produit autorisé dans cette indication (usage hors AMM) ; le choix d'un générique relève du prescripteur.
+- [Aldactone 25 mg](../produits/aldactone-25-mg-comprime.md) : spécialité de référence (Pfizer), boîte de 30 à 3,63 € hors honoraire (BDPM, 2026-10-13).
 
 ## Sources
 - PMID 15787815 — Sinclair R., Wewerinke M., Jolley D., *Br J Dermatol* 2005, antiandrogènes oraux. doi:10.1111/j.1365-2133.2005.06218.x

@@ -46,7 +46,9 @@ sources_verifiees: partielle
 - « Plus la dose est forte, mieux c'est » : aucune donnée dose-réponse lue pour les cheveux [?] ; l'interférence avec les analyses est, elle, documentée (PMID 36889777).
 
 ## Produits notables (liens vers /produits)
-Aucune fiche produit à ce jour.
+- [Vitavea Biotine 10 000 µg](../produits/vitavea-biotine-10000-ug-gelule.md) : 10 mg par gélule, 6-7 €/mois (prix relevés le 2026-10-13).
+- [Solgar Biotine 1000 µg](../produits/solgar-biotine-1000-ug-gelule.md) : 1 mg par gélule, 6-7 €/mois (prix relevés le 2026-10-13).
+- Les pages marchandes lues ne mentionnent pas l'interférence avec les analyses [?].
 
 Voir aussi : [minoxidil](minoxidil.md), [finastéride](finasteride.md), [fer et ferritine](../../complements/actifs/fer-et-ferritine.md), [zinc](../../complements/actifs/zinc.md).
 

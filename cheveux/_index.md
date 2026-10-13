@@ -32,6 +32,9 @@
 - [Minoxidil Bailleul 2 %](produits/minoxidil-bailleul-2-solution.md)
 - [Finastéride Zydus 1 mg](produits/finasteride-zydus-1mg-comprime.md)
 - [Kétoconazole Viatris 2 %](produits/ketoconazole-viatris-2-gel-sachet.md)
+- [Aldactone 25 mg (spironolactone, hors AMM)](produits/aldactone-25-mg-comprime.md)
+- [Vitavea Biotine 10 000 µg](produits/vitavea-biotine-10000-ug-gelule.md)
+- [Solgar Biotine 1000 µg](produits/solgar-biotine-1000-ug-gelule.md)
 
 ## Top 3 preuve/prix (produits)
 1. [Minoxidil Cooper 5 %](produits/minoxidil-cooper-5-solution.md) : actif [A] à la dose la plus étudiée chez l'homme, 5-8 €/mois.
