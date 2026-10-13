@@ -34,12 +34,14 @@ sources_verifiees: partielle
 - Les essais utilisent surtout 4 % (PMID 39673630, PMID 41149049, PMID 40590795). Durées et schémas : non extraits [?].
 
 ## Formes disponibles et statut de chacune
-- Préparations dermatologiques à 4 % dans les essais ; dans la formule de Kligman, associée à un rétinoïde et à un corticoïde. Statut en France/UE (cosmétique interdit ou non, préparation magistrale, médicament) : non consulté dans CosIng/ANSM [?]. À vérifier avant tout achat en ligne.
+- Préparations dermatologiques à 4 % dans les essais ; dans la formule de Kligman, associée à un rétinoïde et à un corticoïde.
+- **Cosmétique : interdite dans l'UE.** L'hydroquinone figure à l'annexe II (substances interdites) du règlement (CE) 1223/2009, entrée 1339, avec une exception renvoyant à l'entrée 14 de l'annexe III ; le règlement (UE) 2021/1099 y a ajouté la désoxyarbutine (entrée 1657) parce qu'elle libère de l'hydroquinone (texte du règlement consulté via le Journal officiel de l'UE republié, 2026-10-13). Un produit « éclaircissant » du commerce qui en contient est donc non conforme ; la DGDDI a retiré 253 références de produits éclaircissants en 2022, dont plusieurs pour hydroquinone (sante.fr, « Produits à visée éclaircissante », consulté le 2026-10-13).
+- Usage médical (préparation prescrite) : cadre exact (préparation magistrale, ANSM) non vérifié [?].
 
 ## Sécurité, interactions, incompatibilités
 - Ochronose exogène et toxicité mélanocytaire sur usage prolongé (PMID 39685940, PMID 39673630) [A, citée en introduction].
 - Irritation sous hydroquinone similaire à celle de la cystéamine (PMID 39673630).
-- Grossesse, absorption systémique, produits non contrôlés du marché parallèle : non documentés ici [?].
+- Produits éclaircissants du marché parallèle : l'hydroquinone y est parfois ajoutée en secret, ainsi que du mercure, d'après la DGCCRF (sante.fr). Grossesse et absorption systémique : non documentées ici [?].
 - Le mélasma est photodépendant : [protection solaire](protection-solaire.md) indispensable.
 
 ## Mythes marketing démontés
@@ -52,6 +54,7 @@ Aucune fiche produit à ce jour.
 Voir aussi : [acide tranexamique](acide-tranexamique.md), [rétinoïdes](retinoides.md), [acide azélaïque](acide-azelaique.md), [vitamine C](vitamine-c.md), [protection solaire](protection-solaire.md).
 
 ## Sources
+5. Règlement (UE) 2021/1099, annexe II du règlement (CE) 1223/2009 — https://boe.gob.es/doue/2021/238/L00029-00031.pdf (consulté le 2026-10-13) ; sante.fr, Produits à visée éclaircissante — https://www.sante.fr/produits-visee-eclaircissante (consulté le 2026-10-13)
 1. Mawu FO, Christopher PM. *Arch Dermatol Res* 2024 — PMID 39673630 — [DOI](https://doi.org/10.1007/s00403-024-03571-3)
 2. Wu BQ et al. *J Clin Med* 2024 — PMID 39685940 — [DOI](https://doi.org/10.3390/jcm13237483)
 3. Leung JH et al. *Diseases* 2025 — PMID 41149049 — [DOI](https://doi.org/10.3390/diseases13100316)
