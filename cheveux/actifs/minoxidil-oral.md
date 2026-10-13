@@ -44,6 +44,7 @@ sources_verifiees: partielle
 - **Hypertrichose** : effet le plus fréquent, jusqu'à 49 % à 5 mg (PMID 38598226) et 15,1 % dans une cohorte de 1 404 patients (PMID 33639244, citée dans [minoxidil](minoxidil.md)) [B].
 - **Tension et cœur** : voir TL;DR ; céphalées (20 %), étourdissements (15 %), œdèmes des pieds (5 %) dans un ECR de 25 patients sous oral [B] (PMID 39954138).
 - **Péricardite / épanchement** : cas rapportés ; un cas sous 5 mg/j s'est révélé être un angiosarcome cardiaque, donc la causalité du minoxidil n'est pas toujours établie [B, cas clinique] (PMID 42626648). Signal FAERS à interpréter comme hypothèse, pas comme incidence [B] (PMID 41901041).
+- **Association à la spironolactone chez la femme** : fréquente, étudiée surtout en rétrospectif ; effets indésirables chez 37,7 %, risque orthostatique accru par d'autres médicaments modifiant la tension [B] (voir [spironolactone](spironolactone.md)).
 - **Contre-indications probables et interactions** : cardiopathie, hypotension, autres antihypertenseurs, grossesse, allaitement : non sourcés dans cette session [?] ; à évaluer par le médecin.
 - **Populations à risque** : enfants (doses moyennes/élevées non sûres) [B] (PMID 38861138) ; femmes (hypertrichose faciale, effet cosmétique important) [B] (PMID 32516434).
 

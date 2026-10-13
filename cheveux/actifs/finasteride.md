@@ -12,7 +12,7 @@ sources_verifiees: partielle
 
 ## TL;DR
 - Homme 18-41 ans : efficace contre l'alopécie androgénétique (AGA) à 1 mg/j, effet maintenu sur 5 ans dans les essais du fabricant, alors que le placebo continue de perdre [A].
-- Femme : pas mieux que le placebo dans la revue Cochrane (qualité faible) [A, faible certitude], et contre-indiqué (risque pour un fœtus masculin).
+- Femme : pas mieux que le placebo dans la revue Cochrane (qualité faible) [A, faible certitude], et contre-indiqué (risque pour un fœtus masculin). Autre antiandrogène hors AMM chez la femme : [spironolactone](spironolactone.md).
 - Effets sexuels : en essais contrôlés, 1,9 à 6,7 % sous finastéride 1 mg vs 0,9 à 3,9 % sous placebo, surtout réversibles [A] ; des cas persistant après l'arrêt existent (RCP).
 - Idées suicidaires : effet indésirable confirmé par l'Europe (PRAC) pour le finastéride oral ; en France, carte patient dans la boîte et attestation annuelle d'information cosignée médecin-patient obligatoire depuis le 16/04/2026 (ANSM, consulté le 2026-10-03).
 - Topique (Fincrezo 0,25 % en spray, commercialisé depuis 2025) : efficacité proche de l'oral avec une exposition sanguine plus de 100 fois plus faible [B, ECR unique n=458] ; mêmes mesures de sécurité ANSM.
