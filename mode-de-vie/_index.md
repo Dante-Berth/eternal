@@ -22,6 +22,7 @@ Leviers transversaux, qui servent toutes les catégories. Trois fiches de synth�
 ## Sport : méthodes d'entraînement
 - [Entraînement en résistance](sport/entrainement-en-resistance.md)
 - [Exercices polyarticulaires](sport/exercices-polyarticulaires.md)
+- [Musculation et récepteurs androgéniques (testostérone, AR musculaire)](sport/musculation-et-recepteurs-androgeniques.md)
 - [Hypertrophie : volume, fréquence, proximité de l'échec, charge, tempo et repos](sport/hypertrophie-volume-frequence-et-proximite-de-lechec.md)
 - [Sommeil et croissance musculaire](sport/sommeil-recuperation-et-croissance-musculaire.md)
 - [Zone 2 et endurance](sport/zone-2-et-endurance.md)

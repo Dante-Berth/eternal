@@ -85,7 +85,7 @@ Volontairement non chiffré (règle 7). Deux faits seulement : (1) les consommat
 - **[Protéines](../../complements/actifs/proteines.md)** : en plus de l'entraînement, 49 essais (1 863 participants) : force +2,49 kg au 1RM, masse maigre +0,30 kg ; pas de gain supplémentaire au-delà d'environ 1,62 g/kg/j d'apport total [A, effet petit] (PMID 28698222).
 - **[Créatine](../../complements/actifs/creatine.md)** : chez l'adulte âgé qui s'entraîne en résistance, +1,37 kg de masse maigre (IC 95 % 0,97-1,76) vs placebo sur 22 essais [A] (PMID 29138605) ; voir la fiche pour les adultes jeunes.
 - **Sommeil, apport énergétique, progression sur plusieurs mois** : [exercice physique](../../mode-de-vie/exercice-physique.md), [sommeil](../../mode-de-vie/sommeil.md), [alimentation](../../mode-de-vie/alimentation.md).
-- **Sarcopénie / perte de muscle avec l'âge ou sous agonistes GLP-1** : [sarcopénie](../../longevite/conditions/sarcopenie.md) ; les molécules en développement (SARMs, anti-myostatine) restent expérimentales (PMID 40739991, PMID 41178728).
+- **Sarcopénie / perte de muscle avec l'âge ou sous agonistes GLP-1** : [sarcopénie](../../longevite/conditions/sarcopenie.md) ; les molécules en développement (SARMs, anti-myostatine) restent expérimentales (PMID 40739991, PMID 41178728) ; détail des anticorps anti-myostatine/activine : [inhibiteurs de la myostatine et de l'activine](../../longevite/actifs/inhibiteurs-de-la-myostatine-et-de-lactivine.md) ; testostérone circulante vs récepteurs androgéniques du muscle : [musculation et récepteurs androgéniques](../../mode-de-vie/sport/musculation-et-recepteurs-androgeniques.md).
 
 ## Produits notables
 Aucune fiche produit (règle 7 : jamais de produit injectable ou substance non autorisée).
