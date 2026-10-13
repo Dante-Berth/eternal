@@ -14,6 +14,7 @@ Substances non autorisées : mécanisme, état réel des preuves, risques et alt
 - [Épitalon](injectables/epitalon.md)
 - [Rétatrutide (marché gris)](injectables/retatrutide.md)
 - [Sécrétagogues de la GH (MK-677, ipamoréline, CJC-1295, sermoréline, tésamoréline)](injectables/secretagogues-gh.md)
+- [Hormone de croissance (somatropine) et sécrétagogues de la GH pour la prise de muscle](injectables/secretagogues-de-gh-et-hormone-de-croissance.md)
 - [Mélanotan I/II, afamélanotide, brémélanotide (PT-141)](injectables/melanotan-et-bremelanotide.md)
 - [Thymosine alpha-1 (thymalfasine)](injectables/thymosine-alpha-1.md)
 - [Selank et Semax](injectables/selank-et-semax.md)
