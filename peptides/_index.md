@@ -6,6 +6,9 @@
 - [Acétyl hexapeptide-8 (Argireline)](topiques/acetyl-hexapeptide-8.md)
 - [Peptides capillaires (Capixyl, Procapil) et Redensyl, Baicapil](topiques/peptides-capillaires.md)
 - [Syn-Ake (dipeptide diaminobutyroyl benzylamide)](topiques/syn-ake.md)
+- [Palmitoyl tripeptide-1 et -38 (Matrixyl 3000, Matrixyl Synthe'6)](topiques/palmitoyl-tripeptide-1-et-38.md)
+- [SNAP-8 (acétyl octapeptide-3)](topiques/snap-8.md)
+- [Carnosine topique et N-acétylcarnosine](topiques/carnosine-topique.md)
 
 ## Injectables
 Substances non autorisées : mécanisme, état réel des preuves, risques et alternatives autorisées. Jamais de protocole de dosage, de reconstitution ou d'injection (règle 7), ni de fiche produit.
@@ -22,6 +25,16 @@ Substances non autorisées : mécanisme, état réel des preuves, risques et alt
 - [Ocytocine intranasale](injectables/ocytocine-intranasale.md)
 - [Kisspeptine](injectables/kisspeptine.md)
 - [DSIP (delta sleep-inducing peptide)](injectables/dsip.md)
+- [LL-37 (cathélicidine humaine)](injectables/ll-37.md)
+- [KPV (tripeptide dérivé de l'alpha-MSH)](injectables/kpv.md)
+- [Thymuline (facteur thymique sérique) et thymosine bêta](injectables/thymuline.md)
+- [FOXO4-DRI (peptide sénolytique)](injectables/foxo4-dri.md)
+- [Humanine et analogues (HNG)](injectables/humanine.md)
+- [Cérébrolysine et cortexine (extraits de cerveau animal)](injectables/cerebrolysine-et-cortexine.md)
+- [Pinéalon et peptides de Khavinson](injectables/pinealon-et-peptides-de-khavinson.md)
+- [AOD-9604 (fragment de la GH)](injectables/aod-9604.md)
+- [Tésamoréline (Egrifta)](injectables/tesamoreline.md)
+- [Cagrilintide et CagriSema](injectables/cagrilintide.md)
 
 ## Produits (topiques uniquement)
 - [The Ordinary Multi-Peptide Copper Peptides 1 %](produits/the-ordinary-multi-peptide-copper-peptides-1.md)
