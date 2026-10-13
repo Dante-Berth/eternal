@@ -4,6 +4,7 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 
 ## Actifs
 - [Bêta-alanine](actifs/beta-alanine.md)
+- [Citrulline](actifs/citrulline.md)
 - [Créatine monohydrate](actifs/creatine.md)
 - [Oméga-3 (EPA/DHA)](actifs/omega-3.md)
 - [Collagène hydrolysé oral](actifs/collagene-oral.md)
