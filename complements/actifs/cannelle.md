@@ -1,0 +1,65 @@
+---
+titre: "Cannelle"
+type: actif
+categorie: complements
+cibles: [coeur-metabolisme]
+preuve_globale: A
+statut_fr: mixte
+derniere_maj: 2026-10-14
+sources_verifiees: partielle
+---
+# Cannelle
+
+## TL;DR
+- Épice et complément (poudre, extraits) vendu pour « équilibrer la glycémie ». Les méta-analyses d'ECR chez les diabétiques de type 2 sont favorables mais très hétérogènes ; la méta-analyse des méta-analyses ramène l'effet sur l'HbA1c à −0,10 point (IC −0,17 à −0,03), soit un effet cliniquement faible [A, effet faible] (PMID 37316893).
+- Chez les prédiabétiques, seulement de petits ECR de quelques semaines (n = 18 à 54) sur la glycémie ; aucun essai sur l'incidence du diabète [B] (PMID 33123653, 38290699).
+- Le vrai problème est la coumarine, hépatotoxique à forte dose, très présente dans la cannelle de Chine (cassia) et d'Indonésie, beaucoup moins dans la cannelle de Ceylan. L'ANSES estime que 1 600 mg/j de cannelle suffisent à dépasser la limite recommandée pour les compléments, alors que les fabricants recommandent 1 000 à 8 000 mg/j.
+- À éviter en cas de maladie du foie (ANSES).
+
+## Mécanisme
+- Composés actifs supposés : cinnamaldéhyde, polyphénols ; effet insulino-sensibilisant et ralentissement de la vidange gastrique proposés dans la littérature sur la glycémie ; mécanisme chez l'humain non démontré par les essais lus [?]. La coumarine, hépatotoxique à forte dose, est un composé naturel de la cannelle, de la fève tonka et du mélilot (ANSES, Vigil'Anses n° 15, 2021).
+
+## Preuves par indication
+| Indication | Résultat | Preuve |
+|---|---|---|
+| Diabète de type 2, glycémie, HbA1c | 24 ECR : glycémie à jeun SMD −1,32 (IC −1,77 à −0,87), HOMA-IR SMD −1,32 (−1,77 à −0,87), HbA1c SMD −0,67 (−1,18 à −0,15) ; insuline non modifiée | [A, hétérogénéité probable] (PMID 37818728) |
+| Diabète de type 2 et SOPK, méta-analyse des méta-analyses | 11 méta-analyses : glycémie à jeun −10,93 mg/dL (−16,22 à −5,65), HOMA-IR −0,61, HbA1c −0,10 point (−0,17 à −0,03) | [A, effet faible] (PMID 37316893) |
+| Diabète de type 2 et prédiabète | 16 ECR : glycémie à jeun −0,545 mmol/L (IC −0,910 à −0,18), HOMA-IR −0,714 (−1,388 à −0,04), I² = 83,6-84,4 % ; HbA1c et lipides inchangés | [A, hétérogénéité élevée] (PMID 31425768) |
+| Prédiabète, 12 semaines | 500 mg trois fois par jour vs placebo, 54 adultes : écart de glycémie à jeun de 5 mg/dL (p < 0,05) car la glycémie monte sous placebo ; baisse intragroupe de l'aire sous la courbe de l'HGPO | [B, ECR unique n=54] (PMID 33123653) |
+| Prédiabète et obésité, glucose mesuré en continu | 4 g/j de cannelle pendant 4 semaines, crossover de 18 personnes : glycémie sur 24 h plus basse sous cannelle (p < 0,001) | [B, ECR croisé n=18] (PMID 38290699) |
+| Incidence du diabète, complications, mortalité | Aucun essai retrouvé | [?] |
+| Cholestérol, tension, poids | Lipides inchangés dans la méta-analyse de Deyno ; autres critères non recherchés | [A, négatif sur les lipides] (PMID 31425768) |
+
+## Concentrations étudiées vs concentrations vendues
+- Essais : 1,5 g/j (500 mg × 3) et 4 g/j de poudre dans les essais prédiabète (PMID 33123653, 38290699). Type de cannelle (cassia ou Ceylan) : non précisé dans les résumés lus [?].
+- Produits vendus : les fabricants recommandent 1 000 à 8 000 mg/j de cannelle, jusqu'à trois mois (ANSES, 2021). Avec une teneur moyenne en coumarine de 3 000 mg/kg pour la cannelle de Chine, cela correspond à 3 à 24 mg de coumarine par jour (calcul de l'ANSES). Pour comparaison, 4 g/j de cannelle de Chine apporteraient environ 12 mg de coumarine (calcul fait ici à partir de la teneur moyenne de l'ANSES), au double de la dose journalière tolérable de 6 mg pour 60 kg.
+
+## Formes disponibles et statut
+- Épice, aliment (cannelle de Ceylan : *Cinnamomum verum*/*zeylanicum* ; de Chine : *C. cassia* ; d'Indonésie : *C. burmannii*), compléments alimentaires, huiles essentielles de cannelle. Seules des préparations homéopathiques figurent dans la BDPM (Cinnamomum zeylanicum Boiron, consulté le 2026-10-14).
+- Coumarine : l'EFSA a fixé une dose journalière tolérable de 0,1 mg/kg de poids corporel par jour (soit 6 mg pour 60 kg). Il n'existe pas de teneur maximale réglementaire de coumarine dans les compléments alimentaires, alors que des teneurs maximales existent pour les ingrédients alimentaires (règlement (CE) n° 1334/2008). L'ANSES recommande que les compléments n'apportent pas plus de 6 mg de coumarine/j pour un adulte de 60 kg, et moins de 4,8 mg/j en tenant compte de l'exposition alimentaire (INCA3 : jusqu'à 20 % de la DJT), valeur atteinte avec environ 1 600 mg/j de cannelle (ANSES, Vigil'Anses n° 15, novembre 2021, lu le 2026-10-14).
+- AMA : non concerné.
+
+## Sécurité, interactions, incompatibilités
+- Toxicité de la coumarine : élévation réversible des enzymes hépatiques à forte dose ; atteintes plus graves (cytolyse, insuffisance hépatique) à très forte dose (ANSES, 2021) [B, signalements de vigilance].
+- Vigilance : 66 cas d'effets indésirables liés à des compléments contenant de la coumarine enregistrés par les centres antipoison entre 2006 et février 2020 (79 % avec des huiles essentielles) ; 48 déclarations de nutrivigilance entre 2009 et avril 2019, dont 28 analysées, surtout hépatiques et digestives, plus de la moitié avec des huiles essentielles (ANSES, 2021).
+- L'ANSES déconseille la cannelle en quantité et les compléments contenant de la coumarine aux personnes ayant une maladie du foie ; les huiles essentielles de cannelle appellent une vigilance particulière.
+- Dans les essais, pas d'événement indésirable grave rapporté dans l'essai prédiabète de 12 semaines (PMID 33123653) ; évènements indésirables des autres essais, interactions avec antidiabétiques (hypoglycémie), anticoagulants, statines, médicaments hépatotoxiques, grossesse : non recherchés [?].
+
+## Mythes marketing démontés
+- « Régule la glycémie / évite le diabète » : effet moyen sur l'HbA1c de −0,10 point entre les méta-analyses (PMID 37316893) ; aucun essai sur l'incidence du diabète.
+- « Naturel donc sans danger » : 4 g/j de cannelle de Chine apportent environ 12 mg de coumarine, au double de la dose journalière tolérable de 6 mg pour 60 kg (calcul ci-dessus, d'après la teneur moyenne de l'ANSES).
+- « La cannelle de supermarché est sûre » : le type de cannelle (cassia vs Ceylan) est rarement précisé sur l'étiquette [?].
+
+## Produits notables
+Aucune fiche produit à ce jour. Voir aussi [glycémie et prédiabète](../../cardio-metabolique/conditions/glycemie-et-prediabete.md), [berbérine](berberine.md), [vinaigre de cidre](vinaigre-de-cidre.md), [curcumine](curcumine.md), [acide alpha-lipoïque](acide-alpha-lipoique.md).
+
+## Sources
+1. Moridpour et al. *Phytother Res* 2024 — PMID 37818728 — [DOI](https://doi.org/10.1002/ptr.8026)
+2. Zarezadeh et al. *Diabetol Metab Syndr* 2023 — PMID 37316893 — [DOI](https://doi.org/10.1186/s13098-023-01057-2)
+3. Deyno et al. *Diabetes Res Clin Pract* 2019 — PMID 31425768 — [DOI](https://doi.org/10.1016/j.diabres.2019.107815)
+4. Romeo et al. *J Endocr Soc* 2020 — PMID 33123653 — [DOI](https://doi.org/10.1210/jendso/bvaa094)
+5. Zelicha et al. *Am J Clin Nutr* 2024 — PMID 38290699 — [DOI](https://doi.org/10.1016/j.ajcnut.2024.01.008)
+6. ANSES, Vigil'Anses n° 15, novembre 2021, « Coumarine et cannelle » (avis NUT2018SA0180) — https://vigilanses.anses.fr/sites/default/files/VigilAnsesN15_Novembre2021_Coumarine.pdf — PDF lu le 2026-10-14.
+7. BDPM, fichier CIS_COMPO_bdpm — https://base-donnees-publique.medicaments.gouv.fr — consulté le 2026-10-14.
+
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
