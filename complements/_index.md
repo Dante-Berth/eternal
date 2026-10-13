@@ -27,6 +27,7 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [Curcumine (curcuma)](actifs/curcumine.md)
 - [Vitamine K2 (MK-4, MK-7)](actifs/vitamine-k2.md)
 - [Probiotiques](actifs/probiotiques.md)
+- [Vitamine C orale (acide ascorbique)](actifs/vitamine-c-orale.md)
 
 ## Produits
 - [Créapure Nutrimuscle](produits/creatine-creapure-nutrimuscle.md)
