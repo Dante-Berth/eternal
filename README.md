@@ -3,7 +3,7 @@
 Fiches personnelles pour savoir ce qui marche vraiment pour mieux vieillir, et avec quel niveau de preuve. Règles : [CLAUDE.md](CLAUDE.md). Échelle de preuves, sources acceptées et définition d'une fiche terminée : [methodologie.md](methodologie.md).
 
 ## Ce qui marche vraiment
-Synthèse des fiches (détail, chiffres et références dans chacune) ; état au 2026-10-08.
+Synthèse des fiches (détail, chiffres et références dans chacune) ; état au 2026-10-13.
 - **Musculation** : meilleur levier sur la force chez les 60 ans et plus [A, forte hétérogénéité] → [Exercice physique](mode-de-vie/exercice-physique.md). Marche quotidienne et condition cardio-respiratoire : liées à la mortalité, mais en cohortes [B] (association, pas causalité prouvée).
 - **Protection solaire quotidienne** : seul essai long de prévention anti-âge, vieillissement cutané 24 % moindre [B, ECR unique n=903] → [Protection solaire](peau/actifs/protection-solaire.md).
 - **Trétinoïne topique** : seul actif anti-photovieillissement avec plusieurs grands essais [A] ; gain modeste → [Rétinoïdes](peau/actifs/retinoides.md).
@@ -11,6 +11,8 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 - **Créatine + musculation** : petit gain de masse maigre chez l'adulte âgé [A] ; sans entraînement, peu d'effet → [Créatine](complements/actifs/creatine.md).
 - **Sarcopénie** : la musculation (avec équilibre et apport protéique) est le traitement de référence [A] ; aucun médicament autorisé → [Sarcopénie](longevite/conditions/sarcopenie.md).
 - **Inhibiteurs PDE5 (sildénafil, tadalafil…) dans la dysfonction érectile** : 83 essais contre placebo, n=6029 [A] ; sur ordonnance → [Dysfonction érectile](sexualite/conditions/dysfonction-erectile.md), [Tadalafil](sexualite/actifs/tadalafil.md).
+- **Acné légère à modérée** : adapalène + peroxyde de benzoyle en tête dans les réseaux de méta-analyses ; les monothérapies ne diffèrent pas entre elles [A, faible certitude] → [Peroxyde de benzoyle](peau/actifs/peroxyde-de-benzoyle.md), [Epiduo](peau/produits/epiduo-adapalene-peroxyde-0-1-2-5.md).
+- **Statines en prévention primaire** : mortalité toutes causes RR 0,92, gains absolus petits [A] → [Statines](cardio-metabolique/actifs/statines.md).
 - **Protéines et sommeil** : voir [Protéines](complements/actifs/proteines.md) et [Sommeil](mode-de-vie/sommeil.md).
 
 ## Argent gaspillé
@@ -26,6 +28,11 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 - **Ashwagandha** : effets sur le stress et le sommeil de certitude faible, atteintes du foie décrites ; l'ANSES recommande de s'en abstenir dans plusieurs populations (2024) → [Ashwagandha](complements/actifs/ashwagandha.md).
 - **Rétatrutide et « peptides » minceur achetés en ligne** : non autorisés, hospitalisations signalées à l'ANSM ; les GLP-1 autorisés (sémaglutide, tirzépatide) n'ont de bénéfice démontré qu'en cas d'obésité ou de maladie cardiovasculaire [A] → [Rétatrutide](peptides/injectables/retatrutide.md), [Sémaglutide et GLP-1](longevite/actifs/semaglutide-et-glp1.md).
 - **Jeûne intermittent pour vieillir** : pas mieux qu'un conseil diététique classique pour le poids [A] ; aucune donnée de longévité humaine → [Jeûne et restriction calorique](mode-de-vie/nutrition/jeune-intermittent-et-restriction-calorique.md).
+- **Biotine pour les cheveux** : bénéfice seulement chez les patients carencés (18 cas) ; à forte dose, elle fausse des dosages de laboratoire (thyroïde) [B] → [Biotine](cheveux/actifs/biotine.md).
+- **Bakuchiol « rétinol naturel »** : un seul petit essai contre rétinol 0,5 %, 15 essais surtout ouverts à risque de biais élevé, cas d'allergie de contact [B] → [Bakuchiol](peau/actifs/bakuchiol.md).
+- **Bêta-alanine et citrulline** : effets petits ou nuls (sprints répétés : aucun effet ; citrulline malate g = 0,16), certitude faible [A] → [Bêta-alanine](complements/actifs/beta-alanine.md), [Citrulline](complements/actifs/citrulline.md).
+- **Probiotiques « immunité / moral »** : bénéfice établi surtout pour la diarrhée sous antibiotiques ; méta-analyse sur la dépression très hétérogène [A] → [Probiotiques](complements/actifs/probiotiques.md).
+- **Sérums « éclaircissants » au marché parallèle** : l'hydroquinone est interdite en cosmétique dans l'UE ; contre le mélasma, l'acide tranexamique topique est la voie la moins efficace [A] → [Hydroquinone](peau/actifs/hydroquinone.md), [Acide tranexamique](peau/actifs/acide-tranexamique.md).
 
 ## Actes : à savoir avant
 [Greffe capillaire](cheveux/actes/greffe-capillaire.md) · [PRP](cheveux/actes/prp.md) · [Exosomes et mésothérapie](cheveux/actes/exosomes-et-mesotherapie.md) · [Filler](peau/actes/acide-hyaluronique-filler.md) · [Toxine botulique](peau/actes/toxine-botulique.md) · [Lasers fractionnés](peau/actes/lasers-fractionnes.md) · [Microneedling](peau/actes/microneedling.md) · [Peelings](peau/actes/peelings.md). Chaque fiche liste complications, qui peut pratiquer en France et signaux d'alerte.
