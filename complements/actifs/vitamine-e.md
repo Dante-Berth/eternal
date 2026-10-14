@@ -19,7 +19,7 @@ sources_verifiees: partielle
 - Une indication a un essai positif : la stéatohépatite non alcoolique (NASH) chez des adultes non diabétiques, à 800 UI/j (voir tableau), à décider avec un hépatologue.
 
 ## Mécanisme
-- Protège les lipides membranaires de l'oxydation ; l'alpha-tocophérol est la seule forme considérée comme essentielle (EFSA 2024). Effet sur la coagulation : l'EFSA retient le risque de saignement comme effet critique pour la limite supérieure (PMID 39099617). Le mécanisme des effets hépatiques n'a pas été recherché dans cette fiche [?].
+- Protège les lipides membranaires de l'oxydation ; l'alpha-tocophérol est la seule forme considérée comme essentielle (EFSA 2024). Effet sur la coagulation : l'EFSA retient le risque de saignement comme effet critique pour la limite supérieure (PMID 39099617). Mécanisme des effets hépatiques : non recherché dans cette fiche ; seul l'effet clinique est documenté (voir NASH).
 
 ## Preuves par indication
 | Indication | Résultat | Preuve |
@@ -31,16 +31,16 @@ sources_verifiees: partielle
 | AVC | 9 ECR, 118 765 participants : total RR 0,98 (0,91-1,05) ; hémorragique RR 1,22 (1,00-1,48), p = 0,045 ; ischémique RR 0,90 (0,82-0,99), p = 0,02 | [A] (PMID 21051774) |
 | NASH (adultes non diabétiques) | 800 UI/j pendant 96 semaines, 247 adultes : amélioration histologique 43 % vs 19 % sous placebo (p = 0,001) ; fibrose non améliorée ; transaminases et stéatose réduites | [B, ECR unique n=247] (PMID 20427778) |
 | Maladie d'Alzheimer et trouble cognitif léger | Cochrane 2017 : MCI (n = 516) : passage à la démence RR 1,03 (0,79-1,35) ; maladie d'Alzheimer (n = 304) : pas d'effet cliniquement important sur la cognition ; moindre déclin fonctionnel (ADCS-ADL, MD 3,15 ; 0,07-6,23), un seul essai | [A, 2 essais exploitables] (PMID 28128435) |
-| DMLA, vitamine E seule | 1 204 personnes, 7 événements : RR 1,36 (0,31-6,05), certitude très faible ; la vitamine E fait partie de la formule AREDS en combinaison, voir [vue, DMLA et cataracte](../../sens-et-bouche/conditions/vue-dmla-et-cataracte.md) | [?] (PMID 37702300) |
+| DMLA, vitamine E seule | 1 204 personnes, 7 événements : RR 1,36 (0,31-6,05), certitude très faible ; la vitamine E fait partie de la formule AREDS en combinaison, voir [vue, DMLA et cataracte](../../sens-et-bouche/conditions/vue-dmla-et-cataracte.md) | [A, très faible certitude, un seul essai] (PMID 37702300) |
 | Peau, vieillissement, cheveux | Aucun essai oral retenu dans cette fiche | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
 - Essais : 400 UI/j d'acétate de dl-alpha-tocophéryle (SELECT) (PMID 21990298) ; 800 UI/j dans la NASH (PMID 20427778) ; la méta-analyse de Miller couvre 16,5 à 2 000 UI/j, médiane 400 UI/j (PMID 15537682).
-- Les compléments vendus contiennent souvent 100 à 400 UI ou plus ; teneurs en mg et formes (alpha-tocophérol seul, tocophérols mélangés, tocotriénols) non relevées [?]. Les UI et les mg ne se convertissent pas de la même manière selon que la forme est naturelle ou synthétique : vérifier l'étiquette.
+- Les compléments vendus contiennent souvent 100 à 400 UI ou plus ; aucun relevé de produits n'a été fait ici ; vérifier le contenu en mg et la forme sur l'étiquette (alpha-tocophérol seul, tocophérols mélangés, tocotriénols). Les UI et les mg ne se convertissent pas de la même manière selon que la forme est naturelle ou synthétique : vérifier l'étiquette.
 
 ## Formes disponibles et statut
 - Médicaments (BDPM, consultés le 2026-10-14) : Toco 500 mg capsule molle (acétate de tocophéryle) et Tocolion, indication « traitement des carences en vitamine E », remboursés à 65 % ; SMR important en cas de carence prouvée, insuffisant dans les autres cas ; ASMR V (page Toco 500). Vitamine E injectable (Provepharm), préparations multivitaminées, Vedrop 50 mg/mL (solution buvable).
-- Compléments alimentaires : alpha-tocophérol, acétate de tocophéryle, tocotriénols. Plafonds français dans les compléments, allégations : non consultés [?].
+- Compléments alimentaires : alpha-tocophérol, acétate de tocophéryle, tocotriénols. Arrêté du 9 mai 2006 (Légifrance, version en vigueur, consulté le 2026-10-14) : formes admises (annexe II) D- et DL-alpha-tocophérol, leurs acétates et le succinate acide de D-alpha-tocophérol ; les tocotriénols n'y figurent pas ; dose journalière maximale 30 mg (mg ET) par portion journalière recommandée (annexe III), non touchée par l'annulation partielle du Conseil d'État (décision n° 295235 du 27 avril 2011, qui ne vise que les vitamines K, B1, B2, B5, B8 et B12). Le projet d'actualisation soumis à l'ANSES proposait 150 mg pour l'adulte ; l'ANSES (avis du 31 juillet 2024, saisine 2023-SA-0165) l'a jugé non susceptible de dépasser la limite supérieure de 300 mg, a proposé d'ajouter un avertissement vitamine E et anticoagulants, et la réponse ministérielle de février 2025 indique que les doses de 2006 n'ont pas été modifiées (cette dernière via recherche web, non relue). Conversion UI/mg des produits vendus : non sourcée ici, se référer à l'étiquette en mg.
 - Limite supérieure EFSA (2024) : 300 mg/j d'alpha-tocophérol pour les adultes, y compris femmes enceintes et allaitantes ; 100 mg/j pour 1-3 ans, 120 pour 4-6 ans, 160 pour 7-10 ans, 220 pour 11-14 ans, 260 pour 15-17 ans ; ces limites ne s'appliquent pas aux personnes sous anticoagulants ou antiagrégants (aspirine), en prévention cardiovasculaire secondaire ou avec malabsorption de la vitamine K (PMID 39099617).
 - AMA : non concerné.
 
@@ -49,14 +49,14 @@ sources_verifiees: partielle
 - AVC hémorragique : +22 % (RR 1,22) dans la méta-analyse (PMID 21051774) ; trois cas d'hémorragie intracérébrale cryptogénique chez des patients prenant de la vitamine E au-dessus des doses recommandées, avec alpha-tocophérolémie élevée [B, série de 3 cas] (PMID 32151478).
 - Cancer de la prostate : sur-risque dans SELECT (PMID 21990298).
 - Mortalité à fortes doses (≥ 400 UI/j) : voir TL;DR (PMID 15537682).
-- Association vitamine E et statines, chimiothérapie, radiothérapie : non recherchée [?].
-- Grossesse : la limite supérieure EFSA de 300 mg/j s'applique ; au-delà, non recherché [?].
+- Statines et niacine : dans un essai de 3 ans chez 160 patients coronariens à HDL bas, l'association d'antioxydants (composition non détaillée dans le résumé) a atténué la hausse protectrice du HDL2 sous simvastatine-niacine ; résumé : « l'usage des vitamines antioxydantes dans ce contexte doit être remis en question » [B, ECR unique n=160] (PMID 11757504). Chimiothérapie, radiothérapie : recherche PubMed ciblée sans revue exploitable retrouvée ; avis oncologue [?].
+- Grossesse : la limite supérieure EFSA de 300 mg/j d'alpha-tocophérol s'applique aussi aux femmes enceintes et allaitantes (PMID 39099617) ; effets d'une dose supérieure : aucune donnée retenue, ne pas dépasser sans avis médical.
 
 ## Mythes marketing démontés
 - « Antioxydant anti-âge qui protège le cœur » : aucun effet cardiovasculaire (PMID 36480969) ; surmortalité possible à ≥ 400 UI/j [A, effet faible] (PMID 15537682, 22419320).
 - « Protège la prostate » : l'inverse dans SELECT (PMID 21990298).
 - « Pour la mémoire / Alzheimer » : pas d'effet sur la cognition ni sur le passage de MCI à démence (PMID 28128435).
-- « Naturel (tocophérols mélangés) vs synthétique » : aucune comparaison clinique retrouvée [?].
+- « Naturel (tocophérols mélangés) vs synthétique » : aucune comparaison sur critère clinique retrouvée [?] ; seules des différences de profil de stéréoisomères dans le plasma et le lait de femmes allaitantes sont décrites entre RRR- et all-rac-alpha-tocophérol [B, ECR sur marqueur biologique, n=89] (PMID 28566525).
 
 ## Produits notables
 Aucune fiche produit à ce jour. Voisines : [vitamine C orale](vitamine-c-orale.md), [sélénium](selenium.md), [astaxanthine](astaxanthine.md), [antioxydants alimentaires](../../mode-de-vie/nutrition/antioxydants-alimentaires-et-absorption.md), [mitochondries](../../longevite/conditions/mitochondries.md), [lutéine et zéaxanthine](luteine-et-zeaxanthine.md).
@@ -72,6 +72,10 @@ Aucune fiche produit à ce jour. Voisines : [vitamine C orale](vitamine-c-orale.
 8. Evans et al. *Cochrane Database Syst Rev* 2023 — PMID 37702300 — [DOI](https://doi.org/10.1002/14651858.CD000254.pub5)
 9. Le et al. *J Stroke Cerebrovasc Dis* 2020 — PMID 32151478 — [DOI](https://doi.org/10.1016/j.jstrokecerebrovasdis.2020.104747)
 10. EFSA NDA Panel, tolerable upper intake level for vitamin E, *EFSA J* 2024 — PMID 39099617 — [DOI](https://doi.org/10.2903/j.efsa.2024.8953)
-11. BDPM, fichiers CIS_bdpm, CIS_COMPO_bdpm, CIS_CIP_bdpm et page « extrait » de Toco 500 mg (CIS 67657448) — https://base-donnees-publique.medicaments.gouv.fr — consultés le 2026-10-14.
+11. Arrêté du 9 mai 2006 (annexes II et III) — https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000637294 — consulté le 2026-10-14.
+12. ANSES, avis saisine 2023-SA-0165, 31 juillet 2024 — https://www.anses.fr/fr/system/files/NUT2023SA0165.pdf — lu le 2026-10-14.
+13. Brown et al. *N Engl J Med* 2001 — PMID 11757504 — [DOI](https://doi.org/10.1056/NEJMoa011090)
+14. Gaur et al. *J Nutr* 2017 — PMID 28566525 — [DOI](https://doi.org/10.3945/jn.116.245134) 
+15. BDPM, fichiers CIS_bdpm, CIS_COMPO_bdpm, CIS_CIP_bdpm et page « extrait » de Toco 500 mg (CIS 67657448) — https://base-donnees-publique.medicaments.gouv.fr — consultés le 2026-10-14.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

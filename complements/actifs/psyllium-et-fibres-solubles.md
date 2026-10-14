@@ -33,11 +33,11 @@ sources_verifiees: partielle
 | Fibres alimentaires totales et santé (hors compléments) | 185 études observationnelles et 58 essais : 15-30 % de moins de mortalité toutes causes et cardiovasculaire, de maladie coronaire, d'AVC, de diabète de type 2 et de cancer colorectal entre plus forts et plus faibles consommateurs ; la revue exclut les essais de compléments | [A, observationnel] (PMID 30638909) |
 
 ## Concentrations étudiées vs concentrations vendues
-- Lipides : 10,2 g/j médians (PMID 30239559) ; constipation : > 10 g/j et ≥ 4 semaines d'après la méta-analyse (PMID 35816465) ; intestin irritable : 10 g/j (PMID 19713235). Pas de dose-réponse chiffrée dans les résumés lus ; la teneur en psyllium (tégument) des produits vendus : non relevée [?].
+- Lipides : 10,2 g/j médians (PMID 30239559) ; constipation : > 10 g/j et ≥ 4 semaines d'après la méta-analyse (PMID 35816465) ; intestin irritable : 10 g/j (PMID 19713235). Pas de dose-réponse chiffrée dans les résumés lus ; aucun relevé de produits fait ici (teneur en tégument à lire sur l'étiquette) ; 10 g/j correspondent à la dose des essais.
 
 ## Formes disponibles et statut
 - Médicaments à base de plantes, laxatifs de lest, vente en pharmacie, tégument d'ispaghul : Spagulax (poudre effervescente), Spagulax mucilage pur, Agiolax, Parapsyllium, Psylia (BDPM, fichiers de composition et CIP, consultés le 2026-10-14). Spagulax : indication « traitement symptomatique de la constipation » chez l'adulte, SMR modéré (avis de la Commission de la transparence du 03/05/2017), remboursement à 30 %, RCP actualisé le 17/06/2024 (page BDPM consultée le 2026-10-14). Psyllium en vrac (graine de psyllium) : autorisation active (BDPM).
-- Compléments alimentaires et fibres alimentaires : nombreux produits ; statut des allégations « cholestérol » pour le psyllium dans l'UE : non retrouvé [?]. Pour le β-glucane d'avoine ou d'orge, une allégation « contribue au maintien d'une cholestérolémie normale » est autorisée à condition de 3 g/j et de 1 g par portion d'aliment (règlement (UE) n° 432/2012, entrée 819 du registre des allégations ; recherche web du 2026-10-14, texte non relu intégralement).
+- Compléments alimentaires et fibres alimentaires : nombreux produits ; aucune allégation de santé sur le psyllium (ispaghul, Plantago) dans l'annexe du règlement (UE) n° 432/2012 dans sa version initiale (texte intégral lu le 2026-10-14, recherche des termes « psyllium », « Plantago », « ispaghul » : aucun résultat) ; modifications ultérieures et allégations en attente : non consultées [?]. Pour les bêta-glucanes d'avoine, de son d'avoine, d'orge ou de son d'orge, l'allégation « contribuent au maintien d'une cholestérolémie normale » est autorisée pour une denrée contenant au moins 1 g de bêta-glucanes par portion quantifiée, à condition d'informer que l'effet est obtenu par 3 g/j (même règlement, annexe).
 - AMA : non concerné.
 
 ## Sécurité, interactions, incompatibilités
@@ -46,11 +46,11 @@ sources_verifiees: partielle
 - Allergie : réactions respiratoires (rhinite, conjonctivite, bronchospasme, rares chocs anaphylactiques) par inhalation de la poudre chez les personnes très exposées (RCP).
 - Interactions (RCP) : retard d'absorption possible des médicaments pris en même temps — minéraux (lithium), vitamine B12, digitaliques, coumariniques, carbamazépine ; prendre à 30 minutes à 1 heure d'intervalle ; diabète : prise sous surveillance (antidiabétiques à ajuster) ; hormones thyroïdiennes : sous surveillance ; médicaments ralentissant le transit (opioïdes) : surveillance, risque d'obstruction.
 - Flatulences et ballonnements plus fréquents sous fibres [A] (PMID 35816465).
-- Grossesse, allaitement : non extraits du RCP lu [?].
+- Grossesse : aucun effet malformatif ou fœtotoxique apparu en clinique, mais moins de 300 grossesses suivies sous ispaghul et études de reproduction animales insuffisantes ; usage à n'envisager que si nécessaire et si le changement de régime est inefficace. Allaitement : même réserve (RCP Spagulax, 4.6, BDPM, consulté le 2026-10-14).
 
 ## Mythes marketing démontés
 - « Coupe-faim / brûle-graisse » : seule une méta-analyse de 6 petits essais montre −2,1 kg (PMID 37163454), sans suivi au-delà de quelques mois [A, faible effectif].
-- « Baisse le diabète » : l'effet glycémique est surtout chez des diabétiques déjà traités, pas chez les normoglycémiques (PMID 26561625). Aucun essai retenu sur l'incidence du diabète [?].
+- « Baisse le diabète » : l'effet glycémique est surtout chez des diabétiques déjà traités, pas chez les normoglycémiques (PMID 26561625). Aucun essai sur l'incidence du diabète trouvé dans les méta-analyses lues [?].
 - « Détox du côlon » : aucune donnée recherchée [M].
 
 ## Produits notables
@@ -66,6 +66,7 @@ Aucune fiche produit à ce jour. Voir aussi [ApoB, lipides et statines](../../ca
 7. Gibb et al. *J Am Assoc Nurse Pract* 2023 — PMID 37163454 — [DOI](https://doi.org/10.1097/JXX.0000000000000882)
 8. Reynolds et al. *Lancet* 2019 — PMID 30638909 — [DOI](https://doi.org/10.1016/S0140-6736(18)31809-9)
 9. BDPM, fichiers CIS_bdpm, CIS_COMPO_bdpm, CIS_CIP_bdpm et page « extrait » de Spagulax (CIS 61467730) — https://base-donnees-publique.medicaments.gouv.fr — consultés le 2026-10-14.
+10. Règlement (UE) n° 432/2012 de la Commission du 16 mai 2012 (annexe) — https://eur-lex.europa.eu/eli/reg/2012/432/oj — texte intégral lu le 2026-10-14 (version initiale).
 10. Règlement (UE) n° 432/2012 (allégations de santé), registre de l'UE des allégations — https://eur-lex.europa.eu/eli/reg/2012/432 — recherche du 2026-10-14.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

@@ -29,20 +29,21 @@ sources_verifiees: partielle
 | Trouble cognitif léger | Mélange dihydrogène + PQQ pendant 6 semaines, 34 personnes (28 femmes) : BDNF sérique en hausse dans le groupe traité (p = 0,01) sans interaction significative traitement × temps (p = 0,14) ; ADAS-Cog domaine « orientation » p = 0,03 | [B, ECR unique n=34, association de deux actifs] (PMID 38908296) |
 | Endurance, mitochondries | 20 mg/j pendant 6 semaines d'entraînement, 23 hommes non entraînés : VO2pic et durée d'effort améliorés par l'entraînement dans les deux groupes, sans différence entre PQQ et placebo ; PGC-1α plus élevée sous PQQ | [B, ECR unique n=23] (PMID 31860387) |
 | Interoception après épuisement | 20 mg de PQQ pris 60 min avant un test d'effort, 60 participants (4 groupes) : seul le domaine « écoute du corps » diffère selon le groupe (interaction p = 0,016) ; critère d'intérêt clinique douteux | [B, ECR unique n=60] (PMID 41651893) |
+| Réserve ovarienne (AMH), femmes saines 25-42 ans | Étude ouverte à un seul bras, 20 mg/j pendant 90 jours, 35 analysées en per-protocole : AMH sans changement global (1,561 vs 1,439 ng/mL ; p = 0,182) ; sous-groupes exploratoires incohérents (AMH en baisse chez les 13 plus âgées à AMH basse, p = 0,033) ; auteurs liés à un industriel | [B, étude ouverte sans témoin n=35] (PMID 42500134) |
 | Fonction mitochondriale humaine, longévité, énergie, démence, mortalité | Aucun ECR retenu | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
-- Essais : 20 à 21,5 mg/j (PMID 34415830, 36807425, 31860387, 41651893), c'est-à-dire la limite maximale de 20 mg/j de l'autorisation européenne. Compléments vendus : souvent 10 à 20 mg par gélule ; teneurs et prix non relevés [?].
+- Essais : 20 à 21,5 mg/j (PMID 34415830, 36807425, 31860387, 41651893), c'est-à-dire la limite maximale de 20 mg/j de l'autorisation européenne. Compléments vendus : aucun relevé de produits ni de prix fait ici ; la dose maximale d'usage est fixée à 20 mg/j par le règlement (UE) 2018/1122, ce qui borne aussi les produits.
 - Les essais utilisent des matières premières de marque (mnemoPQQ®, BioPQQ™) : ne pas extrapoler à d'autres sources sans contrôle de pureté.
 
 ## Formes disponibles et statut
-- Nouvel aliment autorisé dans l'UE : sel disodique de la pyrroloquinoléine quinone, produit par fermentation de *Hyphomicrobium denitrificans*, pour les compléments alimentaires destinés à la population adulte générale, hors femmes enceintes et allaitantes, règlement d'exécution (UE) 2018/1122 du 10 août 2018 (JO L 204 du 13 août 2018, entrée en vigueur le 2 septembre 2018) ; demandeur : Mitsubishi Gas Chemical Company ; l'EFSA a conclu à la sécurité à 20 mg/j au maximum avec une marge d'exposition de 344 (NOAEL de 100 mg/kg/j sur 90 jours chez le rat) (PMID 32625350 ; règlement via recherche web du 2026-10-14, texte EUR-Lex non relu en direct). Protection des données du demandeur de cinq ans à partir de l'entrée en vigueur : à jour pour d'autres fabricants ou de nouvelles autorisations, non recherché [?].
+- Nouvel aliment autorisé dans l'UE : règlement d'exécution (UE) 2018/1122 du 10 août 2018 (JO L 204 du 13.8.2018, p. 36 ; entrée en vigueur le vingtième jour suivant la publication ; autorisation inscrite au 2 septembre 2018 dans la liste de l'Union), texte intégral lu le 2026-10-14. Sel disodique de PQQ produit par la bactérie *Hyphomicrobium denitrificans* (souche CK-275), pureté ≥ 99,0 %, pour les compléments alimentaires destinés à la population adulte hors femmes enceintes et allaitantes, 20 mg/j au maximum. Étiquetage : dénomination « sel disodique de pyrroquinoléine-quinone » et mention « ce complément alimentaire devrait être consommé par des adultes uniquement, à l'exclusion des femmes enceintes et allaitantes ». Demandeur : Mitsubishi Gas Chemical Company. Protection des données de cinq ans, fin le 2 septembre 2023 : la mise sur le marché n'est plus réservée au demandeur, mais d'autres fabricants doivent obtenir leur propre autorisation ou s'appuyer sur des données légalement obtenues ; autorisations ultérieures éventuelles : non recherchées dans le catalogue Novel Food [?]. L'EFSA a conclu à la sécurité à 20 mg/j au maximum avec une marge d'exposition de 344 (NOAEL de 100 mg/kg/j sur 90 jours chez le rat) (PMID 32625350).
 - Aucun médicament à base de PQQ dans la BDPM (fichier de composition, consulté le 2026-10-14).
-- AMA : non recherché [?].
+- AMA : le sel de PQQ n'est pas nommé dans la liste des interdictions 2026 (texte intégral lu, consulté le 2026-10-14) ; la catégorie S0 (substances non approuvées) vise des substances sans autorisation de médicament, et une substance alimentaire reste sous la responsabilité du sportif.
 
 ## Sécurité, interactions, incompatibilités
 - EFSA : l'apport proposé (20 mg/j) est au moins 250 fois supérieur à l'apport alimentaire naturel ; les données d'absorption, de distribution, de métabolisme et d'excrétion sont limitées chez l'animal et l'humain (PMID 32625350).
-- Essais cliniques : pas d'effet indésirable rapporté dans l'essai de 12 semaines (PMID 34415830) ; suivi de plus de quelques mois, interactions médicamenteuses, grossesse, allaitement (exclus par l'autorisation), maladie rénale : non étudiés [?].
+- Essais cliniques : pas d'effet indésirable rapporté dans l'essai de 12 semaines (PMID 34415830) ; suivi de plus de quelques mois, interactions médicamenteuses, maladie rénale : recherche PubMed ciblée (titre « pyrroloquinoline quinone » + humain/sécurité), aucun essai de sécurité à long terme trouvé [?]. Grossesse et allaitement : exclus par l'autorisation européenne, à éviter. Étude ouverte de 90 jours à 20 mg/j chez 50 femmes : le résumé ne rapporte ni ne mesure d'effets indésirables (PMID 42500134).
 
 ## Mythes marketing démontés
 - « Fabrique de nouvelles mitochondries » : démontré sur des cellules en culture [D], pas sur le muscle humain, où l'on ne voit qu'une hausse de PGC-1α sans gain d'endurance (PMID 31860387).
@@ -62,7 +63,9 @@ Aucune fiche produit à ce jour. Voir aussi [mitochondries](../../longevite/cond
 6. Chowanadisai et al. *J Biol Chem* 2010 — PMID 19861415 — [DOI](https://doi.org/10.1074/jbc.M109.030130)
 7. Saihara et al. *Biochemistry* 2017 — PMID 29185343 — [DOI](https://doi.org/10.1021/acs.biochem.7b01185)
 8. EFSA NDA Panel, Safety of pyrroloquinoline quinone disodium salt as a novel food, *EFSA J* 2017 — PMID 32625350 — [DOI](https://doi.org/10.2903/j.efsa.2017.5058)
-9. Règlement d'exécution (UE) 2018/1122 de la Commission du 10 août 2018 — https://www.legislation.gov.uk/eur/2018/1122/data.html (copie) — recherche web du 2026-10-14.
+9. Règlement d'exécution (UE) 2018/1122 de la Commission du 10 août 2018 — https://eur-lex.europa.eu/eli/reg_impl/2018/1122/oj — texte intégral lu le 2026-10-14.
 10. BDPM, fichier CIS_COMPO_bdpm — https://base-donnees-publique.medicaments.gouv.fr — consulté le 2026-10-14.
+11. AMA, Liste des interdictions 2026 — texte consulté le 2026-10-14.
+12. Tsuji et al. *Front Endocrinol* 2026 — PMID 42500134 — [DOI](https://doi.org/10.3389/fendo.2026.1831604)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
