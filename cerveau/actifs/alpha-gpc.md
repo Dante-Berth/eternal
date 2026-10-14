@@ -35,17 +35,17 @@ Phospholipide qui libère de la choline, précurseur de l'acétylcholine ; les e
 Les deux cohortes se contredisent sur l'AVC. Leur seul point commun : les « utilisateurs » reçoivent une prescription pour des troubles cognitifs, donc sont plus âgés et plus à risque d'AVC que les non-utilisateurs (âge moyen 68,3 ans vs 61,6 ans avant appariement dans la cohorte de 2021) (PMID 34817582).
 
 ## Concentrations étudiées vs concentrations vendues
-- **Étudié** : doses des essais coréens et italiens non extraites des résumés [?].
+- **Étudié** : 400 mg 3 fois par jour (1 200 mg/j) par voie orale pendant 24 semaines dans l'essai coréen d'ajout au donépézil (PMID 38875437, texte intégral PMC11175912) ; 1 000 mg/j par voie **intramusculaire** pendant 3 mois dans les 3 ECR face à la citicoline (PMID 41426989, texte intégral PMC12714635). Dose des cohortes coréennes : non indiquée dans les résumés (PMID 34817582, 40155153).
 - **Vendu** : teneurs des compléments (souvent en poudre ou gélules, parfois « 50 % » d'alpha-GPC) : [?] aucune fiche produit consultée.
 
 ## Formes disponibles et statut
-- **Corée** : prescrit comme médicament (données de l'assurance nationale) (PMID 34817582, 40155153). **France** : médicament ou complément ; statut précis [?] non consulté (BDPM, DGCCRF).
+- **Corée** : prescrit comme médicament (données de l'assurance nationale) (PMID 34817582, 40155153). **France** : aucune spécialité contenant de l'alfoscerate ou un dérivé de la glycérophosphocholine dans la base de composition de la BDPM, donc pas d'AMM (BDPM, consulté le 2026-10-14). Statut en complément alimentaire (DGCCRF, Novel Food) : [?] catalogue Novel Food inaccessible depuis cet environnement.
 - **UE, complément** : un projet de règlement d'exécution autorisant le L-alpha-GPC issu de phospholipides de soja comme nouvel aliment a été soumis à consultation au Danemark le 2026-06-30, d'après un résumé de moteur de recherche (page officielle non relue, accès refusé) ; adoption non confirmée [?].
 - **AMA** : non nommé dans la Liste des interdictions 2026 (recherche par nom, fichier du 2026-10-13).
 
 ## Sécurité, interactions, incompatibilités
 - **Signal AVC** à prendre au sérieux malgré les biais possibles : dose-réponse dans la cohorte de 2021 (PMID 34817582). À discuter avec un médecin en cas d'antécédent vasculaire ; l'inverse est vrai dans la cohorte de 2025 (PMID 40155153).
-- Effets indésirables des essais d'ajout au donépézil, grossesse, allaitement, interactions : [?] non extraits.
+- Effets indésirables : non rapportés dans les résumés ; seul chiffre disponible, abandons 9,4 % (alfoscerate) vs 6,7 % (citicoline) (PMID 41426989). Les effets indésirables étaient surveillés dans l'essai coréen sans résultat chiffré dans le résumé (PMID 38875437). Grossesse, allaitement, interactions médicamenteuses : [?] aucune source retrouvée (RCP absent de la BDPM, aucune étude d'interaction dans les 4 PMID).
 
 ## Produits notables
 Aucune fiche produit.
@@ -64,5 +64,6 @@ Aucune fiche produit.
 - PMID 41426989 — Sagaro GG, Amenta F, *Front Neurol* 2025. doi:10.3389/fneur.2025.1649661 (résumé relu).
 - Consultation danoise du 2026-06-30 sur le L-alpha-GPC (nouvel aliment, projet de règlement d'exécution UE), via résumé de moteur de recherche ; page lovguiden.dk non relue.
 - Liste des interdictions AMA 2026, recherche par nom, fichier du 2026-10-13.
+- BDPM, fichier de composition des spécialités (CIS_COMPO_bdpm.txt, base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt), recherche par nom de substance (alfoscerate, glycérophosphocholine), consulté le 2026-10-14.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

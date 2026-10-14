@@ -35,19 +35,22 @@ Les composés actifs et leurs effets sur le cortisol ou les neurotransmetteurs :
 
 ## Concentrations étudiées vs concentrations vendues
 - **Étudié** : SHR-5 à 576 mg/j (PMID 19016404) ; 364 mg/j (PMID 25268730) ; 2 × 200 mg d'un extrait de marque (PMID 26502953) ; > 600 mg/j pour un gain d'endurance plus net (PMID 41080184). Les extraits (SHR-5, Vitano, produits du commerce) ne sont pas interchangeables.
-- **Vendu** : teneurs en composés marqueurs variables ; teneurs des produits du marché français : [?] non relevées.
+- **Monographie EMA/HMPC (révision 1, adoptée le 20 mars 2024, consultée le 2026-10-14)** : usage traditionnel « soulagement des symptômes du stress, comme la fatigue et l'épuisement », adultes uniquement, extrait sec (rapport drogue/extrait 1,5–5:1, éthanol 67–70 %), 144–200 mg par prise, 1 à 2 fois par jour, soit 144–400 mg/j ; avis médical si les symptômes durent plus de 2 semaines.
+- **Vendu** : teneurs en composés marqueurs variables ; teneurs des produits du marché français : [?] non relevées (aucun produit dans le dépôt).
 
 ## Formes disponibles et statut
 - Gélules, comprimés, poudre de racine, teintures.
-- **France** : *Sedum roseum* (L.) Scop., « Rhodiole rose, Orpin rose », toutes parties, figure à l'annexe I de l'arrêté du 24 juin 2014 (version consolidée au 2016-01-15, Légifrance via FAOLEX, consulté le 2026-10-14). Le nom botanique de la liste est un synonyme de *Rhodiola rosea* (synonymie non vérifiée par source officielle ici). Modifications postérieures : [?].
-- **Allégation de santé UE** : avis EFSA de 2012 relevé dans la fiche [stress chronique et cortisol](../../sante-mentale-et-stress/conditions/stress-chronique-et-cortisol.md) (lien de cause à effet non établi pour la fatigue mentale) ; texte de l'avis non relu pour cette fiche [?].
+- **France** : *Sedum roseum* (L.) Scop., « Rhodiole rose, Orpin rose », toutes parties, figure à l'annexe I de l'arrêté du 24 juin 2014 (annexe I relue sur Légifrance, texte « en vigueur au 14 octobre 2026 » sans texte modificatif listé, consulté le 2026-10-14). Le nom botanique de la liste est un synonyme de *Rhodiola rosea* (synonymie avec *Rhodiola rosea* L. non vérifiée par un texte officiel dans cette recherche) [?].
+- **Médicament à base de plantes** : monographie EMA/HMPC d'usage traditionnel (voir ci-dessus). Aucune spécialité à base de rhodiole dans la base de composition de la BDPM, donc pas de médicament traditionnel autorisé en France à ce jour (BDPM, consulté le 2026-10-14).
+- **Allégation de santé UE** : avis EFSA de 2012 relevé dans la fiche [stress chronique et cortisol](../../sante-mentale-et-stress/conditions/stress-chronique-et-cortisol.md) (lien de cause à effet non établi pour la fatigue mentale) ; texte de l'avis non relu pour cette fiche, registre en ligne actuel inaccessible depuis cet environnement [?].
 - **AMA** : non nommée dans la Liste des interdictions 2026 (recherche par nom, fichier du 2026-10-13).
 
 ## Sécurité, interactions, incompatibilités
 - Pas d'événement grave dans l'ECR de fatigue ; effets indésirables moins fréquents que sous sertraline (30,0 % vs 63,2 %) mais plus que sous placebo (16,7 %) dans l'essai de dépression (PMID 19016404, 25837277) [B].
 - **CYP2C9** : après 14 jours d'un produit du commerce (Arctic Root), le rapport EXP-3174/losartan baisse de 21 % (p=0,023), signe d'une inhibition modeste ; l'effet est plus net chez les métaboliseurs extensifs ; 13 volontaires ; les auteurs jugent l'effet possiblement pertinent avec les médicaments à marge étroite comme la warfarine ou la phénytoïne [B, ECR croisé n=13] (PMID 26613955).
 - Pas d'effet sur les CYP1A2, 2C19, 2D6 ni 3A4 dans le même essai (PMID 26613955).
-- Trouble bipolaire, grossesse, allaitement, combinaison avec antidépresseurs : [?] non recherchés.
+- **Monographie EMA/HMPC (2024)** : contre-indiquée uniquement en cas d'hypersensibilité ; interactions : « aucune interaction cliniquement pertinente observée » (à rapprocher de l'inhibition modeste du CYP2C9 ci-dessus, qui n'a été mesurée que sur 13 volontaires) ; grossesse et allaitement : sécurité non établie, usage non recommandé ; moins de 18 ans : non recommandé ; effets indésirables de fréquence inconnue : céphalées, nausées, douleurs abdominales, diarrhée, éruption cutanée, prurit ; aucun cas de surdosage rapporté ; aucune donnée de fertilité.
+- Trouble bipolaire, combinaison avec antidépresseurs : [?] recherchés ; aucune étude dédiée à la rhodiole. Une revue rétrospective de 1 816 déclarations d'effets indésirables adaptogènes + antidépresseurs ne cite pas la rhodiole parmi les cas retenus dans son résumé (PMID 37829299).
 
 ## Produits notables
 Aucune fiche produit.
@@ -66,9 +69,12 @@ Aucune fiche produit.
 - PMID 25268730 — Punja S et al., *PLoS One* 2014. doi:10.1371/journal.pone.0108416 (résumé relu).
 - PMID 26502953 — Cropley M et al., *Phytother Res* 2015. doi:10.1002/ptr.5486 (résumé relu).
 - PMID 25837277 — Mao JJ et al., *Phytomedicine* 2015. doi:10.1016/j.phymed.2015.01.010 (résumé relu).
+- PMID 37829299 — Siwek M et al., *Front Pharmacol* 2023. doi:10.3389/fphar.2023.1271776 (résumé relu).
 - PMID 41080184 — Wang X et al., *Front Nutr* 2025. doi:10.3389/fnut.2025.1645346 (résumé relu).
 - PMID 26613955 — Thu OK et al., *Eur J Clin Pharmacol* 2016. doi:10.1007/s00228-015-1988-7 (résumé relu).
-- Arrêté du 24 juin 2014 établissant la liste des plantes autorisées dans les compléments alimentaires, annexe I, version consolidée au 2016-01-15 (NOR ERNC1406332A, Légifrance via faolex.fao.org/docs/pdf/fra151110.pdf), consulté le 2026-10-14.
+- Arrêté du 24 juin 2014 établissant la liste des plantes, autres que les champignons, autorisées dans les compléments alimentaires, annexe I (NOR ERNC1406332A), Légifrance, legifrance.gouv.fr/loda/id/JORFTEXT000029254516, texte affiché « en vigueur au 14 octobre 2026 » sans texte modificatif listé ; entrée Sedum roseum (L.) Scop., « Rhodiole rose, Orpin rose », toutes parties relue par nom de plante, consulté le 2026-10-14.
+- EMA, HMPC, European Union herbal monograph on Rhodiola rosea L., rhizoma et radix, révision 1 (EMA/HMPC/24177/2023), adoptée le 20 mars 2024, ema.europa.eu/en/medicines/herbal/rhodiolae-roseae-rhizoma-et-radix, consultée le 2026-10-14.
+- BDPM, fichier de composition des spécialités (CIS_COMPO_bdpm.txt, base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt), recherche par nom de substance (rhodiola, rhodiole), consulté le 2026-10-14.
 - Liste des interdictions AMA 2026, recherche par nom, fichier du 2026-10-13.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

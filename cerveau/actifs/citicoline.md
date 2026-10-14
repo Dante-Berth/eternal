@@ -26,28 +26,28 @@ Précurseur de la phosphatidylcholine (choline + cytidine) ; l'hypothèse est un
 |---|---|---|
 | AVC ischémique aigu | ICTUS : OR 1,03 (0,86–1,25) ; pas de différence de sécurité. Cochrane 2020 : mortalité 17,3 % vs 18,5 % (RR 0,94 ; 0,83–1,07), handicap Rankin RR 1,11 (0,97–1,26) ; aucun essai ne mesure la qualité de vie (PMID 22691567, 32860632) | [A, faible certitude] |
 | AVC : analyses « positives » antérieures | Analyse poolée de données individuelles de 4 essais oraux : récupération 25,2 % vs 20,2 %, OR 1,33 (1,10–1,62) ; la recherche des essais inclut la base bibliographique du groupe Ferrer, fabricant (PMID 12468781). Méta-analyse 2016 : OR 1,56 (1,12–2,16) en effets aléatoires ; premier auteur et dernier auteur affiliés au laboratoire fabricant (Ferrer) (PMID 27234918). Ces résultats sont ceux qu'ICTUS devait confirmer et n'a pas confirmés | [A, contradictoire] |
-| Déclin cognitif, MCI, démence vasculaire | 7 études dont 6 poolées, SMD 0,56 (0,37–0,75) à 1,57 (0,77–2,37) ; qualité faible (PMID 36678257) | [A, faible certitude] |
+| Déclin cognitif, MCI, démence vasculaire | 7 études dont 6 poolées, SMD 0,56 (0,37–0,75) à 1,57 (0,77–2,37) ; qualité faible ; seules 2 des 7 études sont des ECR, les autres cas-témoins ou ouvertes, en ajout à un anticholinestérasique (texte intégral) (PMID 36678257) | [A, faible certitude] |
 | Comparaison avec l'alfoscerate (démence) | 3 ECR, 358 participants : l'[alpha-GPC](alpha-gpc.md) est meilleur que la citicoline sur le SCAG (WMD −3,92 ; −7,41 à −0,42), sans différence sur mémoire ni fluence (PMID 41426989) | [A, 3 ECR] |
 | Troubles psychiatriques (TDAH, humeur, addictions, schizophrénie) | Revue systématique de 11 études (citicoline ou [phosphatidylsérine](phosphatidylserine.md)) : résultats hétérogènes, « ne soutient pas » un usage comme activateur cognitif (PMID 42538853) | [A, non concluant] |
 | Glaucome | 10 études, 424 patients, aucune différence sur PIO, MD 24-2, RNFL, PERG (PMID 37768938) | [B, revue systématique] |
 | Sujet sain, attention | Boisson citicoline + caféine, 60 adultes : temps de réaction, erreurs go/no-go, vitesse de traitement meilleurs que le placebo ; effet de la caféine non isolé (PMID 25046515) | [B, ECR unique n=60] |
 
-Maladie de Parkinson (adjuvant), trauma crânien, mémoire de l'adulte sain : [?] non recherchés au-delà des titres (une revue systématique de Parkinson existe, non relue ici).
+Troubles cognitifs légers de la maladie de Parkinson (un ECR de 81 patients à 200 mg × 3/j, cité dans la revue PMID 36678257), trauma crânien, mémoire de l'adulte sain : [?] non recherchés plus loin ; aucune méta-analyse lue.
 
 ## Concentrations étudiées vs concentrations vendues
-- **Étudié** : 500 à 2 000 mg/j, par voie orale, en AVC aigu ; ICTUS : 1 000 mg toutes les 12 h par voie intraveineuse 3 jours, puis 2 × 500 mg par voie orale pendant 6 semaines (PMID 22691567). Doses utilisées dans les études cognitives chroniques : [?] non extraites.
+- **Étudié** : 500 à 2 000 mg/j, par voie orale, en AVC aigu ; ICTUS : 1 000 mg toutes les 12 h par voie intraveineuse 3 jours, puis 2 × 500 mg par voie orale pendant 6 semaines (PMID 22691567). Études cognitives chroniques (texte intégral de PMID 36678257, PMC9866349) : 1 000 mg/j par voie orale dans la plupart, 500 mg 2 fois par jour dans une étude ouverte, 200 mg 3 fois par jour dans un essai randomisé en Parkinson ; sur les 7 études, **2 seulement sont des ECR** ; les autres sont des cas-témoins ou ouvertes, souvent en **ajout** à un anticholinestérasique, ce qui aggrave le biais. Dose de l'ECR citicoline-caféine (PMID 25046515) : [?] absente du résumé, texte intégral non libre. Doses des ECR AVC : 500, 1 000 et 2 000 mg/j par voie orale, 2 000 mg donnant l'écart le plus net (récupération 27,9 %, OR 1,38 ; 1,10–1,72) (PMID 12468781) ; Cochrane : 500 à 2 000 mg/j (PMID 32860632).
 - **Vendu** : plafond UE de 500 mg/j en complément (voir ci-dessous) : un quart de la dose haute étudiée en AVC. Teneurs des produits du marché français : [?] non relevées.
 
 ## Formes disponibles et statut
 - Gélules, poudre, boissons « focus ».
 - **UE** : nouvel aliment autorisé par la décision d'exécution 2014/423/UE du 1er juillet 2014 : ≤ 500 mg/j en compléments alimentaires, ≤ 250 mg par portion dans les aliments destinés à des fins médicales spéciales, mention « citicoline » à l'étiquetage, interdit dans les denrées pour enfants (EUR-Lex, consulté le 2026-10-14). Modifications ultérieures du statut : [?] non recherchées.
-- **France** : médicament ou complément selon la forme commercialisée ; statut exact des produits vendus en France : [?] non consulté (BDPM, DGCCRF).
+- **France** : aucune spécialité contenant de la citicoline dans la base de composition de la BDPM, donc pas d'AMM en cours (BDPM, consulté le 2026-10-14). Elle est donc vendue comme complément alimentaire dans le cadre de l'autorisation Novel Food ci-dessus. Contrôles DGCCRF/ANSES propres à la citicoline : [?] aucun trouvé (recherche web).
 - **AMA** : la citicoline n'est pas nommée dans la Liste des interdictions 2026 (recherche par nom dans le PDF, fichier du 2026-10-13).
 
 ## Sécurité, interactions, incompatibilités
 - ICTUS : pas de différence significative sur les événements indésirables ni sur les critères de sécurité (PMID 22691567). Cochrane : événements cardiovasculaires graves RR 1,04 (0,84–1,29) ; les effets indésirables sont « mal rapportés » et la sécurité « reste inconnue » à long terme [A, faible certitude] (PMID 32860632).
 - Enfants : exclus du périmètre autorisé en UE (décision 2014/423/UE).
-- Grossesse, allaitement, interactions médicamenteuses (cholinergiques, anticholinergiques, lévodopa) : [?] aucune source lue.
+- Grossesse, allaitement, interactions médicamenteuses (cholinergiques, anticholinergiques, lévodopa) : [?] aucun RCP européen ni monographie officielle retrouvés (absente de la BDPM ; la décision 2014/423/UE ne traite pas des interactions). Des notices de pays tiers évoquent une potentialisation de la lévodopa et l'association déconseillée au méclofénoxate ; source non retenue (notices commerciales, non vérifiables), à discuter avec un médecin ou un pharmacien chez les parkinsoniens.
 
 ## Produits notables
 Aucune fiche produit.
@@ -71,5 +71,6 @@ Aucune fiche produit.
 - PMID 25046515 — Bruce SE et al., *Int J Food Sci Nutr* 2014. doi:10.3109/09637486.2014.940286 (résumé relu).
 - Décision d'exécution 2014/423/UE de la Commission du 1er juillet 2014 autorisant la mise sur le marché de la citicoline en tant que nouvel ingrédient alimentaire — EUR-Lex, CELEX 32014D0423, consulté le 2026-10-14.
 - Liste des interdictions AMA 2026, recherche par nom, fichier du 2026-10-13.
+- BDPM, fichier de composition des spécialités (CIS_COMPO_bdpm.txt, base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt), recherche par nom de substance (citicoline), consulté le 2026-10-14.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
