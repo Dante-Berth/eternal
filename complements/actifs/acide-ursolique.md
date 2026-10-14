@@ -18,16 +18,16 @@ sources_verifiees: partielle
 
 ## Mécanisme
 - Souris : augmentation de l'activité d'Akt dans le muscle, de la voie IGF-1, de la taille des fibres, de la graisse brune et de la dépense énergétique, avec moins d'obésité sous régime gras [C] (PMID 22745735). Découverte par criblage de signatures d'ARNm d'atrophie musculaire humaine (souris testées ensuite) [C] (PMID 21641545).
-- Chez l'humain, ce mécanisme n'est pas démontré ; les doses efficaces chez la souris (ajoutées au régime) ne sont pas transposables sans calcul, non fait ici [?].
+- Chez l'humain, ce mécanisme n'est pas démontré ; les doses efficaces chez la souris (ajoutées au régime) ne sont pas transposables sans calcul de dose équivalente (non fait ici ; aucune étude humaine de correspondance trouvée).
 
 ## Preuves par indication (avec tags)
 | Indication | Résultat | Preuve |
 |---|---|---|
 | Masse et force musculaires, hommes actifs | 22 hommes (UA n = 10, placebo n = 12), 400 mg/j, 8 semaines, 1,6 g/kg de protéines + musculation : prise de poids, de masse musculaire et de circonférence de cuisse comparables dans les 2 groupes, sans différence de force (PMID 32593524) | [B, ECR unique n=22] négatif |
-| Cytokines après musculation (hommes sains) | essai pilote : pas d'effet sur les cytokines (PMID 34799219, titre vérifié, résumé non relu) | [B, pilote] négatif |
+| Cytokines après musculation (hommes sains) | ECR pilote n = 27 (13 témoins, 14 AU), 400 mg/j, 8 semaines : pas de différence de TNF-α, IL-10, IL-6 (PMID 34799219) | [B, ECR n=27, pilote] négatif |
 | Syndrome métabolique, adultes non traités | 24 patients de 30-60 ans, 150 mg/j, 12 semaines : poids 75,7 → 71 kg, IMC 29,9 → 24,9, glycémie à jeun 6,0 → 4,7 mmol/L, rémission du syndrome 50 % (p = 0,005), sensibilité à l'insuline en hausse (PMID 28598231) | [B, ECR n=24] ; amplitude des effets suspecte pour 12 semaines sans régime ni sport, à répliquer [?] |
 | Syndrome métabolique, femmes ménopausées + exercice | 26 femmes, 450 mg/j, 8 semaines : tour de taille (critère principal) inchangé ; force de préhension +1,8 kgf (IC 0,3-3,2) ; rémission du syndrome 38,5 % dans les deux groupes (PMID 34330458) | [B, ECR n=26] négatif sur le critère principal |
-| Peau (hyperpigmentation), huile de pomme topique | ECR, titre vérifié, résultats non relus (PMID 41387498) | [?] |
+| Peau (hyperpigmentation), huile de pomme topique | ECR n = 42 (peau hyperpigmentée), huile de pomme Annurca à 2,5 % (extrait à ≈ 784 µg/mL d'acide ursolique), 28 jours, voie topique : indice de mélanine −10,2 % vs placebo (p < 0,001) (PMID 41387498) | [B, ECR n=42] ; un seul essai de 4 semaines, extrait complexe : effet non attribuable à l'acide ursolique seul |
 | Prise de masse chez l'entraîné avancé, longue durée, cancer, longévité | aucune donnée humaine retenue | [?] |
 
 Limites : tous les essais ont moins de 30 participants, durent 8 à 12 semaines, utilisent des doses (150-450 mg) et des extraits différents.
@@ -41,12 +41,14 @@ Limites : tous les essais ont moins de 30 participants, durent 8 à 12 semaines,
 Compléments alimentaires et ingrédient cosmétique (huile de pomme). Pas de médicament.
 
 ## Réglementaire
-- Statut des extraits de pomme ou de romarin riches en acide ursolique dans les compléments, arrêté du 24 juin 2014, catalogue Novel Food : **non vérifiés** (non consultés) [?]. Aucune allégation de santé « masse musculaire » autorisée à ma connaissance ; registre UE non consulté [?].
-- AMA : non recherché [?].
+- Arrêté du 24 juin 2014 (Légifrance, version en vigueur, consulté le 2026-10-14) : romarin, basilic (avec avertissements enfants et usage prolongé) et pomme (Malus domestica, fruit) figurent dans la liste des plantes autorisées en compléments. Un extrait titré en acide ursolique n'est pas une entrée de la liste ; l'acide ursolique ne figure pas dans la liste de l'Union des nouveaux aliments (règlement d'exécution (UE) 2017/2470, consolidé 2026-08-10, recherche par mot-clé). Le statut d'un extrait concentré (nouvel aliment ou non) n'a pas pu être tranché : catalogue Novel Food en ligne inaccessible (application JavaScript) [?].
+- France, substances à but nutritionnel ou physiologique : arrêté du 26 septembre 2016 (Légifrance, version en vigueur, consulté le 2026-10-14) : hors caféine, carnitine, créatine et lycopène (doses plafonnées), ces substances sont autorisées dans les compléments « sous réserve qu'elles ne soient pas considérées comme des nouveaux ingrédients » ; la DGCCRF tient un registre non consulté ici (non public à ma connaissance).
+- Allégations : aucune allégation de santé « masse musculaire » trouvée dans le registre UE (recherche non exhaustive).
+- AMA : l'acide ursolique n'est pas cité dans la Liste des interdictions 2026 (PDF officiel, parcouru par mots-clés, consulté le 2026-10-14).
 
 ## Sécurité, interactions, incompatibilités
 - Essais oraux lus (22 à 26 participants, 8-12 semaines) : pas d'événement grave rapporté dans les résumés ; la tolérance n'a pas été l'objet principal [B].
-- Toxicité à long terme, grossesse, allaitement, interactions : aucune donnée trouvée [?].
+- Toxicité à long terme, grossesse, allaitement, interactions médicamenteuses : aucune donnée humaine exploitable trouvée (recherche PubMed ciblée) [?]. Par défaut, éviter pendant la grossesse et l'allaitement (absence de données, pas preuve d'innocuité).
 - Doses élevées de triterpènes en anticancéreux injectables : hors sujet pour un complément.
 
 ## Mythes marketing démontés
@@ -59,11 +61,13 @@ Aucune fiche produit dans ce dépôt. Voir [ecdystérone](ecdysterone.md), [HMB]
 
 ## Sources
 - PMID 22745735, Kunkel et al., « Ursolic acid increases skeletal muscle and brown fat and decreases diet-induced obesity, glucose intolerance and fatty liver disease », PLoS One 2012 (résumé relu).
-- PMID 21641545, Kunkel et al., « mRNA expression signatures of human skeletal muscle atrophy identify a natural compound that increases muscle mass », Cell Metab 2011 (titre vérifié, résumé non relu).
+- PMID 21641545, Kunkel et al., « mRNA expression signatures of human skeletal muscle atrophy identify a natural compound that increases muscle mass », Cell Metab 2011 (résumé relu : souris, hypertrophie et baisse d'adiposité).
 - PMID 32593524, Lobo et al., « Ursolic acid has no additional effect on muscle strength and mass in active men undergoing a high-protein diet and resistance training », Clin Nutr 2021 (résumé relu).
 - PMID 28598231, Ramírez-Rodríguez et al., « Effect of Ursolic Acid on Metabolic Syndrome, Insulin Sensitivity, and Inflammation », J Med Food 2017 (résumé relu).
 - PMID 34330458, Cione et al., acide ursolique et exercice chez des femmes ménopausées avec syndrome métabolique, Clin Nutr ESPEN 2021 (résumé relu).
 - PMID 23319864, Zhu et al., étude pharmacocinétique de phase I de nanoliposomes d'acide ursolique, Int J Nanomedicine 2013 (résumé relu).
-- PMID 34799219 (Lobo, cytokines, 2022) et PMID 41387498 (Maisto, huile de pomme, 2025) : titres vérifiés, résumés non relus.
+- PMID 34799219, Lobo et Pimentel, cytokines après musculation, Biomed Pharmacother 2021 (résumé relu).
+- PMID 41387498, Maisto et al., huile de pomme et hyperpigmentation, Sci Rep 2025 (résumé relu).
+- Réglementaire : arrêté du 24 juin 2014 ; règlement (UE) 2017/2470 consolidé 2026-08-10 ; Liste AMA 2026 ; consultés le 2026-10-14.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

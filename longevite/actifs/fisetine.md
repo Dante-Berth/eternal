@@ -27,8 +27,8 @@ sources_verifiees: partielle
 | Durée de vie, souris C57/progéroïdes (étude fondatrice) | amélioration de l'homéostasie tissulaire, baisse de la pathologie liée à l'âge, médiane et maximum de survie augmentés en traitement tardif (PMID 30279143) | [C] |
 | Durée de vie, souris UM-HET3 (ITP) | aucune extension significative de la survie, ni mâles ni femelles, aux doses et au schéma testés (PMID 38041783) | [C] |
 | Cancer colorectal sous chimiothérapie : 100 mg/j, 37 patients, 7 semaines | IL-8 plus bas que sous placebo (p < 0,03) ; hs-CRP et MMP-7 en baisse seulement dans le groupe fisétine vs son état initial ; autres marqueurs sans différence (PMID 29541713) | [B, ECR unique n=37] ; biomarqueurs inflammatoires, pas de critère clinique |
-| Hommes obèses, 200 mg/j, 12 semaines, avec ou sans entraînement (n = 44) | IL-6 en baisse dans le groupe fisétine seul (p = 0,013), TNF-α en baisse, glycémie et HOMA-IR en baisse dans tous les bras actifs, avec le meilleur résultat dans le groupe entraînement + fisétine (PMID 42218768) | [B, ECR n=44] ; biomarqueurs, résumé non relu intégralement |
-| Cellules sénescentes humaines, fragilité, maladies liées à l'âge | essais en cours ou protocoles publiés (TROFFi chez les survivantes de cancer du sein, essai à faible dose sur l'inflammation chronique) ; pas de résultats trouvés (PMID 41835341, 42633989) | [?] |
+| Hommes obèses, 200 mg/j, 12 semaines, avec ou sans entraînement (n = 44) | IL-6 en baisse dans le groupe fisétine seul (p = 0,013), TNF-α en baisse, glycémie et HOMA-IR en baisse dans tous les bras actifs, avec le meilleur résultat dans le groupe entraînement + fisétine (PMID 42218768) | [B, ECR n=44, 4 groupes d'environ 11] ; biomarqueurs, pas de critère clinique ; interactions groupe × temps significatives pour IL-6, TNF-α, glycémie, insuline, HOMA-IR |
+| Cellules sénescentes humaines, fragilité, maladies liées à l'âge | protocoles publiés sans résultats : TROFFi (phase II, 88 survivantes d'un cancer du sein, critère principal : test de marche de 6 min ; NCT05595499) et un essai danois à 100 mg/j pendant 7 semaines (critère principal : suPAR plasmatique) (PMID 41835341, 42633989). ClinicalTrials.gov (recherche « fisetin », 2026-10-14) : plus de 20 essais enregistrés (fragilité, insuffisance rénale, sepsis, COVID-19, syndrome du canal carpien, vieillissement vasculaire…), dont plusieurs terminés ou suspendus ; aucun résultat publié retrouvé dans PubMed pour ceux-ci | [?] |
 
 Une revue de 2024 conclut que les données humaines se limitent à des essais de phase I/II et que « la sécurité, la pharmacocinétique et l'efficacité » restent à établir (PMID 39384074).
 
@@ -41,12 +41,14 @@ Une revue de 2024 conclut que les données humaines se limitent à des essais de
 Gélules et poudres de compléments alimentaires, formes « liposomales » ou « hydrogel » (origine de la matière première variable selon les marques : non relevée [?]). Pas de médicament.
 
 ## Réglementaire
-- UE : statut de nouvel aliment de la fisétine isolée, liste des substances autorisées dans les compléments (arrêté du 26 septembre 2016) : **non vérifiés** (catalogue Novel Food et Légifrance non consultés) [?]. Aucune allégation de santé autorisée « anti-âge » ou « sénolytique ».
-- AMA : non recherché [?].
+- France, substances à but nutritionnel ou physiologique : l'arrêté du 26 septembre 2016 (Légifrance, version en vigueur depuis le 2017-01-01, consulté le 2026-10-14) autorise dans les compléments les substances hors liste restreinte (limitée à caféine, carnitine, créatine, lycopène) « sous réserve qu'elles ne soient pas considérées comme des nouveaux ingrédients » au sens du règlement (CE) 258/97 ; la DGCCRF tient un registre de ces substances, que je n'ai pas pu consulter. La fisétine n'est pas nommée dans l'arrêté.
+- UE, nouvel aliment : la fisétine ne figure pas dans la liste de l'Union (règlement d'exécution (UE) 2017/2470, consolidé 2026-08-10, recherche « fisétine » : aucune occurrence, EUR-Lex/Office des publications, consulté le 2026-10-14). Son caractère de « nouvel ingrédient » (hors usage avant 1997) pour la fisétine isolée ou concentrée n'a pas pu être tranché : catalogue Novel Food en ligne inaccessible (application JavaScript) [?].
+- Allégations : aucune allégation de santé « anti-âge » ou « sénolytique » autorisée trouvée (registre UE, recherche non exhaustive).
+- AMA : la fisétine n'est pas citée dans la Liste des interdictions 2026 (PDF officiel, parcouru par mots-clés, consulté le 2026-10-14).
 
 ## Sécurité, interactions, incompatibilités
 - Essais lus : aucun événement indésirable rapporté dans l'étude pharmacocinétique (PMID 36304817) ; pour les essais cliniques d'efficacité, la tolérance n'est pas détaillée dans les résumés [?].
-- Pas de données de sécurité à long terme, en grossesse, allaitement, ni d'interactions médicamenteuses dans les sources lues [?]. Par analogie avec d'autres flavonoïdes, des interactions avec les enzymes de métabolisme des médicaments sont possibles, mais **non démontrées pour la fisétine** ici [?].
+- Pas de données de sécurité à long terme, en grossesse, allaitement, ni d'interactions médicamenteuses dans les résumés relus (recherche PubMed « fisetin », 2026-10-14) [?]. Grossesse et allaitement : à éviter par défaut. Par analogie avec d'autres flavonoïdes, des interactions avec les enzymes de métabolisme des médicaments sont possibles, mais **non démontrées pour la fisétine** ici [?].
 - Allergies et réactions croisées selon l'origine végétale du produit : non recherchées [?].
 
 ## Mythes marketing démontés
@@ -65,6 +67,8 @@ Aucune fiche produit dans ce dépôt. Voir [quercétine (sénolytique avec dasat
 - PMID 42218768, Alipour et al., fisétine, entraînement et Maresin-1 chez des hommes obèses, J Int Soc Sports Nutr 2026 (résumé relu).
 - PMID 36304817, Krishnakumar et al., « Enhanced bioavailability and pharmacokinetics of a novel hybrid-hydrogel formulation of fisetin… », J Nutr Sci 2022 (résumé relu).
 - PMID 39384074, Tavenier et al., « Fisetin as a senotherapeutic agent: Evidence and perspectives for age-related diseases », Mech Ageing Dev 2024 (résumé relu).
-- PMID 41835341 (Ji, protocole TROFFi, 2026) et PMID 42633989 (Tavenier, protocole faible dose, 2026) : titres vérifiés, protocoles d'essai sans résultats.
+- PMID 41835341, Ji et al., protocole TROFFi, Ther Adv Med Oncol 2026 (résumé relu ; protocole, sans résultats).
+- PMID 42633989, Tavenier et al., protocole d'un essai à faible dose, Basic Clin Pharmacol Toxicol 2026 (résumé relu ; protocole, sans résultats).
+- Réglementaire : arrêté du 26 septembre 2016 ; règlement (UE) 2017/2470 consolidé 2026-08-10 ; Liste AMA 2026 ; consultés le 2026-10-14.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

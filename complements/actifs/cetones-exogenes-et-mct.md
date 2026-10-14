@@ -11,7 +11,7 @@ sources_verifiees: partielle
 # Cétones exogènes (esters de cétone, sels de BHB) et triglycérides à chaîne moyenne (MCT)
 
 ## TL;DR
-- **Performance sportive** : la méta-analyse de 13 ECR (ingestion aiguë de cétones) ne trouve **aucune différence** de performance (Hedges g −0,05 ; IC −0,30 à 0,20), ni pour les esters (g −0,07) ni pour les sels (g −0,02) [A] (PMID 32045881). Des résultats favorables isolés existent (39 athlètes, ester de cétone) [B] (PMID 27475046), et un essai de 2017 montre **une baisse de performance** de cyclistes professionnels [B] (PMID 29109686, titre vérifié).
+- **Performance sportive** : la méta-analyse de 13 ECR (ingestion aiguë de cétones) ne trouve **aucune différence** de performance (Hedges g −0,05 ; IC −0,30 à 0,20), ni pour les esters (g −0,07) ni pour les sels (g −0,02) [A] (PMID 32045881). Des résultats favorables isolés existent (39 athlètes, ester de cétone) [B] (PMID 27475046), et un essai de 2017 montre **une baisse de performance** de cyclistes professionnels (n = 10, diester de 1,3-butanediol, −2 % au contre-la-montre, inconfort digestif) [B, ECR croisé n=10] (PMID 29109686).
 - **Glycémie** : l'ingestion aiguë d'esters ou de sels de cétones fait monter le BHB sanguin (+1,98 mM vs placebo) et baisser la glycémie (−0,47 mM) ; effets plus forts avec les monoesters ; **peu de données sur la prise prolongée** [A] (PMID 35380602). Effet aigu pharmacologique, pas un traitement du diabète.
 - **MCT (huile de coco fractionnée, C8-C10)** : perte de poids très modeste vs lipides à longue chaîne (−0,51 kg, 13 ECR, n = 749, durée > 3 semaines) [A, effet faible] (PMID 25636220). Cognition dans l'Alzheimer débutant : amélioration d'un score combiné (SMD −0,289 ; IC −0,551 à −0,027) [A, risque de biais] (PMID 31870908).
 - **UE : l'EFSA a conclu en 2022 que la sécurité des sels de BHB comme nouvel aliment n'est pas établie** (identité, production et composition insatisfaisantes) (PMID 36254193).
@@ -25,7 +25,7 @@ sources_verifiees: partielle
 ## Preuves par indication (avec tags)
 | Indication | Résultat | Preuve |
 |---|---|---|
-| Performance d'endurance (aigu) | 13 ECR : g global −0,05 (IC −0,30 à 0,20) ; contre-la-montre −0,04 ; esters −0,07 ; sels −0,02 ; BHB sanguin toujours augmenté (PMID 32045881). Contre-exemples : améliorations de l'endurance décrites chez 39 athlètes d'élite en 5 études, sans chiffre de performance dans le résumé (PMID 27475046) ; diester : baisse de performance chez des cyclistes professionnels (PMID 29109686) | [A, résultat nul] |
+| Performance d'endurance (aigu) | 13 ECR : g global −0,05 (IC −0,30 à 0,20) ; contre-la-montre −0,04 ; esters −0,07 ; sels −0,02 ; BHB sanguin toujours augmenté (PMID 32045881). Contre-exemples : améliorations de l'endurance décrites chez 39 athlètes d'élite en 5 études, sans chiffre de performance dans le résumé (PMID 27475046) ; diester : −2 ± 1 % au contre-la-montre de ~31 km, 10 cyclistes professionnels, avec inconfort digestif et effort perçu plus élevé (PMID 29109686) | [A, résultat nul] |
 | Glycémie | méta-analyse : après ingestion aiguë, glycémie −0,54 mM vs avant et −0,47 mM vs placebo ; BHB +1,98 mM ; monoesters > sels ; données prolongées limitées (PMID 35380602) | [A, aigu] |
 | Insuffisance cardiaque à fraction d'éjection préservée | ECR croisé, 20 patients de 71 ans, ester de cétone en dose aiguë : VO2 pic inchangé (10,4 vs 10,5 mL/kg/min), endurance à charge constante inchangée (9,7 vs 8,7 min, p = 0,51) ; débit cardiaque de repos +0,6 L/min (PMID 40243975) | [B, ECR n=20] négatif sur les critères d'exercice |
 | Surentraînement | 18 hommes entraînés, 3 semaines, ester après l'effort : atténuation de symptômes de surentraînement et meilleure performance d'endurance (PMID 31039280) | [B, ECR n=18] |
@@ -44,10 +44,11 @@ Limites : biomarqueur (BHB) très modifiable, résultats cliniques minces ; effe
 - Esters de cétone (boissons de marque), sels de BHB (poudres), huile MCT / C8 / C10 (huile ou poudre), huile de coco (mélange non équivalent à des MCT purs : le sous-groupe « MLCT » ne réduit pas le poids dans PMID 38936302).
 
 ## Réglementaire
-- **Sels de BHB (UE, nouvel aliment)** : l'EFSA conclut en 2022 que « la sécurité du nouvel aliment n'a pas été établie » ; identité, production et composition « insatisfaisantes », impossibilité de fixer une dose sûre (EFSA Journal 2022, abstract lu via PubMed PMID 36254193, consulté le 2026-10-14). Une absence d'autorisation dans la liste de l'Union n'a pas été vérifiée directement [?].
-- **Esters de cétone** : autorisation de nouvel aliment dans l'UE : **non vérifiée** (recherche web du 2026-10-14 sans résultat sur l'ester) ; considérer comme non vérifié [?].
-- **MCT** : huiles alimentaires ordinaires ; usage médical (nutrition clinique) : non détaillé ici [?].
-- AMA : non recherché ; la liste 2026 n'a pas été croisée avec ces produits [?].
+- **Sels de BHB (UE, nouvel aliment)** : l'EFSA conclut en 2022 que « la sécurité du nouvel aliment n'a pas été établie » ; identité, production et composition « insatisfaisantes », impossibilité de fixer une dose sûre (EFSA Journal 2022, abstract lu via PubMed PMID 36254193, consulté le 2026-10-14). Vérification directe : aucun sel de BHB ni ester de cétone dans la liste de l'Union des nouveaux aliments (règlement d'exécution (UE) 2017/2470, version consolidée du 2026-08-10, texte intégral FR, recherche « hydroxybutyr », « hydroxybutyl », « cétone » : aucune entrée correspondante ; EUR-Lex/Office des publications, consulté le 2026-10-14). Ils ne sont donc pas autorisés comme nouveaux aliments à cette date, sauf à démontrer un usage significatif avant mai 1997 (catalogue Novel Food en ligne inaccessible, application JavaScript).
+- **Esters de cétone** : pas d'entrée dans la liste de l'Union (voir ci-dessus) ; statut commercial réel des produits vendus en UE non vérifié (DGCCRF non consultée) [?].
+- France, substances à but nutritionnel ou physiologique : arrêté du 26 septembre 2016 (Légifrance, version en vigueur, consulté le 2026-10-14) : hors caféine, carnitine, créatine et lycopène (doses plafonnées), ces substances sont autorisées dans les compléments « sous réserve qu'elles ne soient pas considérées comme des nouveaux ingrédients » ; la DGCCRF tient un registre non consulté ici (non public à ma connaissance).
+- **MCT** : huiles alimentaires ordinaires, ni nouvel aliment ni médicament ; la liste de l'Union cite les TCM seulement comme support d'extraits. Usage médical (nutrition clinique) non détaillé ici.
+- AMA : ni les cétones (BHB, esters) ni les MCT ne figurent dans la Liste des interdictions 2026 (PDF officiel, parcouru par mots-clés, consulté le 2026-10-14).
 
 ## Sécurité, interactions, incompatibilités
 - Cétones exogènes : tolérance digestive et neurologique, acidose chez le diabétique de type 1 ou sous inhibiteur de SGLT2 : **non étudiés dans les sources lues** ; prudence logique, car augmenter les cétones en cas de diabète insulinodépendant peut être dangereux [?].
@@ -69,12 +70,13 @@ Aucune fiche produit dans ce dépôt. Voir [créatine](creatine.md), [caféine](
 - PMID 32045881, Valenzuela et al., « Acute Ketone Supplementation and Exercise Performance: A Systematic Review and Meta-Analysis of Randomized Controlled Trials », Int J Sports Physiol Perform 2020 (résumé relu).
 - PMID 35380602, Falkenhain et al., « Effects of Exogenous Ketone Supplementation on Blood Glucose: A Systematic Review and Meta-analysis », Adv Nutr 2022 (résumé relu).
 - PMID 27475046, Cox et al., « Nutritional Ketosis Alters Fuel Preference and Thereby Endurance Performance in Athletes », Cell Metab 2016 (résumé relu).
-- PMID 29109686, Leckey et al., « Ketone Diester Ingestion Impairs Time-Trial Performance in Professional Cyclists », Front Physiol 2017 (titre vérifié, résumé non lu).
+- PMID 29109686, Leckey et al., « Ketone Diester Ingestion Impairs Time-Trial Performance in Professional Cyclists », Front Physiol 2017 (résumé relu).
 - PMID 31039280, Poffé et al., « Ketone ester supplementation blunts overreaching symptoms during endurance training overload », J Physiol 2019 (résumé relu).
 - PMID 40243975, Selvaraj et al., ester de cétone dans l'HFpEF, JACC Heart Fail 2025 (résumé relu).
 - PMID 25636220, Mumme et al., « Effects of medium-chain triglycerides on weight loss and body composition: a meta-analysis of randomized controlled trials », J Acad Nutr Diet 2015 (résumé relu).
 - PMID 38936302, He et al., « The impact of medium-chain triglycerides on weight loss and metabolic health in individuals with overweight or obesity », Clin Nutr 2024 (résumé relu).
 - PMID 31870908, Avgerinos et al., « Medium Chain Triglycerides induce mild ketosis and may improve cognition in Alzheimer's disease », Ageing Res Rev 2020 (résumé relu).
+- Réglementaire : règlement (UE) 2017/2470 consolidé 2026-08-10 ; Liste AMA 2026 ; consultés le 2026-10-14.
 - PMID 36254193, Turck et al. (EFSA NDA Panel), « Safety of β-hydroxybutyrate salts as a novel food pursuant to Regulation (EU) 2015/2283 », EFSA J 2022 (résumé relu).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

@@ -19,7 +19,7 @@ sources_verifiees: partielle
 
 ## Mécanisme
 - Tampon de pH, piège de radicaux, chélateur de métaux, anti-glycation : propriétés de laboratoire et d'animal [D] en laboratoire, [C] chez l'animal ; rôle clinique chez l'humain non démontré [?]. Les mécanismes dans l'essai chez le sujet âgé sont mesurés par des marqueurs (chimiokines CCL2, IL-8, CCL24, débit cérébral par IRM) [B] (PMID 26682691, 29088099).
-- Questions ouvertes : l'ingestion orale de carnosine atteint-elle le cerveau ou le muscle sous forme intacte ? La carnosine est dégradée dans le sang chez l'humain (carnosinase) : non vérifiée dans les sources lues [?].
+- Questions ouvertes : l'ingestion orale de carnosine atteint-elle le cerveau ou le muscle sous forme intacte ? La carnosine ingérée est rapidement dégradée dans le plasma humain par la carnosinase-1 ; l'ansérine y résiste mieux, et l'association carnosine + ansérine multiplie par 2,5 l'aire sous la courbe plasmatique de l'ansérine (5 sujets) [B] (PMID 33914660). Atteinte du cerveau sous forme intacte : aucune donnée trouvée [?].
 
 ## Preuves par indication (avec tags)
 | Indication | Résultat | Preuve |
@@ -36,20 +36,21 @@ sources_verifiees: partielle
 Limites : essais cognitifs financés ou co-signés par une équipe unique ; sujets sains ou MCI ; 12 semaines ; compléments de marque ; pas de critère clinique dur (démence, événements CV).
 
 ## Concentrations étudiées vs concentrations vendues
-- Cognition : 1 g/j (ansérine 750 mg + carnosine 250 mg) pendant 3 mois (PMID 26682691, 31319510). Lipides, glycémie : doses et durées hétérogènes dans les méta-analyses, non relevées dans les résumés [?].
+- Cognition : 1 g/j (ansérine 750 mg + carnosine 250 mg) pendant 3 mois (PMID 26682691, 31319510). Lipides, glycémie : doses et durées hétérogènes dans les méta-analyses et non précisées dans les résumés (texte intégral non consulté).
 - Vendu : L-carnosine 500 mg, zinc-carnosine (usage gastrique, hors périmètre ici), extraits de poulet ou de poisson riches en ansérine ; teneur réelle non vérifiée [?]. La L-carnosine seule n'a pas montré de bénéfice cognitif net dans la revue de 2026 (PMID 42123986).
 
 ## Formes disponibles et statut
 Compléments alimentaires (L-carnosine, extraits d'ansérine) ; collyres à l'N-acétylcarnosine (non évalués comme médicament ici). Pas de médicament.
 
 ## Réglementaire
-- Statut des compléments en France/UE (carnosine, extraits), allégations de santé : **non vérifiés** (Légifrance, registre UE non consultés) [?]. Allégation « carnosine/bêta-alanine » : voir la fiche [bêta-alanine](beta-alanine.md), qui cite le registre UE de 2013 (allégations bêta-alanine non autorisées).
-- N-acétylcarnosine collyre : statut (dispositif/cosmétique/médicament) non recherché [?].
-- AMA : non recherché ; non connue comme interdite [?].
+- Carnosine : absente de la liste de l'Union des nouveaux aliments (règlement d'exécution (UE) 2017/2470, version consolidée 2026-08-10, recherche par mot-clé, EUR-Lex/Office des publications, consulté le 2026-10-14), ce qui ne tranche pas son statut (un ingrédient peut être non nouveau s'il était consommé significativement avant 1997) ; catalogue Novel Food en ligne inaccessible (application JavaScript) [?]. Allégation « carnosine/bêta-alanine » : voir la fiche [bêta-alanine](beta-alanine.md), qui cite le registre UE de 2013 (allégations bêta-alanine non autorisées).
+- France, substances à but nutritionnel ou physiologique : arrêté du 26 septembre 2016 (Légifrance, version en vigueur, consulté le 2026-10-14) : hors caféine, carnitine, créatine et lycopène (doses plafonnées), ces substances sont autorisées dans les compléments « sous réserve qu'elles ne soient pas considérées comme des nouveaux ingrédients » ; la DGCCRF tient un registre non consulté ici (non public à ma connaissance).
+- N-acétylcarnosine collyre : aucun médicament à base de N-acétylcarnosine dans la BDPM (fichiers CIS_bdpm et CIS_COMPO téléchargés le 2026-10-14, recherche « carnosine »/« acétylcarnosine ») ; statut des collyres vendus (dispositif médical ou autre) non établi [?].
+- AMA : carnosine et ansérine non citées dans la Liste des interdictions 2026 (PDF officiel, parcouru par mots-clés, consulté le 2026-10-14).
 
 ## Sécurité, interactions, incompatibilités
 - Essais lus (3 à 12 semaines) : pas d'événement grave rapporté dans les résumés ; sécurité non évaluée en objectif principal [B].
-- La carnosine contient de l'histidine ; grossesse, allaitement, insuffisance rénale, interactions médicamenteuses : aucune donnée trouvée [?].
+- La carnosine contient de l'histidine ; grossesse, allaitement, insuffisance rénale, interactions médicamenteuses : aucune donnée trouvée dans les résumés relus [?]. Par défaut, éviter pendant la grossesse et l'allaitement (absence de données).
 - Les effets sur la glycémie (SMD −0,53) imposent de prévenir un médecin en cas de traitement antidiabétique [A] (PMID 40999397).
 - Collyre N-acétylcarnosine : retarder une chirurgie de la cataracte indiquée sur un collyre sans preuve est le risque principal ; la Cochrane note l'absence de preuve convaincante (PMID 28245346).
 
@@ -69,6 +70,8 @@ Voir [carnosine topique](../../peptides/topiques/carnosine-topique.md) (voie cut
 - PMID 42123986, Hsiao et al., « The Effects of Carnosine on Cognitive Function and Mental Health – A Systematic Review and Meta-Analysis », Nutrients 2026 (résumé relu).
 - PMID 32594145, Menon et al., « Carnosine and histidine-containing dipeptides improve dyslipidemia », Nutr Rev 2020 (résumé relu).
 - PMID 40999397, Li et al., carnosine ou bêta-alanine dans le prédiabète et le diabète de type 2, BMC Endocr Disord 2025 (résumé relu).
+- PMID 33914660, Blancquaert et al., « Acute preexercise supplementation of combined carnosine and anserine enhances initial maximal power of Wingate tests in humans », J Appl Physiol 2021 (résumé relu).
+- Réglementaire : règlement (UE) 2017/2470 consolidé 2026-08-10 ; BDPM ; Liste AMA 2026 ; consultés le 2026-10-14.
 - PMID 28245346, Dubois et al., « N-acetylcarnosine (NAC) drops for age-related cataract », Cochrane Database Syst Rev 2017 (résumé relu).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

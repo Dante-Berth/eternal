@@ -28,7 +28,7 @@ sources_verifiees: partielle
 | Hémoglobine basse, tous contextes | 19 ECR inclus ; méta-analyse de 7 ECR vs sulfate ferreux : SMD −0,81 (IC −1,21 à −0,42), I² 95,8 % ; doses 100-250 mg/j d'après le résumé (« ng/day » dans le texte, coquille probable) (PMID 38291525) | [A, forte hétérogénéité] |
 | Inflammation (adulte) | IL-6 −24,9 pg/mL (IC −41,6 à −8,1) ; CRP non modifiée (SMD −0,09, IC −0,82 à 0,65) ; 200 mg/j évoqué comme dose à effet sur l'inflammation systémique (PMID 35481594) | [A, biomarqueurs] |
 | Infections respiratoires | enfants/nourrissons OR 0,78 (IC 0,61-0,98) ; adultes OR 1,00 (IC 0,76-1,32) ; sur 10 études, 6 rapportent une réduction de l'incidence, de la fréquence ou de la durée (PMID 35481594) | [A, pédiatrie] ; adulte [A, résultat nul] |
-| Prématurés, infections tardives | 2 203 nouveau-nés < 32 SA, lactoferrine 150 mg/kg/j (max 300 mg/j) vs saccharose : infection tardive 29 % vs 31 %, RR 0,95 (IC 0,86-1,04, p = 0,233) (PMID 30635141). Une méta-analyse en réseau (probiotiques, prébiotiques, lactoferrine) conclut que les **associations** incluant lactoferrine donnent la plus grande réduction de morbi-mortalité, avec les probiotiques multisouches seuls plus solides pour la mortalité (PMID 37782505) | [B, ECR unique n=2203] négatif ; réseau : [A] pour les probiotiques |
+| Prématurés, infections tardives | 2 203 nouveau-nés < 32 SA, lactoferrine 150 mg/kg/j (max 300 mg/j) vs saccharose : infection tardive 29 % vs 31 %, RR 0,95 (IC 0,86-1,04, p = 0,233) (PMID 30635141). Une méta-analyse en réseau (probiotiques, prébiotiques, lactoferrine) (106 ECR, 25 840 prématurés) conclut que les **associations** (probiotiques + prébiotiques ou lactoferrine) sont associées à la plus grande réduction de morbi-mortalité ; probiotique monosouche + lactoferrine : sepsis RR 0,33 (IC 0,14-0,78) ; seuls les probiotiques multisouches réduisent la mortalité toutes causes (RR 0,69) ; la lactoferrine seule n'est pas mise en avant dans le résumé (PMID 37782505) | [B, ECR unique n=2203] négatif ; réseau : [A] pour les probiotiques |
 | Peau, acné, COVID-19, H. pylori, prévention cancer, longévité | non recherché dans le détail | [?] |
 
 Limites : essais souvent financés par l'industrie laitière (non vérifié dans les résumés) [?] ; produits, doses, origines (bovine, humaine recombinante) variables.
@@ -41,13 +41,14 @@ Limites : essais souvent financés par l'industrie laitière (non vérifié dans
 Compléments alimentaires (gélules, poudres, sticks) ; ingrédient de laits infantiles et de produits laitiers.
 
 ## Réglementaire
-- **UE** : la lactoferrine bovine a été autorisée comme nouvel aliment par une décision d'exécution de la Commission en 2012 (n° 2012/727/UE d'après legislation.gov.uk ; l'annexe II donnant usages et teneurs maximales n'est pas lisible dans la page consultée le 2026-10-14). Pas de vérification de l'inscription actuelle dans le règlement (UE) 2017/2470 ni de la situation française (DGCCRF, ANSES) [?].
-- **Allégations** : aucune allégation de santé « immunité » ou « anémie » n'a été vérifiée dans le registre UE [?].
-- AMA : non concernée à ma connaissance ; non recherchée [?].
+- **UE, nouvel aliment** : la lactoferrine bovine (« lactoferrine de lait de vache ») figure dans la liste de l'Union (règlement d'exécution (UE) 2017/2470, version consolidée du 2026-08-10, EUR-Lex/Office des publications, consulté le 2026-10-14), pour des catégories précises : préparations pour nourrissons 100 mg/100 mL, denrées pour enfants en bas âge 200 mg/100 g, boissons lactées 200 mg/100 g, produits à base de yaourt 80 mg/100 g, fromage 2 000 mg/100 g, confiseries 750 mg/100 g, chewing-gum 3 000 mg/100 g, denrées à fins médicales spéciales jusqu'à 3 g/jour. **La catégorie « compléments alimentaires » n'apparaît pas dans cette entrée** (le « 4,5 g/jour » qui la précède dans le texte concerne l'entrée voisine). Les gélules de lactoferrine vendues en France ne relèvent donc pas d'une autorisation explicite comme complément ; leur conformité (usage avant 1997 comme protéine laitière, ou non) n'a pas pu être établie, le catalogue Novel Food en ligne étant inaccessible [?]. L'ancienne décision 2012/727/UE (citée via legislation.gov.uk) est la base d'origine.
+- **France** : aucune spécialité à base de lactoferrine dans la BDPM (fichier CIS_COMPO téléchargé le 2026-10-14). Position DGCCRF/ANSES : non trouvée [?].
+- **Allégations** : aucune allégation de santé « immunité » ou « anémie » trouvée pour la lactoferrine dans le registre UE (recherche non exhaustive).
+- **AMA** : la lactoferrine n'est pas citée dans la Liste des interdictions 2026 (PDF officiel, parcouru par mots-clés, consulté le 2026-10-14).
 
 ## Sécurité, interactions, incompatibilités
 - Effets indésirables : dans la méta-analyse sur l'anémie de la grossesse, moins d'événements digestifs que sous sulfate ferreux (PMID 29059584). Détail de sécurité dans l'ECR de prématurés (16 événements indésirables graves) : non relu au-delà du résumé (PMID 30635141).
-- Allergie aux protéines du lait de vache : contre-indication de précaution (produit d'origine laitière) ; non étudiée dans les sources lues [?].
+- Allergie aux protéines du lait de vache : contre-indication de précaution (produit d'origine laitière) ; non étudiée dans les sources lues [?]. Grossesse : l'ECR relu ne concerne pas l'innocuité ; l'usage dans la méta-analyse de grossesse (PMID 29059584) porte sur des doses thérapeutiques sous suivi, pas sur de l'automédication.
 - **Anémie à ne pas traiter sans bilan** : diagnostic de carence, cause (saignement) et suivi de la ferritine avant de remplacer un traitement martial ; voir [fer et ferritine](fer-et-ferritine.md). Interactions médicamenteuses : aucune donnée trouvée [?].
 
 ## Mythes marketing démontés
@@ -64,7 +65,8 @@ Aucune fiche produit dans ce dépôt. Voir [fer et ferritine](fer-et-ferritine.m
 - PMID 29059584, Abu Hashim et al., « Lactoferrin or ferrous salts for iron deficiency anemia in pregnancy: A meta-analysis of randomized trials », Eur J Obstet Gynecol Reprod Biol 2017 (résumé relu).
 - PMID 38291525, Christofi et al., « The effectiveness of oral bovine lactoferrin compared to iron supplementation in patients with a low hemoglobin profile », BMC Nutr 2024 (résumé relu).
 - PMID 30635141, ELFIN trial investigators group, « Enteral lactoferrin supplementation for very preterm infants: a randomised placebo-controlled trial », Lancet 2019 (résumé relu).
-- PMID 37782505, Wang et al., réseau de méta-analyses probiotiques, prébiotiques et lactoferrine chez le prématuré, JAMA Pediatr 2023 (résumé relu en partie).
+- PMID 37782505, Wang et al., réseau de méta-analyses probiotiques, prébiotiques et lactoferrine chez le prématuré, JAMA Pediatr 2023 (résumé relu).
+- Règlement d'exécution (UE) 2017/2470 consolidé 2026-08-10 ; BDPM ; Liste AMA 2026 ; consultés le 2026-10-14.
 - Décision d'exécution 2012/727/UE (lactoferrine bovine, nouvel aliment), legislation.gov.uk, consulté le 2026-10-14 (article 1 lu, annexes non lues).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

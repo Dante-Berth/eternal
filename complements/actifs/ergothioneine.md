@@ -19,7 +19,7 @@ sources_verifiees: partielle
 ## Mécanisme
 - Transporteur spécifique (OCTN1/ETT), qui concentre l'ergothionéine dans certains tissus (cerveau, érythrocytes) ; l'organisme la retient longuement : < 4 % de la dose est excrétée dans les urines dans l'étude pharmacocinétique chez l'humain [B] (PMID 27488221, résumé).
 - Antioxydant et cytoprotecteur dans des modèles animaux et cellulaires ; effets sur la neurogenèse, la neuro-inflammation et les agrégats de TDP43 chez la souris âgée [C] (PMID 38446314). Pas de preuve que ce mécanisme opère à l'échelle clinique chez l'humain [?].
-- Une revue propose que l'ergothionéine soit un micronutriment sous-estimé, nécessaire au vieillissement en bonne santé : hypothèse, non démontrée par essai [?] (PMID 38018890, titre).
+- Une revue propose que l'ergothionéine soit un micronutriment sous-estimé, nécessaire au vieillissement en bonne santé : hypothèse, non démontrée par essai ; la revue s'appuie sur des associations observationnelles (taux sanguins en baisse après 60 ans, taux élevés associés à une moindre mortalité cardiovasculaire et globale) [B, observationnel, association] (PMID 38018890).
 
 ## Preuves par indication (avec tags)
 | Indication | Résultat | Preuve |
@@ -38,15 +38,15 @@ sources_verifiees: partielle
 Complément alimentaire (L-ergothionéine de synthèse ou de fermentation). Pas de médicament.
 
 ## Réglementaire
-- **UE, nouvel aliment** : la L-ergothionéine synthétique est autorisée dans les compléments alimentaires par la décision d'exécution (UE) 2017/1281 du 13 juillet 2017, pour la population générale hors nourrissons et jeunes enfants ; niveaux maximaux d'après l'annexe : 30 mg/j (population générale hors femmes enceintes et allaitantes) et 20 mg/j (enfants de plus de 3 ans) (texte lu sur une reproduction, lexaris.de, consulté le 2026-10-14 ; EUR-Lex inaccessible depuis cet environnement, à confirmer sur la source officielle ; modifications ultérieures non vérifiées [?]).
+- **UE, nouvel aliment** : la L-ergothionéine figure dans la liste de l'Union (règlement d'exécution (UE) 2017/2470, version consolidée du 2026-08-10, EUR-Lex/Office des publications, consulté le 2026-10-14). Compléments alimentaires : 30 mg/jour pour la population générale, à l'exclusion des femmes enceintes ou allaitantes, et 20 mg/jour pour les enfants de plus de 3 ans. Cette limite figurait déjà dans le texte initial de 2017 (suite à la décision d'exécution (UE) 2017/1281). Une modification ultérieure a étendu l'usage aux denrées courantes (boissons non alcooliques et à base de lait 0,025 g/kg, produits laitiers frais 0,040 g/kg, barres de céréales 0,2 g/kg, confiseries au chocolat 0,25 g/kg).
 - Avis EFSA : sécurité de la L-ergothionéine synthétique établie, dose sans effet toxique observé de 800 mg/kg/j (marges d'exposition 236 à 610 pour les groupes évalués dans l'avis complémentaire) (EFSA Journal 2017, abstract lu via PubMed PMID 32625352, consulté le 2026-10-14).
-- France : DGCCRF, BDPM : non consultées [?]. Aucune allégation de santé autorisée « anti-âge » ou « longévité ». AMA : non recherché [?].
+- France : aucune spécialité à base d'ergothionéine dans la BDPM (CIS_COMPO téléchargé le 2026-10-14, recherche « ergothion »). Position DGCCRF propre à la France : non trouvée [?]. Aucune allégation de santé « anti-âge » ou « longévité » trouvée dans le registre UE (recherche non exhaustive). AMA : l'ergothionéine n'est pas citée dans la Liste des interdictions 2026 (PDF officiel, parcouru par mots-clés, consulté le 2026-10-14).
 
 ## Sécurité, interactions, incompatibilités
 - Essai d'un an chez les ≥ 60 ans (19 personnes) : numération, fonctions rénale et hépatique inchangées (PMID 39544014).
 - Étude de toxicité animale : NOAEL de 800 mg/kg/j (EFSA 2017, PMID 32625352).
 - Grossesse et allaitement : le texte d'autorisation exclut ces groupes de la population cible principale ; l'EFSA a évalué ensuite leur exposition potentielle (PMID 32625352) ; en pratique, s'abstenir sans avis médical.
-- Interactions médicamenteuses, populations dialysées (la concentration d'ergothionéine est abaissée en dialyse péritonéale selon un titre de 2026, PMID 41411056, non lu) : non étudiées [?].
+- Interactions médicamenteuses, populations dialysées (l'ergothionéine érythrocytaire est à 34 % des témoins en dialyse péritonéale et 10 % en hémodialyse, n = 16/16/15 ; l'intérêt d'une supplémentation reste à tester) [B, cas-témoins] (PMID 41411056) : non étudiées [?].
 
 ## Mythes marketing démontés
 - **« Prouvé : allonge la vie »** : souris mâles et vers uniquement [C] ; aucune donnée de longévité humaine.
@@ -62,8 +62,8 @@ Aucune fiche produit dans ce dépôt. Pour l'apport alimentaire (champignons, co
 - PMID 39544014, Yau et al., « Investigating the efficacy of ergothioneine to delay cognitive decline in mild cognitively impaired subjects: A pilot study », J Alzheimers Dis 2024 (résumé relu).
 - PMID 27488221, Cheah et al., « Administration of Pure Ergothioneine to Healthy Human Subjects: Uptake, Metabolism, and Effects on Biomarkers of Oxidative Damage and Inflammation », Antioxid Redox Signal 2017 (résumé relu).
 - PMID 32625352, Turck et al., EFSA, « Statement on the safety of synthetic l-ergothioneine as a novel food - supplementary dietary exposure and safety assessment… », EFSA J 2017 (résumé relu).
-- PMID 38018890, Tian et al., « Ergothioneine: an underrecognised dietary micronutrient required for healthy ageing? », Br J Nutr 2023 (titre vérifié, résumé non relu).
-- PMID 41411056, Keo et al., « Ergothioneine Depletion in Peritoneal Dialysis », Kidney360 2026 (titre vérifié, résumé non relu).
-- Décision d'exécution (UE) 2017/1281 du 13 juillet 2017, reproduction lexaris.de, consulté le 2026-10-14.
+- PMID 38018890, Tian et al., « Ergothioneine: an underrecognised dietary micronutrient required for healthy ageing? », Br J Nutr 2023 (résumé relu).
+- PMID 41411056, Keo et al., « Ergothioneine Depletion in Peritoneal Dialysis », Kidney360 2026 (résumé relu).
+- Règlement d'exécution (UE) 2017/2470, texte initial et version consolidée du 2026-08-10 (EUR-Lex/Office des publications) ; BDPM ; Liste AMA 2026 ; consultés le 2026-10-14.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

@@ -18,7 +18,7 @@ sources_verifiees: partielle
 - À ne pas confondre avec la niacinamide **topique** (cosmétique, fiche [niacinamide](niacinamide.md)) ni avec le NMN/NR (fiche [NMN et NAD+](../../longevite/actifs/nmn-et-nad.md)).
 
 ## Mécanisme
-- Précurseur du NAD+ ; favoriserait la réparation de l'ADN après UV et réduirait l'immunosuppression cutanée induite par les UV (rationnel cité dans l'introduction des essais, PMID 36856616). Un essai randomisé a montré que la nicotinamide diminue l'immunosuppression induite par la thérapie photodynamique chez l'humain [B] (PMID 22709272, titre vérifié, résumé non relu).
+- Précurseur du NAD+ ; favoriserait la réparation de l'ADN après UV et réduirait l'immunosuppression cutanée induite par les UV (rationnel cité dans l'introduction des essais, PMID 36856616). Un essai randomisé a montré que la nicotinamide diminue l'immunosuppression induite par la thérapie photodynamique chez l'humain [B, ECR croisé n=30 en oral] : 500 mg oral 2 fois/j pendant 1 semaine réduit de 66 % l'immunosuppression induite par la PDT à haut débit (p < 0,0001) ; les auteurs précisent que la pertinence clinique est inconnue (PMID 22709272).
 - L'effet sur la réparation de l'ADN est un mécanisme proposé, et la clinique (réduction de 23 % dans un seul essai, nulle chez les greffés) ne le démontre pas à elle seule [?].
 
 ## Preuves par indication (avec tags)
@@ -28,8 +28,8 @@ sources_verifiees: partielle
 | Greffés d'organes | 158 greffés (≥ 2 cancers kératinocytaires en 5 ans), 500 mg 2 fois/j, 12 mois : 207 vs 210 nouveaux cancers, RR 1,0 (IC 0,8-1,3, p = 0,96) ; carcinomes, kératoses actiniques, qualité de vie : pas de différence ; essai arrêté pour recrutement insuffisant (PMID 36856616) | [B, ECR unique n=158] négatif |
 | Méta-analyse, cancers cutanés et kératoses actiniques | 29 essais (3 039 patients) inclus ; pour tous cancers cutanés : RR 0,50 (0,29-0,85), I² 64 %, 5 ECR, 552 patients ; réduction des BCC et SCC ; plus d'effets digestifs ; recommandation « faible » d'envisager chez les patients sains ou greffés avec antécédent (PMID 35134311) | [A, hétérogénéité] |
 | Méta-analyse alternative | 4 ECR, immunocompétents et immunodéprimés poolés : SCC RR 0,81 (0,48-1,37) ; BCC RR 0,88 (0,50-1,55) ; NMSC RR 0,82 (0,61-1,12) ; preuve jugée insuffisante par les auteurs (PMID 38201930) | [A, divergent] |
-| Kératoses actiniques isolées chez le greffé du rein | pilote ECR, titre vérifié, résultats non relus (PMID 37838527) | [?] |
-| Acné, pemphigoïde bulleuse, mélasma | revue sur l'acné (titre vérifié, non relue, PMID 28220628) ; autres indications : non recherchées | [?] |
+| Kératoses actiniques isolées chez le greffé du rein | ECR pilote, 21 randomisés (nicotinamide n = 10, placebo n = 11), 500 mg 2 fois/j, 12 mois : pas de diminution des kératoses actiniques (P = 0,38) ; 40 % d'abandons dans le bras actif, dose d'induction de 1 000 mg 2 fois/j réduite pour symptômes digestifs (PMID 37838527) | [B, ECR pilote n=21] négatif |
+| Acné, pemphigoïde bulleuse, mélasma | revue de 10 études sur l'acné : effet « incertain » (topique : 6 études sur 8 favorables ; oral : 2 études favorables vs état initial, avec un complément multi-ingrédients), littérature limitée (PMID 28220628) ; pemphigoïde bulleuse et mélasma : non recherchés | [B, revue, acné] ; autres [?] |
 | Prévention primaire chez la personne sans antécédent | aucun essai trouvé | [?] |
 
 Ordre de grandeur : une réduction relative de 23 % sur des patients à très haut risque est un effet modeste. Il vaut pour des gens qui font plusieurs cancers cutanés par an, pas pour une peau « saine ».
@@ -41,17 +41,18 @@ Ordre de grandeur : une réduction relative de 23 % sur des patients à très ha
 ## Formes disponibles et statut
 - **Nicobion 500 mg, comprimé pelliculé** (Teofarma) : médicament, AMM du 1997-07-07 en procédure nationale, commercialisé ; indication : « traiter la carence en vitamine PP : la pellagre » ; la prévention des cancers cutanés n'est **pas** une indication de l'AMM ; la page n'indique pas de taux de remboursement (BDPM, consulté le 2026-10-14).
 - Solutions injectables de nicotinamide / vitamine PP (Renaudin, Aguettant) : usage hospitalier, hors sujet.
-- Compléments alimentaires de nicotinamide : disponibles en ligne, statut et plafond de dose en France non vérifiés [?].
+- Compléments alimentaires de nicotinamide : la nicotinamide est une forme de niacine autorisée dans les compléments (arrêté du 9 mai 2006, annexe I) avec une **dose journalière maximale de 54 mg** (annexe III, version en vigueur depuis le 2006-11-17, Légifrance, consulté le 2026-10-14). La dose des essais (1 000 mg/j) est près de 20 fois supérieure : un complément conforme en France ne peut pas la fournir ; seul le médicament le permet. L'ANSES a proposé 450 mg/j (avis 2023-SA-0165 du 2024-07-31, limite de sécurité adulte 900 mg/j, non applicable aux femmes enceintes ou allaitantes) ; la révision de l'arrêté n'a pas été retrouvée.
 
 ## Réglementaire
 - **Hors AMM** pour la prévention des cancers cutanés : le dermatologue peut prescrire hors AMM, ce qui engage sa responsabilité (principe général, non sourcé ici [?]).
-- Recommandations françaises ou internationales (SFD, EADV, NCCN) sur la nicotinamide : **non consultées** [?]. La méta-analyse de Mainville affirme que la nicotinamide « est recommandée » pour les personnes avec un champ de cancérisation ou ≥ 1 carcinome spinocellulaire antérieur (PMID 35134311, introduction) ; source non identifiée.
-- AMA : non concernée ; non recherchée [?].
+- Recommandations : la ligne directrice européenne sur le carcinome épidermoïde cutané (EADO/EDF/ESTRO/UEMS/EORTC) a évolué : en 2020, nicotinamide, rétinoïdes oraux et 5-FU topique « ont été utilisés pour la chimioprévention [...] mais ne sont pas recommandés en routine » (PMID 32113941) ; la mise à jour 2026 cite, dans son résumé, la nicotinamide orale parmi les stratégies de prévention avec la photoprotection, sans gradation lisible dans le résumé (PMID 42248744). Les positions de la SFD et du NCCN n'ont pas été consultées [?]. La méta-analyse de Mainville affirme que la nicotinamide « est recommandée » pour certains profils (PMID 35134311, introduction), sans source identifiée.
+- Statut du Nicobion (BDPM, CIS 68884833) : voir ci-dessus ; conditions de prescription et de délivrance non relevées ici.
+- AMA : la nicotinamide n'est pas citée dans la Liste des interdictions 2026 (PDF officiel, parcouru par mots-clés, consulté le 2026-10-14).
 
 ## Sécurité, interactions, incompatibilités
 - Dans l'ECR à 386 patients : pas de différence notable d'événements indésirables sur 12 mois (PMID 26488693). Dans l'ECR chez les greffés : événements indésirables et biologie comparables (PMID 36856616). La méta-analyse de Mainville note un risque accru d'effets digestifs (PMID 35134311).
-- Doses élevées et très prolongées, effet hépatique, effets cardiovasculaires à long terme, interactions (notamment avec des antiépileptiques, anticoagulants) : non retrouvés dans les résumés lus [?]. Un bilan hépatique de suivi relève d'un médecin.
-- Grossesse, allaitement, enfants : non étudiés ici [?].
+- Revue de sécurité de la nicotinamide à haute dose (Diabetologia 2000) : bonne tolérance, mais hépatotoxicité réversible rapportée chez l'animal et l'humain à des doses très élevées, et anomalies mineures des enzymes hépatiques « peu fréquentes » aux doses utilisées pour la prévention du diabète ; la revue juge qu'au-delà de 3 g/j chez l'adulte il faut la considérer comme un médicament à potentiel toxique, usage sans supervision à décourager ; pas de tératogénicité animale, pas d'oncogénicité humaine, résistance à l'insuline mineure possible [B, revue] (PMID 11126400). Effets cardiovasculaires à long terme et interactions médicamenteuses (antiépileptiques, anticoagulants) : non retrouvés [?]. Bilan hépatique de suivi à discuter avec un médecin.
+- Grossesse, allaitement : l'ANSES ne rend pas sa limite de sécurité de 900 mg/j applicable aux femmes enceintes ou allaitantes (données insuffisantes) ; la revue de 2000 ne trouve pas de tératogénicité animale (PMID 11126400). Enfants : non étudiés ici [?].
 - **Piège** : l'effet est suspensif ; à l'arrêt, le risque revient (PMID 26488693). Un traitement efficace suppose donc une prise continue, donc une surveillance sur le long cours.
 
 ## Mythes marketing démontés
@@ -68,7 +69,12 @@ Aucune fiche produit dans ce dépôt. Fiches voisines : [niacinamide](niacinamid
 - PMID 36856616, Allen et al., « Nicotinamide for Skin-Cancer Chemoprevention in Transplant Recipients », N Engl J Med 2023 (résumé relu).
 - PMID 35134311, Mainville et al., « Effect of Nicotinamide in Skin Cancer and Actinic Keratoses Chemoprophylaxis, and Adverse Effects Related to Nicotinamide: A Systematic Review and Meta-Analysis », J Cutan Med Surg 2022 (résumé relu).
 - PMID 38201930, Tosti et al., « The Role of Nicotinamide as Chemo-Preventive Agent in NMSCs: A Systematic Review and Meta-Analysis », Nutrients 2023 (résumé relu).
-- PMID 22709272 (Thanos, 2012), PMID 37838527 (Zhang, 2023) et PMID 28220628 (Walocko, 2017) : titres vérifiés, résumés non relus.
+- PMID 22709272, Thanos et al., « Nicotinamide reduces photodynamic therapy-induced immunosuppression in humans », Br J Dermatol 2012 (résumé relu).
+- PMID 37838527, Zhang et al., nicotinamide orale et kératoses actiniques chez des greffés du rein, Transplant Proc 2023 (résumé relu).
+- PMID 28220628, Walocko et al., « The role of nicotinamide in acne treatment », Dermatol Ther 2017 (résumé relu).
+- PMID 11126400, Knip et al., « Safety of high-dose nicotinamide: a review », Diabetologia 2000 (résumé relu).
+- PMID 32113941, Stratigos et al., ligne directrice européenne sur le carcinome épidermoïde cutané, partie 1, Eur J Cancer 2020 (résumé relu) ; PMID 42248744, mise à jour 2026, Eur J Cancer (résumé relu).
+- Arrêté du 9 mai 2006 (Légifrance, annexes I et III) ; Anses, avis 2023-SA-0165 du 2024-07-31 ; Liste AMA 2026 ; consultés le 2026-10-14.
 - BDPM (base-donnees-publique.medicaments.gouv.fr), Nicobion 500 mg comprimé pelliculé, CIS 68884833 : fichier CIS_bdpm et page du médicament, consultés le 2026-10-14.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
