@@ -25,6 +25,9 @@ sources_verifiees: partielle
 | Indication | Résultat | Preuve |
 |---|---|---|
 | Intestin irritable | 120 adultes, mélange butyrate microencapsulé + probiotiques + scFOS, 12 semaines : soulagement adéquat 64,7 % vs 42,0 % à 4 semaines ; « aggravation » 5,9 % vs 16,0 % à 12 semaines ; IBS-SSS et IBS-QOL sans différence | [B, ECR unique n=120] (PMID 39797089) |
+| Intestin irritable, adultes, butyrate microencapsulé seul en appoint | 66 patients déjà sous traitement, 4 et 12 semaines : baisse significative de la douleur à la défécation (4 sem.) puis de l'urgence et du transit (12 sem.) ; douleur abdominale, ballonnements et transit global non significatifs ; pas d'effet sur la gravité | [B, ECR unique n=66] (PMID 22738315) |
+| Intestin irritable, enfants 4-17 ans, butyrate de calcium 500 mg/j | 51 enfants, 8 semaines : succès (baisse ≥ 50 % de l'EVA) 73 % vs 3,8 % (p < 0,0001) ; écart très grand, essai monocentrique de petite taille, non répliqué retrouvé | [B, ECR unique n=51] (PMID 40635319) |
+| Diabète de type 2 avec intestin irritable, butyrate de sodium microencapsulé 1,5 g/j | 52 patients, 12 semaines : douleur, diarrhée et ballonnements réduits (p ≤ 0,004) ; poids, HbA1c et HOMA-IR en baisse dans le groupe butyrate (comparaison intergroupe non détaillée dans le résumé) ; enregistrement rétrospectif | [B, ECR unique n=52] (PMID 41974937) |
 | Obésité de l'enfant (5-17 ans) | 54 enfants, 20 mg/kg/j de butyrate de sodium en plus des soins standard : baisse d'IMC z-score ≥ 0,25 chez 96 % vs 56 % ; tour de taille −5,07 cm en analyse per protocole (n = 48) | [B, ECR unique n=54] (PMID 36469320) |
 | Rectocolite hémorragique | 22 études (10 essais cliniques, 1 étude observationnelle, 11 études animales) : appoint oral prometteur, lavements variables ; en pédiatrie, résultats incohérents | [B, revue systématique d'études hétérogènes] (PMID 42646603) |
 | Insuline, tous acides gras à chaîne courte | 23 études : insuline à jeun SMD −0,15 (IC −0,29 à −0,01) ; effet meilleur quand l'augmentation d'acides gras à chaîne courte est confirmée | [A, effet faible] (PMID 37290429) |
@@ -33,20 +36,20 @@ sources_verifiees: partielle
 | Cerveau, longévité, performance | Aucun essai randomisé humain retrouvé | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
-- Essais : 20 mg/kg/j de butyrate de sodium chez l'enfant (PMID 36469320) ; 500 mg de tributyrine trois fois par jour dans Parkinson (PMID 41271518). La teneur des mélanges de l'essai intestin irritable n'est pas détaillée dans le résumé [?].
+- Essais : 20 mg/kg/j de butyrate de sodium chez l'enfant (PMID 36469320) ; 500 mg de tributyrine trois fois par jour dans Parkinson (PMID 41271518). Mélange de l'essai intestin irritable adulte : 300 mg de butyrate de sodium microencapsulé à libération colique + 5 souches probiotiques + 64 mg de scFOS (protocole publié, PMID 36362815) ; autres essais : 500 mg/j de butyrate de calcium chez l'enfant (PMID 40635319), 1,5 g/j de butyrate de sodium microencapsulé chez le diabétique (PMID 41974937).
 - Produits vendus : teneur en butyrate, enrobage et libération colique : non relevés [?]. Ces paramètres décident de l'efficacité supposée.
 
 ## Formes disponibles et statut
-- Butyrate de sodium ou de calcium en gélules, tributyrine en capsules, mélanges avec probiotiques et fibres : compléments alimentaires. Statut réglementaire de chaque forme (plafonds, allégations, nouvel aliment éventuel) : recherché sans résultat le 2026-10-14 [?].
+- Butyrate de sodium ou de calcium en gélules, tributyrine en capsules, mélanges avec probiotiques et fibres : compléments alimentaires. Réglementaire : le butyrate de sodium ou de calcium ne figure pas dans la liste de l'Union des nouveaux aliments (règlement d'exécution (UE) 2017/2470, version consolidée du 2026-08-10, texte intégral lu : aucune occurrence de « butyrate ») ; la tributyrine n'y apparaît qu'une fois, comme réactif dans la définition d'une matière grasse obtenue par inter-estérification. Ni l'annexe III du règlement (CE) n° 1925/2006 (version 2025-11-26) ni le règlement (UE) n° 432/2012 (version 2025-08-20) ne mentionnent le butyrate. Le statut au catalogue Novel Food (nouvel aliment ou non) n'a pas pu être consulté (site inaccessible), et les plafonds ou allégations applicables en France n'ont pas été retrouvés (recherches web du 2026-10-14) [?].
 - Aucun médicament français à base de butyrate simple dans la BDPM (le fichier de composition ne contient que du phénylbutyrate de sodium, du phénylbutyrate de glycérol et du butyrate d'hydrocortisone, molécules différentes ; consulté le 2026-10-14).
-- AMA : non recherché [?].
+- AMA : liste 2026 non consultée (PDF inaccessible le 2026-10-14) [?].
 
 ## Sécurité, interactions, incompatibilités
-- Tolérance annoncée « bonne » dans les essais cités, sans suivi long ; effets indésirables précis, odeur, interactions médicamenteuses, grossesse : non extraits des résumés [?].
+- Tolérance annoncée « bonne » dans les essais cités, sans suivi long. L'acide butyrique a une odeur et un goût désagréables, d'où l'usage de sels (PMID 41974937). Effets indésirables chiffrés, interactions médicamenteuses, grossesse, allaitement : aucune donnée de sécurité retrouvée dans PubMed (recherches du 2026-10-14, seules des études animales en gestation) [?].
 - Chez l'enfant obèse, l'essai est court (6 mois) et monocentrique (PMID 36469320).
 
 ## Mythes marketing démontés
-- « Nourrit le côlon et le microbiote » : démontré par les fibres alimentaires, pas par le butyrate oral en gélule [?].
+- « Nourrit le côlon et le microbiote » : le butyrate est un produit de la fermentation des fibres, et la forme orale simple est métabolisée très vite (PMID 41271518) ; aucun essai lu ne mesure le butyrate colique après une gélule.
 - « Fait maigrir » : un seul ECR pédiatrique de 54 enfants, non répliqué (PMID 36469320).
 - « Protège le cerveau » : une étude ouverte de 30 jours dans Parkinson (PMID 41271518) ne permet aucune conclusion d'efficacité.
 
@@ -61,6 +64,11 @@ Aucune fiche produit à ce jour. Voir aussi [probiotiques](probiotiques.md), [al
 5. Bohnen et al. *Neurotherapeutics* 2026 — PMID 41271518 — [DOI](https://doi.org/10.1016/j.neurot.2025.e00791)
 6. Korenblik et al. *BMJ Open* 2025 (protocole) — PMID 41248397 — [DOI](https://doi.org/10.1136/bmjopen-2025-108423)
 7. Gibb et al. *J Am Assoc Nurse Pract* 2023 — PMID 37163454 — [DOI](https://doi.org/10.1097/JXX.0000000000000882)
-8. BDPM, fichier CIS_COMPO_bdpm — https://base-donnees-publique.medicaments.gouv.fr — consulté le 2026-10-14.
+8. Banasiewicz et al. *Colorectal Dis* 2013 — PMID 22738315 — [DOI](https://doi.org/10.1111/j.1463-1318.2012.03152.x)
+9. Cristofori et al. *J Pediatr Gastroenterol Nutr* 2025 — PMID 40635319 — [DOI](https://doi.org/10.1002/jpn3.70154)
+10. Panufnik et al. *Sci Rep* 2026 — PMID 41974937 — [DOI](https://doi.org/10.1038/s41598-026-47309-9)
+11. Gąsiorowska et al. *J Clin Med* 2022 (protocole) — PMID 36362815 — [DOI](https://doi.org/10.3390/jcm11216587)
+12. Règlement d'exécution (UE) 2017/2470 (02017R2470-20260810), règlements (CE) n° 1925/2006 (02006R1925-20251126) et (UE) n° 432/2012 (02012R0432-20250820) — publications.europa.eu/resource/celex/ — textes intégraux lus le 2026-10-14.
+13. BDPM, fichier CIS_COMPO_bdpm — https://base-donnees-publique.medicaments.gouv.fr — consulté le 2026-10-14.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

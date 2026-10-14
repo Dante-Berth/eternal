@@ -38,14 +38,16 @@ sources_verifiees: partielle
 
 ## Formes disponibles et statut
 - Poudre, gélules, comprimés ; plusieurs essais utilisent une matière première de marque (ex. OptiMSM®, Bergstrom Nutrition, fournisseur de l'essai de course et de l'essai de sécurité) : le fabricant a un intérêt dans les résultats (PMID 28736511, 31331587).
-- Statut en France : complément alimentaire ; aucun médicament à base de MSM dans la BDPM (fichier de composition, consulté le 2026-10-14). Autorisation en tant que nouvel aliment dans l'UE : recherchée sur le web le 2026-10-14, non confirmée [?]. Évaluation EFSA d'allégations articulaires : mentionnée par un site d'agrégation, texte non consulté [?].
-- AMA : non recherché [?].
+- Statut en France : complément alimentaire ; aucun médicament à base de MSM dans la BDPM (fichier de composition, consulté le 2026-10-14). Nouvel aliment : le MSM (méthylsulfonylméthane, diméthylsulfone) ne figure pas dans la liste de l'Union des nouveaux aliments (règlement d'exécution (UE) 2017/2470, version consolidée du 2026-08-10, texte intégral lu : aucune occurrence de « methylsulfonylmethane » ni de « sulfone »). L'absence de cette liste ne dit pas s'il est considéré comme non nouveau ; le catalogue Novel Food n'a pas pu être interrogé (site inaccessible) [?]. La mention « Novel Food approuvé » d'un fabricant (matière première de marque) n'est retrouvée dans aucun document officiel.
+- Allégations : aucune allégation MSM dans le règlement (UE) n° 432/2012 (version du 2025-08-20) ; aucun avis EFSA sur le MSM retrouvé (Europe PMC, revue *EFSA J*, 2026-10-14) : la « évaluation EFSA d'allégations articulaires » citée par un site d'agrégation n'est pas confirmée et est écartée. Aucune entrée à l'annexe III du règlement (CE) n° 1925/2006 (version 2025-11-26).
+- AMA : liste 2026 non consultée (PDF inaccessible le 2026-10-14) [?].
 
 ## Sécurité, interactions, incompatibilités
 - 16 semaines à 6 g/j : pas de différence vs placebo sur NFS, plaquettes, bilirubine, ASAT/ALAT, créatinine, poids ni tension [B, sous-analyse d'un ECR en lombalgie] (PMID 31331587).
 - Revue de synthèse : bien toléré jusqu'à 4 g/j, effets indésirables « peu fréquents et légers » ; revue à intérêts commerciaux possibles non relevés [B, revue] (PMID 28300758).
 - Pharmacocinétique : pas de modification des concentrations des constituants de boswellia, curcumine et extrait d'écorce de pin quand associés au MSM chez 16 volontaires sains, dose unique (PMID 31608447) [B, crossover n=16].
-- Grossesse, allaitement, interactions médicamenteuses, insuffisance rénale ou hépatique, durée d'usage au-delà de 4 mois : non recherchés [?].
+- Interactions : sulfate de chondroïtine, glucosamine et MSM n'inhibent pas significativement sept CYP in vitro (microsomes hépatiques humains) ; faible potentiel d'interaction attendu, sans étude clinique (PMID 38138558) [D].
+- Grossesse, allaitement, insuffisance rénale ou hépatique, durée d'usage au-delà de 4 mois : aucune donnée de sécurité retrouvée dans PubMed (recherche du 2026-10-14) [?].
 
 ## Mythes marketing démontés
 - « Soufre organique pour le cartilage, la peau et les cheveux » : seul le genou a de petits ECR ; peau et cheveux n'ont aucun essai retenu ici [M].
@@ -66,6 +68,8 @@ Aucune fiche produit à ce jour. Voisines : [glucosamine et chondroïtine](gluco
 8. Crawford et al. *Complement Ther Med* 2019 — PMID 31331587 — [DOI](https://doi.org/10.1016/j.ctim.2019.05.022)
 9. Butawan et al. *Nutrients* 2017 — PMID 28300758 — [DOI](https://doi.org/10.3390/nu9030290)
 10. Liu et al. *J Pharm Pharmacol* 2020 — PMID 31608447 — [DOI](https://doi.org/10.1111/jphp.13184)
-11. BDPM, fichier CIS_COMPO_bdpm — https://base-donnees-publique.medicaments.gouv.fr — consulté le 2026-10-14.
+11. Kim et al. *Molecules* 2023 — PMID 38138558 — [DOI](https://doi.org/10.3390/molecules28248068)
+12. Règlement d'exécution (UE) 2017/2470 (consolidé 02017R2470-20260810), règlement (CE) n° 1925/2006 (02006R1925-20251126), règlement (UE) n° 432/2012 (02012R0432-20250820) — publications.europa.eu/resource/celex/ — textes intégraux lus le 2026-10-14.
+13. BDPM, fichier CIS_COMPO_bdpm — https://base-donnees-publique.medicaments.gouv.fr — consulté le 2026-10-14.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

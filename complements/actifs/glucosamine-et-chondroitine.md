@@ -37,16 +37,20 @@ sources_verifiees: partielle
 - Teneurs des compléments vendus : non relevées [?].
 
 ## Formes disponibles et statut
-- Médicaments avec AMM active et commercialisés en France (BDPM, consulté le 2026-10-14) : Structoflex 625 mg et Flexea 625 mg (glucosamine chlorhydrate), Osaflexan 1 178 mg (glucosamine sulfate), Structum 500 mg et Chondrosulf 400/800 mg (chondroïtine sulfate), Cartifit (association). Aucun taux de remboursement dans le fichier BDPM (CIS_CIP, consulté le 2026-10-14). Pour Structum, la Commission de la transparence rend un SMR « insuffisant » (avis du 25/05/2011) ; pour Structoflex, SMR « insuffisant » (avis du 20/11/2013), ASMR V, prix libre, sans ordonnance (pages BDPM, consultées le 2026-10-14). Le déremboursement de mars 2015 est rapporté par la presse professionnelle, non par la BDPM.
-- Compléments alimentaires : de nombreuses références ; statut exact, plafonds et allégations autorisées : non consultés [?].
-- Allégations santé : l'EFSA a conclu en 2012 qu'aucun lien de cause à effet n'était établi entre glucosamine et maintien du cartilage articulaire chez les personnes sans arthrose (PMID 42112176).
-- AMA : liste 2026 non consultée [?].
+- Médicaments avec AMM active et commercialisés en France (BDPM, consulté le 2026-10-14) : Structoflex 625 mg et Flexea 625 mg (glucosamine chlorhydrate), Osaflexan 1 178 mg (glucosamine sulfate), Structum 500 mg et Chondrosulf 400/800 mg (chondroïtine sulfate), Cartifit (association). Aucun taux de remboursement dans le fichier BDPM (CIS_CIP, consulté le 2026-10-14). Pour Structum, la Commission de la transparence rend un SMR « insuffisant » (avis du 25/05/2011) ; pour Structoflex, SMR « faible » (avis du 30/06/2010 puis 21/09/2011) devenu « insuffisant » (avis du 20/11/2013), ASMR V (avis du 30/06/2010), prix libre, médicament non remboursable, sans ordonnance, titulaire Pierre Fabre Médicament (pages BDPM relues le 2026-10-14). Date et texte du déremboursement : la glucosamine est rapportée radiée au 1er mars 2015 par Vidal (arrêté du 16 janvier 2015, JO du 21 janvier 2015, d'après Vidal ; texte du JO non lu) ; le déremboursement de Structum est rapporté par la presse professionnelle comme contesté par le fabricant, sans date officielle confirmée : non vérifié sur Légifrance [?].
+- Compléments alimentaires : la liste de l'Union des nouveaux aliments (règlement d'exécution (UE) 2017/2470, version consolidée du 2026-08-10, texte intégral lu) autorise en compléments (directive 2002/46/CE) le chlorhydrate de glucosamine et le sulfate de glucosamine (KCl, NaCl) issus d'*Aspergillus niger* et d'*E. coli* K-12 modifié, « selon l'usage alimentaire normal de la glucosamine issue de crustacés », ainsi que le sulfate de chondroïtine issu de fermentation microbienne puis sulfatation chimique (*E. coli* O5:K4:H4) : adultes hors femmes enceintes ou allaitantes, 1 200 mg/j maximum. La glucosamine et la chondroïtine d'origine animale (crustacés, cartilage) ne figurent pas à cette liste ; leur statut au catalogue Novel Food n'a pas pu être consulté (site inaccessible) [?]. Aucune entrée à l'annexe III du règlement (CE) n° 1925/2006 (version 2025-11-26) ; aucune allégation glucosamine ou chondroïtine dans le règlement (UE) n° 432/2012 (version 2025-08-20).
+- Allégations santé : l'EFSA a conclu en 2012 qu'aucun lien de cause à effet n'était établi entre glucosamine et maintien du cartilage articulaire normal chez les personnes sans arthrose (PMID 42112176), et en 2011 pour « maintien des articulations » (demande Béres : étude sur lésion aiguë du genou et étude sur biomarqueurs non contrôlée) (PMID 42016009).
+- AMA : liste 2026 non consultée (PDF inaccessible le 2026-10-14) [?].
 
 ## Sécurité, interactions, incompatibilités
 - Effets indésirables des essais : « légers, peu fréquents, répartis également » dans GAIT (PMID 16495392). Une revue de pharmacovigilance rapporte surtout des réactions allergiques et des troubles digestifs avec des produits « de qualité non pharmaceutique » (PMID 40095377) [B, revue de séries de cas et cohortes].
 - Antivitamines K (warfarine, acénocoumarol, fluindione) : plus de 40 cas rapportés d'INR augmenté, parfois avec hémorragie ; l'EFSA conclut à un risque d'interaction chez certains individus, dont l'ampleur ne peut être chiffrée (PMID 42015979) [B, séries de cas]. Le RCP français demande une surveillance de l'INR.
 - RCP Structoflex (BDPM, consulté le 2026-10-14) : contre-indiqué en cas d'allergie aux crustacés ; surveiller la glycémie en cas de diabète ; surveiller les lipides en cas de facteurs de risque cardiovasculaire ; asthme possiblement aggravé ; tétracyclines : absorption augmentée ; grossesse : déconseillé ; allaitement : non recommandé ; moins de 18 ans : non.
-- Rein, foie : non recherchés dans cette fiche [?].
+- Méta-analyse de sécurité d'ECR contre placebo : sulfate de glucosamine et sulfate de chondroïtine non associés à une hausse d'aucun type d'événement indésirable ; auteurs liés à des fabricants de médicaments anti-arthrosiques (PMID 31073924) [A, effets indésirables].
+- Foie : cas isolés d'atteinte hépatique aiguë (hépatocellulaire, cholestatique) sous glucosamine seule ou avec chondroïtine, résolutifs à l'arrêt (PMID 23239775, 26527309) ; parmi 151 patients atteints de maladie hépatique chronique, 2 élévations de transaminases temporellement liées à la glucosamine (PMID 23983444) [B, cas et série]. Mécanisme possible : hypersensibilité, non établi.
+- Glycémie : glucosamine orale 500 mg trois fois par jour pendant 6 semaines : pas d'insulinorésistance induite ni aggravée, 40 sujets maigres ou obèses, crossover [B, ECR unique n=40] (PMID 17065354).
+- Interactions via les cytochromes P450 : sulfate de chondroïtine, glucosamine et MSM n'inhibent pas significativement sept CYP in vitro ; prudence maintenue pour les interactions déjà rapportées (PMID 38138558) [D].
+- Rein : aucun signal rénal retrouvé dans les sources lues ; non recherché spécifiquement en cas d'insuffisance rénale [?].
 
 ## Mythes marketing démontés
 - « Reconstruit le cartilage » : les effets structuraux (pincement articulaire) sont minuscules et de faible certitude (PMID 20847017, 30575881, 33846938) [A, effet faible].
@@ -74,6 +78,14 @@ Aucune fiche produit à ce jour.
 11. EFSA NDA Panel, glucosamine and joint cartilage, *EFSA J* 2012 — PMID 42112176 — [DOI](https://doi.org/10.2903/j.efsa.2012.2691)
 12. Suissa, *Pharmacoepidemiol Drug Saf* 2022 — PMID 36029480 — [DOI](https://doi.org/10.1002/pds.5535)
 13. Park et al. *Nutrients* 2026 — PMID 42356259 — [DOI](https://doi.org/10.3390/nu18121871)
-14. BDPM, fichiers open data CIS_bdpm, CIS_COMPO_bdpm, CIS_CIP_bdpm et pages « extrait » de Structoflex (CIS 66683568) et Structum (CIS 65084900) — https://base-donnees-publique.medicaments.gouv.fr — consultés le 2026-10-14.
+14. EFSA NDA Panel, glucosamine et maintien des articulations (Art. 13(5), Béres), *EFSA J* 2011 — PMID 42016009 — [DOI](https://doi.org/10.2903/j.efsa.2011.2476)
+15. Honvo et al. *Drugs Aging* 2019 — PMID 31073924 — [DOI](https://doi.org/10.1007/s40266-019-00662-z)
+16. Ebrahim et al. *BMJ Case Rep* 2012 — PMID 23239775 — [DOI](https://doi.org/10.1136/bcr-2012-007665)
+17. Ip et al. *World J Hepatol* 2015 — PMID 26527309 — [DOI](https://doi.org/10.4254/wjh.v7.i24.2559)
+18. Cerda et al. *World J Gastroenterol* 2013 — PMID 23983444 — [DOI](https://doi.org/10.3748/wjg.v19.i32.5381)
+19. Muniyappa et al. *Diabetes* 2006 — PMID 17065354 — [DOI](https://doi.org/10.2337/db06-0714)
+20. Kim et al. *Molecules* 2023 — PMID 38138558 — [DOI](https://doi.org/10.3390/molecules28248068)
+21. Règlement d'exécution (UE) 2017/2470 (consolidé 02017R2470-20260810), règlement (CE) n° 1925/2006 (02006R1925-20251126), règlement (UE) n° 432/2012 (02012R0432-20250820) — publications.europa.eu/resource/celex/ — textes intégraux lus le 2026-10-14.
+22. BDPM, fichiers open data CIS_bdpm, CIS_COMPO_bdpm, CIS_CIP_bdpm et pages « extrait » de Structoflex (CIS 66683568) et Structum (CIS 65084900) — https://base-donnees-publique.medicaments.gouv.fr — consultés le 2026-10-14.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

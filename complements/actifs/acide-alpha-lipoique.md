@@ -33,19 +33,19 @@ sources_verifiees: partielle
 
 ## Concentrations étudiées vs concentrations vendues
 - Essais de neuropathie : 600 mg/j (et 1 200, 1 800 mg/j) (PMID 17065669). Méta-analyse du poids : « dose sûre jusqu'à 1 200 mg/j » selon les auteurs, non vérifiée pour le long terme (PMID 28629898).
-- Compléments vendus : 100 à 600 mg par gélule ; forme R(+) ou racémique : comparaison clinique non recherchée [?].
+- Compléments vendus : 100 à 600 mg par gélule (teneurs des produits français : non relevées [?]). Forme R(+) ou racémique : une étude pilote croisée (500 mg, 6 hommes âgés, 6 jeunes) ne dégage pas de supériorité nette de l'une ; biodisponibilité très variable chez les sujets âgés ; aucune comparaison d'efficacité clinique (PMID 22609537) [B, pilote].
 
 ## Formes disponibles et statut
-- Complément alimentaire. Aucun médicament à base d'acide thioctique dans la BDPM (recherche dans le fichier de composition, consultée le 2026-10-14). Des préparations pharmaceutiques existent dans d'autres pays pour la neuropathie : non recherchées [?].
-- EFSA : avis de 2021, demandé par la Commission au titre de l'article 8(2) du règlement (CE) n° 1925/2006 (addition de substances aux aliments) ; la décision de restreindre ou non l'ALA revient aux États membres et à la Commission (PMID 34122657). Suite réglementaire en France (liste de l'annexe III du règlement 1925/2006, position DGCCRF ou ANSES) : non trouvée dans la recherche du 2026-10-14 [?].
+- Complément alimentaire. Aucun médicament à base d'acide thioctique dans la BDPM (recherche dans le fichier de composition, consultée le 2026-10-14). Les médicaments à base d'acide thioctique commercialisés dans d'autres pays sont hors du périmètre de cette fiche (France/UE).
+- EFSA : avis de 2021, demandé par la Commission au titre de l'article 8(2) du règlement (CE) n° 1925/2006 (addition de substances aux aliments) ; la décision de restreindre ou non l'ALA revient aux États membres et à la Commission (PMID 34122657). Suite réglementaire : l'ALA ne figure pas à l'annexe III du règlement (CE) n° 1925/2006 (version consolidée du 2025-11-26, texte intégral lu) ni dans la liste de l'Union des nouveaux aliments (règlement d'exécution (UE) 2017/2470, version du 2026-08-10, aucune occurrence de « lipoic »). Aucune position de la DGCCRF ou de l'ANSES retrouvée (recherche web du 2026-10-14) [?].
 - AMA : non concerné.
 
 ## Sécurité, interactions, incompatibilités
 - Syndrome auto-immun à l'insuline (maladie de Hirata) : 49 cas publiés après consommation d'ALA, résolution en quelques semaines à mois à l'arrêt ; l'EFSA conclut que l'ALA ajouté aux aliments, y compris compléments, augmente probablement le risque chez des individus porteurs de polymorphismes génétiques non identifiables sans test, et qu'aucune dose sans risque ne peut être déterminée (PMID 34122657) [B, 49 séries et cas].
 - Cas européens : six patients caucasiens (600 mg/j) avec hypoglycémies 30 à 120 jours après le début ; allèle HLA-DRB1*04:03 chez cinq d'entre eux (PMID 24111525) [B, série de 6 cas]. Une revue de 2026 décrit l'ALA comme un déclencheur croissant du syndrome (PMID 42662728) [B, revue].
 - SYDNEY 2 : nausées, vomissements et vertiges dose-dépendants (PMID 17065669).
-- Interactions avec les antidiabétiques (hypoglycémies), chimiothérapies, hormones thyroïdiennes, chélateurs : non recherchées [?]. Un patient diabétique sous traitement hypoglycémiant doit en parler à son médecin avant tout ALA.
-- Grossesse, allaitement, enfants : non recherchés [?].
+- Interactions : aucune étude d'interaction clinique avec les antidiabétiques, chimiothérapies, hormones thyroïdiennes ou chélateurs retrouvée dans PubMed (recherche du 2026-10-14) [?]. Le risque d'hypoglycémie documenté est celui du syndrome auto-immun à l'insuline ; un patient diabétique sous traitement hypoglycémiant doit en parler à son médecin avant tout ALA.
+- Grossesse : étude rétrospective de 610 femmes enceintes sous 600 mg/j pendant au moins 7 semaines, témoins issus d'un registre régional : aucun effet indésirable maternel ou néonatal rapporté, sans suivi prospectif ni aveugle (PMID 29028075) [B, rétrospective n=610]. À l'inverse, un cas de syndrome auto-immun à l'insuline sous ALA pendant la grossesse (hypoglycémies maternelles ; anticorps anti-insuline transmis au nouveau-né, qui a eu une hypoglycémie significative) (PMID 40787001) [B, cas unique]. L'EFSA ne détermine aucune dose sans risque (PMID 34122657). Allaitement, enfants : aucune donnée retrouvée [?].
 
 ## Mythes marketing démontés
 - « Antioxydant universel, le plus puissant » : aucune supériorité démontrée pour les critères de santé hors neuropathie diabétique.
@@ -67,6 +67,10 @@ Aucune fiche produit à ce jour. Voir aussi [PQQ](pqq.md), [coenzyme Q10](coenzy
 7. Gullo et al. *Clin Endocrinol (Oxf)* 2014 — PMID 24111525 — [DOI](https://doi.org/10.1111/cen.12334)
 8. Gupta et al. *Otol Neurotol* 2021 — PMID 33229875 — [DOI](https://doi.org/10.1097/MAO.0000000000002858)
 9. Vallianou et al. *Metabol Open* 2026 — PMID 42662728 — [DOI](https://doi.org/10.1016/j.metop.2026.100491)
-10. BDPM, fichier CIS_COMPO_bdpm — https://base-donnees-publique.medicaments.gouv.fr — consulté le 2026-10-14.
+10. Parente et al. *Eur Rev Med Pharmacol Sci* 2017 — PMID 29028075
+11. Viti et al. *AACE Endocrinol Diabetes* 2025 — PMID 40787001 — [DOI](https://doi.org/10.1016/j.aed.2025.03.012)
+12. Keith et al. *Pharmacol Res* 2012 — PMID 22609537 — [DOI](https://doi.org/10.1016/j.phrs.2012.05.002)
+13. Règlement (CE) n° 1925/2006 (02006R1925-20251126) et règlement d'exécution (UE) 2017/2470 (02017R2470-20260810) — publications.europa.eu/resource/celex/ — textes intégraux lus le 2026-10-14.
+14. BDPM, fichier CIS_COMPO_bdpm — https://base-donnees-publique.medicaments.gouv.fr — consulté le 2026-10-14.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
