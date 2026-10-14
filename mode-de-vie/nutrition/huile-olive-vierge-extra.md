@@ -34,7 +34,7 @@ sources_verifiees: partielle
 
 ## Concentrations étudiées vs concentrations vendues
 - **Quantités des cohortes** : 10 à 35 g/j dans la plupart des études ; seul PREDIMED a employé de l'huile vierge extra, les autres cohortes ne distinguent pas les qualités (PMID 37788953). Seuil NHS/HPFS : > 7 g/j (PMID 35027106). Plateau vers 20 g/j (PMID 36330142).
-- **Quantité distribuée dans PREDIMED** : non lue dans le résumé [?].
+- **Quantité distribuée dans PREDIMED** : dans le sous-essai à 3 mois (n=772), huile d'olive vierge gratuite 1 litre par semaine ou noix 30 g/j ; vs régime pauvre en graisses : tension systolique -5,9 mmHg (-8,7 à -3,1) sous huile, glycémie -0,39 mmol/L, rapport cholestérol total/HDL -0,38 [B, ECR, sous-étude à 3 mois] (PMID 16818923).
 - **Polyphénols des huiles du commerce** : teneur très variable ; mesures sur les produits français non recherchées [?]. Le niveau de polyphénols a un effet sur les marqueurs (PMID 29708409), mais l'étiquette n'indique en général pas ce chiffre [?].
 - **Capsules d'huile d'olive** : à 1-1,25 g par capsule, atteindre les doses des études demanderait de très nombreuses capsules par jour (PMID 37788953) [B, revue].
 
@@ -45,7 +45,7 @@ sources_verifiees: partielle
 
 ## Sécurité, interactions, incompatibilités
 - Aliment très énergétique : à compter dans le bilan calorique, surtout si on l'ajoute sans remplacer une autre graisse. L'effet sur le poids n'a pas été recherché ici [?].
-- Interactions médicamenteuses, allergie, cuisson à haute température (point de fumée, produits d'oxydation) : non recherchées [?].
+- **Cuisson** : en friture domestique répétée, les huiles d'olive (dont vierge extra AOP) ont atteint la limite légale de 25 % de composés polaires après 24 à 27 h, contre 15 h pour un mélange d'huiles végétales (mesure chimique, pas un critère clinique) (PMID 20678538). Interactions médicamenteuses et allergie : non recherchées [?].
 - Une sous-analyse de PREDIMED rapporte que le régime enrichi en huile vierge extra réduit l'initiation d'antivitamines K (HR 0,68 (0,46-0,998)) : c'est un résultat d'incidence de prescription, pas une interaction (PMID 33352771).
 
 ## Produits notables
@@ -73,5 +73,7 @@ Voir aussi : [noix et fruits à coque](noix-et-fruits-a-coque.md) (l'autre bras 
 - PMID 33352771 — Castro-Barquero et al., *Nutrients* 2020 (PREDIMED, antivitamines K). doi:10.3390/nu12123895
 - PMID 35368142 — Lozano-Castellón et al., *Compr Rev Food Sci Food Saf* 2022 (authenticité ; titre seul). doi:10.1111/1541-4337.12949
 - Règlement d'exécution (UE) 2022/2104, annexe I (EUR-Lex, consulté le 2026-10-14) ; règlement (UE) n° 432/2012 (EUR-Lex, consulté le 2026-10-14).
+- PMID 16818923 — Estruch et al., *Ann Intern Med* 2006 (PREDIMED, sous-étude à 3 mois). doi:10.7326/0003-4819-145-1-200607040-00004
+- PMID 20678538 — Casal et al., *Food Chem Toxicol* 2010 (huile d'olive en friture). doi:10.1016/j.fct.2010.07.036
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

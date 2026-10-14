@@ -40,7 +40,7 @@ Aliments riches en fibres, amidon à digestion lente et protéines végétales (
 ## Sécurité, interactions, incompatibilités
 - **Phytohémagglutinine (lectine) des haricots rouges** : lors d'une intoxication collective en Bretagne (2018), 200 personnes sur 1 700 ont eu une gastro-entérite aiguë après un chili con carne ; la lectine dépassait la dose potentiellement toxique (400 HAU/g) ; les haricots rouges crus avaient une activité de 66 667 HAU/g et avaient été insuffisamment cuits [B, enquête d'épidémie] (PMID 37505726). Cas pédiatrique sévère décrit en 2026 (PMID 41714947, titre seul). Les haricots secs se trempent et se cuisent complètement ; durée de cuisson et méthode de neutralisation : non extraites des sources lues [?].
 - **Inconfort digestif (ballonnements)** : fréquent en pratique ; non sourcé ici [?].
-- **Autres limites** : insuffisance rénale (potassium, phosphore), goutte, favisme (fèves) : non recherchés [?].
+- **Autres limites** : **favisme** : les fèves provoquent une hémolyse chez les personnes déficientes en G6PD, gravité maximale chez les nourrissons, enfants et femmes enceintes ; hospitalisation et transfusion parfois nécessaires [B, revue de cas] (PMID 36678214). Insuffisance rénale (potassium, phosphore) et goutte : recherche PubMed ciblée sur légumineuses et goutte, aucune donnée exploitable trouvée [?].
 - **Médicaments** : pas d'interaction recherchée [?].
 
 ## Produits notables
@@ -63,5 +63,6 @@ Voir aussi : [alimentation : synthèse](../alimentation.md) · [lipides et ApoB]
 - PMID 37505726 — Watier-Grillot et al., *Toxins* 2023 (phytohémagglutinine, Bretagne). doi:10.3390/toxins15070457
 - PMID 41714947 — Haile et al., *Int J Emerg Med* 2026 (haricots rouges, cas pédiatrique ; titre seul). doi:10.1186/s12245-026-01141-0
 - Règlement (UE) n° 1169/2011, annexe II (EUR-Lex, consulté le 2026-10-14).
+- PMID 36678214 — Beretta et al., *Nutrients* 2023 (favisme). doi:10.3390/nu15020343
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

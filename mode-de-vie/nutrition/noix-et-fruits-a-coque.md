@@ -40,7 +40,7 @@ Non extrait des sources lues comme explication démontrée [?]. L'essai de 28 pe
 
 ## Sécurité, interactions, incompatibilités
 - **Allergie** : risque sérieux chez les personnes allergiques ; allergènes à déclaration obligatoire (voir ci-dessus). Prévalence et gravité : non recherchées ici [?].
-- **Noix du Brésil : le sélénium se surdose.** Une seule noix par jour (environ 1 261 µg de sélénium) pendant 2 mois chez 55 femmes obèses a élevé les marqueurs de sélénium et l'expression génique de marqueurs pro-inflammatoires (IL-6, TNF-α, TLR2/4) sans changement des marqueurs plasmatiques [B, ECR n=55] (PMID 31026738). La teneur varie beaucoup d'une noix à l'autre (20 à 84 µg pour deux noix dans l'ECR néo-zélandais) (PMID 18258628). Seuil de sécurité officiel (EFSA, ANSES) non consulté [?].
+- **Noix du Brésil : le sélénium se surdose.** Une seule noix par jour (environ 1 261 µg de sélénium) pendant 2 mois chez 55 femmes obèses a élevé les marqueurs de sélénium et l'expression génique de marqueurs pro-inflammatoires (IL-6, TNF-α, TLR2/4) sans changement des marqueurs plasmatiques [B, ECR n=55] (PMID 31026738). La teneur varie beaucoup d'une noix à l'autre (20 à 84 µg pour deux noix dans l'ECR néo-zélandais) (PMID 18258628). Seuil officiel : l'EFSA fixe une limite supérieure de sécurité de 255 µg/j de sélénium pour l'adulte (toutes sources), critère : alopécie, LOAEL 330 µg/j dans l'essai SELECT ; elle note que les consommateurs réguliers de noix du Brésil et de compléments dosés peuvent la dépasser (EFSA 2023, PMID 36698500, consulté le 2026-10-14). Une noix à 1 261 µg dépasse donc largement cette limite ; ordre de grandeur par noix dans l'ECR : 10 à 40 µg (20 à 84 µg pour deux). Une étude de l'Amazonie brésilienne n'a trouvé aucun signe clinique de sélénose malgré des sélénémies très élevées (n=448) [B, transversale] (PMID 21856002).
 - Cadmium : la limite européenne pour les fruits à coque est fixée par le règlement (UE) 2023/915 ; valeur par catégorie non relevée ici [?].
 - Interactions médicamenteuses : non recherchées [?].
 
@@ -66,5 +66,7 @@ Voir aussi : [huile d'olive vierge extra](huile-olive-vierge-extra.md) · [alime
 - PMID 31026738 — Duarte et al., *Nutrition* 2019 (noix du Brésil, femmes obèses). doi:10.1016/j.nut.2019.02.009
 - PMID 40944180 — Musa-Veloso et al., *Nutrients* 2025 (amandes et lipides ; titre seul). doi:10.3390/nu17172791
 - Règlement (UE) n° 1169/2011, annexe II (EUR-Lex, consulté le 2026-10-14).
+- PMID 36698500 — Turck et al. (EFSA NDA Panel), *EFSA J* 2023 (limite supérieure sélénium). doi:10.2903/j.efsa.2023.7704
+- PMID 21856002 — Lemire et al., *Environ Int* 2012 (sélénium, Amazonie). doi:10.1016/j.envint.2011.07.005
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

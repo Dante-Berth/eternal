@@ -44,7 +44,7 @@ Hypothèses : bactéries vivantes, peptides bioactifs, amines biogènes, transfo
 ## Sécurité, interactions, incompatibilités
 - **Kimchi, légumes saumurés et cancer de l'estomac (Corée, Japon)** : étude cas-témoins coréenne de 421 cas et 632 témoins, kimchi et pâtes de soja associés à un risque plus élevé de cancer gastrique ; le sel pourrait être en cause (résumé tronqué sur l'hypothèse) [B, cas-témoins] (PMID 15929164). Méta-analyse de cohortes, légumes marinés : RR 1,15 (1,07-1,23) par 40 g/j supplémentaires [B] (PMID 32316595) ; autre méta-analyse d'études japonaises et coréennes : légumes marinés OR 1,28 (1,06-1,53), légumes frais OR 0,62 (0,46-0,85) [B] (PMID 19860848). Ces chiffres concernent les légumes marinés et salés au sens large, pas seulement le kimchi artisanal ; effet du sel et de l'infection à H. pylori sur ces associations : non démêlé ici [?].
 - **Grossesse** : éviter lait cru et fromages au lait cru ; la plupart des fromages pasteurisés restent permis, sauf pâtes molles et certaines pâtes pressées non cuites à affinage court (Manger Bouger, consulté le 2026-10-14).
-- **Amines biogènes (histamine, tyramine), IMAO** : interactions possibles avec les fermentés riches en amines : non vérifiées dans les sources lues [?].
+- **Amines biogènes (histamine, tyramine), IMAO** : certains kimchis dépassent 100 mg/kg d'histamine et de tyramine (limite recommandée citée par la revue), en lien avec les ingrédients de poisson fermenté (jeotgal) [B, revue de concentrations publiées] (PMID 31689884). Tyramine et inhibiteurs de la MAO : la recherche PubMed n'a pas trouvé de donnée clinique propre aux fermentés ; la contre-indication alimentaire sous IMAO non sélectifs reste à valider avec le médecin ou le pharmacien [?].
 - **Immunodépression, probiotiques vivants** : bactériémies décrites avec des probiotiques en gélule chez des patients fragiles ; voir [probiotiques](../../complements/actifs/probiotiques.md). Transposition aux aliments fermentés : non étudiée [?].
 
 ## Produits notables
@@ -69,5 +69,6 @@ Voir aussi : [probiotiques](../../complements/actifs/probiotiques.md) · [alimen
 - PMID 19860848 — Kim et al., *Cancer Sci* 2010 (légumes frais et marinés). doi:10.1111/j.1349-7006.2009.01374.x
 - Règlement (UE) n° 1169/2011, annexe II (EUR-Lex, consulté le 2026-10-14).
 - Manger Bouger (Santé publique France), « Quels aliments éviter… quand on est enceinte ? » (consulté le 2026-10-14).
+- PMID 31689884 — Park et al., *Foods* 2019 (amines biogènes, kimchi). doi:10.3390/foods8110547
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

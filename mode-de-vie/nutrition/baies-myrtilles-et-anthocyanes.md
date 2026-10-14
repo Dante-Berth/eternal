@@ -41,7 +41,7 @@ Les polyphénols sont en grande partie transformés par le microbiote ; les mét
 Aliment (baies fraîches, surgelées, jus, poudres lyophilisées). Extraits de myrtille : compléments alimentaires ; statut et allégations autorisées non consultés [?]. Statut AMA : non concerné (non vérifié).
 
 ## Sécurité, interactions, incompatibilités
-- Pas de signal de sécurité dans les essais lus ; effets indésirables et interactions médicamenteuses (notamment anticoagulants) non recherchés [?].
+- Pas de signal de sécurité dans les essais lus ; interactions avec les anticoagulants : recherche PubMed ciblée (myrtille/anthocyanes et warfarine ou INR), aucune donnée trouvée [?]. Une revue de 46 ECR sur les jus de fruits autres que le pamplemousse n'a pas relevé d'interaction sévère, hors cas isolés ; jus de myrtille et étanercept classé combinaison favorable (PMID 29703387).
 - Jus et confitures : sucre ajouté ; l'équivalence avec les fruits entiers n'est pas démontrée par ces essais [?].
 
 ## Produits notables
@@ -62,5 +62,6 @@ Voir aussi : [alimentation : synthèse](../alimentation.md) · [alimentation et 
 - PMID 36972800 — Wood et al., *Am J Clin Nutr* 2023 (myrtille sauvage, ECR n=61). doi:10.1016/j.ajcnut.2023.03.017
 - PMID 28283823 — Miller et al., *Eur J Nutr* 2018 (ECR n=37). doi:10.1007/s00394-017-1400-8
 - PMID 40856863 — da Silva et al., *Biogerontology* 2025 (cognition, 9 ECR). doi:10.1007/s10522-025-10308-w
+- PMID 29703387 — Chen et al., *J Food Drug Anal* 2018 (jus de fruits et médicaments). doi:10.1016/j.jfda.2018.01.009
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

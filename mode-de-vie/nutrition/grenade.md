@@ -39,7 +39,7 @@ Aliment (fruit, jus). Le sirop de grenadine n'a pas été évalué [?]. Extraits
 
 ## Sécurité, interactions, incompatibilités
 - **Interaction par inhibition du CYP3A4 et du CYP2C9** : inhibition intestinale constante en laboratoire ; les études chez l'humain n'ont pas montré d'élévation de l'exposition aux substrats du CYP2C9 ou 3A4 testés ; les auteurs jugent les données de laboratoire insuffisantes pour des décisions cliniques (PMID 24813412). Une revue plus récente note que des études observationnelles rapportent une prolongation des effets de la warfarine et du sildénafil avec le jus, et que les essais cliniques se limitent à une dose unique de jus [B, revue] (PMID 36903363). Conduite prudente en cas de warfarine, médicaments à marge thérapeutique étroite ou immunosuppresseurs : en parler au médecin ou au pharmacien (déduction de ces revues, pas un résultat d'essai).
-- **Comparaison avec le pamplemousse** : l'interaction du pamplemousse (inhibition intestinale du CYP3A4 par les furanocoumarines) est mieux établie, y compris pour les inhibiteurs calciques et les immunosuppresseurs (PMID 21142260, revue) ; présence ou non de furanocoumarines dans la grenade : non recherchée [?].
+- **Comparaison avec le pamplemousse** : l'interaction du pamplemousse (inhibition intestinale du CYP3A4 par les furanocoumarines) est mieux établie, y compris pour les inhibiteurs calciques et les immunosuppresseurs (PMID 21142260, revue) ; furanocoumarines de la grenade : non retrouvées. Revue (2023) : des observations rapportent un effet prolongé de la warfarine et du sildénafil avec le jus ; chez l'animal, l'administration prolongée augmente la biodisponibilité de plusieurs médicaments (CYP3A4, CYP2C9), les données cliniques se limitent à des prises uniques [C, revue] (PMID 36903363). Une revue d'ECR sur les jus autres que le pamplemousse conclut qu'ils ne précipitent pas d'interaction sévère, hors cas isolés (PMID 29703387). Prudence avec warfarine et inhibiteurs calciques.
 - **Sucre** : le jus apporte du sucre sans les fibres du fruit ; effet sur la glycémie non recherché ici [?].
 - Allergie, grossesse : non recherchées [?].
 
@@ -63,5 +63,7 @@ Voir aussi : [urolithine A](../../longevite/actifs/urolithine-a.md) · [alimenta
 - PMID 24813412 — Andrade et al., *J Clin Psychiatry* 2014 (interactions, grenade). doi:10.4088/JCP.14f09112
 - PMID 36903363 — Mansoor et al., *Molecules* 2023 (revue, CYP3A4 et CYP2C9). doi:10.3390/molecules28052117
 - PMID 21142260 — Seden et al., *Drugs* 2010 (pamplemousse). doi:10.2165/11585250-000000000-00000
+- PMID 36903363 — Mansoor et al., *Molecules* 2023 (jus de grenade, CYP3A4/CYP2C9). doi:10.3390/molecules28052117
+- PMID 29703387 — Chen et al., *J Food Drug Anal* 2018 (jus de fruits et médicaments). doi:10.1016/j.jfda.2018.01.009
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

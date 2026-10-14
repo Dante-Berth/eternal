@@ -40,9 +40,9 @@ Les nitrates des légumes sont réduits en nitrite par les bactéries de la bouc
 Aliment (betterave cuite ou crue, jus). Compléments à base de betterave ou de nitrate : statut et allégations non consultés [?]. Statut AMA : non concerné pour l'aliment (liste en vigueur non consultée) [?]. Le règlement (UE) 2023/915 fixe des teneurs maximales en nitrates pour les épinards, laitues et roquette et les aliments pour bébés (EUR-Lex, consulté le 2026-10-14) ; la betterave n'y figure pas pour les nitrates (cadmium : 0,060 mg/kg pour les betteraves).
 
 ## Sécurité, interactions, incompatibilités
-- **Antihypertenseurs, dérivés nitrés, médicaments de l'érection (inhibiteurs de la PDE5)** : interaction possible avec le même mécanisme (oxyde nitrique) : non recherchée dans les sources lues [?]. En cas de traitement, demander l'avis du médecin avant une cure régulière.
+- **Antihypertenseurs, dérivés nitrés, médicaments de l'érection (inhibiteurs de la PDE5)** : interaction possible avec le même mécanisme (oxyde nitrique) ; recherche PubMed ciblée (betterave/nitrate alimentaire et sildenafil ou inhibiteur de PDE5, pression artérielle) : aucun essai d'interaction trouvé [?]. En cas de traitement, demander l'avis du médecin avant une cure régulière.
 - **Bain de bouche antiseptique** : peut diminuer la production de nitrite (PMID 26332900). Tension à l'effort chez le sujet utilisant un produit fort, voir ci-dessus.
-- **Oxalates et calculs rénaux, coloration rouge des urines et selles (bétacyanine)** : non recherchés [?].
+- **Oxalates et calculs rénaux** : la betterave contient beaucoup d'oxalate (dosage enzymatique de 1980 : teneur 5 fois supérieure aux valeurs publiées avant, parmi les aliments riches avec épinards, rhubarbe, cacahuètes, chocolat, persil, thé) (PMID 7410821, ancien, valeur absolue non reprise) ; risque de calculs chez le patient lithiasique : non étudié dans les sources lues [?]. **Urines rouges (bétanurie)** : urine rose ou rouge après betterave, estimée chez 10 à 14 % de la population, plus fréquente en cas de carence en fer et de malabsorption (PMID 8148871) ; la gravité n'est pas discutée dans l'extrait lu (PMID 30725697, fiche de référence).
 - **Nitrate de la charcuterie vs nitrate des légumes** : distinction non étudiée ici [?].
 
 ## Produits notables
@@ -65,5 +65,8 @@ Voir aussi : [alimentation : synthèse](../alimentation.md) · [tension artérie
 - PMID 28566306 — Blekkenhorst et al., *Am J Clin Nutr* 2017 (cohorte de femmes âgées). doi:10.3945/ajcn.116.146761
 - PMID 26332900 — McDonagh et al., *Int J Sports Med* 2015 (bain de bouche). doi:10.1055/s-0035-1554700
 - Règlement (UE) 2023/915, annexe (EUR-Lex, consulté le 2026-10-14).
+- PMID 8148871 — Watts et al., *Pharmacogenetics* 1993 (bétanurie). doi:10.1097/00008571-199312000-00004
+- PMID 30725697 — Sauder et al., *StatPearls* 2023 (Beeturia).
+- PMID 7410821 — Kasidas et al., *J Hum Nutr* 1980 (oxalate des aliments). doi:10.3109/09637488009143446
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

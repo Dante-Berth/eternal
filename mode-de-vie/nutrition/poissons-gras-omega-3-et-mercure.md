@@ -15,7 +15,7 @@ sources_verifiees: partielle
 - **Les gélules d'oméga-3 n'imitent pas le poisson.** Cochrane (86 ECR, 162 796 personnes) : pas ou peu d'effet des oméga-3 à longue chaîne sur la mortalité toutes causes (RR 0,97, 0,93-1,01, certitude élevée) ni sur les événements CV (RR 0,96) ; mortalité CV RR 0,92 (0,86-0,99, certitude modérée) [A] (PMID 32114706). Détail et risques (fibrillation atriale) : [oméga-3](../../complements/actifs/omega-3.md).
 - **Cognition (cohortes)** : plus de poisson, troubles cognitifs RR 0,82 (0,75-0,90), démence RR 0,82 (0,73-0,93), Alzheimer RR 0,80 (0,67-0,96) ; à 150 g/j, troubles cognitifs RR 0,70 (0,52-0,95) [B, 35 études observationnelles] (PMID 39162889).
 - **Mercure : le risque est surtout lié aux gros poissons prédateurs et à la grossesse.** Voir Sécurité.
-- Recommandation française, telle que formulée pour la grossesse : poisson 2 fois par semaine dont un poisson gras ; la version pour la population générale n'a pas été consultée [?] (Manger Bouger, consulté le 2026-10-14).
+- Recommandation française (population générale) : poisson 2 fois par semaine, dont un poisson gras (sardines, maquereau, hareng, saumon) ; une portion = environ 100 g ; varier les espèces car certains poissons contiennent des polluants (Manger Bouger / Santé publique France, consulté le 2026-10-14). L'ANSES recommande aussi 2 fois par semaine en moyenne et note qu'une grande majorité de la population n'en consomme pas assez (fiche ANSES « Poissons et produits de la pêche, conseils de consommation », document daté de 2010, consulté le 2026-10-14).
 
 ## Mécanisme
 Hypothèse standard : EPA et DHA ; non démontrée comme cause du bénéfice des cohortes, puisque les essais de gélules sont largement nuls [A] (PMID 32114706). Le poisson remplace aussi d'autres aliments dans l'assiette (viande rouge, charcuterie) : effet de substitution non isolé dans les sources lues [?]. Une revue de 2006 estime que 250 mg/j d'EPA+DHA suffisent pour la prévention primaire (PMID 17047219, revue ancienne).
@@ -43,7 +43,7 @@ Hypothèse standard : EPA et DHA ; non démontrée comme cause du bénéfice des
 - **Grossesse et allaitement (conseil officiel français)** : limiter anguille, lotte, bar, dorade, raie, thon y compris en conserve ; **éviter** espadon, marlin, siki (saumonette), requin, lamproie ; préférer colin/merlu/lieu, cabillaud, saumon, sardine, maquereau, hareng, truite, merlan, anchois, sole, poissons d'élevage, bien cuits et non fumés ; éviter poisson cru, fumé ou mariné (risque de listériose, la congélation ne l'élimine pas) (Manger Bouger, consulté le 2026-10-14).
 - **Mercure chez l'adulte** : les effets d'un faible niveau de méthylmercure ne sont pas clairement établis ; il pourrait réduire modestement le bénéfice cardiovasculaire du poisson ; au-dessus de 5 portions/semaine, limiter les espèces les plus contaminées [B, revue 2006] (PMID 17047219).
 - **Dioxines et PCB** : niveaux faibles dans le poisson, risque jugé moindre que le bénéfice (revue 2006), sauf poissons d'eau douce pêchés localement pour les femmes en âge de procréer (PMID 17047219).
-- **Parasites (anisakis) et poisson cru** : non recherchés [?].
+- **Parasites (anisakis) et poisson cru** : les larves d'Anisakis sont présentes dans des poissons de mer consommés crus ou peu cuits (sushi, sashimi, poisson mariné) ; congélation, cuisson et éviscération sont les mesures de prévention citées, la sous-déclaration étant probable [B, revues narratives] (PMID 37318499, 40137702). Conseil ANSES : cuire à cœur, ou pour le poisson cru le vider rapidement et le congeler 7 jours en congélateur domestique ; pas de poisson cru pour les enfants jusqu'à 6 ans (ANSES, Manger Bouger, consultés le 2026-10-14). Allergie à Anisakis : non recherchée [?].
 - Anticoagulants et fortes doses d'oméga-3 : voir [oméga-3](../../complements/actifs/omega-3.md).
 
 ## Produits notables
@@ -52,7 +52,7 @@ Fiche d'aliment générique, aucun produit fiché.
 ## Mythes marketing démontés
 - **« Tout poisson est bon pour le cœur »** : le signal est porté par le poisson gras ; maigre : rien de significatif [B] (PMID 35108375).
 - **« Les gélules d'huile de poisson valent deux portions de poisson »** : 86 ECR : pas ou peu d'effet sur la mortalité totale [A] (PMID 32114706).
-- **« Le thon en boîte, c'est comme le saumon »** : le thon est limité en grossesse par les autorités et plafonné à 1,0 mg/kg de mercure (règlement 2023/915) ; teneur en oméga-3 du thon en conserve non relevée [?].
+- **« Le thon en boîte, c'est comme le saumon »** : le thon est limité en grossesse par les autorités et plafonné à 1,0 mg/kg de mercure (règlement 2023/915) ; teneur en oméga-3 du thon en conserve : cherchée dans PubMed, non retrouvée dans les sources lues [?].
 - **« Plus de poisson, toujours mieux »** : courbe presque en U dans les études occidentales, creux vers 20 g/j [B] (PMID 29317009).
 
 Voir aussi : [oméga-3 (EPA/DHA)](../../complements/actifs/omega-3.md) · [alimentation : synthèse](../alimentation.md) · [alimentation et cerveau](../../cerveau/actifs/alimentation.md) · [lipides et ApoB](../../cardio-metabolique/conditions/apob-lipides-et-statines.md) · [huile d'olive vierge extra](huile-olive-vierge-extra.md).
@@ -65,5 +65,7 @@ Voir aussi : [oméga-3 (EPA/DHA)](../../complements/actifs/omega-3.md) · [alime
 - PMID 17047219 — Mozaffarian et al., *JAMA* 2006 (bénéfices et risques). doi:10.1001/jama.296.15.1885
 - Règlement (UE) 2023/915, annexe (EUR-Lex, consulté le 2026-10-14) ; règlement (UE) n° 1169/2011, annexe II (EUR-Lex, consulté le 2026-10-14).
 - Manger Bouger (Santé publique France), « Quels aliments éviter et quelles précautions prendre quand on est enceinte ? » (consulté le 2026-10-14).
+- PMID 37318499 — Della-Morte et al., *Eur Rev Med Pharmacol Sci* 2023 (inactivation des larves d'Anisakis). doi:10.26355/eurrev_202306_32643
+- PMID 40137702 — Nonković et al., *Pathogens* 2025 (anisakidose, santé publique). doi:10.3390/pathogens14030217
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

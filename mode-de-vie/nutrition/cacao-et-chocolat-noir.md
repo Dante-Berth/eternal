@@ -32,7 +32,7 @@ Hypothèse : les flavanols augmentent la formation d'oxyde nitrique endothélial
 
 ## Concentrations étudiées vs concentrations vendues
 - **Cochrane** : 30 à 1 218 mg de flavanols (moyenne 670 mg) dans 1,4 à 105 g de produits du cacao par jour (PMID 28439881). **Méta-analyse 2026** : 10,6 à 1 680 mg/j (PMID 42679502). **COSMOS** : 500 mg de flavanols dont 80 mg d'épicatéchine en extrait standardisé (PMID 35294962). **Cognition** : effet plus net à ≥ 500 mg/j et ≥ 8 semaines (PMID 42641106).
-- **Vendu** : la plupart des chocolats n'indiquent pas leur teneur en flavanols ; elle dépend de la variété, de la fermentation, du procédé (« dutching ») ; non vérifiée sur les produits français [?]. Un pourcentage de cacao élevé ne donne pas la teneur en flavanols [?].
+- **Vendu** : la plupart des chocolats n'indiquent pas leur teneur en flavanols ; elle dépend de la variété, de la fermentation, du procédé (« dutching ») ; non vérifiée sur les produits français [?]. Le pourcentage affiché ne prédit pas bien les flavanols : 14 tablettes, flavanols totaux 93,5 à 651,1 mg d'équivalent épicatéchine/100 g (chocolat au lait 40,6 ; blanc 0), R² 0,41-0,49 entre solides de cacao dégraissés et flavanols, car oxydation et alcalinisation (dutching) détruisent les procyanidines (PMID 21699218) ; autre enquête américaine : cacao en poudre > chocolat à cuire > chocolat noir (PMID 19754118). Marché français : non recherché [?].
 
 ## Formes disponibles et statut
 - Aliment (chocolat noir, poudre de cacao, nibs). Extraits de cacao standardisés : compléments alimentaires ; statut et allégations autorisées non consultés [?].
@@ -42,14 +42,14 @@ Hypothèse : les flavanols augmentent la formation d'oxyde nitrique endothélial
 - **Métaux lourds** : sur 72 produits cacaotés américains (2014-2022), 43 % dépassaient la limite californienne (Prop 65) pour le plomb et 35 % pour le cadmium, 0 % pour l'arsenic ; médianes sous les limites, avec des valeurs aberrantes ; **les produits « bio » étaient plus souvent plus riches en plomb et cadmium** ; plusieurs portions par jour cumulées à d'autres sources peuvent dépasser les limites [B, une série de produits américains] (PMID 39144282). Données sur le marché français : non recherchées [?].
 - **Sucre, calories, graisses saturées** : l'effet du chocolat à 70-85 % vs 50 % sur le poids ou la glycémie : non recherché [?].
 - **Théobromine, caféine, sommeil, anxiété** : teneurs non extraites ; voir [caféine](../../cerveau/actifs/cafeine.md) [?].
-- Interactions médicamenteuses : non recherchées [?]. Effets indésirables du cacao dans la Cochrane : troubles digestifs et nausées chez 1 % des participants sous cacao vs 0,4 % sous contrôle [A] (PMID 28439881).
+- **Oxalates** : le chocolat figure parmi les aliments riches en oxalate dans le dosage de 1980 (PMID 7410821). Interactions médicamenteuses : non recherchées [?]. Effets indésirables du cacao dans la Cochrane : troubles digestifs et nausées chez 1 % des participants sous cacao vs 0,4 % sous contrôle [A] (PMID 28439881).
 
 ## Produits notables
 Fiche d'aliment générique, aucun produit fiché.
 
 ## Mythes marketing démontés
 - **« Le chocolat noir protège le cœur »** : -2 mmHg en moyenne [A] (PMID 28439881) ; COSMOS négatif sur le critère principal [B] (PMID 35294962) ; cohortes : association [B] (PMID 35460393). Vrai pour des flavanols à dose précise, pas pour une tablette quelconque [M].
-- **« Plus le pourcentage de cacao est élevé, plus il y a de flavanols »** : la teneur en flavanols n'est pas déduite du pourcentage [?].
+- **« Plus le pourcentage de cacao est élevé, plus il y a de flavanols »** : corrélation moyenne seulement (R² 0,41-0,49 pour les solides de cacao dégraissés calculés) ; la teneur étiquetée ne reflétait pas toujours les flavanols mesurés (PMID 21699218).
 - **« Le chocolat bio est plus sain »** : dans une série de 72 produits, les « bio » avaient plus de plomb et de cadmium [B] (PMID 39144282).
 - **« Le chocolat améliore la mémoire »** : effets sur des tests précis (TMT, fluence), pas sur le MMSE [A, fragile] (PMID 42641106).
 
@@ -64,5 +64,8 @@ Voir aussi : [alimentation : synthèse](../alimentation.md) · [alimentation et 
 - PMID 35460393 — Zhao et al., *Eur J Epidemiol* 2022 (chocolat et mortalité, ATBC). doi:10.1007/s10654-022-00858-5
 - PMID 39144282 — Hands et al., *Front Nutr* 2024 (72 produits, métaux lourds). doi:10.3389/fnut.2024.1366231
 - Règlement (UE) 2023/915, annexe (EUR-Lex, consulté le 2026-10-14).
+- PMID 21699218 — Langer et al., *J Agric Food Chem* 2011 (flavanols, chocolats noirs du commerce). doi:10.1021/jf201398t
+- PMID 19754118 — Miller et al., *J Agric Food Chem* 2009 (flavan-3-ols, produits américains ; auteurs de la Hershey Company). doi:10.1021/jf901821x
+- PMID 7410821 — Kasidas et al., *J Hum Nutr* 1980 (oxalate des aliments). doi:10.3109/09637488009143446
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
