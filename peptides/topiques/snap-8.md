@@ -32,7 +32,7 @@ sources_verifiees: partielle
 Concentrations des essais : non données dans les résumés [?]. Produits vendus : concentration le plus souvent non déclarée ; un produit contenant du SNAP-8 n'est pas une source de la dose étudiée.
 
 ## Formes disponibles et statut de chacune
-- **Topique cosmétique** : ingrédient INCI « Acetyl Octapeptide-3 ». CosIng : non consulté (service inaccessible depuis cette session le 2026-10-14) [?]. Présence dans des produits vendus en France : non relevée pour cette fiche [?].
+- **Topique cosmétique** : ingrédient INCI « Acetyl Octapeptide-3 ». CosIng : « ACETYL OCTAPEPTIDE-3 », fonctions « HUMECTANT » et « SKIN CONDITIONING », aucune annexe ni restriction de concentration listée (CosIng, API publique, consulté le 2026-10-14). Présence dans des produits vendus en France : non relevée pour cette fiche [?].
 - **Micro-aiguilles dissolvantes** : dispositifs cosmétiques/esthétiques ; statut précis (cosmétique ou dispositif médical) : non consulté [?].
 - **Injectable** : aucune autorisation ; pas d'usage à envisager (règle 7).
 
@@ -48,5 +48,6 @@ Aucun produit du dépôt ne contient d'acétyl octapeptide-3 d'après les fiches
 1. Avcil M et al. *J Cosmet Dermatol* 2020 — PMID 31134751 — [DOI](https://doi.org/10.1111/jocd.13009) (étude monocentrique ; coauteurs : Imperial Bioscience, Raphas Co., Dermatest)
 2. Shin JY et al. *Ann Dermatol* 2024 — PMID 39082657 — [DOI](https://doi.org/10.5021/ad.23.136) (coauteur : Raphas Co.)
 3. Recherche PubMed du 2026-10-14 : « SNAP-8 », « acetyl octapeptide-3 », « SNAP-8 acetyl octapeptide-3 » — aucun essai isolant le peptide.
+4. CosIng (Commission européenne), entrée ACETYL OCTAPEPTIDE-3, consultée le 2026-10-14.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

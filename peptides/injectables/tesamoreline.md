@@ -37,7 +37,7 @@ sources_verifiees: partielle
 Sans objet : pas de posologie dans cette fiche. Le produit pharmaceutique est une présentation médicale à usage hospitalier/ambulatoire encadré ; les « tésamoréline » vendus en ligne ont un contenu réel inconnu sans analyse.
 
 ## Formes disponibles et statut de chacune
-- **États-Unis** : médicament Egrifta (versions successives, dont Egrifta WR), indiqué dans la lipodystrophie du VIH (DailyMed, consulté le 2026-10-14). Documents d'approbation FDA datés de 2010 (accessdata.fda.gov, NDA 022505).
+- **États-Unis** : médicament Egrifta (versions successives, dont Egrifta WR), indiqué dans la lipodystrophie du VIH (DailyMed, consulté le 2026-10-14). Approbation FDA d'origine le 2010-11-10, application 022505 (devenue BLA 022505), statut « Prescription » (openFDA Drugs@FDA, consulté le 2026-10-14).
 - **UE** : la demande d'AMM d'Egrifta a été retirée par Ferrer Internacional le 21 juin 2012 (EMA, page EPAR Egrifta : « The application for this medicine has been withdrawn », consultée le 2026-10-14) ; le CHMP n'avait pas pu conclure à un rapport bénéfice-risque positif (voir [sécrétagogues de la GH](secretagogues-gh.md), qui cite le détail).
 - **France** : aucune occurrence « tésamoréline » dans les fichiers CIS_bdpm et CIS_COMPO_bdpm de la base publique des médicaments (BDPM, téléchargés le 2026-10-14). Accès par autorisation d'accès compassionnel ou importation : non consulté [?].
 - **AMA, Liste 2026** : S2.2.4 « Growth hormone releasing factors », « GHRH and its analogues (e.g. CJC-1293, CJC-1295, sermorelin and tesamorelin) », interdit en permanence (consultée le 2026-10-14). Une prescription médicale légitime n'autorise pas un sportif soumis aux contrôles : autorisation d'usage à des fins thérapeutiques (AUT) à demander à l'avance.
@@ -74,7 +74,7 @@ Voir aussi : [sécrétagogues de la GH](secretagogues-gh.md), [hormone de croiss
 6. Russo SC et al. *AIDS* 2024 — PMID 38905488 — [DOI](https://doi.org/10.1097/QAD.0000000000003965)
 7. Badran AS et al. *Obes Res Clin Pract* 2026 — PMID 41545261 — [DOI](https://doi.org/10.1016/j.orcp.2026.01.002) (méta-analyse de 5 ECR)
 8. Janvier S et al. *Talanta* 2018 — PMID 30029448 — [DOI](https://doi.org/10.1016/j.talanta.2018.06.023)
-9. DailyMed, étiquette EGRIFTA WR (tesamorelin), https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75 (consultée le 2026-10-14) ; FDA, NDA 022505, documents d'approbation de 2010 (accessdata.fda.gov), résultats de recherche, pages non relues.
+9. DailyMed, étiquette EGRIFTA WR (tesamorelin), https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75 (consultée le 2026-10-14) ; openFDA, Drugs@FDA, application 022505 (api.fda.gov/drug/drugsfda.json, consulté le 2026-10-14) : approbation d'origine 2010-11-10.
 10. EMA, EPAR Egrifta, https://www.ema.europa.eu/en/medicines/human/EPAR/egrifta (consulté le 2026-10-14).
 11. BDPM, fichiers CIS_bdpm et CIS_COMPO_bdpm, téléchargés le 2026-10-14.
 12. ANSM, « “Peptides” vendus en ligne : ne les utilisez pas, ils peuvent être dangereux », 2026-07-02, mis à jour 2026-08-31 — https://ansm.sante.fr/actualites/peptides-vendus-en-ligne-ne-les-utilisez-pas-ils-peuvent-etre-dangereux (consulté le 2026-10-14)

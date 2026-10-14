@@ -28,7 +28,7 @@ sources_verifiees: partielle
 | Colite, modèles murins (DSS et transfert de lymphocytes CD45RB) | Récupération plus rapide du poids, moins d'infiltrats inflammatoires et d'activité myéloperoxydase ; tous les animaux MC1R-déficients survivent sous KPV | [C] (PMID 18092346) |
 | Colite, DSS et TNBS chez la souris | Baisse de l'incidence de la colite et des cytokines pro-inflammatoires ; effet via PepT1 | [C] (PMID 18061177) |
 | Cancer associé à la colite, souris | Baisse des tumeurs et de l'inflammation sous KPV chez les animaux sauvages ; pas d'effet sans PepT1 ; PepT1 plus exprimé dans le cancer colorectal humain | [C] (PMID 27458604) |
-| Kératinocytes humains | Effets de l'alpha-MSH et de KPV sur la signalisation cellulaire | [D] (PMID 15102092) : titre vérifié, résumé non relu |
+| Kératinocytes humains | Aucune élévation de l'AMPc avec l'alpha-MSH ou KPV ; élévation rapide du calcium intracellulaire (10⁻¹⁵ à 10⁻⁷ M), observée seulement en présence d'un agoniste de l'adénosine (PIA) dans les HaCaT | [D] (PMID 15102092) |
 | Maladie inflammatoire de l'intestin, peau, articulations chez l'humain | Aucun essai trouvé | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
@@ -36,7 +36,7 @@ Sans objet (règle 7 : pas de posologie). Les doses animales et les formulations
 
 ## Formes disponibles et statut de chacune
 - **France** : aucune occurrence de « KPV », d'alpha-MSH ou de mélanotropine dans les fichiers CIS_bdpm et CIS_COMPO_bdpm de la base publique des médicaments (BDPM, téléchargés le 2026-10-14). Le KPV n'est pas cité nommément dans la mise en garde ANSM sur les « peptides » vendus en ligne (« Ces produits n'ont pas été évalués par les autorités de santé et ne sont pas autorisés », ANSM, 2026-07-02 mise à jour 2026-08-31, consultée le 2026-10-14).
-- **AMA** : pas de mention nominative dans la Liste 2026 ; relève a priori de S0 (substances non approuvées, interdites en permanence) ; classement nominatif non consulté [?] (Liste 2026, consultée le 2026-10-14).
+- **AMA** : pas de mention nominative (recherche dans le texte de la Liste 2026 (PDF WADA, consulté le 2026-10-14) : aucune mention nominative) ; sans approbation, il relève de S0 (substances non approuvées, interdites en permanence) par la définition de la classe.
 
 ## Sécurité, interactions, incompatibilités
 - Aucune donnée de sécurité humaine trouvée [?].
@@ -61,9 +61,9 @@ Voir aussi : [mélanotan et brémélanotide](melanotan-et-bremelanotide.md) (aut
 2. Kannengiesser K et al. *Inflamm Bowel Dis* 2008 — PMID 18092346 — [DOI](https://doi.org/10.1002/ibd.20334)
 3. Dalmasso G et al. *Gastroenterology* 2008 — PMID 18061177 — [DOI](https://doi.org/10.1053/j.gastro.2007.10.026)
 4. Viennois E et al. *Cell Mol Gastroenterol Hepatol* 2016 — PMID 27458604 — [DOI](https://doi.org/10.1016/j.jcmgh.2016.01.006)
-5. Xiao B et al. *Mol Ther* 2017 — PMID 28143741 : titre vérifié (livraison orale ciblée par nanoparticules), résumé non relu.
-6. Zhao Y et al. *Acta Biomater* 2022 — PMID 35245681 : titre vérifié (hydrogel liant KPV), résumé non relu.
-7. Elliott RJ et al. *J Invest Dermatol* 2004 — PMID 15102092 : titre vérifié, résumé non relu.
+5. Xiao B et al. *Mol Ther* 2017 — PMID 28143741 (nanoparticules d'acide hyaluronique chargées en KPV, colite de souris ; résumé relu le 2026-10-14).
+6. Zhao Y et al. *Acta Biomater* 2022 — PMID 35245681 (hydrogel rectal, colite TNBS du rat ; résumé relu le 2026-10-14).
+7. Elliott RJ et al. *J Invest Dermatol* 2004 — PMID 15102092 (kératinocytes humains et cellules CHO ; résumé relu le 2026-10-14).
 8. ANSM, « “Peptides” vendus en ligne : ne les utilisez pas, ils peuvent être dangereux », 2026-07-02, mis à jour 2026-08-31 — https://ansm.sante.fr/actualites/peptides-vendus-en-ligne-ne-les-utilisez-pas-ils-peuvent-etre-dangereux (consulté le 2026-10-14)
 9. BDPM, fichiers CIS_bdpm et CIS_COMPO_bdpm, téléchargés le 2026-10-14. ClinicalTrials.gov, recherche « KPV tripeptide » (2026-10-14) : aucune étude.
 10. AMA, Liste des interdictions 2026, classe S0 (consultée le 2026-10-14).

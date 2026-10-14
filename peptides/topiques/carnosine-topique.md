@@ -36,7 +36,7 @@ sources_verifiees: partielle
 - Produits vendus : concentration souvent non déclarée ; aucun produit du dépôt n'en contient.
 
 ## Formes disponibles et statut de chacune
-- **Cosmétique** : ingrédient INCI « Carnosine », utilisé dans des crèmes ; CosIng (fonctions, restrictions UE) : non consulté (service inaccessible depuis cette session le 2026-10-14) [?].
+- **Cosmétique** : ingrédient INCI « Carnosine », utilisé dans des crèmes ; CosIng : « CARNOSINE » (CAS 305-84-0), fonction « SKIN CONDITIONING » ; « ACETYL CARNOSINE » (CAS 56353-15-2), fonction « SKIN PROTECTING » ; aucune annexe ni restriction de concentration listée (CosIng, API publique, consulté le 2026-10-14).
 - **Médicament** : aucune spécialité « carnosine » ni « N-acétylcarnosine » dans la base publique des médicaments (BDPM, fichiers CIS_bdpm et CIS_COMPO_bdpm téléchargés le 2026-10-14). Le collyre de N-acétylcarnosine : statut en France (dispositif médical, complément ou produit non autorisé) non consulté [?].
 - **Oral** : la carnosine orale et la bêta-alanine sont traitées dans la fiche [bêta-alanine](../../complements/actifs/beta-alanine.md).
 
@@ -60,5 +60,6 @@ Aucun produit du dépôt. Pour les peptides anti-âge topiques mieux documentés
 5. Dubois VD et al. *Cochrane Database Syst Rev* 2017 — PMID 28245346 — [DOI](https://doi.org/10.1002/14651858.CD009493.pub2)
 6. Babizhayev MA et al. *Clin Interv Aging* 2009 — PMID 19503764 (auteur de la société Innovative Vision Products, fabricant du collyre ; pas de DOI dans la notice)
 7. BDPM, fichiers CIS_bdpm et CIS_COMPO_bdpm, téléchargés le 2026-10-14.
+8. CosIng (Commission européenne), base des ingrédients cosmétiques, entrées CARNOSINE et ACETYL CARNOSINE, consultées le 2026-10-14.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

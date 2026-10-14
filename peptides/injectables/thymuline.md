@@ -36,7 +36,7 @@ Sans objet (règle 7 : pas de posologie). Le contenu des flacons « thymuline »
 ## Formes disponibles et statut de chacune
 - **France, médicament** : aucune spécialité à base de thymuline peptidique dans la base publique des médicaments. Seules deux spécialités homéopathiques sont listées (« Thymuline Boiron » 4 CH à 30 CH et « Thymuline Lehning » 5 CH à 30 CH, enregistrement homéopathique, commercialisées) (BDPM, fichier CIS_bdpm et CIS_COMPO_bdpm téléchargés le 2026-10-14).
 - **Peptide vendu en ligne** : non autorisé. La mise en garde de l'ANSM ne cite pas la thymuline nommément ; son message général s'applique (« Ces produits n'ont pas été évalués par les autorités de santé et ne sont pas autorisés », ANSM, 2026-07-02 mise à jour 2026-08-31, consultée le 2026-10-14).
-- **AMA** : la thymuline n'est pas nommée dans la Liste 2026 (la thymosine bêta-4 et ses dérivés, dont TB-500, sont en S2.3 ; Liste 2026, consultée le 2026-10-14). Une substance sans approbation de santé humaine relève de S0 ; classement nominatif de la thymuline non consulté [?].
+- **AMA** : la thymuline n'est pas nommée dans la Liste 2026 (recherche dans le texte de la Liste 2026, PDF WADA, consulté le 2026-10-14 ; la thymosine bêta-4 et ses dérivés, dont TB-500, sont en S2.3). Une substance sans approbation de santé humaine relève de S0 par la définition de la classe.
 
 ## Sécurité, interactions, incompatibilités
 - Aucune donnée de sécurité humaine récente sur la thymuline injectée trouvée [?]. La revue de 1989 la qualifie de « non toxique » sans donnée détaillée dans le résumé (PMID 2657247).

@@ -39,7 +39,7 @@ sources_verifiees: partielle
 - Produits vendus : concentration souvent non déclarée (voir [The Ordinary Matrixyl 10 % + HA](../produits/the-ordinary-matrixyl-10-ha.md), où le « 10 % » du nom ne détaille pas la part de chaque peptide).
 
 ## Formes disponibles et statut de chacune
-- **Topique cosmétique** : ingrédients INCI « Palmitoyl Tripeptide-1 » et « Palmitoyl Tripeptide-38 » présents dans des produits vendus en France (INCI du produit The Ordinary Matrixyl, consulté le 2026-10-12 dans la fiche produit). CosIng (fonctions, restrictions UE) : non consulté (service inaccessible depuis cette session le 2026-10-14) [?].
+- **Topique cosmétique** : ingrédients INCI « Palmitoyl Tripeptide-1 » et « Palmitoyl Tripeptide-38 » présents dans des produits vendus en France (INCI du produit The Ordinary Matrixyl, consulté le 2026-10-12 dans la fiche produit). CosIng : « PALMITOYL TRIPEPTIDE-1 » (CAS 147732-56-7) et « PALMITOYL TRIPEPTIDE-38 », fonction « SKIN CONDITIONING » pour les deux, aucune annexe ni restriction de concentration listée (CosIng, API publique, consulté le 2026-10-14).
 - **Injectable ou autre voie** : aucune ; ne pas utiliser.
 - **AMA** : sans objet.
 
@@ -58,5 +58,6 @@ sources_verifiees: partielle
 4. Yang F et al. *Skin Res Technol* 2024 — PMID 38932444 — [DOI](https://doi.org/10.1111/srt.13790)
 5. Aldag C et al. *Clin Cosmet Investig Dermatol* 2016 — PMID 27877059 — [DOI](https://doi.org/10.2147/CCID.S116158) (revue)
 6. The Ordinary, Matrixyl 10% + HA, INCI — https://theordinary.com/en-sk/matrixyl-10-ha-serum-100431.html (consulté le 2026-10-12, via la fiche produit du dépôt).
+7. CosIng (Commission européenne), entrées PALMITOYL TRIPEPTIDE-1 et PALMITOYL TRIPEPTIDE-38, consultées le 2026-10-14.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

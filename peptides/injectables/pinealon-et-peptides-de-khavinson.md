@@ -37,7 +37,7 @@ Sans objet (règle 7 : pas de posologie). Les concentrations des expériences ce
 ## Formes disponibles et statut de chacune
 - **France** : aucune occurrence « pinéalon », « Vesugen » ni « épithalamine » dans les fichiers CIS_bdpm et CIS_COMPO_bdpm de la base publique des médicaments (BDPM, téléchargés le 2026-10-14). Pas de nom dans la mise en garde ANSM sur les « peptides » vendus en ligne, dont le message général s'applique (« Ces produits n'ont pas été évalués par les autorités de santé et ne sont pas autorisés », ANSM, 2026-07-02 mise à jour 2026-08-31, consultée le 2026-10-14).
 - **Russie et autres pays** : statut réglementaire de ces peptides : non consulté [?].
-- **AMA** : non cité nommément ; une substance sans approbation de santé humaine relève de la classe S0 (Liste 2026, consultée le 2026-10-14) ; classement nominatif non consulté [?].
+- **AMA** : non cité nommément (recherche dans le texte de la Liste 2026 (PDF WADA, consulté le 2026-10-14) : aucune mention nominative) ; une substance sans approbation de santé humaine relève de la classe S0 par la définition de la classe.
 
 ## Sécurité, interactions, incompatibilités
 - Seule observation de sécurité humaine trouvée : signal pro-oxydant et baisse des cellules souches hématopoïétiques CD34+ dans l'étude de 32 patients, interprété par les auteurs comme une inhibition de l'hématopoïèse sans conséquence clinique démontrée [B, très faible] (PMID 26390612). Ce signal n'est pas rassurant : aucun suivi hématologique n'est décrit dans les résumés des autres travaux.

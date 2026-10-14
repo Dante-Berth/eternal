@@ -30,7 +30,7 @@ sources_verifiees: partielle
 | CagriSema vs sémaglutide seul, Japon/Taïwan (REDEFINE 5, 68 sem.) | −18,4 % vs −11,9 % (différence −6,5 points ; IC 95 % −8,4 à −4,6) ; n=331 | [B, ECR n=331] (PMID 42009015) |
 | Cagrilintide seul vs placebo et liraglutide (phase 2, 26 sem.) | −6,0 à −10,8 % selon la dose ; la dose la plus forte fait mieux que le liraglutide (−10,8 % vs −9,0 % ; p=0,03) | [B, ECR phase 2] (PMID 34798060) |
 | CagriSema vs tirzépatide (REDEFINE 4, 84 sem.) | Non-infériorité non atteinte (communiqué du fabricant, étude ouverte) | [B, communiqué non évalué par les pairs] (Novo Nordisk, 2026-02-23) |
-| Maladie cardiovasculaire, mortalité | Essai de résultats cardiovasculaires (REDEFINE 3) en cours, seule la conception est publiée | [?] (PMID 42838477 : titre vérifié, résumé non relu) |
+| Maladie cardiovasculaire, mortalité | Essai de résultats cardiovasculaires (REDEFINE 3) en cours, seule la conception est publiée | Conception et caractéristiques initiales seulement : 7 076 adultes randomisés (2023-2024), âge moyen 66 ans, CagriSema vs placebo, critère MACE-3 ; aucun résultat d'efficacité [?] (PMID 42838477) |
 | « Anti-âge », sujet de poids normal, muscle | Aucun essai trouvé | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
@@ -38,7 +38,7 @@ Sans objet (pas de posologie, règle 7 pour les produits hors AMM). Doses, palie
 
 ## Formes disponibles et statut de chacune
 - **France** : aucune occurrence « cagrilintide » dans les fichiers CIS_bdpm et CIS_COMPO_bdpm de la base publique des médicaments (BDPM, téléchargés le 2026-10-14). Le **tirzépatide (Mounjaro)** a une AMM en procédure centralisée (date d'AMM 2024-04-19) et est commercialisé (BDPM, consulté le 2026-10-14) ; le **sémaglutide** a un statut équivalent : voir la fiche dédiée.
-- **UE / FDA** : voir TL;DR. Dépôt FDA le 2025-12-18 (Novo Nordisk, communiqué du 2025-12-18, consulté le 2026-10-14). Aucun dépôt EMA mentionné dans les communiqués consultés.
+- **UE / FDA** : voir TL;DR. Dépôt FDA le 2025-12-18 (Novo Nordisk, communiqué du 2025-12-18, consulté le 2026-10-14). Aucun dépôt EMA mentionné dans les communiqués consultés. openFDA (Drugs@FDA et étiquettes) ne renvoie aucune entrée pour la substance « cagrilintide » au 2026-10-14, donc aucun produit approuvé enregistré à cette date ; la base peut avoir un décalage.
 - **ANSM** : la mise en garde 2026 sur les « peptides » vendus en ligne cite le rétatrutide, pas le cagrilintide ; son message général (« Ces produits n'ont pas été évalués par les autorités de santé et ne sont pas autorisés ») s'applique à toute vente hors circuit (ANSM, 2026-07-02 mise à jour 2026-08-31, consultée le 2026-10-14). La vente en ligne de médicaments sur prescription est illégale.
 - **AMA, Liste 2026** : non cité nommément ; substance en développement clinique sans approbation, elle relève de la classe S0 (Liste 2026, consultée le 2026-10-14).
 
@@ -67,7 +67,7 @@ Voir aussi : [rétatrutide](retatrutide.md), [glycémie et prédiabète](../../c
 3. Davies MJ et al. *N Engl J Med* 2025 — PMID 40544432 — [DOI](https://doi.org/10.1056/NEJMoa2502082)
 4. Yamauchi T et al. *Lancet Diabetes Endocrinol* 2026 — PMID 42009015 — [DOI](https://doi.org/10.1016/S2213-8587(25)00402-4)
 5. Nong K et al. *BMJ* 2026 — PMID 42419792 — [DOI](https://doi.org/10.1136/bmj-2026-372161)
-6. Cavender MA et al. *Am Heart J* 2026 — PMID 42838477 : titre vérifié (conception de l'essai REDEFINE 3), résumé non relu.
+6. Cavender MA et al. *Am Heart J* 2026 — PMID 42838477 (conception et caractéristiques initiales de REDEFINE 3, NCT05669755 ; résumé relu le 2026-10-14).
 7. Novo Nordisk, « Novo Nordisk files for FDA approval of CagriSema… », 2025-12-18 — https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=916470 (consulté le 2026-10-14).
 8. Novo Nordisk, communiqué REDEFINE 4, 2026-02-23 — https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=916501 (consulté le 2026-10-14) ; source de fabricant, non évaluée par les pairs.
 9. Janvier S et al. *Talanta* 2018 — PMID 30029448 — [DOI](https://doi.org/10.1016/j.talanta.2018.06.023)

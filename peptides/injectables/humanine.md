@@ -37,7 +37,7 @@ Sans objet (règle 7 : pas de posologie). Contenu réel des flacons inconnu sans
 
 ## Formes disponibles et statut de chacune
 - **France** : aucune occurrence « humanine » dans les fichiers CIS_bdpm et CIS_COMPO_bdpm (BDPM, téléchargés le 2026-10-14). L'ANSM ne cite pas l'humanine nommément ; son message général s'applique aux « peptides » vendus en ligne (« Ces produits n'ont pas été évalués par les autorités de santé et ne sont pas autorisés », 2026-07-02 mise à jour 2026-08-31, consultée le 2026-10-14).
-- **AMA** : non cité nommément ; substance non approuvée, relève a priori de S0 (Liste 2026, consultée le 2026-10-14) ; classement nominatif non consulté [?].
+- **AMA** : non cité nommément (recherche dans le texte de la Liste 2026 (PDF WADA, consulté le 2026-10-14) : aucune mention nominative) ; substance sans approbation, elle relève de S0 par la définition de la classe (l'AMA ne publie pas de classement nominatif).
 
 ## Sécurité, interactions, incompatibilités
 - Aucune donnée de sécurité humaine sur l'administration de l'humanine [?].

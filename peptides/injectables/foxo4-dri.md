@@ -12,7 +12,7 @@ sources_verifiees: partielle
 
 ## TL;DR
 - Peptide conçu en laboratoire pour perturber l'interaction FOXO4-p53 et déclencher l'apoptose des cellules sénescentes. Publié en 2017 : bien toléré chez la souris dans les conditions de l'étude, il a neutralisé la toxicité de la doxorubicine et amélioré la forme physique, la densité du pelage et la fonction rénale de souris vieillissantes (rapide ou naturelle) [C] (PMID 28340339).
-- **Aucun essai humain trouvé** [?], PubMed interrogé le 2026-10-14. Les publications ultérieures sont des études de cellules et de souris : testicule de la souris âgée (PMID 31959736), chondrocytes humains cultivés (PMID 33996787), fibroblastes de chéloïde (PMID 39994346), cellules endothéliales (PMID 41625068).
+- **Aucun essai humain trouvé** [?], PubMed interrogé le 2026-10-14. Les publications ultérieures sont des études de cellules et de souris : testicule de la souris âgée (PMID 31959736), chondrocytes humains cultivés (PMID 33996787), fibroblastes de chéloïde (PMID 39994346), cellules endothéliales en culture et aorte de souris âgées, avec amélioration de la fonction aortique rapportée par les auteurs [C] (PMID 41625068).
 - **Signal de risque** : dans un modèle murin d'hypertension pulmonaire, l'élimination des cellules sénescentes, y compris avec le FOXO4-DRI et l'ABT263, a aggravé la maladie [C] (PMID 36515093). Les cellules endothéliales sénescentes représentaient une part notable des cellules sénescentes du poumon sain dans cette étude : « éliminer les cellules sénescentes » n'est pas neutre.
 - Le seul « sénolytique » testé chez l'humain dans des essais randomisés est une association de médicaments détournés (dasatinib + quercétine), sans bénéfice net : un essai de phase 2 chez 60 femmes ménopausées n'a pas atteint son critère principal osseux [B, ECR unique n=60, négatif] (PMID 38956196).
 - Statut : aucun médicament dans la base publique des médicaments ; vendu comme « peptide de recherche ».
@@ -35,7 +35,7 @@ Sans objet (règle 7 : pas de posologie). La pureté et l'identité des flacons 
 
 ## Formes disponibles et statut de chacune
 - **France** : aucune occurrence « FOXO4 » dans les fichiers CIS_bdpm et CIS_COMPO_bdpm de la base publique des médicaments (BDPM, téléchargés le 2026-10-14). Pas de nom dans la mise en garde ANSM sur les « peptides » vendus en ligne, dont le message général s'applique (« Ces produits n'ont pas été évalués par les autorités de santé et ne sont pas autorisés », ANSM, 2026-07-02 mise à jour 2026-08-31, consultée le 2026-10-14).
-- **AMA** : non cité nommément ; substance non approuvée, relève a priori de S0 (Liste 2026, consultée le 2026-10-14) ; classement nominatif non consulté [?].
+- **AMA** : non cité nommément (recherche dans le texte de la Liste 2026 (PDF WADA, consulté le 2026-10-14) : aucune mention nominative) ; substance sans approbation, elle relève de S0 par la définition de la classe (l'AMA ne publie pas de classement nominatif).
 
 ## Sécurité, interactions, incompatibilités
 - Sécurité humaine : aucune donnée [?].
@@ -60,10 +60,10 @@ Voir aussi : [rapamycine](../../longevite/actifs/rapamycine.md), [métformine](.
 1. Baar MP et al. *Cell* 2017 — PMID 28340339 — [DOI](https://doi.org/10.1016/j.cell.2017.02.031)
 2. Born E et al. *Circulation* 2023 — PMID 36515093 — [DOI](https://doi.org/10.1161/CIRCULATIONAHA.122.058794)
 3. Zhang C et al. *Aging (Albany NY)* 2020 — PMID 31959736 — [DOI](https://doi.org/10.18632/aging.102682)
-4. Huang Y et al. *Front Bioeng Biotechnol* 2021 — PMID 33996787 : titre vérifié (FOXO4-DRI sur chondrocytes humains cultivés), résumé non relu.
-5. Kong YX et al. *Commun Biol* 2025 — PMID 39994346 : titre vérifié (fibroblastes de chéloïde), résumé non relu.
-6. Hu Z et al. *Front Bioeng Biotechnol* 2025 — PMID 41625068 : titre vérifié (cellules endothéliales), résumé non relu.
-7. Bourgeois B et al. *Nat Commun* 2025 — PMID 40593617 : titre vérifié, résumé non relu.
+4. Huang Y et al. *Front Bioeng Biotechnol* 2021 — PMID 33996787 (chondrocytes humains cultivés ; résumé relu le 2026-10-14 : plus de la moitié des cellules PDL9 éliminées, pas d'effet significatif sur PDL3, pas d'amélioration de la chondrogenèse).
+5. Kong YX et al. *Commun Biol* 2025 — PMID 39994346 (fibroblastes et cultures d'organe de chéloïde humaine ; résumé relu le 2026-10-14).
+6. Hu Z et al. *Front Bioeng Biotechnol* 2025 — PMID 41625068 (souris âgées ou progéroïdes, aorte, et cellules endothéliales ; résumé relu le 2026-10-14).
+7. Bourgeois B et al. *Nat Commun* 2025 — PMID 40593617 (structure RMN du complexe p53-FOXO4-DRI ; résumé relu le 2026-10-14).
 8. Farr JN et al. *Nat Med* 2024 — PMID 38956196 — [DOI](https://doi.org/10.1038/s41591-024-03096-2)
 9. BDPM, fichiers CIS_bdpm et CIS_COMPO_bdpm, téléchargés le 2026-10-14.
 10. ANSM, « “Peptides” vendus en ligne : ne les utilisez pas, ils peuvent être dangereux », 2026-07-02, mis à jour 2026-08-31 — https://ansm.sante.fr/actualites/peptides-vendus-en-ligne-ne-les-utilisez-pas-ils-peuvent-etre-dangereux (consulté le 2026-10-14)
