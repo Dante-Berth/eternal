@@ -89,4 +89,6 @@ Top 3 (critères : preuve de l'actif, concentration efficace, prix, tolérance).
 18. Règlement (UE) 2022/1176 de la Commission du 7 juillet 2022 — [EUR-Lex](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32022R1176) (consulté le 2026-10-03)
 19. Règlement (UE) 2024/996 de la Commission du 3 avril 2024 — [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/996/oj) (consulté le 2026-10-03)
 
+Voir aussi : [Dépistage du mélanome et des cancers de la peau](../../prevention-et-depistage/conditions/depistage-cancer-peau-melanome.md).
+
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
