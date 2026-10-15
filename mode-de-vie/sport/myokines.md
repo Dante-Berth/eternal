@@ -2,10 +2,10 @@
 titre: "Myokines (irisine, IL-6, BDNF, cathepsine B, apeline)"
 type: actif
 categorie: mode-de-vie
-cibles: [muscle-os]
+cibles: [muscle-os, longevite, cerveau]
 preuve_globale: C
 statut_fr: non_applicable
-derniere_maj: 2026-10-06
+derniere_maj: 2026-10-15
 sources_verifiees: partielle
 ---
 # Myokines (irisine, IL-6, BDNF, cathepsine B, apeline)
@@ -17,6 +17,7 @@ Les myokines sont des molécules sécrétées par le muscle qui contracte. Le co
 - **Irisine** : découverte présentée comme brûleuse de graisse (brunissement du tissu adipeux) ; chez l'humain, rôle contesté, et des auteurs mettent en doute la fiabilité des dosages ELISA et même l'existence de l'hormone [B, controversé] (PMID 28211512, PMID 26008878).
 - **BDNF circulant** : les méta-analyses d'ECR sont hétérogènes et le BDNF sanguin n'est pas un résultat clinique. Dans un MCI, les effets sur le BDNF sont « inconclusifs » (2 études) [A, non concluant] (PMID 42835081).
 - **Cathepsine B, apeline** : aucune donnée humaine d'intervention solide trouvée dans ma recherche [?].
+- **Pourquoi « anti-âge »** : l'hypothèse (Pedersen) est que le muscle qui se contracte est un organe endocrine dont les signaux (IL-6 transitoire, puis IL-1ra, IL-10, baisse du TNF-α) abaissent l'inflammation chronique de bas grade et protègent contre diabète et maladies cardiovasculaires [C] hypothèse de revue, non prouvée comme cause (PMID 17144883, PMID 15772055). Ce qui est mesuré chez l'humain : l'entraînement baisse la CRP chez les ≥ 60 ans, mais pas de façon fiable l'IL-6 ni le TNF-α [A] (PMID 39740358).
 - Un taux de myokine mesuré après l'effort ne prouve ni bénéfice ni mécanisme. L'exercice a des bénéfices démontrés (voir [exercice-physique.md](../exercice-physique.md)) indépendamment de ces molécules.
 
 ## Mécanisme
@@ -37,6 +38,15 @@ Revue (Pedersen) : le muscle sécrète des myokines qui participeraient à la r�
 | Apeline | Citée parmi les myokines candidates (PMID 42505346) ; aucun effet humain vérifié dans ma recherche | [?] |
 
 Point de méthode : une revue narrative de 2026 sur l'axe muscle-cerveau liste irisine, BDNF, IL-6, IGF-1, cathepsine B et GDF-15 comme médiateurs de l'axe sarcopénie-déclin cognitif (PMID 42520997) ; une autre sur la maladie d'Alzheimer indique que les effets des myokines (irisine, BDNF, cathepsine B) sont démontrés en préclinique, avec des « obstacles translationnels » (PMID 42268366). Les 30 à 45 % de réduction du risque d'Alzheimer mentionnés dans ce résumé sont épidémiologiques [B].
+
+## Pourquoi le sport est un levier anti-âge : ce que les myokines expliquent
+Le vieillissement s'accompagne d'une inflammation de bas grade (« inflammaging ») liée à la sarcopénie, et d'un muscle qui perd son rôle d'organe sécréteur. Trois étages, de plus solide à plus spéculatif :
+
+1. **Marqueurs inflammatoires (humain, mesuré)** : 19 ECR (728 pers. ≥ 60 ans), la résistance baisse la CRP (MD 0,74 ; p = 0,008) sans effet significatif sur TNF-α ni IL-6, et améliore force des jambes et test de marche 6 min [A] (PMID 39740358). Exercice ± protéines chez les âgés : baisse de CRP et d'IL-6 selon les sous-groupes, TNF-α seulement pour l'association exercice + protéines [A, hétérogène, comparaisons de sous-groupes] (PMID 39584460). Femmes ménopausées en surpoids, 30 ECR (2 124 pers.) : TNF-α SMD -0,47 et CRP SMD -0,36, IL-6 non significative [A] (PMID 41939882). Les effets sont modestes et ne prouvent pas que ces marqueurs médient le gain de santé.
+2. **IL-6 : un double visage** : produite par la fibre musculaire lors de la contraction (voie indépendante du TNF), elle stimule IL-1ra et IL-10, freine le TNF-α et augmente la lipolyse ; hypothèse que le TNF-α, plutôt que l'IL-6, pilote l'insulinorésistance [C] hypothèse de revue (PMID 15772055, PMID 17144883). Chez l'humain, l'IL-6 est donc un signal bénéfique quand il vient du muscle et en pic, un marqueur de risque quand il est chroniquement élevé au repos.
+3. **Irisine, cathepsine B, BDNF : l'axe muscle-cerveau** : cohérent chez la souris, non démontré comme moteur chez l'humain (voir tableau). L'irisine circulante augmente après entraînement dans une méta-analyse de 50 études (1 780 pers., surpoids/obésité, SMD 0,62) [B, dosages ELISA contestés, populations en surpoids] (PMID 42323776) ; une méta-analyse plus ancienne limitée aux 3 ECR trouvait l'inverse, une baisse (d -0,46) [B, contradictoire] (PMID 26392122). Une hausse d'un marqueur dont le dosage est contesté ne dit rien du bénéfice clinique.
+
+**Verdict** : les myokines sont une explication plausible et non un mécanisme prouvé. Les bénéfices anti-âge de l'exercice (force, VO2max, chutes, mortalité en cohorte) sont mesurés directement, voir [exercice-physique.md](../exercice-physique.md). Le muscle est aussi un tissu à préserver en soi (réserve fonctionnelle, métabolisme du glucose) : une part de l'effet n'a probablement rien à voir avec des molécules sécrétées [?]. Non recherché : SPARC, IL-15, apeline, GDF-15, FGF21 chez l'humain, effets d'un blocage de l'IL-6 sur les adaptations (un protocole d'essai chez des patients sous inhibiteurs d'IL-6 existe, PMID 37169504, sans résultat exploité ici).
 
 ## Ce qui est vendu vs démontré (Mythes marketing démontés)
 - **« Boostez votre irisine / vos myokines »** : l'irisine est présentée comme une hormone d'exercice qui brûle la graisse. Chez l'humain, ni le dosage ni le rôle ne sont consensuels (PMID 26008878, PMID 28211512). Tout produit, appareil ou protocole vendu « pour augmenter l'irisine » repose sur [M] et, au mieux, sur de la souris [C].
@@ -63,6 +73,14 @@ Toutes lues contre leur résumé PubMed (MCP) ; chiffres issus des résumés.
 - PMID 41086999 : Qipo et al. Dose-response of resistance training on biomarkers of inflammation or neuroplasticity in older adults (méta-analyse, 36 ECR).
 - PMID 41420424 : Tang et al. Exercise-induced changes in BDNF in neurodegenerative diseases: Bayesian network meta-analysis (42 ECR, 1 482 patients).
 - PMID 42835081 : Yang et al. Multicomponent exercise on cognition and BDNF in MCI (méta-analyse à 3 niveaux, 10 ECR, 623 pers.).
+- PMID 17144883 : Pedersen BK. The anti-inflammatory effect of exercise: its role in diabetes and cardiovascular disease control. Essays Biochem 2006 (revue).
+- PMID 15772055 : Petersen AM, Pedersen BK. The anti-inflammatory effect of exercise. J Appl Physiol 2005 (revue).
+- PMID 39740358 : Nejatian Hoseinpour et al. Resistance training, inflammatory markers and function in healthy older adults. Arch Gerontol Geriatr 2024 (méta-analyse, 19 ECR).
+- PMID 39584460 : Nejati Bervanlou et al. Exercise and protein intake on inflammaging. Nutr Rev 2025 (méta-analyse).
+- PMID 41939882 : Huang et al. Exercise and systemic inflammation in postmenopausal women with overweight/obesity. Front Immunol 2026 (méta-analyse, 30 ECR).
+- PMID 42323776 : Hejazi et al. Training modalities and circulating irisin in overweight/obesity. Sports Med 2026 (méta-analyse, 50 études).
+- PMID 26392122 : Qiu S et al. Chronic exercise training and circulating irisin in adults. Sports Med 2015 (méta-analyse).
+- PMID 37169504 : Jønck et al. BMJ Open 2023 (protocole d'essai, cité pour l'hypothèse IL-6 uniquement).
 - PMID 42505346, 42520997, 42268366 : revues narratives 2026 (Mănescu ; Dharmansyah ; Shirvani), citées pour la liste des myokines candidates et les limites translationnelles.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
