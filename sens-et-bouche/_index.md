@@ -6,6 +6,11 @@ Périmètre : ce qui pèse sur la qualité de vie et l'autonomie avec l'âge. Fi
 - [Vue : DMLA et cataracte](conditions/vue-dmla-et-cataracte.md)
 - [Audition et perte auditive](conditions/audition-et-perte-auditive.md)
 - [Dents et parodontite](conditions/dents-et-parodontite.md)
+- [Glaucome](conditions/glaucome.md)
+- [Myopie de l'enfant et de l'adolescent](conditions/myopie-enfant-adolescent.md)
+- [Rétinopathie diabétique et dépistage](conditions/retinopathie-diabetique.md)
+- [Sécheresse oculaire](conditions/secheresse-oculaire.md)
+- [Cancer de la bouche et dépistage oral](conditions/cancer-de-la-bouche-depistage.md)
 
 ## À écrire (non commencé)
-Sécheresse oculaire, myopie de l'enfant, glaucome, acouphènes en fiche dédiée, blanchiment dentaire, implants, bruxisme, odorat et goût.
+Acouphènes en fiche dédiée, blanchiment dentaire, implants, bruxisme, odorat et goût.
