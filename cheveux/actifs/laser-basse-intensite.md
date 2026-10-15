@@ -5,7 +5,7 @@ categorie: cheveux
 cibles: [cheveux]
 preuve_globale: A
 statut_fr: dispositif_medical
-derniere_maj: 2026-10-06
+derniere_maj: 2026-10-16
 sources_verifiees: partielle
 ---
 # Laser et LED basse intensité (LLLT, photobiomodulation)
@@ -30,6 +30,11 @@ sources_verifiees: partielle
 
 ## Concentrations étudiées vs concentrations vendues
 - Sans objet (dispositif). Les paramètres (longueur d'onde, énergie, durée, fréquence) varient entre études ; je n'ai pas relevé la correspondance précise avec les casques et peignes vendus au public [?].
+- **Essais par appareil (relus sur PubMed le 2026-10-16)** :
+  - HairMax LaserComb : ECR multicentrique contre appareil factice, 269 personnes randomisées, 3 séances/sem. pendant 26 sem. ; densité de cheveux terminaux +18 à +26/cm² vs +1,6 à +9,4 sous factice ; co-auteurs liés à l'industrie, financement non relevé [B, ECR multicentrique] (PMID 24474647).
+  - Casque Capillus (650 nm), femmes uniquement : ECR multicentrique, un jour sur deux pendant 17 sem. ; +51 % de cheveux vs factice ; l'étude est signée par un auteur affilié à Capillus, effectif non lu dans le résumé [B, ECR unique] (PMID 28328705).
+  - Aucun ECR trouvé dans PubMed pour iRestore, Theradome, Kiierr ni d'autres modèles du marché [?].
+- **Prix et marquage CE (consultés le 2026-10-16, incomplets)** : site HairMax, prix en dollars, FDA « cleared » mentionné, CE et livraison UE non indiqués sur la page lue ($249 à $1 999 selon le modèle) ; Capillus : prix en dollars sur des pages américaines (environ 900 à 2 000 $), aucun vendeur français trouvé. Un revendeur britannique affiche un CE pour HairMax, non vérifié auprès d'un organisme officiel [?]. Fiche produit non rédigée : exige au moins 2 vendeurs français et le statut CE.
 - Dispositifs grand public (casques, peignes, bandeaux) : une méta-analyse compte le HairMax LaserComb comme dispositif « FDA-cleared » aux États-Unis (PMID 28396101), ce qui est une autorisation américaine, pas un statut français. Les ECR cités ne permettent pas, d'après leurs résumés, de dire si un modèle vendu en France est celui testé [?].
 
 ## Formes disponibles et statut
@@ -49,6 +54,8 @@ sources_verifiees: partielle
 Aucune fiche produit : preuves par technologie, pas par marque ; ne pas acheter sans vérifier le modèle exact testé en ECR.
 
 ## Sources
+- PMID 24474647 — Jimenez J.J. et al., *Am J Clin Dermatol* 2014 (HairMax LaserComb, ECR). doi:10.1007/s40257-013-0060-6
+- PMID 28328705 — Friedman S., Schnoor P., *Dermatol Surg* 2017 (casque Capillus, femmes). doi:10.1097/DSS.0000000000001114
 - PMID 28396101 — Adil A., Godwin M., *J Am Acad Dermatol* 2017. doi:10.1016/j.jaad.2017.02.054
 - PMID 39404126 — Perez S.M. et al., *Dermatol Surg* 2025. doi:10.1097/DSS.0000000000004442
 - PMID 42339398 — Alahmadi M. et al., *Skin Appendage Disord* 2026. doi:10.1159/000551411
