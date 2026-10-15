@@ -5,7 +5,7 @@ categorie: mode-de-vie
 cibles: [coeur-metabolisme, cerveau]
 preuve_globale: A
 statut_fr: aliment
-derniere_maj: 2026-10-14
+derniere_maj: 2026-10-16
 sources_verifiees: partielle
 ---
 # Cacao et chocolat noir
@@ -50,12 +50,16 @@ Fiche d'aliment générique, aucun produit fiché.
 ## Mythes marketing démontés
 - **« Le chocolat noir protège le cœur »** : -2 mmHg en moyenne [A] (PMID 28439881) ; COSMOS négatif sur le critère principal [B] (PMID 35294962) ; cohortes : association [B] (PMID 35460393). Vrai pour des flavanols à dose précise, pas pour une tablette quelconque [M].
 - **« Plus le pourcentage de cacao est élevé, plus il y a de flavanols »** : corrélation moyenne seulement (R² 0,41-0,49 pour les solides de cacao dégraissés calculés) ; la teneur étiquetée ne reflétait pas toujours les flavanols mesurés (PMID 21699218).
+- **« Le lait détruit les flavanols du chocolat »** : l'idée vient d'une lettre à *Nature* de 2003 (Serafini et al.), sans résumé disponible sur PubMed, donc non vérifiable ici [?] (PMID 12944955). Les essais retrouvés ne montrent pas de « destruction » : dans un essai croisé (21 volontaires), le lait modifie la formation de neuf métabolites microbiens du cacao dans les urines, dont sept diminuent et deux augmentent [B, petit essai croisé, le débat sur les métabolites de phase II est qualifié d'« objet de nombreuses discussions » par les auteurs] (PMID 20222713). Les essais de biodisponibilité sont menés dans du lait (poudre de cacao dissoute dans du lait demi-écrémé : flavanols absorbés avec récupération d'environ 35 %) [B, 13 volontaires] (PMID 31247980), ce qui montre que les flavanols sont absorbés en présence de lait, sans comparer avec l'eau. Aucun résultat sur la santé n'a été trouvé [?]. Skyr et yaourts : aucune étude trouvée [?].
 - **« Le chocolat bio est plus sain »** : dans une série de 72 produits, les « bio » avaient plus de plomb et de cadmium [B] (PMID 39144282).
 - **« Le chocolat améliore la mémoire »** : effets sur des tests précis (TMT, fluence), pas sur le MMSE [A, fragile] (PMID 42641106).
 
 Voir aussi : [alimentation : synthèse](../alimentation.md) · [alimentation et cerveau](../../cerveau/actifs/alimentation.md) · [tension artérielle](../../cardio-metabolique/conditions/tension-arterielle.md) · [thé et santé](../../complements/actifs/the-et-sante.md) · [caféine](../../cerveau/actifs/cafeine.md).
 
 ## Sources
+- PMID 12944955 — Serafini M. et al., *Nature* 2003 (lettre, sans résumé). doi:10.1038/4241013a
+- PMID 20222713 — Urpi-Sarda M. et al., *J Agric Food Chem* 2010 (lait et métabolites du cacao). doi:10.1021/jf904440h
+- PMID 31247980 — Gómez-Juaristi M. et al., *Nutrients* 2019 (biodisponibilité des flavanols). doi:10.3390/nu11071441
 - PMID 28439881 — Ried et al., *Cochrane Database Syst Rev* 2017 (cacao et tension). doi:10.1002/14651858.CD008893.pub3
 - PMID 42679502 — Sakuda et al., *J Nutr Health Aging* 2026 (flavanols, tension et fonction vasculaire). doi:10.1016/j.jnha.2026.100966
 - PMID 35294962 — Sesso et al., *Am J Clin Nutr* 2022 (COSMOS, extrait de cacao). doi:10.1093/ajcn/nqac055
