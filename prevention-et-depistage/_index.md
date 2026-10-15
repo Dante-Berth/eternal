@@ -17,6 +17,13 @@ Périmètre : dépistages organisés, tabac, alcool, vaccins. Souvent les levier
 - [Prévention du diabète de type 2](conditions/prevention-diabete-type-2.md)
 - [Prévention de la maladie rénale chronique](conditions/prevention-maladie-renale-chronique.md)
 - [Prévention des chutes et des fractures chez les personnes âgées](conditions/prevention-chutes-et-fractures.md)
+- [Cancer de l'estomac et éradication d'Helicobacter pylori](conditions/cancer-estomac-helicobacter-pylori.md)
+- [Cancer de l'œsophage et endobrachyœsophage (Barrett)](conditions/cancer-oesophage-barrett.md)
+- [Cancer du foie (carcinome hépatocellulaire)](conditions/cancer-foie-carcinome-hepatocellulaire.md)
+- [Cancer du pancréas : facteurs de risque et absence de dépistage](conditions/cancer-pancreas.md)
+- [Stéatose hépatique métabolique (MASLD / MASH)](conditions/steatose-hepatique-metabolique-masld.md)
+- [Prévention du cancer colorectal hors dépistage](conditions/prevention-cancer-colorectal-hors-depistage.md)
+- [Maladie cœliaque et intolérances : quand dépister](conditions/maladie-coeliaque-et-intolerances.md)
 
 ## Vaccins de l'adulte
 - [Zona (Shingrix) et lien démence](actifs/vaccin-zona-shingrix.md)
