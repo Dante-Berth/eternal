@@ -21,6 +21,7 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [Fer et ferritine](actifs/fer-et-ferritine.md)
 - [Zinc](actifs/zinc.md)
 - [Glycine (et GlyNAC)](actifs/glycine.md)
+- [Méthionine (toxicité, restriction)](actifs/methionine.md)
 - [Berbérine](actifs/berberine.md)
 - [N-acétylcystéine (NAC)](actifs/n-acetylcysteine.md)
 - [Coenzyme Q10](actifs/coenzyme-q10.md)
