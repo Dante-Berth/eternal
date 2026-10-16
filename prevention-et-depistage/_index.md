@@ -10,6 +10,7 @@ Périmètre : dépistages organisés, tabac, alcool, vaccins. Souvent les levier
 - [Dépistage du cancer du poumon (fumeurs)](conditions/depistage-cancer-poumon.md)
 - [Dépistage du mélanome et des cancers de la peau](conditions/depistage-cancer-peau-melanome.md)
 - [Tests sanguins multi-cancers (MCED) : Galleri](conditions/test-multi-cancers-galleri-mced.md)
+- [IRM corps entier (Prenuvo) et maladie coronarienne](conditions/irm-corps-entier-prenuvo-et-coeur.md)
 - [Tabac et alcool](conditions/tabac-et-alcool.md)
 - [Prévention des cancers : facteurs modifiables](conditions/prevention-des-cancers.md)
 - [Tumeurs cérébrales : facteurs de risque et associations](conditions/tumeurs-cerebrales.md)
