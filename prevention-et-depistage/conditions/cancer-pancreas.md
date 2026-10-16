@@ -34,7 +34,7 @@ Non développés [?].
 Demander un scanner « de dépistage » sans indication : non recommandé et sans bénéfice démontré (PMID 31386141).
 
 ## Mythes marketing démontés
-Tests sanguins multi-cancers : voir [dépistage colorectal](depistage-cancer-colorectal.md), pas de preuve de bénéfice de mortalité retrouvée [?].
+Tests sanguins multi-cancers : voir [Galleri / MCED](test-multi-cancers-galleri-mced.md) et [dépistage colorectal](depistage-cancer-colorectal.md), pas de preuve de bénéfice de mortalité retrouvée [?].
 
 ## Ce que peu de gens savent (sourcé uniquement)
 La survie améliorée chez les surveillés vient d'un très petit effectif (26 cas) comparé à SEER : les auteurs le décrivent comme suggestif (PMID 38959011).
