@@ -13,6 +13,12 @@ Périmètre : ce qui pèse le plus sur la mortalité et la durée de vie en bonn
 - [ApoA-I et HDL](conditions/biomarqueur-apoa1.md)
 - [HbA1c](conditions/biomarqueur-hba1c.md)
 - [CRP / hs-CRP](conditions/biomarqueur-crp-hscrp.md)
+- [Insuline à jeun, HOMA-IR et capteurs de glucose (CGM)](conditions/biomarqueur-insuline-homa-ir-cgm.md)
+- [NT-proBNP et troponine ultra-sensible en prévention](conditions/biomarqueur-nt-probnp-troponine.md)
+- [Homocystéine](conditions/biomarqueur-homocysteine.md)
+- [Triglycérides, non-HDL-C et remnants](conditions/biomarqueur-triglycerides-non-hdl-remnants.md)
+- [Fonction rénale : créatinine, cystatine C, eGFR, albuminurie](conditions/biomarqueur-reins-creatinine-cystatine-albuminurie.md)
+- [Foie : ALAT, GGT, FIB-4, élastométrie (Fibroscan)](conditions/biomarqueur-foie-alat-ggt-fib4-fibroscan.md)
 
 ## Actifs
 - [Statines](actifs/statines.md)
