@@ -13,6 +13,8 @@ Périmètre : ce qui pèse le plus sur la mortalité et la durée de vie en bonn
 - [ApoA-I et HDL](conditions/biomarqueur-apoa1.md)
 - [HbA1c](conditions/biomarqueur-hba1c.md)
 - [CRP / hs-CRP](conditions/biomarqueur-crp-hscrp.md)
+- [Interleukine-6 (IL-6) et anti-IL-6 (ziltivekimab)](conditions/biomarqueur-il6-interleukine-6.md)
+- [Fibrinogène et vitesse de sédimentation (VS)](conditions/biomarqueur-fibrinogene-et-vs.md)
 - [Insuline à jeun, HOMA-IR et capteurs de glucose (CGM)](conditions/biomarqueur-insuline-homa-ir-cgm.md)
 - [NT-proBNP et troponine ultra-sensible en prévention](conditions/biomarqueur-nt-probnp-troponine.md)
 - [Homocystéine](conditions/biomarqueur-homocysteine.md)

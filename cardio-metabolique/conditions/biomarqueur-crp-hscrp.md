@@ -12,6 +12,8 @@ sources_verifiees: partielle
 
 Fiche « examen ». Inflammation chronique de bas grade, myokines et effet de l'entraînement sur la CRP : [myokines](../../mode-de-vie/sport/myokines.md) et [surentraînement et stress hormétiques](../../recuperation/conditions/surentrainement-et-inflammation-de-bas-grade.md).
 
+Autres marqueurs d'inflammation : [IL-6](biomarqueur-il6-interleukine-6.md) et [fibrinogène et VS](biomarqueur-fibrinogene-et-vs.md) (aucun des deux n'est à préférer à la hs-CRP en prévention).
+
 ## TL;DR
 - La CRP est un marqueur **non spécifique** d'inflammation. Une CRP haute prédit le risque cardiovasculaire **et** la mortalité non vasculaire : par écart-type de ln(CRP) (≈ ×3), RR coronaire 1,37 (1,27–1,48) après facteurs classiques, 1,23 (1,07–1,42) après fibrinogène ; RR mortalité non vasculaire 1,54 (1,40–1,68) [A, 160 309 sujets, 54 études] (PMID 20031199). Les auteurs écrivent que la pertinence d'un marqueur aussi large est « unclear ».
 - En prévention secondaire (193 761 patients, 27 études) : CRP haute → événements majeurs aHR 1,55 (1,39–1,73, certitude élevée), mort toutes causes aHR 1,92 (1,52–2,41), infarctus 1,40 ; relation **non linéaire**, risque cliniquement plus élevé entre 2 et 4 mg/L [A] (PMID 41397850).

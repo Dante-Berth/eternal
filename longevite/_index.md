@@ -11,6 +11,9 @@ Périmètre : ce qui est proposé pour « ralentir le vieillissement ». Règle 
 - [Horloges épigénétiques et âge biologique (GrimAge, DunedinPACE, tests grand public)](conditions/horloges-epigenetiques-et-age-biologique.md)
 - [VO2max et aptitude cardio-respiratoire](conditions/vo2max-et-aptitude-cardio-respiratoire.md)
 - [Biomarqueurs fonctionnels : force de préhension, vitesse de marche, DEXA](conditions/biomarqueurs-fonctionnels-force-marche-composition-corporelle.md)
+- [Biomarqueurs d'inflammation : panorama comparatif et inflammaging](conditions/biomarqueurs-inflammation-panorama.md)
+- [Biomarqueurs d'inflammation : ratio neutrophiles/lymphocytes (NLR) et indices de la NFS](conditions/biomarqueurs-inflammation-ratio-neutrophiles-lymphocytes-nlr.md)
+- [Biomarqueurs d'inflammation émergents : GlycA, GDF-15, suPAR](conditions/biomarqueurs-inflammation-emergents-glyca-gdf15-supar.md)
 
 ## Actifs
 - [Metformine (usage longévité)](actifs/metformine.md)
