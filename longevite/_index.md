@@ -8,6 +8,9 @@ Périmètre : ce qui est proposé pour « ralentir le vieillissement ». Règle 
 - [Mitochondries](conditions/mitochondries.md)
 - [Sarcopénie](conditions/sarcopenie.md)
 - [Ostéoporose et densité osseuse](conditions/osteoporose-et-densite-osseuse.md)
+- [Horloges épigénétiques et âge biologique (GrimAge, DunedinPACE, tests grand public)](conditions/horloges-epigenetiques-et-age-biologique.md)
+- [VO2max et aptitude cardio-respiratoire](conditions/vo2max-et-aptitude-cardio-respiratoire.md)
+- [Biomarqueurs fonctionnels : force de préhension, vitesse de marche, DEXA](conditions/biomarqueurs-fonctionnels-force-marche-composition-corporelle.md)
 
 ## Actifs
 - [Metformine (usage longévité)](actifs/metformine.md)

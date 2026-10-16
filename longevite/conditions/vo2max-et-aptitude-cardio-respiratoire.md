@@ -1,0 +1,73 @@
+---
+titre: "VO2max et aptitude cardio-respiratoire (prédicteur de mortalité, mesure, montres)"
+type: condition
+categorie: longevite
+cibles: [longevite, coeur-metabolisme]
+preuve_globale: B
+statut_fr: non_applicable
+derniere_maj: 2026-10-16
+sources_verifiees: partielle
+---
+# VO2max et aptitude cardio-respiratoire
+
+## TL;DR (5 lignes max)
+- Association inverse forte et sans plafond observé entre aptitude cardio-respiratoire (CRF) et mortalité toutes causes [B, cohortes et méta-analyse de cohortes] ; reste observationnelle.
+- Le gain de CRF dans le temps est associé à moins de décès [B, cohorte], mais aucun ECR ne montre qu'augmenter le VO2max réduit la mortalité [?].
+- Les montres et tracker estiment le VO2max avec une erreur individuelle large : erreur absolue moyenne 15,8 % pour l'Apple Watch Series 7 sur 19 sujets [B, petite étude] ; les montres à algorithme basé sur l'effort sont plus justes que celles basées sur le repos [A, méta-analyse de 14 études].
+- Pour un suivi, utiliser la même méthode à chaque fois.
+
+## Mécanismes
+- CRF = capacité du système cardio-respiratoire et musculaire à fournir et utiliser l'oxygène à l'effort maximal. Le mécanisme causal de la protection n'a pas été recherché ici [?].
+- Biais plausible : une bonne CRF reflète aussi l'absence de maladie préexistante (causalité inverse) ; les cohortes ajustent mais ne l'éliminent pas.
+
+## Traitements classés par niveau de preuve
+Le tableau classe les affirmations sur le marqueur, pas des traitements.
+
+| Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
+|---|---|---|---|---|
+| CRF et mortalité toutes causes | association | [B, méta-analyse de cohortes] : RR 0,87 par MET en plus (IC 0,84-0,90) ; faible vs intermédiaire CRF RR 1,40 ; seuil 7,9 METs (PMID 19454641) | non applicable | non applicable |
+| Pas de plafond de bénéfice | association | [B, cohorte rétrospective, n=122 007] : élite vs faible HR ajusté 0,20 (IC 0,16-0,24) ; faible CRF vs élite HR 5,04 ; risque comparable ou supérieur à coronaropathie, tabac, diabète (PMID 30646252) | non applicable | non applicable |
+| Évolution de la CRF | association | [B, cohorte hommes] : gain de fitness HR 0,61 vs perte (mortalité toutes causes), 1 MET de mieux = 15 % de risque en moins (PMID 22144631) | non applicable | non applicable |
+| CRF comme signe vital clinique | recommandation | [B] : déclaration AHA, la CRF pourrait prédire mieux que tabac, HTA, cholestérol, diabète, et améliore la reclassification du risque (PMID 27881567) | non applicable | non applicable |
+| Estimation sans test d'effort (équations) | modèle | [B] : sur 27 équations, la variation estimée est liée à la variation mesurée mais 56 % de bonne classification directionnelle (médiane) ; utilité clinique limitée selon les auteurs (PMID 32458761) | non applicable | non applicable |
+| Estimation par montre (méta-analyse) | algorithme | [A, méta-analyse de 14 études] : algorithme « repos » surestime (biais 2,17 ml/kg/min, limites d'accord -13,07 à 17,41) ; algorithme « effort » biais -0,09, limites -9,92 à 9,74 (PMID 35072942) | appareils grand public | coût de la montre, non consulté |
+| Apple Watch Series 7 | algorithme | [B, n=19] : sous-estime (41,4 contre 45,9 ml/kg/min mesurés), ICC 0,47, erreur absolue moyenne 15,79 %, RMSE 8,85 (PMID 39083800) | grand public | non consulté |
+
+## Protocoles : débutant / intermédiaire / avancé
+- Débutant : se situer sans matériel. Pas de test de terrain vérifié ici (Cooper, 6 minutes, Rockport : non recherché [?]).
+- Intermédiaire : test d'effort supervisé avec analyse des gaz (la référence : le test en laboratoire avec analyseur d'échanges gazeux est présenté comme l'étalon par l'étude PMID 39083800). Remboursement et accès en France : non consultés [?].
+- Avancé : suivre la tendance avec la même méthode ; une montre sert à une tendance grossière, pas à une valeur absolue (PMID 35072942, 39083800).
+- Comment l'améliorer : voir [hiit et zone 5](../../mode-de-vie/sport/hiit-et-zone-5-vo2max.md), [zone 2](../../mode-de-vie/sport/zone-2-et-endurance.md), [exercice physique](../../mode-de-vie/exercice-physique.md).
+
+## Erreurs fréquentes
+- Prendre la valeur d'une montre pour une mesure. Les limites d'accord de -9 à +10 ml/kg/min sont plus larges que la plupart des gains attendus d'un entraînement (PMID 35072942).
+- Comparer entre marques : les algorithmes diffèrent (repos vs effort, PMID 35072942).
+- Confondre METs d'un tapis roulant, estimation par équation et VO2 mesuré : le résumé de Mandsager utilise des METs estimés (PMID 30646252).
+- Conclure qu'un entraînement qui monte le VO2max « fait vivre plus longtemps » : association, pas essai randomisé [?].
+
+## Mythes marketing démontés
+- « Ma montre me donne mon VO2max » : l'Apple Watch Series 7 sous-estimait en moyenne de 4,5 ml/kg/min dans une étude de 19 personnes ; l'exactitude était meilleure chez les sujets en bonne forme (résumé tronqué, détail non relu) (PMID 39083800). Les validations indépendantes de montres hors Apple (Garmin, Fitbit, Whoop) ne sont pas dépouillées ici [?].
+- « Plus de VO2max = X années de vie » : les chiffres circulants viennent de cohortes ; je n'ai pas vérifié de calcul en années.
+
+## Ce que peu de gens savent (sourcé uniquement)
+- Dans la cohorte de Cleveland, l'avantage de l'élite sur le haut niveau persistait chez les 70 ans et plus (HR 0,71, IC 0,52-0,98) (PMID 30646252) [B].
+- Le VO2 pic reste un meilleur pronostic que le pouls d'O2 de pic dans une cohorte d'adultes sains, qui n'apportait rien de complémentaire (PMID 34242652) [B].
+- Voir aussi le déclin avec l'âge : chez 481 hommes, VO2max baissé de 5,4 ml/kg/min en 11 ans en moyenne, et chaque ml/kg/min de variation en plus est associé à un risque d'insuffisance cardiaque réduit de 10 % (HR 0,90) (PMID 29472009) [B].
+
+## Quand consulter
+- Test d'effort médical avant un effort maximal si facteurs de risque cardiovasculaire, âge avancé ou symptômes (douleur thoracique, essoufflement inhabituel).
+- Une CRF basse est un signal à discuter avec un médecin, pas un diagnostic.
+
+## Sources
+- PMID 19454641, Kodama S et al., JAMA 2009, doi:10.1001/jama.2009.681 (résumé relu).
+- PMID 30646252, Mandsager K et al., JAMA Netw Open 2018, doi:10.1001/jamanetworkopen.2018.3605 (résumé relu).
+- PMID 22144631, Lee DC et al., Circulation 2012, doi:10.1161/CIRCULATIONAHA.111.038422 (résumé relu).
+- PMID 27881567, Ross R et al., Circulation 2016, doi:10.1161/CIR.0000000000000461 (résumé relu).
+- PMID 32458761, Peterman JE et al., J Am Heart Assoc 2020, doi:10.1161/JAHA.119.015117 (résumé relu).
+- PMID 35072942, Molina-Garcia P et al., Sports Med 2022, doi:10.1007/s40279-021-01639-y (résumé relu).
+- PMID 39083800, Caserman P et al., JMIR Biomed Eng 2024, doi:10.2196/59459 (résumé relu ; symbole VO2max altéré dans l'extrait, détail du sous-groupe non relu).
+- PMID 34242652, Peterman JE et al., Prog Cardiovasc Dis 2021, doi:10.1016/j.pcad.2021.07.001 (résumé relu).
+- PMID 29472009, Khan H et al., Am J Cardiol 2018, doi:10.1016/j.amjcard.2018.01.003 (résumé relu).
+- Fiches liées : [Exercice physique](../../mode-de-vie/exercice-physique.md), [Sarcopénie](sarcopenie.md), [Mitochondries](mitochondries.md).
+
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
