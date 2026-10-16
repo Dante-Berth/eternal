@@ -5,7 +5,7 @@ categorie: mode-de-vie
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-10-06
+derniere_maj: 2026-10-16
 sources_verifiees: partielle
 ---
 # Zone 2 et entraînement d'endurance
@@ -21,6 +21,12 @@ sources_verifiees: partielle
 
 ## Mécanisme
 Un effort continu à faible lactatémie sollicite surtout l'oxydation des substrats dans les fibres lentes ; l'augmentation du contenu mitochondrial et de la capillarisation est mesurée chez l'humain (PMID 39390310). Le lien « zone 2 = meilleure flexibilité métabolique » proposé en vulgarisation n'est pas établi par les sources lues [?].
+
+### L'argument « zone 2 et mitochondries » (San-Millán, Attia) : ce qui tient
+- **Corrélation, pas intervention** : chez 3 groupes (athlètes pros, actifs modérés, syndrome métabolique), l'oxydation des graisses à l'effort est inversement corrélée au lactate sanguin (r = -0,97 chez les athlètes, -0,92 dans le syndrome métabolique) ; les auteurs en déduisent un indicateur indirect de flexibilité métabolique et de capacité oxydative [B, étude transversale] (PMID 28623613). Auteur de l'hypothèse « zone 2 = niveau d'effort qui entraîne le mieux cette flexibilité » : l'étude ne teste pas d'entraînement.
+- **Le volume compte autant que l'intensité** : chez 10 hommes, 4 semaines d'entraînement fractionné normal n'ont modifié aucun paramètre mitochondrial ; 20 jours de double séance quotidienne ont augmenté respiration mitochondriale et citrate synthase de 40-50 %, et ces gains ont disparu en 2 semaines de volume réduit (citrate synthase restée +36 %) [B, étude non contrôlée n=10] (PMID 27402675). Lecture : l'argument de la zone 2 est surtout un argument de volume tolérable, pas de zone.
+- **Intensité modérée continue vs HIIT** : 20 jeunes hommes, 6 semaines : les deux augmentent contenu mitochondrial, citrate synthase et complexe I, mais le réseau mitochondrial se remodèle différemment (MICT : structure en grille ; HIIT : plus longitudinal, plus de fusion) ; l'intérêt fonctionnel de cette différence n'est pas établi [B, n=20] (PMID 40313872).
+- **Conclusion** : la zone 2 augmente bien les mitochondries musculaires ; aucune étude lue ne montre qu'elle le fait mieux que d'autres intensités à volume égal ni qu'elle protège mieux (voir TL;DR). La revue de San-Millán 2023 (PMID 37107158) est une revue narrative qui relie dysfonction mitochondriale et maladies chroniques ; elle ne prouve pas le bénéfice d'une zone d'entraînement [?].
 
 ### Définitions
 - Zone 2 « pop-science » : intensité où le lactate reste stable, environ le premier seuil (LT1/VT1), « on peut parler en phrases ».
@@ -77,6 +83,10 @@ Résumés lus via PubMed MCP. Les chiffres sont ceux des résumés.
 - PMID 39390310 : Mølmen KS et al. Exercise Training on Mitochondrial and Capillary Growth in Human Skeletal Muscle, méta-régression.
 - PMID 19454641 : Kodama S et al. Cardiorespiratory fitness as a quantitative predictor of all-cause mortality (JAMA 2009).
 - PMID 30646252 : Mandsager K et al. Association of CRF with long-term mortality among adults undergoing exercise treadmill testing.
+- PMID 28623613 : San-Millán I et al. Assessment of Metabolic Flexibility by Means of Measuring Blood Lactate, Fat, and Carbohydrate Oxidation Responses to Exercise (Sports Med 2018).
+- PMID 27402675 : Granata C et al. Mitochondrial adaptations to high-volume exercise training are rapidly reversed after a reduction in training volume (FASEB J 2016).
+- PMID 40313872 : Li Y et al. HIIT and MICT on mitochondrial dynamics in human skeletal muscle (Front Physiol 2025).
+- PMID 37107158 : San-Millán I. The Key Role of Mitochondrial Function in Health and Disease (Antioxidants 2023, revue narrative).
 - PMID 38717713 : Silva Oliveira et al. Polarized vs other TID, méta-analyse.
 - PMID 39888556 : Rosenblat et al. TID réseau de méta-analyse sur données individuelles.
 - PMID 42318265 : Zhou C et al. Polarized vs HIIT vs THR chez femmes obèses sédentaires (ECR).
