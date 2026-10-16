@@ -26,9 +26,10 @@ Ce n'est pas un traitement ; tableau des examens.
 | Examen | Intérêt | Preuve / recommandation | Remarque |
 |---|---|---|---|
 | Bilan lipidique (LDL-C, non-HDL, triglycérides) | Risque cardiovasculaire | ESC/EAS 2019 (PMID 31591002) | Cibles selon le risque, fixées par le médecin. |
-| ApoB | Complète le LDL-C quand LDL-C et nombre de particules divergent | Mentionné dans les mots-clés de ESC/EAS 2019 (PMID 31591002) ; place exacte non relue | Prescription à discuter. |
-| Lp(a) | Facteur de risque génétique, causal | [B, consensus] mesure une fois dans la vie (PMID 37128734, 37188555) | Les thérapies spécifiques étaient en développement lors du consensus. |
-| HbA1c / glycémie à jeun | Dépistage prédiabète et diabète | Recommandation HAS de dépistage ciblé : non consultée | Voir [metformine](../actifs/metformine.md) : pas d'usage longévité prouvé. |
+| ApoA-I (voir [fiche](../../cardio-metabolique/conditions/biomarqueur-apoa1.md)) · CRP (voir [fiche](../../cardio-metabolique/conditions/biomarqueur-crp-hscrp.md)) | Utilité limitée hors contexte | Voir fiches | Pas de dosage systématique. |
+| ApoB (voir [fiche](../../cardio-metabolique/conditions/biomarqueur-apob.md)) | Complète le LDL-C quand LDL-C et nombre de particules divergent | Mentionné dans les mots-clés de ESC/EAS 2019 (PMID 31591002) ; place exacte non relue | Prescription à discuter. |
+| Lp(a) (voir [fiche](../../cardio-metabolique/conditions/biomarqueur-lipoproteine-a.md)) | Facteur de risque génétique, causal | [B, consensus] mesure une fois dans la vie (PMID 37128734, 37188555) | Les thérapies spécifiques étaient en développement lors du consensus. |
+| HbA1c (voir [fiche](../../cardio-metabolique/conditions/biomarqueur-hba1c.md)) / glycémie à jeun | Dépistage prédiabète et diabète | Recommandation HAS de dépistage ciblé : non consultée | Voir [metformine](../actifs/metformine.md) : pas d'usage longévité prouvé. |
 | 25-OH vitamine D | Si indication (peu ou pas d'exposition solaire, chutes répétées, ostéoporose) | HAS, note de cadrage 2013 (consultée le 2026-10-06) | Pas de dépistage systématique. |
 | Ferritine | Carence en fer, surcharge | Seuil de carence ≤ 30 ng/mL selon l'ASH 2026 ; voir [fer et ferritine](../../complements/actifs/fer-et-ferritine.md) | Selon symptômes, sexe, règles, alimentation. |
 | TSH | Dysthyroïdie | Non sourcé ici | Selon symptômes ; pas de dépistage de masse documenté ici. |
