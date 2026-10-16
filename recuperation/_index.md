@@ -3,11 +3,13 @@
 ## Conditions
 - [Récupération musculaire post-effort](conditions/recuperation-musculaire.md)
 - [Récupération au quotidien (sommeil, outils d'appoint)](conditions/recuperation-quotidien.md)
+- [Surentraînement, inflammation de bas grade et stress hormétiques](conditions/surentrainement-et-inflammation-de-bas-grade.md)
 
 ## Actifs
 - [Alimentation et récupération](actifs/alimentation.md)
 - [Cerise acide](actifs/cerise-acide.md)
 - [Immersion froide / cryothérapie](actifs/immersion-froide.md)
+- [Sauna (finlandais et infrarouge)](actifs/sauna.md)
 
 ## Protocoles
 - [Débutant](protocoles/protocole-debutant.md)

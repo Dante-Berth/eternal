@@ -28,7 +28,7 @@ Analgésie, vasoconstriction : hypothèse des auteurs [?].
 | Saut vertical 24–72 h | [A] WBC (PMID 42088589) ; CWI IC larges (PMID 42194413) |
 
 ## Température, durée vendues vs étudiées
-Non extraites ici [?]. Effet de l'immersion répétée sur les adaptations (force/hypertrophie) : non traité ici [?], point à vérifier avant usage régulier.
+Non extraites ici [?]. Effet de l'immersion répétée sur les adaptations : une revue parapluie de 15 méta-analyses conclut qu'elle peut freiner force et hypertrophie ; approche périodisée plutôt que systématique [A, certitude faible à très faible] (PMID 42816732, doi:10.1186/s40798-026-01116-8). Voir [surentraînement et stress hormétiques](../conditions/surentrainement-et-inflammation-de-bas-grade.md) et [sauna](sauna.md).
 
 ## Statut
 Pratique libre en France. Dispositifs de cryothérapie : statut non vérifié.
@@ -37,6 +37,6 @@ Pratique libre en France. Dispositifs de cryothérapie : statut non vérifié.
 Non revérifiée ici [?] (risque cardio-vasculaire, Raynaud, hypothermie : avis médical).
 
 ## Sources
-PMID 42194413 (*Healthcare* 2026, doi:10.3390/healthcare14101321) ; PMID 42088589 (*Front Sports Act Living* 2026, doi:10.3389/fspor.2026.1819396) ; PMID 34636405 (*J Rehabil Med* 2022, doi:10.2340/jrm.v53.331) ; PMID 42683395 (*Front Sports Act Living* 2026, doi:10.3389/fspor.2026.1876924).
+PMID 42194413 (*Healthcare* 2026, doi:10.3390/healthcare14101321) ; PMID 42088589 (*Front Sports Act Living* 2026, doi:10.3389/fspor.2026.1819396) ; PMID 34636405 (*J Rehabil Med* 2022, doi:10.2340/jrm.v53.331) ; PMID 42683395 (*Front Sports Act Living* 2026, doi:10.3389/fspor.2026.1876924) ; PMID 42816732 (*Sports Med Open* 2026, doi:10.1186/s40798-026-01116-8).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
