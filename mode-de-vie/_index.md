@@ -52,5 +52,6 @@ Café et thé : voir [caféine](../cerveau/actifs/cafeine.md) et [thé et santé
 - [Système nerveux et vieillissement musculaire](sport/systeme-nerveux-et-vieillissement-musculaire.md)
 - [Adaptations neurales et force maximale](sport/adaptations-neurales-et-force-maximale.md)
 - [Entraînement moteur-cognitif et coordination](sport/entrainement-moteur-cognitif-et-coordination.md)
+- [Types d'exercice : comparaison directe sur mémoire et fonctions exécutives](sport/comparaison-types-exercice-memoire-fonctions-executives.md)
 - [Équilibre, mobilité et prévention des chutes](sport/equilibre-mobilite-et-prevention-chutes.md)
 - [Myokines](sport/myokines.md)

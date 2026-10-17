@@ -21,6 +21,8 @@ Temps de réaction, coordination, agilité, double tâche, exergames/réalité v
 - **HIIT et cerveau** : chez l'humain, le BDNF circulant monte après un effort intense chez le jeune [A, hétérogène] ; chez le senior sain, 5 ECR ne montrent pas de bénéfice cognitif global constant [B, revue de 5 ECR] (PMID 42751654). BDNF sanguin n'est pas un critère clinique.
 - **« Brain training » (applis)** : gains sur les tâches entraînées ; transfert à la vie quotidienne non démontré ici (voir plus bas). Le mouvement complexe en milieu social tient mieux la comparaison.
 
+Comparaisons directes entre types d'exercice (HIIT, aérobie, musculation, danse, mind-body) sur la mémoire et les fonctions exécutives : [comparaison-types-exercice-memoire-fonctions-executives.md](comparaison-types-exercice-memoire-fonctions-executives.md).
+
 ## Mécanisme
 - **Idée de départ (plausible, partiellement testée)** : une tâche qui exige à la fois mouvement, attention, mémoire de travail et prise de décision sollicite conjointement cortex préfrontal, cervelet et ganglions de la base ; l'entraînement de cette « double demande » serait plus transférable à la marche en situation réelle que du renforcement seul [C, mécanisme proposé, non démontré comme causal chez l'humain].
 - **Apprentissage moteur chez le senior** : il reste possible, mais la littérature est variable ; chez les personnes avec trouble cognitif léger (MCI), 10 études, risque de biais modéré : l'acquisition est moindre que chez les témoins dans 37,5 % des études comparant les groupes, et la rétention et le transfert sont à peine étudiés (un seul article sur la rétention à 24 h, aucun sur le transfert) [B] (PMID 40372622).
