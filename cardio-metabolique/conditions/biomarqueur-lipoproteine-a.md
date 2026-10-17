@@ -14,10 +14,10 @@ Fiche « examen ». Le traitement du LDL-C et les médicaments ciblant la Lp(a) 
 
 ## TL;DR
 - La Lp(a) est surtout déterminée par les gènes et associée de façon indépendante aux maladies coronaires et à la sténose aortique [A] (PMID 37188555, 42838767). Elle est le facteur de risque lipidique **qu'on ne peut pas beaucoup modifier**, et le dosage sert à ajuster le risque global, pas à guider un traitement spécifique.
-- Mesure : une fois dans la vie chez l'adulte est la position de l'EAS (consensus 2022) et de l'ESC/EAS 2025 (« should be considered at least once in every adult's lifetime », doi 10.1093/eurheartj/ehaf190, lu le 2026-10-13) [B, consensus d'experts] (PMID 37128734, 37188555).
+- Mesure : une fois dans la vie chez l'adulte est la position de l'EAS (consensus 2022), de l'ACC/AHA 2026 (avec dépistage en cascade dans les familles à haut risque, PMID 42460806) et d'un cadre canadien 2026 (PMID 41544761), ainsi que de l'ESC/EAS 2025 (« should be considered at least once in every adult's lifetime », doi 10.1093/eurheartj/ehaf190, lu le 2026-10-13) [B, consensus d'experts] (PMID 37128734, 37188555).
 - Seuil de risque : > 50 mg/dL (≈ 125 nmol/L selon la méta-analyse ci-dessous ; l'ESC 2025 cite > 105 nmol/L, voir [fiche liée](apob-lipides-et-statines.md)). Ces conversions mg/dL ↔ nmol/L dépendent du dosage : toujours raisonner dans l'unité rendue par le laboratoire (PMID 37128734, qui insiste sur l'unité molaire).
 - Un LDL-C bas ne neutralise pas le risque : sous statine, Lp(a) > 50 mg/dL reste associée à plus d'événements même dans le quartile de LDL-C le plus bas (HR 1,38 ; 1,06–1,79) [A, méta-analyse individuelle de 6 essais, n = 27 658, co-auteurs employés par Novartis] (PMID 39492722).
-- **Aucun médicament ne baisse la Lp(a) avec un bénéfice clinique démontré.** Le premier essai d'événements d'un traitement ciblé (pelacarsen, Lp(a)HORIZON) n'a pas atteint son critère principal (communiqué du fabricant, résultats non publiés, voir [fiche liée](apob-lipides-et-statines.md)) [B].
+- **Aucun médicament ne baisse la Lp(a) avec un bénéfice clinique démontré.** Le premier essai d'événements d'un traitement ciblé (pelacarsen, Lp(a)HORIZON) a baissé la Lp(a) **sans réduire le critère cardiovasculaire principal** chez des patients à maladie établie (résultats préliminaires annoncés en septembre 2026, données complètes attendues) [B, résultat préliminaire d'un essai] (PMID 42880684, 42886494 ; communiqué du fabricant dans la [fiche liée](apob-lipides-et-statines.md)). Les auteurs d'une analyse évoquent un traitement trop tardif après une longue exposition, une maladie déjà avancée ou une baisse insuffisante, sans trancher.
 - Variabilité entre deux dosages : plus grande qu'on ne le croit, surtout dans la « zone grise » (voir plus bas).
 
 ## Mécanisme
@@ -52,12 +52,12 @@ Méta-analyse de 147 ECR (145 314 sujets) [A, effet sur le marqueur seulement] (
 | Inhibiteurs de CETP | −6,77 mg/dL (−46 %) |
 | Niacine | −7,06 mg/dL (−37 %) |
 
-Les auteurs demandent de savoir si cette baisse se traduit par un bénéfice clinique. Aucune de ces réductions n'est démontrée comme réduisant les événements pour la Lp(a). Mode de vie (alimentation, exercice) : effet sur la Lp(a) non recherché ici [?]. Traitements ciblés en phase 3 : voir [fiche liée](apob-lipides-et-statines.md).
+Les auteurs demandent de savoir si cette baisse se traduit par un bénéfice clinique. Aucune de ces réductions n'est démontrée comme réduisant les événements pour la Lp(a). Mode de vie : la Lp(a) est stable dans le temps et peu influencée par le mode de vie [B, revue narrative] (PMID 42460806) ; aucun effet chiffré d'une intervention retrouvé. Traitements ciblés en phase 3 : voir [fiche liée](apob-lipides-et-statines.md).
 
 ## Qui doit se faire doser
 - Position de l'EAS et de l'ESC/EAS 2025 : au moins une fois chez l'adulte (voir TL;DR) [B, consensus].
 - Priorité raisonnable (non chiffrée par les sources relues) : antécédents familiaux d'infarctus ou d'AVC précoce, sténose aortique, maladie cardiovasculaire sans facteur de risque évident, LDL-C très élevé malgré traitement [?].
-- Dépistage en cascade familial : non recherché [?].
+- Dépistage en cascade dans les familles à haut risque : recommandé par l'ACC/AHA 2026, d'après une revue (PMID 42460806) ; modalités (qui, à quel âge, quel seuil) non lues [?].
 
 ## Statut en France
 Examen de biologie médicale prescrit. Prise en charge par l'Assurance maladie, cotation NABM et prix : sources contradictoires (un article grand public dit non remboursé, un document américain suggère le contraire), aucune source officielle retrouvée (recherche web du 2026-10-16) [?]. À demander au laboratoire et à l'assurance complémentaire.
@@ -79,6 +79,10 @@ Examen de biologie médicale prescrit. Prise en charge par l'Assurance maladie, 
 Résultat > 50 mg/dL (≈ 125 nmol/L), ou antécédent familial d'événement cardiovasculaire précoce : discuter du risque global avec un médecin ou un cardiologue ; l'hypertension, le diabète et le tabac se traitent plus strictement dans ce cas (principe de l'EAS, non chiffré ici).
 
 ## Sources
+- PMID 42880684 — Sabouret P et al., Pelacarsen and Lp(a)HORIZON: Interpreting the Disconnect Between Lp(a) Lowering and Cardiovascular Outcomes. *Am J Med* 2026. doi:10.1016/j.amjmed.2026.10.005
+- PMID 42886494 — Abbasi J, Lp(a)-Reducing Agent Pelacarsen Misses the Mark in Phase 3. *JAMA* (Medical News) 2026. doi:10.1001/jama.2026.20002
+- PMID 42460806 — McGinnis T, Saxon DR, Approach to the patient with elevated lipoprotein(a). *J Clin Endocrinol Metab* 2026. doi:10.1210/clinem/dgag286
+- PMID 41544761 — Thanassoulis G et al., Clinical Care for Patients With Elevated Lp(a) Level in Canada. *Can J Cardiol* 2026. doi:10.1016/j.cjca.2025.12.060
 - PMID 37188555 — Kronenberg F et al., Frequent questions on the 2022 EAS Lp(a) consensus statement. *Atherosclerosis* 2023.
 - PMID 37128734 — Diederiks NM et al., SI-traceable Lp(a) reference measurement system. *Crit Rev Clin Lab Sci* 2023.
 - PMID 39492722 — Bhatia HS et al., Independence of Lp(a) and LDL-C-mediated CV risk: participant-level meta-analysis. *Circulation* 2024. doi:10.1161/CIRCULATIONAHA.124.069556

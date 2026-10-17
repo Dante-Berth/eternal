@@ -59,7 +59,7 @@ Lecture : une « HbA1c prédiabétique » sans anémie, sans carence en fer et a
 - Les leviers qui baissent le risque de diabète sont le mode de vie intensif (perte de poids, activité) puis la metformine ou le tirzépatide selon le profil : détail et niveaux de preuve dans [glycémie et prédiabète](glycemie-et-prediabete.md). Pas de schéma ici.
 
 ## Statut en France
-- Examen de biologie médicale. Dépistage recommandé en France par **glycémie veineuse à jeun** ; l'Assurance maladie écrit que l'HbA1c « en tant qu'outil de dépistage n'est pas recommandé[e], ni remboursé[e] pour l'instant en France » (ameli, page lue le 2026-10-13, d'après la [fiche liée](glycemie-et-prediabete.md)). Elle est prescrite et remboursée pour le suivi des diabétiques (mention de la pratique : non revérifiée à la source) [?]. Prix de l'examen hors remboursement : non relevé [?].
+- Examen de biologie médicale. Dépistage recommandé en France par **glycémie veineuse à jeun** ; l'Assurance maladie écrit que l'HbA1c « en tant qu'outil de dépistage n'est pas recommandé[e], ni remboursé[e] pour l'instant en France » (ameli, page lue le 2026-10-13, d'après la [fiche liée](glycemie-et-prediabete.md)). Pour le suivi des diabétiques, un extrait de recherche ameli.fr indique un dosage recommandé au moins 2 fois par an et un diabète de type 2 reconnu en ALD avec examens pris en charge à 100 % (page non ouverte, extrait consulté le 2026-10-17 ; règles actuelles à vérifier sur ameli). Prix de l'examen hors remboursement : non relevé [?].
 
 ## Erreurs fréquentes
 - Se faire doser l'HbA1c « pour la longévité » sans glycémie à jeun ni ferritine.

@@ -28,9 +28,9 @@ ApoA-I est la protéine structurale des HDL et intervient dans le transport inve
 | ApoB/ApoA-I ajouté au bilan standard | C-index +0,0006 | [A, cohortes] (PMID 22797450) |
 | ApoA-I plus haute par génétique → moins d'événements CV ? | Non : aucune association | [B, MR] (PMID 42335479) |
 | Perfusion d'ApoA-I (CSL112) après infarctus (AEGIS-II) | Critère principal non atteint ; sous-groupe LDL-C ≥ 100 mg/dL exploratoire | [B, ECR unique] (PMID 40009132) |
-| « HDL-C élevé protège » | Question débattue : article de synthèse sur la question non relu ici | [?] (PMID 37437107, titre seul) |
+| « HDL-C élevé protège » | Non : niacine, fibrates et inhibiteurs de CETP n'ont pas réduit les événements chez des patients sous statine ; la randomisation mendélienne suggère que le HDL-C n'est probablement pas une cause directe ; relation en U : un HDL-C très élevé (≥ 80 mg/dL chez l'homme, ≥ 100 mg/dL chez la femme) est associé à une mortalité totale et cardiovasculaire plus haute | [B, revue narrative] (PMID 37437107) |
 
-Lecture : le rapport ApoB/ApoA-I est un outil de population, pas une cible individuelle. **Un HDL-C ou une ApoA-I « élevée » ne compense pas un LDL-C/ApoB élevé**, et les médicaments qui augmentent le HDL n'ont pas fait la preuve d'un bénéfice clinique dans ce que j'ai relu [?].
+Lecture : le rapport ApoB/ApoA-I est un outil de population, pas une cible individuelle. **Un HDL-C ou une ApoA-I « élevée » ne compense pas un LDL-C/ApoB élevé**, et les médicaments qui augmentent le HDL (niacine, fibrates, inhibiteurs de CETP) n'ont pas réduit les événements chez des patients sous statine [B, revue narrative] (PMID 37437107).
 
 ## Qui, quand, comment
 - Pas de recommandation retrouvée pour un dosage systématique de l'ApoA-I [?]. L'ESC/EAS 2019 (PMID 31591002) discute les apolipoprotéines, détail non relu (texte inaccessible).
@@ -63,7 +63,7 @@ HDL-C très bas, LDL-C/ApoB très élevé ou antécédents familiaux d'événeme
 - PMID 22797450 — Emerging Risk Factors Collaboration, Lipid-related markers and CVD prediction. *JAMA* 2012.
 - PMID 42335479 — Luo S et al., drug-target MR : ApoA-I et résultats cardiovasculaires. *Atherosclerosis* 2026. doi:10.1016/j.atherosclerosis.2026.120815
 - PMID 40009132 — Lan NSR, Watts GF, Quo Vadis after AEGIS. *Curr Atheroscler Rep* 2025. doi:10.1007/s11883-025-01281-3
-- PMID 37437107 — Razavi AC et al., Does elevated HDL-C protect against CVD ? *J Clin Endocrinol Metab* 2024 (titre seul, non relu).
+- PMID 37437107 — Razavi AC et al., Does Elevated High-Density Lipoprotein Cholesterol Protect Against Cardiovascular Disease? *J Clin Endocrinol Metab* 2024. doi:10.1210/clinem/dgad406
 - PMID 31591002 — ESC/EAS guidelines 2019 (résumé non disponible).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

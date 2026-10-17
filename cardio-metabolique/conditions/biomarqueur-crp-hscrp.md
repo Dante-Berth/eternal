@@ -33,7 +33,7 @@ Protéine de phase aiguë produite par le foie sous l'effet de l'IL-6 ; reflète
 | Prévention secondaire | MACE aHR 1,55 ; mort toutes causes aHR 1,92 ; AVC non concluant (aHR 1,52, 0,69–3,32) | [A] (PMID 41397850) |
 | Seuil | Relation non linéaire, risque notable entre 2 et 4 mg/L (revue de prévention secondaire) | [A] (PMID 41397850) |
 | Seuil utilisé dans une cohorte finlandaise | hsCRP > 3 mg/L = « élevée » : HR mortalité 1,27 (1,13–1,44) | [B, cohorte] (PMID 36255556) |
-| Valeur ajoutée aux scores de risque | Non relue ici dans cette fiche (la CRP figure parmi les modificateurs étudiés) | [?] |
+| Valeur ajoutée aux scores de risque (sujets à risque intermédiaire) | RR coronaire 1,58 (1,37–1,83) pour CRP > 3,0 mg/L vs < 1,0 mg/L après ajustement Framingham ; preuve modérée que la CRP améliore la stratification chez les sujets à risque intermédiaire ; preuve insuffisante que baisser la CRP prévient les événements (revue pour l'USPSTF, données jusqu'en 2007) | [A, méta-analyse de cohortes] (PMID 19805771) |
 
 ## Variabilité et conditions de prélèvement
 - CV intra-individuel ≈ 41–44 % (PMID 39485740) : un « 3,1 » puis un « 1,2 » à quelques semaines d'écart peuvent être le même état biologique.
@@ -65,6 +65,7 @@ Examen de biologie médicale prescrit (CRP standard et hs-CRP). Cotation NABM, p
 CRP > 10 mg/L ou fièvre, perte de poids, douleurs articulaires, toux persistante : le seuil de 10 mg/L n'a pas été sourcé ici [?] ; une CRP très élevée justifie de chercher une infection ou une maladie inflammatoire, avec un médecin.
 
 ## Sources
+- PMID 19805771 — Buckley DI et al., CRP as a risk factor for coronary heart disease: systematic review and meta-analyses for the U.S. Preventive Services Task Force. *Ann Intern Med* 2009. doi:10.7326/0003-4819-151-7-200910060-00009
 - PMID 20031199 — Emerging Risk Factors Collaboration, Kaptoge S et al., CRP concentration and risk of CHD, stroke, and mortality. *Lancet* 2010. doi:10.1016/S0140-6736(09)61717-7
 - PMID 41397850 — Piccolo R et al., CRP and adverse events in secondary prevention. *Atherosclerosis* 2025. doi:10.1016/j.atherosclerosis.2025.120574
 - PMID 39485740 — méta-analyse de la variabilité intra-individuelle de la CRP (repris de [auto-expérimentation](../../longevite/protocoles/auto-experimentation.md), titre non relu ici).

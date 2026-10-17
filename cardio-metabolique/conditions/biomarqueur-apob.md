@@ -33,7 +33,7 @@ Fiche « examen » : quoi mesurer, comment lire le résultat, ce qu'on en fait. 
 Lecture : la discordance identifie un risque résiduel, mais les seuils varient d'une étude à l'autre et aucun n'a été validé par un essai de prise en charge [?].
 
 ## Qui, quand, comment
-- Pas de recommandation de dosage systématique retrouvée dans ce qui a été relu ; ESC/EAS 2019 (PMID 31591002) la liste parmi les recommandations lipidiques, mais le détail des indications et des cibles d'ApoB n'a pas été relu (texte intégral non accessible) [?].
+- Deux comparaisons de 2026 des recommandations : l'ACC/AHA 2026 donne plus de poids opérationnel à l'ApoB, au non-HDL-C, à la Lp(a) et au score calcique ; l'ESC/EAS 2025 reste fondé sur des objectifs de LDL-C par catégorie de risque [B, revues narratives comparatives] (PMID 42287590, 42579320). Cibles chiffrées d'ApoB et indications précises : non lues dans ces résumés [?]. ESC/EAS 2019 (PMID 31591002) : texte intégral non accessible.
 - Cas où l'examen a le plus de sens : triglycérides élevés, diabète de type 2 ou syndrome métabolique, LDL-C « acceptable » malgré un risque élevé, hypercholestérolémie familiale (discuter avec un médecin).
 - Prélèvement à jeun ou non : non vérifié ici [?].
 - Variation intra-individuelle de l'ApoB : non recherchée [?] (comparer avec d'autres marqueurs : voir [auto-expérimentation](../../longevite/protocoles/auto-experimentation.md)). Deux mesures à quelques jours d'écart ne servent pas à « confirmer » un chiffre.
@@ -42,7 +42,7 @@ Lecture : la discordance identifie un risque résiduel, mais les seuils varient 
 Les mêmes leviers que pour le LDL-C, sans seuil d'ApoB validé par un essai : alimentation, activité physique, perte de poids, puis traitement médicamenteux décidé par le médecin selon le risque global (SCORE2). Détail et preuves : [ApoB, lipides et statines](apob-lipides-et-statines.md), [alimentation](../../mode-de-vie/alimentation.md), [exercice physique](../../mode-de-vie/exercice-physique.md). Pas de dosage ni de schéma ici.
 
 ## Statut en France
-Examen de biologie médicale prescrit. Cotation NABM, prix, remboursement : non retrouvés dans les sources officielles consultées (recherche web du 2026-10-16) [?].
+Examen de biologie médicale prescrit. Cotation NABM, prix, remboursement : non retrouvés dans les sources officielles consultées (recherche web des 2026-10-16 et 2026-10-17 ; la page Biol'AM d'ameli, datée du 2026-10-09, renvoie à des fichiers XLSX par code d'acte que je n'ai pas ouverts) [?].
 
 ## Erreurs fréquentes
 - Viser « ApoB basse » comme objectif en soi, ou acheter des compléments « pour l'ApoB » : pas d'essai de cible, pas de complément démontré sur les événements (voir [fiche liée](apob-lipides-et-statines.md)).
@@ -60,6 +60,8 @@ Les remnants riches en triglycérides sont environ 4 fois plus athérogènes par
 LDL-C très élevé ou antécédent familial d'infarctus précoce : avis médical (hypercholestérolémie familiale possible) ; seuils chiffrés non relus dans ce travail [?].
 
 ## Sources
+- PMID 42287590 — Comparing the 2025 ESC/EAS Focused Update and the 2026 ACC/AHA Dyslipidemia Guideline. *Cardiovasc Drugs Ther* 2026. doi:10.1007/s10557-026-07898-z
+- PMID 42579320 — Comparison of the 2025 ESC/EAS and 2026 ACC/AHA Guidelines for Dyslipidemia Management. *Eur J Prev Cardiol* 2026. doi:10.1093/eurjpc/zwag413
 - PMID 22797450 — Emerging Risk Factors Collaboration, Lipid-related markers and cardiovascular disease prediction. *JAMA* 2012.
 - PMID 36125206 — Helgadottir A et al., Cholesterol not particle concentration mediates the atherogenic risk conferred by apoB particles. *Eur J Prev Cardiol* 2022 (co-auteurs liés à Amgen/deCODE).
 - PMID 42105322 — Wang B et al., ASCVD risk stratification using ApoB and the LDL-C/TC ratio. *Eur J Prev Cardiol* 2026. doi:10.1093/eurjpc/zwag260
