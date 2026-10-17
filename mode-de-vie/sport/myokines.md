@@ -37,6 +37,8 @@ Revue (Pedersen) : le muscle sécrète des myokines qui participeraient à la r�
 | Cathepsine B | Passage de la barrière hémato-encéphalique avancé en revue (PMID 30837717) ; pas d'ECR humain trouvé | [C] ; humain [?] |
 | Apeline | Citée parmi les myokines candidates (PMID 42505346) ; aucun effet humain vérifié dans ma recherche | [?] |
 
+Lactate comme signal muscle-cerveau (souris) et zone 5 : voir [lactate-zone-5-souffrance-et-bdnf.md](lactate-zone-5-souffrance-et-bdnf.md).
+
 Point de méthode : une revue narrative de 2026 sur l'axe muscle-cerveau liste irisine, BDNF, IL-6, IGF-1, cathepsine B et GDF-15 comme médiateurs de l'axe sarcopénie-déclin cognitif (PMID 42520997) ; une autre sur la maladie d'Alzheimer indique que les effets des myokines (irisine, BDNF, cathepsine B) sont démontrés en préclinique, avec des « obstacles translationnels » (PMID 42268366). Les 30 à 45 % de réduction du risque d'Alzheimer mentionnés dans ce résumé sont épidémiologiques [B].
 
 ## Pourquoi le sport est un levier anti-âge : ce que les myokines expliquent

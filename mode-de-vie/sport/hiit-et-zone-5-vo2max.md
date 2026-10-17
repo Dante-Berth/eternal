@@ -57,7 +57,7 @@ Avantage du HIIT sur le VO2max faible mais répété ; équivalence sur tension,
 - **« Le HIIT brûle plus de graisse »** : vs MICT, pas de différence nette sur le tour de taille [A, certitude modérée] (PMID 41810896).
 - **« 4x4 = le protocole optimal »** : un protocole parmi d'autres ; aucune méta-analyse lue ne désigne un optimum [A, absence] (PMID 42506465 : « pas assez de preuves pour identifier un protocole optimal »).
 - **« La zone 2 seule suffit » (ou l'inverse)** : aucune étude comparative sur la mortalité [?].
-- **Boost d'irisine/BDNF par HIIT** : voir [myokines.md](myokines.md) ; marqueurs sanguins, pas de bénéfice clinique démontré.
+- **Boost d'irisine/BDNF par HIIT** : voir [myokines.md](myokines.md) et [lactate-zone-5-souffrance-et-bdnf.md](lactate-zone-5-souffrance-et-bdnf.md) ; marqueurs sanguins, pas de bénéfice clinique démontré.
 
 ## Fibres de type II (rapides) et vieillissement
 - **Pourquoi elles comptent** : chez les personnes âgées, les fibres rapides sont dénervées en premier puis réinnervées par des motoneurones lents ; le muscle se « lentifie » et perd en puissance [B] (PMID 35234025, revue ; lien avec l'exercice de longue date chez des seniors de 70 ans).
