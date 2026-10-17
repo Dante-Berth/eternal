@@ -238,6 +238,6 @@ Voir les fiches liées et le tableau de blessures ci-dessus. Avis médical avant
 - PMID 42571063 : triade de l'athlète en danse (voir [types-de-sports.md](types-de-sports.md)).
 - PMID 37465973 : exercices de groupe (danse thaïlandaise), Australas J Ageing 2023.
 
-Voir aussi : [myokines.md](myokines.md), [entrainement-concurrent-et-periodisation.md](entrainement-concurrent-et-periodisation.md), [entrainement-de-puissance-et-vitesse.md](entrainement-de-puissance-et-vitesse.md).
+Voir aussi : [athletes-et-cognition-comparaison-des-sports.md](athletes-et-cognition-comparaison-des-sports.md), [myokines.md](myokines.md), [entrainement-concurrent-et-periodisation.md](entrainement-concurrent-et-periodisation.md), [entrainement-de-puissance-et-vitesse.md](entrainement-de-puissance-et-vitesse.md).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
