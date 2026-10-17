@@ -14,6 +14,8 @@ Périmètre : ce qui est proposé pour « ralentir le vieillissement ». Règle 
 - [Biomarqueurs d'inflammation : panorama comparatif et inflammaging](conditions/biomarqueurs-inflammation-panorama.md)
 - [Biomarqueurs d'inflammation : ratio neutrophiles/lymphocytes (NLR) et indices de la NFS](conditions/biomarqueurs-inflammation-ratio-neutrophiles-lymphocytes-nlr.md)
 - [Biomarqueurs d'inflammation émergents : GlycA, GDF-15, suPAR](conditions/biomarqueurs-inflammation-emergents-glyca-gdf15-supar.md)
+- [Biomarqueur : thyroïde (TSH, T4 libre, anti-TPO)](conditions/biomarqueur-thyroide-tsh-t4-anti-tpo.md)
+- [Biomarqueur : RDW (largeur de distribution des globules rouges)](conditions/biomarqueur-rdw-hemogramme.md)
 
 ## Actifs
 - [Metformine (usage longévité)](actifs/metformine.md)

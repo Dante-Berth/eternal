@@ -30,9 +30,9 @@ Ce n'est pas un traitement ; tableau des examens.
 | ApoB (voir [fiche](../../cardio-metabolique/conditions/biomarqueur-apob.md)) | Complète le LDL-C quand LDL-C et nombre de particules divergent | Mentionné dans les mots-clés de ESC/EAS 2019 (PMID 31591002) ; place exacte non relue | Prescription à discuter. |
 | Lp(a) (voir [fiche](../../cardio-metabolique/conditions/biomarqueur-lipoproteine-a.md)) | Facteur de risque génétique, causal | [B, consensus] mesure une fois dans la vie (PMID 37128734, 37188555) | Les thérapies spécifiques étaient en développement lors du consensus. |
 | HbA1c (voir [fiche](../../cardio-metabolique/conditions/biomarqueur-hba1c.md)) / glycémie à jeun | Dépistage prédiabète et diabète | Recommandation HAS de dépistage ciblé : non consultée | Voir [metformine](../actifs/metformine.md) : pas d'usage longévité prouvé. |
-| 25-OH vitamine D | Si indication (peu ou pas d'exposition solaire, chutes répétées, ostéoporose) | HAS, note de cadrage 2013 (consultée le 2026-10-06) | Pas de dépistage systématique. |
+| 25-OH vitamine D | Si indication (peu ou pas d'exposition solaire, chutes répétées, ostéoporose) | HAS, note de cadrage 2013 (consultée le 2026-10-06) | Pas de dépistage systématique. Fiche : [vitamine D (25-OH-D)](../../prevention-et-depistage/conditions/biomarqueur-vitamine-d-25-oh.md). |
 | Ferritine | Carence en fer, surcharge | Seuil de carence ≤ 30 ng/mL selon l'ASH 2026 ; voir [fer et ferritine](../../complements/actifs/fer-et-ferritine.md) | Selon symptômes, sexe, règles, alimentation. |
-| TSH | Dysthyroïdie | Non sourcé ici | Selon symptômes ; pas de dépistage de masse documenté ici. |
+| TSH | Dysthyroïdie | Non sourcé ici | Selon symptômes ; pas de dépistage de masse documenté ici. Fiche : [thyroïde](biomarqueur-thyroide-tsh-t4-anti-tpo.md). |
 | Fonction rénale, ALAT, NFS | Sécurité des traitements, dépistage | Non sourcé ici | Prescrit au besoin. |
 
 ## Protocoles

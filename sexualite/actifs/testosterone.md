@@ -18,6 +18,8 @@ sources_verifiees: partielle
 - Chez l'homme âgé symptomatique (T-Trials) : gain modéré sur la sexualité et l'humeur, **aucun gain de vitalité ni de distance de marche** (PMID 26886521) [A].
 - Pour un homme sans hypogonadisme confirmé (« testostérone limite », fatigue, muscle, longévité) : bénéfice non démontré dans les sources lues [?].
 
+Dosage (matin, à jeun, SHBG, testostérone libre) : [biomarqueur testostérone et SHBG](../conditions/biomarqueur-testosterone-shbg.md).
+
 ## Mécanisme
 - Remplacement hormonal exogène ; il freine l'axe hypothalamo-hypophysaire et la production de spermatozoïdes (voir [baisse de libido et testostérone](../conditions/baisse-libido-homme-et-testosterone.md), d'après un résumé de PMID 42435198).
 
