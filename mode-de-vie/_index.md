@@ -43,6 +43,7 @@ Café et thé : voir [caféine](../cerveau/actifs/cafeine.md) et [thé et santé
 - [Sommeil et croissance musculaire](sport/sommeil-recuperation-et-croissance-musculaire.md)
 - [Zone 2 et endurance](sport/zone-2-et-endurance.md)
 - [HIIT, zone 5 et VO2max](sport/hiit-et-zone-5-vo2max.md)
+- [Exercice et cognition : intensité, type, volume et autres modérateurs](sport/exercice-intensite-volume-et-cognition-moderateurs.md)
 - [Lactate, zone 5, souffrance et BDNF](sport/lactate-zone-5-souffrance-et-bdnf.md)
 - [Entraînement de puissance et vitesse](sport/entrainement-de-puissance-et-vitesse.md)
 - [Entraînement concurrent et périodisation](sport/entrainement-concurrent-et-periodisation.md)
