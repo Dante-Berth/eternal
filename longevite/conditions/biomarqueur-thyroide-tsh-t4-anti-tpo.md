@@ -31,10 +31,9 @@ La TSH hypophysaire monte quand la thyroïde produit trop peu d'hormone ; la T4 
 | Hyperthyroïdie fruste | Risque de fibrillation atriale et fractures ; souvent d'origine iatrogène | [B, revue narrative] (PMID 42768899) |
 
 ## Qui, quand, comment
-- Dosage justifié par des symptômes évocateurs, des antécédents thyroïdiens ou un traitement en cours (principe, non chiffré par les sources relues) [?].
-- Dépistage de masse de la TSH chez le sujet sain : bénéfice non démontré dans les sources relues [?] (voir [bilans biologiques](bilans-biologiques.md)).
-- Confirmer une TSH anormale par un second dosage avant d'agir : délai non sourcé ici [?].
-- Biotine à forte dose : peut fausser les dosages thyroïdiens (voir [biotine](../../cheveux/actifs/biotine.md)). Arrêter selon l'avis du laboratoire avant le prélèvement : délai non relu [?].
+- **Recommandations HAS (décembre 2022), telles que relayées par La Revue du Praticien du 14 mars 2023** (texte HAS non ouvert : certificat du site non vérifiable depuis le terminal) : TSH en première intention ; hypothyroïdie fruste = TSH élevée sur **deux prélèvements espacés d'au moins 6 semaines** avec T4 libre normale ; traitement non systématique, à discuter si TSH entre 4 et 10 mUI/L avec un critère associé (signes cliniques, anti-TPO positifs, goitre, facteurs de risque cardiovasculaire) ; **anticorps anti-TPO non systématiques**, pour rechercher une origine auto-immune ; **après 65 ans, TSH seulement sur signes d'appel** (symptômes évocateurs, déclin cognitif récent, amiodarone) ; limite haute de TSH = la décennie d'âge à partir de 60 ans (8 mUI/L pour 80–89 ans). Le texte relayé ne mentionne **aucun dépistage en population générale**.
+- Désaccord entre sources : la revue allemande cite une cible de 4–10 mUI/L chez l'âgé (PMID 42768899), la HAS une limite haute selon la décennie d'âge. Ne pas les mélanger : décision par le médecin.
+- **Biotine** : une directive de l'European Thyroid Association 2026 classe la biotine parmi les causes d'interférence avec les immunodosages thyroïdiens (PMID 42466561). Avec des réactifs anciens, > 500 ng/mL de biotine faussent la T4 libre à la hausse ; les réactifs récents tolèrent 1 000 à 3 000 ng/mL selon le test, et la tolérance varie selon la marque (PMID 40417451). Le délai d'arrêt avant la prise de sang n'est pas donné dans les résumés lus : demander au laboratoire [?] (voir [biotine](../../cheveux/actifs/biotine.md)).
 
 ## Que faire d'un résultat anormal
 - **TSH élevée et T4 libre normale** : en âge avancé, la surveillance active est une option raisonnable (PMID 41922998, 42768899). Décision par le médecin.
@@ -42,7 +41,7 @@ La TSH hypophysaire monte quand la thyroïde produit trop peu d'hormone ; la T4 
 - Aucun complément « soutien thyroïdien » n'est démontré ici ; un cas de thyrotoxicose sous ashwagandha est signalé dans [ashwagandha](../../complements/actifs/ashwagandha.md).
 
 ## Statut en France
-Examen de biologie médicale prescrit. Cotation NABM, prix, remboursement : non retrouvés [?]. Lévothyroxine : médicament sur ordonnance (BDPM non consultée pour cette fiche) [?].
+Examen de biologie médicale prescrit. Les conditions d'inscription à la NABM ont été revues après l'avis HAS 2022 et sont décrites comme applicables depuis le 2024-09-10 (lettres de laboratoires, source secondaire ; texte officiel non ouvert). Cotation actuelle et prix : non retrouvés (les chiffres trouvés — code 1208, 28 B en 2017 — sont anciens) [?]. Lévothyroxine : médicament sur ordonnance (BDPM non consultée) [?].
 
 ## Erreurs fréquentes
 - Traiter un chiffre de TSH légèrement élevé chez une personne âgée sans symptômes ni T4 libre basse (aucun bénéfice démontré, PMID 41922998).
@@ -50,7 +49,7 @@ Examen de biologie médicale prescrit. Cotation NABM, prix, remboursement : non 
 - Doser sous forte dose de biotine sans prévenir le laboratoire.
 
 ## Mythes marketing démontés
-- **« Une TSH au-dessus de 2,5 doit être corrigée pour la longévité »** : aucune donnée retrouvée dans les sources lues ; chez l'âgé, la cible discutée est 4–10 mUI/L (PMID 42768899) [?].
+- **« Une TSH au-dessus de 2,5 doit être corrigée pour la longévité »** : aucune donnée retrouvée (recherche PubMed 2026-10-17). Les recommandations relayées ne mentionnent pas ce seuil : l'hypothyroïdie fruste y est définie par une TSH supérieure à l'intervalle de référence du laboratoire, sur deux prélèvements, avec une limite haute qui monte avec l'âge après 60 ans (HAS 2022, via La Revue du Praticien).
 - **« La lévothyroxine redonne de l'énergie dans l'hypothyroïdie fruste »** : les ECR n'ont pas montré d'amélioration des symptômes ni de la qualité de vie (PMID 41922998, 42768899).
 
 ## Ce que peu de gens savent (sourcé uniquement)
@@ -60,6 +59,9 @@ Dans une enquête britannique citée par la revue allemande, environ 10 % des pe
 Fatigue inexpliquée avec frilosité, prise de poids, constipation, peau sèche (hypothyroïdie) ; palpitations, amaigrissement, tremblements (hyperthyroïdie) ; goitre ou nodule. Avis médical dans tous les cas.
 
 ## Sources
+- PMID 42466561 — Campi I et al., 2026 ETA guideline on interference in immunoassay measurements used in assessment of thyroid function. *Eur Thyroid J* 2026. doi:10.1530/ETJ-26-0011
+- PMID 40417451 — Chiu KC et al., Biotin interference in routine clinical immunoassays. *Pract Lab Med* 2025. doi:10.1016/j.plabm.2025.e00472
+- HAS, recommandations de bonne pratique sur les dysthyroïdies de l'adulte (décembre 2022), relayées par La Revue du Praticien, « Dysthyroïdies : nouvelles recos de la HAS », 14 mars 2023 (larevuedupraticien.fr, consulté le 2026-10-17).
 - PMID 41922998 — Tuesta-Nole JR et al., Levothyroxine for subclinical hypothyroidism in older adults. *BMC Geriatr* 2026. doi:10.1186/s12877-026-07369-y
 - PMID 42768899 — Bojunga J, Indications for Dose Adjustment of Thyroid Hormones in Older Patients. *Dtsch Arztebl Int* 2026. doi:10.3238/arztebl.m2026.0161
 - PMID 42732446 — Hag Elagib MA et al., Cardiometabolic Outcomes and Levothyroxine Treatment Effects in Subclinical Hypothyroidism. *Cureus* 2026. doi:10.7759/cureus.114468

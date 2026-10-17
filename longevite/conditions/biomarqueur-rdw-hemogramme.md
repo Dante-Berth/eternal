@@ -13,14 +13,14 @@ sources_verifiees: partielle
 Fiche « examen ». Le RDW est déjà sur la numération formule sanguine (NFS) : il ne coûte pas un dosage supplémentaire. Autres indices de la NFS : [ratio neutrophiles/lymphocytes](biomarqueurs-inflammation-ratio-neutrophiles-lymphocytes-nlr.md). Causes fréquentes d'un RDW élevé : [fer et ferritine](../../complements/actifs/fer-et-ferritine.md), [vitamine B12 et folates](../../complements/actifs/vitamine-b12-et-folates.md).
 
 ## TL;DR
-- Un RDW élevé est associé à la mortalité, mais c'est un **marqueur de maladie en cours, pas un levier** : aucun essai n'a testé de « baisser le RDW » [?].
+- Un RDW élevé est associé à la mortalité, mais c'est un **marqueur de maladie en cours, pas un levier** : je n'ai trouvé aucun essai montrant qu'abaisser le RDW change la mortalité (recherche PubMed du 2026-10-17). Le seul essai randomisé retrouvé (140 opérés des valves cardiaques, rééducation par paliers) a mesuré le RDW comme critère : il baisse à J14 et J28 avec la rééducation, sans effet démontré sur les événements [B, ECR unique n=140] (PMID 38481148).
 - En population générale (NHANES III, 8 884 sujets > 40 ans, exposition RDW > 14 vs < 13) : mortalité cardiovasculaire HR 2,79 en risque ASCVD faible, 2,02 en risque intermédiaire, 1,18 en risque élevé ; mortalité cardiovasculaire à 20 ans 4 % vs 1,3 % (faible), 17,7 % vs 7,7 % (intermédiaire), 28,1 % vs 24,6 % (élevé) [B, cohorte] (PMID 35229542). L'association s'estompe quand le risque cardiovasculaire de base est déjà élevé.
 - Chez des patients traités par angioplastie coronaire (PCI) (24 études, ≈ 83 000 patients) : RDW élevé → mortalité toutes causes HR 1,46 (1,31–1,63) ; MACE HR 1,24 (1,06–1,45), **instable** à l'analyse de sensibilité [A, méta-analyse d'études d'observation, patients coronariens] (PMID 42558361).
 - Le **RDW combiné à l'albumine (RAR)** prédit la mortalité en population générale (NHANES 50 622 sujets et UK Biobank 418 950 : HR mortalité toutes causes 1,83 et 2,08) mais cet effet est celui d'un ratio composite, pas du RDW seul [B, cohortes] (PMID 38805227).
 - Prix et remboursement : inclus dans la NFS ; cotation non relevée [?].
 
 ## Mécanisme
-Le RDW mesure la variabilité de taille des globules rouges (anisocytose). Il monte quand l'érythropoïèse est perturbée : carence en fer, B12 ou folates, inflammation chronique, maladie hépatique ou rénale (liste de causes non sourcée dans les résumés relus [?]). Il ne dit pas laquelle.
+Le RDW mesure la variabilité de taille des globules rouges (anisocytose). Il monte quand l'érythropoïèse est perturbée. Exemple documenté : dans l'anémie de Biermer non traitée (26 patients), le RDW moyen est de 21,7 % contre 13,2 % chez les témoins, mais **31 % des patients avaient un RDW normal** : un RDW normal n'exclut donc pas une carence en B12 [B, série de cas] (PMID 3358371). Autres causes (fer, folates, inflammation, foie, reins) : non sourcées dans les résumés relus [?]. Il ne dit pas laquelle.
 
 ## Ce que dit la preuve
 | Question | Résultat | Preuve |
@@ -61,6 +61,8 @@ Chez les sujets déjà à risque cardiovasculaire élevé, l'association RDW–m
 RDW élevé avec anémie, fatigue, essoufflement ou perte de poids ; ou résultat persistant à plusieurs contrôles.
 
 ## Sources
+- PMID 38481148 — Xing B, Liu P, Staged rehabilitation training, inflammatory factors and RDW after cardiac valve replacement. *BMC Cardiovasc Disord* 2024. doi:10.1186/s12872-024-03743-z
+- PMID 3358371 — Saxena S et al., Red blood cell distribution width in untreated pernicious anemia. *Am J Clin Pathol* 1988. doi:10.1093/ajcp/89.5.660
 - PMID 35229542 — Katamreddy A et al., Elevated RDW and cardiovascular mortality in ASCVD risk cohorts (NHANES III). *Rev Cardiovasc Med* 2022. doi:10.31083/j.rcm2302051
 - PMID 42558361 — Peng W et al., Prognostic value of RDW in patients undergoing PCI. *Front Cardiovasc Med* 2026. doi:10.3389/fcvm.2026.1787857
 - PMID 38805227 — Hao M et al., Ratio of RDW to albumin level and risk of mortality. *JAMA Netw Open* 2024. doi:10.1001/jamanetworkopen.2024.13213

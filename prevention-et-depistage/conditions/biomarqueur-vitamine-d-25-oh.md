@@ -13,14 +13,14 @@ sources_verifiees: partielle
 Fiche « examen ». Supplémentation et preuves d'efficacité : [vitamine D](../../complements/actifs/vitamine-d.md) et [Uvedose](../../complements/produits/uvedose-100000-ui.md). Ostéoporose et chutes : [ostéoporose](../../longevite/conditions/osteoporose-et-densite-osseuse.md), [chutes et fractures](prevention-chutes-et-fractures.md).
 
 ## TL;DR
-- **Le dosage n'est pas un examen de routine** : la HAS le réserve à des indications précises (note de cadrage 2013, voir [bilans biologiques](../../longevite/conditions/bilans-biologiques.md)). Une revue 2026 rapporte que l'Endocrine Society 2024 décourage le dépistage systématique chez l'adulte sain (texte de la recommandation non relu) [B, revue narrative] (PMID 42397501).
-- Les essais de supplémentation chez des sujets non carencés sont négatifs sur fractures, chutes, cancer, événements cardiovasculaires (voir [vitamine D](../../complements/actifs/vitamine-d.md) : 81 ECR, RR fractures 1,00 [A] (PMID 30293909)). Les liens « taux bas ↔ maladies » viennent surtout de cohortes, causalité non établie [?].
+- **Le dosage n'est pas un examen de routine** : la HAS le réserve à 6 situations, que la nomenclature (NABM) reprend comme condition limitative de remboursement (document de l'Assurance Maladie, voir « Statut en France »). Une revue 2026 rapporte que l'Endocrine Society 2024 décourage le dépistage systématique chez l'adulte sain (texte de la recommandation non relu) [B, revue narrative] (PMID 42397501).
+- Les essais de supplémentation chez des sujets non carencés sont négatifs sur fractures, chutes, cancer, événements cardiovasculaires (voir [vitamine D](../../complements/actifs/vitamine-d.md) : 81 ECR, RR fractures 1,00 [A] (PMID 30293909)). Les liens « taux bas ↔ maladies » viennent surtout de cohortes ; la revue 2026 explique l'écart avec les essais par des populations déjà suffisantes, des doses modestes et la variabilité des dosages [B, revue narrative] (PMID 42397501).
 - **Le chiffre dépend de la méthode** : sur 400 échantillons, trois immunodosages automatisés diffèrent significativement d'une référence LC-MS/MS ; le Roche cobas e602 surestime les valeurs, le Beckman en sous-détecte moins mais donne plus de faux positifs au seuil de 75 nmol/L ; κ de 0,818 à 0,895 pour le meilleur [B, étude de comparaison de méthodes] (PMID 42796968).
 - Le seuil de déficit sévère généralement retenu est < 30 nmol/L (< 12 ng/mL), en dessous duquel des atteintes osseuses sont bien documentées ; les seuils 20 vs 30 ng/mL sont discutés [B, revue narrative] (PMID 42397501).
-- Prix et remboursement en France : non établis [?].
+- Remboursement en France : limité aux 6 situations ci-dessous ; prix hors remboursement : non relevé [?].
 
 ## Mécanisme et ce que mesure l'examen
-La 25-OH-D est le métabolite de stockage, le marqueur retenu pour évaluer le statut. Elle ne dit pas ce que fait la forme active (1,25-OH₂-D) dans les tissus [?]. Unités : 1 ng/mL = 2,5 nmol/L (conversion standard).
+La 25-OH-D est le métabolite de stockage, le marqueur retenu pour évaluer le statut. Unités : 1 ng/mL = 2,5 nmol/L (conversion standard).
 
 ## Ce que dit la preuve
 | Question | Résultat | Preuve |
@@ -37,15 +37,15 @@ La 25-OH-D est le métabolite de stockage, le marqueur retenu pour évaluer le s
 - Variation saisonnière et intra-individuelle : non relues ici [?].
 
 ## Qui, quand
-- Raisonnable : suspicion de carence à risque (peu ou pas d'exposition solaire, malabsorption, chirurgie bariatrique, ostéoporose, chutes répétées) ; indications HAS à relire à la source [?] (note 2013 consultée le 2026-10-06 via [bilans biologiques](../../longevite/conditions/bilans-biologiques.md)).
-- Pas d'intérêt démontré à « optimiser » un taux déjà suffisant pour la longévité [?].
+- Les **6 situations** retenues par la HAS, selon le document de l'Assurance Maladie (consulté le 2026-10-17) : suspicion de rachitisme ; suspicion d'ostéomalacie ; adulte transplanté rénal au-delà de 3 mois ; avant et après chirurgie bariatrique ; personnes âgées sujettes aux chutes répétées ; respect du résumé des caractéristiques d'un médicament qui préconise le dosage. Hors de ces cas, l'Assurance Maladie écrit qu'« il n'y a pas d'utilité prouvée à doser la vitamine D » et qu'une supplémentation peut être instaurée et suivie sans dosage.
+- Pas de bénéfice démontré à « optimiser » un taux déjà suffisant : les ECR sont négatifs chez les sujets non carencés (PMID 30293909) [A].
 
 ## Que faire d'un résultat bas ou haut
 - Taux bas : correction d'une carence avec un médecin (type de vitamine D et dose, voir la fiche [vitamine D](../../complements/actifs/vitamine-d.md) ; pas de schéma ici). Calcifediol réservé à des cas particuliers (rapidité, atteinte hépatique) selon un consensus d'experts mexicain (PMID 40512300, [B, consensus]).
-- Taux haut : pas de seuil de toxicité chiffré dans les sources relues pour cette fiche [?] ; un taux très élevé chez un sujet qui prend des compléments justifie un avis médical (hypercalcémie, voir la fiche [vitamine D](../../complements/actifs/vitamine-d.md)).
+- Taux haut : le document de l'Assurance Maladie écrit qu'« il semble peu probable d'observer des signes de toxicité avec des apports journaliers inférieurs à 10 000 UI » ; seuil sanguin de toxicité : non relevé [?]. Un taux très élevé chez un sujet qui prend des compléments justifie un avis médical (hypercalcémie, voir la fiche [vitamine D](../../complements/actifs/vitamine-d.md)).
 
 ## Statut en France
-Examen de biologie médicale prescrit. Prix, cotation, conditions de remboursement : non retrouvés [?]. Les conditions HAS de prise en charge n'ont pas été revérifiées à la source.
+Examen de biologie médicale prescrit. **Pris en charge par l'Assurance Maladie uniquement dans les 6 situations ci-dessus** (la NABM les reprend comme condition limitative, opposable aux prescripteurs et aux biologistes). En dehors, y compris à la demande du patient, le dosage n'est pas remboursé et le médecin doit écrire « NR » sur l'ordonnance (Assurance Maladie, « Dosage de la vitamine D », fiche datée de 2014/2016, consultée le 2026-10-17 ; mise à jour de la NABM depuis : non vérifiée). Prix hors remboursement : non relevé [?].
 
 ## Erreurs fréquentes
 - Doser « pour la forme » et se complémenter à la hausse sans carence ni indication.
@@ -69,6 +69,7 @@ Douleurs osseuses diffuses, faiblesse musculaire proximale, fractures ou chutes 
 - PMID 42397501 — Dalamaga M et al., From the Vitamin D Paradox to Precision Nutrition. *Curr Nutr Rep* 2026. doi:10.1007/s13668-026-00780-2
 - PMID 42174475 — Zhao L et al., vitamin D status and systolic blood pressure variability, older adults with hypertension. *BMC Neurol* 2026. doi:10.1186/s12883-026-04956-9
 - PMID 40512300 — Torres-Naranjo JF et al., Joint position on vitamin D prescription in the adult Mexican population. *Arch Osteoporos* 2025. doi:10.1007/s11657-025-01563-y
+- Assurance Maladie (Cnam), « Dosage de la vitamine D : conditions de prise en charge par l'Assurance Maladie après avis de la HAS », ameli.fr/node/4965 (fiche de 2014, mention Octobre 2016), consultée le 2026-10-17.
 - HAS, « Utilité clinique du dosage de la vitamine D », note de cadrage 2013, has-sante.fr, consultée le 2026-10-06 (via la fiche [bilans biologiques](../../longevite/conditions/bilans-biologiques.md)).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

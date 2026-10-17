@@ -15,13 +15,13 @@ Fiche « examen » : comment doser, quand croire le chiffre. Symptômes et trait
 ## TL;DR
 - Le diagnostic d'hypogonadisme masculin demande **des critères cliniques ET biochimiques** ; un chiffre bas sans symptômes, ou des symptômes sans chiffre bas répété, ne suffit pas (recommandations EAU 2026, résumé relu) [B, recommandation d'experts] (PMID 42177105).
 - Conditions de prélèvement recommandées par l'EAU 2026 : **testostérone totale à jeun, le matin (7 h–10 h)** ; un immunodosage reste acceptable si la chromatographie couplée à la spectrométrie de masse (LC-MS/MS) n'est pas disponible ; seuil de **≤ 12 nmol/L** pour le diagnostic chez l'homme symptomatique (PMID 42177105).
-- La **SHBG** et la testostérone libre calculée (testostérone totale + SHBG + albumine) servent à éviter les erreurs quand la SHBG est modifiée (obésité, âge, certains médicaments : liste non relue ici [?]). L'EAU précise que les données pour l'usage chez le sujet sain sont **limitées** (PMID 42177105).
+- La **SHBG** et la testostérone libre calculée (testostérone totale + SHBG + albumine) servent à éviter les erreurs quand la SHBG est modifiée. Une revue 2026 les recommande en cas de valeur limite ou de discordance symptômes/testostérone totale, et note que l'hypogonadisme « fonctionnel » accompagne souvent le vieillissement, l'obésité et les maladies chroniques [B, revue narrative] (PMID 42864396). L'EAU précise que les données pour l'usage chez le sujet sain sont **limitées** (PMID 42177105).
 - Prix et remboursement de ces dosages en France : non établis [?]. Un dosage « hormonal » ne justifie pas, à lui seul, un traitement : il est sur ordonnance (voir [testostérone](../actifs/testosterone.md)).
 
 ## Mécanisme et ce que mesure l'examen
 - **Testostérone totale** : fraction liée à la SHBG + à l'albumine + fraction libre. C'est le dosage de référence du diagnostic.
 - **SHBG** : protéine de transport ; quand elle change, la testostérone totale change sans que l'activité biologique suive. D'où le calcul de la fraction libre (PMID 42177105).
-- Œstradiol, DHEA-S, LH/FSH : rôle dans le bilan de l'homme, seuils et interprétation **non recherchés ici** [?] ; ne pas les doser « pour la longévité » sans indication médicale.
+- Œstradiol, DHEA-S, LH/FSH : une recherche PubMed (2026-10-17) n'a retrouvé aucune recommandation ou essai exploitable pour leur usage chez l'homme en bonne santé [?]. Ne pas les doser « pour la longévité » sans indication médicale.
 
 ## Conditions de prélèvement (EAU 2026)
 | Point | Recommandation | Source |
@@ -32,10 +32,10 @@ Fiche « examen » : comment doser, quand croire le chiffre. Symptômes et trait
 | Seuil | ≤ 12 nmol/L (testostérone totale) chez l'homme symptomatique | PMID 42177105 |
 | SHBG / testostérone libre calculée | À envisager si SHBG probablement modifiée ; utilité chez le sujet sain : données limitées | PMID 42177105 |
 
-Variabilité d'un dosage à l'autre, délai de confirmation (deuxième dosage), effet de l'heure du repas : détails non relus ici [?].
+**Variabilité** : chez 87 hommes sains de 50 à 70 ans et plus, la testostérone totale du matin varie de 18,7 % d'un jour à l'autre (12,9 % dans la journée) ; elle est plus basse de 1,5 nmol/L l'après-midi ; il faut un écart de **52 %** entre deux dosages du matin pour parler de vraie différence ; la fraction libre calculée n'apporte pas de meilleure stabilité [B, étude de 87 sujets] (PMID 20400148). Un seul dosage « limite » ne permet donc pas de conclure. Effet du repas et délai exact de confirmation : non relus [?].
 
 ## Que faire d'un résultat bas
-- Confirmer avec un médecin (répétition du dosage, symptômes, causes réversibles : obésité, apnée du sommeil, médicaments, maladie chronique : liste non sourcée ici [?]).
+- Confirmer avec un médecin (répétition du dosage : un écart < 52 % entre deux dosages du matin peut n'être que de la variabilité, PMID 20400148 ; symptômes, causes réversibles : vieillissement, obésité et maladies chroniques sont cités comme contextes d'hypogonadisme fonctionnel, PMID 42864396 ; liste complète des médicaments en cause : non relue [?]).
 - Le traitement de substitution est un médicament avec contrôle : preuves de sécurité (TRAVERSE) et d'efficacité dans [testostérone](../actifs/testosterone.md). Pas de dosage ni de schéma ici.
 - Compléments dits « boosters » : pas de preuve de bénéfice démontré dans les fiches liées ([boosters](../../complements/actifs/boosters-de-testosterone.md)).
 
@@ -46,7 +46,6 @@ Examen de biologie médicale prescrit. Cotation NABM, prix, remboursement : non 
 - Se faire doser l'après-midi, ou non à jeun, puis interpréter comme un hypogonadisme.
 - Se fier à la testostérone totale seule quand la SHBG est très haute ou très basse (obésité, âge) : demander le calcul de la fraction libre (PMID 42177105).
 - Un seul dosage « limite » pris comme diagnostic.
-- Acheter un test salivaire ou un « kit » en ligne sans méthode validée : fiabilité non évaluée ici [?].
 
 ## Mythes marketing démontés
 - **« Testostérone basse = andropause à traiter »** : le diagnostic demande des symptômes ET une valeur basse confirmée (PMID 42177105). Bénéfice du traitement hors hypogonadisme confirmé : non démontré dans les sources lues [?] (voir [testostérone](../actifs/testosterone.md)).
@@ -59,6 +58,8 @@ Les recommandations EAU 2026 notent que l'usage de la testostérone libre calcul
 Baisse durable du désir ou de l'énergie, troubles de l'érection, infertilité, ou bilan hormonal anormal : médecin (généraliste, endocrinologue ou urologue). Seuils d'orientation autres que les ≤ 12 nmol/L ci-dessus : non relus [?].
 
 ## Sources
+- PMID 20400148 — Collier CP et al., Significance of biological variation in the diagnosis of testosterone deficiency. *J Urol* 2010. doi:10.1016/j.juro.2010.02.011
+- PMID 42864396 — Thompson T et al., Update on testosterone deficiency and therapeutic options for TRT. *Nat Rev Urol* 2026. doi:10.1038/s41585-026-01190-3
 - PMID 42177105 — Corona G et al., EAU Guidelines on Sexual and Reproductive Health: Summary of the 2026 Recommendations for Measurement and Biochemical Confirmation of Hypogonadism. *Eur Urol Focus* 2026. doi:10.1016/j.euf.2026.04.015
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
