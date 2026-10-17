@@ -151,7 +151,7 @@ Seule constante : la musculation est en tête dès que la fonction compte ; elle
 | Tai-chi | tai-chi numérique : cognition globale SMD 0,64 (10 ECR, certitude très faible à modérée) (PMID 42326926) ; mind-body en tête pour la cognition globale (réseau de 70 ECR, PMID 42646023) ; MCI : MoCA +3,94 (2,28-5,59), certitude modérée (PMID 42483039) | [A, faible certitude] | A |
 | Musculation | MCI : ADAS-Cog −5,02 (−7,30 à −2,74), certitude élevée (PMID 42483039) | [A, population MCI] | A |
 | Marche rapide, course, vélo, natation, rameur, danse | aérobie en fragilité : cognition g = 0,67, effets cohérents entre modalités (tai-chi, danse, marche), sans modalité supérieure (44 études) (PMID 42617397) : générique, non propre au sport | [A, transposé] | B |
-| Sports de combat | boxe/MMA : troubles des fonctions exécutives dans 81,9 % des études (11 études) (PMID 39589220) ; concerne le sport de contact avec commotions | [B] | C |
+| Sports de combat | boxe/MMA : selon le résumé, 81,9 % des 11 études indiquent une altération des fonctions exécutives (91 % d'échantillons de boxeurs, n = 1130) (PMID 39589220) ; concerne le sport de contact avec commotions | [B] | C |
 | Raquette, football, golf, HIIT, yoga, escalade | cognition par sport : pas de comparaison fiable trouvée | [?] | ? |
 
 ### 7. Santé cardio-métabolique (tension, glycémie, lipides)
