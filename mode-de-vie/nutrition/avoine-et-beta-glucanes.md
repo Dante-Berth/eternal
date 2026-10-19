@@ -13,6 +13,7 @@ sources_verifiees: partielle
 ## TL;DR
 - **Effet démontré par essais randomisés : l'avoine baisse un peu le LDL.** 58 ECR (n = 3 974), dose médiane de 3,5 g/j de β-glucane : LDL -0,19 mmol/L (-0,23 à -0,14), non-HDL -0,20, apoB -0,03 g/L, hétérogénéité considérable (I² = 79 %) [A] (PMID 27724985). Autre méta-analyse (28 ECR, ≥ 3 g/j) : LDL -0,25 mmol/L (0,20-0,30), cholestérol total -0,30 ; HDL et triglycérides inchangés [A] (PMID 25411276).
 - **Chez les personnes dyslipidémiques, l'effet reste dans la même fourchette et la certitude est « modérée ».** 17 ECR (n = 1 731) : LDL -0,24 mmol/L (-0,33 à -0,15) contre placebo ou régime habituel, -0,17 contre d'autres céréales ; risque de biais élevé ou préoccupant dans la plupart des essais ; un seul essai sur les événements cardiovasculaires, sans différence [A, risque de biais] (PMID 38441173).
+- **Mais en conditions réelles, un pain enrichi en β-glucane n'a rien changé chez des personnes à risque de diabète.** ECR en double aveugle, 194 adultes, 16 semaines, 6 g/j de β-glucane vs pain de blé complet : HbA1c Δ = -0,01 %, glycémie à jeun, insuline et LDL (Δ = -0,11 mmol/L, IC -0,27 à 0,05) sans différence significative [B, ECR unique n = 194] (PMID 40571100).
 - **Aucune preuve sur les infarctus ou la mortalité par essai randomisé.** L'effet est un marqueur (LDL), pas un critère clinique [?].
 - **Cœliaques : l'avoine pure est tolérée par la majorité**, avec un suivi médical conseillé (voir Sécurité).
 
@@ -60,6 +61,7 @@ Voir aussi : [céréales complètes et raffinées](cereales-completes-et-raffine
 - PMID 38441173 — Li et al., *Food Funct* 2024 (avoine et dyslipidémie). doi:10.1039/d3fo04394k
 - PMID 35631184 — Yu et al., *Nutrients* 2022 (β-glucane, hypercholestérolémie). doi:10.3390/nu14102043
 - PMID 34977959 — Llanaj et al., *Eur J Nutr* 2022 (avoine et marqueurs cardiovasculaires). doi:10.1007/s00394-021-02763-1
+- PMID 40571100 — Hjorth et al., *Am J Clin Nutr* 2025 (pain enrichi en β-glucane, HbA1c). doi:10.1016/j.ajcnut.2025.06.018
 - PMID 38553358 — Magi et al., *Nutr Metab Cardiovasc Dis* 2024 (céréales anciennes et diabète). doi:10.1016/j.numecd.2024.03.005
 - PMID 19595389 — Pulido et al., *Adv Food Nutr Res* 2009 (avoine et cœliaque). doi:10.1016/S1043-4526(09)57006-4
 - PMID 28617328 — Aaltonen et al., *Nutrients* 2017 (avoine, cœliaque, étude transversale). doi:10.3390/nu9060611

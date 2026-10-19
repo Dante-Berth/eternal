@@ -26,6 +26,8 @@ Café et thé : voir [caféine](../cerveau/actifs/cafeine.md) et [thé et santé
 - [Avoine et β-glucanes](nutrition/avoine-et-beta-glucanes.md)
 - [Blé, gluten, épeautre et céréales anciennes](nutrition/ble-gluten-epeautre-et-cereales-anciennes.md)
 - [Sarrasin, quinoa et pseudo-céréales](nutrition/sarrasin-quinoa-et-pseudo-cereales.md)
+- [Riz (blanc, complet) et arsenic](nutrition/riz-blanc-complet-et-arsenic.md)
+- [Seigle et orge](nutrition/seigle-et-orge.md)
 - [Aliments fermentés (yaourt, kéfir, kimchi, choucroute)](nutrition/aliments-fermentes-kefir-yaourt-kimchi.md)
 - [Cacao et chocolat noir](nutrition/cacao-et-chocolat-noir.md)
 - [Œufs](nutrition/oeufs.md)

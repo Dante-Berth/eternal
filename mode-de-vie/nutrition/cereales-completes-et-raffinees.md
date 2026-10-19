@@ -28,7 +28,7 @@ Les céréales complètes gardent le son et le germe, donc fibres, minéraux et 
 | Diabète de type 2 (cohortes) | 10 cohortes : par 50 g/j, RR 0,761 (0,700-0,828), I² = 72 % ; courbe plate jusqu'à environ 150 g/j puis décroissante pour les marqueurs glycémiques des essais (PMID 38664726) | [B] |
 | Glycémie à jeun (essais) | 37 ECR : -0,103 mmol/L (-0,178 à -0,028), HbA1c -0,06 % (NS, p = 0,05) (PMID 38664726) | [A, hétérogène et effet minime] |
 | Perte de poids, tension, cancer colorectal, cognition | non recherchés dans cette fiche [?] | [?] |
-| Riz complet vs blanc | non recherché spécifiquement ; riz blanc sans association nette en cohortes (PMID 27301975) | [?] |
+| Riz complet vs blanc | voir [riz et arsenic](riz-blanc-complet-et-arsenic.md) | [B] |
 
 ## Concentrations étudiées vs concentrations vendues
 - **Doses des cohortes** : 30 à 90 g/j (soit 1 à 3 portions) ; la réduction de risque continue jusqu'à 210-225 g/j pour la plupart des critères (PMID 27301975, 36789934).
@@ -40,7 +40,7 @@ Aliment. Pain complet, riz complet, pâtes complètes, flocons, son, céréales 
 ## Sécurité, interactions, incompatibilités
 - **Maladie cœliaque, allergie au blé, sensibilité au gluten non cœliaque** : les céréales complètes de blé, seigle et orge contiennent du gluten ; voir [blé, gluten, épeautre](ble-gluten-epeautre-et-cereales-anciennes.md) et [maladie cœliaque](../../prevention-et-depistage/conditions/maladie-coeliaque-et-intolerances.md).
 - **Ballonnements à l'augmentation rapide des fibres** : fréquent, non sourcé ici [?].
-- **Riz : arsenic et cadmium** : non recherché de façon fiable dans cette fiche (les résultats PubMed obtenus étaient des évaluations locales ou des revues générales) [?].
+- **Riz : arsenic et cadmium** : voir [riz et arsenic](riz-blanc-complet-et-arsenic.md).
 - **Phytates et absorption du fer, du zinc** : non recherché [?].
 - **Médicaments** : aucune interaction recherchée [?].
 
@@ -53,7 +53,7 @@ Fiche d'aliment générique, aucun produit fiché.
 - **« Pain complet = bon pour la glycémie »** : le pain « complet » industriel finement moulu n'a pas été comparé ici au pain à mouture grossière [?]. Les céréales complètes sont dans les cohortes ; leur forme (grains entiers ou farine fine) n'est pas tranchée dans les sources lues [?].
 - **Gluten-free = plus sain** : voir la fiche blé et gluten.
 
-Voir aussi : [alimentation : synthèse](../alimentation.md) · [avoine et β-glucanes](avoine-et-beta-glucanes.md) · [sarrasin, quinoa](sarrasin-quinoa-et-pseudo-cereales.md) · [légumineuses](legumineuses.md) · [psyllium et fibres solubles](../../complements/actifs/psyllium-et-fibres-solubles.md) · [glycémie et prédiabète](../../cardio-metabolique/conditions/glycemie-et-prediabete.md).
+Voir aussi : [alimentation : synthèse](../alimentation.md) · [avoine et β-glucanes](avoine-et-beta-glucanes.md) · [riz et arsenic](riz-blanc-complet-et-arsenic.md) · [seigle et orge](seigle-et-orge.md) · [sarrasin, quinoa](sarrasin-quinoa-et-pseudo-cereales.md) · [légumineuses](legumineuses.md) · [psyllium et fibres solubles](../../complements/actifs/psyllium-et-fibres-solubles.md) · [glycémie et prédiabète](../../cardio-metabolique/conditions/glycemie-et-prediabete.md).
 
 ## Sources
 - PMID 27301975 — Aune et al., *BMJ* 2016 (céréales complètes, 45 études prospectives). doi:10.1136/bmj.i2716
