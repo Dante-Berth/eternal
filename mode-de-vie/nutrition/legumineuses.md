@@ -5,7 +5,7 @@ categorie: mode-de-vie
 cibles: [coeur-metabolisme, prevention, longevite]
 preuve_globale: A
 statut_fr: aliment
-derniere_maj: 2026-10-14
+derniere_maj: 2026-10-18
 sources_verifiees: partielle
 ---
 # Légumineuses (lentilles, pois chiches, haricots, pois secs)
@@ -13,6 +13,7 @@ sources_verifiees: partielle
 ## TL;DR
 - **L'effet démontré par essais randomisés est modeste mais réel : environ une portion par jour (130 g) abaisse un peu le LDL.** 26 ECR (n=1 037, ≥ 3 semaines, dose médiane 130 g/j) : LDL -0,17 mmol/L (-0,25 à -0,09), mais pas d'effet sur l'apolipoprotéine B ni le non-HDL [A] (PMID 24710915).
 - **Cohortes : mortalité toutes causes légèrement plus basse, pas de lien net avec la mortalité CV.** 32 cohortes (1 141 793 personnes) : mortalité totale HR 0,94 (0,91-0,98), AVC HR 0,91 (0,84-0,99), mortalité CV HR 0,99 (0,91-1,09), cancer HR 0,85 (0,72-1,01) ; par 50 g/j, mortalité totale HR 0,94 (0,89-0,99) ; certitude faible à modérée [B] (PMID 36811595). Résultat voisin pour 6 études plus anciennes (mortalité totale RR 0,93, CV RR 0,96 non significatif) (PMID 29230416).
+- **Longévité : le lien est réel en cohortes mais modeste, et ne prouve pas la causalité.** Chez 785 personnes de 70 ans et plus (Japon, Suède, Grèce, Australie), suivies jusqu'à 7 ans, les légumineuses sont le seul groupe alimentaire prédictif de survie de façon constante : RR 0,92 (0,85-0,99) par 20 g/j supplémentaires [B, cohorte n = 785, petite taille d'échantillon] (PMID 15228991). Dans la méta-analyse de 32 cohortes, l'effet est de -6 % de mortalité totale pour 50 g/j, sans lien net avec la mortalité cardiovasculaire (PMID 36811595). Aucun essai randomisé sur la mortalité ; consommateurs de légumineuses et mode de vie global ne sont pas séparés [?].
 - **Glycémie, poids, tension : petits effets, hétérogènes.** Poids -0,34 kg en médiane de 6 semaines (21 ECR) [A] (PMID 27030531) ; tension systolique -2,25 mmHg (8 essais) [A, hétérogène] (PMID 24014659) ; glycémie à jeun et marqueurs glycémiques longs abaissés, forte hétérogénéité inexpliquée [A] (PMID 19526214).
 - **Danger à connaître : haricots rouges crus ou mal cuits** (phytohémagglutinine). Voir Sécurité.
 
@@ -61,6 +62,7 @@ Voir aussi : [alimentation : synthèse](../alimentation.md) · [lipides et ApoB]
 - PMID 24014659 — Jayalath et al., *Am J Hypertens* 2014 (tension). doi:10.1093/ajh/hpt155
 - PMID 19526214 — Sievenpiper et al., *Diabetologia* 2009 (glycémie). doi:10.1007/s00125-009-1395-7
 - PMID 37505726 — Watier-Grillot et al., *Toxins* 2023 (phytohémagglutinine, Bretagne). doi:10.3390/toxins15070457
+- PMID 15228991 — Darmadi-Blackberry et al., *Asia Pac J Clin Nutr* 2004 (légumineuses et survie des personnes âgées).
 - PMID 41714947 — Haile et al., *Int J Emerg Med* 2026 (haricots rouges, cas pédiatrique ; titre seul). doi:10.1186/s12245-026-01141-0
 - Règlement (UE) n° 1169/2011, annexe II (EUR-Lex, consulté le 2026-10-14).
 - PMID 36678214 — Beretta et al., *Nutrients* 2023 (favisme). doi:10.3390/nu15020343
