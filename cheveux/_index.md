@@ -19,6 +19,8 @@
 - [Romarin](actifs/romarin.md)
 - [Peptides capillaires (Capixyl, Procapil, Redensyl)](../peptides/topiques/peptides-capillaires.md)
 - [Pyrilutamide et clascotérone (antiandrogènes topiques)](actifs/pyrilutamide-et-clascoterone.md)
+- [Stémoxydine topique](actifs/stemoxydine.md)
+- [Mélatonine topique (section Cheveux)](../complements/actifs/melatonine.md)
 - [Laser basse intensité](actifs/laser-basse-intensite.md)
 - [Alimentation et cheveux](actifs/alimentation.md)
 - [Serenoa (palmier de Floride) et huile de graines de courge](../complements/actifs/serenoa-et-graines-de-courge.md)

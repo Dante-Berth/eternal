@@ -37,7 +37,7 @@ sources_verifiees: partielle
 | Microneedling + minoxidil | Microperforation | [B, contradictoire] ECR ouvert monocentrique de 245 femmes : aucun bénéfice ajouté au minoxidil 2 % à 24 sem. (PMID 42190753), alors qu'une NMA classait l'association 1re chez la femme (SUCRA 87 %, PMID 41041440) | Dispositif | — |
 | Polyphénols (oral/topique) | Antioxydants, anti-inflammatoires | [A, forte hétérogénéité] 32 ECR, 2183 participants, toutes alopécies non cicatricielles (pas seulement l'AGA) : densité SMD 0,90 ; pas de différence vs minoxidil en nombre de cheveux (PMID 42057730) | Compléments/cosmétiques | — |
 | Compléments alimentaires (réseau) | Variés | [A, essais petits et hétérogènes] NMA de 19 ECR (1658 patients), 16 compléments : Nutrafol, extrait de pomme, tocotriénols, huile de pépins de courge et MK-R7 améliorent la densité vs placebo ; certitude GRADE non donnée dans le résumé ; « essais de qualité nécessaires » (PMID 41561175) | Compléments | — |
-| Mélatonine, DAP 1 %, procyanidine 1 %, palmier nain, cétirizine 1 % (topiques) | Divers | [B] « bénéfice clinique potentiel » selon une NMA chez l'homme, à confirmer par des essais comparatifs (PMID 42512824) | Cosmétiques / non autorisés | — |
+| [Mélatonine](../../complements/actifs/melatonine.md), DAP 1 %, procyanidine 1 %, palmier nain, cétirizine 1 % (topiques) | Divers | [B] « bénéfice clinique potentiel » selon une NMA chez l'homme, à confirmer par des essais comparatifs (PMID 42512824) | Cosmétiques / non autorisés | — |
 
 Prix et statuts non vérifiés : à compléter via sources officielles (ANSM, base publique des médicaments).
 

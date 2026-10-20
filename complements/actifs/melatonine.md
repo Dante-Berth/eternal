@@ -2,10 +2,10 @@
 titre: "Mélatonine"
 type: actif
 categorie: complements
-cibles: [cerveau, sante-mentale]
+cibles: [cerveau, sante-mentale, cheveux]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-13
+derniere_maj: 2026-10-21
 sources_verifiees: partielle
 ---
 # Mélatonine
@@ -45,8 +45,27 @@ Hormone pinéale, signal de nuit du rythme circadien ; agit sur les récepteurs 
 | Délire postopératoire, 60 ans et plus | [A] | Méta-analyse en réseau *BMJ*, 158 ECR, 41 084 patients : agonistes des récepteurs de la mélatonine OR 0,54 (0,34 à 0,85) ; la dexmédétomidine reste la référence (OR 0,46) (PMID 41690769). |
 | Prévention de la migraine | [A] | 9 ECR, 788 patients : −1,54 jour de céphalée par mois, taux de répondeurs RR 1,38 ; moins efficace que l'amitriptyline sur la durée et l'intensité des crises, mais moins de somnolence (PMID 41627537). |
 | Hypertension nocturne | [A, petits essais] | 7 essais, 221 patients : aucun effet global ; seule la forme à libération prolongée baisse la systolique nocturne (−6,1 mmHg), la forme rapide non (−0,3 mmHg) (PMID 21966222). |
-| Alopécie androgénétique (topique) | [B] | Méta-analyse en réseau des traitements hors AMM chez l'homme : « bénéfice clinique potentiel », à confirmer par des essais comparatifs (PMID 42512824) ; voir [alopécie androgénétique](../../cheveux/conditions/alopecie-androgenetique.md). |
+| Alopécie androgénétique (topique) | [B] | Solution cosmétique topique : détail dans la section « Cheveux (usage topique) » ci-dessous. Résumé : essais ouverts ou petits, effet inconstant, très loin du minoxidil 5 % dans la méta-analyse en réseau (PMID 42512824). |
 | Prévention du vieillissement, longévité | [?] | Aucune étude humaine trouvée. |
+
+## Cheveux (usage topique)
+Solution appliquée sur le cuir chevelu, pas la voie orale : la dose et l'objectif n'ont rien à voir avec le sommeil.
+
+| Étude | Résultat | Preuve |
+|---|---|---|
+| Femmes, alopécie androgénétique ou diffuse, solution 0,1 % une fois par jour, 6 mois, double aveugle contre placebo, n=40 | Taux de cheveux en anagène (trichogramme) augmenté à l'occiput dans l'alopécie androgénétique (n=12, p=0,012) et au front dans l'alopécie diffuse (n=28, p=0,046) ; les autres zones non significatives ; mélatonine plasmatique restée sous le pic nocturne physiologique | [B, ECR pilote n=40] (PMID 14996107) |
+| Hommes, alopécie androgénétique débutante, 0,0033 % le soir, 3 et 6 mois (TrichoScan), n=35 | Densité 123 → 159 → 173 cheveux/cm² (+29 % et +41 %), p < 0,001 ; amélioration significative chez 54,8 à 58,1 % des patients ; étude avant-après sans contrôle, équipe liée à la formule cosmétique testée (conflit d'intérêts non lu dans le résumé) | [B, étude ouverte n=35] (PMID 23766606) |
+| Hommes, 0,1 mg par application le soir, 6 mois, ouvert, n=29 | Pas de changement significatif de densité sur la cohorte entière ; 51,7 % répondeurs (densité 119 → 156 cheveux/cm² dans ce sous-groupe) ; sous-groupe défini après coup | [B, étude ouverte n=29] (lu dans le texte intégral de la NMA, PMID 42512824) |
+| Méta-analyse en réseau 2026, hommes (23 études) | Mélatonine topique classée parmi les options hors AMM « efficaces », mais minoxidil 5 % classé premier ; les auteurs réclament de meilleurs essais comparatifs ; mélange d'essais randomisés et d'études sans contrôle | [B] (PMID 42512824) |
+| Revue 2023 | 11 études humaines, 8 positives pour la mélatonine topique ; dosages efficaces cités : 0,0033 % ou 0,1 % une fois par jour, 90 à 180 jours | [B, revue narrative] (PMID 36877877) |
+| In vitro, follicule humain | Prolifération des cellules souches du follicule avec suppression de la 5α-réductase | [D] (PMID 42441367) |
+
+- Les chiffres vont de « rien de significatif » à +41 % selon l'étude : ils viennent d'essais ouverts, de populations et de dosages différents. Aucun essai randomisé n'a comparé la mélatonine topique au minoxidil [?].
+- **Chevelure saine, prévention** : aucune donnée. Les essais incluent des patients déjà atteints. L'argument « prolonge l'anagène et protège du stress oxydatif chez un crâne sain » reste une extrapolation du mécanisme [?].
+- Revue de dermatologie esthétique 2026 : l'intérêt dans l'alopécie androgénétique est mentionné, avec une force de preuve variable selon l'indication (PMID 42435888).
+- **Tolérance topique** : un participant sur 35 et un sur 29 ont rapporté un prurit léger au site d'application ; pas d'autre effet indésirable rapporté dans les études lues (PMID 42512824).
+- **Statut** : solution cosmétique dans les études ; produit commercial français, statut CosIng et allégations non vérifiés [?]. Pas d'étude de sécurité du passage systémique à long terme ; dans l'essai chez la femme la mélatonine plasmatique reste sous le pic nocturne (PMID 14996107). Les restrictions de l'ANSES concernent les compléments oraux.
+- Pour les alternatives validées : [alopécie androgénétique](../../cheveux/conditions/alopecie-androgenetique.md), [minoxidil](../../cheveux/actifs/minoxidil.md).
 
 ## Concentrations étudiées vs concentrations vendues
 - **Ce que disent les essais** : 0,5 mg suffit pour avancer l'horloge dans le retard de phase (PMID 29912983) ; l'effet sur l'endormissement culmine vers 4 mg/j dans la méta-analyse dose-réponse (PMID 38888087) ; pas d'effet dose dans le travail posté entre 1 et 10 mg (PMID 25113164). Pas de dose conseillée ici.
@@ -138,6 +157,12 @@ Aucune fiche produit. Préférer, si un médecin l'estime utile, une forme médi
 - PMID 29912983 — Sletten TL et al., *PLoS Med* 2018.
 - PMID 25113164 — Liira J et al., *Cochrane Database Syst Rev* 2014.
 - PMID 38781520 — Nissen ER et al., *JNCI Cancer Spectr* 2024. doi:10.1093/jncics/pkae041
+- PMID 14996107 — Fischer TW et al., *Br J Dermatol* 2004. doi:10.1111/j.1365-2133.2004.05685.x
+- PMID 23766606 — Fischer TW et al., *Int J Trichology* 2012. doi:10.4103/0974-7753.111199
+- PMID 36877877 — Babadjouni A et al., *J Drugs Dermatol* 2023. doi:10.36849/JDD.6921
+- PMID 42435888 — Yiğit İK et al., *Clin Dermatol* 2026. doi:10.1016/j.clindermatol.2026.07.002
+- PMID 42441367 — He et al., 2026 (résumé non relu ici ; titre seul vérifié)
+- PMID 42512824 — Gupta AK et al., *Medicina (Kaunas)* 2026. doi:10.3390/medicina62071282
 - PMID 38063870 — Palagini L et al., *J Neurol* 2023, consensus italien. doi:10.1007/s00415-023-12112-3
 - PMID 36584862 — Nogueira HA et al., *Prog Neuropsychopharmacol Biol Psychiatry* 2023.
 - PMID 29096777 — Gringras P et al., *J Am Acad Child Adolesc Psychiatry* 2017.
