@@ -15,6 +15,7 @@ sources_verifiees: partielle
 - Je n'ai trouvé aucun essai randomisé qui freine cette résorption chez l'adulte dentu : il n'existe pas de « traitement anti-résorption du visage » prouvé [?]. Les leviers réels passent par la bouche : garder ses dents, traiter la parodontite, arrêter le tabac.
 - Après une extraction, la crête alvéolaire perd de l'os ; la préservation d'alvéole réduit la perte de largeur de 1,37 mm en moyenne, certitude faible, bénéfice à long terme non établi [A, faible certitude] (PMID 42778696).
 - Chez l'édenté, hauteurs maxillaire et mandibulaire plus basses que chez le denté [B] (PMID 37996537) ; la durée d'édentation et un RANKL salivaire élevé vont avec une résorption sévère de la crête mandibulaire [B, transversal] (PMID 41316244).
+- Hypothèse « muscle fort = os préservé » : l'épaisseur du masséter va avec plus d'os alvéolaire chez la femme dentée [B, transversal] (PMID 15485642), mais l'effet d'un entraînement n'est pas testé [?].
 - Les fillers volumisent mais ne freinent pas la résorption : aucune donnée trouvée sur l'os [?]. Voir [acide hyaluronique filler](../actes/acide-hyaluronique-filler.md).
 
 ## Mécanismes
@@ -34,6 +35,12 @@ sources_verifiees: partielle
 | Vitamine K / D / calcium sanguins | chez 54 édentés, résorption de crête corrélée négativement à la vitamine K sérique (r = −0,42), au phosphore (r = −0,32), positivement au calcium (r = 0,38), pas à la vitamine D ; corrélation, pas de supplémentation testée (PMID 42733907). Voir [vitamine K2](../../complements/actifs/vitamine-k2.md), [vitamine D](../../complements/actifs/vitamine-d.md) | [B, transversal, n=54] |
 | Orthodontie chez l'adulte âgé | proposée pour « rajeunir » le visage ; 2 cas cliniques, pas de comparaison (PMID 35437070) | [B, 2 cas] |
 | Mastication, prothèse bien ajustée | piste plausible via la charge mécanique ; qualité de la prothèse associée à la résorption sévère (PMID 41316244) ; aucun essai sur la prévention | [B, transversal] |
+
+## Muscle et charge mécanique : l'hypothèse « hypertrophie = os préservé »
+- **Squelette général** : l'entraînement en résistance ajoute un petit gain de densité (SMD 0,22 à 0,54 selon le site) chez la femme ménopausée [A, hétérogène] (PMID 32399891, 36749350), détail dans [ostéoporose](../../longevite/conditions/osteoporose-et-densite-osseuse.md). Ces essais mesurent rachis, col fémoral et hanche : le visage n'y figure pas.
+- **Os alvéolaire et masséter** : chez 62 femmes dentées (40-75 ans), l'épaisseur du masséter à l'échographie et le nombre de dents antagonistes sont des déterminants significatifs de la masse osseuse alvéolaire mandibulaire et de son épaisseur ; la densité osseuse du squelette (DMO) ne l'est pas, dans ce modèle [B, transversal, n=62] (PMID 15485642). Même équipe, 160 femmes suivies 5 ans : l'épaisseur du masséter est corrélée à l'épaisseur alvéolaire, mais le masséter n'a pas été remesuré au suivi, donc rien sur le lien entre évolution musculaire et évolution osseuse [B, thèse, n=160] (PMID 16223099).
+- **Ce qui manque** : corrélation n'est pas effet. Un masséter épais peut refléter des dents nombreuses et une bonne occlusion, qui protègent l'os pour d'autres raisons. Aucun essai randomisé d'entraînement des muscles masticateurs (gomme dure, résistance mandibulaire) avec mesure de l'os de la mâchoire ou du visage trouvé [?] ; la seule étude d'entraînement stomatognathique sortie (3 semaines, polyarthrite et spondylarthrite, n=35) mesure symptômes et ouverture buccale, pas l'os (PMID 8669235).
+- **Conséquence pratique** : l'hypothèse est biologiquement plausible (l'os répond à la charge ailleurs dans le corps) et compatible avec les données de population, mais l'effet d'un entraînement du masséter sur l'os facial reste non testé [?]. Le masséter hypertrophié a aussi un coût possible (bruxisme, douleur de l'articulation temporo-mandibulaire, élargissement du bas du visage) que cette fiche n'a pas recherché [?].
 
 ## Ostéoporose générale et mâchoire
 - Lien direct « ostéoporose du squelette ↔ résorption de la mâchoire » : la recherche PubMed ciblée (méta-analyse, revue systématique) n'a rien retourné sur ce sujet précis [?].
@@ -83,6 +90,10 @@ Dent mobile, gencive qui saigne ou recule, perte de dent récente, dentier qui b
 - PMID 40045256 — Zhang G et al., *BMC Oral Health* 2025. doi:10.1186/s12903-025-05735-7
 - PMID 42168355 — Pruthi G, *Evid Based Dent* 2026. doi:10.1038/s41432-026-01225-z (commentaire de Pereira Santos RM et al., *Oral Dis* 2026)
 - PMID 42458118 — Sampaio P et al., *Oral Maxillofac Surg* 2026. doi:10.1007/s10006-026-01602-z
+- PMID 15485642 — Jonasson G, Kiliaridis S, *Arch Oral Biol* 2004. doi:10.1016/j.archoralbio.2004.07.005
+- PMID 16223099 — Jonasson G, *Swed Dent J Suppl* 2005 (thèse, résumé relu)
+- PMID 8669235 — Tegelberg A, Kopp S, *Acta Odontol Scand* 1996. doi:10.3109/00016359609003503
+- PMID 32399891, 36749350 — voir la fiche ostéoporose
 - Références lues sur résumé uniquement (texte intégral non consulté).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
