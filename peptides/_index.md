@@ -23,6 +23,7 @@ Substances non autorisées : mécanisme, état réel des preuves, risques et alt
 - [Selank et Semax](injectables/selank-et-semax.md)
 - [MOTS-c et SS-31 (élamipretide)](injectables/mots-c-et-ss-31.md)
 - [Ocytocine intranasale](injectables/ocytocine-intranasale.md)
+- [Ocytocine + inhibiteur d'ALK5 (OT+A5i, souris âgées)](injectables/ocytocine-et-inhibiteur-alk5.md)
 - [Kisspeptine](injectables/kisspeptine.md)
 - [DSIP (delta sleep-inducing peptide)](injectables/dsip.md)
 - [LL-37 (cathélicidine humaine)](injectables/ll-37.md)

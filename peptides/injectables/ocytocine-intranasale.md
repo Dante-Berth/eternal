@@ -58,7 +58,7 @@ Risques génériques des peptides vendus sans autorisation : sous-dosage, mauvai
 ## Produits notables
 Aucun (règle 7).
 
-Voir aussi : [mélanotan et brémélanotide](melanotan-et-bremelanotide.md), [anxiété](../../sante-mentale-et-stress/conditions/anxiete.md).
+Voir aussi : [ocytocine + inhibiteur d'ALK5 (souris âgées, muscle)](ocytocine-et-inhibiteur-alk5.md), [mélanotan et brémélanotide](melanotan-et-bremelanotide.md), [anxiété](../../sante-mentale-et-stress/conditions/anxiete.md).
 
 ## Sources
 1. Fang G et al. *Alpha Psychiatry* 2026 — PMID 42694606 — [DOI](https://doi.org/10.31083/AP45322)
