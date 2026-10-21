@@ -82,6 +82,9 @@ L'exercice d'équilibre réduit les fractures liées aux chutes (RR 0,73 ; 0,56-
 - Un seul traitement de zolédronate à 56 ans en moyenne réduit encore les fractures vertébrales morphométriques à 10 ans (RR 0,56 pour deux perfusions) [B, ECR unique n=1054] (PMID 39813642).
 - Le surrisque lié au tabac disparaît presque à l'arrêt (hanche, homme : HR 1,08 chez les anciens fumeurs vs 1,73 chez les fumeurs actuels) (PMID 41779026).
 
+## Visage et mâchoire
+Résorption de l'os facial et alvéolaire : voir [résorption osseuse du visage](../../peau/conditions/resorption-osseuse-du-visage.md). Aucun lien direct ostéoporose ↔ mâchoire trouvé dans les revues lues [?].
+
 ## Quand consulter
 Fracture à faible énergie, perte de taille ou dos voûté, corticoïdes prolongés, ménopause avant 40 ans, IMC bas, chutes répétées, antécédent familial de fracture du col : consulter un médecin pour FRAX et DMO.
 

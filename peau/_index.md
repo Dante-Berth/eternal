@@ -3,6 +3,7 @@
 ## Conditions
 - [Rides, vieillissement cutané et sillons nasogéniens](conditions/rides-et-sillons-nasogeniens.md)
 - [Mode de vie et peau (sport, sommeil, tabac, soleil)](conditions/mode-de-vie-et-peau.md)
+- [Résorption osseuse du visage (orbites, maxillaire, mâchoire)](conditions/resorption-osseuse-du-visage.md)
 
 ## Actifs
 - [Rétinoïdes](actifs/retinoides.md)
