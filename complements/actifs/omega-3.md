@@ -2,10 +2,10 @@
 titre: "Oméga-3 (EPA/DHA)"
 type: actif
 categorie: complements
-cibles: [coeur-metabolisme, cerveau]
+cibles: [coeur-metabolisme, cerveau, muscle-os, hormones-sexualite, longevite]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-08
+derniere_maj: 2026-10-22
 sources_verifiees: partielle
 ---
 # Oméga-3 (EPA/DHA)
@@ -15,6 +15,9 @@ sources_verifiees: partielle
 - **Fibrillation atriale** : risque augmenté de 25 %, et de 49 % au-delà de 1 g/j, dans les grands essais cardiovasculaires [A] (PMID 34612056). C'est le principal risque documenté.
 - **Saignement** : pas d'augmentation globale (11 ECR, 120 643 patients) ; seulement avec l'EPA purifié à forte dose (+0,6 % en absolu) [A] (PMID 38742535).
 - **Cognition (≥ 40 ans)** : gain au MMSE minime, effet 0,16 (IC 0,01–0,32) [A] (PMID 41010527). **Récupération musculaire** : méta-analyses discordantes [A, contradictoire].
+- **Masse et force musculaires (adulte sain)** : effet nul ou minuscule. Masse SMD 0,07 (IC −0,02 à 0,17), force SMD 0,12 (IC 0,006–0,24) [A] (PMID 36811583) ; méta-analyse 2026 : rien de net sur la masse maigre ni la force, certitude très faible [A] (PMID 42735611).
+- **Testostérone** : un seul ECR chez l'homme (secondaire, 22 hommes en surpoids, 12 semaines) trouve une hausse [B] (PMID 33221700) ; aucune méta-analyse chez l'homme [?].
+- **Longévité** : pas d'effet sur la mortalité totale [A] (PMID 32114706) ; horloges épigénétiques ralenties de ~3 mois sur 3 ans (post hoc, 777 personnes) [B] (PMID 39900648) ; longueur des télomères inchangée [B] (PMID 40409468).
 - **Qualité des capsules** : en France, 20 compléments analysés respectent les seuils d'oxydation et presque tous leur teneur déclarée [B] (PMID 36291569) ; ailleurs, des produits très oxydés ont été trouvés (PMID 25604397).
 - **Statut** : complément alimentaire, ou médicament (Omacor, sans ordonnance, pour l'hypertriglycéridémie ; Vazkepa, EPA purifié, prévention cardiovasculaire).
 
@@ -55,6 +58,36 @@ Voir [déclin cognitif](../../cerveau/conditions/declin-cognitif-et-neurodegener
 
 Voir [récupération musculaire](../../recuperation/conditions/recuperation-musculaire.md).
 
+### Masse et force musculaires
+| Indication | Preuve |
+|---|---|
+| Adultes sains, jeunes et âgés (14 études, 1 443 personnes) | [A] masse musculaire SMD 0,07 (IC −0,02 à 0,17, n.s.), fonction SMD 0,03 (n.s.), force SMD 0,12 (IC 0,006–0,24) : « très petite » ; pas d'effet de la dose (< ou ≥ 2 g/j), de l'âge ni de la musculation associée ; risque de biais global élevé (PMID 36811583) |
+| Adultes sains sans obésité, mise à jour 2026 (4 études masse maigre, 8 force) | [A] masse maigre SMD 0,26 (IC −1,14 à 1,66), force SMD −0,02 (IC −0,38 à 0,34) ; certitude très faible, preuve jugée insuffisante (PMID 42735611) |
+| Personnes âgées, force de préhension (5 ECR, 488 personnes) | [A, fragile] SMD 0,61 (IC −0,05 à 1,27, n.s.), I² = 90 % ; masse du quadriceps augmentée dans 3 études, résultats mixtes sur la masse corporelle maigre (PMID 37630768) |
+| Sarcopénie ou risque de sarcopénie (NMA de 16 ECR) | [A, fragile] > 2,5 g/j : force du haut du corps SMD 1,68 (IC 0,03–3,33) et fonction des jambes SMD 0,73 (IC 0,16–1,30) ; **aucun gain de masse musculaire, de masse grasse ni de poids** ; IC très larges (PMID 37442370) |
+| Synthèse des protéines musculaires (8 ECR) | [A] aucun effet sur la synthèse musculaire (SMD 0,03, IC −0,35 à 0,40) ; hausse de la synthèse protéique corps entier (3 études, SMD 0,51, IC 0,12–0,90), sans traduction mesurée en muscle (PMID 38777807) |
+
+Conclusion : pas de preuve qu'un complément d'oméga-3 fasse prendre du muscle chez un adulte sain qui s'entraîne [A]. L'effet éventuel sur la force est de l'ordre du bruit ; la piste la moins faible est la personne âgée ou sarcopénique à forte dose (> 2,5 g/j), où la dose entre dans la zone de risque de fibrillation atriale (voir Sécurité). Voir [créatine](creatine.md) et [hypertrophie : volume, fréquence, proximité de l'échec](../../mode-de-vie/sport/hypertrophie-volume-frequence-et-proximite-de-lechec.md) pour des leviers mieux établis.
+
+### Testostérone
+| Indication | Preuve |
+|---|---|
+| Hommes en surpoids ou obèses, huile de poisson riche en DHA (860 mg DHA + 120 mg EPA/j, 12 semaines ; analyse secondaire d'un ECR, 22 hommes) | [B] testostérone totale augmentée après ajustement (âge, IMC, valeur initiale), liée à l'élévation d'EPA/DHA érythrocytaire et à la baisse de l'insulinémie ; aucun effet chez les femmes ; les auteurs demandent un essai plus grand (PMID 33221700) |
+| Hommes jeunes sains (1 679 Danois, transversale) | [B] prise d'huile de poisson ≥ 60 jours : volume du testicule +1,5 mL, FSH −20 %, LH −16 % ; testostérone non rapportée dans le résumé comme différente ; association, pas causalité (PMID 31951274) |
+| Femmes avec SOPK (8 essais, 298 femmes) | [A] testostérone totale −0,19 nmol/L, limite de la significativité (IC −0,39 à 0,00) : l'inverse d'une hausse, mais population sans rapport avec l'homme sain (PMID 27077458) |
+| Rat, tamoxifène | [C] les oméga-3 atténuent la baisse de testostérone induite par le tamoxifène (PMID 40528104) |
+
+Conclusion : pas de preuve qu'un complément fasse monter la testostérone d'un homme en bonne santé [?]. Le seul signal humain est un petit essai chez des hommes en surpoids, où la hausse passe probablement par la baisse de l'insulinorésistance (corrélation rapportée, pas démontrée comme causale). Voir [baisse de libido et testostérone](../../sexualite/conditions/baisse-libido-homme-et-testosterone.md) et [testostérone](../../sexualite/actifs/testosterone.md).
+
+### Longévité et vieillissement
+| Indication | Preuve |
+|---|---|
+| Mortalité totale | [A] RR 0,97 (IC 0,93–1,01) : pas d'effet (PMID 32114706) |
+| Horloges épigénétiques (DO-HEALTH, 777 participants ≥ 70 ans, 1 g/j d'oméga-3 marins, 3 ans) | [B] analyse post hoc : l'oméga-3 seul ralentit PhenoAge, GrimAge2 et DunedinPACE ; effets de 0,16 à 0,32 unité (2,9 à 3,8 mois sur 3 ans) ; cumul additif avec vitamine D et exercice sur PhenoAge seulement (PMID 39900648) |
+| Longueur des télomères (VITAL Telomere) | [B] aucun effet à 2 ou 4 ans (PMID 40409468) ; voir [télomères](../../longevite/conditions/telomeres.md) |
+
+Conclusion : l'allégation « anti-âge » repose sur un résultat post hoc, d'amplitude de quelques mois, sur des horloges dont la valeur prédictive en tant que critère d'intervention n'est pas établie [?]. Aucun essai ne montre une vie plus longue [A]. Voir [auto-expérimentation](../../longevite/protocoles/auto-experimentation.md).
+
 ### Peau et cheveux
 - Rides : aucune donnée trouvée [?] (voir [alimentation et peau](../../peau/actifs/alimentation.md)).
 - Chute de cheveux chez la femme : seul essai repéré, un complément oméga 3&6 + antioxydants (essai randomisé contre témoin, 120 femmes, 6 mois), première autrice salariée des Laboratoires Innéov, fabricant [B] (PMID 25573272) ; voir [alimentation et cheveux](../../cheveux/actifs/alimentation.md).
@@ -88,6 +121,9 @@ Voir [récupération musculaire](../../recuperation/conditions/recuperation-musc
 ## Mythes marketing démontés
 - **« Les oméga-3 protègent le cœur »** : pas d'effet sur la mortalité ni les événements cardiovasculaires dans la revue Cochrane [A] (PMID 32114706). L'allégation UE « fonction cardiaque normale » (250 mg/j) est une allégation nutritionnelle, pas une preuve de prévention.
 - **« Plus la dose est forte, mieux c'est »** : le risque de fibrillation atriale augmente avec la dose (+11 % par gramme) [A] (PMID 34612056), sans gain cardiovasculaire dose-dépendant chez le sujet sans maladie [A] (PMID 32114706).
+- **« Les oméga-3 font prendre du muscle »** : masse musculaire SMD 0,07, non significative chez l'adulte sain [A] (PMID 36811583) ; les gains de force des méta-analyses sont très petits ou non significatifs [A] (PMID 36811583, 42735611).
+- **« Les oméga-3 boostent la testostérone »** : un seul petit ECR (22 hommes en surpoids) [B] (PMID 33221700) ; rien chez l'homme sain [?].
+- **« Les oméga-3 ralentissent le vieillissement »** : −3 mois sur des horloges épigénétiques en 3 ans, post hoc [B] (PMID 39900648), et aucun effet sur la mortalité [A] (PMID 32114706).
 - **« Les oméga-3 coupent les courbatures »** : −0,93/10, sous le seuil clinique [A, faible qualité] (PMID 32382573).
 
 ## Produits notables
@@ -121,6 +157,17 @@ Voir aussi : [poissons gras, oméga-3 alimentaires et mercure](../../mode-de-vie
 - PMID 41891174 — Li Z, Zhang B, *FASEB J* 2026 (inflammation et récupération). doi:10.1096/fj.202504783R
 - PMID 42124047 — Yaghoobi E et al., *Nutrients* 2026 (douleur, fonction, marqueurs de dommage). doi:10.3390/nu18091447
 - PMID 32382573 — Lv ZT et al., *Biomed Res Int* 2020 (courbatures après effort excentrique). doi:10.1155/2020/8062017
+- PMID 36811583 — Santo André HC et al., *Adv Nutr* 2023 (force, masse, fonction). doi:10.1016/j.advnut.2022.11.005
+- PMID 42735611 — Silva AMF et al., *Nutrition* 2026 (masse maigre et force chez l'adulte sain). doi:10.1016/j.nut.2026.113378
+- PMID 37630768 — Timraz M et al., *Nutrients* 2023 (force chez les personnes âgées). doi:10.3390/nu15163579
+- PMID 37442370 — Tseng PT et al., *Ageing Res Rev* 2023 (sarcopénie, NMA). doi:10.1016/j.arr.2023.102014
+- PMID 38777807 — Therdyothin A et al., *Nutr Rev* 2025 (synthèse protéique). doi:10.1093/nutrit/nuae055
+- PMID 33221700 — Abbott K et al., *Prostaglandins Leukot Essent Fatty Acids* 2020 (DHA et testostérone, hommes en surpoids). doi:10.1016/j.plefa.2020.102204
+- PMID 31951274 — Jensen TK et al., *JAMA Netw Open* 2020 (huile de poisson et fonction testiculaire). doi:10.1001/jamanetworkopen.2019.19462
+- PMID 27077458 — Hajishafiee M et al., *Horm Metab Res* 2016 (SOPK, androgènes). doi:10.1055/s-0042-105288
+- PMID 40528104 — Odetayo AF et al., *Psychopharmacology* 2025 (rat, tamoxifène). doi:10.1007/s00213-025-06836-5
+- PMID 39900648 — Bischoff-Ferrari HA et al., *Nat Aging* 2025 (DO-HEALTH, horloges épigénétiques). doi:10.1038/s43587-024-00793-y
+- PMID 40409468 — Zhu H et al., *Am J Clin Nutr* 2025 (VITAL Telomere, voir fiche télomères).
 - PMID 25573272 — Le Floc'h C et al., *J Cosmet Dermatol* 2015 (complément et chute de cheveux chez la femme). doi:10.1111/jocd.12127
 - BDPM, OMACOR 1000 mg capsule molle (composition, statut, RCP), consulté le 2026-10-03.
 - HAS, avis VAZKEPA (icosapent éthyl), consulté le 2026-10-03 ; EMA, EPAR Vazkepa, consulté le 2026-10-03.
