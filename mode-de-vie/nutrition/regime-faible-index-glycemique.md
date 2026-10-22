@@ -17,6 +17,12 @@ sources_verifiees: partielle
 - **Enfants en surpoids : aucun effet** sur poids, IMC ou paramètres métaboliques, 11 essais, 634 enfants [A] (PMID 37761441).
 - **Effet sur le poids dans une revue parapluie** : preuve forte pour le faible IG (SMD −0,66) chez les adultes avec facteur de risque CV [A] (PMID 39599660), mais la revue parapluie générale juge la preuve « faible » [A] (PMID 32059053).
 
+## Variantes et contenu
+- **Index glycémique (IG)** : mesure de la réponse glycémique à un aliment ; **charge glycémique (CG)** : tient aussi compte de la quantité de glucides consommée (PMID 34348965). Les essais testent soit un faible IG (8 sur 10 chez les femmes avec SOPK), soit une faible CG (2 sur 10) (PMID 32805007).
+- **Seuils d'IG (bas, moyen, haut)** : non précisés dans les résumés lus [?].
+- **Aliments** (légumineuses, avoine, céréales intactes, la plupart des légumes : IG bas ; pain blanc, riz blanc, pommes de terre : IG plus haut) : description courante, non sourcée par les résumés lus [?]. Voir [légumineuses](legumineuses.md), [céréales complètes vs raffinées](cereales-completes-et-raffinees.md), [pomme de terre et frites](pomme-de-terre-et-frites.md), [riz](riz-blanc-complet-et-arsenic.md).
+- **Témoin** : régime à IG/CG plus élevé (PMID 34348965) ; teneur en glucides et en fibres des deux bras : non détaillée dans les résumés lus [?].
+
 ## Mécanisme
 Non revérifié [?].
 
