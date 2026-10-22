@@ -16,6 +16,14 @@ sources_verifiees: partielle
 - **Os** : risque de fracture de hanche plus élevé chez les végans (HR 2,31) et un peu plus chez les végétariens (HR 1,25) [B, cohorte unique] (PMID 33222682).
 - **Vitamine B12 : supplémentation indispensable chez les végans** ; sans elle, déficit fonctionnel [A] (PMID 39373282).
 
+## Variantes et contenu
+- **Quatre groupes dans la cohorte EPIC-Oxford** : mangeurs de viande, mangeurs de poisson, végétariens, végans ; 29 380, 8 037, 15 499 et 1 982 personnes au départ (PMID 33222682). Le groupe « poisson » (pescétariens) n'est ni végétarien ni végan : à ne pas confondre.
+- **Végétarien** : sans viande. Le traitement des œufs, laitages et poisson varie selon les études et n'est pas détaillé dans les résumés lus [?].
+- **Végan (végétalien)** : régime sans produit animal. Les végans ont les apports les plus bas en B12, calcium et iode (PMID 35010904).
+- **Régime « à base de plantes » (plant-based)**, flexitarien, végétarisme partiel : définitions non uniformes, non couverts par les résumés lus [?].
+- **Essais** : les régimes végans testés durent ≥ 12 semaines et n'ont pas les mêmes calories ni macronutriments que le témoin ; l'effet peut venir de la composition, pas du seul retrait des produits animaux (PMID 35672940).
+- **Qualité des aliments végétaux** (complets ou raffinés, transformés ou non) : non isolée dans les résumés lus [?].
+
 ## Mécanisme
 Non revérifié [?]. Les revues décrivent des différences d'apport (plus de fibres, folates, vitamine C, magnésium ; moins de B12, EPA/DHA, iode, calcium) sans prouver quel facteur explique l'effet (PMID 35010904).
 
