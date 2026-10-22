@@ -16,6 +16,11 @@ sources_verifiees: partielle
 - **Pas de test à long terme sur événements ni mortalité en essai randomisé** dans les résumés lus [?].
 - **Définition** : régime fondé sur les aliments traditionnels nordiques ; les composants exacts et les scores d'adhésion varient d'une étude à l'autre et ne figurent pas dans les résumés lus [?].
 
+## Variantes et contenu
+- **Définition** : régime fondé sur les aliments traditionnels nordiques réputés sains (PMID 36008559). La liste d'aliments et les scores d'adhésion varient entre études ; non détaillés dans les résumés lus [?].
+- **Deux types de données** : cohortes qui mesurent l'adhésion à un score nordique (32 cohortes) et essais qui fournissent un régime nordique (15 ECR) (PMID 41094311). Les deux ne mesurent pas la même chose.
+- **Contenu probable** (céréales complètes, poissons, baies, légumes racines, huile de colza) : description courante, non sourcée par les résumés lus [?]. Pour les aliments voisins, voir [seigle et orge](seigle-et-orge.md), [avoine](avoine-et-beta-glucanes.md), [baies](baies-myrtilles-et-anthocyanes.md), [poissons gras](poissons-gras-omega-3-et-mercure.md).
+
 ## Mécanisme
 Non revérifié [?].
 
