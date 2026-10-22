@@ -16,6 +16,12 @@ sources_verifiees: partielle
 - **Aucune donnée d'événements ni de mortalité** dans le résumé lu : il s'agit de marqueurs [?].
 - **Durée et adhésion** : essais d'au moins 3 semaines ; tenue à long terme non relue [?].
 
+## Variantes et contenu
+- **Quatre composants** : noix, protéines végétales, fibres visqueuses, stérols végétaux (PMID 29807048).
+- **Base de comparaison** : régime NCEP Step II (régime classique pauvre en graisses saturées et cholestérol) ; le Portfolio s'ajoute à ce fond (PMID 29807048). L'effet mesuré est donc celui des composants en plus d'un régime déjà sain.
+- **Quantités journalières de chaque composant** : non extraites du résumé lu [?]. Voir [noix](noix-et-fruits-a-coque.md), [avoine](avoine-et-beta-glucanes.md), [légumineuses](legumineuses.md).
+- **Protéines végétales** : les protéines de légumineuses extraites (≈ 35 g/j) baissent aussi le LDL (PMID 39519598) ; les sources utilisées dans les essais du Portfolio : non précisées [?].
+
 ## Mécanisme
 Non revérifié [?]. Le régime additionne des mécanismes distincts (fibres visqueuses, stérols, protéines végétales, noix).
 
