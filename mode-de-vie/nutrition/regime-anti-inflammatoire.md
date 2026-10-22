@@ -16,6 +16,12 @@ sources_verifiees: partielle
 - **Force de la preuve** : sur 38 critères, un seul de preuve « convaincante » (infarctus du myocarde) ; mortalité toute cause et cancers « très suggestifs » ; la majorité en preuve faible [B] (PMID 33873204).
 - **Aucun essai randomisé** dans les résultats lus qui montre qu'abaisser le DII diminue les événements [?].
 
+## Variantes et contenu
+- **Ce n'est pas un régime unique** : le DII (*Dietary Inflammatory Index*) est un score du potentiel inflammatoire de l'alimentation ; un score élevé = alimentation « pro-inflammatoire » (PMID 35524691, 33873204).
+- **Aliments et nutriments scorés** : liste exacte et pondérations non extraites des résumés lus [?].
+- **Version « diète à faire »** (méditerranéen, riche en végétaux, poisson, huile d'olive ; peu de sucres, ultra-transformés, alcool) : description courante ; les essais randomisés d'un tel régime sur des marqueurs inflammatoires ne sont pas relus ici [?]. Voir [méditerranéen](regime-mediterraneen.md).
+- **Études** : cohortes et cas-témoins, pas d'essai ; les cas-témoins fournissent une preuve plus faible (PMID 34176394).
+
 ## Mécanisme
 Non revérifié [?]. Le DII est construit à partir d'effets de nutriments sur des marqueurs inflammatoires dans la littérature ; la validité de ce mécanisme et son lien avec les événements cliniques ne sont pas démontrés par les résumés lus [?].
 
