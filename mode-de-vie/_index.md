@@ -20,6 +20,7 @@ Leviers transversaux, qui servent toutes les catégories. Trois fiches de synth�
 - [Régime DASH](nutrition/regime-dash.md)
 - [Régime MIND](nutrition/regime-mind.md)
 - [Régimes végétarien et végétalien](nutrition/regime-vegetarien-vegetalien.md)
+- [Régime cétogène et pauvre en glucides](nutrition/regime-cetogene-et-pauvre-en-glucides.md)
 
 ## Nutrition : aliments
 Café et thé : voir [caféine](../cerveau/actifs/cafeine.md) et [thé et santé](../complements/actifs/the-et-sante.md).
