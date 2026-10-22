@@ -22,6 +22,7 @@ Leviers transversaux, qui servent toutes les catégories. Trois fiches de synth�
 - [Régimes végétarien et végétalien](nutrition/regime-vegetarien-vegetalien.md)
 - [Régime cétogène et pauvre en glucides](nutrition/regime-cetogene-et-pauvre-en-glucides.md)
 - [Régime paléolithique](nutrition/regime-paleo.md)
+- [Régime carnivore](nutrition/regime-carnivore.md)
 
 ## Nutrition : aliments
 Café et thé : voir [caféine](../cerveau/actifs/cafeine.md) et [thé et santé](../complements/actifs/the-et-sante.md).
