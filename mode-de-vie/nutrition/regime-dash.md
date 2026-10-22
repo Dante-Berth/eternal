@@ -16,6 +16,12 @@ sources_verifiees: partielle
 - **Bénéfices métaboliques annexes** chez des patients atteints de maladies chroniques : poids −1,59 kg, LDL −3,53 mg/dl, pas d'effet sur la glycémie ni la CRP [A] (PMID 34353704).
 - **Aucune donnée de mortalité ou d'événements** dans les résumés lus : ce sont des marqueurs, pas des résultats cliniques [?].
 
+## Variantes et contenu
+- **Contenu** : fruits, légumes, produits laitiers allégés, peu de sel (description reprise de la fiche [tension artérielle](../../cardio-metabolique/conditions/tension-arterielle.md) du dépôt). Quantités par portion et listes d'aliments exclus : non extraites des résumés lus [?].
+- **Variante sodium** : les essais regroupés comparent des apports en sodium > 2 400 mg/j et ≤ 2 400 mg/j ; l'effet sur la systolique est plus net quand le sodium est > 2 400 mg/j (PMID 32330233).
+- **Poids** : −1,59 kg dans une méta-analyse de patients atteints de maladies chroniques (PMID 34353704). Si les essais prescrivaient un régime hypocalorique, et la part du poids dans l'effet sur la tension : non précisés dans les résumés lus [?].
+- **Témoin** : « régime témoin » ou autres régimes structurés selon les essais ; la définition varie, avec une hétérogénéité forte (PMID 42492868).
+
 ## Mécanisme
 Non revérifié [?]. Le régime est riche en fruits, légumes, laitages allégés et pauvre en sel ; l'effet est attribué à l'ensemble (potassium, magnésium, calcium, moins de sodium). Un résumé relu rapporte une hausse de la kaliurèse et une baisse de la natriurèse sous DASH (PMID 42492868).
 
