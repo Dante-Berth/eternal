@@ -28,6 +28,7 @@ Leviers transversaux, qui servent toutes les catégories. Trois fiches de synth�
 - [Régime anti-inflammatoire et indice inflammatoire alimentaire (DII)](nutrition/regime-anti-inflammatoire.md)
 - [Régime à faible index glycémique](nutrition/regime-faible-index-glycemique.md)
 - [Régime Portfolio (cholestérol)](nutrition/regime-portfolio.md)
+- [Régimes : comparatif et classement des preuves](nutrition/regimes-comparatif.md)
 
 ## Nutrition : aliments
 Café et thé : voir [caféine](../cerveau/actifs/cafeine.md) et [thé et santé](../complements/actifs/the-et-sante.md).
