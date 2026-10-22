@@ -14,6 +14,9 @@ Leviers transversaux, qui servent toutes les catégories. Trois fiches de synth�
 - [Régime méditerranéen](nutrition/regime-mediterraneen.md)
 - [Prise de masse : surplus calorique, recomposition, protéines et déficit](nutrition/prise-de-masse-surplus-calorique-et-recomposition.md)
 
+## Nutrition : régimes
+- [Régime méditerranéen](nutrition/regime-mediterraneen.md)
+
 ## Nutrition : aliments
 Café et thé : voir [caféine](../cerveau/actifs/cafeine.md) et [thé et santé](../complements/actifs/the-et-sante.md).
 - [Huile d'olive vierge extra](nutrition/huile-olive-vierge-extra.md)
