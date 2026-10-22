@@ -16,6 +16,12 @@ sources_verifiees: partielle
 - **Données anciennes** : la plupart des enquêtes alimentaires datent de 1980-1990. Les auteurs demandent une cohorte qui reflète l'alimentation actuelle [B].
 - **Aucun essai randomisé** du régime japonais dans les résultats lus [?].
 
+## Variantes et contenu
+- **Deux niveaux d'analyse** : le régime japonais comme score de conformité (9 études, 469 190 pers.) et des aliments japonais caractéristiques pris un à un (49 études, 2 668 238 pers.) (PMID 35631146).
+- **Aliments associés à moins de décès CV** : légumes, fruits, poisson, thé vert, lait et produits laitiers, fibres, protéines végétales ; **sel** associé à plus de décès (PMID 35631146).
+- **Composition d'un repas « japonais »** (riz, soja, algues, poisson, légumes, miso) : description courante, non extraite des résumés lus [?]. Riz : voir [riz et arsenic](riz-blanc-complet-et-arsenic.md).
+- **Régime d'Okinawa**, bento, washoku : non recherchés [?].
+
 ## Mécanisme
 Non revérifié [?].
 
