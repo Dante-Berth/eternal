@@ -15,8 +15,13 @@ sources_verifiees: partielle
 - **Les cohortes sont plus flatteuses** : moins de cancers et de mortalité toute cause/CV, pas de lien net avec l'HTA ou les maladies CV, hétérogénéité forte et biais de publication [B] (PMID 42135789).
 - **Limite de l'essai** : le groupe témoin suivait aussi une restriction calorique légère et un accompagnement à la perte de poids, et les deux groupes se sont améliorés. L'essai ne dit donc pas que MIND ne vaut rien, il dit qu'il ne fait pas mieux qu'un régime témoin encadré [B].
 
+## Variantes et contenu
+- **Hybride** du régime méditerranéen et du DASH, modifié pour inclure des aliments supposés associés à moins de démence (PMID 37466280). Liste exacte des groupes d'aliments et quantités : non extraites des résumés lus [?]. Détails par aliment : [baies](baies-myrtilles-et-anthocyanes.md), [légumes verts à feuilles](legumes-verts-a-feuilles.md), [noix](noix-et-fruits-a-coque.md), [huile d'olive](huile-olive-vierge-extra.md).
+- **Version testée** : MIND avec légère restriction calorique et accompagnement à la perte de poids, comparée à un régime témoin avec la même restriction (PMID 37466280). On ne sait donc pas ce que donne MIND sans restriction.
+- **Cohortes** : probablement un score de conformité au MIND plutôt qu'une prescription ; non relu dans le résumé de PMID 42135789 [?].
+
 ## Mécanisme
-Non revérifié [?]. MIND est un hybride méditerranéen-DASH qui ajoute des aliments associés en observationnel à moins de démence (légumes verts à feuilles, baies) (PMID 37466280).
+Non revérifié [?]. MIND est un hybride méditerranéen-DASH incluant des aliments supposés protecteurs contre la démence (PMID 37466280) ; lesquels exactement : voir « Variantes et contenu ».
 
 ## Preuves par indication
 
