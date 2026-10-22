@@ -31,6 +31,7 @@ sources_verifiees: partielle
 | Paléo | marqueurs améliorés, petits essais | [A, faible certitude] | [fiche](regime-paleo.md) |
 | Anti-inflammatoire (DII) | cohortes, +1 point = +4 % de mortalité | [B] | [fiche](regime-anti-inflammatoire.md) |
 | Low-FODMAP | symptômes du SII | [A] | [fiche](regime-low-fodmap.md) |
+| Hyperprotéiné | muscle : plafond ~1,6 g/kg/j ; reins sains : pas de lésion sur courte durée | [A] | [fiche](regime-hyperproteine.md) |
 | Carnivore | enquête autodéclarée uniquement | [B] | [fiche](regime-carnivore.md) |
 
 ## Preuves
@@ -46,7 +47,7 @@ Les deux revues portent sur des marqueurs (poids, tension, lipides), pas sur des
 - « Le régime X est prouvé par la science » : demander toujours ce qui a été mesuré (marqueur ou événement), sur qui, face à quel témoin.
 
 ## Limites
-Je n'ai pas lu les articles sources de ces deux revues. Hyperprotéiné général, Atkins, Weight Watchers, régimes commerciaux et jeûne : le jeûne est dans [jeûne intermittent](jeune-intermittent-et-restriction-calorique.md) ; les autres non recherchés [?].
+Je n'ai pas lu les articles sources de ces deux revues. Atkins, Weight Watchers et régimes commerciaux : non recherchés. Le jeûne est dans [jeûne intermittent](jeune-intermittent-et-restriction-calorique.md) ; l'hyperprotéiné dans sa [fiche](regime-hyperproteine.md) [?].
 
 Statut réglementaire : sans objet.
 
