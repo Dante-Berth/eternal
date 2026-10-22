@@ -16,6 +16,12 @@ sources_verifiees: partielle
 - **Sclérose en plaques** : réduction de fatigue (SMD −1,27) mais crédibilité de la preuve « très faible » (PMID 36257717) [A, certitude très faible].
 - **Aucune donnée d'événements cliniques** (infarctus, mortalité, cancer) trouvée [?].
 
+## Variantes et contenu
+- **Principe courant** : viandes maigres, poissons, œufs, légumes, fruits, noix, graines ; sans céréales, légumineuses, laitages, sucres ajoutés ni produits transformés. Description courante, non sourcée par les résumés lus [?] ; les méta-analyses n'en donnent pas la définition (PMID 33492173, 36257717).
+- **Hétérogénéité** : les régimes témoins des 10 essais ne sont pas détaillés dans le résumé (PMID 33492173), et la rigueur de la « version paléo » d'un essai à l'autre non plus [?].
+- **Dans la sclérose en plaques** : le paléo est comparé à des régimes low-fat, méditerranéen, cétogène, anti-inflammatoire, jeûne, restriction calorique et habituel dans une méta-analyse en réseau (PMID 36257717). Contenu précis de chaque bras : non extrait [?].
+- **Écart avec le carnivore** : le paléo garde les végétaux ; voir [carnivore](regime-carnivore.md).
+
 ## Mécanisme
 Non revérifié [?]. Le régime exclut céréales, légumineuses, laitages, sucres ajoutés et ultra-transformés ; difficile de dire si l'effet vient de ce qui est retiré (transformés, sucre) ou du retrait de groupes d'aliments par ailleurs associés à des bénéfices (légumineuses, céréales complètes : voir [légumineuses](legumineuses.md), [céréales complètes](cereales-completes-et-raffinees.md)).
 
