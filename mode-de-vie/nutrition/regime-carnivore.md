@@ -15,6 +15,11 @@ sources_verifiees: partielle
 - **Enquête, 2 029 adultes** (≥ 6 mois de régime) : amélioration de santé déclarée (95 %), peu d'effets indésirables déclarés (< 1 % à 5,5 %), mais **LDL moyen à 172 mg/dL** chez le sous-groupe qui a déclaré ses lipides [B, autodéclaré] (PMID 34934897).
 - **Biais de sélection évident** : répondants recrutés sur les réseaux sociaux, motivés (93 % pour raisons de santé), qui ont tenu le régime ; ceux qui ont abandonné ou ont eu des problèmes ne sont pas dans l'échantillon [B].
 
+## Variantes et contenu
+- **Définition de l'enquête** : régime fondé sur les aliments d'origine animale, excluant la plupart ou la totalité des aliments végétaux (PMID 34934897).
+- **Ce que mangent les répondants** : 85 % de la viande rouge au moins une fois par jour ; moins de 10 % des légumes, fruits ou céréales plus d'une fois par mois ; 37 % sans supplément vitaminique (PMID 34934897).
+- **Déclinaisons** (viande rouge seule, avec œufs et laitages, avec poisson, avec quelques végétaux) : non détaillées dans le résumé lu [?]. Le régime n'a pas de définition standard ; les répondants s'auto-identifient comme carnivores.
+
 ## Mécanisme
 Non revérifié [?]. Régime fondé sur les aliments d'origine animale, sans la plupart des végétaux ; on s'attend à une forte restriction en glucides et fibres, comme un cétogène mais sans cadre médical.
 
