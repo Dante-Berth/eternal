@@ -16,6 +16,13 @@ sources_verifiees: partielle
 - **Ce n'est pas un régime à vie** : phase d'éviction, réintroduction et personnalisation, sous l'égide d'un diététicien ; les essais n'ont pas étudié la réintroduction [A, limite] (PMID 34376515).
 - **Hors SII** : amélioration des symptômes fonctionnels dans les MICI, pas de bénéfice net dans le reflux ; hétérogénéité forte, pas de méta-analyse [B] (PMID 40573159).
 
+## Variantes et contenu
+- **FODMAP** : *fermentable oligosaccharides, disaccharides, monosaccharides and polyols* (PMID 34376515, 28846594).
+- **Trois phases en pratique** : éviction, réintroduction, personnalisation. Les essais regroupés portent sur l'éviction et n'ont pas étudié la réintroduction (PMID 34376515) ; l'accompagnement par un diététicien est recommandé en 2e ligne par la BDA (PMID 27272325).
+- **Comparateurs des essais** : régime habituel, conseils BDA/NICE (alimentation saine), régime riche en FODMAP, régime « traditionnel » (PMID 34376515, 28846594). La définition du témoin varie, ce qui explique une partie de l'hétérogénéité.
+- **Durée des essais** : 3 à 12 semaines (PMID 40573159).
+- **Listes d'aliments** (blé, oignon, ail, légumineuses, certains fruits, polyols) : description courante, non extraite des résumés lus [?]. Voir [légumineuses](legumineuses.md), [ail et oignon](ail-et-oignon.md).
+
 ## Mécanisme
 Non revérifié [?]. Réduction des glucides fermentescibles (oligosaccharides, disaccharides, monosaccharides, polyols) qui peuvent déclencher ou aggraver les symptômes du SII (PMID 28846594).
 
