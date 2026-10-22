@@ -17,6 +17,13 @@ sources_verifiees: partielle
 - **Cancer** : aucune preuve d'un bénéfice comme traitement adjuvant [A, faible certitude] (PMID 33918992).
 - **Aucune donnée d'événements cliniques à long terme** (infarctus, mortalité) dans les résumés lus [?].
 
+## Variantes et contenu
+- **Cétogène très pauvre en glucides (VLCKD)** : ≤ 50 g de glucides/j dans la méta-analyse de long terme (PMID 23651522). **Attention à l'acronyme** : dans la revue parapluie, « VLCKD » désigne un cétogène **très hypocalorique** (very low-calorie ketogenic diet) et « K-LCHF » un cétogène pauvre en glucides et riche en graisses (PMID 37231411). Les deux ne sont pas interchangeables : le VLCKD hypocalorique ne perd pas de masse musculaire chez l'adulte en surpoids, le K-LCHF en perd chez le sujet sain (PMID 37231411).
+- **Variantes médicales dans l'épilepsie** : cétogène classique 4:1 (graisses/glucides + protéines), 3:1, cétogène aux triglycérides à chaîne moyenne (MCT), régime Atkins modifié (MAD, plus souple) (PMID 32588435). Chez les adultes, c'est surtout le MAD qui est testé (PMID 32588435).
+- **Cétogène en soutien d'un traitement anticancer (LCKD)** : « low-carbohydrate ketogenic diet » dans 6 essais (PMID 33918992).
+- **Pauvre en glucides sans cétose** : les seuils (grammes ou % de l'énergie) varient selon les essais et ne sont pas détaillés dans les résumés lus [?].
+- **Aliments autorisés** : viandes, poissons, œufs, graisses, légumes pauvres en amidon ; pain, pâtes, riz, sucre limités ou exclus. Description courante, non sourcée par les résumés lus [?]. Les corps cétoniques en complément (cétones exogènes) sont un autre sujet : [cétones exogènes et MCT](../../complements/actifs/cetones-exogenes-et-mct.md).
+
 ## Mécanisme
 Non revérifié [?]. Restriction de glucides (cétogène : ≤ 50 g/j dans la méta-analyse citée) jusqu'à produire des corps cétoniques. Distinguer du régime et des [cétones exogènes et MCT](../../complements/actifs/cetones-exogenes-et-mct.md).
 
