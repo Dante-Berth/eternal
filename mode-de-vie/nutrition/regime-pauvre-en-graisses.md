@@ -16,6 +16,12 @@ sources_verifiees: partielle
 - **Ce qui compte, c'est par quoi on remplace** : graisses polyinsaturées ou glucides semblent utiles ; monoinsaturés incertains [A] (PMID 32428300).
 - **« Low-fat » n'est pas un label de santé** : un régime pauvre en graisses riche en sucres et farines raffinées n'est pas couvert par ces résultats [?].
 
+## Variantes et contenu
+- **Définition d'un régime pauvre en graisses (LFD)** : < 30 % de l'énergie sous forme de graisses, avec restriction énergétique, dans la méta-analyse comparant cétogène et low-fat (PMID 23651522). Ce seuil n'est pas universel ; les autres revues ne le détaillent pas dans leurs résumés [?].
+- **Pauvre en graisses ≠ pauvre en graisses saturées** : les essais de la Cochrane portent sur la réduction des graisses saturées, par des moyens allant de la fourniture de tous les aliments à de simples conseils, et le remplacement des saturées par des polyinsaturés ou des glucides semble utile, par des monoinsaturés incertain (PMID 32428300).
+- **Intensité de l'intervention** : l'effet sur le poids dépend de l'intensité du groupe comparateur (PMID 26527511). Un « conseil pauvre en graisses » léger et un régime encadré ne se valent pas.
+- **Régimes très pauvres en graisses** (type Ornish ou Pritikin) : non relus [?].
+
 ## Mécanisme
 Non revérifié [?]. La réduction de la LDL est le mécanisme avancé : plus la baisse de saturées est forte, plus la baisse de cholestérol et d'événements est forte (méta-régression de PMID 32428300).
 
