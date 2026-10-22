@@ -19,6 +19,7 @@ Leviers transversaux, qui servent toutes les catégories. Trois fiches de synth�
 - [Régime méditerranéen](nutrition/regime-mediterraneen.md)
 - [Régime DASH](nutrition/regime-dash.md)
 - [Régime MIND](nutrition/regime-mind.md)
+- [Régimes végétarien et végétalien](nutrition/regime-vegetarien-vegetalien.md)
 
 ## Nutrition : aliments
 Café et thé : voir [caféine](../cerveau/actifs/cafeine.md) et [thé et santé](../complements/actifs/the-et-sante.md).
