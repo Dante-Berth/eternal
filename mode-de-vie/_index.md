@@ -22,6 +22,7 @@ Leviers transversaux, qui servent toutes les catégories. Trois fiches de synth�
 - [Régime paléolithique](nutrition/regime-paleo.md)
 - [Régime carnivore](nutrition/regime-carnivore.md)
 - [Régime pauvre en graisses](nutrition/regime-pauvre-en-graisses.md)
+- [Régime nordique](nutrition/regime-nordique.md)
 
 ## Nutrition : aliments
 Café et thé : voir [caféine](../cerveau/actifs/cafeine.md) et [thé et santé](../complements/actifs/the-et-sante.md).
