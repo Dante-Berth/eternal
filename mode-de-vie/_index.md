@@ -11,11 +11,9 @@ Leviers transversaux, qui servent toutes les catégories. Trois fiches de synth�
 - [Jeûne intermittent et restriction calorique](nutrition/jeune-intermittent-et-restriction-calorique.md)
 - [Antioxydants alimentaires et absorption](nutrition/antioxydants-alimentaires-et-absorption.md)
 - [Vitamines : aliments et absorption](nutrition/vitamines-aliments-et-absorption.md)
-- [Régime méditerranéen](nutrition/regime-mediterraneen.md)
 - [Prise de masse : surplus calorique, recomposition, protéines et déficit](nutrition/prise-de-masse-surplus-calorique-et-recomposition.md)
 
 ## Nutrition : régimes
-- [Régime méditerranéen](nutrition/regime-mediterraneen.md)
 - [Régime méditerranéen](nutrition/regime-mediterraneen.md)
 - [Régime DASH](nutrition/regime-dash.md)
 - [Régime MIND](nutrition/regime-mind.md)
@@ -23,6 +21,7 @@ Leviers transversaux, qui servent toutes les catégories. Trois fiches de synth�
 - [Régime cétogène et pauvre en glucides](nutrition/regime-cetogene-et-pauvre-en-glucides.md)
 - [Régime paléolithique](nutrition/regime-paleo.md)
 - [Régime carnivore](nutrition/regime-carnivore.md)
+- [Régime pauvre en graisses](nutrition/regime-pauvre-en-graisses.md)
 
 ## Nutrition : aliments
 Café et thé : voir [caféine](../cerveau/actifs/cafeine.md) et [thé et santé](../complements/actifs/the-et-sante.md).
