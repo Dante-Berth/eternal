@@ -5,7 +5,7 @@ categorie: peau
 cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique
-derniere_maj: 2026-10-06
+derniere_maj: 2026-10-22
 sources_verifiees: partielle
 ---
 # Vitamine C topique (acide L-ascorbique)
@@ -42,9 +42,31 @@ Lecture honnête : aucun essai de plus de 50 personnes, souvent hémivisage, ave
 
 ## Formes disponibles (topique, oral, injectable) et statut de chacune
 - Topique : cosmétique (règlement (CE) n° 1223/2009) ; l'acide ascorbique ne figure pas parmi les substances restreintes des règlements 2022/1176 et 2024/996 consultés (EUR-Lex, consulté le 2026-10-03). Statut CosIng détaillé non consulté [?].
-- Oral : complément ou aliment ; effet cutané hors sujet de cette fiche.
+- Oral : complément ou aliment ; voir [vitamine C orale](../../complements/actifs/vitamine-c-orale.md) et la section « Vitamine C alimentaire » ci-dessous.
 - Injectable (« mésothérapie », perfusions « éclat ») : pas d'essai d'efficacité cutanée revu ici [?] ; non traité (règle 7).
 - AMA : sans objet.
+
+## Vitamine C alimentaire et peau
+- **Preuve directe : aucune.** Aucun essai trouvé qui donne des aliments riches en vitamine C et mesure la peau (rides, collagène, photoprotection) [?]. La revue de Pullar 2017 note que l'efficacité du topique par rapport à l'optimisation de l'apport alimentaire est « mal comprise » [?] (PMID 28805671, revue narrative).
+- **Seul indice humain** : l'effet du topique sur l'ARNm du collagène I et III (biopsies de femmes ménopausées, hémi-avant-bras contre placebo) était le plus marqué chez les femmes au plus faible apport alimentaire de vitamine C [B] (PMID 11407971). Lecture : manger assez de vitamine C compte surtout si l'apport est bas ; au-delà, un bénéfice cutané supplémentaire n'est pas démontré [?].
+- **Collagène + vitamine C oral** : ECR, 87 femmes de 40 à 65 ans, 16 semaines, 5 g de collagène hydrolysé + 80 mg de vitamine C contre placebo : densité du derme, texture et rides améliorées, élasticité et hydratation inchangées [B] (PMID 38931263). La vitamine C seule n'est pas isolée : on ne peut pas lui attribuer l'effet.
+- Une revue de 2026 avance qu'un apport de 40 à 80 mg/j donnerait une photoprotection, une hydratation et un lissage « modestes » sans carence ; chiffre lu uniquement dans le résumé, sans les essais sous-jacents [?] (PMID 42761976).
+
+Teneurs (USDA FoodData Central, base SR Legacy, cru, mg pour 100 g, consulté le 2026-10-22) :
+
+| Aliment | Vit. C (mg/100 g) | FDC |
+|---|---|---|
+| Goyave | 228 | 173044 |
+| Cassis | 181 | 173963 |
+| Persil frais | 133 | 170416 |
+| Poivron rouge | 128 | 170108 |
+| Kiwi vert | 92,7 | 168153 |
+| Brocoli | 89,2 | 170379 |
+| Fraise | 58,8 | 167762 |
+| Orange | 53,2 | 169097 |
+| Jus de citron | 38,7 | 167747 |
+
+Conseil sans surpromesse : kiwi, poivron rouge, fraises, brocoli, cassis et agrumes couvrent largement un besoin courant en une portion ou deux ; la goyave et le cassis sont les plus concentrés mais peu accessibles. Ce classement est celui de la teneur, pas de l'effet sur la peau [?]. Pertes à la cuisson et au stockage : non vérifiées ici [?]. Besoin journalier de référence (ANSES) : non consulté [?]. Détail du poivron et des aliments colorés : [tomate, carotte, poivron](../../mode-de-vie/nutrition/tomate-carotte-poivron-et-aliments-colores.md) ; synthèse : [vitamines, aliments et absorption](../../mode-de-vie/nutrition/vitamines-aliments-et-absorption.md).
 
 ## Sécurité, interactions, incompatibilités
 - Tolérance : picotements possibles à pH bas ; effets indésirables 1/16 sous vitamine C 5 % vs 11/16 sous hydroquinone [B] (PMID 15304189) ; pas d'inflammation dans l'essai hémivisage [B] (PMID 11896774).
@@ -82,5 +104,10 @@ Top 3 (critères : preuve de l'actif, concentration efficace, prix, tolérance) 
 12. Yokota M, Yahagi S, J Cosmet Dermatol 2021 — PMID 34910367 — [DOI](https://doi.org/10.1111/jocd.14604)
 13. Afzal N et al., J Cosmet Dermatol 2024 — PMID 38525606 — [DOI](https://doi.org/10.1111/jocd.16292)
 14. Règlements (UE) 2022/1176 et 2024/996 — [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/996/oj) (consulté le 2026-10-03)
+15. Pullar JM, Carr AC, Vissers MCM, Nutrients 2017 — PMID 28805671 — [DOI](https://doi.org/10.3390/nu9080866)
+16. Nusgens BV et al., J Invest Dermatol 2001 — PMID 11407971 — [DOI](https://doi.org/10.1046/j.0022-202x.2001.01362.x)
+17. Žmitek K et al., Nutrients 2024 — PMID 38931263 — [DOI](https://doi.org/10.3390/nu16121908)
+18. Boghosian T et al., J Clin Aesthet Dermatol 2026 — PMID 42761976 (résumé seul)
+19. USDA FoodData Central, SR Legacy (consulté le 2026-10-22)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
