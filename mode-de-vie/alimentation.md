@@ -30,6 +30,8 @@ Quatre fiches détaillent l'alimentation par objectif : [cerveau](../cerveau/act
 | Poissons gras, oméga-3 | voir [oméga-3](../complements/actifs/omega-3.md) | [?] rides | [B] un seul essai repéré, industriel | [A, contradictoire] |
 
 ## Régime méditerranéen, jeûne, restriction, protéines : état des preuves
+
+Fiche détaillée du régime méditerranéen : [regime-mediterraneen.md](nutrition/regime-mediterraneen.md).
 | Sujet | Résultat | Preuve |
 |---|---|---|
 | Méditerranéen, prévention secondaire CV (22 cohortes, 104 386 pers.) | adhésion maximale : mortalité toute cause HR 0,71 (0,65-0,78) ; 2 ECR : mortalité CV RR 0,40 (0,19-0,83) ; biais élevé pour 52 % des cohortes (PMID 42134945) | [B, cohortes ; ECR peu nombreux] |
