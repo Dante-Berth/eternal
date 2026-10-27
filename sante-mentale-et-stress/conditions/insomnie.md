@@ -45,6 +45,7 @@ Insomnie chronique = difficultés d'endormissement ou de maintien du sommeil ave
 - **Conflits d'intérêts** : non relevés pour ces revues ici.
 
 ## Mélatonine et compléments
+- **Sons pour dormir** (bruit rose, bruit blanc, musique « 432 Hz ») : preuve faible, et le bruit rose a réduit le sommeil paradoxal dans un essai de laboratoire : voir [bruit rose et sons pour dormir](../actifs/bruit-rose-et-sons-pour-dormir.md) et [musique à 432 Hz](../actifs/musique-432-hz.md).
 - **Mélatonine** : −7 min de latence environ, 8 min de sommeil en plus, moins efficace que les hypnotiques : voir [mélatonine](../../complements/actifs/melatonine.md).
 - **Magnésium** : 3 ECR, 151 sujets âgés, latence −17,4 min (IC 95 % −27,3 à −7,4), sommeil total +16 min non significatif, risque de biais modéré à élevé, certitude faible à très faible [A, très faible certitude] (PMID 33865376). Voir [magnésium](../../complements/actifs/magnesium.md).
 - **L-théanine** : 18 ECR, 897 participants ; latence subjective SMD 0,15 (IC 0,01 à 0,29), qualité globale SMD 0,43 (0,04 à 0,83) ; peu d'études sur la L-théanine pure [A, faible certitude] (PMID 40056718). Voir [L-théanine](../../cerveau/actifs/l-theanine.md).

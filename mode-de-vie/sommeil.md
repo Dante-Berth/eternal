@@ -16,6 +16,7 @@ sources_verifiees: partielle
 - **Cheveux et peau** : sommeil perturbé plus fréquent en cas d'alopécie, et associé au vieillissement cutané visible ; associations, pas de causalité démontrée [B].
 - **Durée et mortalité** : relation en U avec un minimum de risque autour de 7 h/nuit ; 6 h et 8 h associés à un risque faiblement plus élevé, 9 h et plus nettement plus [B, méta-analyses de cohortes ; causalité inverse probable pour les longues durées] (PMID 28889101, 26900147).
 - **Insomnie chronique** : la TCC-I (thérapie cognitivo-comportementale de l'insomnie) est le traitement de première intention ; en ligne, elle réduit l'ISI de 4,2 points [A, certitude modérée] (PMID 42806363). Chez le senior, benzodiazépines et Z-drugs augmentent le risque de chute [A, faible certitude] (PMID 42813493).
+- **Sons pour dormir** : preuve faible pour le bruit rose ou blanc ; en laboratoire, le bruit rose a réduit le sommeil paradoxal et les bouchons d'oreille ont fait mieux [B] (PMID 41627391) ; voir [bruit rose et sons pour dormir](../sante-mentale-et-stress/actifs/bruit-rose-et-sons-pour-dormir.md) et [musique à 432 Hz](../sante-mentale-et-stress/actifs/musique-432-hz.md).
 - Aucun produit ne remplace le sommeil : la caféine ne fait que compenser en partie un déficit (voir [caféine](../cerveau/actifs/cafeine.md)).
 
 ## Mécanisme
@@ -80,6 +81,7 @@ Voir aussi : [Glycémie et prédiabète](../cardio-metabolique/conditions/glycem
 - PMID 41985272 — Zhang et al., *Sleep Med Rev* 2026 (sommeil et stades de la maladie d'Alzheimer, NMA). doi:10.1016/j.smrv.2026.102289
 - PMID 41428471 — Tian et al., *J Alzheimers Dis* 2025 (MCI en zone rurale chinoise). doi:10.1177/13872877251405904
 - PMID 42761483 — Wang et al., *Front Nutr* 2026 (caféine et privation de sommeil). doi:10.3389/fnut.2026.1893033
+- PMID 41627391 — Basner et al., *Sleep* 2026 (bruit rose et bouchons d'oreille contre le bruit environnemental). doi:10.1093/sleep/zsag001
 - PMID 41535530 — Boghosian T. et al., *Dermatol Ther (Heidelb)* 2026 (sommeil et chute de cheveux). doi:10.1007/s13555-025-01641-6
 - PMID 42145807 — Nwaopara A., Woolery-Lloyd H., *Am J Lifestyle Med* 2026 (mode de vie et vieillissement cutané). doi:10.1177/15598276261450495
 - PMID 28889101 — Yin J. et al., *J Am Heart Assoc* 2017 (durée du sommeil, mortalité). doi:10.1161/JAHA.117.005947

@@ -8,5 +8,9 @@ Périmètre : stress chronique et cortisol, anxiété, dépression, et ce qui es
 - [Dépression](conditions/depression.md)
 - [Insomnie chronique](conditions/insomnie.md)
 
+## Actifs
+- [Bruit rose et sons pour dormir (bruit blanc, stimulation acoustique)](actifs/bruit-rose-et-sons-pour-dormir.md)
+- [Musique accordée à 432 Hz](actifs/musique-432-hz.md)
+
 ## À écrire (non commencé)
 Psychothérapies (TCC, pleine conscience) en fiche acte, antidépresseurs et anxiolytiques (benzodiazépines : dépendance), burn-out, solitude et lien social, millepertuis, oméga-3 et dépression, psychédéliques (non autorisés), TDAH.
