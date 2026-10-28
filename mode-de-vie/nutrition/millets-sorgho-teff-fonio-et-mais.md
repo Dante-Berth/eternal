@@ -39,6 +39,7 @@ Fibres, amidon à digestion lente, composés phénoliques et tanins du sorgho ; 
 Aliments. Millet, sorgho, teff, fonio, maïs sont naturellement sans gluten (général) ; la mention « sans gluten » d'un produit relève du règlement (UE) n° 828/2014 (20 mg/kg, EUR-Lex, consulté le 2026-10-18) et d'un risque de contamination croisée à la fabrication [?].
 
 ## Sécurité, interactions, incompatibilités
+- **Maïs grillé salé en collation après le sport** : voir [maïs grillé salé après le sport](mais-grille-sale-apres-le-sport.md).
 - **Maïs : mycotoxines et pellagre** : les revues « Mycotoxins during the Processes of Nixtamalization and Tortilla Production » (PMID 30995755) et sur l'acrylamide dans les aliments à base de maïs (PMID 35357820) existent, mais seuls leurs titres ont été lus : aucun chiffre repris [?]. La pellagre est une carence en niacine liée à un régime presque exclusivement à base de maïs non traité ; aucune source retenue ici [?].
 - **Cadmium** : limite UE pour le riz et le quinoa à 0,15 mg/kg ; pour les autres céréales 0,10 mg/kg ; millets et sorgho : cas non extrait (règlement (UE) 2023/915, annexe I, point 3.2.12, EUR-Lex, consulté le 2026-10-18) [?].
 - **Tanins du sorgho et absorption du fer** : non recherchés [?].

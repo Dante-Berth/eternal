@@ -52,6 +52,7 @@ Café et thé : voir [caféine](../cerveau/actifs/cafeine.md) et [thé et santé
 - [Seigle et orge](nutrition/seigle-et-orge.md)
 - [Kamut (blé khorasan), boulgour et blés anciens](nutrition/kamut-boulgour-et-bles-anciens.md)
 - [Millets, sorgho, teff, fonio et maïs](nutrition/millets-sorgho-teff-fonio-et-mais.md)
+- [Maïs grillé ou frit salé (corn nuts) après le sport](nutrition/mais-grille-sale-apres-le-sport.md)
 - [Céréales : comparatif et top 3](nutrition/cereales-comparatif-et-top-3.md)
 - [Aliments fermentés (yaourt, kéfir, kimchi, choucroute)](nutrition/aliments-fermentes-kefir-yaourt-kimchi.md)
 - [Cacao et chocolat noir](nutrition/cacao-et-chocolat-noir.md)

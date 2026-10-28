@@ -16,6 +16,7 @@ sources_verifiees: partielle
 - **Aliments à effet mesuré mais modeste** : cerise acide et betterave (voir plus bas) [A, faible qualité].
 - Il n'existe pas ici de preuve pour un « régime anti-inflammatoire » ou méditerranéen sur la récupération sportive [?] (recherche sans résultat).
 - Hydratation/réhydratation, lait chocolaté : recherche sans résultat exploitable [?].
+- Collation salée et glucidique (ex. [maïs grillé salé](../../mode-de-vie/nutrition/mais-grille-sale-apres-le-sport.md)) : aucune étude sur le produit ; logique glucides + protéines ci-dessus [?].
 
 ## Mécanismes
 Glycogène : combustible rechargé par les glucides ; protéines : substrat de réparation, mais bénéfice non démontré au-delà d'un apport total suffisant [A].
