@@ -37,6 +37,7 @@ Substances non autorisées : mécanisme, état réel des preuves, risques et alt
 - [Tésamoréline (Egrifta)](injectables/tesamoreline.md)
 - [Cagrilintide et CagriSema](injectables/cagrilintide.md)
 - [Dihexa (analogue de l'angiotensine IV)](injectables/dihexa.md)
+- [Cibinetide (ARA-290, dérivé de l'EPO)](injectables/cibinetide-ara-290.md)
 
 ## Produits (topiques uniquement)
 - [The Ordinary Multi-Peptide Copper Peptides 1 %](produits/the-ordinary-multi-peptide-copper-peptides-1.md)
