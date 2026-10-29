@@ -2,6 +2,7 @@
 titre: "Geek & Gorgeous C-Glow (30 ml)"
 type: produit
 categorie: peau
+famille: cosmetique
 cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique

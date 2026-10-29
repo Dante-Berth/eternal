@@ -2,6 +2,7 @@
 titre: "Hydroquinone (mélasma)"
 type: actif
 categorie: peau
+famille: medicament
 cibles: [peau]
 preuve_globale: A
 statut_fr: mixte

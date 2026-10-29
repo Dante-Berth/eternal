@@ -2,6 +2,7 @@
 titre: "Inhibiteurs de la myostatine et de l'activine (bimagrumab, apitegromab, trévogrumab, follistatine…)"
 type: actif
 categorie: longevite
+famille: medicament
 cibles: [muscle-os, longevite]
 preuve_globale: A
 statut_fr: non_autorise

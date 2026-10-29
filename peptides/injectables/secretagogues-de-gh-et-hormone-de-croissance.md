@@ -2,6 +2,7 @@
 titre: "Hormone de croissance (somatropine) et sécrétagogues de la GH pour la prise de muscle"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [muscle-os, longevite]
 preuve_globale: A
 statut_fr: mixte

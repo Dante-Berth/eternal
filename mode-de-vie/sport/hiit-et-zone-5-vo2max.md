@@ -2,6 +2,7 @@
 titre: "HIIT, sprint intervals et zone 5 (VO2max)"
 type: actif
 categorie: mode-de-vie
+famille: comportement
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: non_applicable

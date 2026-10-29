@@ -2,6 +2,7 @@
 titre: "Astaxanthine"
 type: actif
 categorie: complements
+famille: complement
 cibles: [peau, sens-bouche]
 preuve_globale: A
 statut_fr: complement_alimentaire

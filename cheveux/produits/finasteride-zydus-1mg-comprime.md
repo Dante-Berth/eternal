@@ -2,6 +2,7 @@
 titre: "Finastéride Zydus France 1 mg, comprimé (générique de Propecia)"
 type: produit
 categorie: cheveux
+famille: medicament
 cibles: [cheveux]
 preuve_globale: A
 statut_fr: medicament_ordonnance

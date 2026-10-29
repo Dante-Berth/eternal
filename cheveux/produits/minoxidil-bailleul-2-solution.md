@@ -2,6 +2,7 @@
 titre: "Minoxidil Bailleul 2 %, solution pour application cutanée (femme et homme)"
 type: produit
 categorie: cheveux
+famille: medicament
 cibles: [cheveux]
 preuve_globale: A
 statut_fr: medicament_sans_ordonnance

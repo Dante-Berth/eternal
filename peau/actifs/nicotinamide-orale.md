@@ -2,6 +2,7 @@
 titre: "Nicotinamide orale (vitamine B3) et cancers cutanés"
 type: actif
 categorie: peau
+famille: medicament
 cibles: [peau, prevention]
 preuve_globale: A
 statut_fr: hors_amm

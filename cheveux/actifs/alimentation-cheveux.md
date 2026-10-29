@@ -2,6 +2,7 @@
 titre: "Alimentation et cheveux"
 type: actif
 categorie: cheveux
+famille: alimentation
 cibles: [cheveux]
 preuve_globale: B
 statut_fr: aliment

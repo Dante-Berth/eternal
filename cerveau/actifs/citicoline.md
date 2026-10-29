@@ -2,6 +2,7 @@
 titre: "Citicoline (CDP-choline)"
 type: actif
 categorie: cerveau
+famille: complement
 cibles: [cerveau]
 preuve_globale: A
 statut_fr: complement_alimentaire

@@ -2,6 +2,7 @@
 titre: "Mélanotan I/II, afamélanotide et brémélanotide (PT-141)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [peau, hormones-sexualite]
 preuve_globale: A
 statut_fr: mixte

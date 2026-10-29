@@ -2,6 +2,7 @@
 titre: "Méthionine (toxicité, restriction et longévité)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [longevite, coeur-metabolisme]
 preuve_globale: B
 statut_fr: mixte

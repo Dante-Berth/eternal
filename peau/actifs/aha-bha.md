@@ -2,6 +2,7 @@
 titre: "AHA et BHA (acides glycolique, lactique, mandélique, salicylique) en cosmétique"
 type: actif
 categorie: peau
+famille: cosmetique
 cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique

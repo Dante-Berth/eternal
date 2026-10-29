@@ -2,6 +2,7 @@
 titre: "Caféine topique"
 type: actif
 categorie: cheveux
+famille: cosmetique
 cibles: [cheveux]
 preuve_globale: B
 statut_fr: cosmetique

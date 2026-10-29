@@ -2,6 +2,7 @@
 titre: "Berbérine"
 type: actif
 categorie: complements
+famille: complement
 cibles: [coeur-metabolisme]
 preuve_globale: A
 statut_fr: complement_alimentaire

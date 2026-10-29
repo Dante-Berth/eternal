@@ -2,6 +2,7 @@
 titre: "Vitamines : sources alimentaires et absorption"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: mixte

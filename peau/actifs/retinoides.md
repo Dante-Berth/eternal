@@ -2,6 +2,7 @@
 titre: "Rétinoïdes topiques (trétinoïne, adapalène, tazarotène, rétinal, rétinol)"
 type: actif
 categorie: peau
+famille: medicament
 cibles: [peau]
 preuve_globale: A
 statut_fr: mixte

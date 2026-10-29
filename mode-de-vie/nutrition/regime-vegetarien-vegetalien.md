@@ -2,6 +2,7 @@
 titre: "Régimes végétarien et végétalien (vegan)"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme, prevention, muscle-os]
 preuve_globale: A
 statut_fr: non_applicable

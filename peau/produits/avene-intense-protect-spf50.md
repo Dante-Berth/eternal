@@ -2,6 +2,7 @@
 titre: "Avène Intense Protect 50+ (fluide, 150 ml)"
 type: produit
 categorie: peau
+famille: cosmetique
 cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique

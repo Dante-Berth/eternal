@@ -2,6 +2,7 @@
 titre: "Fisétine"
 type: actif
 categorie: longevite
+famille: complement
 cibles: [longevite]
 preuve_globale: C
 statut_fr: complement_alimentaire

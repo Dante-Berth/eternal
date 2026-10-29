@@ -2,6 +2,7 @@
 titre: "NMN, nicotinamide riboside et NAD+"
 type: actif
 categorie: longevite
+famille: complement
 cibles: [longevite]
 preuve_globale: B
 statut_fr: mixte

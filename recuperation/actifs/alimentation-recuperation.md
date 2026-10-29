@@ -2,6 +2,7 @@
 titre: "Alimentation et récupération"
 type: actif
 categorie: recuperation
+famille: alimentation
 cibles: [muscle-os]
 preuve_globale: A
 statut_fr: aliment

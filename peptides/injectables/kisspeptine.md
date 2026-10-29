@@ -2,6 +2,7 @@
 titre: "Kisspeptine (kisspeptine-10)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [hormones-sexualite]
 preuve_globale: B
 statut_fr: non_autorise

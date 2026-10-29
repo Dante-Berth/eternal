@@ -2,6 +2,7 @@
 titre: "DSIP (delta sleep-inducing peptide)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [cerveau]
 preuve_globale: C
 statut_fr: non_autorise

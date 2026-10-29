@@ -2,6 +2,7 @@
 titre: "Kétoconazole topique"
 type: actif
 categorie: cheveux
+famille: medicament
 cibles: [cheveux]
 preuve_globale: B
 statut_fr: medicament_ordonnance

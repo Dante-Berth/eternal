@@ -2,6 +2,7 @@
 titre: "Entraînement en résistance (musculation)"
 type: actif
 categorie: mode-de-vie
+famille: comportement
 cibles: [muscle-os]
 preuve_globale: A
 statut_fr: non_applicable

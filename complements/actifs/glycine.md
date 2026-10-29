@@ -2,6 +2,7 @@
 titre: "Glycine (et GlyNAC)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [cerveau, longevite]
 preuve_globale: B
 statut_fr: complement_alimentaire

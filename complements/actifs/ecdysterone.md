@@ -2,6 +2,7 @@
 titre: "Ecdystérone (20-hydroxyecdysone, turkesterone)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [muscle-os]
 preuve_globale: B
 statut_fr: complement_alimentaire

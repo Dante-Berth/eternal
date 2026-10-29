@@ -1,0 +1,45 @@
+{
+  "_doc": "Vocabulaires contrôlés du frontmatter. Lu par scripts/verifier.py et, à terme, par la compilation et l'application. Ajouter une valeur ici avant de l'utiliser dans une fiche.",
+  "type": {
+    "condition": "état, maladie ou objectif de santé",
+    "biomarqueur": "ce qui se mesure (sang, urine, test fonctionnel, imagerie, génétique)",
+    "actif": "levier : molécule, complément, peptide, aliment, comportement",
+    "produit": "produit commercial précis (topique ou complément)",
+    "protocole": "suite d'étapes qui combine plusieurs fiches",
+    "acte": "acte réalisé par un praticien"
+  },
+  "cibles": {
+    "cheveux": "cheveux et cuir chevelu",
+    "peau": "peau",
+    "cerveau": "cognition, neurologie",
+    "sante-mentale": "stress, anxiété, humeur, sommeil psychique",
+    "muscle-os": "muscle, os, articulations, récupération",
+    "coeur-metabolisme": "cœur, vaisseaux, lipides, glycémie, poids, foie, rein",
+    "hormones-sexualite": "hormones, sexualité, fertilité",
+    "sens-bouche": "vue, audition, dents",
+    "prevention": "dépistage, vaccins, cancers, risques",
+    "longevite": "vieillissement en général, molécules « anti-âge »"
+  },
+  "famille": {
+    "medicament": "molécule pharmaceutique, autorisée ou expérimentale (hors peptides)",
+    "complement": "complément alimentaire ou ingrédient de complément",
+    "peptide": "peptide topique ou injectable",
+    "cosmetique": "actif ou produit cosmétique",
+    "alimentation": "aliment, groupe d'aliments ou régime",
+    "comportement": "exercice, sommeil, exposition (froid, chaleur, son…)",
+    "dispositif": "dispositif médical"
+  },
+  "mesure": {
+    "sang": "prise de sang",
+    "urine": "analyse d'urine",
+    "fonctionnel": "test de performance ou d'aptitude",
+    "imagerie": "imagerie",
+    "genetique": "test génétique ou épigénétique",
+    "mixte": "plusieurs supports"
+  },
+  "preuve_globale": ["A", "B", "C", "D", "M", "?"],
+  "sources_verifiees": ["true", "partielle", "false"],
+  "statut_fr": ["cosmetique", "complement_alimentaire", "aliment", "medicament_sans_ordonnance",
+                "medicament_ordonnance", "hors_amm", "dispositif_medical", "acte_medical",
+                "non_autorise", "non_applicable", "mixte"]
+}

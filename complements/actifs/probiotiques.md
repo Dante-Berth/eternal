@@ -2,6 +2,7 @@
 titre: "Probiotiques"
 type: actif
 categorie: complements
+famille: complement
 cibles: [prevention, sante-mentale]
 preuve_globale: A
 statut_fr: complement_alimentaire

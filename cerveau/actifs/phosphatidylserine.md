@@ -2,6 +2,7 @@
 titre: "Phosphatidylsérine"
 type: actif
 categorie: cerveau
+famille: complement
 cibles: [cerveau, sante-mentale]
 preuve_globale: B
 statut_fr: complement_alimentaire

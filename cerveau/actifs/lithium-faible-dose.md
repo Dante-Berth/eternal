@@ -2,6 +2,7 @@
 titre: "Lithium à faible dose (carbonate, orotate)"
 type: actif
 categorie: cerveau
+famille: medicament
 cibles: [cerveau, sante-mentale]
 preuve_globale: B
 statut_fr: mixte

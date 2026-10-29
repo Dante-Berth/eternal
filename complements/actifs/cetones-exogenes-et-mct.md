@@ -2,6 +2,7 @@
 titre: "Cétones exogènes (esters, sels de BHB) et MCT"
 type: actif
 categorie: complements
+famille: complement
 cibles: [muscle-os, cerveau, coeur-metabolisme]
 preuve_globale: A
 statut_fr: mixte

@@ -2,6 +2,7 @@
 titre: "Curcumine (curcuma)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [muscle-os, coeur-metabolisme, cerveau]
 preuve_globale: A
 statut_fr: complement_alimentaire

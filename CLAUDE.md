@@ -97,6 +97,7 @@ Champ obligatoire `cibles:` : ce que la fiche sert, indépendamment de son dossi
 titre: "GHK-Cu"
 type: actif            # condition | biomarqueur | actif | produit | protocole | acte
 categorie: peptides    # = nom du dossier de premier niveau
+famille: peptide       # actifs et produits : medicament | complement | peptide | cosmetique | alimentation | comportement | dispositif
 cibles: [peau]         # une ou plusieurs (voir « Cibles ») ; la première est la principale
 preuve_globale: C      # meilleur niveau de preuve disponible : A | B | C | D | M | ?
 statut_fr: cosmetique  # cosmetique | complement_alimentaire | aliment | medicament_sans_ordonnance | medicament_ordonnance | hors_amm | dispositif_medical | acte_medical | non_autorise | non_applicable | mixte (détail dans le corps)

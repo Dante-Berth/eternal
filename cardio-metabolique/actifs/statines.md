@@ -2,6 +2,7 @@
 titre: "Statines (atorvastatine, rosuvastatine, simvastatine…)"
 type: actif
 categorie: cardio-metabolique
+famille: medicament
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: medicament_ordonnance

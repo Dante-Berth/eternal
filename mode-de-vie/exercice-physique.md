@@ -2,6 +2,7 @@
 titre: "Exercice physique"
 type: actif
 categorie: mode-de-vie
+famille: comportement
 cibles: [muscle-os, coeur-metabolisme, cerveau, longevite]
 preuve_globale: A
 statut_fr: non_applicable

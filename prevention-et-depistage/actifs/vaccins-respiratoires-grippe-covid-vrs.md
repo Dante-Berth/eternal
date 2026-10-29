@@ -2,6 +2,7 @@
 titre: "Vaccins respiratoires de l'adulte : grippe, covid, VRS"
 type: actif
 categorie: prevention-et-depistage
+famille: medicament
 cibles: [prevention]
 preuve_globale: A
 statut_fr: mixte

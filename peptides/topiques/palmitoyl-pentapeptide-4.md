@@ -2,6 +2,7 @@
 titre: "Palmitoyl pentapeptide-4 (Matrixyl)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique

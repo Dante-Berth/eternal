@@ -2,6 +2,7 @@
 titre: "Acide alpha-lipoïque (ALA)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: complement_alimentaire

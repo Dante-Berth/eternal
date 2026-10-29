@@ -2,6 +2,7 @@
 titre: "Créatine (Creapure) en poudre — Nutrimuscle"
 type: produit
 categorie: complements
+famille: complement
 cibles: [muscle-os, cerveau]
 preuve_globale: A
 statut_fr: complement_alimentaire

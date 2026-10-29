@@ -2,6 +2,7 @@
 titre: "Hypertrophie : volume, fréquence, proximité de l'échec, charge, tempo et repos"
 type: actif
 categorie: mode-de-vie
+famille: comportement
 cibles: [muscle-os]
 preuve_globale: A
 statut_fr: non_applicable

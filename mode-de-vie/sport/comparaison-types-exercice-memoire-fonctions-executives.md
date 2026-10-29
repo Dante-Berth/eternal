@@ -2,6 +2,7 @@
 titre: "Quel type d'exercice pour la mémoire et les fonctions exécutives ? Comparaisons directes"
 type: actif
 categorie: mode-de-vie
+famille: comportement
 cibles: [cerveau, longevite]
 preuve_globale: B
 statut_fr: non_applicable

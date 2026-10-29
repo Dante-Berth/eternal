@@ -2,6 +2,7 @@
 titre: "Magnésium"
 type: actif
 categorie: complements
+famille: complement
 cibles: [sante-mentale, muscle-os]
 preuve_globale: A
 statut_fr: complement_alimentaire

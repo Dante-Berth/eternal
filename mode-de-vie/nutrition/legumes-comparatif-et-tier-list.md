@@ -2,6 +2,7 @@
 titre: "Légumes : tier list et comparatif"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme, prevention, longevite]
 preuve_globale: B
 statut_fr: aliment

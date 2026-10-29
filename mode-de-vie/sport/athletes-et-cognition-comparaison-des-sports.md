@@ -2,6 +2,7 @@
 titre: "Athlètes et cognition : que montrent les comparaisons entre sports ?"
 type: actif
 categorie: mode-de-vie
+famille: comportement
 cibles: [cerveau, longevite]
 preuve_globale: B
 statut_fr: non_applicable

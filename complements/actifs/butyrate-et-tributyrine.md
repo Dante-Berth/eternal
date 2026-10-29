@@ -2,6 +2,7 @@
 titre: "Butyrate et tributyrine"
 type: actif
 categorie: complements
+famille: complement
 cibles: [prevention, coeur-metabolisme]
 preuve_globale: B
 statut_fr: complement_alimentaire

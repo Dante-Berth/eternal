@@ -2,6 +2,7 @@
 titre: "Prise de masse : surplus calorique, recomposition, protéines et déficit"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [muscle-os]
 preuve_globale: B
 statut_fr: non_applicable

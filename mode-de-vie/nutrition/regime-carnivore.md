@@ -2,6 +2,7 @@
 titre: "Régime carnivore"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme]
 preuve_globale: B
 statut_fr: non_applicable

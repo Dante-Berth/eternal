@@ -2,6 +2,7 @@
 titre: "Vitavea Biotine 10 000 µg, gélules (complément alimentaire)"
 type: produit
 categorie: cheveux
+famille: complement
 cibles: [cheveux]
 preuve_globale: "?"
 statut_fr: complement_alimentaire

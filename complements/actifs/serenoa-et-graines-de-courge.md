@@ -2,6 +2,7 @@
 titre: "Serenoa (palmier de Floride) et graines de courge"
 type: actif
 categorie: complements
+famille: complement
 cibles: [cheveux, hormones-sexualite]
 preuve_globale: B
 statut_fr: mixte

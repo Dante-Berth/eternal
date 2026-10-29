@@ -2,6 +2,7 @@
 titre: "Dihexa (analogue de l'angiotensine IV, « nootropique » HGF/c-Met)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [cerveau]
 preuve_globale: C
 statut_fr: non_autorise

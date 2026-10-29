@@ -2,6 +2,7 @@
 titre: "Taurine en gélules — Nutrimuscle"
 type: produit
 categorie: complements
+famille: complement
 cibles: [coeur-metabolisme, muscle-os]
 preuve_globale: A
 statut_fr: complement_alimentaire

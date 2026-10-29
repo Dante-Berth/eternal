@@ -2,6 +2,7 @@
 titre: "Noix et fruits à coque"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme, cerveau, longevite]
 preuve_globale: A
 statut_fr: aliment

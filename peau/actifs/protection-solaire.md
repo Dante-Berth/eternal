@@ -2,6 +2,7 @@
 titre: "Protection solaire (écrans UVA/UVB)"
 type: actif
 categorie: peau
+famille: cosmetique
 cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique

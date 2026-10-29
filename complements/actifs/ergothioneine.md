@@ -2,6 +2,7 @@
 titre: "Ergothionéine"
 type: actif
 categorie: complements
+famille: complement
 cibles: [longevite, cerveau]
 preuve_globale: C
 statut_fr: complement_alimentaire

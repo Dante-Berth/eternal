@@ -2,6 +2,7 @@
 titre: "Epiduo 0,1 %/2,5 % gel (adapalène + peroxyde de benzoyle)"
 type: produit
 categorie: peau
+famille: medicament
 cibles: [peau]
 preuve_globale: A
 statut_fr: medicament_ordonnance

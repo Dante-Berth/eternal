@@ -2,6 +2,7 @@
 titre: "Rétatrutide (marché gris)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: non_autorise

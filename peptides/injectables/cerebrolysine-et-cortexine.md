@@ -2,6 +2,7 @@
 titre: "Cérébrolysine et cortexine (extraits peptidiques de cerveau animal)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [cerveau]
 preuve_globale: A
 statut_fr: non_autorise

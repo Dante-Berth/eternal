@@ -2,6 +2,7 @@
 titre: "FOXO4-DRI (peptide sénolytique)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [longevite]
 preuve_globale: C
 statut_fr: non_autorise

@@ -2,6 +2,7 @@
 titre: "Collagène Peptides Peptan en poudre — Nutrimuscle"
 type: produit
 categorie: complements
+famille: complement
 cibles: [peau, muscle-os]
 preuve_globale: A
 statut_fr: complement_alimentaire

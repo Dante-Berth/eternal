@@ -2,6 +2,7 @@
 titre: "Champignons comestibles et ergothionéine"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [longevite, cerveau, prevention]
 preuve_globale: B
 statut_fr: aliment

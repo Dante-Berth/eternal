@@ -2,6 +2,7 @@
 titre: "Pyrilutamide (KX-826) et clascotérone topiques"
 type: actif
 categorie: cheveux
+famille: medicament
 cibles: [cheveux]
 preuve_globale: M
 statut_fr: non_autorise

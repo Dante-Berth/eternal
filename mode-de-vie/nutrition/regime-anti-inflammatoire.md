@@ -2,6 +2,7 @@
 titre: "Régime anti-inflammatoire et indice inflammatoire alimentaire (DII)"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme, prevention, longevite]
 preuve_globale: B
 statut_fr: non_applicable

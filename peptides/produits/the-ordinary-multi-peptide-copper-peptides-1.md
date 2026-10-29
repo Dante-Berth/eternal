@@ -2,6 +2,7 @@
 titre: "The Ordinary Multi-Peptide + Copper Peptides 1% Serum"
 type: produit
 categorie: peptides
+famille: peptide
 cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique

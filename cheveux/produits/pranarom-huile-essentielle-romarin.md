@@ -2,6 +2,7 @@
 titre: "Pranarôm Huile essentielle Romarin à cinéole bio"
 type: produit
 categorie: cheveux
+famille: cosmetique
 cibles: [cheveux]
 preuve_globale: B
 statut_fr: cosmetique

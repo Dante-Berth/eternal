@@ -2,6 +2,7 @@
 titre: "The Ordinary Multi-Peptide Serum for Hair Density"
 type: produit
 categorie: peptides
+famille: peptide
 cibles: [cheveux]
 preuve_globale: B
 statut_fr: cosmetique

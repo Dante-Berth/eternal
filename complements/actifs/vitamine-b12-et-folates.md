@@ -2,6 +2,7 @@
 titre: "Vitamine B12 et folates (B9)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [prevention, cerveau]
 preuve_globale: A
 statut_fr: mixte

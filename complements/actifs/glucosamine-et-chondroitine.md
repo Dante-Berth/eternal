@@ -2,6 +2,7 @@
 titre: "Glucosamine et chondroïtine"
 type: actif
 categorie: complements
+famille: complement
 cibles: [muscle-os]
 preuve_globale: A
 statut_fr: mixte

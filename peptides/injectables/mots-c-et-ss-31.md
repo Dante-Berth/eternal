@@ -2,6 +2,7 @@
 titre: "MOTS-c et SS-31 (élamipretide) : peptides « mitochondriaux »"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [longevite, muscle-os]
 preuve_globale: A
 statut_fr: mixte

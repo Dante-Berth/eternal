@@ -2,6 +2,7 @@
 titre: "Vaccins de l'adulte : tétanos-diphtérie-coqueluche et HPV"
 type: actif
 categorie: prevention-et-depistage
+famille: medicament
 cibles: [prevention]
 preuve_globale: B
 statut_fr: medicament_ordonnance

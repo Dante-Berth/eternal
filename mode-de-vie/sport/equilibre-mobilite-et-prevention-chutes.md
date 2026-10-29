@@ -2,6 +2,7 @@
 titre: "Équilibre, mobilité et prévention des chutes"
 type: actif
 categorie: mode-de-vie
+famille: comportement
 cibles: [muscle-os]
 preuve_globale: A
 statut_fr: non_applicable

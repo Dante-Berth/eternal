@@ -2,6 +2,7 @@
 titre: "Palmitoyl tripeptide-1 et palmitoyl tripeptide-38 (Matrixyl 3000, Matrixyl Synthe'6)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique

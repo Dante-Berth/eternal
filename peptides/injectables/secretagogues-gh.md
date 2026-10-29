@@ -2,6 +2,7 @@
 titre: "Sécrétagogues de l'hormone de croissance (MK-677, ipamoréline, CJC-1295, sermoréline, tésamoréline)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [longevite, muscle-os]
 preuve_globale: B
 statut_fr: mixte

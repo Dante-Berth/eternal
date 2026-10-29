@@ -2,6 +2,7 @@
 titre: "Spironolactone (alopécie androgénétique féminine)"
 type: actif
 categorie: cheveux
+famille: medicament
 cibles: [cheveux]
 preuve_globale: B
 statut_fr: hors_amm

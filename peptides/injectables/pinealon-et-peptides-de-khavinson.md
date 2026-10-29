@@ -2,6 +2,7 @@
 titre: "Pinéalon (EDR) et « peptides bio-régulateurs » de Khavinson"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [cerveau, longevite]
 preuve_globale: C
 statut_fr: non_autorise

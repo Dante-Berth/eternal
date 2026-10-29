@@ -2,6 +2,7 @@
 titre: "Rhodiola (Rhodiola rosea)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [sante-mentale, cerveau]
 preuve_globale: A
 statut_fr: complement_alimentaire

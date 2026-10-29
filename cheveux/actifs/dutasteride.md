@@ -2,6 +2,7 @@
 titre: "Dutastéride"
 type: actif
 categorie: cheveux
+famille: medicament
 cibles: [cheveux]
 preuve_globale: A
 statut_fr: hors_amm

@@ -2,6 +2,7 @@
 titre: "The Ordinary Hyaluronic Acid 2% + B5 (30 ml)"
 type: produit
 categorie: peau
+famille: cosmetique
 cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique

@@ -2,6 +2,7 @@
 titre: "Peptides capillaires (Capixyl, Procapil) et Redensyl, Baicapil"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [cheveux]
 preuve_globale: B
 statut_fr: cosmetique

@@ -2,6 +2,7 @@
 titre: "Aldactone 25 mg, comprimé sécable (spironolactone, Pfizer)"
 type: produit
 categorie: cheveux
+famille: medicament
 cibles: [cheveux]
 preuve_globale: B
 statut_fr: medicament_ordonnance

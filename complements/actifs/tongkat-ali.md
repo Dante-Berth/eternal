@@ -2,6 +2,7 @@
 titre: "Tongkat ali (Eurycoma longifolia)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [hormones-sexualite, muscle-os]
 preuve_globale: A
 statut_fr: non_autorise

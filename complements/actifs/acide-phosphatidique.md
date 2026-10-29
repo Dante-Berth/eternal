@@ -2,6 +2,7 @@
 titre: "Acide phosphatidique (phosphatidic acid)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [muscle-os]
 preuve_globale: B
 statut_fr: complement_alimentaire

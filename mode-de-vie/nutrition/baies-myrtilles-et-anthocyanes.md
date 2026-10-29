@@ -2,6 +2,7 @@
 titre: "Baies, myrtilles et anthocyanes"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme, cerveau, longevite]
 preuve_globale: B
 statut_fr: aliment

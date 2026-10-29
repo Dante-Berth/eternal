@@ -2,6 +2,7 @@
 titre: "Traitement hormonal de la ménopause (THM, ex-THS)"
 type: actif
 categorie: longevite
+famille: medicament
 cibles: [hormones-sexualite, muscle-os, coeur-metabolisme]
 preuve_globale: A
 statut_fr: medicament_ordonnance

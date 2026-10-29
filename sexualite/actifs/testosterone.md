@@ -2,6 +2,7 @@
 titre: "Testostérone (traitement substitutif, « TRT »)"
 type: actif
 categorie: sexualite
+famille: medicament
 cibles: [hormones-sexualite, muscle-os, longevite]
 preuve_globale: A
 statut_fr: medicament_ordonnance

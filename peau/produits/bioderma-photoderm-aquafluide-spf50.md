@@ -2,6 +2,7 @@
 titre: "Bioderma Photoderm Aquafluide SPF50+ (40 ml)"
 type: produit
 categorie: peau
+famille: cosmetique
 cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique

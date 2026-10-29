@@ -2,6 +2,7 @@
 titre: "Bruit rose et sons pour dormir (bruit blanc, stimulation acoustique)"
 type: actif
 categorie: sante-mentale-et-stress
+famille: comportement
 cibles: [cerveau, sante-mentale]
 preuve_globale: B
 statut_fr: non_applicable

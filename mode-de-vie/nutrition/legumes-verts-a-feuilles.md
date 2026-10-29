@@ -2,6 +2,7 @@
 titre: "Légumes verts à feuilles (épinards, chou kale, salades)"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme, cerveau, prevention]
 preuve_globale: B
 statut_fr: aliment

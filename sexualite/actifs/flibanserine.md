@@ -2,6 +2,7 @@
 titre: "Flibansérine"
 type: actif
 categorie: sexualite
+famille: medicament
 cibles: [hormones-sexualite]
 preuve_globale: A
 statut_fr: non_autorise

@@ -2,6 +2,7 @@
 titre: "Boosters de testostérone (tribulus, fenugrec, DAA, ZMA…)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [muscle-os, hormones-sexualite]
 preuve_globale: A
 statut_fr: complement_alimentaire

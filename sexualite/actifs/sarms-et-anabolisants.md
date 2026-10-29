@@ -2,6 +2,7 @@
 titre: "SARMs (ostarine, ligandrol…) et stéroïdes anabolisants androgènes (prise de muscle)"
 type: actif
 categorie: sexualite
+famille: medicament
 cibles: [muscle-os, hormones-sexualite]
 preuve_globale: A
 statut_fr: mixte

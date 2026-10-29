@@ -2,6 +2,7 @@
 titre: "Carnitine Carnipure® en gélules — Nutrimuscle"
 type: produit
 categorie: complements
+famille: complement
 cibles: [muscle-os, coeur-metabolisme]
 preuve_globale: B
 statut_fr: complement_alimentaire

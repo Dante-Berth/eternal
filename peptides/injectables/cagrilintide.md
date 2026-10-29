@@ -2,6 +2,7 @@
 titre: "Cagrilintide et CagriSema (cagrilintide + sémaglutide)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [coeur-metabolisme]
 preuve_globale: A
 statut_fr: non_autorise

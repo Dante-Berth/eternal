@@ -2,6 +2,7 @@
 titre: "Bakuchiol"
 type: actif
 categorie: peau
+famille: cosmetique
 cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique

@@ -2,6 +2,7 @@
 titre: "Carnosine et ansérine"
 type: actif
 categorie: complements
+famille: complement
 cibles: [cerveau, coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: complement_alimentaire

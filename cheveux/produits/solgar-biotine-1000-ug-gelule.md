@@ -2,6 +2,7 @@
 titre: "Solgar Biotine 1000 µg, gélules végétales (complément alimentaire)"
 type: produit
 categorie: cheveux
+famille: complement
 cibles: [cheveux]
 preuve_globale: "?"
 statut_fr: complement_alimentaire

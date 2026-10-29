@@ -2,6 +2,7 @@
 titre: "Urolithine A"
 type: actif
 categorie: longevite
+famille: complement
 cibles: [longevite]
 preuve_globale: B
 statut_fr: non_autorise

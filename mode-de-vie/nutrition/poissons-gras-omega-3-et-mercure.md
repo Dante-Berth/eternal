@@ -2,6 +2,7 @@
 titre: "Poissons gras : oméga-3 alimentaires, mercure et polluants"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme, cerveau, prevention]
 preuve_globale: B
 statut_fr: aliment

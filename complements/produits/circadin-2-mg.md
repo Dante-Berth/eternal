@@ -2,6 +2,7 @@
 titre: "Circadin 2 mg (mélatonine à libération prolongée)"
 type: produit
 categorie: complements
+famille: complement
 cibles: [cerveau, sante-mentale]
 preuve_globale: A
 statut_fr: medicament_ordonnance

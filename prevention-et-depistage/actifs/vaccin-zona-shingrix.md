@@ -2,6 +2,7 @@
 titre: "Vaccin du zona (Shingrix) et lien avec la démence"
 type: actif
 categorie: prevention-et-depistage
+famille: medicament
 cibles: [prevention, cerveau]
 preuve_globale: A
 statut_fr: medicament_ordonnance

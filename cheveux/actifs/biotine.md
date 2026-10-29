@@ -2,6 +2,7 @@
 titre: "Biotine (vitamine B8) pour cheveux et ongles"
 type: actif
 categorie: cheveux
+famille: complement
 cibles: [cheveux, prevention]
 preuve_globale: B
 statut_fr: complement_alimentaire

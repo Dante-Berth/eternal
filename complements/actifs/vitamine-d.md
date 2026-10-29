@@ -2,6 +2,7 @@
 titre: "Vitamine D"
 type: actif
 categorie: complements
+famille: complement
 cibles: [muscle-os, prevention]
 preuve_globale: A
 statut_fr: mixte

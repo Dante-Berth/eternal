@@ -2,6 +2,7 @@
 titre: "DHEA (déhydroépiandrostérone, prastérone)"
 type: actif
 categorie: longevite
+famille: medicament
 cibles: [longevite, hormones-sexualite]
 preuve_globale: B
 statut_fr: mixte

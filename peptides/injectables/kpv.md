@@ -2,6 +2,7 @@
 titre: "KPV (tripeptide Lys-Pro-Val, fragment de l'alpha-MSH)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [peau, prevention]
 preuve_globale: C
 statut_fr: non_autorise

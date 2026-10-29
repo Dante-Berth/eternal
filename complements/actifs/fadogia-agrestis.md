@@ -2,6 +2,7 @@
 titre: "Fadogia agrestis"
 type: actif
 categorie: complements
+famille: complement
 cibles: [hormones-sexualite]
 preuve_globale: C
 statut_fr: mixte

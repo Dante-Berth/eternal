@@ -2,6 +2,7 @@
 titre: "Oméga 3 Epax — Nutrimuscle"
 type: produit
 categorie: complements
+famille: complement
 cibles: [coeur-metabolisme, cerveau]
 preuve_globale: A
 statut_fr: complement_alimentaire

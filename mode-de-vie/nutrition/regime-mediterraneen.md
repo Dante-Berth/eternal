@@ -2,6 +2,7 @@
 titre: "Régime méditerranéen"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme, cerveau, longevite, prevention]
 preuve_globale: B
 statut_fr: aliment

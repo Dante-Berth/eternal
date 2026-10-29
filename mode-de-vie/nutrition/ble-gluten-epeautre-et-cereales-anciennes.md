@@ -2,6 +2,7 @@
 titre: "Blé, gluten, épeautre et céréales anciennes"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [prevention, coeur-metabolisme]
 preuve_globale: B
 statut_fr: aliment

@@ -2,6 +2,7 @@
 titre: "EGCG et extraits de thé vert (catéchines)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [coeur-metabolisme, cerveau]
 preuve_globale: A
 statut_fr: complement_alimentaire

@@ -2,6 +2,7 @@
 titre: "Alostil 5 %, mousse pour application cutanée"
 type: produit
 categorie: cheveux
+famille: medicament
 cibles: [cheveux]
 preuve_globale: A
 statut_fr: medicament_sans_ordonnance

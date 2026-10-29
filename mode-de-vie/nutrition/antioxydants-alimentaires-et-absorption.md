@@ -2,6 +2,7 @@
 titre: "Antioxydants alimentaires : lesquels, et ce qu'on en absorbe"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: aliment

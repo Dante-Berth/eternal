@@ -2,6 +2,7 @@
 titre: "Alpha-GPC (choline alfoscerate)"
 type: actif
 categorie: cerveau
+famille: complement
 cibles: [cerveau]
 preuve_globale: B
 statut_fr: mixte

@@ -2,6 +2,7 @@
 titre: "Sauna (finlandais et infrarouge)"
 type: actif
 categorie: recuperation
+famille: comportement
 cibles: [coeur-metabolisme, longevite, prevention]
 preuve_globale: B
 statut_fr: non_applicable

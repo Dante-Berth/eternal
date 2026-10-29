@@ -2,6 +2,7 @@
 titre: "Finastéride"
 type: actif
 categorie: cheveux
+famille: medicament
 cibles: [cheveux]
 preuve_globale: A
 statut_fr: medicament_ordonnance

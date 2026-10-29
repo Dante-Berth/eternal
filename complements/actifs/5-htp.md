@@ -2,6 +2,7 @@
 titre: "5-HTP (5-hydroxytryptophane, Griffonia)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [sante-mentale]
 preuve_globale: B
 statut_fr: complement_alimentaire

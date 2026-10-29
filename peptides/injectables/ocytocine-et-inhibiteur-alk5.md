@@ -2,6 +2,7 @@
 titre: "Ocytocine + inhibiteur d'ALK5 (OT+A5i) : « rajeunissement » chez la souris âgée"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [longevite, muscle-os]
 preuve_globale: C
 statut_fr: non_autorise

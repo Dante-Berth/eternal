@@ -2,6 +2,7 @@
 titre: "L-théanine"
 type: actif
 categorie: cerveau
+famille: complement
 cibles: [cerveau, sante-mentale]
 preuve_globale: A
 statut_fr: complement_alimentaire

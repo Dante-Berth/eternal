@@ -2,6 +2,7 @@
 titre: "Amoseeds Ashwagandha KSM-66 Bio 5 % withanolides"
 type: produit
 categorie: complements
+famille: complement
 cibles: [sante-mentale]
 preuve_globale: A
 statut_fr: complement_alimentaire

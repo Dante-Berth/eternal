@@ -2,6 +2,7 @@
 titre: "Huile d'olive vierge extra"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme, longevite, cerveau]
 preuve_globale: B
 statut_fr: aliment

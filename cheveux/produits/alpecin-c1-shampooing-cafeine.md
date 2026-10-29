@@ -2,6 +2,7 @@
 titre: "Alpecin Shampooing Caféine C1"
 type: produit
 categorie: cheveux
+famille: cosmetique
 cibles: [cheveux]
 preuve_globale: B
 statut_fr: cosmetique

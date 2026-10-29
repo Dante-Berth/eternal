@@ -2,6 +2,7 @@
 titre: "Régime pauvre en FODMAP (syndrome de l'intestin irritable)"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [prevention]
 preuve_globale: A
 statut_fr: non_applicable

@@ -2,6 +2,7 @@
 titre: "Ocytocine intranasale (« hormone de l'amour »)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [sante-mentale, hormones-sexualite]
 preuve_globale: A
 statut_fr: non_autorise

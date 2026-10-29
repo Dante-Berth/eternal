@@ -2,6 +2,7 @@
 titre: "Thé et santé (vert, noir, oolong, matcha, pu-erh)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [coeur-metabolisme, cerveau]
 preuve_globale: B
 statut_fr: aliment

@@ -2,6 +2,7 @@
 titre: "Ail et oignon (Allium)"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme, prevention]
 preuve_globale: A
 statut_fr: aliment

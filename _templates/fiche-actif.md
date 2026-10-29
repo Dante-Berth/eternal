@@ -2,6 +2,7 @@
 titre: ""
 type: actif
 categorie: cheveux
+famille:                # medicament | complement | peptide | cosmetique | alimentation | comportement | dispositif
 cibles: []               # une ou plusieurs : cheveux | peau | cerveau | sante-mentale | muscle-os | coeur-metabolisme | hormones-sexualite | sens-bouche | prevention | longevite
 preuve_globale:
 statut_fr:

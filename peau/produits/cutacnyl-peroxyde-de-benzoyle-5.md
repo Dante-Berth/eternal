@@ -2,6 +2,7 @@
 titre: "Cutacnyl 5 % gel (peroxyde de benzoyle)"
 type: produit
 categorie: peau
+famille: medicament
 cibles: [peau]
 preuve_globale: A
 statut_fr: medicament_ordonnance

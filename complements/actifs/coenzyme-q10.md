@@ -2,6 +2,7 @@
 titre: "Coenzyme Q10 (ubiquinone, ubiquinol)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: complement_alimentaire

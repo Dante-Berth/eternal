@@ -2,6 +2,7 @@
 titre: "Inositol (myo-inositol, D-chiro-inositol)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [hormones-sexualite, coeur-metabolisme, sante-mentale]
 preuve_globale: A
 statut_fr: complement_alimentaire

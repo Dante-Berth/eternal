@@ -2,6 +2,7 @@
 titre: "Rameur / aviron (ergomètre Concept2)"
 type: actif
 categorie: mode-de-vie
+famille: comportement
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: B
 statut_fr: non_applicable

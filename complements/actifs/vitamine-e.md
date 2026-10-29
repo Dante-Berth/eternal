@@ -2,6 +2,7 @@
 titre: "Vitamine E (alpha-tocophérol)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [prevention, coeur-metabolisme]
 preuve_globale: A
 statut_fr: mixte

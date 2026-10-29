@@ -2,6 +2,7 @@
 titre: "Régime MIND"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [cerveau, prevention]
 preuve_globale: B
 statut_fr: non_applicable

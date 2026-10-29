@@ -2,6 +2,7 @@
 titre: "SNAP-8 (acétyl octapeptide-3)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [peau]
 preuve_globale: M
 statut_fr: cosmetique

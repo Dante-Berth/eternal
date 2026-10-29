@@ -2,6 +2,7 @@
 titre: "Psyllium et fibres solubles"
 type: actif
 categorie: complements
+famille: complement
 cibles: [coeur-metabolisme, prevention]
 preuve_globale: A
 statut_fr: mixte

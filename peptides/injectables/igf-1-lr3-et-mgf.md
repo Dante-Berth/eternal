@@ -2,6 +2,7 @@
 titre: "IGF-1 LR3 et MGF / PEG-MGF (facteurs de croissance « muscle »)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [muscle-os]
 preuve_globale: C
 statut_fr: non_autorise

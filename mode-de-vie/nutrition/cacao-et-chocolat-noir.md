@@ -2,6 +2,7 @@
 titre: "Cacao et chocolat noir"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme, cerveau]
 preuve_globale: A
 statut_fr: aliment

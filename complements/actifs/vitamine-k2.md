@@ -2,6 +2,7 @@
 titre: "Vitamine K2 (ménaquinones : MK-4, MK-7)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [muscle-os, coeur-metabolisme]
 preuve_globale: A
 statut_fr: complement_alimentaire

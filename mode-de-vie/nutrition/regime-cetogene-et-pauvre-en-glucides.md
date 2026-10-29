@@ -2,6 +2,7 @@
 titre: "Régime cétogène et pauvre en glucides (low-carb)"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme, cerveau]
 preuve_globale: A
 statut_fr: non_applicable

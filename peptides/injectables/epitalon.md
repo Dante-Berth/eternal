@@ -2,6 +2,7 @@
 titre: "Épitalon (épithalone, AEDG)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [longevite]
 preuve_globale: C
 statut_fr: non_autorise

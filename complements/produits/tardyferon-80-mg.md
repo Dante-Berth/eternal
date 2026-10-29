@@ -2,6 +2,7 @@
 titre: "Tardyferon 80 mg (sulfate ferreux)"
 type: produit
 categorie: complements
+famille: complement
 cibles: [prevention]
 preuve_globale: A
 statut_fr: medicament_sans_ordonnance

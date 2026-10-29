@@ -2,6 +2,7 @@
 titre: "Choline"
 type: actif
 categorie: complements
+famille: complement
 cibles: [cerveau, prevention]
 preuve_globale: B
 statut_fr: mixte

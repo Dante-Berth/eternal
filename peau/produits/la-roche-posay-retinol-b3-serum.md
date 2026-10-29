@@ -2,6 +2,7 @@
 titre: "La Roche-Posay Rétinol B3 sérum (30 ml)"
 type: produit
 categorie: peau
+famille: cosmetique
 cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique

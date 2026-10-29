@@ -2,6 +2,7 @@
 titre: "Alimentation hyperprotéinée"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [muscle-os, coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: non_applicable

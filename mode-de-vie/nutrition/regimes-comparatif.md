@@ -2,6 +2,7 @@
 titre: "Régimes : comparatif et classement des preuves"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme, prevention, longevite]
 preuve_globale: A
 statut_fr: non_applicable

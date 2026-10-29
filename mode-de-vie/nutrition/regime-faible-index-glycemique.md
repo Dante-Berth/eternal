@@ -2,6 +2,7 @@
 titre: "Régime à faible index glycémique"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme]
 preuve_globale: A
 statut_fr: non_applicable

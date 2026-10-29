@@ -2,6 +2,7 @@
 titre: "Musique accordée à 432 Hz"
 type: actif
 categorie: sante-mentale-et-stress
+famille: comportement
 cibles: [cerveau, sante-mentale]
 preuve_globale: B
 statut_fr: non_applicable

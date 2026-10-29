@@ -2,6 +2,7 @@
 titre: "Sports Research Astaxanthin Triple Strength 12 mg (60 softgels)"
 type: produit
 categorie: complements
+famille: complement
 cibles: [peau, sens-bouche]
 preuve_globale: B
 statut_fr: mixte

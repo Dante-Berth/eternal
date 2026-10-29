@@ -2,6 +2,7 @@
 titre: "Cibinetide (ARA-290, peptide dérivé de l'érythropoïétine)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [prevention]
 preuve_globale: B
 statut_fr: non_autorise

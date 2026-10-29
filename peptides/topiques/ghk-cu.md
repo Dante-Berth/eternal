@@ -2,6 +2,7 @@
 titre: "GHK-Cu (peptide de cuivre, copper tripeptide-1)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [peau]
 preuve_globale: B
 statut_fr: mixte

@@ -2,6 +2,7 @@
 titre: "Vitamine C orale (acide ascorbique)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [prevention, coeur-metabolisme, peau]
 preuve_globale: A
 statut_fr: mixte

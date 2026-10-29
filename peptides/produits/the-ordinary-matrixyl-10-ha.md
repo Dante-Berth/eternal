@@ -2,6 +2,7 @@
 titre: "The Ordinary Matrixyl 10% + HA"
 type: produit
 categorie: peptides
+famille: peptide
 cibles: [peau]
 preuve_globale: D
 statut_fr: cosmetique

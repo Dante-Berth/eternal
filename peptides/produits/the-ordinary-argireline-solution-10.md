@@ -2,6 +2,7 @@
 titre: "The Ordinary Argireline Solution 10%"
 type: produit
 categorie: peptides
+famille: peptide
 cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique

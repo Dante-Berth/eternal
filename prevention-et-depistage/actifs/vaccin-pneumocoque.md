@@ -2,6 +2,7 @@
 titre: "Vaccin pneumococcique de l'adulte"
 type: actif
 categorie: prevention-et-depistage
+famille: medicament
 cibles: [prevention]
 preuve_globale: A
 statut_fr: medicament_ordonnance

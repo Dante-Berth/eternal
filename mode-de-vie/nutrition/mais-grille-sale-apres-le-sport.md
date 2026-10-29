@@ -2,6 +2,7 @@
 titre: "Maïs grillé ou frit salé (corn nuts) après le sport"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [muscle-os, prevention]
 preuve_globale: B
 statut_fr: aliment

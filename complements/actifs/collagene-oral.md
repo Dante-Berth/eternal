@@ -2,6 +2,7 @@
 titre: "Collagène hydrolysé oral"
 type: actif
 categorie: complements
+famille: complement
 cibles: [peau, muscle-os]
 preuve_globale: A
 statut_fr: complement_alimentaire

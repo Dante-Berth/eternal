@@ -2,6 +2,7 @@
 titre: "Lutéine et zéaxanthine"
 type: actif
 categorie: complements
+famille: complement
 cibles: [sens-bouche, prevention]
 preuve_globale: B
 statut_fr: complement_alimentaire

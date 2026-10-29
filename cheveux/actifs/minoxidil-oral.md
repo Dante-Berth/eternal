@@ -2,6 +2,7 @@
 titre: "Minoxidil oral à faible dose"
 type: actif
 categorie: cheveux
+famille: medicament
 cibles: [cheveux]
 preuve_globale: B
 statut_fr: hors_amm

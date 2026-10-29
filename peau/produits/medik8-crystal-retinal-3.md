@@ -2,6 +2,7 @@
 titre: "Medik8 Crystal Retinal 3 (sérum rétinal 0,03 %, 30 ml)"
 type: produit
 categorie: peau
+famille: cosmetique
 cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique

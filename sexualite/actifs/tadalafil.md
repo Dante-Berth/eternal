@@ -2,6 +2,7 @@
 titre: "Tadalafil"
 type: actif
 categorie: sexualite
+famille: medicament
 cibles: [hormones-sexualite, coeur-metabolisme]
 preuve_globale: A
 statut_fr: medicament_ordonnance

@@ -2,6 +2,7 @@
 titre: "Carnosine topique et N-acétylcarnosine"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [peau, sens-bouche]
 preuve_globale: D
 statut_fr: cosmetique

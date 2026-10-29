@@ -2,6 +2,7 @@
 titre: "Lactate, zone 5, souffrance et BDNF"
 type: actif
 categorie: mode-de-vie
+famille: comportement
 cibles: [cerveau, longevite]
 preuve_globale: A
 statut_fr: non_applicable

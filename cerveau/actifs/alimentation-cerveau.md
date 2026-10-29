@@ -2,6 +2,7 @@
 titre: "Alimentation et cerveau"
 type: actif
 categorie: cerveau
+famille: alimentation
 cibles: [cerveau]
 preuve_globale: B
 statut_fr: aliment

@@ -2,6 +2,7 @@
 titre: "Thymuline (facteur thymique sérique) et thymosine bêta"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [longevite, prevention]
 preuve_globale: C
 statut_fr: non_autorise

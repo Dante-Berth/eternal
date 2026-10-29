@@ -2,6 +2,7 @@
 titre: "Crucifères (brocoli, chou) et sulforaphane"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [prevention, coeur-metabolisme, longevite]
 preuve_globale: B
 statut_fr: aliment

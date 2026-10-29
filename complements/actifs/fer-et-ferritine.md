@@ -2,6 +2,7 @@
 titre: "Fer et ferritine"
 type: actif
 categorie: complements
+famille: complement
 cibles: [prevention, cheveux, muscle-os]
 preuve_globale: A
 statut_fr: mixte

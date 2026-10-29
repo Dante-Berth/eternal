@@ -2,6 +2,7 @@
 titre: "Thymosine alpha-1 (thymalfasine, Zadaxin)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [prevention, longevite]
 preuve_globale: A
 statut_fr: non_autorise

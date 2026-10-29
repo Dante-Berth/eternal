@@ -2,6 +2,7 @@
 titre: "Betterave et nitrates alimentaires"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme, muscle-os, prevention]
 preuve_globale: A
 statut_fr: aliment

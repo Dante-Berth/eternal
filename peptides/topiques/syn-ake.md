@@ -2,6 +2,7 @@
 titre: "Syn-Ake (dipeptide diaminobutyroyl benzylamide diacétate)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [peau]
 preuve_globale: D
 statut_fr: cosmetique

@@ -2,6 +2,7 @@
 titre: "Protéines péri-effort"
 type: actif
 categorie: complements
+famille: complement
 cibles: [muscle-os]
 preuve_globale: A
 statut_fr: complement_alimentaire

@@ -2,6 +2,7 @@
 titre: "Resvératrol"
 type: actif
 categorie: longevite
+famille: complement
 cibles: [longevite]
 preuve_globale: A
 statut_fr: complement_alimentaire

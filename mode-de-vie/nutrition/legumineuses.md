@@ -2,6 +2,7 @@
 titre: "Légumineuses (lentilles, pois chiches, haricots)"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme, prevention, longevite]
 preuve_globale: A
 statut_fr: aliment

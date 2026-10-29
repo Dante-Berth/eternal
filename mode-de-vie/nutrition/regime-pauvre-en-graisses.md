@@ -2,6 +2,7 @@
 titre: "Régime pauvre en graisses (low-fat)"
 type: actif
 categorie: mode-de-vie
+famille: alimentation
 cibles: [coeur-metabolisme]
 preuve_globale: A
 statut_fr: non_applicable

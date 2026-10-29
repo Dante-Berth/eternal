@@ -2,6 +2,7 @@
 titre: "Selank et Semax (peptides « nootropiques » russes)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [cerveau, sante-mentale]
 preuve_globale: B
 statut_fr: non_autorise

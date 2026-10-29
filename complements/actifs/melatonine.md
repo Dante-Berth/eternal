@@ -2,6 +2,7 @@
 titre: "Mélatonine"
 type: actif
 categorie: complements
+famille: complement
 cibles: [cerveau, sante-mentale, cheveux]
 preuve_globale: A
 statut_fr: mixte

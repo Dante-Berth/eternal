@@ -2,6 +2,7 @@
 titre: "Créatine monohydrate neutre 500 g — Decathlon"
 type: produit
 categorie: complements
+famille: complement
 cibles: [muscle-os, cerveau]
 preuve_globale: A
 statut_fr: complement_alimentaire

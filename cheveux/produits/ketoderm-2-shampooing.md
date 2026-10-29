@@ -2,6 +2,7 @@
 titre: "Kétoderm 2 %, gel en sachet (shampooing au kétoconazole)"
 type: produit
 categorie: cheveux
+famille: medicament
 cibles: [cheveux]
 preuve_globale: B
 statut_fr: medicament_ordonnance

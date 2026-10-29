@@ -2,6 +2,7 @@
 titre: "Musculation et récepteurs androgéniques : testostérone circulante, AR musculaire et hypertrophie"
 type: actif
 categorie: mode-de-vie
+famille: comportement
 cibles: [muscle-os]
 preuve_globale: B
 statut_fr: non_applicable

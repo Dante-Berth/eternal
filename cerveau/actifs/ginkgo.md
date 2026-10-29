@@ -2,6 +2,7 @@
 titre: "Ginkgo biloba"
 type: actif
 categorie: cerveau
+famille: complement
 cibles: [cerveau, sens-bouche]
 preuve_globale: A
 statut_fr: mixte

@@ -2,6 +2,7 @@
 titre: "Isolat de protéine de pois — Bulk"
 type: produit
 categorie: complements
+famille: complement
 cibles: [muscle-os]
 preuve_globale: B
 statut_fr: aliment

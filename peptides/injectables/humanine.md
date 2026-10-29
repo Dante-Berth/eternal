@@ -2,6 +2,7 @@
 titre: "Humanine (peptide dérivé de la mitochondrie)"
 type: actif
 categorie: peptides
+famille: peptide
 cibles: [longevite, cerveau]
 preuve_globale: D
 statut_fr: non_autorise

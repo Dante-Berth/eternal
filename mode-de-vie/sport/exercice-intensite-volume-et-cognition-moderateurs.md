@@ -2,6 +2,7 @@
 titre: "Exercice et cognition : intensité, type, volume et autres modérateurs"
 type: actif
 categorie: mode-de-vie
+famille: comportement
 cibles: [cerveau, longevite]
 preuve_globale: A
 statut_fr: non_applicable

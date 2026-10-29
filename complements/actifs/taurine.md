@@ -2,6 +2,7 @@
 titre: "Taurine"
 type: actif
 categorie: complements
+famille: complement
 cibles: [longevite, coeur-metabolisme, muscle-os]
 preuve_globale: A
 statut_fr: mixte

@@ -2,6 +2,7 @@
 titre: "Acide ursolique"
 type: actif
 categorie: complements
+famille: complement
 cibles: [muscle-os, coeur-metabolisme]
 preuve_globale: C
 statut_fr: complement_alimentaire

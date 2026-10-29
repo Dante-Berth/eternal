@@ -2,6 +2,7 @@
 titre: "Ashwagandha (Withania somnifera)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [sante-mentale]
 preuve_globale: A
 statut_fr: complement_alimentaire

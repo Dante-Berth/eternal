@@ -2,6 +2,7 @@
 titre: "Garnier Ambre Solaire Super UV Aqua Fluide Invisible SPF50 (40 ml)"
 type: produit
 categorie: peau
+famille: cosmetique
 cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique

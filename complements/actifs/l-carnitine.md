@@ -2,6 +2,7 @@
 titre: "L-carnitine (tartrate, acétyl-L-carnitine, propionyl)"
 type: actif
 categorie: complements
+famille: complement
 cibles: [muscle-os, coeur-metabolisme]
 preuve_globale: A
 statut_fr: complement_alimentaire

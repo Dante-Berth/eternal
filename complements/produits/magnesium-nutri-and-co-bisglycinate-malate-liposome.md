@@ -2,6 +2,7 @@
 titre: "Magnésium bisglycinate, malate et liposomé — Nutri&Co"
 type: produit
 categorie: complements
+famille: complement
 cibles: [sante-mentale, muscle-os]
 preuve_globale: B
 statut_fr: complement_alimentaire
