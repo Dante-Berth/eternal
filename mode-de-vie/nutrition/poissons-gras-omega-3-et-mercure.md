@@ -55,7 +55,7 @@ Fiche d'aliment générique, aucun produit fiché.
 - **« Le thon en boîte, c'est comme le saumon »** : le thon est limité en grossesse par les autorités et plafonné à 1,0 mg/kg de mercure (règlement 2023/915) ; teneur en oméga-3 du thon en conserve : cherchée dans PubMed, non retrouvée dans les sources lues [?].
 - **« Plus de poisson, toujours mieux »** : courbe presque en U dans les études occidentales, creux vers 20 g/j [B] (PMID 29317009).
 
-Voir aussi : [oméga-3 (EPA/DHA)](../../complements/actifs/omega-3.md) · [alimentation : synthèse](../alimentation.md) · [alimentation et cerveau](../../cerveau/actifs/alimentation.md) · [lipides et ApoB](../../cardio-metabolique/conditions/apob-lipides-et-statines.md) · [huile d'olive vierge extra](huile-olive-vierge-extra.md).
+Voir aussi : [oméga-3 (EPA/DHA)](../../complements/actifs/omega-3.md) · [alimentation : synthèse](../alimentation.md) · [alimentation et cerveau](../../cerveau/actifs/alimentation-cerveau.md) · [lipides et ApoB](../../cardio-metabolique/conditions/apob-lipides-et-statines.md) · [huile d'olive vierge extra](huile-olive-vierge-extra.md).
 
 ## Sources
 - PMID 35108375 — Giosuè et al., *Adv Nutr* 2022 (poisson gras vs maigre). doi:10.1093/advances/nmac006

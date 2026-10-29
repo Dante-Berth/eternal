@@ -51,7 +51,7 @@ Aliment courant (grains de maïs grillés ou frits, nature ou salés). Pas de st
 - **« Il faut manger tout de suite après l'effort (fenêtre anabolique de 30 min) »** : la position ISSN la nuance (PMID 28919842) ; la priorité est l'apport journalier total de protéines et de glucides, sauf récupération courte [A, position d'experts].
 
 ## Alternatives
-Pour les mêmes glucides avec moins de sel et de gras : riz, pain, pomme de terre cuite, fruit ou fruits secs, avec yaourt grec, œufs ou une portion de volaille. Voir [riz blanc, complet et arsenic](riz-blanc-complet-et-arsenic.md), [pomme de terre et frites](pomme-de-terre-et-frites.md), [œufs](oeufs.md), [alimentation et récupération](../../recuperation/actifs/alimentation.md) et [prise de masse](prise-de-masse-surplus-calorique-et-recomposition.md).
+Pour les mêmes glucides avec moins de sel et de gras : riz, pain, pomme de terre cuite, fruit ou fruits secs, avec yaourt grec, œufs ou une portion de volaille. Voir [riz blanc, complet et arsenic](riz-blanc-complet-et-arsenic.md), [pomme de terre et frites](pomme-de-terre-et-frites.md), [œufs](oeufs.md), [alimentation et récupération](../../recuperation/actifs/alimentation-recuperation.md) et [prise de masse](prise-de-masse-surplus-calorique-et-recomposition.md).
 
 ## Sources
 - PMID 33507402 — Craven et al., *Sports Med Open* 2021 (glucides avec ou sans protéines et resynthèse du glycogène ; méta-analyse). doi:10.1186/s40798-020-00297-0

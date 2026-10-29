@@ -68,7 +68,7 @@ Critères du dépôt : 1) niveau de preuve chez l'humain, 2) taille de l'effet s
 | 6 | **Myrtilles** | Mémoire épisodique SMD 0,34 (0,11-0,57) chez des seniors avec déclin léger, 9 ECR, 513 pers. ; pas d'effet sur la mémoire de travail (PMID 40856863). Voir [baies-myrtilles-et-anthocyanes.md](../nutrition/baies-myrtilles-et-anthocyanes.md) | [A, petits essais] |
 | 7 | **Noix (60 g/j)** | Un petit essai croisé n=28 : mémoire visuospatiale et verbale mieux, débit cérébral augmenté (PMID 37296019). Voir [noix-et-fruits-a-coque.md](../nutrition/noix-et-fruits-a-coque.md) | [B, ECR n=28] |
 | 8 | **Oméga-3 EPA/DHA** | MMSE +0,16 (0,01-0,32) dans une revue de revues, adultes ≥ 40 ans ; le MMSE est peu sensible chez le sujet sain (PMID 41010527). Voir [omega-3.md](../../complements/actifs/omega-3.md) | [A, effet minime] |
-| 9 | **Régimes méditerranéen et MIND** | Signal surtout observationnel, pas d'effet mémoire démontré par ECR ici ; voir [alimentation et cerveau](../../cerveau/actifs/alimentation.md) | [B] |
+| 9 | **Régimes méditerranéen et MIND** | Signal surtout observationnel, pas d'effet mémoire démontré par ECR ici ; voir [alimentation et cerveau](../../cerveau/actifs/alimentation-cerveau.md) | [B] |
 | 10 | **Créatine** | Effet mémoire incertain ; l'EFSA a refusé l'allégation en 2024 ; voir [creatine.md](../../complements/actifs/creatine.md) | [A, contradictoire] |
 | 11 | **Caféine** | Utile surtout après privation de sommeil ; sujet reposé : [?] ; voir [cafeine.md](../../cerveau/actifs/cafeine.md) | [?] |
 | - | **Lactate (injection, boisson, « boosters »)** | Aucun essai humain trouvé | [C], souris seulement |

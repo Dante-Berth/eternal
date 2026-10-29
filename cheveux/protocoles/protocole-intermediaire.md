@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Protocole intermédiaire
 
-À envisager après 6 à 12 mois de [protocole débutant](protocole-debutant.md) bien suivi, si la réponse est insuffisante. Aucune posologie ici : tout ce qui est sur ordonnance ou hors AMM se décide avec un médecin, selon le RCP.
+À envisager après 6 à 12 mois de [protocole débutant](protocole-debutant-cheveux.md) bien suivi, si la réponse est insuffisante. Aucune posologie ici : tout ce qui est sur ordonnance ou hors AMM se décide avec un médecin, selon le RCP.
 
 1. Bilan : revoir le diagnostic avec un dermatologue (photos standardisées, trichoscopie, exclusion d'un effluvium ou d'une carence). Femme : voir [alopécie androgénétique féminine](../conditions/alopecie-androgenetique-femme.md).
 2. Base maintenue : minoxidil topique ; 2 % chez la femme ([Minoxidil Bailleul 2 %](../produits/minoxidil-bailleul-2-solution.md)), 5 % chez l'homme ([Minoxidil Cooper 5 %](../produits/minoxidil-cooper-5-solution.md)) [A].

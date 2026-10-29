@@ -45,7 +45,7 @@ Prix et statuts non vérifiés : à compléter via sources officielles (ANSM, ba
 Pas de protocole détaillé de dosage ici. Orientation :
 - **Débutant** : minoxidil topique + shampooing kétoconazole [?] (preuve non vérifiée dans cette session ; le consensus canadien le place « quasi-consensus »).
 - **Intermédiaire** : consultation dermato pour ajouter un 5-ARI (hommes) ; LLLT en complément [A].
-- **Avancé** : discussion médicale sur dutastéride, [minoxidil oral](../actifs/minoxidil-oral.md), [PRP](../actes/prp.md), [greffe](../actes/greffe-capillaire.md). Voir [protocole-debutant](../protocoles/protocole-debutant.md).
+- **Avancé** : discussion médicale sur dutastéride, [minoxidil oral](../actifs/minoxidil-oral.md), [PRP](../actes/prp.md), [greffe](../actes/greffe-capillaire.md). Voir [protocole-debutant](../protocoles/protocole-debutant-cheveux.md).
 
 ## Erreurs fréquentes
 - Arrêter à 2-3 mois : les mesures des études sont à ≥ 6 mois [A].

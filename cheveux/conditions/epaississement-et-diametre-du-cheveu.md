@@ -35,7 +35,7 @@ Miniaturisation (AGA) = diamètre ↓ ; inverser cette tendance demande de prolo
 | Polyphénols | densité ↑ (SMD 0,90) ; diamètre non rapporté dans le résumé | [A, forte hétérogénéité] (PMID 42057730) |
 
 ## Protocoles
-Voir [protocole-debutant](../protocoles/protocole-debutant.md). Mesure : photos + trichoscopie, pas le ressenti.
+Voir [protocole-debutant](../protocoles/protocole-debutant-cheveux.md). Mesure : photos + trichoscopie, pas le ressenti.
 
 ## Erreurs fréquentes
 - Juger l'effet à l'épaisseur perçue : les shampooings « volumisants » agissent sur la fibre ; aucune étude lue ne montre d'effet sur le diamètre produit par le follicule [?].

@@ -16,7 +16,7 @@
 - [AHA et BHA (glycolique, salicylique…)](actifs/aha-bha.md)
 - [Vitamine C](actifs/vitamine-c.md)
 - [Protection solaire](actifs/protection-solaire.md)
-- [Alimentation et rides](actifs/alimentation.md)
+- [Alimentation et rides](actifs/alimentation-peau.md)
 - [Nicotinamide orale (vitamine B3) et cancers cutanés](actifs/nicotinamide-orale.md)
 
 ## Produits
@@ -68,7 +68,7 @@
 - [LED et photobiomodulation](actes/led-photobiomodulation-peau.md)
 
 ## Protocoles
-- [Débutant](protocoles/protocole-debutant.md)
+- [Débutant](protocoles/protocole-debutant-peau.md)
 
 ## Fiches transversales
 - [Collagène oral](../complements/actifs/collagene-oral.md) · [Sommeil](../mode-de-vie/sommeil.md) · [Alimentation : synthèse](../mode-de-vie/alimentation.md)

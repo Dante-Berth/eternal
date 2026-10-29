@@ -36,7 +36,7 @@ Non développés : les essais ci-dessous testent des interventions, pas des méc
 - Débutant : contrôler la tension, activité physique, arrêt du tabac, alcool limité.
 - Intermédiaire : programme structuré type FINGER/POINTER (régime, exercice, stimulation cognitive, suivi vasculaire), avec un médecin ; bénéfice attendu petit [B].
 - Avancé : bilan auditif et visuel ; prise en charge d'une dépression ([dépression](../../sante-mentale-et-stress/conditions/depression.md)).
-- Doses d'exercice et détail de régime : voir [exercice](../../mode-de-vie/exercice-physique.md), [alimentation cerveau](../../cerveau/actifs/alimentation.md), [sommeil](../../mode-de-vie/sommeil.md).
+- Doses d'exercice et détail de régime : voir [exercice](../../mode-de-vie/exercice-physique.md), [alimentation cerveau](../../cerveau/actifs/alimentation-cerveau.md), [sommeil](../../mode-de-vie/sommeil.md).
 
 ## Erreurs fréquentes
 - Attendre d'un seul levier (complément, jeu cérébral) un effet sur la démence : non démontré [?].

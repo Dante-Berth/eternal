@@ -17,7 +17,7 @@ sources_verifiees: partielle
 - Whey ou végétal : à apport égal, pas de différence démontrée sur la force ni la masse maigre absolue [A] (PMID 33670701, PMID 29722584).
 - Reins sains : pas de signal d'atteinte à court terme, mais données courtes et à risque de biais [A, faible certitude] (PMID 30032227).
 
-**Réserve** : une méta-analyse bayésienne (75 études, 1206 athlètes, PMID 41433039) trouve que tous les effets significatifs viennent d'essais à énergie non appariée : le bénéfice peut venir des calories/protéines totales, pas de la poudre [A]. Voir [alimentation](../../recuperation/actifs/alimentation.md).
+**Réserve** : une méta-analyse bayésienne (75 études, 1206 athlètes, PMID 41433039) trouve que tous les effets significatifs viennent d'essais à énergie non appariée : le bénéfice peut venir des calories/protéines totales, pas de la poudre [A]. Voir [alimentation](../../recuperation/actifs/alimentation-recuperation.md).
 
 Voir aussi : [prise de masse, surplus calorique et recomposition](../../mode-de-vie/nutrition/prise-de-masse-surplus-calorique-et-recomposition.md) (apport total, déficit, répartition en repas).
 

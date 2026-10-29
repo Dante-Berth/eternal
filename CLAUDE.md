@@ -85,7 +85,7 @@ Champ obligatoire `cibles:` : ce que la fiche sert, indépendamment de son dossi
 - Rangée dans la catégorie de son **usage principal autorisé** (tadalafil → `sexualite/`, minoxidil → `cheveux/`). Les usages détournés (« longévité », « muscle ») sont une section de la fiche, et un lien depuis l'index de la catégorie concernée.
 - Dossier transversal si elle sert plusieurs catégories sans usage principal net : complément → `complements/actifs/`, peptide → `peptides/`, comportement → `mode-de-vie/`.
 - Mode de vie : les trois synthèses restent à la racine du dossier ; le détail sport va dans `sport/`, le détail nutrition dans `nutrition/`.
-- Exception assumée : l'alimentation a une fiche par catégorie (`<categorie>/actifs/alimentation.md`) plus la synthèse `mode-de-vie/alimentation.md`, qui renvoie à chacune.
+- Exception assumée : l'alimentation a une fiche par catégorie (`<categorie>/actifs/alimentation-<categorie>.md`) plus la synthèse `mode-de-vie/alimentation.md`, qui renvoie à chacune.
 - Produits : dans le `produits/` de la famille de leur actif principal. Jamais de produit injectable non autorisé.
 - Déplacer une fiche : `python3 scripts/deplacer.py ancien.md nouveau.md`, puis corriger `categorie` dans le frontmatter et les `_index.md`.
 - Noms de fichiers : minuscules, tirets, sans accents (`alopecie-androgenetique.md`).

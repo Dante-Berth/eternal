@@ -53,7 +53,7 @@ Fiche d'aliment générique, aucun produit fiché.
 - **« La myrtille réduit le risque cardiovasculaire »** : 11 ECR sans bénéfice significatif sur les facteurs de risque [A, nul] (PMID 33066847) ; cohortes avec signal limité à la mortalité CV [B] (PMID 30277799).
 - **« La myrtille protège la vision »** : aucune donnée solide reprise ici [M] / [?].
 
-Voir aussi : [alimentation : synthèse](../alimentation.md) · [alimentation et cerveau](../../cerveau/actifs/alimentation.md) · [tension artérielle](../../cardio-metabolique/conditions/tension-arterielle.md) · [vue : DMLA et cataracte](../../sens-et-bouche/conditions/vue-dmla-et-cataracte.md).
+Voir aussi : [alimentation : synthèse](../alimentation.md) · [alimentation et cerveau](../../cerveau/actifs/alimentation-cerveau.md) · [tension artérielle](../../cardio-metabolique/conditions/tension-arterielle.md) · [vue : DMLA et cataracte](../../sens-et-bouche/conditions/vue-dmla-et-cataracte.md).
 
 ## Sources
 - PMID 30277799 — Kimble et al., *Crit Rev Food Sci Nutr* 2019 (cohortes, anthocyanes). doi:10.1080/10408398.2018.1509835

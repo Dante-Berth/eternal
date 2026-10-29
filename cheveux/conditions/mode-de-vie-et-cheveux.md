@@ -27,7 +27,7 @@ Une revue narrative examine l'alimentation, le sommeil, les UV, l'exercice et le
 | Stress psychologique | Axe HPA, inflammation | [B] méta-analyse de 13 études observationnelles : les patients AGA ont plus de stress perçu (SMD −1,09), d'anxiété et de dépression ; sens de la causalité non établi, la perte de cheveux pouvant causer le stress (PMID 41383986) | — | 0 |
 | Tabac / alcool | Stress oxydatif | [B, contradictoire] cas-témoins de 256 hommes : pas de différence de tabac, narguilé ni alcool (PMID 32104040) ; une randomisation mendélienne relie des gènes du stress oxydatif à l'AGA, sans établir dans son résumé l'effet du tabac ou de l'alcool (PMID 40865676) | — | 0 |
 | Massage du cuir chevelu | Étirement des papilles dermiques | [B] 9 hommes sans groupe témoin, 4 min/jour, 24 sem. : 0,085 → 0,092 mm ; [D] cellules étirées in vitro (PMID 26904154) | — | 0 |
-| Alimentation / carences | Fer, zinc, vitamine D… | [B] revue systématique de 17 études (97 % de femmes) : vitamine D et fer plus élevés associés à moins d'alopécie, alcool et boissons sucrées à plus de chute ; causalité non établie (PMID 40836838). Voir [alimentation et cheveux](../actifs/alimentation.md) | Compléments | variable |
+| Alimentation / carences | Fer, zinc, vitamine D… | [B] revue systématique de 17 études (97 % de femmes) : vitamine D et fer plus élevés associés à moins d'alopécie, alcool et boissons sucrées à plus de chute ; causalité non établie (PMID 40836838). Voir [alimentation et cheveux](../actifs/alimentation-cheveux.md) | Compléments | variable |
 
 ## Protocoles
 Pas de protocole : ces leviers sont une hygiène de vie générale, pas un traitement capillaire prouvé. Un bilan sanguin (ferritine, TSH…) relève d'un médecin.
@@ -46,7 +46,7 @@ Pas de protocole : ces leviers sont une hygiène de vie générale, pas un trait
 - Chez les hommes avec AGA, l'IMC était légèrement plus bas que chez les témoins (cliniquement non significatif) [B].
 
 ## Voir aussi
-[Alimentation et cheveux](../actifs/alimentation.md) · [Sommeil](../../mode-de-vie/sommeil.md) · [Exercice](../../mode-de-vie/exercice-physique.md) · [Mode de vie peau](../../peau/conditions/mode-de-vie-et-peau.md)
+[Alimentation et cheveux](../actifs/alimentation-cheveux.md) · [Sommeil](../../mode-de-vie/sommeil.md) · [Exercice](../../mode-de-vie/exercice-physique.md) · [Mode de vie peau](../../peau/conditions/mode-de-vie-et-peau.md)
 
 ## Quand consulter
 Chute brutale après un stress, une maladie, un régime ou un accouchement (effluvium télogène possible), ou si sommeil très perturbé/apnée suspectée.

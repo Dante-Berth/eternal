@@ -31,7 +31,7 @@ sources_verifiees: partielle
 | Risque cardiovasculaire (méta-analyse de micronutriments) | Sélénium, vitamines C, D et E : aucun effet sur le risque cardiovasculaire ni le diabète de type 2 | [A] (PMID 36480969) |
 | Diabète de type 2 (prévention) | Essai NPC, 200 µg/j : HR 1,55 (IC 1,03-2,33) ; pas de bénéfice | [B, analyse secondaire d'ECR] (PMID 17620655) |
 | Thyroïdite de Hashimoto | 35 études : TSH SMD −0,21 (IC −0,43 à −0,02) chez les patients sans lévothyroxine ; anticorps anti-TPO SMD −0,96 (−1,36 à −0,56), I² = 90 % ; effets indésirables comparables (OR 0,89 ; 0,46-1,75). La méta-analyse de 2017 (9 essais contrôlés) ne trouve aucun effet sur la TSH, la qualité de vie ni l'échographie chez les patients sans lévothyroxine, certitude très faible à faible : les deux revues divergent sur la TSH | [A, anticorps seulement, hétérogène] (PMID 38243784, 27683225) |
-| Cheveux (chute) | Le sélénium en excès provoque une alopécie ; aucun essai de supplémentation sur la chute chez des sujets non carencés retrouvé | [?] (voir [alimentation et cheveux](../../cheveux/actifs/alimentation.md)) |
+| Cheveux (chute) | Le sélénium en excès provoque une alopécie ; aucun essai de supplémentation sur la chute chez des sujets non carencés retrouvé | [?] (voir [alimentation et cheveux](../../cheveux/actifs/alimentation-cheveux.md)) |
 
 ## Concentrations étudiées vs concentrations vendues
 - Essais : 200 µg/j dans SELECT et dans NPC (PMID 21990298, 17620655). L'EFSA a tiré de SELECT son LOAEL de 330 µg/j (apport total) pour l'alopécie, puis la limite de 255 µg/j (PMID 36698500).
@@ -48,7 +48,7 @@ sources_verifiees: partielle
 - Cas d'intoxication : 9 patients ayant pris un complément liquide contenant presque 200 fois la quantité annoncée de sélénium ; dose cumulée moyenne 1,3 g en 37,5 jours ; sélénémie 150-732 µg/L ; symptômes dès la première semaine ; la FDA avait recensé 201 cas [B, série de cas] (PMID 22165838) : le risque est autant celui de la qualité du produit que de la dose étiquetée.
 - Diabète de type 2 : voir tableau (PMID 17620655).
 - Grossesse : le RCP de Sélénium Oligosol déconseille l'usage par précaution (BDPM) ; la limite EFSA de 255 µg/j s'applique aussi aux femmes enceintes et allaitantes (PMID 36698500). Interactions médicamenteuses, insuffisance rénale : aucune donnée trouvée dans les sources lues (BDPM, EFSA) [?].
-- Le sélénium est une cause de chute de cheveux quand il est en excès, pas un « anti-chute » ([cheveux et alimentation](../../cheveux/actifs/alimentation.md)).
+- Le sélénium est une cause de chute de cheveux quand il est en excès, pas un « anti-chute » ([cheveux et alimentation](../../cheveux/actifs/alimentation-cheveux.md)).
 
 ## Mythes marketing démontés
 - « Antioxydant qui protège du cancer » : Cochrane : RR 1,01 pour tout cancer, certitude élevée (PMID 29376219) ; risque de mélanome possiblement plus élevé.

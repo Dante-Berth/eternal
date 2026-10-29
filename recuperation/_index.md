@@ -6,13 +6,13 @@
 - [Surentraînement, inflammation de bas grade et stress hormétiques](conditions/surentrainement-et-inflammation-de-bas-grade.md)
 
 ## Actifs
-- [Alimentation et récupération](actifs/alimentation.md)
+- [Alimentation et récupération](actifs/alimentation-recuperation.md)
 - [Cerise acide](actifs/cerise-acide.md)
 - [Immersion froide / cryothérapie](actifs/immersion-froide.md)
 - [Sauna (finlandais et infrarouge)](actifs/sauna.md)
 
 ## Protocoles
-- [Débutant](protocoles/protocole-debutant.md)
+- [Débutant](protocoles/protocole-debutant-recuperation.md)
 
 ## Fiches transversales
 - [Sommeil](../mode-de-vie/sommeil.md) · [Protéines](../complements/actifs/proteines.md) · [Créatine](../complements/actifs/creatine.md) · [Oméga-3](../complements/actifs/omega-3.md)

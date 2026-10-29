@@ -44,7 +44,7 @@ Lecture : les trois premières méta-analyses n'analysent pas le financement ; l
 - Arthrose (main, hanche, genou) : le collagène hydrolysé figure parmi les compléments à effet « large » sur la douleur à court terme, mais sur peu d'études et avec une qualité de preuve allant de très faible à élevée selon les produits ; aucun complément n'a d'effet cliniquement important à long terme (PMID 29018060) [A, faible certitude].
 
 ### Cheveux
-Un seul essai capillaire mentionné dans la fiche [alimentation et cheveux](../../cheveux/actifs/alimentation.md) [B].
+Un seul essai capillaire mentionné dans la fiche [alimentation et cheveux](../../cheveux/actifs/alimentation-cheveux.md) [B].
 
 ## Concentrations étudiées vs concentrations vendues
 | Peptide de marque | Fabricant | Dose dans les essais lus | Indication testée |

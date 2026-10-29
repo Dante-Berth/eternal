@@ -41,7 +41,7 @@ Pas d'effet indésirable spécifique dans les résumés lus. Non recherché : in
 
 Statut réglementaire : sans objet (pattern alimentaire).
 
-Voir aussi : [régime méditerranéen](regime-mediterraneen.md) · [DASH](regime-dash.md) · [alimentation et cerveau](../../cerveau/actifs/alimentation.md) · [baies et anthocyanes](baies-myrtilles-et-anthocyanes.md).
+Voir aussi : [régime méditerranéen](regime-mediterraneen.md) · [DASH](regime-dash.md) · [alimentation et cerveau](../../cerveau/actifs/alimentation-cerveau.md) · [baies et anthocyanes](baies-myrtilles-et-anthocyanes.md).
 
 ## Sources
 - PMID 37466280 — Barnes L.L. et al., *N Engl J Med* 2023. doi:10.1056/NEJMoa2302368

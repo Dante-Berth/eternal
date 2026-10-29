@@ -16,7 +16,7 @@ Classé par rapport preuve/coût. Chaque étape renvoie à sa fiche.
 2. **Ajouter un entraînement cognitif à stratégies** [A] — meilleur combo avec l'exercice (SMD 0,26, PMID 41016407). Pas de preuve ici que ça transfère à la vie quotidienne ou à l'incidence de démence.
 3. **Dormir correctement** — [fiche](../../mode-de-vie/sommeil.md). Preuve causale : [?].
 4. **Caféine uniquement pour compenser une nuit courte** [A], évitée tard — [fiche](../actifs/cafeine.md).
-5. **Alimentation de type méditerranéen, peu d'ultra-transformés** [B] — [fiche](../actifs/alimentation.md). Observationnel : à faire pour la santé globale, sans promesse sur les neurones.
+5. **Alimentation de type méditerranéen, peu d'ultra-transformés** [B] — [fiche](../actifs/alimentation-cerveau.md). Observationnel : à faire pour la santé globale, sans promesse sur les neurones.
 6. **Compléments (créatine, oméga-3) : optionnels, effet petit/fragile** [A, fragile] — [créatine](../../complements/actifs/creatine.md), [oméga-3](../../complements/actifs/omega-3.md). Ne remplacent pas 1–2. Doses non rédigées ici.
 
 À éviter : alcool « pour le cerveau » (association observationnelle seulement) ; vitamines B « pour le cerveau » après AVC (effet négatif en méta-analyse, PMID 40355028).

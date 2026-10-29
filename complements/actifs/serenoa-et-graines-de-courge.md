@@ -63,7 +63,7 @@ Limites : « meilleure qualité » signifie la moins faible d'un champ pauvre ; 
 - **« Pas d'effet sur la sexualité »** : vrai dans la méta-analyse (pas de différence vs placebo, forte hétérogénéité) [A] (PMID 34933534) ; l'effet indésirable « baisse de libido » est néanmoins listé dans la revue de sécurité (PMID 19591529).
 
 ## Produits notables
-Aucune fiche produit dans ce dépôt. Voir [alopécie androgénétique](../../cheveux/conditions/alopecie-androgenetique.md), [alimentation et cheveux](../../cheveux/actifs/alimentation.md), [finastéride](../../cheveux/actifs/finasteride.md), [dutastéride](../../cheveux/actifs/dutasteride.md), [boosters de testostérone](boosters-de-testosterone.md) (même logique marketing « anti-DHT »), [zinc](zinc.md).
+Aucune fiche produit dans ce dépôt. Voir [alopécie androgénétique](../../cheveux/conditions/alopecie-androgenetique.md), [alimentation et cheveux](../../cheveux/actifs/alimentation-cheveux.md), [finastéride](../../cheveux/actifs/finasteride.md), [dutastéride](../../cheveux/actifs/dutasteride.md), [boosters de testostérone](boosters-de-testosterone.md) (même logique marketing « anti-DHT »), [zinc](zinc.md).
 
 ## Sources
 - PMID 22551330, MacDonald et al., « Serenoa repens monotherapy for benign prostatic hyperplasia (BPH): an updated Cochrane systematic review », BJU Int 2012 (résumé relu).

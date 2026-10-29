@@ -24,18 +24,18 @@ Non revérifiés dans cette session (neurogenèse hippocampique adulte, réserve
 |---|---|---|---|---|
 | [Exercice](../../mode-de-vie/exercice-physique.md) | non extrait | [A] | libre | 0 € sans équipement |
 | Entraînement cognitif (stratégies) | non extrait | [A] global (NMA, PMID 41016407) | libre | 0 € |
-| [Alimentation (méditerranéen, cacao, multivitamine)](../actifs/alimentation.md) | non extrait | [B] patterns ; [A] cacao, multivitamine (effets petits) | libre | ? |
+| [Alimentation (méditerranéen, cacao, multivitamine)](../actifs/alimentation-cerveau.md) | non extrait | [B] patterns ; [A] cacao, multivitamine (effets petits) | libre | ? |
 | [Créatine](../../complements/actifs/creatine.md) | énergétique cérébrale (supposé) | [A] faible/modérée (16 RCT, n=492) | complément | ? |
 | [Oméga-3](../../complements/actifs/omega-3.md) | anti-inflammatoire (supposé) | [A] très modeste | complément / médicament selon forme | ? |
 | [Caféine](../actifs/cafeine.md) | non extrait | [A] aigu, privation de sommeil | alimentaire | ? |
 | [Sommeil](../../mode-de-vie/sommeil.md) | — | [?] causalité non établie ici | — | 0 € |
 
 ## Protocoles
-Voir [protocole débutant](../protocoles/protocole-debutant.md). Intermédiaire/avancé : non rédigés (données insuffisantes pour justifier une escalade).
+Voir [protocole débutant](../protocoles/protocole-debutant-cerveau.md). Intermédiaire/avancé : non rédigés (données insuffisantes pour justifier une escalade).
 
 ## Erreurs fréquentes
 - Confondre association observationnelle (ex. sommeil ≥ 8 h associé au MCI en cohorte rurale chinoise, PMID 41428471) et causalité [B].
-- Se fier à un aliment « miracle » : voir [alimentation](../actifs/alimentation.md).
+- Se fier à un aliment « miracle » : voir [alimentation](../actifs/alimentation-cerveau.md).
 - Empiler des compléments à la place de l'exercice, l'intervention la mieux étayée (avec l'entraînement cognitif).
 
 ## Mythes marketing démontés

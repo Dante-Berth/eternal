@@ -13,7 +13,7 @@ sources_verifiees: partielle
 ## TL;DR
 - **Les flavanols du cacao baissent un peu la tension, de façon cohérente mais petite.** Cochrane (35 essais, 40 comparaisons, 1 804 participants surtout sains, durée moyenne 9 semaines) : systolique -1,76 mmHg (-3,09 à -0,43), diastolique -1,76 (-2,57 à -0,94) ; environ -4 mmHg en systolique chez les hypertendus ; preuve de certitude modérée ; l'exclusion des essais d'auteurs employés par l'industrie réduit un peu l'effet [A] (PMID 28439881). Une mise à jour 2026 (25 essais, n=1 167) trouve systolique -2,73 mmHg, diastolique -1,85, dilatation flux-dépendante +1,31 point de pourcentage [A] (PMID 42679502).
 - **Le seul grand essai sur les événements cliniques est négatif sur son critère principal.** COSMOS (21 442 adultes âgés, extrait de cacao 500 mg de flavanols/j dont 80 mg d'épicatéchine, suivi médian 3,6 ans) : événements CV totaux HR 0,90 (0,78-1,02), non significatif ; mortalité CV HR 0,73 (0,54-0,98) ; mortalité toutes causes HR 0,89 (0,77-1,03) ; analyse per-protocole HR 0,85 (0,72-0,99) [B, ECR unique n=21 442, critère principal négatif] (PMID 35294962).
-- **Cognition** : 16 ECR (n=2 847) de chocolat noir ou cacao : test TMT-B -13,1 s (-17,73 à -8,47), fluence verbale +3,15 ; MMSE sans effet ; 8 études sur 16 avec effet sur au moins un domaine ; effet plus net à ≥ 500 mg de flavanols/j et ≥ 8 semaines [A] (PMID 42641106). Voir aussi [alimentation et cerveau](../../cerveau/actifs/alimentation.md).
+- **Cognition** : 16 ECR (n=2 847) de chocolat noir ou cacao : test TMT-B -13,1 s (-17,73 à -8,47), fluence verbale +3,15 ; MMSE sans effet ; 8 études sur 16 avec effet sur au moins un domaine ; effet plus net à ≥ 500 mg de flavanols/j et ≥ 8 semaines [A] (PMID 42641106). Voir aussi [alimentation et cerveau](../../cerveau/actifs/alimentation-cerveau.md).
 - **Cohortes** : plus de chocolat, mortalité plus basse (ATBC, 27 111 hommes, 30 ans) et risque CV un peu plus bas (par 5 g/j RR 0,98) [B] (PMID 35460393). Association, avec biais possible (mangeurs de chocolat plus sains).
 - **Piège : la tablette du commerce n'est pas l'extrait standardisé des essais**, et peut apporter des métaux lourds (voir Sécurité).
 
@@ -28,7 +28,7 @@ Hypothèse : les flavanols augmentent la formation d'oxyde nitrique endothélial
 | Événements CV, extrait de cacao | COSMOS : CV total HR 0,90 (0,78-1,02), mortalité CV HR 0,73 (0,54-0,98) ; per-protocole HR 0,85 (0,72-0,99) ; pas de problème de sécurité (PMID 35294962) | [B, ECR unique, critère principal négatif] |
 | Cognition | TMT-A -4,51 s, TMT-B -13,1 s, fluence verbale +3,15 (PMID 42641106) ; adultes sains : temps de fonction exécutive réduit, 7 essais, hétérogénéité (PMID 37211619) | [A, fragile] |
 | Mortalité, cohortes | ATBC : HR 0,88-0,91 selon la catégorie vs la plus basse, mortalité CV -13 %, cancer -12 % ; méta-analyse (908 390 personnes) : risque CV par 5 g/j RR 0,98 (PMID 35460393) | [B] |
-| Photoprotection de la peau, LDL, humeur | essais contradictoires ou non lus dans cette fiche [?] (voir [alimentation et peau](../../peau/actifs/alimentation.md)) | [?] |
+| Photoprotection de la peau, LDL, humeur | essais contradictoires ou non lus dans cette fiche [?] (voir [alimentation et peau](../../peau/actifs/alimentation-peau.md)) | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
 - **Cochrane** : 30 à 1 218 mg de flavanols (moyenne 670 mg) dans 1,4 à 105 g de produits du cacao par jour (PMID 28439881). **Méta-analyse 2026** : 10,6 à 1 680 mg/j (PMID 42679502). **COSMOS** : 500 mg de flavanols dont 80 mg d'épicatéchine en extrait standardisé (PMID 35294962). **Cognition** : effet plus net à ≥ 500 mg/j et ≥ 8 semaines (PMID 42641106).
@@ -54,7 +54,7 @@ Fiche d'aliment générique, aucun produit fiché.
 - **« Le chocolat bio est plus sain »** : dans une série de 72 produits, les « bio » avaient plus de plomb et de cadmium [B] (PMID 39144282).
 - **« Le chocolat améliore la mémoire »** : effets sur des tests précis (TMT, fluence), pas sur le MMSE [A, fragile] (PMID 42641106).
 
-Voir aussi : [alimentation : synthèse](../alimentation.md) · [alimentation et cerveau](../../cerveau/actifs/alimentation.md) · [tension artérielle](../../cardio-metabolique/conditions/tension-arterielle.md) · [thé et santé](../../complements/actifs/the-et-sante.md) · [caféine](../../cerveau/actifs/cafeine.md).
+Voir aussi : [alimentation : synthèse](../alimentation.md) · [alimentation et cerveau](../../cerveau/actifs/alimentation-cerveau.md) · [tension artérielle](../../cardio-metabolique/conditions/tension-arterielle.md) · [thé et santé](../../complements/actifs/the-et-sante.md) · [caféine](../../cerveau/actifs/cafeine.md).
 
 ## Sources
 - PMID 12944955 — Serafini M. et al., *Nature* 2003 (lettre, sans résumé). doi:10.1038/4241013a

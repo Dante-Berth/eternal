@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Alimentation : synthèse transversale
 
-Quatre fiches détaillent l'alimentation par objectif : [cerveau](../cerveau/actifs/alimentation.md), [peau](../peau/actifs/alimentation.md), [cheveux](../cheveux/actifs/alimentation.md), [récupération](../recuperation/actifs/alimentation.md). Cette page ne garde que ce qui revient d'une fiche à l'autre ; les chiffres détaillés et les limites de chaque étude sont dans les fiches.
+Quatre fiches détaillent l'alimentation par objectif : [cerveau](../cerveau/actifs/alimentation-cerveau.md), [peau](../peau/actifs/alimentation-peau.md), [cheveux](../cheveux/actifs/alimentation-cheveux.md), [récupération](../recuperation/actifs/alimentation-recuperation.md). Cette page ne garde que ce qui revient d'une fiche à l'autre ; les chiffres détaillés et les limites de chaque étude sont dans les fiches.
 
 ## TL;DR
 - **Aucun aliment miracle** : aucune étude lue ne montre qu'un aliment précis protège les neurones, efface les rides ou traite l'alopécie androgénétique [?].
@@ -51,8 +51,8 @@ PREDIMED (essai fondateur du régime méditerranéen enrichi en huile d'olive vi
 Une direction, pas une liste d'aliments miracles [B] :
 - base méditerranéenne : légumes, fruits, légumineuses, céréales complètes, poisson, huile d'olive, noix ;
 - limiter ultra-transformés, fritures, boissons sucrées, alcool ;
-- faire doser ferritine et vitamine D en cas de chute de cheveux avant toute supplémentation (voir [alimentation et cheveux](../cheveux/actifs/alimentation.md)) ;
-- sportif avec séances rapprochées : glucides d'abord, protéines pour l'apport total de la journée (voir [alimentation et récupération](../recuperation/actifs/alimentation.md)).
+- faire doser ferritine et vitamine D en cas de chute de cheveux avant toute supplémentation (voir [alimentation et cheveux](../cheveux/actifs/alimentation-cheveux.md)) ;
+- sportif avec séances rapprochées : glucides d'abord, protéines pour l'apport total de la journée (voir [alimentation et récupération](../recuperation/actifs/alimentation-recuperation.md)).
 
 Commencer à boire de l'alcool « pour le cerveau » : aucune base, l'association protectrice est observationnelle et sujette à la causalité inverse [B].
 

@@ -14,7 +14,7 @@ sources_verifiees: partielle
 - Utile surtout **en cas de carence** ; chez quelqu'un qui n'en manque pas, les bénéfices sont modestes et souvent de faible certitude.
 - Rhume : la revue Cochrane 2024 (34 essais, 8 526 participants) trouve peu ou pas d'effet en prévention (RR 0,93, IC 95 % 0,85-1,01) et une possible réduction de la durée du rhume traité (−2,37 jours), mais de faible certitude, avec plus d'effets indésirables non graves (RR 1,34) [A, faible certitude] (PMID 38719213).
 - Acné : méta-analyse favorable sur les papules inflammatoires, mais zinc **adjuvant**, pas un traitement de référence [A, qualité des essais non évaluée ici] (PMID 32860489).
-- Cheveux : zinc sérique plus bas chez les patients atteints de pelade, ce qui ne prouve pas que supplémenter guérit ; en excès le zinc peut au contraire nuire (voir [alimentation et cheveux](../../cheveux/actifs/alimentation.md)).
+- Cheveux : zinc sérique plus bas chez les patients atteints de pelade, ce qui ne prouve pas que supplémenter guérit ; en excès le zinc peut au contraire nuire (voir [alimentation et cheveux](../../cheveux/actifs/alimentation-cheveux.md)).
 - Risque d'excès : carence en cuivre, anémie, neutropénie. Limite supérieure EFSA 25 mg/jour d'après une revue de 2024 (PMID 38999082).
 
 ## Mécanisme
@@ -54,7 +54,7 @@ sources_verifiees: partielle
 ## Produits notables
 Aucune fiche produit à ce jour.
 
-Voir aussi : [fer et ferritine](fer-et-ferritine.md) (bilan de carence), [magnésium](magnesium.md), [alimentation et cheveux](../../cheveux/actifs/alimentation.md).
+Voir aussi : [fer et ferritine](fer-et-ferritine.md) (bilan de carence), [magnésium](magnesium.md), [alimentation et cheveux](../../cheveux/actifs/alimentation-cheveux.md).
 
 ## Sources
 1. Nault D et al. *Cochrane Database Syst Rev* 2024 — PMID 38719213 — [DOI](https://doi.org/10.1002/14651858.CD014914.pub2)

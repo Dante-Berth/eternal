@@ -43,7 +43,7 @@ Filtres organiques (absorption) et minéraux (oxyde de zinc, dioxyde de titane :
 - **Statut** : produit cosmétique (règlement (CE) n° 1223/2009) ; seuls les filtres de l'annexe VI sont autorisés.
 - **Étiquetage UE** : catégories « faible » (6–10), « moyenne » (15–25), « haute » (30–50), « très haute » (50+, SPF mesuré ≥ 60) ; protection UVA d'au moins 1/3 du SPF étiqueté et longueur d'onde critique de 370 nm ; allégations interdites : « écran total », « protection totale » (Recommandation 2006/647/CE de la Commission du 22 septembre 2006, EUR-Lex, consulté le 2026-10-03).
 - **Restrictions récentes de filtres** : benzophénone-3 limitée à 6 % (visage, mains, lèvres hors sprays), 2,2 % (corps, sprays) et 0,5 % (autres produits) ; octocrylène limité à 9 % (aérosols) et 10 % (autres) (règlement (UE) 2022/1176 du 7 juillet 2022, EUR-Lex, consulté le 2026-10-03). 4-méthylbenzylidène camphre (4-MBC) interdit : plus de mise sur le marché depuis le 1er mai 2025, plus de mise à disposition depuis le 1er mai 2026 (règlement (UE) 2024/996, EUR-Lex, consulté le 2026-10-03).
-- **Oral** (« gélules solaires », bêta-carotène) : le bêta-carotène 30 mg/j n'a eu aucun effet global sur le vieillissement cutané dans l'essai de Nambour [B, ECR unique n=903] (PMID 23732711) ; ne remplace pas un écran. Lycopène : voir [alimentation](alimentation.md).
+- **Oral** (« gélules solaires », bêta-carotène) : le bêta-carotène 30 mg/j n'a eu aucun effet global sur le vieillissement cutané dans l'essai de Nambour [B, ECR unique n=903] (PMID 23732711) ; ne remplace pas un écran. Lycopène : voir [alimentation](alimentation-peau.md).
 - AMA : sans objet (cosmétique topique).
 
 ## Sécurité, interactions, incompatibilités

@@ -98,7 +98,7 @@ Top 3 (critères : preuve de l'actif, concentration efficace, prix, tolérance) 
 - Hors classement : [La Roche-Posay Rétinol B3 sérum](../produits/la-roche-posay-retinol-b3-serum.md) : rétinol cosmétique à concentration non déclarée, preuve [B] sur d'autres formules, 31 à 35 € les 30 ml sans ordonnance.
 - Hors classement : [Epiduo 0,1 %/2,5 %](../produits/epiduo-adapalene-peroxyde-0-1-2-5.md) : adapalène + peroxyde de benzoyle, indication acné, prix libre non remboursé.
 - Hors classement : [Medik8 Crystal Retinal 3](../produits/medik8-crystal-retinal-3.md) : rétinal 0,03 % déclaré, preuve [B] à 0,05 % seulement, 16-22 €/mois.
-- Routine complète : [protocole débutant](../protocoles/protocole-debutant.md).
+- Routine complète : [protocole débutant](../protocoles/protocole-debutant-peau.md).
 
 ## Sources
 1. Olsen EA et al., J Am Acad Dermatol 1992 — PMID 1552056 — [DOI](https://doi.org/10.1016/0190-9622(92)70030-j)

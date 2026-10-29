@@ -22,7 +22,7 @@
 - [Stémoxydine topique](actifs/stemoxydine.md)
 - [Mélatonine topique (section Cheveux)](../complements/actifs/melatonine.md)
 - [Laser basse intensité](actifs/laser-basse-intensite.md)
-- [Alimentation et cheveux](actifs/alimentation.md)
+- [Alimentation et cheveux](actifs/alimentation-cheveux.md)
 - [Serenoa (palmier de Floride) et huile de graines de courge](../complements/actifs/serenoa-et-graines-de-courge.md)
 
 ## Produits
@@ -50,7 +50,7 @@
 - [Exosomes et mésothérapie](actes/exosomes-et-mesotherapie.md)
 
 ## Protocoles
-- [Débutant](protocoles/protocole-debutant.md)
+- [Débutant](protocoles/protocole-debutant-cheveux.md)
 - [Intermédiaire](protocoles/protocole-intermediaire.md)
 - [Avancé](protocoles/protocole-avance.md)
 

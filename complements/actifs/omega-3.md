@@ -89,8 +89,8 @@ Conclusion : pas de preuve qu'un complément fasse monter la testostérone d'un 
 Conclusion : l'allégation « anti-âge » repose sur un résultat post hoc, d'amplitude de quelques mois, sur des horloges dont la valeur prédictive en tant que critère d'intervention n'est pas établie [?]. Aucun essai ne montre une vie plus longue [A]. Voir [auto-expérimentation](../../longevite/protocoles/auto-experimentation.md).
 
 ### Peau et cheveux
-- Rides : aucune donnée trouvée [?] (voir [alimentation et peau](../../peau/actifs/alimentation.md)).
-- Chute de cheveux chez la femme : seul essai repéré, un complément oméga 3&6 + antioxydants (essai randomisé contre témoin, 120 femmes, 6 mois), première autrice salariée des Laboratoires Innéov, fabricant [B] (PMID 25573272) ; voir [alimentation et cheveux](../../cheveux/actifs/alimentation.md).
+- Rides : aucune donnée trouvée [?] (voir [alimentation et peau](../../peau/actifs/alimentation-peau.md)).
+- Chute de cheveux chez la femme : seul essai repéré, un complément oméga 3&6 + antioxydants (essai randomisé contre témoin, 120 femmes, 6 mois), première autrice salariée des Laboratoires Innéov, fabricant [B] (PMID 25573272) ; voir [alimentation et cheveux](../../cheveux/actifs/alimentation-cheveux.md).
 
 ## Concentrations étudiées vs concentrations vendues
 - Cochrane : 0,5 à plus de 5 g/j de LCn3 ; pas de différence d'effet selon la dose pour les événements cardiovasculaires (PMID 32114706).

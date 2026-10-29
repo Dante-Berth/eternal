@@ -32,7 +32,7 @@ La DOMS est multifactorielle (inflammation, sensibilisation nerveuse, propriocep
 | Acides aminés (type glycine) | Sommeil subjectif amélioré, I² 0 % | [A] petit nombre d'essais [?] | Complément |
 
 ## Protocoles
-Voir [protocole débutant](../protocoles/protocole-debutant.md). Pas de dosage ici.
+Voir [protocole débutant](../protocoles/protocole-debutant-recuperation.md). Pas de dosage ici.
 
 ## Erreurs fréquentes
 - Acheter du matériel (compression, froid, électrostimulation) pour la performance : null démontré chez les endurants [A].

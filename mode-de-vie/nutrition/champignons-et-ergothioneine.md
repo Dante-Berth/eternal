@@ -50,7 +50,7 @@ Fiche d'aliment générique, aucun produit fiché.
 - **« Les champignons préviennent le cancer »** : méta-analyse majoritairement cas-témoins, un seul cancer significatif au niveau d'un site [B, fragile] (PMID 33724299).
 - **« Champignons médicinaux (reishi, lion's mane) »** : hors périmètre de cette fiche, non évalués [?].
 
-Voir aussi : [alimentation : synthèse](../alimentation.md) · [antioxydants alimentaires et absorption](antioxydants-alimentaires-et-absorption.md) · [alimentation et cerveau](../../cerveau/actifs/alimentation.md) · [déclin cognitif](../../cerveau/conditions/declin-cognitif-et-neurodegenerescence.md).
+Voir aussi : [alimentation : synthèse](../alimentation.md) · [antioxydants alimentaires et absorption](antioxydants-alimentaires-et-absorption.md) · [alimentation et cerveau](../../cerveau/actifs/alimentation-cerveau.md) · [déclin cognitif](../../cerveau/conditions/declin-cognitif-et-neurodegenerescence.md).
 
 ## Sources
 - PMID 34548082 — Ba et al., *Nutr J* 2021 (mortalité, NHANES + méta-analyse). doi:10.1186/s12937-021-00738-w

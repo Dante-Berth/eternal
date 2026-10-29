@@ -40,7 +40,7 @@ sources_verifiees: partielle
 Prix et statuts non vérifiés : à compléter (ANSM, base publique des médicaments).
 
 ## Protocoles
-Voir [protocole débutant](../protocoles/protocole-debutant.md) et [alimentation et récupération](../actifs/alimentation.md). Pas de protocole pour substances non autorisées.
+Voir [protocole débutant](../protocoles/protocole-debutant-recuperation.md) et [alimentation et récupération](../actifs/alimentation-recuperation.md). Pas de protocole pour substances non autorisées.
 
 ## Erreurs fréquentes
 - Juger une stratégie sur les CK : c'est un marqueur biologique, pas la sensation ni la performance suivante [A].

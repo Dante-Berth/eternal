@@ -6,7 +6,7 @@
 - [Insomnie chronique](../sante-mentale-et-stress/conditions/insomnie.md)
 
 ## Actifs
-- [Alimentation et cerveau](actifs/alimentation.md)
+- [Alimentation et cerveau](actifs/alimentation-cerveau.md)
 - [Caféine](actifs/cafeine.md)
 - [L-théanine](actifs/l-theanine.md)
 - [Citicoline (CDP-choline)](actifs/citicoline.md)
@@ -18,7 +18,7 @@
 - [Lithium à faible dose (carbonate, orotate)](actifs/lithium-faible-dose.md)
 
 ## Protocoles
-- [Débutant](protocoles/protocole-debutant.md)
+- [Débutant](protocoles/protocole-debutant-cerveau.md)
 
 ## Fiches transversales
 - [Exercice physique](../mode-de-vie/exercice-physique.md) · [Sommeil](../mode-de-vie/sommeil.md) · [Alimentation : synthèse](../mode-de-vie/alimentation.md)

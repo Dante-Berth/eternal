@@ -41,7 +41,7 @@ Pas de protocole cosmétique validé. Consultation → bilan → correction de l
 - Dans une cohorte brésilienne (AGA auto-déclarée, 80 paires appariées dont 17 de femmes), la ferritine augmentait avec la sévérité de l'apnée du sommeil chez les femmes [B] (PMID 41214906). Petit échantillon ; causalité et portée pratique non établies.
 
 ## Voir aussi
-[Alimentation et cheveux](../actifs/alimentation.md)
+[Alimentation et cheveux](../actifs/alimentation-cheveux.md)
 
 ## Quand consulter
 Chute > 6 mois, perte de poids rapide, signes thyroïdiens, ou traitement GLP-1 en cours avec chute importante.

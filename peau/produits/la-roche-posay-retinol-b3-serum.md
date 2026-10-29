@@ -37,7 +37,7 @@ Un rétinol cosmétique à preuve [B] (petits essais sur d'autres formules), à 
 - « Convient aux peaux sensibles » : allégation de la marque [M] ; un vendeur signale des avis rapportant irritation et sécheresse en usage quotidien initial (Parapharmacie Lafayette, consultée le 2026-10-06), indicateur secondaire de tolérance.
 
 ## Mode d'application
-Le soir sur visage et cou, seul ou sous une crème ; SPF ≥ 15 le matin (consigne de la marque, pharmacies consultées le 2026-10-06). Commencer 2 à 3 soirs par semaine puis augmenter selon la tolérance : conseil de bon sens, non issu d'un essai [?]. Voir [protocole débutant](../protocoles/protocole-debutant.md).
+Le soir sur visage et cou, seul ou sous une crème ; SPF ≥ 15 le matin (consigne de la marque, pharmacies consultées le 2026-10-06). Commencer 2 à 3 soirs par semaine puis augmenter selon la tolérance : conseil de bon sens, non issu d'un essai [?]. Voir [protocole débutant](../protocoles/protocole-debutant-peau.md).
 
 ## Rapport preuve/prix + alternative moins chère à preuve équivalente ou supérieure
 - Prix relevés (30 ml) : 31,42 € (promotion, Parapharmacie Lafayette ; 34,92 € hors promotion), 31,98 € (Pharmacie City Pharma), 33,70 € (Pharmacie Polygone) (relevés du 2026-10-06).

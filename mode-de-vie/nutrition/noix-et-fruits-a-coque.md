@@ -53,7 +53,7 @@ Fiche d'aliment générique, aucun produit fiché.
 - **« Deux noix du Brésil par jour, c'est parfait »** : le sélénium apporté varie de 20 à 84 µg par paire ; une noix très riche peut apporter plus de 1 000 µg [B] (PMID 18258628, 31026738).
 - **« Les noix salées/grillées du supermarché = les noix des études »** : non testé [?].
 
-Voir aussi : [huile d'olive vierge extra](huile-olive-vierge-extra.md) · [alimentation : synthèse](../alimentation.md) · [alimentation et cerveau](../../cerveau/actifs/alimentation.md) · [lipides et ApoB](../../cardio-metabolique/conditions/apob-lipides-et-statines.md).
+Voir aussi : [huile d'olive vierge extra](huile-olive-vierge-extra.md) · [alimentation : synthèse](../alimentation.md) · [alimentation et cerveau](../../cerveau/actifs/alimentation-cerveau.md) · [lipides et ApoB](../../cardio-metabolique/conditions/apob-lipides-et-statines.md).
 
 ## Sources
 - PMID 41350177 — Liu et al., *Arch Cardiovasc Dis* 2026 (33 publications, cohortes). doi:10.1016/j.acvd.2025.08.010
