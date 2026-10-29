@@ -39,10 +39,10 @@ aside a{color:inherit}
 <header>
   <h1>Graphe des fiches</h1>
   <input type="search" id="q" placeholder="Chercher une fiche…">
-  <div class="groupe" id="cats"><span class="lbl">Catégories</span></div>
+  <div class="groupe" id="cats"><span class="lbl">Familles et types</span></div>
   <div class="groupe" id="cibles"><span class="lbl">Cibles</span></div>
   <div class="groupe" id="preuves"><span class="lbl">Preuve</span></div>
-  <label class="opt">Couleur <select id="couleur"><option value="cat">catégorie</option><option value="preuve">preuve</option><option value="cible">cible (première)</option><option value="dette">dette ([?] + non vérifié)</option></select></label>
+  <label class="opt">Couleur <select id="couleur"><option value="cat">famille / type</option><option value="preuve">preuve</option><option value="cible">cible (première)</option><option value="dette">dette ([?] + non vérifié)</option></select></label>
   <label class="opt"><input type="checkbox" id="communs"> PMID communs (pointillés)</label>
 </header>
 <main>
@@ -51,7 +51,7 @@ aside a{color:inherit}
 </main>
 <script>
 const D = /*DONNEES*/null;
-const COUL = {cerveau:'#4e79a7',cheveux:'#f28e2b',complements:'#59a14f',longevite:'#e15759','mode-de-vie':'#76b7b2',peau:'#d4b106',peptides:'#b07aa1',recuperation:'#ff8fa0',sexualite:'#9c755f'};
+const COUL = {medicament:'#e15759',complement:'#59a14f',peptide:'#b07aa1',cosmetique:'#d4b106',alimentation:'#76b7b2',comportement:'#4e79a7',dispositif:'#17becf',condition:'#7f7f7f',biomarqueur:'#f28e2b',protocole:'#9c755f',acte:'#ff8fa0'};
 const PREUVE = {A:'#2e7d32',B:'#7cb342',C:'#f9a825',D:'#ef6c00',M:'#c62828','?':'#9e9e9e'};
 const COULC = {cheveux:'#f28e2b',peau:'#d4b106',cerveau:'#4e79a7','sante-mentale':'#8e6bbf','muscle-os':'#59a14f','coeur-metabolisme':'#e15759','hormones-sexualite':'#9c755f','sens-bouche':'#17becf',prevention:'#7f7f7f',longevite:'#76b7b2'};
 const AUTRES = ['#17becf','#bcbd22','#8c564b','#e377c2','#7f7f7f'];
@@ -75,7 +75,7 @@ const dette = n => n.q + n.nv;
 const echelleDette = d => d === 0 ? '#2e7d32' : d < 5 ? '#9ccc65' : d < 10 ? '#f9a825' : d < 20 ? '#ef6c00' : '#c62828';
 const couleur = n => modeCouleur === 'cat' ? COUL[n.cat] : modeCouleur === 'dette' ? echelleDette(dette(n)) : modeCouleur === 'cible' ? (COULC[n.cibles[0]] || '#999') : (PREUVE[n.preuve] || '#999');
 
-// --- Disposition : forces simples, regroupement doux par catégorie ---
+// --- Disposition : forces simples, regroupement doux par famille ou type ---
 const centres = {};
 cats.forEach((c, i) => { const a = 2 * Math.PI * i / cats.length; centres[c] = {x: 360 * Math.cos(a), y: 360 * Math.sin(a)}; });
 noeuds.forEach(n => { const c = centres[n.cat]; n.x = c.x + (Math.random() - .5) * 120; n.y = c.y + (Math.random() - .5) * 120; n.vx = n.vy = 0; });

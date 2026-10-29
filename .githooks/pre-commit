@@ -1,5 +1,5 @@
 #!/bin/sh
-# Régénère cibles.md, puis bloque le commit si scripts/verifier.py trouve une erreur.
+# Régénère les vues générées (vues/), puis bloque le commit si scripts/verifier.py trouve une erreur.
 # Activation : git config core.hooksPath .githooks
-python3 scripts/graphe.py > /dev/null && git add cibles.md
+python3 scripts/graphe.py > /dev/null && git add vues
 python3 scripts/verifier.py > /tmp/verifier.out 2>&1 || { grep -E "^ERREUR" /tmp/verifier.out | head -20; echo "Commit refusé : python3 scripts/verifier.py doit donner 0 erreur."; exit 1; }

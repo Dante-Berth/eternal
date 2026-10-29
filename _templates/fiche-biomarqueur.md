@@ -1,7 +1,6 @@
 ---
 titre: ""
 type: biomarqueur
-categorie: cardio-metabolique
 cibles: []               # une ou plusieurs : cheveux | peau | cerveau | sante-mentale | muscle-os | coeur-metabolisme | hormones-sexualite | sens-bouche | prevention | longevite
 mesure:                  # sang | urine | fonctionnel | imagerie | genetique | mixte
 unite: ""                # unité usuelle en France (ex. g/L) ; vide si plusieurs marqueurs

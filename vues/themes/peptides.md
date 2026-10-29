@@ -1,0 +1,50 @@
+# Peptides
+
+> Page éditoriale (regroupements choisis à la main). Liste exhaustive et générée : [vues par cible et par famille](../index.md). Une fiche peut figurer dans plusieurs thèmes.
+
+## Topiques
+- [GHK-Cu](../../fiches/actifs/ghk-cu.md)
+- [Palmitoyl pentapeptide-4 (Matrixyl)](../../fiches/actifs/palmitoyl-pentapeptide-4.md)
+- [Acétyl hexapeptide-8 (Argireline)](../../fiches/actifs/acetyl-hexapeptide-8.md)
+- [Peptides capillaires (Capixyl, Procapil) et Redensyl, Baicapil](../../fiches/actifs/peptides-capillaires.md)
+- [Syn-Ake (dipeptide diaminobutyroyl benzylamide)](../../fiches/actifs/syn-ake.md)
+- [Palmitoyl tripeptide-1 et -38 (Matrixyl 3000, Matrixyl Synthe'6)](../../fiches/actifs/palmitoyl-tripeptide-1-et-38.md)
+- [SNAP-8 (acétyl octapeptide-3)](../../fiches/actifs/snap-8.md)
+- [Carnosine topique et N-acétylcarnosine](../../fiches/actifs/carnosine-topique.md)
+
+## Injectables
+Substances non autorisées : mécanisme, état réel des preuves, risques et alternatives autorisées. Jamais de protocole de dosage, de reconstitution ou d'injection (règle 7), ni de fiche produit.
+- [BPC-157](../../fiches/actifs/bpc-157.md)
+- [TB-500](../../fiches/actifs/tb-500.md)
+- [Épitalon](../../fiches/actifs/epitalon.md)
+- [Rétatrutide (marché gris)](../../fiches/actifs/retatrutide.md)
+- [Sécrétagogues de la GH (MK-677, ipamoréline, CJC-1295, sermoréline, tésamoréline)](../../fiches/actifs/secretagogues-gh.md)
+- [Hormone de croissance (somatropine) et sécrétagogues de la GH pour la prise de muscle](../../fiches/actifs/secretagogues-de-gh-et-hormone-de-croissance.md)
+- [Mélanotan I/II, afamélanotide, brémélanotide (PT-141)](../../fiches/actifs/melanotan-et-bremelanotide.md)
+- [Thymosine alpha-1 (thymalfasine)](../../fiches/actifs/thymosine-alpha-1.md)
+- [Selank et Semax](../../fiches/actifs/selank-et-semax.md)
+- [MOTS-c et SS-31 (élamipretide)](../../fiches/actifs/mots-c-et-ss-31.md)
+- [Ocytocine intranasale](../../fiches/actifs/ocytocine-intranasale.md)
+- [Ocytocine + inhibiteur d'ALK5 (OT+A5i, souris âgées)](../../fiches/actifs/ocytocine-et-inhibiteur-alk5.md)
+- [Kisspeptine](../../fiches/actifs/kisspeptine.md)
+- [DSIP (delta sleep-inducing peptide)](../../fiches/actifs/dsip.md)
+- [LL-37 (cathélicidine humaine)](../../fiches/actifs/ll-37.md)
+- [KPV (tripeptide dérivé de l'alpha-MSH)](../../fiches/actifs/kpv.md)
+- [Thymuline (facteur thymique sérique) et thymosine bêta](../../fiches/actifs/thymuline.md)
+- [FOXO4-DRI (peptide sénolytique)](../../fiches/actifs/foxo4-dri.md)
+- [Humanine et analogues (HNG)](../../fiches/actifs/humanine.md)
+- [Cérébrolysine et cortexine (extraits de cerveau animal)](../../fiches/actifs/cerebrolysine-et-cortexine.md)
+- [Pinéalon et peptides de Khavinson](../../fiches/actifs/pinealon-et-peptides-de-khavinson.md)
+- [AOD-9604 (fragment de la GH)](../../fiches/actifs/aod-9604.md)
+- [Tésamoréline (Egrifta)](../../fiches/actifs/tesamoreline.md)
+- [Cagrilintide et CagriSema](../../fiches/actifs/cagrilintide.md)
+- [Dihexa (analogue de l'angiotensine IV)](../../fiches/actifs/dihexa.md)
+- [Cibinetide (ARA-290, dérivé de l'EPO)](../../fiches/actifs/cibinetide-ara-290.md)
+- [IGF-1 LR3 et MGF / PEG-MGF](../../fiches/actifs/igf-1-lr3-et-mgf.md)
+
+## Produits (topiques uniquement)
+- [The Ordinary Multi-Peptide Copper Peptides 1 %](../../fiches/produits/the-ordinary-multi-peptide-copper-peptides-1.md)
+- [Nooance sérum jeunesse peptides de cuivre](../../fiches/produits/nooance-serum-jeunesse-peptides-cuivre.md)
+- [The Ordinary Multi-Peptide Serum for Hair Density](../../fiches/produits/the-ordinary-multi-peptide-serum-hair-density.md)
+- [The Ordinary Matrixyl 10% + HA](../../fiches/produits/the-ordinary-matrixyl-10-ha.md)
+- [The Ordinary Argireline Solution 10%](../../fiches/produits/the-ordinary-argireline-solution-10.md)

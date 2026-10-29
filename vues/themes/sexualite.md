@@ -1,0 +1,25 @@
+# Sexualité : désir, érection, fonction sexuelle (homme et femme)
+
+> Page éditoriale (regroupements choisis à la main). Liste exhaustive et générée : [vues par cible et par famille](../index.md). Une fiche peut figurer dans plusieurs thèmes.
+
+Dossier ouvert le 2026-10-08 ; premières fiches seulement. Hors périmètre ici : contraception, IST, fertilité.
+
+## Conditions
+- [Dysfonction érectile](../../fiches/conditions/dysfonction-erectile.md)
+- [Baisse de désir chez l'homme et testostérone](../../fiches/conditions/baisse-libido-homme-et-testosterone.md)
+- [Biomarqueur : testostérone, SHBG, testostérone libre calculée](../../fiches/biomarqueurs/biomarqueur-testosterone-shbg.md)
+- [Trouble du désir sexuel hypoactif chez la femme](../../fiches/conditions/desir-sexuel-hypoactif-femme.md)
+
+## Actifs
+- [Flibansérine](../../fiches/actifs/flibanserine.md)
+- [Tadalafil](../../fiches/actifs/tadalafil.md)
+- [Testostérone (TRT)](../../fiches/actifs/testosterone.md)
+- [SARMs et stéroïdes anabolisants (prise de muscle, réduction des risques)](../../fiches/actifs/sarms-et-anabolisants.md)
+- [Brémélanotide (PT-141) et mélanotan](../../fiches/actifs/melanotan-et-bremelanotide.md)
+
+## À écrire (non commencé)
+Sildénafil/vardénafil/avanafil en fiches séparées, ménopause et sécheresse vaginale, éjaculation précoce, compléments « libido » (maca, tribulus, fenugrec, ginseng), effets de l'exercice et du sommeil sur la fonction sexuelle, sexothérapie et TCC, effets sexuels des antidépresseurs et du finastéride.
+
+## Fiches transversales
+- [Exercice physique](../../fiches/actifs/exercice-physique.md) · [Sommeil](../../fiches/actifs/sommeil.md) · [Alimentation : synthèse](../../fiches/actifs/alimentation.md)
+- [Finastéride](../../fiches/actifs/finasteride.md) (effets indésirables sexuels)

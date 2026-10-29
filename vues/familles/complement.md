@@ -1,0 +1,107 @@
+# Famille : complement
+
+Complément alimentaire ou ingrédient de complément. 98 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+
+## Actifs (73)
+
+- [5-HTP (5-hydroxytryptophane, Griffonia)](../../fiches/actifs/5-htp.md) [B] — sante-mentale
+- [Acide alpha-lipoïque (ALA)](../../fiches/actifs/acide-alpha-lipoique.md) [A] — coeur-metabolisme, longevite
+- [Acide phosphatidique (phosphatidic acid)](../../fiches/actifs/acide-phosphatidique.md) [B] — muscle-os
+- [Acide ursolique](../../fiches/actifs/acide-ursolique.md) [C] — muscle-os, coeur-metabolisme
+- [Alpha-GPC (choline alfoscerate)](../../fiches/actifs/alpha-gpc.md) [B] — cerveau
+- [Ashwagandha (Withania somnifera)](../../fiches/actifs/ashwagandha.md) [A] — sante-mentale
+- [Astaxanthine](../../fiches/actifs/astaxanthine.md) [A] — peau, sens-bouche
+- [Bacopa (Bacopa monnieri, brahmi)](../../fiches/actifs/bacopa.md) [A] — cerveau, sante-mentale
+- [Berbérine](../../fiches/actifs/berberine.md) [A] — coeur-metabolisme
+- [Biotine (vitamine B8) pour cheveux et ongles](../../fiches/actifs/biotine.md) [B] — cheveux, prevention
+- [Boosters de testostérone (tribulus, fenugrec, DAA, ZMA…)](../../fiches/actifs/boosters-de-testosterone.md) [A] — muscle-os, hormones-sexualite
+- [Boswellia (encens indien, acides boswelliques)](../../fiches/actifs/boswellia.md) [A] — muscle-os
+- [Butyrate et tributyrine](../../fiches/actifs/butyrate-et-tributyrine.md) [B] — prevention, coeur-metabolisme
+- [Bêta-alanine](../../fiches/actifs/beta-alanine.md) [A] — muscle-os
+- [Cannelle](../../fiches/actifs/cannelle.md) [A] — coeur-metabolisme
+- [Carnosine et ansérine](../../fiches/actifs/carnosine-et-anserine.md) [A] — cerveau, coeur-metabolisme, longevite
+- [Choline](../../fiches/actifs/choline.md) [B] — cerveau, prevention
+- [Citicoline (CDP-choline)](../../fiches/actifs/citicoline.md) [A] — cerveau
+- [Citrulline (L-citrulline et citrulline malate)](../../fiches/actifs/citrulline.md) [A] — muscle-os
+- [Coenzyme Q10 (ubiquinone, ubiquinol)](../../fiches/actifs/coenzyme-q10.md) [A] — coeur-metabolisme, longevite
+- [Collagène hydrolysé oral](../../fiches/actifs/collagene-oral.md) [A] — peau, muscle-os
+- [Créatine monohydrate](../../fiches/actifs/creatine.md) [A] — muscle-os, cerveau
+- [Curcumine (curcuma)](../../fiches/actifs/curcumine.md) [A] — muscle-os, coeur-metabolisme, cerveau
+- [Cétones exogènes (esters, sels de BHB) et MCT](../../fiches/actifs/cetones-exogenes-et-mct.md) [A] — muscle-os, cerveau, coeur-metabolisme
+- [Ecdystérone (20-hydroxyecdysone, turkesterone)](../../fiches/actifs/ecdysterone.md) [B] — muscle-os
+- [EGCG et extraits de thé vert (catéchines)](../../fiches/actifs/egcg-et-extraits-de-the-vert.md) [A] — coeur-metabolisme, cerveau
+- [Ergothionéine](../../fiches/actifs/ergothioneine.md) [C] — longevite, cerveau
+- [Fadogia agrestis](../../fiches/actifs/fadogia-agrestis.md) [C] — hormones-sexualite
+- [Fer et ferritine](../../fiches/actifs/fer-et-ferritine.md) [A] — prevention, cheveux, muscle-os
+- [Fisétine](../../fiches/actifs/fisetine.md) [C] — longevite
+- [Ginkgo biloba](../../fiches/actifs/ginkgo.md) [A] — cerveau, sens-bouche
+- [Ginseng (Panax ginseng)](../../fiches/actifs/ginseng.md) [A] — cerveau, hormones-sexualite
+- [Glucosamine et chondroïtine](../../fiches/actifs/glucosamine-et-chondroitine.md) [A] — muscle-os
+- [Glycine (et GlyNAC)](../../fiches/actifs/glycine.md) [B] — cerveau, longevite
+- [HMB (β-hydroxy-β-méthylbutyrate)](../../fiches/actifs/hmb.md) [A] — muscle-os
+- [Huperzine A](../../fiches/actifs/huperzine-a.md) [A] — cerveau
+- [Inositol (myo-inositol, D-chiro-inositol)](../../fiches/actifs/inositol.md) [A] — hormones-sexualite, coeur-metabolisme, sante-mentale
+- [L-carnitine (tartrate, acétyl-L-carnitine, propionyl)](../../fiches/actifs/l-carnitine.md) [A] — muscle-os, coeur-metabolisme
+- [L-théanine](../../fiches/actifs/l-theanine.md) [A] — cerveau, sante-mentale
+- [Lactoferrine (bovine)](../../fiches/actifs/lactoferrine.md) [A] — prevention, coeur-metabolisme
+- [Leucine, acides aminés essentiels (EAA) et BCAA](../../fiches/actifs/leucine-eaa-et-bcaa.md) [B] — muscle-os
+- [Lutéine et zéaxanthine](../../fiches/actifs/luteine-et-zeaxanthine.md) [B] — sens-bouche, prevention
+- [Magnésium](../../fiches/actifs/magnesium.md) [A] — sante-mentale, muscle-os
+- [MSM (méthylsulfonylméthane)](../../fiches/actifs/msm.md) [B] — muscle-os
+- [Mélatonine](../../fiches/actifs/melatonine.md) [A] — cerveau, sante-mentale, cheveux
+- [Méthionine (toxicité, restriction et longévité)](../../fiches/actifs/methionine.md) [B] — longevite, coeur-metabolisme
+- [N-acétylcystéine (NAC)](../../fiches/actifs/n-acetylcysteine.md) [A] — prevention, sante-mentale
+- [Nattokinase](../../fiches/actifs/nattokinase.md) [A] — coeur-metabolisme, prevention
+- [NMN, nicotinamide riboside et NAD+](../../fiches/actifs/nmn-et-nad.md) [B] — longevite
+- [Oméga-3 (EPA/DHA)](../../fiches/actifs/omega-3.md) [A] — coeur-metabolisme, cerveau, muscle-os, hormones-sexualite, longevite
+- [Phosphatidylsérine](../../fiches/actifs/phosphatidylserine.md) [B] — cerveau, sante-mentale
+- [PQQ (pyrroloquinoléine quinone)](../../fiches/actifs/pqq.md) [B] — cerveau, longevite
+- [Probiotiques](../../fiches/actifs/probiotiques.md) [A] — prevention, sante-mentale
+- [Protéines péri-effort](../../fiches/actifs/proteines.md) [A] — muscle-os
+- [Psyllium et fibres solubles](../../fiches/actifs/psyllium-et-fibres-solubles.md) [A] — coeur-metabolisme, prevention
+- [Quercétine (et dasatinib + quercétine, « sénolytiques »)](../../fiches/actifs/quercetine.md) [A] — longevite, coeur-metabolisme
+- [Resvératrol](../../fiches/actifs/resveratrol.md) [A] — longevite
+- [Rhodiola (Rhodiola rosea)](../../fiches/actifs/rhodiola.md) [A] — sante-mentale, cerveau
+- [Serenoa (palmier de Floride) et graines de courge](../../fiches/actifs/serenoa-et-graines-de-courge.md) [B] — cheveux, hormones-sexualite
+- [Spermidine](../../fiches/actifs/spermidine.md) [B] — longevite
+- [Spiruline et chlorelle](../../fiches/actifs/spiruline-et-chlorelle.md) [A] — coeur-metabolisme, prevention
+- [Sélénium](../../fiches/actifs/selenium.md) [A] — prevention
+- [Taurine](../../fiches/actifs/taurine.md) [A] — longevite, coeur-metabolisme, muscle-os
+- [Thé et santé (vert, noir, oolong, matcha, pu-erh)](../../fiches/actifs/the-et-sante.md) [B] — coeur-metabolisme, cerveau
+- [Tongkat ali (Eurycoma longifolia)](../../fiches/actifs/tongkat-ali.md) [A] — hormones-sexualite, muscle-os
+- [Urolithine A](../../fiches/actifs/urolithine-a.md) [B] — longevite
+- [Vinaigre de cidre](../../fiches/actifs/vinaigre-de-cidre.md) [A] — coeur-metabolisme
+- [Vitamine B12 et folates (B9)](../../fiches/actifs/vitamine-b12-et-folates.md) [A] — prevention, cerveau
+- [Vitamine C orale (acide ascorbique)](../../fiches/actifs/vitamine-c-orale.md) [A] — prevention, coeur-metabolisme, peau
+- [Vitamine D](../../fiches/actifs/vitamine-d.md) [A] — muscle-os, prevention
+- [Vitamine E (alpha-tocophérol)](../../fiches/actifs/vitamine-e.md) [A] — prevention, coeur-metabolisme
+- [Vitamine K2 (ménaquinones : MK-4, MK-7)](../../fiches/actifs/vitamine-k2.md) [A] — muscle-os, coeur-metabolisme
+- [Zinc](../../fiches/actifs/zinc.md) [A] — prevention, peau, cheveux
+
+## Produits (25)
+
+- [Amoseeds Ashwagandha KSM-66 Bio 5 % withanolides](../../fiches/produits/amoseeds-ashwagandha-ksm-66-bio.md) [A] — sante-mentale
+- [Bêta-Alanine Carnosyn® en poudre — Nutrimuscle](../../fiches/produits/beta-alanine-carnosyn-nutrimuscle-poudre.md) [A] — muscle-os
+- [Carnitine Carnipure® en gélules — Nutrimuscle](../../fiches/produits/l-carnitine-carnipure-nutrimuscle.md) [B] — muscle-os, coeur-metabolisme
+- [Circadin 2 mg (mélatonine à libération prolongée)](../../fiches/produits/circadin-2-mg.md) [A] — cerveau, sante-mentale
+- [Citrulline (L-citrulline base) en poudre — Nutrimuscle](../../fiches/produits/citrulline-base-nutrimuscle-poudre.md) [A] — muscle-os
+- [Collagène Peptides Peptan en poudre — Nutrimuscle](../../fiches/produits/collagene-peptan-nutrimuscle.md) [A] — peau, muscle-os
+- [Créatine (Creapure) en poudre — Nutrimuscle](../../fiches/produits/creatine-creapure-nutrimuscle.md) [A] — muscle-os, cerveau
+- [Créatine monohydrate neutre 500 g — Decathlon](../../fiches/produits/creatine-monohydrate-decathlon.md) [A] — muscle-os, cerveau
+- [EGCg extrait de thé vert 400 mg — NOW Foods](../../fiches/produits/extrait-the-vert-egcg-now-foods.md) [B] — coeur-metabolisme, cerveau
+- [Isolat de protéine de pois — Bulk](../../fiches/produits/proteine-pois-isolat-bulk.md) [B] — muscle-os
+- [L-théanine 200 mg — Nutriforce](../../fiches/produits/l-theanine-200mg-nutriforce.md) [B] — cerveau, sante-mentale
+- [Magnésium bisglycinate, malate et liposomé — Nutri&Co](../../fiches/produits/magnesium-nutri-and-co-bisglycinate-malate-liposome.md) [B] — sante-mentale, muscle-os
+- [Matcha de cérémonie bio Premium — Aromandise](../../fiches/produits/matcha-bio-ceremonial-aromandise.md) [B] — coeur-metabolisme, cerveau
+- [Omacor 1000 mg (oméga-3 esters éthyliques)](../../fiches/produits/omacor-1000-mg.md) [A] — coeur-metabolisme, cerveau
+- [Oméga 3 EPAX — Nutri&Co](../../fiches/produits/nutri-and-co-omega-3-epax.md) [A] — coeur-metabolisme, cerveau
+- [Oméga 3 Epax — Nutrimuscle](../../fiches/produits/omega-3-epax-nutrimuscle.md) [A] — coeur-metabolisme, cerveau
+- [Solgar Biotine 1000 µg, gélules végétales (complément alimentaire)](../../fiches/produits/solgar-biotine-1000-ug-gelule.md) [?] — cheveux
+- [Sports Research Astaxanthin Triple Strength 12 mg (60 softgels)](../../fiches/produits/sports-research-astaxanthin-triple-strength-12-mg.md) [B] — peau, sens-bouche
+- [Tardyferon 80 mg (sulfate ferreux)](../../fiches/produits/tardyferon-80-mg.md) [A] — prevention
+- [Taurine en gélules — Nutrimuscle](../../fiches/produits/taurine-nutrimuscle-gelules.md) [A] — coeur-metabolisme, muscle-os
+- [Uvedose 100 000 UI (vitamine D3, médicament)](../../fiches/produits/uvedose-100000-ui.md) [A] — muscle-os, prevention
+- [Vitamine D3 lanoline en gouttes — Nutri&Co](../../fiches/produits/vitamine-d3-nutri-and-co-lanoline.md) [A] — muscle-os, prevention
+- [Vitavea Biotine 10 000 µg, gélules (complément alimentaire)](../../fiches/produits/vitavea-biotine-10000-ug-gelule.md) [?] — cheveux
+- [Whey Native — Nutrimuscle](../../fiches/produits/whey-native-nutrimuscle.md) [A] — muscle-os
+- [Zymad 10 000 UI/ml, gouttes (vitamine D3, médicament)](../../fiches/produits/zymad-vitamine-d3.md) [A] — muscle-os, prevention

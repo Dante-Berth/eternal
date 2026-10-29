@@ -7,8 +7,8 @@ Usage :
   python3 scripts/verifier.py --pmid    # + vérification des PMID via l'API eutils (réseau requis)
 
 Code de sortie 1 en cas d'erreur (liens, frontmatter, noms de fichiers, pied de page, Sources,
-fiche absente du _index.md de sa catégorie, catégorie absente du README).
-Une catégorie = un dossier de premier niveau qui contient un _index.md.
+fiche hors de fiches/<type>/, identifiant en double).
+Arborescence : fiches/<type>/<id>.md ; vues/ (pages générées par graphe.py, et vues/themes/ éditoriales).
 """
 import json
 import os
@@ -22,7 +22,7 @@ PIED = ("Fiche éducative à usage personnel. Pas un avis médical. "
         "Consulter un médecin ou un dermatologue avant tout traitement.")
 
 VOCAB = json.load(open(os.path.join(RACINE, "donnees", "vocabulaire.json"), encoding="utf-8"))
-CLES = ["titre", "type", "categorie", "cibles", "preuve_globale", "statut_fr", "derniere_maj", "sources_verifiees"]
+CLES = ["titre", "type", "cibles", "preuve_globale", "statut_fr", "derniere_maj", "sources_verifiees"]
 CLES_TYPE = {
     "actif": ["famille"],
     "produit": ["famille", "actif_principal", "concentration", "prix_mois_eur", "prix_date"],
@@ -31,9 +31,11 @@ CLES_TYPE = {
 }
 CIBLES = set(VOCAB["cibles"])
 ENUMS = {k: set(VOCAB[k]) for k in ("type", "famille", "mesure", "preuve_globale", "sources_verifiees", "statut_fr")}
-ENUMS["categorie"] = {d for d in os.listdir(RACINE) if os.path.isfile(os.path.join(RACINE, d, "_index.md"))}
-DOSSIER_TYPE = {"conditions": "condition", "actifs": "actif", "produits": "produit",
-                "protocoles": "protocole", "actes": "acte", "biomarqueurs": "biomarqueur", "topiques": "actif", "injectables": "actif"}
+DOSSIER_TYPE = {"conditions": "condition", "biomarqueurs": "biomarqueur", "actifs": "actif",
+                "produits": "produit", "protocoles": "protocole", "actes": "acte"}
+# Dossiers autorisés pour un .md hors racine ; vues/ hors themes/ est généré (exclu du calcul des orphelines)
+DOSSIERS_MD = ("fiches", "vues", "_templates")
+GENERE = ("vues/cibles/", "vues/familles/", "vues/index.md")
 
 RE_LIEN = re.compile(r"\[[^\]]*\]\(([^)\s]+)\)")
 RE_TAG = re.compile(r"\[([ABCDM?])([^\]]*)\](?!\()")
@@ -92,8 +94,7 @@ def fichiers_md():
 
 def est_fiche(chemin):
     parties = chemin.split(os.sep)
-    return (len(parties) >= 2 and parties[0] != "_templates"
-            and not parties[-1].startswith("_") and parties[-1] != "CLAUDE.md")
+    return len(parties) == 3 and parties[0] == "fiches" and not parties[-1].startswith("_")
 
 
 def verifier_pmid(liste):
@@ -138,9 +139,11 @@ def main():
             if not os.path.exists(os.path.join(RACINE, dest)):
                 erreurs.append(f"{c} : lien cassé → {cible}")
                 continue
-            cibles[dest] += dest != c
+            cibles[dest] += dest != c and not c.startswith(GENERE)
             if ancre and dest.endswith(".md") and ancre not in ancres(textes.get(dest, "")):
                 erreurs.append(f"{c} : ancre absente → {cible}")
+        if os.sep in c and c.split(os.sep)[0] not in DOSSIERS_MD:
+            erreurs.append(f"{c} : hors arborescence (fiches/<type>/, vues/ ou _templates/)")
         if not est_fiche(c):
             continue
         # Frontmatter
@@ -161,10 +164,8 @@ def main():
                 erreurs.append(f"{c} : cibles invalides ({fm['cibles']}) ; valeurs permises : {', '.join(sorted(CIBLES))}")
         if fm.get("derniere_maj") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", fm["derniere_maj"]):
             erreurs.append(f"{c} : derniere_maj au mauvais format")
-        if fm.get("categorie") and fm["categorie"] != c.split(os.sep)[0]:
-            erreurs.append(f"{c} : categorie '{fm['categorie']}' ≠ dossier '{c.split(os.sep)[0]}'")
-        attendu = DOSSIER_TYPE.get(c.split(os.sep)[-2])
-        if attendu and fm.get("type") != attendu:
+        attendu = DOSSIER_TYPE.get(c.split(os.sep)[1])
+        if fm.get("type") != attendu:
             erreurs.append(f"{c} : type '{fm.get('type')}' alors que le dossier attend '{attendu}'")
         # Pied de page
         lignes = [l.strip() for l in t.strip().splitlines() if l.strip()]
@@ -191,15 +192,14 @@ def main():
         if est_fiche(c) and cibles[c] == 0:
             avert.append(f"{c} : fiche orpheline (aucun lien entrant)")
 
-    # Rangement : chaque fiche dans l'index de sa catégorie, chaque catégorie dans le README
-    for cat in sorted(ENUMS["categorie"]):
-        index = os.path.join(cat, "_index.md")
-        lies = liens_de(index, textes.get(index, ""))
-        for c in textes:
-            if est_fiche(c) and c.split(os.sep)[0] == cat and c not in lies:
-                erreurs.append(f"{c} : absente de {index}")
-        if index not in liens_de("README.md", textes.get("README.md", "")):
-            erreurs.append(f"README.md : catégorie {cat} non liée")
+    # Identifiant = nom de fichier, unique dans tout fiches/
+    par_nom = defaultdict(list)
+    for c in textes:
+        if est_fiche(c):
+            par_nom[os.path.basename(c)].append(c)
+    for nom, cs in par_nom.items():
+        if len(cs) > 1:
+            erreurs.append(f"identifiant {nom[:-3]} en double : {', '.join(cs)}")
 
     for e in erreurs:
         print("ERREUR", e)

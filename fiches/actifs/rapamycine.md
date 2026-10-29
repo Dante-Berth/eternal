@@ -1,0 +1,66 @@
+---
+titre: "Rapamycine (sirolimus)"
+type: actif
+famille: medicament
+cibles: [longevite]
+preuve_globale: B
+statut_fr: hors_amm
+derniere_maj: 2026-10-06
+sources_verifiees: partielle
+---
+# Rapamycine (sirolimus)
+
+## TL;DR
+- Médicament immunosuppresseur sur ordonnance ; l'usage « longévité » chez le sujet sain est hors AMM.
+- Souris : l'un des rares composés à allonger la durée de vie, dans des souris génétiquement hétérogènes, même débuté tard [C] (PMID 19587680).
+- Humain sain : un essai randomisé de 48 semaines (PEARL) conclut à une sécurité acceptable à faible dose intermittente, sans effet sur le critère principal (graisse viscérale) [B, ECR unique] (PMID 40188830). Aucun essai ne montre d'allongement de la vie ou de réduction des maladies liées à l'âge [?].
+- L'essai PEARL est financé et mené par une société qui vend des prescriptions de rapamycine pour la longévité (AgelessRx) : conflit d'intérêts à garder en tête.
+
+## Mécanisme
+Inhibition de mTOR (complexe mTORC1 surtout), voie de croissance/nutriments, liée à l'autophagie et à la sénescence dans les modèles animaux. Les effets chez la souris dépendent du sexe et de l'organe (PMID 36342748, PMID 41863332).
+
+## Preuves par indication
+| Indication | Niveau | Donnée |
+|---|---|---|
+| Durée de vie (souris hétérogènes) | [C] | Début à 600 jours : âge au 90e centile de mortalité +14 % (femelles), +9 % (mâles) (PMID 19587680). |
+| Fonction motrice, performance physique (souris) | [C] | Effet protecteur surtout chez la femelle (PMID 41863332) ; amélioration endurance et structure cardiaque selon début précoce ou tardif (PMID 36342748). |
+| Sécurité et marqueurs, sujet sain 48 semaines | [B, ECR unique] | Événements indésirables similaires entre groupes ; masse maigre et douleur améliorées chez les femmes du bras le plus dosé, critère principal nul. Effectif non repris du résumé (PMID 40188830). |
+| Fonction cardiaque/endothéliale, hommes âgés | [B, pilote ouvert n=6] | Amélioration sur IRM cardiaque après 8 semaines ; pas de placebo (PMID 40971115). |
+| Longévité / maladies liées à l'âge chez l'humain | [?] | Aucun essai trouvé. |
+
+## Concentrations étudiées vs concentrations vendues
+Les produits « longévité » sont souvent préparés en pharmacie (préparations magistrales) ; une étude observationnelle de la même société rapporte une biodisponibilité plus faible et très variable d'une personne à l'autre selon la formulation (PMID 39873920) [B]. Aucune dose n'est indiquée ici : à décider avec un médecin seulement.
+
+## Formes disponibles et statut
+- Sirolimus : médicament sur ordonnance dans le cadre de la transplantation ; autres indications à vérifier en BDPM (non consulté pour cette fiche).
+- Usage longévité : hors AMM ; pas de recommandation officielle [?].
+- AMA/WADA  : liste 2026 inaccessible (wada-ama.org, page et PDF, tentatives 2026-10-06) ; statut non vérifié, à contrôler avant toute compétition [?].
+- Circuits de vente en ligne ou « peptides » : risque de produit non conforme.
+
+## Sécurité, interactions, incompatibilités
+- Effets connus de l'immunosuppresseur (infections, ulcères buccaux, troubles des lipides et de la glycémie, retard de cicatrisation, protéinurie) : à confirmer dans le RCP/BDPM ; non vérifié ici, d'après les données des transplantés, pas des sujets sains.
+- Interactions importantes avec les inhibiteurs ou inducteurs du CYP3A4/P-gp : non vérifié ici.
+- Vaccins vivants et grossesse : à discuter avec un médecin ; données non vérifiées ici.
+- Chez le sujet sain, les risques à long terme sont inconnus [?].
+
+## Mythes marketing démontés
+- « La rapamycine allonge la vie humaine » : seulement chez la souris [C] ; aucune donnée de longévité humaine [?].
+- « Doses faibles = sans risque » : un ECR de 48 semaines ne couvre pas les risques à plusieurs années ; le promoteur est commercial.
+- Les résultats positifs secondaires (douleur, masse maigre) viennent d'analyses de sous-groupes d'un essai à critère principal négatif.
+
+## Ce qu'un médecin pourrait évaluer
+Si l'objectif est la prévention : bilan cardiovasculaire et métabolique (voir [bilans biologiques](../conditions/bilans-biologiques.md)). Alternatives autorisées mieux prouvées : exercice, alimentation, sommeil, arrêt du tabac. Participation à un essai clinique encadré plutôt qu'automédication.
+
+## Produits notables
+Aucune fiche produit.
+
+## Sources
+- PMID 19587680 — Harrison DE et al., *Nature* 2009. doi:10.1038/nature08221
+- PMID 40188830 — Moel M et al., *Aging (Albany NY)* 2025 (PEARL). doi:10.18632/aging.206235
+- PMID 40971115 — Moody AJ et al., *GeroScience* 2025. doi:10.1007/s11357-025-01855-8
+- PMID 39873920 — Harinath G et al., *GeroScience* 2025. doi:10.1007/s11357-025-01532-w
+- PMID 41863332 — Singh R et al., *J Gerontol A* (souris UM-HET3).
+- PMID 36342748 — Herrera JJ et al., *J Gerontol A* (acarbose/rapamycine, souris).
+- Statut réglementaire (BDPM, ANSM, liste AMA) : non consultés.
+
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

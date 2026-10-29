@@ -1,0 +1,87 @@
+---
+titre: "Biomarqueur : fonction rénale (créatinine, cystatine C, eGFR, albuminurie)"
+type: biomarqueur
+cibles: [coeur-metabolisme, prevention, longevite]
+mesure: mixte
+preuve_globale: A
+statut_fr: acte_medical
+derniere_maj: 2026-10-16
+sources_verifiees: partielle
+---
+# Biomarqueur : fonction rénale (créatinine, cystatine C, eGFR, albuminurie)
+
+Fiche « examen ». Le rein est un marqueur de risque cardiovasculaire et de mortalité, pas seulement un organe à surveiller. Prévention : [maladie rénale chronique](../conditions/prevention-maladie-renale-chronique.md). Voisines : [tension artérielle](../conditions/tension-arterielle.md), [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md), [HbA1c](biomarqueur-hba1c.md), [CRP](biomarqueur-crp-hscrp.md).
+
+## TL;DR
+- **Deux mesures indépendantes, à demander ensemble : eGFR (filtration) et albuminurie (RAC, rapport albumine/créatinine urinaire).** Dans 14 cohortes de population générale (105 872 sujets avec RAC), la mortalité est stable entre eGFR 75 et 105 puis monte : HR toutes causes 1,18 à eGFR 60, 1,57 à 45, 3,14 à 15 (réf. 95) ; la RAC est liée à la mortalité de façon log-linéaire sans seuil, et eGFR et RAC se multiplient sans interaction [A, méta-analyse de cohortes] (PMID 20483451).
+- **L'albuminurie prédit mieux le risque cardiovasculaire que l'eGFR** : ajoutée aux facteurs classiques (637 315 sujets, 24 cohortes), la RAC améliore le C-statistic de 0,0139 pour la mortalité cardiovasculaire contre 0,0065 pour l'eGFR ; 0,0196 contre 0,0109 pour l'insuffisance cardiaque [A, méta-analyse de données individuelles ; gains absolus faibles] (PMID 26028594).
+- **Créatinine seule = eGFR imprécis.** La créatinine dépend de la masse musculaire (voir pièges). Ajouter la cystatine C améliore précision et exactitude : 8,5 % des estimations s'écartent de plus de 30 % du GFR mesuré avec l'équation combinée contre 12,8 % (créatinine) et 14,1 % (cystatine C) [B, développement/validation d'équations] (PMID 22762315).
+- **Reclassement par cystatine C = meilleur pronostic.** Cystatine C vs créatinine : NRI 0,23 pour la mort toutes causes ; eGFR < 60 chez 13,7 % vs 9,7 % de la population générale [A, méta-analyse de 16 études] (PMID 24004120).
+- **Aucun complément ni traitement n'a ici de preuve pour « améliorer sa fonction rénale » chez un sujet sain** : non recherché, [?].
+
+## Ce que mesure chaque test
+| Test | Ce qu'il reflète | Limite principale | Source |
+|---|---|---|---|
+| Créatinine sérique → eGFR | Filtration glomérulaire estimée (équation CKD-EPI 2021 sans variable « race ») | Dépend de la masse musculaire, de la viande cuite et de la créatine ingérée (voir ci-dessous) | PMID 34554658 |
+| Cystatine C → eGFR | Filtration, moins dépendante du muscle | Influencée par d'autres facteurs (inflammation, obésité, tabac, thyroïde) : non relu ici [?] | PMID 22762315 |
+| RAC urinaire (albumine/créatinine) | Atteinte de la barrière glomérulaire ; risque CV | Variabilité intra-individuelle, effort, infection : non relu ici [?] | PMID 20483451 |
+
+Équation 2021 : l'équation créatinine sans « race » sous-estime le GFR mesuré chez les Noirs (médiane -3,6 mL/min/1,73 m²) et le surestime chez les non-Noirs (+3,9) ; l'équation créatinine-cystatine C sans race est plus exacte et réduit l'écart entre groupes [B, développement/validation] (PMID 34554658).
+
+## Ce que dit la preuve
+| Question | Résultat | Preuve |
+|---|---|---|
+| eGFR bas + RAC élevée → mortalité | Voir TL;DR, gradient dose-réponse | [A, cohortes] (PMID 20483451) |
+| eGFR (créat.), eGFR (créat.+cyst. C), RAC → 10 événements (insuffisance rénale terminale, mortalité, CV, hospitalisation…) | Chaque marqueur associé à plus de risque, y compris aux stades les plus légers ; ex. avec RAC < 10 mg/g, eGFR 45-59 vs 90-104 : HR hospitalisation 1,3 (161 vs 79 événements/1000 pers.-an) | [A, méta-analyse de données individuelles, 27,5 M de sujets pour la créatinine, 0,72 M pour créat.+cyst. C] (PMID 37787795) |
+| Valeur ajoutée à la prédiction CV | RAC > eGFR, gains modestes | [A] (PMID 26028594) |
+| Cystatine C ajoutée à la créatinine | Meilleur reclassement du risque de décès et d'IRT | [A] (PMID 24004120) |
+
+Lecture : association pronostique (observationnelle), pas démonstration qu'agir sur le marqueur réduit le risque. Une RAC élevée est un signal de risque, et la preuve qu'un traitement ciblé sur ce signal améliore l'évolution n'est pas extraite ici [?].
+
+## Qui, quand, comment
+- Recommandation de référence : KDIGO 2024 sur l'évaluation et la prise en charge de la maladie rénale chronique (PMID 38490803, résumé non disponible sur PubMed : seuils, fréquence de dépistage et indications de la cystatine C non relus ici [?]).
+- Fréquence de dosage chez l'adulte sans facteur de risque : non établie ici [?].
+- Dépistage ciblé : diabète et hypertension sont les populations où l'eGFR et la RAC améliorent le plus la prédiction CV (PMID 26028594) ; recommandations françaises (HAS) : non consultées [?].
+
+## Pièges d'interprétation
+- **Muscle et créatine** : un sportif musclé ou un utilisateur de créatine peut avoir une créatinine plus haute donc un eGFR « bas » sans maladie rénale. Mesurer la cystatine C est l'arbitrage logique ; l'effet de la créatine sur la créatinine est traité dans la [fiche créatine](../actifs/creatine.md). Magnitude chiffrée ici : non recherchée [?].
+- **Sarcopénie, grand âge, régime pauvre en viande** : créatinine basse donc eGFR surestimé : mécanisme physiologique, chiffres non extraits [?].
+- **Une seule valeur ne fait pas le diagnostic** : durée de plus de 3 mois dans la définition de la maladie rénale chronique (KDIGO, non relu [?]).
+- **NfL** (marqueur de dégâts neuronaux) : la randomisation mendélienne suggère qu'une fonction rénale plus basse augmente le NfL sanguin ; à lire avec l'eGFR en main : [biomarqueurs plasmatiques d'Alzheimer](biomarqueurs-alzheimer-ptau217-nfl.md) [B, GWAS + randomisation mendélienne] (PMID 39251807).
+
+## Que faire d'un résultat anormal
+- Pas de protocole ici : confirmation, recherche de cause (diabète, hypertension, médicaments, obstruction) et traitement relèvent du médecin / néphrologue.
+- Leviers du risque global : tension, glycémie, lipides ([ApoB](biomarqueur-apob.md)), poids, tabac, activité ([exercice](../actifs/exercice-physique.md)). Leur effet propre sur l'eGFR ou la RAC : non extrait [?].
+- Médicaments néphrotoxiques (AINS au long cours, etc.) et compléments : non recherchés [?].
+
+## Statut réglementaire (France/UE)
+Examens de biologie médicale prescrits (créatinine, cystatine C, RAC). Cotation NABM, remboursement, indications de la cystatine C en France : non consultés [?].
+
+## Erreurs fréquentes
+- Se fier à la créatinine seule chez un sportif, un sujet très âgé ou très mince.
+- Doser l'eGFR sans RAC : on perd le meilleur prédicteur CV des deux (PMID 26028594).
+- Interpréter un eGFR de 85-95 comme « rein moyen » : le risque est plat entre 75 et 105 (PMID 20483451).
+- Penser que la RAC « normale-haute » est sans risque : pas de seuil dans la relation avec la mortalité (PMID 20483451).
+
+## Mythes marketing démontés
+- **« Détox rénale », « cure de reins » par compléments** : aucune donnée retrouvée dans cette recherche [?] ; la fonction rénale est un marqueur de risque, pas une cible de cure grand public.
+- **« Mon eGFR est bas donc j'ai une maladie rénale »** (sportif / créatine) : peut être un artefact créatinine ; la cystatine C est l'examen qui tranche (PMID 22762315).
+
+## Ce que peu de gens savent (sourcé uniquement)
+- L'eGFR combinant créatinine et cystatine C n'a été étudiée que sur 20 cohortes (720 736 sujets) contre 114 cohortes (27,5 M) pour la créatinine seule (PMID 37787795) : la preuve pronostique de la cystatine C est plus mince.
+- Le retrait de la variable « race » a un coût : l'équation créatinine seule sous-estime le GFR chez les Noirs (PMID 34554658).
+
+## Quand consulter
+eGFR < 60, RAC ≥ 10 mg/g (limite à partir de laquelle le risque monte dans PMID 20483451), ou baisse rapide : avis médical. Seuils d'action officiels : non relus [?].
+
+## Sources
+- PMID 20483451 — Matsushita K et al., eGFR and albuminuria with all-cause and cardiovascular mortality in general population cohorts. *Lancet* 2010. doi:10.1016/S0140-6736(10)60674-5
+- PMID 26028594 — Matsushita K et al., eGFR and albuminuria for prediction of cardiovascular outcomes (IPD meta-analysis). *Lancet Diabetes Endocrinol* 2015. doi:10.1016/S2213-8587(15)00040-6
+- PMID 37787795 — CKD Prognosis Consortium, eGFR, albuminuria and adverse outcomes: IPD meta-analysis. *JAMA* 2023. doi:10.1001/jama.2023.17002
+- PMID 24004120 — Shlipak MG et al., Cystatin C versus creatinine in determining risk based on kidney function. *N Engl J Med* 2013. doi:10.1056/NEJMoa1214234
+- PMID 22762315 — Inker LA et al., Estimating GFR from serum creatinine and cystatin C. *N Engl J Med* 2012. doi:10.1056/NEJMoa1114248
+- PMID 34554658 — Inker LA et al., New creatinine- and cystatin C-based equations to estimate GFR without race. *N Engl J Med* 2021. doi:10.1056/NEJMoa2102953
+- PMID 38490803 — KDIGO 2024 Clinical Practice Guideline for CKD. *Kidney Int* 2024 (résumé non disponible). doi:10.1016/j.kint.2023.10.018
+- PMID 39251807 — Ahmad S et al., GWAS meta-analysis of blood NfL. *Commun Biol* 2024. doi:10.1038/s42003-024-06804-3
+
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

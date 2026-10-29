@@ -1,7 +1,6 @@
 ---
 titre: ""
 type: acte
-categorie: peau
 cibles: []               # une ou plusieurs : cheveux | peau | cerveau | sante-mentale | muscle-os | coeur-metabolisme | hormones-sexualite | sens-bouche | prevention | longevite
 preuve_globale:
 statut_fr: acte_medical
