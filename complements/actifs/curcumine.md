@@ -38,7 +38,7 @@ sources_verifiees: partielle
 - Les essais d'arthrite vont de 120 à 1 500 mg/j sur 4 à 36 semaines (PMID 35935936). Les hépatites rapportées concernent des formulations à haute biodisponibilité à doses élevées (PMID 32656820). Ce ne sont pas des consignes.
 - Teneur en curcuminoïdes des produits vendus et additifs (pipérine) : non relevées [?].
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - Poudre de curcuma (aliment/épice), extraits standardisés, formules à biodisponibilité améliorée (complément alimentaire). Statut en France, plafonds, signalements ANSES/nutrivigilance : non consultés [?]. AMA : non recherché [?].
 
 ## Sécurité, interactions, incompatibilités

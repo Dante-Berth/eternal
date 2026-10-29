@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Horloges épigénétiques et âge biologique
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Les horloges (GrimAge, DunedinPACE) prédisent mortalité et morbidité à l'échelle d'une cohorte [B, cohortes] ; cela ne dit pas qu'elles guident une décision individuelle.
 - La fiabilité test-retest était le point faible : des écarts jusqu'à 9 ans entre réplicats pour six horloges classiques [B]. DunedinPACE a été conçue pour être plus fiable, et des versions « composantes principales » corrigent le bruit.
 - Aucune étude vérifiée ne montre qu'agir sur le résultat d'un test améliore un critère clinique [?]. Le seul ECR sur une horloge (CALERIE, restriction calorique) : effet petit, sur DunedinPACE seulement [B, ECR post hoc].

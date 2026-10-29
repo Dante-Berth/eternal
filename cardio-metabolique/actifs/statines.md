@@ -34,7 +34,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 Sans objet pour cette fiche : le choix de la molécule et de la dose se fait avec le médecin ; l'analyse de dose-réponse de la méta-analyse de tolérance conclut que les preuves pour adapter le type ou la dose à la sécurité avant de commencer sont limitées (PMID 34261627).
 
-## Formes disponibles (topique, oral, injectable) et statut de chacune
+## Formes disponibles et statut
 - Médicaments oraux sur ordonnance en France ; génériques ; rosuvastatine remboursée à 65 %, prix cité dans la fiche lipides d'après une copie non officielle de la BDPM (2026-10-08). Statut BDPM actuel de chaque molécule, restrictions (grossesse, interactions) : non revérifiés pour cette fiche [?].
 - AMA : non concernées à ma connaissance, non revérifié [?].
 
@@ -50,7 +50,7 @@ Sans objet pour cette fiche : le choix de la molécule et de la dose se fait ave
 - « Une statine naturelle (berbérine, levure de riz rouge) fait pareil » : voir [berbérine](../../complements/actifs/berberine.md) ; la levure de riz rouge apporte de la lovastatine sans essais d'événements (fiche lipides).
 - « Tout le monde au-dessus de 70 ans en a besoin » : STAREE ne montre pas de gain de survie sans handicap (PMID 42670961).
 
-## Produits notables (liens vers /produits)
+## Produits notables
 Aucune fiche produit à ce jour.
 
 Voir aussi : [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md), [tension artérielle](../conditions/tension-arterielle.md), [berbérine](../../complements/actifs/berberine.md), [coenzyme Q10](../../complements/actifs/coenzyme-q10.md), [oméga-3](../../complements/actifs/omega-3.md).

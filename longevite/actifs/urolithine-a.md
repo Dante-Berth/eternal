@@ -20,7 +20,7 @@ sources_verifiees: partielle
 - Proposé : induction de la mitophagie (recyclage des mitochondries abîmées) et baisse de l'inflammation, démontrées chez le vers et le rongeur [C] ; non démontrées comme mécanisme chez l'humain, seulement des signatures de biomarqueurs [B] (PMID 32694802).
 - La production endogène dépend du microbiote : seule une partie de la population convertit efficacement les ellagitannins en urolithine A ; c'est l'argument commercial du supplément. Aucune donnée comparant « producteurs » et « non-producteurs » sur des critères cliniques n'a été retenue ici [?].
 
-## Preuves par indication (avec tags)
+## Preuves par indication
 Légende : **S** = biomarqueur de substitution ; **C** = critère clinique ou fonctionnel.
 
 | Essai | Population, dose, durée | Critère principal | Résultat | Remarques |

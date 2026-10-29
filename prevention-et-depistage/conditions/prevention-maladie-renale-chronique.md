@@ -12,7 +12,7 @@ sources_verifiees: partielle
 
 La maladie rénale chronique (MRC) est silencieuse jusqu'à un stade avancé et augmente le risque cardiovasculaire. La prévention passe par le contrôle de la tension et de la glycémie, l'évitement des médicaments toxiques pour le rein (AINS en tête) et le dépistage ciblé par créatinine + albuminurie. Voisines : [tension artérielle](../../cardio-metabolique/conditions/tension-arterielle.md), [glycémie et prédiabète](../../cardio-metabolique/conditions/glycemie-et-prediabete.md), [ApoB, lipides et statines](../../cardio-metabolique/conditions/apob-lipides-et-statines.md), [prévention de l'AVC et de l'infarctus](prevention-avc-et-infarctus.md), [bilans biologiques](../../longevite/conditions/bilans-biologiques.md).
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Prévalence mondiale estimée à 13,4 % (stades 1-5) et 10,6 % (stades 3-5), surtout stade 3 [B, revue d'études observationnelles de qualité diverse] (PMID 27383068).
 - Un DFGe plus bas et une albuminurie plus haute sont chacun associés à plus de mortalité, d'événements CV et d'hospitalisations, y compris dans les formes légères (méta-analyse de 114 cohortes) [A, études observationnelles] (PMID 37787795).
 - Dépistage recommandé par l'Assurance Maladie pour les personnes à facteurs de risque (diabète, obésité, HTA, maladie CV, prise prolongée de médicaments néphrotoxiques…) : créatinine (DFG) + albuminurie, une fois par an (ameli.fr, consulté le 2026-10-15).

@@ -66,7 +66,7 @@ Comparaisons directes entre types d'exercice (HIIT, aérobie, musculation, danse
 - Méta-analyse de 8 études en milieu de vie (19 articles, 7 765 pers.) : fonction exécutive 0,48 (IC95 % 0,08-0,87), mémoire verbale 0,22, mémoire de travail 0,16 [A, 8 articles poolés sur 19, qualité non précisée dans le résumé] (PMID 39235660, DOI 10.1007/s11065-024-09649-z). Population d'âge moyen, pas de senior ; le résumé distingue « near » et « far transfer » sans conclure sur la vie quotidienne.
 - Transfert à la vie quotidienne, à l'autonomie ou au risque de démence chez le senior sain : non trouvé dans mes recherches [?].
 
-## Ce qui est vendu vs démontré (Mythes marketing démontés)
+## Mythes marketing démontés
 - **« 10 minutes d'appli de jeux cérébraux par jour pour rester vif »** : des gains existent sur les tâches entraînées, la généralisation à la cognition quotidienne n'est pas établie par mes recherches [M]. Aucune donnée suffisante pour affirmer qu'elles réduisent le risque de démence.
 - **« Entraîne tes réflexes avec des lumières/targets »** : le seul entraînement du temps de réaction avec un bénéfice démontré sur les chutes est le pas rapide ciblé [A] (PMID 26746905) ; les écrans de réflexes pour sportifs adultes n'ont pas été évalués ici [?].
 - **« Le tennis de table est le sport qui protège le cerveau »** : relai médiatique d'études observationnelles ou de petits essais ; aucun ECR de cognition du senior trouvé [?].

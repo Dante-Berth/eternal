@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Rétinopathie diabétique et dépistage
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Touche 22,3 % des diabétiques dans le monde (IC 19,7-25,0), dont 6,2 % avec forme menaçant la vue [A, observationnel] (PMID 33940045).
 - Silencieuse : seul le fond d'œil régulier la détecte avant la perte de vue.
 - Contrôle glycémique intensif : progression à 4 ans 7,3 % vs 10,4 % (OR 0,67) ; fénofibrate ajouté à simvastatine 6,5 % vs 10,2 % (OR 0,60) ; tension intensive sans effet [B, ECR unique n=2 856] (PMID 20587587).

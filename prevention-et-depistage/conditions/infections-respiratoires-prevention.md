@@ -10,7 +10,7 @@ sources_verifiees: true
 ---
 # Prévention des infections respiratoires banales et de la grippe (hors vaccin)
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Lavage des mains : -14 % d'infections respiratoires aiguës (RR 0,86, IC 95 % 0,81-0,90), mais pas d'effet net sur la grippe confirmée [A].
 - Masque chirurgical en population générale : peu ou pas de différence sur le syndrome grippal (RR 0,95, 0,84-1,09) [A, certitude modérée] ; essais peu adhérents, hétérogènes.
 - Vitamine D : -12 % de risque (OR 0,81 en prise quotidienne/hebdomadaire sans bolus) ; effet surtout si carence profonde [A].

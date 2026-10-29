@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Sarcopénie
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Maladie du muscle définie d'abord par une **force basse** (préhension < 27 kg chez l'homme, < 16 kg chez la femme, ou 5 levers de chaise > 15 s), confirmée par une masse musculaire basse (EWGSOP2, PMID 30312372). Elle touche 10 à 27 % des plus de 60 ans selon la définition [B, méta-analyse d'études transversales] (PMID 34816624).
 - Elle est associée à un **doublement de la mortalité** (HR 2,00) [B, méta-analyse de cohortes] (PMID 34315158).
 - Traitement de référence : **musculation**, seule ou combinée à l'équilibre, à l'aérobie et à un apport protéique (42 ECR) [A] (PMID 37057640). C'est la seule recommandation « forte » des recommandations internationales (PMID 30498820).

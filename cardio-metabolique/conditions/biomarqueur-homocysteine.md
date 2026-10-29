@@ -43,7 +43,7 @@ Les auteurs de la méta-analyse de 2002 concluent que l'homocystéine élevée e
 ## Que faire d'une homocystéine élevée
 Chercher la cause avec un médecin : statut B12/folates, fonction rénale, médicaments (causes courantes, non sourcées dans les résumés lus [?]) ; corriger la carence si elle existe. **Supplémenter « pour baisser l'homocystéine » sans carence prouvée ne réduit pas les événements CV** (PMID 20937919, 28816346). Pas de dose ici. Une supplémentation B6/B9/B12 massive n'est pas anodine : effets indésirables graves RR 1,07 (1,00-1,14) vs comparateur dans la Cochrane (limite de significativité) [A] (PMID 28816346).
 
-## Statut en France
+## Statut réglementaire (France/UE)
 Examen de biologie médicale sur prescription. Cotation NABM, prix, remboursement : non retrouvés dans les sources officielles consultées [?]. Les vitamines B sont des compléments alimentaires ou médicaments selon la dose/présentation : voir la fiche liée.
 
 ## Erreurs fréquentes

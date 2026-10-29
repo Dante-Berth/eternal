@@ -21,7 +21,7 @@ sources_verifiees: partielle
 - Chez le rat, l'ecdystérone augmente la taille des fibres, l'IGF-1 sérique, et baisse corticostérone et œstradiol ; en cellules C2C12, l'hypertrophie est bloquée par un anti-œstrogène mais pas par un anti-androgène, et l'ecdystérone active un gène rapporteur via les récepteurs ER alpha et ER bêta [C] (PMID 24974955). Elle n'agit donc pas, selon ces données, par le récepteur aux androgènes : cela explique l'argument « sans effet androgénique », mais aucun effet à long terme sur l'humain n'est documenté [?].
 - Pharmacocinétique humaine : l'ecdystérone purifiée (BIO101) est absorbée par voie orale et produit deux métabolites majeurs (14-désoxy-20-hydroxyecdysone, 14-désoxypostérone) [B, phase 1] (PMID 37057316). Biodisponibilité : non chiffrée dans le résumé relu ; après épinards (≈ 950 g), seuls 1,4 % de l'ecdystérone ingérée (parent + 2 métabolites) sont retrouvés dans l'urine, indice d'une faible excrétion urinaire (n = 8) [B] (PMID 37161586).
 
-## Preuves par indication (avec tags)
+## Preuves par indication
 | Contexte | Résultat | Preuve |
 |---|---|---|
 | Hommes jeunes, musculation, 10 semaines (n = 46) | gain de masse musculaire et de développé couché 1RM significativement supérieur dans les groupes ecdystérone ; pas de hausse des marqueurs hépatiques ou rénaux ; absence de stéroïdes interdits contrôlée dans le produit (PMID 31123801). Taille d'effet et doses : non lisibles dans le résumé (texte intégral non consulté) ; indexé « Controlled Clinical Trial » et « Double-Blind Method » par PubMed | [B, essai contrôlé unique n=46] |

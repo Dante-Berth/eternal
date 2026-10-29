@@ -37,7 +37,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 Sans objet (règle 7 : pas de posologie). Les essais utilisent des cures intraveineuses d'un produit pharmaceutique à usage hospitalier ; la voie, les volumes et la durée varient d'un essai à l'autre (PMID 31710397) et ne sont pas détaillés ici.
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **France** : ni cérébrolysine ni cortexine dans la base publique des médicaments (BDPM, téléchargés le 2026-10-14). Le produit n'a donc ni AMM ni circuit d'accès connu en France ; l'ANSM ne les cite pas nommément dans sa mise en garde sur les « peptides » vendus en ligne (ANSM, 2026-07-02 mise à jour 2026-08-31, consultée le 2026-10-14), dont le message général (« Ces produits n'ont pas été évalués par les autorités de santé et ne sont pas autorisés ») vaut pour tout achat en ligne hors circuit.
 - **Autres pays** : médicament utilisé en AVC aigu en Russie, Europe de l'Est, Chine et Asie, selon la Cochrane (PMID 37818733). Détail par pays : non consulté [?]. Le fabricant actuel et son ancien nom (Ebewe) sont à vérifier auprès d'une autorité [?].
 - **AMA** : ni l'un ni l'autre n'est cité dans la Liste 2026 ; la classe S0 ne vise que les substances sans approbation dans aucun pays, ce qui n'est pas le cas de la cérébrolysine ; aucune des deux n'est nommée dans le texte de la Liste 2026 (PDF WADA, consulté le 2026-10-14) ; l'approbation de la cortexine dans un pays n'ayant pas été vérifiée, son classement S0 ou non reste indéterminé [?].

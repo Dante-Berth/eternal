@@ -12,7 +12,7 @@ sources_verifiees: partielle
 
 Périmètre : thyroïdite de Hashimoto, polyarthrite rhumatoïde (PR), lupus érythémateux systémique (LES). Ces maladies ont une forte part génétique et hormonale non modifiable (la PR est 3 fois plus fréquente chez la femme selon ameli, voir Statut réglementaire). La question utile : que peut-on réellement changer, et qu'est-ce qui est vendu sans preuve ?
 
-## TL;DR (5 lignes max)
+## TL;DR
 - **Seul facteur modifiable solidement associé : le tabac.** PR : RR 1,26 dès 1 à 10 paquets-années, 1,94 à 21-30, plateau ~2 au-delà [A, observationnel] (PMID 24594022) ; LES : fumeur actuel OR 1,50 (1,09-2,08) et 1,56 (1,26-1,95), ex-fumeur sans excès net [A, observationnel] (PMID 15022327, 26188616). Association, pas essai randomisé.
 - **Vitamine D 2000 UI/j, 5,3 ans (VITAL, n=25 871)** : maladies auto-immunes confirmées HR 0,78 (0,61-0,99 ; P=0,05) ; oméga-3 1 g/j HR 0,85 (0,67-1,08), non significatif [B, ECR unique n=25871] (PMID 35082139). Résultat limite, population ≥ 50 ans, non répliqué ici [?].
 - **Aucun régime « anti-inflammatoire » ne traite ni ne prévient ces maladies** : dans la PR, -0,9 cm de douleur sur 10 cm, 7 ECR à risque de biais élevé, certitude très faible [A, très faible certitude] (PMID 34959772).

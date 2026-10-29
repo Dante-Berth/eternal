@@ -46,7 +46,7 @@ Limite : VITAL a testé 2000 UI/j sur 5,3 ans chez des sujets ≥ 50 ans (hommes
 - Repères réglementaires : valeur nutritionnelle de référence de l'étiquetage 5 µg (200 UI) (règlement (UE) n° 1169/2011, annexe XIII, relevé via recherche web, texte officiel non rouvert [?]) ; limite supérieure de sécurité 100 µg/j (4000 UI) chez l'adulte ; dose journalière maximale proposée dans les compléments en France : 50 µg/j (adulte), 25 µg/j (≤ 10 ans) (ANSES, avis saisine n° 2023-SA-0165 du 2024-07-31, projet d'arrêté, consulté le 2026-10-06 ; non confirmé que l'arrêté du 9 mai 2006 ait été modifié [?]).
 - Vendues : ampoules et compléments de 1000 à plusieurs milliers d'UI : gamme de marché non relevée dans cette fiche [?].
 
-## Formes disponibles (topique, oral, injectable) et statut de chacune
+## Formes disponibles et statut
 - **Complément alimentaire** (gouttes, capsules, sprays) : cholécalciférol (D3) ou ergocalciférol (D2) ; statut : voir ci-dessus.
 - **Médicament** : des spécialités à base de vitamine D existent (ampoules, flacons), sur prescription ou non selon la présentation ; liste, statut et remboursement non vérifiés sur la BDPM [?].
 - Comparaison D2 vs D3, formes en spray : non étudiée ici [?]. Calcifédiol vs D3 : voir tableau (PMID 39385006) ; statut du calcifédiol en France non vérifié [?].
@@ -65,7 +65,7 @@ Limite : VITAL a testé 2000 UI/j sur 5,3 ans chez des sujets ≥ 50 ans (hommes
 - **« Protège du cancer et du cœur »** : [B, ECR unique n=25871] non démontré (PMID 30415629).
 - **« 4000-6000 UI/j pour un taux 40-70 ng/mL »** : proposition d'une revue narrative d'auteurs plaidant pour des seuils élevés (PMID 39861407) ; aucun ECR de ce travail ne démontre un bénéfice clinique à ces doses [?].
 
-## Produits notables (liens vers /produits)
+## Produits notables
 - [Uvedose 100 000 UI](../produits/uvedose-100000-ui.md) : médicament sur ordonnance, remboursé à 65 %, ≈ 0,8 €/mois.
 - [Vitamine D3 Nutri&Co (gouttes)](../produits/vitamine-d3-nutri-and-co-lanoline.md) : complément, 1 000 UI par goutte, ≈ 1 €/mois.
 - [Zymad 10 000 UI/ml (gouttes)](../produits/zymad-vitamine-d3.md) : médicament remboursé à 65 %, 300 UI par goutte, ≈ 0,8 €/mois.

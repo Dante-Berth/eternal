@@ -64,7 +64,7 @@ Le sommeil est auto-déclaré dans ces cohortes ; une durée longue peut reflét
 - Aide à l'arrêt des Z-drugs/benzodiazépines par TCC-I : pas de preuve de certitude élevée sur l'arrêt complet ; réduction de dose possible (3 petits essais) [A, faible certitude] (PMID 42751933).
 - Durée de la TCC-I, moments de la journée : non couverts [?]. Mélatonine : voir [melatonine.md](../complements/actifs/melatonine.md) (jet lag [A] ; insomnie : effet petit, environ 7 min d'endormissement gagnées, inférieur aux hypnotiques [A] ; retard de phase [B] ; « anti-âge » sans donnée humaine [?]).
 
-## Formes et statut
+## Formes disponibles et statut
 Hygiène du sommeil, TCC de l'insomnie, mélatonine, hypnotiques : TCC-I documentée ci-dessus ; mélatonine : complément sous 2 mg/j, médicament sur ordonnance à 2 mg LP (voir [melatonine.md](../complements/actifs/melatonine.md)) ; autres hypnotiques non couverts [?]. Statut réglementaire des hypnotiques (liste I/II, ANSM) : non vérifié [?].
 
 ## Sécurité

@@ -31,7 +31,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 Concentrations des essais : non données dans les résumés [?]. Produits vendus : concentration le plus souvent non déclarée ; un produit contenant du SNAP-8 n'est pas une source de la dose étudiée.
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **Topique cosmétique** : ingrédient INCI « Acetyl Octapeptide-3 ». CosIng : « ACETYL OCTAPEPTIDE-3 », fonctions « HUMECTANT » et « SKIN CONDITIONING », aucune annexe ni restriction de concentration listée (CosIng, API publique, consulté le 2026-10-14). Présence dans des produits vendus en France : non relevée pour cette fiche [?].
 - **Micro-aiguilles dissolvantes** : dispositifs cosmétiques/esthétiques ; statut précis (cosmétique ou dispositif médical) : non consulté [?].
 - **Injectable** : aucune autorisation ; pas d'usage à envisager (règle 7).
@@ -41,7 +41,7 @@ Concentrations des essais : non données dans les résumés [?]. Produits vendus
 - Peptides cosmétiques en général : irritation et allergie possibles (conservateurs, parfums de la formule) ; test sur une petite zone. Grossesse : aucune donnée trouvée [?].
 - Association avec les acides forts, la vitamine C pure : voir [GHK-Cu](ghk-cu.md) et [AHA et BHA](../../peau/actifs/aha-bha.md) ; incompatibilités propres au SNAP-8 : aucune donnée trouvée [?].
 
-## Produits notables (liens vers /produits)
+## Produits notables
 Aucun produit du dépôt ne contient d'acétyl octapeptide-3 d'après les fiches produit actuelles. Comparaison la plus proche : [The Ordinary Argireline Solution 10 %](../produits/the-ordinary-argireline-solution-10.md).
 
 ## Sources

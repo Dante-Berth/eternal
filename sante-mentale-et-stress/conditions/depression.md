@@ -12,7 +12,7 @@ sources_verifiees: partielle
 
 Périmètre : épisode dépressif caractérisé (EDC) de l'adulte, hors dépression bipolaire, de l'enfant et du post-partum (cités seulement quand une source les mélange). Pas de dose de médicament ici : le choix de la molécule, de la durée et de l'arrêt se fait avec un médecin.
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Tous les antidépresseurs battent le placebo (OR de réponse de 1,37 à 2,13 ; 522 essais, 116 477 patients) [A, certitude modérée à très faible] (PMID 29477251), mais l'écart moyen est petit : −1,94 point d'échelle de Hamilton pour les ISRS, sous le seuil de pertinence clinique de 3 points fixé par les auteurs, avec des essais tous à haut risque de biais [A, contesté] (PMID 28178949).
 - Psychothérapie (TCC, activation comportementale) et exercice font au moins jeu égal avec les médicaments dans les comparaisons directes, sur des essais petits ou ouverts [A, faible certitude] (PMID 27717254, 24026850, 38355154).
 - Pour les formes résistantes : eskétamine nasale (remboursée sous conditions strictes, ASMR V), stimulation magnétique transcrânienne (efficace face au placebo en méta-analyse en réseau, non remboursée en France), psilocybine (non autorisée, essais prometteurs mais courts et difficiles à aveugler).

@@ -31,7 +31,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 Concentrations de l'essai multi-actifs : non données dans le résumé lu [?]. Teneurs des produits du commerce : généralement non déclarées ; à vérifier sur chaque fiche produit.
 
-## Formes disponibles (topique, oral, injectable) et statut de chacune
+## Formes disponibles et statut
 - Ingrédient cosmétique (INCI) présent dans des sérums et crèmes vendus en France. CosIng et restrictions UE : non consultés [?]. Pas de forme médicamenteuse ni injectable.
 
 ## Sécurité, interactions, incompatibilités
@@ -41,7 +41,7 @@ Concentrations de l'essai multi-actifs : non données dans le résumé lu [?]. T
 - « Effet botox en crème / venin de serpent » : rien d'étayé chez l'humain ; l'effet relaxant de l'[acétyl hexapeptide-8](acetyl-hexapeptide-8.md), le plus étudié des peptides « botox-like », est lui-même faible et non comparé à la toxine.
 - « Prouvé cliniquement » : les essais cités par les marques portent sur des formules complètes, pas sur le peptide.
 
-## Produits notables (liens vers /produits)
+## Produits notables
 Aucune fiche produit à ce jour.
 
 Voir aussi : [acétyl hexapeptide-8 (Argireline)](acetyl-hexapeptide-8.md), [palmitoyl pentapeptide-4 (Matrixyl)](palmitoyl-pentapeptide-4.md), [toxine botulique](../../peau/actes/toxine-botulique.md).

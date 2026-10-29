@@ -33,7 +33,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 Sans objet (règle 7 : pas de posologie). Formes vendues en ligne, teneur réelle et pureté inconnues sans analyse.
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - Autorisation en Russie sous forme de gouttes nasales ou d'injection : annoncée dans la littérature russe, non vérifiée par une source officielle [?]. Aucune autorisation en France ou dans l'UE trouvée ; ANSM, BDPM, EMA : non consultées pour ces molécules [?]. La page ANSM sur les « peptides » vendus en ligne (2026-08-31, consultée le 2026-10-11) ne cite pas Selank ni Semax.
 - AMA : non recherché [?].
 

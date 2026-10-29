@@ -36,7 +36,7 @@ Non extrait des sources lues ; je n'affirme aucun mécanisme (vasculaire, inflam
 | Vitamines B après AVC | SMD −0,40 (IC −0,72 à −0,08), que les auteurs résument pourtant comme « aucun effet » (PMID 40355028) | [A], population AVC seulement |
 | Protéines-énergie après AVC | SMD +0,62 (PMID 40355028) | [A], population AVC seulement |
 
-## Doses étudiées vs vendues
+## Concentrations étudiées vs concentrations vendues
 Cacao : ≥500 mg de flavanols/jour dans les sous-groupes efficaces (PMID 42641106) ; **la plupart des chocolats du commerce n'indiquent pas leur teneur en flavanols** et leur teneur réelle est non vérifiée [?]. Chocolat noir ≠ extrait de cacao standardisé de COSMOS (500 mg flavanols).
 
 ## Que manger concrètement (ce que les données autorisent)
@@ -47,7 +47,7 @@ Pas de liste « top aliments » : aucun essai ne prouve qu'un aliment précis pr
 - cacao riche en flavanols : option, effet modeste [A].
 Quantités de portions, jeûne, régime cétogène, baies, curcuma, etc. : non étudiés ici [?].
 
-## Formes et statut
+## Formes disponibles et statut
 Aliments libres. Multivitamines : compléments alimentaires. Statut AMA : non concerné pour ces aliments (non vérifié pour tous les compléments) [?].
 
 ## Sécurité, interactions

@@ -71,7 +71,7 @@ Revue narrative : adaptation (baisse des récepteurs de l'adénosine), toléranc
 - Interactions gène × consommation sur la cognition (cohorte) [B] (doi:10.1177/02698811241303601).
 - Tests génétiques grand public pour « doser sa caféine » : aucune validation clinique trouvée [?].
 
-## Concentrations (doses) étudiées vs vendues
+## Concentrations étudiées vs concentrations vendues
 - Étudié : 3 mg/kg (≈ 210 mg pour 70 kg) en sport ; 3–6 mg/kg pour les études sommeil.
 - Café 250 mL ≈ 107 mg ; pré-workout standard ≈ 217,5 mg (valeurs retenues dans la méta-analyse, doi:10.1016/j.smrv.2023.101764).
 - **Vendu en France (compléments)** : la portion journalière recommandée ne doit pas dépasser **200 mg** (arrêté du 26 septembre 2016, annexe I, Légifrance, consulté le 2026-10-06).

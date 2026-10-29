@@ -44,7 +44,7 @@ La série japonaise de 18 918 hommes (finastéride + minoxidil + injections d'un
 - Ex vivo : effet de l'AHK-Cu entre 10⁻¹² et 10⁻⁹ M (PMID 17703734) [D] ; aucune correspondance établie avec un % cosmétique.
 - Vendu : « 1 % de peptides de cuivre » (The Ordinary, sans préciser s'il s'agit du peptide pur ou d'une solution commerciale), « 2 % de peptide de cuivre » dans un complexe à 9 % de peptides (Nooance, consulté le 2026-10-06). Aucune étude ne relie ces % à un résultat clinique [?].
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **Topique cosmétique** : ingrédient INCI « Copper Tripeptide-1 » utilisé dans des cosmétiques vendus en France (étiquettes des produits ci-dessous). La fiche CosIng (base UE) reste inaccessible depuis cette session (page en JavaScript, API refusée, nouvel essai le 2026-10-06) : fonctions et éventuelles restrictions à vérifier à la main [?].
 - **Injectable** : l'ANSM cite le « GHK-Cu » parmi les « produits proposés sans autorisation des autorités sanitaires » ; « Ces produits n'ont pas été évalués par les autorités de santé et ne sont pas autorisés » (ANSM, actualité du 2026-07-02 mise à jour le 2026-08-31, consultée le 2026-10-03). Règle 7 : pas de détail sur cet usage.
 - **AMA** : GHK et peptides de cuivre ne sont pas nommés dans la Liste des interdictions 2026 (décret n° 2025-1226 du 15 décembre 2025, Légifrance, consulté le 2026-10-03). Un usage injecté pourrait relever de la clause générale S0 (substances sans autorisation thérapeutique) : à faire confirmer par l'AFLD.

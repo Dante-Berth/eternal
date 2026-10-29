@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Maladie cœliaque et intolérances : quand dépister
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Prévalence australienne estimée : 1,2 % chez l'homme adulte, 1,9 % chez la femme ; le diagnostic précoce vise à éviter carences et cancers digestifs ; la recherche active (« case finding ») est jugée appropriée dans les groupes à haut risque [B] (PMID 28814219).
 - Dépistage : IgA totales + anticorps anti-transglutaminase (TGA-IgA) ; diagnostic sans biopsie chez l'enfant si TGA-IgA ≥ 10 × la limite supérieure et EMA positifs [B, recommandation ESPGHAN 2020] (PMID 31568151). Chez l'adulte, biopsie duodénale sous régime contenant du gluten (PMID 28814219).
 - Ne pas démarrer un régime sans gluten avant le test : le diagnostic exige une exposition au gluten (PMID 28814219).

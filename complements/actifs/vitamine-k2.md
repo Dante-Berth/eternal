@@ -39,7 +39,7 @@ Voir [ostéoporose et densité osseuse](../../longevite/conditions/osteoporose-e
 - Doses des essais osseux (MK-4 japonais, MK-7 européens) : non extraites ici [?]. Dans l'analyse glycémique, un sous-groupe ≤ 90 mg de MK-7 sur moins de 12 semaines montre des effets « négligeables » sur plusieurs critères (PMID 40054729) : ne pas en déduire une dose.
 - Teneurs des produits français : non relevées [?].
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - MK-4 (forme médicament au Japon), MK-7 (extrait de natto, forme la plus vendue en complément en Europe), K1 (phylloquinone, alimentaire). Statut réglementaire en France (plafonds, allégations), statut du MK-4 : non consultés [?]. AMA : non recherché [?].
 
 ## Sécurité, interactions, incompatibilités

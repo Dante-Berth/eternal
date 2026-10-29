@@ -34,7 +34,7 @@ Contexte placebo : dans une méta-analyse de 8 ECR sur la dysfonction sexuelle f
 ## Concentrations étudiées vs concentrations vendues
 Sans objet (règle 7 : pas de posologie). Le contenu réel d'un flacon de mélanotan acheté en ligne est inconnu sans analyse.
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **Afamélanotide (Scenesse), implant** : autorisé dans l'UE depuis le 22 décembre 2014, « circonstances exceptionnelles », pour la prévention de la phototoxicité de l'EPP chez l'adulte ; demande d'extension aux adolescents retirée le 24 avril 2024 (EMA, page EPAR et actualités, consultées le 2026-10-11).
 - **Brémélanotide (Vyleesi)** : approuvé par la FDA en 2019 (source secondaire MDedge ; FDA non consultée). UE : aucune AMM trouvée ; base EMA non consultée directement [?].
 - **Mélanotan I et II vendus en ligne** : produits non autorisés. La page de l'ANSM sur les « peptides » vendus en ligne (publiée le 2026-07-02, mise à jour le 2026-08-31, consultée le 2026-10-11) **ne cite pas** ces molécules nommément (elle cite rétatrutide, BP180, TB500, GH, GHK-Cu, BPC-157, NAD+) ; la logique « produits proposés sans autorisation » s'applique sans doute, mais l'ANSM ne l'écrit pas à propos du mélanotan dans la page lue.

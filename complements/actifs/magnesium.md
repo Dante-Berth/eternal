@@ -38,7 +38,7 @@ Cofacteur d'enzymes impliquées dans l'énergie, la contraction musculaire et l'
 - Repères officiels : valeur nutritionnelle de référence (étiquetage) 375 mg/j (règlement (UE) n° 1169/2011, annexe XIII, relevé indirectement, texte non rouvert [?]) ; limite supérieure de sécurité 250 mg/j de magnésium apporté par des compléments ou l'enrichissement, pas par l'alimentation (ANSES, avis saisine n° 2023-SA-0165 du 2024-07-31, consulté le 2026-10-06) ; dose journalière maximale proposée dans les compléments pour l'adulte : 360 mg (projet d'arrêté, même avis), au-dessus de la limite de 250 mg, avec une comparaison jugée impossible faute de données par l'ANSES. Lecture : les doses des ECR (médiane 365 mg) dépassent la limite de sécurité de 250 mg qui concerne les sels dissociables (chiffre ANSES).
 - Vendues : dosages et formes (bisglycinate, citrate, oxyde, marin, thréonate) : comparaison de biodisponibilité non vérifiée ici [?].
 
-## Formes disponibles (topique, oral, injectable) et statut de chacune
+## Formes disponibles et statut
 - **Complément alimentaire** oral : statut ci-dessus ; la composition et les formes autorisées en France n'ont pas été revérifiées (arrêté du 9 mai 2006) [?].
 - **Médicament** (spécialités à base de magnésium) : non vérifié sur la BDPM [?].
 - Injectable (hospitalier), topique (« huile de magnésium ») : non étudiés ici [?].
@@ -56,7 +56,7 @@ Cofacteur d'enzymes impliquées dans l'énergie, la contraction musculaire et l'
 - **« Pour mieux dormir »** : [A, très faible certitude] petit signal chez l'âgé insomniaque, aucun chez le jeune adulte sain étudié dans ces sources [?] (PMID 33865376).
 - **« Meilleure absorption de la forme X »** : non démontrée ici [?].
 
-## Produits notables (liens vers /produits)
+## Produits notables
 - [Magnésium bisglycinate, malate et liposomé — Nutri&Co](../produits/magnesium-nutri-and-co-bisglycinate-malate-liposome.md) : mélange de trois formes, 300 mg pour 3 gélules, ≈ 10-15 €/mois ; comparaison avec un citrate dans la fiche.
 
 Voir aussi : [Tension artérielle](../../cardio-metabolique/conditions/tension-arterielle.md).

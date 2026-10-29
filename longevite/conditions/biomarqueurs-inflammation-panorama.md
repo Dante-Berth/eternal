@@ -65,7 +65,7 @@ Aucune de ces baisses n'est démontrée comme réduisant les événements en deh
 4. Ne pas payer IL-6, GlycA, GDF-15, suPAR pour guider une décision.
 5. Les facteurs causaux restent prioritaires : [ApoB](../../cardio-metabolique/conditions/biomarqueur-apob.md), tension, glycémie.
 
-## Statut réglementaire
+## Statut réglementaire (France/UE)
 Les dosages courants (CRP, ferritine, albumine, VS, NFS) sont des examens de biologie médicale ; remboursement et cotation exacts non consultés [?]. Pour GlycA, GDF-15, suPAR : voir la [fiche dédiée](biomarqueurs-inflammation-emergents-glyca-gdf15-supar.md) (non consulté [?]).
 
 ## Erreurs fréquentes

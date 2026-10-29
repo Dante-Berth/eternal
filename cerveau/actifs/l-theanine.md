@@ -49,7 +49,7 @@ Mémoire : [?] aucun résultat robuste récupéré. Revue de 2026 : amélioratio
 ### Performance physique
 Seule : [?] aucun ECR de théanine seule trouvé sur la force ou l'endurance. Avec caféine : voir [caféine](cafeine.md) (essai de lutteurs, n petit).
 
-## Concentrations (doses) étudiées vs vendues
+## Concentrations étudiées vs concentrations vendues
 - **Étudié** : 200 mg/j (Hidese, essai sur 4 semaines), 250 mg (ECR aigu, 8 semaines en ouvert), 100–400 mg/j selon les revues ; en association avec 150 mg de caféine dans l'essai de Haskell ; 3 mg/kg chez les sportifs.
 - **Ratio de thé** : une tasse de thé contient bien moins de théanine que ces doses ; teneurs par tasse [?] non sourcées dans cette fiche.
 - **Vendu** : dosage des gélules du marché (souvent 100–400 mg) : [?] non relevé ; aucune fiche produit consultée.

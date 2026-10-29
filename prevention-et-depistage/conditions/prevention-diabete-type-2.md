@@ -12,7 +12,7 @@ sources_verifiees: partielle
 
 Fiche-synthèse. Le détail (définitions, HbA1c, DPP, Da Qing, metformine, mesures) est dans [glycémie et prédiabète](../../cardio-metabolique/conditions/glycemie-et-prediabete.md), qui fait foi. Cette fiche ajoute : la lecture d'ensemble des essais de prévention, la durabilité, les incrétines (tirzepatide) et les liens avec la prévention CV et rénale.
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Le mode de vie encadré et la perte de poids réduisent l'incidence du diabète chez les personnes à haut risque : -39 % (RR 0,61) en fin d'intervention sur 19 essais, -28 % (RR 0,72) après 7 ans de suivi [A] (PMID 29114778).
 - Les médicaments (metformine, etc.) agissent pendant le traitement : RR 0,64, puis RR 0,95 après arrêt, donc un retard plus qu'une prévention durable [A] (PMID 29114778).
 - La baisse du diabète ne s'est pas traduite par moins de décès dans une méta-analyse de 11 essais : mortalité CV RR 0,99, toutes causes RR 0,93 (0,85-1,03) [A, certitude modérée] (PMID 36318674). Seul Da Qing montre un signal à 23-30 ans [B] (voir la fiche glycémie).

@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Audition, perte auditive et acouphènes
 
-## TL;DR (5 lignes max)
+## TL;DR
 - 1,57 milliard de personnes (20,3 %) avaient une perte auditive en 2019, 62,1 % d'entre elles avaient plus de 50 ans ; 2,45 milliards attendus en 2050 [A, modélisation d'enquêtes] (PMID 33714390).
 - Les appareils auditifs améliorent nettement la qualité de vie liée à l'audition et l'écoute (SMD −1,25 et −1,28) en perte légère à modérée [A, certitude modérée] (PMID 42644645). Leur effet sur la cognition n'est pas démontré en essai : ACHIEVE est négatif sur le critère principal [B, ECR unique n=977] (PMID 37478886).
 - Aucun médicament ni complément n'a prouvé qu'il soulage les acouphènes (ginkgo : Cochrane, preuve très incertaine) ; la TCC est la seule prise en charge avec effet démontré sur la gêne [A, certitude faible à modérée] (PMID 36383762, 31912887).
@@ -118,7 +118,7 @@ sources_verifiees: partielle
 - Consultation programmée : gêne en milieu bruyant, acouphène persistant. Seuil de chronicité : 6 mois pour la HAS (3 mois si l'on considère l'acouphène comme une maladie chronique) ; la HAS cible le médecin généraliste comme premier recours.
 - Hors périmètre de la fiche : seuls la perte auditive de l'adulte et les acouphènes sont traités ; enfant, otite, otospongiose, maladie de Ménière et cause rétrocochléaire ne sont pas étudiés ici.
 
-## Statuts réglementaires en France
+## Statut réglementaire (France/UE)
 | Élément | Statut | Source |
 |---|---|---|
 | Appareils auditifs de classe I | dispositif médical, prix limite de vente 950 € par oreille, remboursement 60 % sur base 400 € + complémentaire | ameli, consulté le 2026-10-08 |

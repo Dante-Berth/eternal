@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # ApoB, LDL-C et statines
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Le LDL est une **cause** d'athérosclérose (génétique, cohortes, essais concordants) et le bénéfice suit la baisse absolue de LDL-C, sans seuil observé [A] (PMID 28444290, 21067804).
 - Statines : -22 % d'événements vasculaires majeurs par mmol/L de LDL-C en moins, -10 % de mortalité totale par mmol/L, y compris à faible risque et après 75 ans [A] (PMID 21067804, 22607822, 33186535).
 - Effets indésirables : sur 123 940 patients en double aveugle, >90 % des plaintes musculaires sous statine ne sont pas dues à la statine ; diabète : +9 % de risque relatif, 1 cas de plus pour 255 traités sur 4 ans [A] (PMID 36049498, 20167359).

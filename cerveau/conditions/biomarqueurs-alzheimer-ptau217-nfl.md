@@ -47,7 +47,7 @@ Une revue (PMID 37220625) résume que p-tau217 a montré la meilleure précision
 ## Que faire d'un résultat anormal
 Pas d'auto-interprétation. Un résultat positif en dehors d'un bilan cognitif ne fait pas un diagnostic. Les options (confirmation par TEP/LCR, traitements anti-amyloïdes éventuels, essais) relèvent d'un spécialiste ; statut et éligibilité de ces traitements en France : non recherchés [?]. Leviers de réduction du risque de déclin : [exercice, entraînement cognitif, alimentation](declin-cognitif-et-neurodegenerescence.md).
 
-## Statut en France
+## Statut réglementaire (France/UE)
 Tests réalisés en laboratoire spécialisé ou à l'étranger. Autorisation (marquage CE / IVDR), remboursement, disponibilité en France : non consultés [?]. Les offres directes au consommateur ne sont pas évaluées : [?].
 
 ## Erreurs fréquentes

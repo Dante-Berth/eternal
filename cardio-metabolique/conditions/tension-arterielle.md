@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Hypertension artérielle (tension)
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Abaisser la tension par médicaments réduit les événements cardiovasculaires de façon proportionnelle à la baisse : −10 mmHg de systolique = −20 % d'événements majeurs, −13 % de mortalité toutes causes [A] (PMID 26724178). Le bénéfice est le même avec ou sans maladie cardiovasculaire préalable, y compris à tension « normale-haute » [A] (PMID 33933205).
 - Cible : la HAS (2016) vise 130-139 / < 90 mmHg ; l'ESC 2024 vise une systolique de 120-129 si le traitement est bien toléré. Les deux grands essais de cible intensive (SPRINT, ESPRIT) montrent moins d'événements à < 120 qu'à < 140, au prix de plus de syncopes et d'effets indésirables [B, ECR unique n=9 361 et n=11 255] (PMID 34010531, 38945140).
 - Les leviers non médicamenteux ont chacun un effet de l'ordre de 2 à 8 mmHg (sel, perte de poids, exercice, alcool chez le gros buveur) [A], sans essai de morbi-mortalité sauf les substituts de sel [B, ECR unique n=20 995].
@@ -73,7 +73,7 @@ Lecture : le nombre de patients à traiter pour éviter un événement est de l'
 - Technique retenue dans le rapport HAS 2016 : appareil validé, au bras plutôt qu'au poignet, brassard adapté à la corpulence, au moins deux mesures à 1-2 minutes d'intervalle, assis, brassard à hauteur du cœur. Le détail du protocole en jours consécutifs n'a pas été relu ici [?].
 - L'automesure améliore la systolique à 6 mois mais plus à 12 mois par rapport aux soins habituels, d'après la revue américaine de 2017 (pas de bénéfice démontré sur la morbi-mortalité) [A, faible certitude] (PMID 30354656).
 
-## Statuts réglementaires en France
+## Statut réglementaire (France/UE)
 Sources : BDPM (base-donnees-publique.medicaments.gouv.fr), fiches de spécialités consultées via recherche le 2026-10-08 ; seules certaines spécialités ont été relevées, le classement de chaque marque peut différer.
 - Ramipril (IEC), amlodipine (inhibiteur calcique), bisoprolol (bêtabloquant), losartan (sartan) et associations avec l'hydrochlorothiazide : liste I, sur ordonnance. Certaines spécialités de bisoprolol ajoutent une prescription initiale réservée à des spécialistes (insuffisance cardiaque).
 - Indapamide seul (1,5 mg LP, 2,5 mg) : liste II, sur ordonnance. L'association indapamide-amlodipine relevée (Natrixam) : liste I.

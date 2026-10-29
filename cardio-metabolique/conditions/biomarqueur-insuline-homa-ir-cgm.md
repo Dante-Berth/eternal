@@ -49,7 +49,7 @@ Lecture : association probable avec le risque, mais (1) population, dosage et se
 ## Que faire d'un HOMA-IR élevé
 Les leviers à preuve sont ceux du syndrome métabolique et du prédiabète, pas un « traitement de l'insuline » : perte de poids, activité physique, alimentation, puis avis médical pour les médicaments. Détail et preuves : [glycémie et prédiabète](glycemie-et-prediabete.md), [exercice physique](../../mode-de-vie/exercice-physique.md), [alimentation](../../mode-de-vie/alimentation.md), [metformine](../../longevite/actifs/metformine.md), [sémaglutide et GLP-1](../../longevite/actifs/semaglutide-et-glp1.md). Pas de schéma ici.
 
-## Statut en France
+## Statut réglementaire (France/UE)
 Insuline à jeun : examen de biologie médicale sur prescription. Cotation NABM, prix et remboursement : non retrouvés dans les sources officielles consultées [?]. Aucun statut AMA pertinent (examen).
 
 ## Erreurs fréquentes

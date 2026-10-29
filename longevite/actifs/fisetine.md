@@ -21,7 +21,7 @@ sources_verifiees: partielle
 - Hypothèse « hit-and-run » : une prise brève élimine les cellules sénescentes qui sécrètent des facteurs inflammatoires (SASP). Dans l'étude fondatrice, la fisétine était la plus puissante de 10 flavonoïdes pour tuer des fibroblastes sénescents en culture ; elle réduisait des marqueurs de sénescence chez la souris (progéroïde et âgée) et dans des explants de tissu adipeux humain [C] chez la souris, [D] en culture (PMID 30279143).
 - Ce qui est démontré chez l'humain pour un sénolytique, c'est D + quercétine (dasatinib, un médicament anticancéreux) sur le tissu adipeux, 9 patients, sans groupe contrôle : voir [quercétine](../../complements/actifs/quercetine.md). Rien d'équivalent pour la fisétine seule dans les sources lues [?].
 
-## Preuves par indication (avec tags)
+## Preuves par indication
 | Contexte | Résultat | Preuve |
 |---|---|---|
 | Durée de vie, souris C57/progéroïdes (étude fondatrice) | amélioration de l'homéostasie tissulaire, baisse de la pathologie liée à l'âge, médiane et maximum de survie augmentés en traitement tardif (PMID 30279143) | [C] |

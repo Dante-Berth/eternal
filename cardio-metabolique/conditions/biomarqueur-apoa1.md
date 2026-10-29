@@ -41,7 +41,7 @@ Lecture : le rapport ApoB/ApoA-I est un outil de population, pas une cible indiv
 - Pas d'objectif d'ApoA-I validé. Les leviers sont ceux du risque global : tabac, poids, activité physique, glycémie, tension, LDL/ApoB ([exercice physique](../../mode-de-vie/exercice-physique.md), [alimentation](../../mode-de-vie/alimentation.md), [tabac et alcool](../../prevention-et-depistage/conditions/tabac-et-alcool.md)).
 - Effet de ces leviers sur l'ApoA-I elle-même : non extrait ici [?].
 
-## Statut en France
+## Statut réglementaire (France/UE)
 Examen de biologie médicale prescrit. Cotation NABM, prix, remboursement : non retrouvés [?].
 
 ## Erreurs fréquentes

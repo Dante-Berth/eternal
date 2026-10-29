@@ -50,7 +50,7 @@ Le vieillissement s'accompagne d'une inflammation de bas grade (« inflammaging 
 
 **Verdict** : les myokines sont une explication plausible et non un mécanisme prouvé. Les bénéfices anti-âge de l'exercice (force, VO2max, chutes, mortalité en cohorte) sont mesurés directement, voir [exercice-physique.md](../exercice-physique.md). Le muscle est aussi un tissu à préserver en soi (réserve fonctionnelle, métabolisme du glucose) : une part de l'effet n'a probablement rien à voir avec des molécules sécrétées [?]. Non recherché : SPARC, IL-15, apeline, GDF-15, FGF21 chez l'humain, effets d'un blocage de l'IL-6 sur les adaptations (un protocole d'essai chez des patients sous inhibiteurs d'IL-6 existe, PMID 37169504, sans résultat exploité ici).
 
-## Ce qui est vendu vs démontré (Mythes marketing démontés)
+## Mythes marketing démontés
 - **« Boostez votre irisine / vos myokines »** : l'irisine est présentée comme une hormone d'exercice qui brûle la graisse. Chez l'humain, ni le dosage ni le rôle ne sont consensuels (PMID 26008878, PMID 28211512). Tout produit, appareil ou protocole vendu « pour augmenter l'irisine » repose sur [M] et, au mieux, sur de la souris [C].
 - **Compléments « myokines » ou « exerkines »** : aucune étude humaine d'efficacité trouvée [?]. Statut non évalué ici.
 - **Dosages commerciaux** (tests sanguins d'irisine, BDNF) : le BDNF et l'irisine circulants ne sont pas des critères validés pour guider un traitement. Un taux élevé n'est pas un résultat de santé.
@@ -62,7 +62,7 @@ Le vieillissement s'accompagne d'une inflammation de bas grade (« inflammaging 
 - Le risque est indirect : remplacer un traitement ou un suivi par un « boost de myokines ».
 - Voir les contre-indications cardiaques et de reprise dans [exercice-physique.md](../exercice-physique.md) et [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md).
 
-## Quand consulter un médecin
+## Quand consulter
 Avant une reprise de l'exercice intense en cas de maladie cardiaque, diabète, âge avancé ou sédentarité longue ; devant un déclin cognitif (consulter plutôt que de chercher un « booster de BDNF ») ; avant d'acheter un « dosage de myokines » ou un complément à cette promesse.
 
 ## Sources

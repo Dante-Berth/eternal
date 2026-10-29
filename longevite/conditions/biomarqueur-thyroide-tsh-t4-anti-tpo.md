@@ -40,7 +40,7 @@ La TSH hypophysaire monte quand la thyroïde produit trop peu d'hormone ; la T4 
 - Chez une personne déjà traitée, une TSH trop basse peut signifier un surdosage : à réévaluer par le médecin (PMID 42768899).
 - Aucun complément « soutien thyroïdien » n'est démontré ici ; un cas de thyrotoxicose sous ashwagandha est signalé dans [ashwagandha](../../complements/actifs/ashwagandha.md).
 
-## Statut en France
+## Statut réglementaire (France/UE)
 Examen de biologie médicale prescrit. Les conditions d'inscription à la NABM ont été revues après l'avis HAS 2022 et sont décrites comme applicables depuis le 2024-09-10 (lettres de laboratoires, source secondaire ; texte officiel non ouvert). Cotation actuelle et prix : non retrouvés (les chiffres trouvés — code 1208, 28 B en 2017 — sont anciens) [?]. Lévothyroxine : médicament sur ordonnance (BDPM non consultée) [?].
 
 ## Erreurs fréquentes

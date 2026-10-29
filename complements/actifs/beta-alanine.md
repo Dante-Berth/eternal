@@ -34,7 +34,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 - Dose, durée (≥ 2 semaines dans l'essai sur les sprints) ; l'effet sur les sprints n'est pas modifié par la dose ni la durée (PMID 41971372). Doses exactes recommandées par les fabricants : à lire sur les étiquettes, non vérifiées ici [?].
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - Poudre, gélules, mélanges préentraînement (formes retard existantes : voir Sécurité).
 - **Statut France : complément alimentaire.** Les substances à but nutritionnel ou physiologique (SBNP) autres que celles de l'arrêté du 26 septembre 2016 (quatre substances seulement) relèvent de la liste DGCCRF des SBNP « éligibles à l'article 15 » du décret 2006-352 (123 SBNP, selon l'avis Anses 2023-SA-0216 du 24 décembre 2024, consulté le 2026-10-13). Un moteur de recherche indexe la bêta-alanine dans ce tableau (Table-SBNP.pdf, DGCCRF) mais le PDF a refusé le téléchargement (HTTP 403) : présence dans la liste et conditions d'emploi (dose maximale) non relues à la source (DGCCRF, consulté le 2026-10-13) [?].
 - **Allégations de santé UE : aucune autorisée.** Le registre de la Commission européenne liste 14 entrées « bêta-alanine » (performance, temps jusqu'à épuisement, stocks de carnosine), toutes « Non-authorised » faute de preuve suffisante d'après l'EFSA (EFSA Journal 2010;8(10):1729) (Registre UE des allégations nutritionnelles et de santé, version PDF générée le 2013-02-14, consulté le 2026-10-13). Même constat dans l'avis Anses 2014-SA-0008 du 7 novembre 2016 : l'allégation « performance physique » est refusée faute de preuve, celle sur les stocks de carnosine parce que cet effet n'est pas jugé bénéfique en soi (consulté le 2026-10-13). Ce registre date de 2013 : évolution ultérieure non vérifiée [?].
@@ -52,7 +52,7 @@ sources_verifiees: partielle
 - « Allégation validée » ou « prouvée par l'EFSA » : faux, les 14 allégations bêta-alanine examinées sont non autorisées dans l'UE (registre de la Commission, EFSA Journal 2010;8(10):1729).
 - « Synergie avec la créatine » : réseau de méta-analyse de 52 RCT, la créatine seule améliore sprint, saut et sprints répétés, la bêta-alanine seule donne des effets non significatifs ou propres à la tâche, et l'association n'apporte aucun bénéfice de plus que la créatine seule [A] (PMID 42384726).
 
-## Produits notables (liens vers /produits)
+## Produits notables
 - [Bêta-Alanine Carnosyn® en poudre Nutrimuscle](../produits/beta-alanine-carnosyn-nutrimuscle-poudre.md)
 
 Voir aussi : [carnosine et ansérine](carnosine-et-anserine.md) (le dipeptide lui-même, preuves cognitives et métaboliques), [créatine](creatine.md), [taurine](taurine.md), [L-carnitine](l-carnitine.md), [protéines](proteines.md).

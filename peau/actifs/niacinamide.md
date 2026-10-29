@@ -56,7 +56,7 @@ Limite générale : les deux essais majeurs durent 12 semaines, sans suivi aprè
 - **Grossesse / allaitement** : pas de donnée topique spécifique lue ; absence de signal dans le rapport CIR, mais données animales à fortes doses uniquement [C] (PMID 16596767). Avis médical conseillé [?].
 - **Autres** : données de cancérogenèse animale à très fortes doses orales ou combinées à des cancérogènes, jugées non pertinentes aux doses cosmétiques par le panel CIR [C] (PMID 16596767).
 
-## Produits notables (liens vers /produits)
+## Produits notables
 - [The Ordinary Niacinamide 10% + Zinc 1%](../produits/the-ordinary-niacinamide-10-zinc-1.md) : 5,59 à 6,00 € les 30 ml à 10 %, la formule la moins chère relevée ; aucun sérum à 4-5 % comparé ici.
 - Contexte routine : [protocole débutant](../protocoles/protocole-debutant.md) ; produit associé au rétinol : [La Roche-Posay Rétinol B3 sérum](../produits/la-roche-posay-retinol-b3-serum.md) (niacinamide + rétinol, doses non déclarées).
 

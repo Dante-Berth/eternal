@@ -33,7 +33,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 Sans objet (règle 7 : pas de posologie). La pureté et l'identité des flacons du marché gris sont inconnues sans analyse [?].
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **France** : aucune occurrence « FOXO4 » dans les fichiers CIS_bdpm et CIS_COMPO_bdpm de la base publique des médicaments (BDPM, téléchargés le 2026-10-14). Pas de nom dans la mise en garde ANSM sur les « peptides » vendus en ligne, dont le message général s'applique (« Ces produits n'ont pas été évalués par les autorités de santé et ne sont pas autorisés », ANSM, 2026-07-02 mise à jour 2026-08-31, consultée le 2026-10-14).
 - **AMA** : non cité nommément (recherche dans le texte de la Liste 2026 (PDF WADA, consulté le 2026-10-14) : aucune mention nominative) ; substance sans approbation, elle relève de S0 par la définition de la classe (l'AMA ne publie pas de classement nominatif).
 

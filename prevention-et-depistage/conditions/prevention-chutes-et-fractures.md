@@ -12,7 +12,7 @@ sources_verifiees: partielle
 
 Les fractures de fragilité (hanche, poignet, vertèbres) naissent de deux choses : un os fragile et une chute. Cette fiche traite le second maillon (la chute) et ce qui est démontré pour le réduire. Le premier maillon est dans [ostéoporose et densité osseuse](../../longevite/conditions/osteoporose-et-densite-osseuse.md) ; le muscle dans [sarcopénie](../../longevite/conditions/sarcopenie.md) ; l'exercice dans [équilibre, mobilité et prévention des chutes](../../mode-de-vie/sport/equilibre-mobilite-et-prevention-chutes.md) et [entraînement en résistance](../../mode-de-vie/sport/entrainement-en-resistance.md).
 
-## TL;DR (5 lignes max)
+## TL;DR
 - **L'exercice est le levier le mieux démontré** : Cochrane, 108 ECR, 23 407 personnes ≥ 60 ans à domicile : taux de chutes -23 % (RaR 0,77 ; 0,71-0,83), chuteurs -15 % (RR 0,85), certitude élevée ; fractures liées aux chutes RR 0,73 (0,56-0,95), certitude faible [A] (PMID 30703272).
 - **Vitamine D chez l'adulte non carencé : ni chutes ni fractures évitées** (81 ECR : chutes RR 0,97, fractures RR 1,00) [A] (PMID 30293909) ; voir [vitamine D](../../complements/actifs/vitamine-d.md).
 - **Interventions multifactorielles** : -16 % de chutes (IRR 0,84), pas de baisse significative des fractures (IRR 1,01) [A] (PMID 38833257) ; STRIDE (n=5 451, infirmières, soins primaires) : pas de baisse significative des blessures graves (HR 0,92 ; 0,80-1,06) [B, ECR unique] (PMID 32640131).

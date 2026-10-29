@@ -43,7 +43,7 @@ Comparaison avec la metformine ou une statine : non recherchée ici [?]. Les mé
 - Les méta-analyses regroupent des doses variées ; un effet atténué au-delà de 2 g/j est rapporté (PMID 30393248). Doses exactes par essai : non extraites ici [?].
 - Les compléments vendus varient en teneur (chlorhydrate de berbérine, extrait de Berberis, associations) ; la variabilité de qualité modifie l'exposition (PMID 42653808). Teneurs réelles de produits français : non relevées [?].
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - Gélules de chlorhydrate de berbérine ou d'extrait de plante, souvent associées (levure de riz rouge, chrome, etc.). Statut réglementaire en France (plantes autorisées en complément, arrêté, avis ANSES) : non consulté [?].
 - AMA : non recherché [?].
 

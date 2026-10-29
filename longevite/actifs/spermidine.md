@@ -21,7 +21,7 @@ sources_verifiees: partielle
 - Proposé : induction de l'autophagie et soutien de la fonction mitochondriale, d'après des modèles animaux [C] ; références animales non relues dans cette session [?].
 - Chez l'humain : l'effet sur l'autophagie n'est pas mesuré dans les essais retenus [?]. Les concentrations circulantes de polyamines sont fortement régulées : 40 mg/j de spermidine très pure pendant 28 jours n'a pas modifié substantiellement les polyamines sériques ou urinaires chez 37 hommes de 50 à 70 ans [B, ECR n=37] (PMID 39405978). Ce résultat remet en question l'idée qu'un apport oral fait monter les niveaux tissulaires.
 
-## Preuves par indication (avec tags)
+## Preuves par indication
 **Mortalité (observationnel)**
 - Cohorte Bruneck, 829 participants de 45 à 84 ans, 20 ans de suivi, 341 décès : mortalité toutes causes de 40,5 à 15,1 pour 1000 personnes-années du tiers inférieur au tiers supérieur d'apport ; HR 0,76 (IC95 0,67 à 0,86) par écart-type après ajustement, résultat répliqué dans une seconde cohorte (HR 0,71) [B, observationnel] (PMID 29955838). Limites : apport estimé par questionnaire alimentaire, confusion résiduelle (régime global, fibres, légumineuses) ; l'écart « équivalent à 5,7 ans d'âge » est un calcul statistique, pas un effet de supplément.
 

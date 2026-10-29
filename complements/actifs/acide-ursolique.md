@@ -20,7 +20,7 @@ sources_verifiees: partielle
 - Souris : augmentation de l'activité d'Akt dans le muscle, de la voie IGF-1, de la taille des fibres, de la graisse brune et de la dépense énergétique, avec moins d'obésité sous régime gras [C] (PMID 22745735). Découverte par criblage de signatures d'ARNm d'atrophie musculaire humaine (souris testées ensuite) [C] (PMID 21641545).
 - Chez l'humain, ce mécanisme n'est pas démontré ; les doses efficaces chez la souris (ajoutées au régime) ne sont pas transposables sans calcul de dose équivalente (non fait ici ; aucune étude humaine de correspondance trouvée).
 
-## Preuves par indication (avec tags)
+## Preuves par indication
 | Indication | Résultat | Preuve |
 |---|---|---|
 | Masse et force musculaires, hommes actifs | 22 hommes (UA n = 10, placebo n = 12), 400 mg/j, 8 semaines, 1,6 g/kg de protéines + musculation : prise de poids, de masse musculaire et de circonférence de cuisse comparables dans les 2 groupes, sans différence de force (PMID 32593524) | [B, ECR unique n=22] négatif |

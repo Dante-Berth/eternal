@@ -21,7 +21,7 @@ sources_verifiees: partielle
 ## Mécanisme
 - Action antibactérienne, anti-inflammatoire et inhibition de la mélanogenèse (tyrosinase) d'après la littérature de revue ; mécanisme précis non relu pour cette fiche [?].
 
-## Preuves par indication (cheveux, peau, cicatrisation…) avec tags
+## Preuves par indication
 | Indication | Résultat | Preuve |
 |---|---|---|
 | Rosacée papulo-pustuleuse | 20 ECR : érythème, lésions inflammatoires et succès thérapeutique améliorés vs véhicule à 12 semaines ; supérieur au métronidazole 0,75 % | [A] (PMID 37550898) |
@@ -36,7 +36,7 @@ sources_verifiees: partielle
 - Médicament : crème à 20 % (acné) ; gel ou mousse à 15 % utilisés dans les essais de rosacée (PMID 18561584, PMID 24416747, PMID 26244354 : titres vérifiés, résumés non relus). Formes cosmétiques en vente libre (teneurs plus faibles) : non relevées dans cette fiche [?].
 - Les essais comparent des formulations de médicament ; leurs résultats ne se transposent pas automatiquement à un cosmétique moins dosé [?].
 
-## Formes disponibles (topique, oral, injectable) et statut de chacune
+## Formes disponibles et statut
 - **Skinoren 20 % crème** : médicament sur ordonnance, liste I, indication « traitement local de l'acné vulgaire », prix libre, non remboursable, application 2 fois par jour, amélioration vers 4 semaines ; BDPM mise à jour le 2026-09-29 (consultée le 2026-10-12), notice du 2024-04-30.
 - **Gel 15 % (rosacée)** : statut en France non trouvé dans cette recherche (aucune entrée BDPM relevée) [?]. Le gel 15 % est le traitement étudié de la rosacée dans les essais.
 - Cosmétiques : composition INCI et concentration déclarée à vérifier produit par produit ; CosIng non consultée [?].
@@ -53,7 +53,7 @@ sources_verifiees: partielle
 - « Aussi efficace que le peroxyde de benzoyle contre l'acné » : plutôt moins efficace dans la Cochrane (RR 0,82) (PMID 32356369).
 - « Blanchit comme l'hydroquinone » : dans le mélasma, un résultat favorable à 20 % contre hydroquinone 2 % ; ce n'est pas une preuve pour un cosmétique plus faiblement dosé.
 
-## Produits notables (liens vers /produits)
+## Produits notables
 Aucune fiche produit à ce jour.
 
 Voir aussi : [niacinamide](niacinamide.md), [rétinoïdes](retinoides.md), [vitamine C](vitamine-c.md), [peelings](../actes/peelings.md).

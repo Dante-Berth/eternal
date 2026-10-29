@@ -9,7 +9,7 @@ derniere_maj:
 sources_verifiees: false
 ---
 # [Condition]
-## TL;DR (5 lignes max)
+## TL;DR
 ## Mécanismes
 ## Traitements classés par niveau de preuve
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |

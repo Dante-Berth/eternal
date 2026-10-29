@@ -39,7 +39,7 @@ Métabolite de la leucine produit naturellement par l'organisme. Mécanisme prop
 
 Une revue systématique sur les « boosters de testostérone » classe le HMB parmi les rares produits « efficaces » pour augmenter la testostérone chez l'athlète (PMID 37697053) : cela contredit la méta-analyse dédiée (PMID 36171789), qui ne trouve pas d'effet global. Voir [boosters de testostérone](boosters-de-testosterone.md).
 
-## Doses étudiées vs vendues
+## Concentrations étudiées vs concentrations vendues
 - Dose de référence ISSN : 38 mg/kg/j, soit environ 3 g/j pour un adulte de 80 kg (PMID 39699070) ; 3 g/j dans l'essai de récupération (PMID 23286834) et dans 80 % des essais en cancérologie (PMID 35301826). Durée de l'essai pragmatique cité : 8 semaines (PMID 30588860).
 - Vendu en France : teneurs, formes (HMB-Ca vs HMB-FA) et prix par mois non relevés pour cette fiche [?].
 

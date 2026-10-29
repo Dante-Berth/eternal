@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Prévention des infections urinaires récurrentes (canneberge, D-mannose, méthénamine)
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Canneberge : RR 0,70 (0,58-0,84) toutes populations ; chez les femmes à cystites récidivantes RR 0,74 (0,55-0,99) [A, hétérogénéité I² 54-69 %].
 - D-mannose : méta-analyse de 3 petites études favorable (RR 0,23) mais le plus gros ECR (n=598) est négatif (51,0 % vs 55,7 %) [A, contradictoire].
 - Méthénamine hippurate : non-infériorité aux antibiotiques prophylactiques dans un ECR (ALTAR), mais méta-analyse non concluante [B].

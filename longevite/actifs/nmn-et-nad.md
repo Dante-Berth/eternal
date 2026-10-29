@@ -21,7 +21,7 @@ sources_verifiees: partielle
 - Hypothèse : en apporter plus restaure la fonction mitochondriale. Chez l'humain, la hausse du NAD+ sanguin ne se traduit pas de manière constante dans le tissu cible (muscle) [B] (PMID 31710095, 29992272).
 - Un essai chez 11 hommes jeunes (NMN 1200 mg/j, 7 jours, après exercice avec restriction du flux) montre un effet **défavorable** potentiel : moindre augmentation du contenu mitochondrial (+171 % attendu à 24 h, abolie sous NMN) [B, ECR croisé n=11] (PMID 41705654).
 
-## Preuves par indication (avec tags)
+## Preuves par indication
 Biomarqueur de substitution = **S**. Critère clinique ou fonctionnel = **C**.
 
 **Hausse de NAD+ (S)**

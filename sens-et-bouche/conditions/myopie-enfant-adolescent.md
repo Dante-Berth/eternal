@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Myopie de l'enfant et de l'adolescent
 
-## TL;DR (5 lignes max)
+## TL;DR
 - La myopie vient d'un allongement de l'œil ; le risque tardif lié à la myopie forte (glaucome, voir [glaucome](glaucome.md)) justifie de la freiner.
 - Lumière du jour : classe en prévention, +40 min d'extérieur par jour de classe réduit l'incidence à 2 ans (IRR 0,84) [B, ECR unique n=6 295] (PMID 35779695).
 - Atropine : l'effet dépend de la dose ; la faible dose (< 0,1 %) donne +0,24 D à 2 ans [A, certitude faible à modérée] (PMID 36809645). Les doses de 0,01 % n'existent pas en spécialité autorisée en France (BDPM, 2026-10-15).

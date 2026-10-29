@@ -58,7 +58,7 @@ Lecture : toutes les populations testées sont malades, âgées, obèses ou immo
 ## Concentrations étudiées vs concentrations vendues
 Volontairement non chiffré (règle 7). Les anticorps cliniques s'administrent en perfusion ou injection par des équipes médicales avec suivi ; aucune dose « de gym » n'a de base clinique. Les produits « follistatine » du marché gris n'ont pas de concentration vérifiable : 8 produits sur 17 testés ne contenaient pas de follistatine (PMID 31758732).
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **Apitegromab (Isembyld, apitegromab-mstn)** : autorisé par la FDA le 2026-09-11 pour l'amyotrophie spinale chez les adultes et enfants de 2 ans et plus qui reçoivent déjà un traitement ciblant SMN2, première thérapie de ce type ciblant le muscle (FDA, communiqué du 2026-09-11, consulté le 2026-10-13). Dossier européen : validation de la demande par l'EMA annoncée par le laboratoire en mars 2025 ; **décision de l'EMA et statut en France (BDPM, ANSM, accès précoce) non retrouvés** [?].
 - **Bimagrumab, trévogrumab, taldefgrobep, landogrozumab, domagrozumab** : expérimentaux, aucune autorisation retrouvée. Le bimagrumab reste en phase 2 avec le tirzépatide (Lilly, NCT06643728, actif non recrutant ; NCT05933499, Massachusetts General Hospital, en recrutement), selon ClinicalTrials.gov (consulté le 2026-10-13). Statut en France/UE (BDPM, ANSM, EMA) non vérifié sur les sites officiels [?].
 - **Garetosmab** : phase 3 positive dans la fibrodysplasia ossifiante progressive (Lancet 2026) ; une monographie de pharmacie hospitalière de 2026 (Am J Health Syst Pharm, « Garetosmab-grts ») existe, mais l'autorisation et son périmètre ne sont pas vérifiés [?].

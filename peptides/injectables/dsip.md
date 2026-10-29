@@ -30,7 +30,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 Sans objet (règle 7 : pas de posologie). Contenu réel des flacons vendus inconnu sans analyse.
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - Aucune autorisation de médicament à base de DSIP trouvée en France ; ANSM, BDPM, EMA non consultées [?]. La page ANSM sur les « peptides » vendus en ligne (2026-08-31, consultée le 2026-10-11) ne cite pas le DSIP nommément. AMA : non recherché [?].
 
 ## Sécurité, interactions, incompatibilités

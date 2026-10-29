@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Prévention des IST et du VIH (préservatif, PrEP, dépistage)
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Préservatif utilisé systématiquement : environ 80 % de réduction de la transmission hétérosexuelle du VIH (estimation de cohortes, efficacité réelle) [B].
 - PrEP orale ténofovir/emtricitabine : RR 0,25 (0,10-0,61) chez les hommes ayant des rapports avec des hommes, 0,25 (0,14-0,46) en couples sérodiscordants ; efficacité liée à l'observance [A].
 - Charge virale indétectable sous traitement : zéro transmission phylogénétiquement liée sur 1 593 couple-années (gays) [B].

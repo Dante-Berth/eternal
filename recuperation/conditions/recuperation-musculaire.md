@@ -62,7 +62,7 @@ Voir [protocole débutant](../protocoles/protocole-debutant.md) et [alimentation
 ## Quand consulter
 Douleur disproportionnée, urines foncées, gonflement important, faiblesse persistante > 1 semaine (suspicion de rhabdomyolyse ou lésion), douleur articulaire/tendineuse.
 
-## Sources (vérifiées via PubMed MCP, métadonnées + abstracts lus)
+## Sources
 - PMID 36513777 — protéines et EIMD, *Eur J Clin Nutr* 2022. doi:10.1038/s41430-022-01250-y
 - PMID 34472118 — créatine, SR/MA, *J Food Biochem* 2021. doi:10.1111/jfbc.13916
 - PMID 33631721 — créatine, marqueurs d'EIMD, *Int J Sport Nutr Exerc Metab* 2021. doi:10.1123/ijsnem.2020-0282

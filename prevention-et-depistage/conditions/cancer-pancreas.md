@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Cancer du pancréas
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Le USPSTF ne trouve aucune preuve que le dépistage chez l'adulte asymptomatique améliore la morbi-mortalité ; bénéfices « au plus petits », risques « au moins modérés » : recommandation contre [A] (PMID 31386141).
 - Seul contexte étudié : personnes à très haut risque familial ou génétique. Dans le programme CAPS, 26 cancers détectés par surveillance (échoendoscopie ou IRM annuelles) : stade I 38,5 % vs 10,3 % ; survie à 5 ans 50 % vs 9 % (SEER) [B, cohorte comparative, biais d'avance au diagnostic ajusté en analyse de sensibilité] (PMID 38959011).
 - Facteurs de risque modifiables : détail chiffré non extrait dans ce travail (tabac, obésité, diabète) [?] ; voir [prévention des cancers](prevention-des-cancers.md) et [tabac](tabac-et-alcool.md).

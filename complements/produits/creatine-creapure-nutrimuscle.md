@@ -37,7 +37,7 @@ Composition, origine et dose relevées sur le site de la marque (nutrimuscle.com
 | Pureté Creapure | [?] aucune étude publiée comparant la pureté de la créatine Creapure aux génériques trouvée dans PubMed |
 
 ## Mode d'application
-Selon l'étiquette : 3 g/j, à répartir aux repas (nutrimuscle.com, consulté le 2026-10-03). Une prise de 10 g en une fois donne plus de diarrhées que 2 × 5 g [B, ECR n=59] (PMID 18373286). Les essais positifs chez le sujet âgé utilisent souvent ≥ 5 g/j ou 0,1 g/kg/j avec musculation (voir [créatine](../actifs/creatine.md#concentrations-doses-étudiées-vs-vendues)) : toute dose au-delà de l'étiquette est à discuter avec un médecin.
+Selon l'étiquette : 3 g/j, à répartir aux repas (nutrimuscle.com, consulté le 2026-10-03). Une prise de 10 g en une fois donne plus de diarrhées que 2 × 5 g [B, ECR n=59] (PMID 18373286). Les essais positifs chez le sujet âgé utilisent souvent ≥ 5 g/j ou 0,1 g/kg/j avec musculation (voir [créatine](../actifs/creatine.md#concentrations-étudiées-vs-concentrations-vendues)) : toute dose au-delà de l'étiquette est à discuter avec un médecin.
 
 ## Rapport preuve/prix + alternative moins chère à preuve équivalente ou supérieure
 - **Ce produit** : 150 g à 16,95 € (113 €/kg) sur nutrimuscle.com ; 350 g à 34,95 € (100 €/kg) chez health-center.fr (consultés le 2026-10-03 ; plusieurs formats en rupture chez la marque). À 3 g/j (90 g/mois) : **9 à 10 €/mois**.

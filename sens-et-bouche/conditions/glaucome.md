@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Glaucome
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Maladie du nerf optique, silencieuse jusqu'à un stade avancé ; le seul levier traité avec preuve est la baisse de la pression intraoculaire (PIO).
 - Abaisser la PIO ralentit la progression : 45 % vs 62 % de progression avec traitement vs rien à 6 ans [B, ECR unique n=255] (PMID 12365904) ; latanoprost vs placebo, HR de détérioration du champ visuel 0,44 [B, ECR unique n=516] (PMID 25533656).
 - Le laser (SLT) en première intention est une alternative aux collyres [B, ECR unique n=718] (PMID 30862377).

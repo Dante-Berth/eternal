@@ -43,7 +43,7 @@ Limites : l'essentiel des méta-régressions concerne des hommes jeunes (79 % d'
 ## Apport protéique associé
 Voir [protéines](../../complements/actifs/proteines.md). Réseau de méta-analyses récent (36 ECR, 1552 participants) : whey +1,24 kg de masse maigre vs placebo (IC crédible 0,61-1,87), plateau estimé à 30-35 g/j, analyse décrite comme exploratoire ; sous-groupe ≥ 65 ans basé sur 9 essais, classement instable [A, qualité faible à très faible pour les protéines végétales] (PMID 42625626).
 
-## Vendu vs démontré (mythes marketing démontés)
+## Mythes marketing démontés
 - « Il faut aller à l'échec à chaque série » : l'échec n'est pas nécessaire pour la force ; pour l'hypertrophie, la relation est monotone mais le RIR a été estimé par les revues, donc approximatif [A, exploratoire] (PMID 38970765).
 - « Les méthodes avancées (drop sets, etc.) sont supérieures » : une méta-analyse en réseau bayésienne note qu'il n'existe pas de preuve claire de supériorité des méthodes avancées sur les approches traditionnelles (PMID 41951916). Résumé : force et puissance similaires entre méthodes (tous les IC crédibles incluent 0) ; aucune méthode n'est constamment supérieure pour l'hypertrophie ; avantage possible du flywheel sur le saut seulement [A, hétérogène].
 - « Charge légère = même résultat » : vrai pour l'hypertrophie chez le non-entraîné, pas démontré pour la force maximale [A, faible puissance] (PMID 25530577, 29043659).

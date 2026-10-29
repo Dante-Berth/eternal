@@ -33,7 +33,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 - Aucune différence significative selon la dose ni le moment de prise (PMID 42356270). Dosages vendus : à lire sur l'étiquette ; **ratio citrulline/malate** et composition réelle à vérifier, car les auteurs demandent des essais « avec composition vérifiée » (PMID 42356270).
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - L-citrulline et citrulline malate (poudre, gélules, mélanges préentraînement).
 - **Statut France : complément alimentaire.** Les SBNP autres que celles de l'arrêté du 26 septembre 2016 (quatre substances) relèvent de la liste DGCCRF des SBNP « éligibles à l'article 15 » du décret 2006-352 (123 SBNP, selon l'avis Anses 2023-SA-0216 du 24 décembre 2024, consulté le 2026-10-13). Un moteur de recherche indexe la citrulline dans ce tableau (Table-SBNP.pdf, DGCCRF), mais le PDF a refusé le téléchargement (HTTP 403) : présence dans la liste, forme malate et dose maximale non relues à la source (DGCCRF, consulté le 2026-10-13) [?].
 - **Allégations de santé UE : aucune entrée « citrulline »** dans le registre de la Commission européenne, donc aucune allégation autorisée (Registre UE des allégations nutritionnelles et de santé, version PDF générée le 2013-02-14, consulté le 2026-10-13). Registre ancien : allégations évaluées depuis non vérifiées [?].
@@ -50,7 +50,7 @@ sources_verifiees: partielle
 - « Fait fondre la graisse » : réduction modeste de masse grasse seulement en association avec un programme d'exercice (PMID 41786156).
 - « Validé par l'EFSA » : aucune allégation citrulline n'est autorisée dans l'UE (registre de la Commission européenne, version 2013).
 
-## Produits notables (liens vers /produits)
+## Produits notables
 - [Citrulline (L-citrulline base) en poudre Nutrimuscle](../produits/citrulline-base-nutrimuscle-poudre.md)
 
 Voir aussi : [créatine](creatine.md), [bêta-alanine](beta-alanine.md), [taurine](taurine.md).

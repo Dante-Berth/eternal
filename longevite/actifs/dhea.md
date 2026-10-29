@@ -36,7 +36,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 Les méta-analyses regroupent des doses variées, avec un effet hormonal plus fort au-dessus de 50 mg/j (PMID 33045358) : ce sont des effets de dosage hormonal, pas des doses recommandées. Doses des essais osseux, lipidiques et cognitifs : non extraites ici [?].
 
-## Formes disponibles (topique, oral, injectable) et statut de chacune
+## Formes disponibles et statut
 - **DHEA orale en complément** : selon des réponses ministérielles anciennes, la DHEA répond à la définition du médicament et exigerait une AMM, aucune n'ayant été accordée ni demandée à l'époque ; état actuel de cette qualification en France non vérifié sur Légifrance/ANSM (sources de plus de vingt ans) [?]. Le complément vendu librement aux États-Unis n'est pas le même cadre.
 - **Prastérone vaginale** (Intrarosa) : médicament sur liste I selon la BDPM citée dans la fiche [désir sexuel hypoactif de la femme](../../sexualite/conditions/desir-sexuel-hypoactif-femme.md), indication non vérifiée ici [?].
 - **AMA** : la DHEA est un stéroïde anabolisant androgène sur la liste des substances interdites en permanence, d'après une source secondaire non officielle ; liste 2026 non consultée [?].
@@ -53,7 +53,7 @@ Les méta-analyses regroupent des doses variées, avec un effet hormonal plus fo
 - « Protège la mémoire » : Cochrane sans bénéfice cohérent (PMID 11405958).
 - « Naturelle donc sans danger » : c'est un stéroïde hormonal ; HDL en baisse.
 
-## Produits notables (liens vers /produits)
+## Produits notables
 Aucun (statut incertain en France, dopage possible).
 
 Voir aussi : [bilans biologiques](../conditions/bilans-biologiques.md), [ostéoporose et densité osseuse](../conditions/osteoporose-et-densite-osseuse.md), [stress chronique et cortisol](../../sante-mentale-et-stress/conditions/stress-chronique-et-cortisol.md).

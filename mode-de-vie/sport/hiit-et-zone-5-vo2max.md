@@ -51,7 +51,7 @@ Intervalles proches du VO2max (zone 5, ~90-95 % FC max dans les protocoles 4x4) 
 ### Comparaison à l'entraînement continu (MICT)
 Avantage du HIIT sur le VO2max faible mais répété ; équivalence sur tension, lipides, tour de taille (PMID 41810896, PMID 42730846). Gains de temps réels : l'essentiel de l'effet est obtenu avec des séances courtes (PMID 42730846). L'observance à long terme hors supervision n'est pas établie [?].
 
-## Ce qui est vendu vs démontré (Mythes marketing démontés)
+## Mythes marketing démontés
 - **« 4 minutes de HIIT équivalent à 1 h de cardio »** : la méta-analyse parle de ~11 min/séance pour 80 % de l'effet sur le VO2max (IC 9,5-40,2), pas de 4 min (PMID 42730846). Le VO2max n'est pas la santé entière [A].
 - **« Le HIIT allonge la vie »** : non démontré par ECR ; Generation 100 est non significatif [B] (PMID 33028588).
 - **« Le HIIT brûle plus de graisse »** : vs MICT, pas de différence nette sur le tour de taille [A, certitude modérée] (PMID 41810896).
@@ -73,7 +73,7 @@ Avantage du HIIT sur le VO2max faible mais répété ; équivalence sur tension,
 - Contre-indications relatives (non quantifiées dans les sources lues) : cardiopathie ischémique non stabilisée, cardiomyopathie, hypertension non contrôlée, valvulopathie sévère, arythmies [?].
 - Blessures musculo-squelettiques du HIIT en autonomie : non trouvées [?].
 
-## Quand consulter un médecin
+## Quand consulter
 Avant tout HIIT si : sédentaire de longue date et d'âge moyen ou plus (seuil d'âge non sourcé ici), maladie cardiovasculaire, diabète, hypertension, antécédents familiaux de mort subite, palpitations, malaise à l'effort. Arrêt immédiat et avis urgent devant douleur thoracique, syncope ou dyspnée disproportionnée. Un test d'effort médical est le moyen de mesurer VO2max et de dépister une ischémie.
 
 Voir aussi : [mitochondries et vieillissement](../../longevite/conditions/mitochondries.md).

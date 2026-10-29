@@ -37,7 +37,7 @@ Entraînement des réactions posturales, de la force des membres inférieurs et 
 | Mobilité (souplesse/étirements seuls) | aucun essai contre contrôle dans la Cochrane | [?] (PMID 30703272) |
 | Mortalité par ces programmes | non retrouvée | [?] |
 
-## Vendu vs démontré (mythes)
+## Mythes marketing démontés
 - « La marche suffit contre les chutes » : effet incertain dans la Cochrane (PMID 30703272) ; les pas réduisent les chutes en cohorte (HR 0,72) [B] (PMID 40713949), mais ce n'est pas un essai.
 - « Les appareils d'équilibre/applications » : aucune donnée vérifiée [?].
 - « Le renforcement seul protège » : incertain sans composante d'équilibre (PMID 30703272).

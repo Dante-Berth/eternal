@@ -39,7 +39,7 @@ Intoxication au paracétamol : antidote médical hospitalier, hors périmètre d
 - Psychiatrie : 1 000 à 3 000 mg/jour dans les essais de dépression (PMID 39504621). Dose maximale licenciée en usage chronique en respiratoire : 600 mg/jour ; des essais ont testé jusqu'à 3 000 mg/jour (PMID 33326056). Ce sont des doses d'essai, pas une consigne.
 - Teneurs des compléments du commerce : non relevées [?].
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - Sachets/comprimés effervescents mucolytiques (médicament), gélules de complément, forme injectable hospitalière. Statut en France par forme (BDPM, plafonds du complément) : non consulté [?]. AMA : non recherché [?].
 
 ## Sécurité, interactions, incompatibilités

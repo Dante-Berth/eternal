@@ -21,7 +21,7 @@ sources_verifiees: partielle
 - Tampon de pH, piège de radicaux, chélateur de métaux, anti-glycation : propriétés de laboratoire et d'animal [D] en laboratoire, [C] chez l'animal ; rôle clinique chez l'humain non démontré [?]. Les mécanismes dans l'essai chez le sujet âgé sont mesurés par des marqueurs (chimiokines CCL2, IL-8, CCL24, débit cérébral par IRM) [B] (PMID 26682691, 29088099).
 - Questions ouvertes : l'ingestion orale de carnosine atteint-elle le cerveau ou le muscle sous forme intacte ? La carnosine ingérée est rapidement dégradée dans le plasma humain par la carnosinase-1 ; l'ansérine y résiste mieux, et l'association carnosine + ansérine multiplie par 2,5 l'aire sous la courbe plasmatique de l'ansérine (5 sujets) [B] (PMID 33914660). Atteinte du cerveau sous forme intacte : aucune donnée trouvée [?].
 
-## Preuves par indication (avec tags)
+## Preuves par indication
 | Indication | Résultat | Preuve |
 |---|---|---|
 | Mémoire, personnes âgées saines | 39 sujets de 60-78 ans, 1 g/j d'ansérine/carnosine (3:1), 3 mois : rappel différé du WMS-LM préservé (p = 0,0128), cytokines inflammatoires (CCL-2, IL-8) en baisse, déclin du débit sanguin du cortex cingulaire postérieur freiné (IRM) (PMID 26682691) ; 60 sujets, mêmes doses : CCL24 réduit, mémoire verbale préservée surtout dans les tranches 60 et 70 ans (PMID 29088099) | [B, ECR n=39 et n=60, même équipe] |

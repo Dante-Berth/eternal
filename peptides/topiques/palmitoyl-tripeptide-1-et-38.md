@@ -38,7 +38,7 @@ sources_verifiees: partielle
 - Étude du sérum testé par Lintner et al. : palmitoyl tripeptide-38 à 5 ppm (soit 0,0005 %) (PMID 33103342). Concentrations dans les autres essais : non données dans les résumés [?].
 - Produits vendus : concentration souvent non déclarée (voir [The Ordinary Matrixyl 10 % + HA](../produits/the-ordinary-matrixyl-10-ha.md), où le « 10 % » du nom ne détaille pas la part de chaque peptide).
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **Topique cosmétique** : ingrédients INCI « Palmitoyl Tripeptide-1 » et « Palmitoyl Tripeptide-38 » présents dans des produits vendus en France (INCI du produit The Ordinary Matrixyl, consulté le 2026-10-12 dans la fiche produit). CosIng : « PALMITOYL TRIPEPTIDE-1 » (CAS 147732-56-7) et « PALMITOYL TRIPEPTIDE-38 », fonction « SKIN CONDITIONING » pour les deux, aucune annexe ni restriction de concentration listée (CosIng, API publique, consulté le 2026-10-14).
 - **Injectable ou autre voie** : aucune ; ne pas utiliser.
 - **AMA** : sans objet.
@@ -47,7 +47,7 @@ sources_verifiees: partielle
 - Tolérance : bonne dans les essais cités, sans effet indésirable notable décrit dans les résumés [B] (PMID 38932444) .
 - Incompatibilités : la marque The Ordinary déconseille d'associer son Matrixyl aux acides directs, à la vitamine C directe et à d'autres (voir [fiche produit](../produits/the-ordinary-matrixyl-10-ha.md)) ; voir aussi [GHK-Cu](ghk-cu.md) pour les peptides de cuivre et les acides. Grossesse : aucune donnée trouvée [?].
 
-## Produits notables (liens vers /produits)
+## Produits notables
 - [The Ordinary Matrixyl 10 % + HA](../produits/the-ordinary-matrixyl-10-ha.md) : contient les trois peptides, concentration non déclarée.
 - [The Ordinary Multi-Peptide Copper Peptides 1 %](../produits/the-ordinary-multi-peptide-copper-peptides-1.md) : contient aussi palmitoyl tripeptide-38.
 

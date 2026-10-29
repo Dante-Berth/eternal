@@ -48,7 +48,7 @@ L'hétérogénéité extrême (I² = 99 %) de la méta-analyse sur la pneumonie 
 - Pour suivre l'inflammation de bas grade, la [hs-CRP](../../cardio-metabolique/conditions/biomarqueur-crp-hscrp.md) reste le marqueur le mieux documenté et le seul pour lequel il existe des essais d'intervention sur les événements.
 - Ne pas acheter de « score d'inflammation » reposant sur NLR/SII : aucun avantage démontré par rapport à ses composantes.
 
-## Statut réglementaire
+## Statut réglementaire (France/UE)
 La NFS est un examen de biologie médicale ; le NLR est un calcul sur ses résultats, sans statut propre. Cotation NABM et remboursement : non consultés [?].
 
 ## Erreurs fréquentes

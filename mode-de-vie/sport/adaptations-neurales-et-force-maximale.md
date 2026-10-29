@@ -48,7 +48,7 @@ Complément de [entrainement-en-resistance.md](entrainement-en-resistance.md) (d
 | Spécificité (angle, type de contraction) | cross-education plus forte quand entraînement et test coïncident (ES 1,072 vs 0,542, tous deux significatifs) | [A] (PMID 42410073) |
 | Part neurale chiffrée jeunes vs âgés | non quantifiée de façon comparable | [?] |
 
-## Vendu vs démontré (mythes marketing démontés)
+## Mythes marketing démontés
 - « Vos gains de début sont tous du muscle » : les données suggèrent que la force précède la masse [B] (PMID 9459538).
 - « Après 60 ans le système nerveux ne s'adapte plus » : les unités motrices s'adaptent comme chez les jeunes à court terme [B] (PMID 41823343, 15699535).
 - « Il faut soulever lourd pour la force » : plausible mais non tranché chez les âgés ; différence non significative entre 40 % et 80 % pour plusieurs critères [B] (PMID 34618979).

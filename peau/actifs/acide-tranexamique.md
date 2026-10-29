@@ -35,7 +35,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 - Schémas, doses et concentrations variables selon les études, non extraits des résumés lus [?]. Pas de dose recommandée dans cette fiche (usage hors AMM).
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **France : médicament sur ordonnance, indication hémostatique uniquement.** Exacyl 500 mg comprimé et Exacyl 1 g/10 ml solution buvable (liste I, sur ordonnance uniquement, remboursables, AMM valide) sont indiqués dans les saignements liés à une fibrinolyse excessive (règles abondantes, saignements digestifs, certaines hématuries, chirurgie ORL) ; le mélasma ne figure pas parmi les indications, donc **usage hors AMM** (BDPM, fiches Exacyl, consulté le 2026-10-13 ; RCP du 10/04/2026).
 - Sérums cosmétiques « acide tranexamique » : statut dans la base CosIng et dans les annexes du règlement (CE) 1223/2009 non vérifié dans la base officielle (page non lisible) [?]. Une base du secteur (COSMILE Europe) liste l'ingrédient avec des fonctions astringent et soin de la peau, sans information réglementaire.
 
@@ -52,7 +52,7 @@ sources_verifiees: partielle
 - « Le sérum à l'acide tranexamique efface le mélasma » : par voie topique, c'est la voie la moins efficace dans les comparaisons (PMID 39574359, PMID 38843906).
 - « Résultat durable après laser + acide tranexamique » : pas d'effet constant à 6 mois (PMID 40167772).
 
-## Produits notables (liens vers /produits)
+## Produits notables
 Aucune fiche produit à ce jour.
 
 Voir aussi : [microneedling](../actes/microneedling.md), [lasers fractionnés](../actes/lasers-fractionnes.md), [vitamine C](vitamine-c.md), [acide azélaïque](acide-azelaique.md), [protection solaire](protection-solaire.md).

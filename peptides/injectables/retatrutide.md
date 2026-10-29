@@ -35,7 +35,7 @@ Synthèse du niveau : plusieurs ECR concordants sur le poids, donc [A] pour la p
 ## Concentrations étudiées vs concentrations vendues
 Sans objet (règle 7 : pas de posologie, de reconstitution ni d'injection). Les doses d'essai sont introduites par paliers sur plusieurs semaines, sous surveillance ; les essais montrent que les effets digestifs dépendent de la dose et de la dose de départ (PMID 37366315). Le contenu réel d'un flacon acheté en ligne est inconnu.
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **France, ANSM** : « Parmi les produits proposés sans autorisation des autorités sanitaires, on trouve par exemple le rétatrutide » ; l'ANSM « a reçu récemment plusieurs signalements après l'utilisation de peptides frauduleux, notamment le rétatrutide. Certaines personnes ont présenté de graves problèmes de santé et ont dû être hospitalisées ». Effets listés : troubles digestifs, déshydratation, malaise, atteinte du foie visible au bilan sanguin, sensations anormales au toucher, infection au point d'injection, allergie grave (ANSM, « “Peptides” vendus en ligne : ne les utilisez pas, ils peuvent être dangereux », 2026-07-02, mise à jour 2026-08-31, consultée le 2026-10-07).
 - **France, vente en ligne de médicaments sur prescription** : illégale (ANSM, « Lutte contre la vente et la publicité illégale de médicaments aGLP-1 », 2025-09-11, mise à jour 2025-11-18, consultée le 2026-10-07).
 - **UE** : aucune autorisation de mise sur le marché connue ; base EMA non consultée pour cette fiche [?].

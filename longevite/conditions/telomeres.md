@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Télomères
 
-## TL;DR (5 lignes max)
+## TL;DR
 - La longueur des télomères leucocytaires (LTL) baisse avec l'âge et prédit faiblement la mortalité en cohorte (HR 1,23 pour le quintile le plus court vs le plus long) [B] ; ce n'est pas un test individuel utile.
 - Randomisation mendélienne : télomères génétiquement plus longs = **plus** de cancers (gliome, poumon, mélanome…), moins de maladie coronaire [B] : « allonger ses télomères » n'est pas un objectif sans risque.
 - Leviers humains : exercice (effet inconstant, très hétérogène), vitamine D 2000 UI/j (+140 pb sur 4 ans, ECR unique) ; oméga-3, méditation, alimentation : non démontré.

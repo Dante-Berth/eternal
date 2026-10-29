@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Prévention des cancers : facteurs modifiables
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Aux États-Unis en 2019, 40,0 % des cancers incidents et 44,0 % des décès par cancer (adultes ≥ 30 ans) étaient attribuables à des facteurs modifiables [B] (PMID 38990124) ; 37,7 % au Royaume-Uni en 2015 [B] (PMID 29567982). Ce sont des fractions modélisées, pas des essais.
 - Le tabac pèse le plus (19,3 % des cas, 28,5 % des décès aux États-Unis), puis l'excès de poids (7,6 %) et l'alcool (5,4 %) [B] (PMID 38990124).
 - Les antioxydants à haute dose ne préviennent pas le cancer : bêta-carotène + rétinol chez fumeurs et travailleurs de l'amiante, RR de cancer du poumon 1,28 [A, ECR unique n=18 314] (PMID 8602180).

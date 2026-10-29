@@ -41,7 +41,7 @@ Lecture : la masse maigre mesurée par DEXA monte ; ce n'est pas la même chose 
 ## Concentrations étudiées vs concentrations vendues
 Volontairement non chiffré (règle 7). Deux faits seulement : (1) les consommateurs de SARMs déclarent des doses « bien supérieures à celles étudiées en clinique », ce qui aggrave les risques hépatiques, lipidiques et cardiaques (PMID 39755947) [B, revue de niveau 4] ; (2) la quantité réelle dans les produits du marché gris diffère de l'étiquette (voir plus bas).
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **Testostérone (médicament)** : sur ordonnance (liste I), indiquée dans l'hypogonadisme confirmé ; détail, remboursement et BDPM dans [testostérone](testosterone.md) (BDPM, consulté le 2026-10-08, repris de cette fiche). Utilisée pour gagner du muscle sans hypogonadisme : détournement, hors AMM.
 - **Autres stéroïdes anabolisants** : vendus sur Internet sans AMM ; les douanes françaises notent « l'absence d'autorisation de mise sur le marché » dans la plupart des saisies (testostérone et métandiénone : 50 à 70 % des contentieux) ; les stéroïdes anabolisants androgènes représentent les deux tiers des saisies de produits dopants (réponse ministérielle à la question écrite n° 6178, JO du 5 juin 2018, consultée le 2026-10-13).
 - **SARMs** : aucun médicament autorisé par l'EMA ni la FDA en 2020 (PMID 32748554) ; statut 2026 dans la BDPM et le registre EMA non revérifié [?]. Vendus comme « compléments » ou « produits de recherche » : ce n'est pas un statut légal.

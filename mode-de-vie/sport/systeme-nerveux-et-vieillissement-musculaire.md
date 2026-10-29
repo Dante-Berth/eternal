@@ -86,7 +86,7 @@ Limites du CAF : en dépit de la méta-analyse, la corrélation avec l'âge est 
 - Revue 2026 : l'entraînement à vie atténue le rythme du déclin sans l'arrêter [B, revue] (PMID 42126593).
 - Biais de sélection (les athlètes masters sont une population survivante et génétiquement favorisée) : à garder en tête avant d'extrapoler.
 
-## Ce qui est vendu vs démontré (Mythes marketing démontés)
+## Mythes marketing démontés
 - **Créatine, « force nerveuse »** : requête PubMed « créatine + unité motrice / NMJ / dénervation » sans résultat exploitable pour l'humain âgé [?]. La fiche créatine traite du muscle et de la force, pas d'un effet neural démontré : voir [../complements/actifs/creatine.md](../../complements/actifs/creatine.md).
 - **« Boosters de système nerveux », nootropiques, « régénération des nerfs »** : aucun essai humain trouvé sur la réinnervation du muscle âgé [M].
 - **Vitamine D contre l'instabilité de la NMJ** : en ECR chez des femmes ménopausées (n = 44), 50 000 UI toutes les 2 semaines pendant 12 semaines n'a rien ajouté à la force ; CAF et NT-3 inchangés [B] (PMID 38036018). Une étude de 2012 (n = 69, avec vitamine D3 donnée à tous) associe vitamine D et exercice à moins de CAF, sans groupe sans vitamine D [B] (PMID 22683512).

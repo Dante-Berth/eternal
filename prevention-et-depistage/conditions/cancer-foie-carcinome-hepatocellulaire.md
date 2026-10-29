@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Cancer du foie (carcinome hépatocellulaire, CHC)
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Revue parapluie (175 méta-analyses, 101 facteurs) : hépatite B et C multiplient le risque par 12,5 et 11,2 ; tabac, obésité, stéatose hépatique, diabète augmentent ; café, alimentation saine, chirurgie bariatrique le baissent [B] (PMID 39834076).
 - Aspirine, statines, metformine, agonistes GLP-1 sont associés à moins de CHC, « confirmation nécessaire » selon les auteurs ; inhibiteurs de pompe à protons associés à plus [B, observationnel] (PMID 39834076).
 - Surveillance par échographie semestrielle (population cirrhotique/hépatite B) : 6 mois vs 12 mois, plus de CHC précoces (RR 1,17) et survie à 5 ans (RR 1,39) ; pas de différence entre 3-4 mois et 6-12 mois [B, cohortes + ECR] (PMID 36921104).

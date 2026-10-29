@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Biomarqueurs fonctionnels : force de préhension, vitesse de marche, DEXA
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Force de préhension et vitesse de marche prédisent la mortalité sur de très grandes cohortes [B, méta-analyses de cohortes] ; ce sont des marqueurs de risque, pas des cibles démontrées.
 - Préhension : HR 0,69 pour la force la plus haute vs la plus basse sur 1,9 million de personnes ; HR 1,16 par 5 kg de moins dans PURE.
 - Marche : HR 0,88 par 0,1 m/s en plus chez les plus de 65 ans ; la prédiction par âge, sexe et vitesse égale celle d'un modèle avec comorbidités.

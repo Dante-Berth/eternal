@@ -60,7 +60,7 @@ Méta-régression de 353 articles (5 973 participants, mitochondries) : gains si
 - Dans une revue sur nageurs de haut niveau 10 km, répartition rapportée : ~77 % zone 1, ~18 % zone 2, ~5 % zone 3 [B] (PMID 41344319) : athlètes d'élite, pas la population générale.
 - Aucun ECR trouvé testant « X heures de zone 2 par semaine » contre mortalité ou vieillissement chez l'adulte non athlète [?]. Les repères de volumes populaires (3-4 h/sem) ne sont pas sourcés ici [?].
 
-## Ce qui est vendu vs démontré (Mythes marketing démontés)
+## Mythes marketing démontés
 - **« Zone 2 = la zone magique de la longévité »** : la mortalité est associée à la condition physique (cohortes), pas à une zone d'entraînement testée [B]. Pas de comparaison zone 2 vs autres intensités sur la mortalité [?].
 - **« Zone 2 pour construire les mitochondries, le HIIT non »** : faux d'après la méta-régression : HIT et SIT augmentent le contenu mitochondrial autant, plus par heure d'exercice [A] (PMID 39390310).
 - **« Le HIIT détruit le cortisol/les articulations, la zone 2 est sûre »** : non étayé par les sources lues [?] ; voir sécurité dans [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md).
@@ -73,7 +73,7 @@ Méta-régression de 353 articles (5 973 participants, mitochondries) : gains si
 - Reprise progressive après sédentarité : l'effort inhabituel et intense chez le sédentaire porteur de maladie cardiaque est associé à des événements aigus (PMID 34574843, revue).
 - Douleur thoracique, syncope, essoufflement anormal : arrêt et avis médical.
 
-## Quand consulter un médecin
+## Quand consulter
 Avant de démarrer si sédentaire de longue date et d'âge moyen ou plus, diabète, hypertension, maladie cardiaque connue, antécédents familiaux de mort subite, ou traitements bêta-bloquants (la FC cible n'est alors plus fiable). Un test d'effort avec mesure des échanges gazeux est la seule façon d'établir ses seuils [?, non lu en détail].
 
 Voir aussi : [mitochondries et vieillissement](../../longevite/conditions/mitochondries.md).

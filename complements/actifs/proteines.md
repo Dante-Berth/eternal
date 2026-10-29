@@ -47,12 +47,12 @@ Repères d'apport avancés par une revue narrative : 1,0-1,2 g/kg/j chez l'âgé
 - Soja vs protéines animales (9 études, 266 participants) : mêmes gains de force et de masse maigre [A, petits échantillons] (PMID 29722584). Petits effectifs ; conflits d'intérêts non analysés ici [?].
 - Conclusion prudente : une protéine végétale complète (soja, mélange pois-riz) à dose suffisante fait l'affaire ; la whey a surtout l'avantage de la praticité et du goût.
 
-## Doses étudiées vs vendues
+## Concentrations étudiées vs concentrations vendues
 - Dose totale utile : cible d'apport quotidien ~1,6 g/kg/j (PMID 28698222) [A]. Une portion de poudre vendue apporte typiquement 20-25 g (≈ 24 g par 30 g de whey Nutrimuscle, déclaré marque : voir [whey native](../produits/whey-native-nutrimuscle.md)).
 - Dose optimale **par repas** et rôle d'un seuil de leucine : non tranchés par les sources lues, pas de méta-analyse vérifiée ici [?].
 - Timing (avant/après l'effort) : non tranché ici [?] ; la méta-analyse de force/CK signale des divergences de doses et de timing entre essais.
 
-## Formes et statut
+## Formes disponibles et statut
 - En France : aliment (laitier) ou complément alimentaire ; pas de médicament. Aucun texte officiel (DGCCRF/BDPM) relu pour cette fiche [?].
 - AMA : les protéines ne sont pas des substances interdites en tant que telles ; liste 2026 inaccessible (wada-ama.org, 2026-10-06) [?]. Risque de contamination des compléments non certifiés (mélanges, stimulants ajoutés) [?]. Un contrôle tiers (type Informed Sport) est un indice, pas une garantie.
 

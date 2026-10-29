@@ -12,7 +12,7 @@ sources_verifiees: partielle
 
 La BPCO (bronchopneumopathie chronique obstructive) est dans plus de 80 % des cas une maladie du tabac (ameli). La spirométrie la diagnostique, mais la dépister chez quelqu'un sans symptôme n'a pas montré de bénéfice. Pour l'asthme de l'adulte, la prévention primaire est mal documentée dans les sources lues ; le levier le mieux chiffré ici est le poids.
 
-## TL;DR (5 lignes max)
+## TL;DR
 - **Arrêt du tabac = seul levier qui modifie l'évolution de la BPCO.** Lung Health Study (5 887 fumeurs de 35-60 ans avec obstruction légère) : déclin du VEMS moindre sous programme d'arrêt [B, ECR unique n=5887] (PMID 7966841) ; mortalité toutes causes à 14,5 ans 8,83 vs 10,38 pour 1 000 personnes-années, HR 1,18 (1,02-1,37) pour les soins usuels [B, ECR unique n=5887] (PMID 15710956).
 - **Pas de dépistage spirométrique sans symptôme** : USPSTF 2016, « contre » (grade D), détecter tôt ne change pas l'évolution [B, recommandations] (PMID 27046365). Spirométrie si > 40 ans, exposé au tabac, avec toux, expectorations ou essoufflement (ameli).
 - **Excès de poids** : l'IMC génétiquement élevé est associé à plus d'asthme et de BPCO (randomisation mendélienne) [A, génétique observationnelle] (PMID 34906131). Preuve d'un effet de la perte de poids sur l'asthme de l'adulte : non retrouvée dans la recherche faite ici [?].

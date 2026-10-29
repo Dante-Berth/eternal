@@ -36,7 +36,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 Sans objet (règle 7 : pas de posologie, pas de voie d'administration). Aucun produit combiné n'existe sur le marché légal.
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **Ocytocine injectable** : médicament obstétrical hospitalier. Utilisation pour le vieillissement : hors cadre, sans donnée.
 - **Spray nasal d'ocytocine** : sans AMM en France ; voir [ocytocine intranasale](ocytocine-intranasale.md). Rien ne montre qu'une voie nasale atteindrait les concentrations systémiques des expériences murines [?].
 - **Vactosertib (inhibiteur oral d'ALK5, MedPacto)** : substance expérimentale, **en essais de cancérologie uniquement** : phase Ib/IIa avec pembrolizumab dans le cancer colorectal ou gastrique non MSI-high (120 patients en analyse de sécurité, effets indésirables liés au traitement chez 70,8 %, surtout prurit et éruption cutanée) (PMID 42481476) ; phase Ib avec pomalidomide dans le myélome (PMID 39191755) ; phase Ib/II avec imatinib dans les tumeurs desmoïdes (27 patients évalués ; neutropénie 22,2 % et anémie 18,5 % de grade 3-4) (PMID 38363333). Ce sont des patients atteints de cancer sous traitements lourds : on ne peut pas en déduire la sécurité chez un adulte sain âgé.

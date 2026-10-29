@@ -54,7 +54,7 @@ Lecture : association pronostique (observationnelle), pas démonstration qu'agir
 - Leviers du risque global : tension, glycémie, lipides ([ApoB](biomarqueur-apob.md)), poids, tabac, activité ([exercice](../../mode-de-vie/exercice-physique.md)). Leur effet propre sur l'eGFR ou la RAC : non extrait [?].
 - Médicaments néphrotoxiques (AINS au long cours, etc.) et compléments : non recherchés [?].
 
-## Statut en France
+## Statut réglementaire (France/UE)
 Examens de biologie médicale prescrits (créatinine, cystatine C, RAC). Cotation NABM, remboursement, indications de la cystatine C en France : non consultés [?].
 
 ## Erreurs fréquentes

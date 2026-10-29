@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Glycémie et prédiabète
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Prédiabète (ADA 2026) : glycémie à jeun 100-125 mg/dL, glycémie à 2 h d'une charge de 75 g de glucose 140-199 mg/dL, ou HbA1c 5,7-6,4 %. Une fois confirmé, il ne se traite pas par des compléments : la seule intervention prouvée est le mode de vie, la metformine venant en second.
 - Mode de vie intensif (DPP) : -58 % de diabète à 2,8 ans contre -31 % pour la metformine ; à 15 ans, -27 % (HR 0,73) contre -18 % (HR 0,82) [B, ECR unique n=3150 et suivi observationnel]. L'effet s'érode, il ne se « verrouille » pas (PMID 19878986, 26377054).
 - Cochrane : metformine vs mode de vie intensif, pas de différence démontrée (RR 0,80, IC 0,47-1,37) ; vs conseils usuels, RR 0,50 [A, certitude modérée]. Aucune donnée sur la mortalité ni les complications (PMID 31794067).

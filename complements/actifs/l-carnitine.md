@@ -66,7 +66,7 @@ Lecture honnête : un effet de l'ordre de 1 kg est cliniquement mince ; l'hété
 
 Lecture honnête : effet réel mais petit ; la carnitine ne remplace pas un traitement antidiabétique. À discuter avec un médecin avant tout ajout.
 
-## Concentrations (doses) étudiées vs vendues
+## Concentrations étudiées vs concentrations vendues
 - Doses étudiées en performance : 1 à 3 g/j (chronique), 3 à 4 g (aigu) (PMID 34959912).
 - Récupération : 2 g/j de carnitine sous forme de tartrate, 3 semaines (PMID 12930169, 20045157) ; 5 semaines dans l'ECR n=80 (dose non relevée dans le résumé) (PMID 34684429).
 - ECR sur le TMAO : 1 g/j de LCLT pendant 12 semaines, avec leucine (PMID 37533033).

@@ -40,7 +40,7 @@ Les revues récentes d'orthopédie et de médecine du sport concluent que ces pe
 ## Concentrations étudiées vs concentrations vendues
 Sans objet (règle 7 : pas de posologie). Le contenu réel d'un flacon vendu comme CJC-1295, ipamoréline ou sermoréline (molécule, quantité, pureté) est inconnu sans analyse. « CJC-1295 » recouvre en pratique deux molécules différentes (avec ou sans « DAC »), au profil pharmacocinétique très différent.
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **AMA** : S2.2.4 « Facteurs de libération de l'hormone de croissance », interdits en permanence : GHRH et analogues (« CJC-1293, CJC-1295, sermorelin and tesamorelin ») et sécrétagogues de la GH et mimétiques (« ibutamoren (MK-677), ipamorelin », entre autres) (Liste des interdictions 2026, consultée le 2026-10-10 via la copie de l'Agence tchèque antidopage, nsa.gov.cz).
 - **France, détention** : les mêmes substances figurent dans l'arrêté du 18 mars 2026 (NOR SPOV2607658A) fixant les substances dont la détention « sans raison médicale dûment justifiée » est punie (C. sport, art. L232-26 I : un an d'emprisonnement et 3 750 €) (Légifrance, consulté le 2026-10-10). Le texte de l'article ne restreint pas l'infraction aux sportifs.
 - **France, ANSM** : la mise en garde de 2026 sur les « peptides » vendus en ligne cite rétatrutide, BP180, TB500, GH, GHK-Cu, BPC-157, NAD+ « etc. » ; elle ne nomme pas les sécrétagogues de ce dossier, mais ne les exclut pas non plus (ANSM, mise à jour 2026-08-31, consultée le 2026-10-10).

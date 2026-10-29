@@ -34,7 +34,7 @@ Dépense énergétique hors exercice (NEAT) et interruption de la sédentarité 
 | Cadence / intensité des pas | chez les ≥ 65 ans, bénéfice similaire quelle que soit l'allure ; autres études de cadence non vérifiées | [B] (PMID 42117327) ; reste [?] |
 | Sédentarité (temps assis) indépendamment des pas | non vérifié | [?] |
 
-## Vendu vs démontré (mythes)
+## Mythes marketing démontés
 - « 10 000 pas par jour » : repère issu du marketing, pas de seuil retrouvé dans les données [B] (PMID 40713949) ; le bénéfice augmente surtout entre 2 000 et 7 000.
 - « Marcher fait vivre plus longtemps » : association ; les personnes malades marchent moins (causalité inverse) [?].
 - « Plus de pas = toujours mieux » : plateau ; une revue parapluie signale une étude isolée avec +52 % de pathologies méniscales au-delà de 10 000 pas chez des sujets sans arthrose du genou (une seule étude, [B, faible]) (PMID 39384238).

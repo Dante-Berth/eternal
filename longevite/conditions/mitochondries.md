@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Mitochondries et vieillissement
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Le seul levier humain solide pour augmenter le contenu mitochondrial musculaire est l'**entraînement** : +23 % (endurance), +27 % (HIIT), +27 % (sprints) en moyenne dans une méta-régression de 353 études, quel que soit l'âge [A] (PMID 39390310).
 - Restriction calorique : hausse de l'ADN mitochondrial musculaire (+35 %) dans un ECR de 36 sujets jeunes en surpoids, mais sans hausse des enzymes mitochondriales mesurées [B] (PMID 17341128).
 - Compléments « mitochondriaux » : CoQ10 (effet de performance petit et instable, certitude très faible à faible), MitoQ (échecs sur la fonction physique et la respiration musculaire), PQQ et acide alpha-lipoïque (aucune donnée mitochondriale humaine retenue) [B, voir tableau].

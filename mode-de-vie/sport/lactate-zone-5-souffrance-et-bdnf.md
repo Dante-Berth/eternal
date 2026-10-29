@@ -84,7 +84,7 @@ Limites : les rangs 5 à 9 viennent d'essais petits et de populations différent
 ## Formes disponibles et statut
 Effort physique : aucun statut réglementaire (non applicable). Compléments ou boissons « lactate » : pas de recherche effectuée sur Novel Food, ANSES ou allégations autorisées ; statut non consulté [?]. Les études animales utilisent le lactate de sodium en injection ; ne pas transposer à l'humain.
 
-## Ce qui est vendu vs démontré (Mythes marketing démontés)
+## Mythes marketing démontés
 - **« Le lactate, c'est ce qui brûle et fatigue »** : la revue de Robergs défend que la production de lactate ne cause pas l'acidose (PMID 15308499, PMID 31071454). Position argumentée mais pas un consensus établi dans ce dépôt : contre-arguments non recherchés [B, revue].
 - **« Plus de lactate = plus de BDNF = cerveau plus jeune »** : démontré uniquement chez la souris ; chez la souris âgée, le HIIT améliore les comportements sans passer par la voie BDNF du lactate (PMID 38293399) [C]. Chez l'humain : [?].
 - **« Le HIIT booste le BDNF »** : le BDNF sanguin monte (A, hétérogène), mais ce n'est pas un résultat de santé validé et l'effet n'est pas plus net que l'effort modéré dans toutes les analyses (voir [myokines.md](myokines.md)).

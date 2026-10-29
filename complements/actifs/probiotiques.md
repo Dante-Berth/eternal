@@ -41,7 +41,7 @@ sources_verifiees: partielle
 - La dose compte pour la diarrhée associée aux antibiotiques (haute dose supérieure à faible dose de la même souche) (PMID 34385227). UFC, souches et durées exactes des essais : non extraites ici [?].
 - Les produits vendus : souche non toujours précisée, viabilité en fin de vie du produit inconnue sans analyse [?].
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - Gélules, sachets, aliments fermentés (yaourt, kéfir). Pas de médicament équivalent en France dans cette recherche ; certains produits contenant *Saccharomyces boulardii* sont vendus comme médicament : statut non vérifié [?]. Statut complément, déclaration DGCCRF, allégations autorisées : non consultés [?].
 
 ## Sécurité, interactions, incompatibilités
@@ -55,7 +55,7 @@ sources_verifiees: partielle
 - « Soigne le colon irritable » : certitude faible à très faible (PMID 37541528).
 - « Bon pour le moral » : méta-analyse favorable mais très hétérogène, sur des patients déprimés ou anxieux diagnostiqués, pas sur le bien-être du sujet sain (PMID 39731509).
 
-## Produits notables (liens vers /produits)
+## Produits notables
 Aucune fiche produit à ce jour.
 
 Voir aussi : [dépression](../../sante-mentale-et-stress/conditions/depression.md), [anxiété](../../sante-mentale-et-stress/conditions/anxiete.md), [alimentation](../../mode-de-vie/alimentation.md).

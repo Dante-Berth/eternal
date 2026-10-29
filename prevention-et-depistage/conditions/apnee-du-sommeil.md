@@ -12,7 +12,7 @@ sources_verifiees: partielle
 
 Le syndrome d'apnées-hypopnées obstructives du sommeil (SAOS) est fréquent, sous-diagnostiqué, et associé à l'hypertension et aux maladies cardiovasculaires. Mais traiter par pression positive continue (PPC) n'a pas démontré, en randomisé, qu'il réduit les événements cardiovasculaires. Cette fiche sépare ce qui est démontré (somnolence, qualité de vie, tension chez les hypertendus non contrôlés) de ce qui reste une association.
 
-## TL;DR (5 lignes max)
+## TL;DR
 - **Fréquent** : environ 936 millions d'adultes de 30-69 ans (IAH ≥ 5) et 425 millions (IAH ≥ 15) dans le monde selon une modélisation financée par ResMed, fabricant de PPC (PMID 31300334). Chez les adultes américains : 13 % des hommes et 6 % des femmes avec IAH ≥ 15 (PMID 36378202).
 - **Dépistage de masse non recommandé** : preuves insuffisantes chez l'adulte asymptomatique (USPSTF 2022, recommandation I) [B, recommandations] (PMID 36378202). Dépister en cas de symptômes ou de contexte cardiovasculaire (hypertension résistante, fibrillation auriculaire récidivante, insuffisance cardiaque…) [B, avis d'experts] (PMID 34148375).
 - **PPC : efficace sur ronflement, somnolence, qualité de vie et humeur, pas sur les événements cardiovasculaires.** SAVE (n=2 717) : HR 1,10 (0,91-1,32), observance 3,3 h/nuit [B, ECR unique n=2717] (PMID 27571048) ; méta-analyse individuelle de 3 essais (n=4 186) : HR 1,01 (0,87-1,17) [A] (PMID 37787793).

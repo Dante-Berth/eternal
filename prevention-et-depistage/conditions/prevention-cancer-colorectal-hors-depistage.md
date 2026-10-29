@@ -12,7 +12,7 @@ sources_verifiees: partielle
 
 Le dépistage (FIT, coloscopie) est traité dans [dépistage colorectal](depistage-cancer-colorectal.md), qui ne couvre pas aspirine, calcium, fibres ni viande.
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Aspirine : Cochrane 2026, 10 ECR, 124 837 participants : pas de différence d'incidence à 5-10 ans (HR 1,00, 0,81-1,24) ni à 10-15 ans (HR 0,95) [A, certitude modérée] ; réduction possible à ≥ 15 ans (HR 0,78, 0,67-0,91) mais certitude très faible ; hémorragie extracrânienne grave RR 1,59 (1,30-1,95) [A, certitude haute] (PMID 41919561). Pas un bon pari en prévention primaire.
 - Calcium : 4 ECR, 1 200-2 000 mg/j, récidive d'adénome RR 0,89 (0,82-0,96) (effets fixes), NNT 20 [A, haute qualité] ; sur la récidive, pas l'incidence de cancer (PMID 27182169).
 - Fibres : +10 g/j de fibres totales, RR 0,90 (0,86-0,94) ; 3 portions/j de céréales complètes RR 0,83 (0,78-0,89) [B, cohortes] (PMID 22074852).

@@ -59,7 +59,7 @@ Les auteurs demandent de savoir si cette baisse se traduit par un bénéfice cli
 - Priorité raisonnable (non chiffrée par les sources relues) : antécédents familiaux d'infarctus ou d'AVC précoce, sténose aortique, maladie cardiovasculaire sans facteur de risque évident, LDL-C très élevé malgré traitement [?].
 - Dépistage en cascade dans les familles à haut risque : recommandé par l'ACC/AHA 2026, d'après une revue (PMID 42460806) ; modalités (qui, à quel âge, quel seuil) non lues [?].
 
-## Statut en France
+## Statut réglementaire (France/UE)
 Examen de biologie médicale prescrit. Prise en charge par l'Assurance maladie, cotation NABM et prix : sources contradictoires (un article grand public dit non remboursé, un document américain suggère le contraire), aucune source officielle retrouvée (recherche web du 2026-10-16) [?]. À demander au laboratoire et à l'assurance complémentaire.
 
 ## Erreurs fréquentes

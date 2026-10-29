@@ -20,7 +20,7 @@ sources_verifiees: partielle
 ## Mécanisme
 - Exfoliation de la couche cornée (AHA) et action kératolytique dans le sébum (BHA) d'après la littérature de revue ; mécanisme non relu pour cette fiche [?].
 
-## Preuves par indication (cheveux, peau, cicatrisation…) avec tags
+## Preuves par indication
 | Indication | Résultat | Preuve |
 |---|---|---|
 | Photovieillissement (rugosité, rides, taches) | 23 RCT : rétinoïdes en tête pour rides fines et hyperpigmentation ; acide glycolique réduit la rugosité ; tazarotène et acide glycolique avec plus d'effets indésirables | [A] (PMID 40707570) |
@@ -34,7 +34,7 @@ sources_verifiees: partielle
 - Avis (non obligations légales vérifiées) rapportés dans la fiche [peelings](../actes/peelings.md) : grand public ≤ 10 % à pH ≥ 3,5 avec protection solaire (panel CIR), recommandation allemande acide glycolique ≤ 4 % à pH ≥ 3,8, acide lactique ≤ 2,5 % à pH ≥ 5 ; document SCCNFP/0370/00, 2000. Limites actuelles UE (règlement (CE) 1223/2009, annexes) : non revérifiées [?].
 - Concentrations et pH des produits du commerce : à lire sur l'étiquette ; le pH efficace compte autant que le pourcentage.
 
-## Formes disponibles (topique, oral, injectable) et statut de chacune
+## Formes disponibles et statut
 - Cosmétiques en vente libre (toniques, sérums, masques) ; peelings plus concentrés réservés aux professionnels. Statut réglementaire fin (annexes du règlement, limites de l'acide salicylique selon l'usage) : non consulté dans CosIng [?].
 - Le médicament à l'acide salicylique ou aux kératolytiques (verrues, psoriasis) : hors périmètre.
 
@@ -51,7 +51,7 @@ sources_verifiees: partielle
 - « Plus on exfolie, plus la peau est belle » : irritation et barrière altérée sont des risques documentés (événements indésirables plus fréquents avec l'acide glycolique, PMID 40707570).
 - « Aussi efficace que le peroxyde de benzoyle » : un seul essai de marque, sur une crème multi-actifs (PMID 37941097).
 
-## Produits notables (liens vers /produits)
+## Produits notables
 Aucune fiche produit à ce jour.
 
 Voir aussi : [peelings](../actes/peelings.md), [rétinoïdes](retinoides.md), [acide azélaïque](acide-azelaique.md), [niacinamide](niacinamide.md), [protection solaire](protection-solaire.md).

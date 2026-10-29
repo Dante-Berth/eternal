@@ -21,7 +21,7 @@ sources_verifiees: partielle
 - Précurseur du NAD+ ; favoriserait la réparation de l'ADN après UV et réduirait l'immunosuppression cutanée induite par les UV (rationnel cité dans l'introduction des essais, PMID 36856616). Un essai randomisé a montré que la nicotinamide diminue l'immunosuppression induite par la thérapie photodynamique chez l'humain [B, ECR croisé n=30 en oral] : 500 mg oral 2 fois/j pendant 1 semaine réduit de 66 % l'immunosuppression induite par la PDT à haut débit (p < 0,0001) ; les auteurs précisent que la pertinence clinique est inconnue (PMID 22709272).
 - L'effet sur la réparation de l'ADN est un mécanisme proposé, et la clinique (réduction de 23 % dans un seul essai, nulle chez les greffés) ne le démontre pas à elle seule [?].
 
-## Preuves par indication (avec tags)
+## Preuves par indication
 | Indication | Résultat | Preuve |
 |---|---|---|
 | Prévention des cancers cutanés non mélanomes, haut risque immunocompétents | 386 participants (≥ 2 NMSC en 5 ans), 500 mg 2 fois/j, 12 mois : nouveaux NMSC −23 % (IC 4-38, p = 0,02) ; carcinomes spinocellulaires −30 % (IC 0-51, p = 0,05) ; basocellulaires −20 % (IC −6 à 39, p = 0,12) ; kératoses actiniques −11 % à 3 mois, −14 % à 6 mois, −20 % à 9 mois, −13 % à 12 mois ; aucun bénéfice 6 mois après l'arrêt ; événements indésirables non différents (PMID 26488693) | [B, ECR unique n=386] |

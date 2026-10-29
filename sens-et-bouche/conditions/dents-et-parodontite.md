@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Dents et parodontite (caries, gencives)
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Les deux maladies les plus fréquentes de la bouche sont les caries non traitées des dents permanentes (27 500 pour 100 000 en 2021) et la parodontite sévère (12 500 pour 100 000, soit plus d'un milliard de personnes) ; la charge n'a quasiment pas bougé en 30 ans [A] (PMID 40024264, 39192495).
 - Ce qui a la meilleure preuve : dentifrice fluoré (≥ 1000-1500 ppm) contre les caries [A] (PMID 30829399), brosse électrique plutôt que manuelle [A, certitude modérée] (PMID 24934383), moins de sucres libres [A, certitude modérée] (PMID 35302414), arrêt du tabac [A] (PMID 29656920).
 - Fil dentaire, brossettes, bain de bouche à la chlorhexidine : effets réels mais petits ou de courte durée, certitude faible à très faible pour le fil [A, faible certitude] (PMID 30968949) ; chlorhexidine : réduit la plaque mais tache les dents [A] (PMID 28362061).

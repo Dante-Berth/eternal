@@ -66,7 +66,7 @@ Voir [déclin cognitif](../../cerveau/conditions/declin-cognitif-et-neurodegener
 
 Hétérogénéité I² > 75 %. Voir [récupération musculaire](../../recuperation/conditions/recuperation-musculaire.md).
 
-## Concentrations (doses) étudiées vs vendues
+## Concentrations étudiées vs concentrations vendues
 - Essais chez l'âgé : souvent 0,1 à 0,14 g/kg/j (7 à 10 g/j pour 70 kg) (PMID 25386713, 37144634), ou ≥ 5 g/j ; avec ou sans phase de charge ≥ 20 g/j pendant 5–7 jours (PMID 34199420).
 - Femmes ménopausées : bénéfice avec ≥ 5 g/j et musculation, rien à ≤ 3 g/j sans musculation (PMID 42141930).
 - Allégations UE : bénéfice « obtenu avec 3 g par jour » (voir statut).

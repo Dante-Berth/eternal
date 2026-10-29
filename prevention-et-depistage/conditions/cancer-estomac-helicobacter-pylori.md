@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Cancer de l'estomac et éradication d'Helicobacter pylori
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Traiter H. pylori chez des porteurs sans cancer réduit l'incidence du cancer gastrique : RR 0,64 (IC 95 % 0,48-0,84, 8 ECR) [A] ; la mortalité par cancer gastrique : RR 0,78 (0,62-0,98, 5 ECR) [A] (PMID 39824392).
 - Après résection endoscopique d'une néoplasie précoce, l'éradication réduit les nouveaux cancers : RR 0,52 (0,38-0,71, 3 ECR) [A] (PMID 39824392).
 - Méta-analyse antérieure : 1,6 % de cancers (51/3 294) sous traitement contre 2,4 % (76/3 203) sans, RR 0,66 ; NNT « jusqu'à 15 » chez les hommes chinois, « jusqu'à 245 » chez les Américaines si l'effet dure toute la vie [A] (PMID 24846275). Le bénéfice absolu dépend donc fortement de l'incidence du pays.

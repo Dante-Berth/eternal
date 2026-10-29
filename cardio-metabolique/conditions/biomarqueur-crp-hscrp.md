@@ -44,7 +44,7 @@ Protéine de phase aiguë produite par le foie sous l'effet de l'IL-6 ; reflète
 - Si la CRP reste élevée dans un contexte de risque : traiter les facteurs classiques ([ApoB/LDL](apob-lipides-et-statines.md), [tension](tension-arterielle.md), [glycémie](glycemie-et-prediabete.md)) ; pas de traitement anti-inflammatoire validé en prévention primaire à partir de ce dosage seul [?].
 - Entraînement en résistance régulier : CRP −0,74 mg/L (MD) chez ≥ 60 ans ; effet sur le risque clinique non démontré (PMID 39740358) [A].
 
-## Statut en France
+## Statut réglementaire (France/UE)
 Examen de biologie médicale prescrit (CRP standard et hs-CRP). Cotation NABM, prix et remboursement : non retrouvés [?].
 
 ## Erreurs fréquentes

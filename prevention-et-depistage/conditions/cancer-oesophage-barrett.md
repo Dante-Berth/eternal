@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Cancer de l'œsophage et endobrachyœsophage (Barrett)
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Le Barrett est une lésion précancéreuse de l'adénocarcinome de l'œsophage. La surveillance endoscopique repose sur la biopsie, jugée subjective et incapable de repérer les progresseurs rapides (PMID 42866690).
 - Marqueur p53 anormal (20 % des Barrett) : progression vers dysplasie de haut grade/cancer 8 pour 100 personnes-années contre 0,3 sans anomalie ; RR 10,2 (6,9-15,0) en cohortes [B] ; mais sensibilité 42 % dans le Barrett non dysplasique : outil insuffisant seul (PMID 41738629).
 - Pour la progression néoplasique, l'ablation par radiofréquence et la chirurgie font mieux que la surveillance (méta-analyse en réseau, 23 ECR, 1 675 participants) [A, risque de biais élevé pour 6 études] (PMID 38709808).

@@ -35,7 +35,7 @@ sources_verifiees: partielle
 - Ex vivo : 0,2 % et 2 % de L-carnosine (PMID 37675862) ; rat : 0,2 % de carnosine dans un vecteur liposomal (PMID 40571202). Concentration de la crème d'ISDIN testée ex vivo : non donnée dans le résumé [?].
 - Produits vendus : concentration souvent non déclarée ; aucun produit du dépôt n'en contient.
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **Cosmétique** : ingrédient INCI « Carnosine », utilisé dans des crèmes ; CosIng : « CARNOSINE » (CAS 305-84-0), fonction « SKIN CONDITIONING » ; « ACETYL CARNOSINE » (CAS 56353-15-2), fonction « SKIN PROTECTING » ; aucune annexe ni restriction de concentration listée (CosIng, API publique, consulté le 2026-10-14).
 - **Médicament** : aucune spécialité « carnosine » ni « N-acétylcarnosine » dans la base publique des médicaments (BDPM, fichiers CIS_bdpm et CIS_COMPO_bdpm téléchargés le 2026-10-14). Le collyre de N-acétylcarnosine : statut en France (dispositif médical, complément ou produit non autorisé) non consulté [?].
 - **Oral** : la carnosine orale et la bêta-alanine sont traitées dans la fiche [bêta-alanine](../../complements/actifs/beta-alanine.md).
@@ -45,7 +45,7 @@ sources_verifiees: partielle
 - Collyre : la revue Cochrane recommande de futurs essais assez grands pour détecter les effets indésirables (PMID 28245346) ; données de sécurité détaillées : non extraites [?].
 - Une cataracte qui évolue nécessite une chirurgie ; retarder la consultation à cause d'un collyre est le risque principal : voir ci-dessous.
 
-## Produits notables (liens vers /produits)
+## Produits notables
 Aucun produit du dépôt. Pour les peptides anti-âge topiques mieux documentés : [palmitoyl pentapeptide-4](palmitoyl-pentapeptide-4.md), [GHK-Cu](ghk-cu.md).
 
 ## Alternatives à preuve supérieure

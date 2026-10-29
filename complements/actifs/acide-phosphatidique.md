@@ -20,7 +20,7 @@ sources_verifiees: partielle
 - Le PA est un messager lipidique qui stimule mTOR (la voie de la synthèse protéique). Dans des cellules musculaires C2C12, le PA de soja augmente la phosphorylation de p70 de +636 % (vs +221 % pour le PA d'œuf) [D] (PMID 24959196).
 - Question centrale : le PA ingéré atteint-il le muscle sous forme active ? Digestion des phospholipides en lysophospholipides et acides gras : non démontré : les deux revues relues décrivent seulement des hypothèses. Le PA exogène agirait par conversion extracellulaire en acide lysophosphatidique puis liaison à des récepteurs de surface (PMID 28184235), et les données humaines sont qualifiées de « limitées » (PMID 26566242) ; aucune mesure de l'arrivée du PA ingéré dans le muscle n'apparaît dans ces résumés [?] (cherché dans les deux résumés, rien trouvé).
 
-## Preuves par indication (avec tags)
+## Preuves par indication
 | Étude | Population, dose | Résultat | Preuve |
 |---|---|---|---|
 | Joy 2014 (PMID 24959196) | 28 hommes entraînés, 750 mg/j, 8 semaines de musculation périodisée | masse maigre +2,4 kg, surface de section +1,0 cm, presse à cuisses +51,9 kg vs placebo | [B, ECR n=28] ; financement non lisible dans le résumé (texte intégral non consulté) |

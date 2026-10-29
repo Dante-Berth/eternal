@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Prévention de la démence et de la maladie d'Alzheimer
 
-## TL;DR (5 lignes max)
+## TL;DR
 - La Commission Lancet 2024 liste des facteurs de risque modifiables de démence (dont l'hypoacousie et l'hypertension) ; chiffre global de fraction évitable non relu (pas de résumé PubMed) [?] (PMID 39096926). Données surtout observationnelles.
 - Essais multidomaines : FINGER (n=1 260) et US POINTER (n=2 111) montrent de petits gains de score cognitif, pas de réduction démontrée de démence [B] (PMID 25771249, PMID 40720610).
 - Tension : le contrôle intensif (< 120 mmHg) n'a pas réduit significativement la démence probable (HR 0,83 ; 0,67-1,04) mais a réduit le trouble cognitif léger (HR 0,81) [B, ECR unique n=9 361] (PMID 30688979).

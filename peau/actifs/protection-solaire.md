@@ -39,7 +39,7 @@ Filtres organiques (absorption) et minéraux (oxyde de zinc, dioxyde de titane :
 - Calcul : par définition, un SPF 50 laisse passer 1/50 (2 %) de la dose érythémale UVB et un SPF 30 1/30 (3,3 %) ; l'écart réel en usage dépend surtout de la quantité appliquée.
 - Visage : pas de quantité officielle trouvée ; estimation personnelle ≈ 1 g par jour (2 mg/cm² sur environ 500 cm² visage + cou), soit ≈ 30 ml par mois, base des prix par mois des fiches produits.
 
-## Formes disponibles (topique, oral, injectable) et statut de chacune
+## Formes disponibles et statut
 - **Statut** : produit cosmétique (règlement (CE) n° 1223/2009) ; seuls les filtres de l'annexe VI sont autorisés.
 - **Étiquetage UE** : catégories « faible » (6–10), « moyenne » (15–25), « haute » (30–50), « très haute » (50+, SPF mesuré ≥ 60) ; protection UVA d'au moins 1/3 du SPF étiqueté et longueur d'onde critique de 370 nm ; allégations interdites : « écran total », « protection totale » (Recommandation 2006/647/CE de la Commission du 22 septembre 2006, EUR-Lex, consulté le 2026-10-03).
 - **Restrictions récentes de filtres** : benzophénone-3 limitée à 6 % (visage, mains, lèvres hors sprays), 2,2 % (corps, sprays) et 0,5 % (autres produits) ; octocrylène limité à 9 % (aérosols) et 10 % (autres) (règlement (UE) 2022/1176 du 7 juillet 2022, EUR-Lex, consulté le 2026-10-03). 4-méthylbenzylidène camphre (4-MBC) interdit : plus de mise sur le marché depuis le 1er mai 2025, plus de mise à disposition depuis le 1er mai 2026 (règlement (UE) 2024/996, EUR-Lex, consulté le 2026-10-03).

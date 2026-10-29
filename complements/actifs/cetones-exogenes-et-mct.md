@@ -22,7 +22,7 @@ sources_verifiees: partielle
 - Les MCT sont absorbés vite et partiellement convertis en cétones par le foie ; l'élévation du BHB après MCT est modeste (MD = 0,355 dans la méta-analyse Alzheimer, unité non précisée dans le résumé) [A] (PMID 31870908).
 - Un ester de cétone limite des symptômes de surentraînement fonctionnel dans un petit ECR de 18 hommes entraînés (3 semaines de charge d'entraînement), avec un meilleur résultat d'endurance ; effet à confirmer, effectif minuscule [B, ECR n=18] (PMID 31039280).
 
-## Preuves par indication (avec tags)
+## Preuves par indication
 | Indication | Résultat | Preuve |
 |---|---|---|
 | Performance d'endurance (aigu) | 13 ECR : g global −0,05 (IC −0,30 à 0,20) ; contre-la-montre −0,04 ; esters −0,07 ; sels −0,02 ; BHB sanguin toujours augmenté (PMID 32045881). Contre-exemples : améliorations de l'endurance décrites chez 39 athlètes d'élite en 5 études, sans chiffre de performance dans le résumé (PMID 27475046) ; diester : −2 ± 1 % au contre-la-montre de ~31 km, 10 cyclistes professionnels, avec inconfort digestif et effort perçu plus élevé (PMID 29109686) | [A, résultat nul] |

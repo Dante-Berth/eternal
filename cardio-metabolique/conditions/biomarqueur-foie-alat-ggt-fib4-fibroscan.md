@@ -57,7 +57,7 @@ Lecture : toutes ces relations sont des associations pronostiques ou des perform
 - FIB-4 intermédiaire/élevé : élastométrie puis avis spécialisé.
 - Leviers de la stéatose (poids, activité, alimentation) : [exercice](../../mode-de-vie/exercice-physique.md), [alimentation](../../mode-de-vie/alimentation.md) ; effet chiffré sur ALAT ou fibrose non extrait dans cette fiche [?]. Voir [MASLD](../../prevention-et-depistage/conditions/steatose-hepatique-metabolique-masld.md).
 
-## Statut en France
+## Statut réglementaire (France/UE)
 Examens de biologie (ALAT, ASAT, GGT, NFS plaquettes) prescrits ; FIB-4 se calcule sans examen supplémentaire. Élastométrie (Fibroscan) : acte médical. Remboursement, indications HAS, cotation : non consultés [?].
 
 ## Erreurs fréquentes

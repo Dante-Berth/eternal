@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Stress chronique et cortisol : comment le réduire
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Le cortisol n'est pas une toxine : c'est une hormone au rythme circadien (pic au réveil, creux la nuit). Un cortisol « trop élevé » au sens médical, c'est le syndrome de Cushing, rare et diagnostiqué par un endocrinologue, pas le stress du quotidien. Les tests vendus au grand public ne font pas ce diagnostic.
 - Association n'est pas causalité : un cortisol de cheveu plus haut accompagne les maladies cardiovasculaires (SMD 0,48, étude transversale) [A, transversal, causalité non établie] (PMID 37926862) ; un rythme diurne aplati ou une salive tardive élevée prédisent la mortalité cardiovasculaire dans une cohorte de 1 090 personnes (31 décès cardiovasculaires) [B, cohorte unique] (PMID 35395560). Baisser le cortisol réduit-il le risque ? Aucun essai trouvé (recherches PubMed « cortisol-lowering intervention cardiovascular events randomized trial » et variantes : aucun résultat pertinent) [?].
 - Ce qui baisse le cortisol mesuré : la méditation de pleine conscience (MBSR vs contrôles, g = −0,38) [A, hétérogène] (PMID 42691284) ; le yoga et l'exercice modéré [A, faible certitude] (PMID 41441399, 28963884). Mais en milieu de travail, la méditation baisse le stress perçu sans effet significatif sur le cortisol [A, faible certitude] (PMID 41987765) : le marqueur et le symptôme ne bougent pas toujours ensemble.

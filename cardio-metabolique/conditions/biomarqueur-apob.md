@@ -41,7 +41,7 @@ Lecture : la discordance identifie un risque résiduel, mais les seuils varient 
 ## Que faire d'un ApoB élevée
 Les mêmes leviers que pour le LDL-C, sans seuil d'ApoB validé par un essai : alimentation, activité physique, perte de poids, puis traitement médicamenteux décidé par le médecin selon le risque global (SCORE2). Détail et preuves : [ApoB, lipides et statines](apob-lipides-et-statines.md), [alimentation](../../mode-de-vie/alimentation.md), [exercice physique](../../mode-de-vie/exercice-physique.md). Pas de dosage ni de schéma ici.
 
-## Statut en France
+## Statut réglementaire (France/UE)
 Examen de biologie médicale prescrit. Cotation NABM, prix, remboursement : non retrouvés dans les sources officielles consultées (recherche web des 2026-10-16 et 2026-10-17 ; la page Biol'AM d'ameli, datée du 2026-10-09, renvoie à des fichiers XLSX par code d'acte que je n'ai pas ouverts) [?].
 
 ## Erreurs fréquentes

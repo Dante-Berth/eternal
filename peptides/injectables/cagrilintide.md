@@ -36,7 +36,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 Sans objet (pas de posologie, règle 7 pour les produits hors AMM). Doses, paliers et fréquence des essais sont ceux d'un protocole médical, pas une consigne. Le contenu réel d'un flacon « cagrilintide » vendu en ligne est inconnu sans analyse.
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **France** : aucune occurrence « cagrilintide » dans les fichiers CIS_bdpm et CIS_COMPO_bdpm de la base publique des médicaments (BDPM, téléchargés le 2026-10-14). Le **tirzépatide (Mounjaro)** a une AMM en procédure centralisée (date d'AMM 2024-04-19) et est commercialisé (BDPM, consulté le 2026-10-14) ; le **sémaglutide** a un statut équivalent : voir la fiche dédiée.
 - **UE / FDA** : voir TL;DR. Dépôt FDA le 2025-12-18 (Novo Nordisk, communiqué du 2025-12-18, consulté le 2026-10-14). Aucun dépôt EMA mentionné dans les communiqués consultés. openFDA (Drugs@FDA et étiquettes) ne renvoie aucune entrée pour la substance « cagrilintide » au 2026-10-14, donc aucun produit approuvé enregistré à cette date ; la base peut avoir un décalage.
 - **ANSM** : la mise en garde 2026 sur les « peptides » vendus en ligne cite le rétatrutide, pas le cagrilintide ; son message général (« Ces produits n'ont pas été évalués par les autorités de santé et ne sont pas autorisés ») s'applique à toute vente hors circuit (ANSM, 2026-07-02 mise à jour 2026-08-31, consultée le 2026-10-14). La vente en ligne de médicaments sur prescription est illégale.

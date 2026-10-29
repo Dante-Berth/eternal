@@ -37,7 +37,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 Les essais WHI utilisaient des œstrogènes équins conjugués par voie orale, avec ou sans acétate de médroxyprogestérone ; les traitements actuels (estradiol, voie cutanée, progestérone micronisée) diffèrent, et la Cochrane 2025 souligne que ses conclusions reposent sur une étude orale « pouvant ne pas représenter » la pratique actuelle (PMID 41307293). Doses : sans objet pour cette fiche (prescription individuelle).
 
-## Formes disponibles (topique, oral, injectable) et statut de chacune
+## Formes disponibles et statut
 - **Médicaments sur ordonnance** (estradiol, valérate d'estradiol, tibolone ; oral, patch, gel, etc.) avec SMR important lorsque les symptômes altèrent la qualité de vie ; HAS, communiqué du 2014-07-16 (consulté le 2026-10-12) : plus faible dose efficace, plus court temps possible, réévaluation au moins annuelle, jamais d'œstrogène sans progestatif chez la femme non hystérectomisée. Mise à jour récente de la HAS ou de l'ANSM : non trouvée dans la recherche ; voies d'administration et progestérone micronisée : non vérifiées dans une source officielle [?].
 - **Hors circuit médical** (crèmes « bio-identiques » en vente libre, hormones importées) : statut et contenu non vérifiés [?].
 - Alternative non hormonale ciblant la voie NKB (fézolinétant) mentionnée dans une revue : voir [kisspeptine](../../peptides/injectables/kisspeptine.md) ; statut français non vérifié [?].
@@ -54,7 +54,7 @@ Les essais WHI utilisaient des œstrogènes équins conjugués par voie orale, a
 - « Tout THM donne un cancer du sein » : le risque dépend du type (œstrogène seul vs œstroprogestatif) et de la durée (PMID 31474332, PMID 32721007).
 - « La DHEA ou les compléments remplacent un THM » : voir [DHEA](dhea.md) ; l'effet sur les bouffées de chaleur n'est pas démontré dans les sources lues [?].
 
-## Produits notables (liens vers /produits)
+## Produits notables
 Aucune fiche produit à ce jour.
 
 Voir aussi : [ostéoporose et densité osseuse](../conditions/osteoporose-et-densite-osseuse.md), [DHEA](dhea.md), [désir sexuel hypoactif de la femme](../../sexualite/conditions/desir-sexuel-hypoactif-femme.md), [bilans biologiques](../conditions/bilans-biologiques.md).

@@ -52,7 +52,7 @@ La VS (vitesse de sédimentation des globules rouges) dépend surtout du fibrino
 - Prévention : ne pas doser. Si besoin d'un indicateur d'inflammation, une hs-CRP bien prélevée ([CRP](biomarqueur-crp-hscrp.md)) ; l'essentiel du risque se traite sur [ApoB](biomarqueur-apob.md), [tension](tension-arterielle.md), [glycémie](glycemie-et-prediabete.md) et le tabac.
 - Fibrinogène haut mesuré par hasard : chercher une cause (infection, tabac, obésité, maladie inflammatoire) et ne pas traiter le chiffre seul.
 
-## Statut en France
+## Statut réglementaire (France/UE)
 Examens de biologie médicale prescrits (fibrinogène, VS). Cotation NABM, prix, remboursement : non retrouvés [?].
 
 ## Erreurs fréquentes

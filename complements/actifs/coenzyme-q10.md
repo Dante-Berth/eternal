@@ -39,7 +39,7 @@ sources_verifiees: partielle
 - Les optimums annoncés (100-200 mg/j pour la tension, 400-500 mg/j pour le cholestérol) viennent d'analyses dose-réponse post hoc (PMID 36130103, PMID 36337001) : pas des consignes. Doses des autres essais : non extraites ici [?].
 - Ubiquinol vs ubiquinone : la supériorité d'absorption alléguée n'a pas été vérifiée ici [?].
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - Gélules d'ubiquinone ou d'ubiquinol (complément alimentaire). Statut réglementaire en France, plafonds éventuels, allégations autorisées : non consultés [?]. AMA : non recherché [?].
 
 ## Sécurité, interactions, incompatibilités

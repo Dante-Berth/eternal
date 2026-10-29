@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Tumeurs cérébrales : facteurs de risque et associations
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Peu de causes établies : le rayonnement ionisant (surtout dans l'enfance) est le facteur environnemental le mieux étayé ; le reste est mal connu [B].
 - Allergies/atopie : associées à un risque de gliome plus bas (RR 0,61 pour l'allergie) [A, faible certitude] (PMID 17925535). Association observationnelle, causalité non démontrée.
 - Téléphone mobile : pas d'association avec le gliome (mRR 1,01 ; IC 0,89-1,13) dans une revue systématique de 63 articles [A] (PMID 39241333).
@@ -56,7 +56,7 @@ Aucun protocole de prévention des tumeurs cérébrales n'est justifié par les 
 ## Quand consulter
 Maux de tête nouveaux et progressifs, crise d'épilepsie inaugurale, déficit neurologique, troubles de la vision ou du comportement : consultation rapide.
 
-## Statut réglementaire
+## Statut réglementaire (France/UE)
 Non recherché (pas de produit concerné) [?].
 
 À voir aussi : [Prévention des cancers](prevention-des-cancers.md) · [Déclin cognitif](../../cerveau/conditions/declin-cognitif-et-neurodegenerescence.md)

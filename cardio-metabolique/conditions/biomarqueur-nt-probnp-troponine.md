@@ -49,7 +49,7 @@ STOP-HF : 1 374 sujets avec facteurs de risque CV (âge moyen 64,8 ans, 39 cabin
 ## Que faire d'un résultat élevé
 Consulter : le médecin cherche la cause (tension, rythme cardiaque, reins, échographie). Pas d'auto-interprétation ni de traitement préventif sur le chiffre seul. Leviers généraux : [tension artérielle](tension-arterielle.md), [exercice physique](../../mode-de-vie/exercice-physique.md), [alimentation](../../mode-de-vie/alimentation.md), [statines](../actifs/statines.md).
 
-## Statut en France
+## Statut réglementaire (France/UE)
 Examens de biologie médicale prescrits. Cotation NABM, prix, indications remboursées : non retrouvés dans les sources officielles consultées [?]. Aucun statut AMA pertinent.
 
 ## Erreurs fréquentes

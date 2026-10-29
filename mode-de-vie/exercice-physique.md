@@ -81,7 +81,7 @@ Umbrella review de 133 revues (2 724 RCT) : effets maintenus après exclusion de
 - « Plus de fitness = toujours mieux » : l'étude de Cleveland ne trouve pas de plafond, mais c'est une cohorte de patients référés (biais de sélection) [B]. À l'inverse, un travail physiquement exigeant avec faible condition cardio-respiratoire est associé à plus de mortalité (HR 1,22 vs faible condition + faible activité professionnelle, 9 922 hommes) : l'activité professionnelle ne « compte » pas comme du sport [B] (PMID 40096625).
 - « Les compléments protéinés spéciaux boostent le muscle » : pas supérieurs à la protéine simple (PMID 30824459) [A].
 
-## Formes et statut
+## Formes disponibles et statut
 Aérobie, renforcement, équilibre, danse, HIIT, multicomposante. Aucun statut réglementaire. Dopage : sans objet.
 
 ## Sécurité, contre-indications

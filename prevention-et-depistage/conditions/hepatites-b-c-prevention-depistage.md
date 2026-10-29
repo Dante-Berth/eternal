@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Hépatites B et C : prévention et dépistage
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Hépatite B : évitable par vaccin ; la vaccination ciblée et universelle réduit l'infection (revue de 21 méta-analyses) [A].
 - Hépatite C : pas de vaccin ; traitement par antiviraux à action directe (guérison virologique), dépistage par sérologie.
 - Le dépistage combiné VIH-VHB-VHC avec TROD est recommandé par la HAS pour les populations exposées ; test VIH une fois dans la vie à 15-70 ans (HAS 2017) (consultées le 2026-10-15 via recherche web).

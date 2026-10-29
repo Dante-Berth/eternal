@@ -41,7 +41,7 @@ Le RDW mesure la variabilité de taille des globules rouges (anisocytose). Il mo
 - Traiter la cause si elle est identifiée ; sinon surveillance par le médecin. Pas de complément à prendre « pour le RDW » : aucun essai relu [?].
 - Ne pas utiliser le RDW pour dire si on « vieillit mal » : c'est un indicateur global, non spécifique.
 
-## Statut en France
+## Statut réglementaire (France/UE)
 Paramètre de la NFS, examen de biologie médicale. Cotation et remboursement : non relevés [?].
 
 ## Erreurs fréquentes

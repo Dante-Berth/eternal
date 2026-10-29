@@ -39,7 +39,7 @@ Fiche « examen » : comment doser, quand croire le chiffre. Symptômes et trait
 - Le traitement de substitution est un médicament avec contrôle : preuves de sécurité (TRAVERSE) et d'efficacité dans [testostérone](../actifs/testosterone.md). Pas de dosage ni de schéma ici.
 - Compléments dits « boosters » : pas de preuve de bénéfice démontré dans les fiches liées ([boosters](../../complements/actifs/boosters-de-testosterone.md)).
 
-## Statut en France
+## Statut réglementaire (France/UE)
 Examen de biologie médicale prescrit. Cotation NABM, prix, remboursement : non retrouvés [?]. Traitement : médicament sur ordonnance (voir [testostérone](../actifs/testosterone.md)).
 
 ## Erreurs fréquentes

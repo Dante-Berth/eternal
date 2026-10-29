@@ -12,7 +12,7 @@ sources_verifiees: partielle
 
 Dans la goutte, la cause (l'urate) est ciblable : maintenir l'uricémie sous un seuil permet la dissolution des cristaux (ameli). Pourtant seulement un tiers à la moitié des patients reçoivent un traitement hypo-uricémiant (PMID 32541923). À l'inverse, traiter une hyperuricémie sans symptôme pour protéger le cœur ou le rein n'a pas fonctionné dans les essais lus.
 
-## TL;DR (5 lignes max)
+## TL;DR
 - **Traitement de fond dès la goutte confirmée, avec cible d'uricémie < 360 µmol/L (< 6 mg/dL)**, < 300 si goutte sévère (EULAR 2016) ; allopurinol en première intention, dose progressive [B, recommandations] (PMID 27457514). Ameli donne la même cible (consulté 2026-10-15).
 - **Le soin organisé marche** : soins infirmiers structurés avec cible d'uricémie : 95 % vs 30 % sous la cible à 2 ans (RR 3,18 ; 2,42-4,18) [B, ECR unique n=517] (PMID 30343856).
 - **Hyperuricémie sans crise : pas de traitement médicamenteux** (ameli). Allopurinol chez coronariens sans goutte : HR 1,04 (0,89-1,21) sur infarctus/AVC/mort CV [B, ECR unique n=5721] (PMID 36216006) ; chez insuffisants rénaux : eGFR -3,33 vs -3,23 ml/min/an [B, ECR unique n=363] (PMID 32579811).

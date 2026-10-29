@@ -33,7 +33,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 - Essai comparatif : 0,5 % deux fois par jour (PMID 29947134). Quatre essais sur quinze ne précisent pas la teneur (PMID 38564402). Les produits du commerce déclarent souvent peu ou pas le pourcentage [?].
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - Ingrédient cosmétique (sérums, crèmes) en vente libre. Aucun médicament. Médicament : aucun repéré dans la littérature lue ; BDPM non interrogée pour cette substance [?].
 - UE : nom INCI BAKUCHIOL, CAS 10309-37-2, fonctions antimicrobien, antioxydant, soin de la peau et émollient ; aucune annexe (interdiction, restriction) liée, d'après un miroir tiers de CosIng (inventaire n° 32053, données du 13/02/2019, consulté le 2026-10-13). Ce miroir n'est pas la base officielle, dont la page n'a pas pu être lue : statut officiel (annexes II à VI du règlement (CE) 1223/2009, avis du CSSC) non vérifié [?]. Aucun avis du CSSC (comité scientifique européen pour la sécurité des consommateurs) sur le bakuchiol retrouvé dans une recherche web.
 
@@ -49,7 +49,7 @@ sources_verifiees: partielle
 - « Naturel donc sûr » : un cas de dermatite de contact existe (PMID 36176207), et le bakuchiol est décrit comme un allergène cosmétique dans plusieurs cas rapportés (PMID 30644106, PMID 31423588, PMID 42014129).
 - « Remplace la trétinoïne » : non comparé [?].
 
-## Produits notables (liens vers /produits)
+## Produits notables
 - [Sérum concentré Bakuchiol (Aroma-Zone)](../produits/aroma-zone-serum-bakuchiol.md) : 1 % déclaré, 7,95 € les 30 ml, preuve [B] sur l'actif (pas sur le produit).
 
 Voir aussi : [rétinoïdes](retinoides.md), [vitamine C](vitamine-c.md), [niacinamide](niacinamide.md), [protection solaire](protection-solaire.md).

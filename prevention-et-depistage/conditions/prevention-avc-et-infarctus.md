@@ -12,7 +12,7 @@ sources_verifiees: partielle
 
 Fiche de synthèse : elle dit **comment décider** (score de risque, qui traiter, quoi ne pas prendre). Le détail de chaque levier est dans les fiches voisines : [tension artérielle](../../cardio-metabolique/conditions/tension-arterielle.md), [ApoB, lipides et statines](../../cardio-metabolique/conditions/apob-lipides-et-statines.md), [glycémie et prédiabète](../../cardio-metabolique/conditions/glycemie-et-prediabete.md), [tabac et alcool](tabac-et-alcool.md), [statines](../../cardio-metabolique/actifs/statines.md).
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Le risque se pilote par le **risque global** (âge, sexe, tabac, tension, cholestérol, diabète), pas facteur par facteur : SCORE2 estime le risque à 10 ans chez les 40-69 ans sans maladie CV ni diabète en Europe [B, modèle dérivé de 45 cohortes] (PMID 34120177).
 - **Aspirine en prévention primaire : en général non.** Méta-analyse de 13 essais : -11 % d'événements CV (HR 0,89) mais +43 % d'hémorragies majeures (HR 1,43) ; NNT 265, NNH 210 [A] (PMID 30667501). ASPREE (≥ 70 ans) : pas de bénéfice CV, plus d'hémorragies, mortalité plus haute [B, ECR unique n=19 114] (PMID 30221597, 30221595).
 - Polypilule (statine + antihypertenseurs ± aspirine) : bénéfice dans deux essais de prévention primaire, mais en pays à revenu faible/intermédiaire et sans équivalent commercialisé testé en France [B] (PMID 33186492, 31448738).

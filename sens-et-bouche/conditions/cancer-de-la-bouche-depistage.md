@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Cancer de la bouche et dépistage oral
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Le dépistage par examen visuel n'a qu'un essai randomisé (Kerala) : mortalité globale non significativement réduite (taux 0,79, IC 0,51-1,22), mais -34 % chez les consommateurs de tabac ou d'alcool (0,66, IC 0,45-0,95) [B, ECR unique n=191 873] (PMID 15936419).
 - Cochrane (2005) : pas de preuve pour recommander ou non le dépistage en population générale (PMID 15689610, ancien).
 - Les lésions précancéreuses se transforment en cancer : 7,9 % en moyenne ; leucoplasie 9,5 % ; érythroplasie 33,1 % ; leucoplasie verruqueuse proliférante 49,5 % ; lichen plan 1,4 % [A, observationnel] (PMID 31803979).

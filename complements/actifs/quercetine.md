@@ -21,7 +21,7 @@ sources_verifiees: partielle
 - Hypothèse sénolytique : le dasatinib (inhibiteur de tyrosine kinases) et la quercétine (flavonoïde) bloquent des voies de survie anti-apoptotiques des cellules sénescentes ; « hit-and-run », demi-vies d'élimination < 11 h (PMID 31542391, abstract). Le rôle propre de la quercétine dans l'association n'est pas isolé dans les essais humains lus [?].
 - Dans la maladie d'Alzheimer légère (5 patients, ouvert), le dasatinib a été détecté dans le liquide céphalo-rachidien (rapport LCR/plasma 0,4-0,9 %) ; **la quercétine n'a pas été détectée** dans le LCR [B] (PMID 37679434).
 
-## Preuves par indication (avec tags)
+## Preuves par indication
 | Indication | Résultat | Preuve |
 |---|---|---|
 | Tension artérielle | 7 ECR (587 patients) : systolique −3,04 mmHg (IC −5,75 à −0,33), diastolique −2,63 mmHg ; effet seulement à ≥ 500 mg/j (systolique −4,45 mmHg), non significatif sous 500 mg/j (PMID 27405810). 17 ECR (896 participants) : systolique −3,09 mmHg (IC −4,59 à −1,59), diastolique −2,86 mmHg (PMID 31940027) | [A, effet faible, essais petits et hétérogènes] ; un effet de −3 mmHg est modeste comparé à un antihypertenseur et ne dit rien sur les événements cardiovasculaires [?] |

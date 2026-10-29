@@ -50,7 +50,7 @@ Complément de [entrainement-en-resistance.md](entrainement-en-resistance.md) (q
 - Les méta-analyses ne fixent pas de dose optimale universelle ; le volume modère l'effet (PMID 26545362). Les chiffres ci-dessous sont des ordres de grandeur issus des études citées, pas des prescriptions : 10-12 sem. d'essais, charge 40-80 % 1RM, 2-3 séances/sem. (PMID 34618979, 42660338).
 - Ordre logique : force de base d'abord ([entrainement-en-resistance.md](entrainement-en-resistance.md)), puis intention rapide sur charges modérées, puis sauts de faible amplitude. Cette séquence n'est pas validée par un essai comparatif [?].
 
-## Vendu vs démontré (mythes marketing démontés)
+## Mythes marketing démontés
 - « Vite = beaucoup mieux que lent pour les seniors » : l'avantage fonctionnel n'est pas concluant et biaisé par les petites études (PMID 31505227), même si la puissance elle-même progresse davantage [A] (PMID 26545362).
 - « Le power training prévient les chutes » : amélioration limite de tests de risque (TUG, p = 0,05), pas de chutes mesurées dans ces méta-analyses (PMID 36868491) [A, effet limite]. Aucun ECR de chutes réelles vérifié [?].
 - « Les sauts font gagner de l'os » : oui au col fémoral, mais peu chez les âgés aux autres sites (PMID 38305252) [A].

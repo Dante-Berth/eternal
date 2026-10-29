@@ -44,7 +44,7 @@ La 25-OH-D est le métabolite de stockage, le marqueur retenu pour évaluer le s
 - Taux bas : correction d'une carence avec un médecin (type de vitamine D et dose, voir la fiche [vitamine D](../../complements/actifs/vitamine-d.md) ; pas de schéma ici). Calcifediol réservé à des cas particuliers (rapidité, atteinte hépatique) selon un consensus d'experts mexicain (PMID 40512300, [B, consensus]).
 - Taux haut : le document de l'Assurance Maladie écrit qu'« il semble peu probable d'observer des signes de toxicité avec des apports journaliers inférieurs à 10 000 UI » ; seuil sanguin de toxicité : non relevé [?]. Un taux très élevé chez un sujet qui prend des compléments justifie un avis médical (hypercalcémie, voir la fiche [vitamine D](../../complements/actifs/vitamine-d.md)).
 
-## Statut en France
+## Statut réglementaire (France/UE)
 Examen de biologie médicale prescrit. **Pris en charge par l'Assurance Maladie uniquement dans les 6 situations ci-dessus** (la NABM les reprend comme condition limitative, opposable aux prescripteurs et aux biologistes). En dehors, y compris à la demande du patient, le dosage n'est pas remboursé et le médecin doit écrire « NR » sur l'ordonnance (Assurance Maladie, « Dosage de la vitamine D », fiche datée de 2014/2016, consultée le 2026-10-17 ; mise à jour de la NABM depuis : non vérifiée). Prix hors remboursement : non relevé [?].
 
 ## Erreurs fréquentes

@@ -21,7 +21,7 @@ sources_verifiees: partielle
 - Fixe le fer et module l'immunité innée ; hypothèses anti-infectieuses et anti-inflammatoires. Pour l'anémie, l'effet proposé tient à la régulation de l'absorption du fer, sans mécanisme tranché dans les résumés lus [?].
 - Les effets systémiques observés (IL-6 −24,9 pg/mL, CRP et cytotoxicité NK inchangées chez l'adulte) sont des biomarqueurs (PMID 35481594) [A].
 
-## Preuves par indication (avec tags)
+## Preuves par indication
 | Indication | Résultat | Preuve |
 |---|---|---|
 | Anémie ferriprive de la grossesse | 4 ECR, 600 femmes : Hb +0,77 g/dL vs sulfate ferreux à 4 semaines (IC 0,04-1,55) ; différence non significative en anémie légère (+0,80, IC −0,21 à 1,82), significative en anémie modérée (1 essai, 228 femmes, +0,68) ; moins d'effets digestifs ; les auteurs recommandent la lactoferrine « comme agent de choix » (PMID 29059584), conclusion forte au regard des 4 essais | [A, petits ECR] |

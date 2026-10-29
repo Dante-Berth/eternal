@@ -36,7 +36,7 @@ Les revues citées placent ces molécules dans le « pipeline » (PMID 42290527,
 - Essais : clascotérone solution 5 %, pyrilutamide 0,5 % deux fois par jour. Ce sont des doses d'essais, pas une consigne.
 - Des produits « KX-826 » ou « clascotérone » circulent en ligne hors circuit autorisé : contenu, pureté et dose réels inconnus [?].
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **Clascotérone crème 1 % (Winlevi)** : FDA 2020 (acné) (PMID 33030710). Statut dans l'UE et en France : non consulté [?].
 - **Clascotérone solution (Breezula)** : en développement ; selon des sources de presse, dépôt de demande aux États-Unis prévu début 2027 (dates divergentes selon les sources, non confirmées par le fabricant) [?].
 - **Pyrilutamide** : en Chine, dépôt de demande d'autorisation annoncé par l'entreprise ; aucune autorisation en France ou dans l'UE trouvée ; BDPM et EMA non consultées [?].

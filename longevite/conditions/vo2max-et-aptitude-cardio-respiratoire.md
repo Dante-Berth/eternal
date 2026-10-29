@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # VO2max et aptitude cardio-respiratoire
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Association inverse forte et sans plafond observé entre aptitude cardio-respiratoire (CRF) et mortalité toutes causes [B, cohortes et méta-analyse de cohortes] ; reste observationnelle.
 - Le gain de CRF dans le temps est associé à moins de décès [B, cohorte], mais aucun ECR ne montre qu'augmenter le VO2max réduit la mortalité [?].
 - Les montres et tracker estiment le VO2max avec une erreur individuelle large : erreur absolue moyenne 15,8 % pour l'Apple Watch Series 7 sur 19 sujets [B, petite étude] ; les montres à algorithme basé sur l'effort sont plus justes que celles basées sur le repos [A, méta-analyse de 14 études].

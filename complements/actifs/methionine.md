@@ -47,7 +47,7 @@ Limites : toutes les études de restriction humaines durent de 4 à 16 semaines 
 - Restriction : 2 mg/kg/j dans l'essai de 2011 (PMID 21346062) ; l'apport habituel est bien supérieur (NHANES : « bien au-dessus des apports recommandés », selon les auteurs, PMID 34327571).
 - Doses des produits vendus et seuil de sécurité : non recherchés [?].
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - L-méthionine en gélules, DL-méthionine (additif alimentaire pour l'élevage), S-adénosylméthionine (SAMe, autre molécule : non traitée ici).
 - Statut réglementaire France/UE de la méthionine en complément alimentaire, éventuel usage médicamenteux, statut AMA : non consultés [?].
 

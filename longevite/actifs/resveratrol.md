@@ -23,7 +23,7 @@ sources_verifiees: partielle
 - Biodisponibilité orale faible : le resvératrol est rapidement conjugué (glucuronides, sulfates) et expulsé par des transporteurs intestinaux (MRP2, BCRP) [C] (PMID 22750234, revue ; modèle animal et cellules).
 - Chez l'humain : 30 jours de 150 mg/j chez 11 hommes obèses : activation d'AMPK, hausse de SIRT1 et PGC-1α musculaires, baisse de la glycémie, des triglycérides et de la pression systolique, mais aussi **baisse du métabolisme de repos** [B, ECR croisé n=11] (PMID 22055504). Ce sont des biomarqueurs musculaires et métaboliques dans un tout petit essai, jamais répliqués avec la même ampleur dans la littérature retenue ici.
 
-## Preuves par indication (avec tags)
+## Preuves par indication
 **Diabète de type 2 et insulinorésistance (biomarqueurs)**
 - Méta-analyse de 30 études (supplémentation et diabète) : réduction significative de l'insulinorésistance (SMD −0,34 ; IC95 −0,64 à −0,04 ; I² 70 %) et de l'HbA1c (SMD −0,64 ; IC95 −1,22 à −0,07 ; I² 90 %) ; glycémie à jeun significativement réduite uniquement chez les diabétiques (SMD −0,85 ; I² 90 %) [A, contradictoire, très hétérogène] (PMID 33480264). I² de 70 à 90 % : les essais ne mesurent pas la même chose.
 - Revue Cochrane (3 ECR, 50 participants, 10 à 1000 mg/j, 4 à 5 semaines) : **aucun critère patient-pertinent à long terme** rapporté (mortalité, complications du diabète) [B, 3 ECR, n=50] (PMID 31978258).

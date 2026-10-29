@@ -21,7 +21,7 @@ sources_verifiees: partielle
 - Antioxydant et cytoprotecteur dans des modèles animaux et cellulaires ; effets sur la neurogenèse, la neuro-inflammation et les agrégats de TDP43 chez la souris âgée [C] (PMID 38446314). Pas de preuve que ce mécanisme opère à l'échelle clinique chez l'humain [?].
 - Une revue propose que l'ergothionéine soit un micronutriment sous-estimé, nécessaire au vieillissement en bonne santé : hypothèse, non démontrée par essai ; la revue s'appuie sur des associations observationnelles (taux sanguins en baisse après 60 ans, taux élevés associés à une moindre mortalité cardiovasculaire et globale) [B, observationnel, association] (PMID 38018890).
 
-## Preuves par indication (avec tags)
+## Preuves par indication
 | Indication | Résultat | Preuve |
 |---|---|---|
 | Longévité, souris et vers | durée de vie médiane et maximale allongée chez la souris mâle (4-5 mg/kg/j), déclin plus lent du poids, de la masse grasse et de la vitesse, apprentissage préservé ; aussi chez *C. elegans* (PMID 38446314). Pas de réplication indépendante trouvée (programme ITP) [?] | [C] |

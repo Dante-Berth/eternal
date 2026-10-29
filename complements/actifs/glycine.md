@@ -33,7 +33,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 - Essai sur le sommeil restreint : 3 g avant le coucher (PMID 22529837), valeur d'un essai, pas une consigne. Doses et durées des autres essais : non extraites ici [?].
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - Poudre ou gélules de glycine ; association glycine + NAC (« GlyNAC »). Statut réglementaire en France de la glycine et de la NAC en complément, plafonds éventuels : non consultés [?].
 
 ## Sécurité, interactions, incompatibilités

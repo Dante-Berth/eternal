@@ -36,7 +36,7 @@ sources_verifiees: partielle
 - Rhume : jusqu'à 276 mg/jour de gluconate en pastilles sur quelques jours (PMID 38719213), soit des quantités sans rapport avec un complément quotidien. Ce ne sont pas des doses à suivre.
 - Les compléments quotidiens courants contiennent souvent 10 à 25 mg ; teneurs exactes des produits : non relevées dans cette fiche [?].
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - Gluconate, acétate, picolinate, bisglycinate, citrate, oxyde : comparaison des biodisponibilités non effectuée dans cette fiche [?].
 - Statut : complément alimentaire. Valeurs maximales de sécurité : limite supérieure EFSA de 25 mg/jour et valeur FDA de 40 mg/jour rapportées par une revue (PMID 38999082) ; texte EFSA/ANSES et arrêté français sur les teneurs maximales : non consultés [?].
 

@@ -39,7 +39,7 @@ Dosage (matin, à jeun, SHBG, testostérone libre) : [biomarqueur testostérone 
 ## Concentrations étudiées vs concentrations vendues
 Sans objet pour une fiche non posologique : prescription individuelle, adaptée par dosage. Les produits vendus hors circuit médical (« booster », stéroïdes) : teneur et pureté inconnues [?].
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - Médicaments sur ordonnance (liste I) : gels, injectables, undecanoate ; prescription initiale réservée à certaines spécialités (endocrinologie, urologie, diabétologie, gynécologie, nutrition, andrologie) ; injectables Besins et Desma remboursés à 65 %, gels et Nebido sans taux renseigné (BDPM, consulté le 2026-10-08, repris de [baisse de libido et testostérone](../conditions/baisse-libido-homme-et-testosterone.md)).
 - **AMA** : statut dopage de la testostérone mentionné dans la fiche condition ; liste 2026 non revérifiée pour cette fiche [?].
 - Usage détourné (musculation, « anti-âge ») sans indication : hors AMM ; risques ci-dessous. Pas de conseil de dose.
@@ -57,7 +57,7 @@ Sans objet pour une fiche non posologique : prescription individuelle, adaptée 
 - « La testostérone protège le cœur » ou « détruit le cœur » : ni l'un ni l'autre dans TRAVERSE (HR 0,96) (PMID 37326322).
 - « Un taux sanguin bas suffit à traiter » : un seuil biologique sans symptômes n'est pas une indication ; le diagnostic suppose symptômes et dosages répétés (critères non vérifiés ici [?]).
 
-## Produits notables (liens vers /produits)
+## Produits notables
 Aucune fiche produit.
 
 Voir aussi : [baisse de libido et testostérone](../conditions/baisse-libido-homme-et-testosterone.md), [tadalafil](tadalafil.md), [dysfonction érectile](../conditions/dysfonction-erectile.md), [DHEA](../../longevite/actifs/dhea.md), [bilans biologiques](../../longevite/conditions/bilans-biologiques.md).

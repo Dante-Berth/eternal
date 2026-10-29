@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Résorption osseuse du visage (orbites, maxillaire, mâchoire)
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Le squelette facial se remodèle toute la vie : orbites qui s'élargissent (en moyenne 15-20 % vers la 7e décennie), hauteur du maxillaire en baisse (8-15 %), angle de la mandibule qui s'ouvre (3-7°), d'après une revue narrative de séries d'imagerie [B] (PMID 41716329).
 - Je n'ai trouvé aucun essai randomisé qui freine cette résorption chez l'adulte dentu : il n'existe pas de « traitement anti-résorption du visage » prouvé [?]. Les leviers réels passent par la bouche : garder ses dents, traiter la parodontite, arrêter le tabac.
 - Après une extraction, la crête alvéolaire perd de l'os ; la préservation d'alvéole réduit la perte de largeur de 1,37 mm en moyenne, certitude faible, bénéfice à long terme non établi [A, faible certitude] (PMID 42778696).

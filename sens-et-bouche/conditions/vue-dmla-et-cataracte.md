@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Vue : DMLA, cataracte et vieillissement de l'œil
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Un seul complément a un effet démontré sur la vue : la formule AREDS (vitamines C et E, zinc, cuivre, plus bêta-carotène ou lutéine/zéaxanthine), uniquement pour ralentir le passage d'une DMLA intermédiaire vers une forme avancée [A, effet modéré, essai fondateur unique] (PMID 37702300, 11594942). Aucun effet démontré pour prévenir la DMLA chez quelqu'un qui n'en a pas.
 - Lutéine + zéaxanthine seules, ou oméga-3 ajoutés à la formule AREDS : pas de réduction significative du risque de DMLA avancée dans l'essai AREDS2 (n=4 203) [B, ECR unique n=4 203] (PMID 23644932).
 - La DMLA néovasculaire (« humide ») se traite par injections intravitréennes d'anti-VEGF, qui préservent la vue dans plus de 90 % des cas à 1 an dans les essais pivots [B, ECR pivots] (PMID 17021318). Le diagnostic précoce est donc ce qui compte.
@@ -50,7 +50,7 @@ Conflits d'intérêts et réserves :
 - Glaucome : la USPSTF (2022) juge les preuves insuffisantes pour dépister le glaucome à angle ouvert chez l'adulte sans symptôme (énoncé I) (PMID 35608574). La revue sous-jacente : OCT sensibilité 0,79 et spécificité 0,92 ; périmétrie Humphrey sensibilité 0,87 et spécificité 0,82 ; tonométrie (pression intraoculaire) sensibilité 0,48 seulement ; traiter l'hypertonie oculaire baisse la progression (RR 0,68 ; 0,49-0,96) mais sans preuve d'amélioration de la qualité de vie ; 83 études, 75 887 participants [A, sans bénéfice démontré du dépistage] (PMID 35608575). Recommandation française de dépistage du glaucome : non trouvée [?].
 - Le fond d'œil est un examen diagnostique devant des symptômes, avec OCT ou angiographie (HAS, résumé de recherche, 2026-10-08).
 
-## Statuts réglementaires en France
+## Statut réglementaire (France/UE)
 - Lucentis 10 mg/mL (ranibizumab) : liste I, prescription réservée aux spécialistes et services d'ophtalmologie, taux de remboursement 100 %, prix 310,45 € (seringue préremplie) ; indications remboursées : DMLA exsudative rétrofovéolaire, œdème maculaire diabétique avec acuité ≤ 5/10, œdème maculaire après occlusion veineuse rétinienne, néovascularisation choroïdienne de la forte myopie ; AMM du 2014-01-23 ; dernier avis SMR du 2021-07-07 (BDPM, consulté le 2026-10-08).
 - Eylea 114,3 mg/mL (aflibercept) : avis HAS favorable pour la DMLA exsudative rétrofovéolaire seulement ; SMR insuffisant pour les autres situations (HAS, avis de 2024, résultat de recherche, consulté le 2026-10-08). Eylea 40 mg/mL jugé sans amélioration du service médical rendu (ASMR V) face au Lucentis (HAS, résultat de recherche, consulté le 2026-10-08).
 - Bevacizumab (Avastin) : cité par la HAS comme option de première intention sous cadre temporaire (RTU) (résultat de recherche, texte non lu, consulté le 2026-10-08) [?].

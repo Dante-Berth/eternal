@@ -20,7 +20,7 @@ sources_verifiees: partielle
 - Proposé : baisse de la liaison de la testostérone à la SHBG et stimulation de la production testiculaire. Preuve : modèles animaux [C] et in vitro [D] ; les sources lues pour cette fiche ne donnent pas de mécanisme démontré chez l'humain [?].
 - Dans l'essai de Talbott (63 sujets stressés), la hausse de testostérone salivaire (+37 %) et la baisse du cortisol (−16 %) vont dans le même sens que le discours commercial, mais cet essai dure 4 semaines (PMID 23705671).
 
-## Preuves par indication (avec tags)
+## Preuves par indication
 | Indication | Résultat | Preuve |
 |---|---|---|
 | Testostérone totale (homme sain ou hypogonadique) | revue systématique de 9 études, méta-analyse de 5 ECR : SMD 1,352 (IC 95 % 0,565 à 2,138), confirmé dans le sous-groupe hypogonadique ; les auteurs concluent « prometteur, plus de recherche requise » (PMID 36013514). Une revue systématique de 52 études sur 27 boosters juge *Eurycoma* (3 études) « possiblement efficace » chez l'homme sain et chez l'hypogonadique tardif, avec l'ashwagandha (PMID 37697053, voir [boosters de testostérone](boosters-de-testosterone.md)) | [A, faible certitude] |

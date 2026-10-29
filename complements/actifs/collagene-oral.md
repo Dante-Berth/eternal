@@ -46,7 +46,7 @@ Lecture : les trois premières méta-analyses n'analysent pas le financement ; l
 ### Cheveux
 Un seul essai capillaire mentionné dans la fiche [alimentation et cheveux](../../cheveux/actifs/alimentation.md) [B].
 
-## Concentrations (doses) étudiées vs vendues
+## Concentrations étudiées vs concentrations vendues
 | Peptide de marque | Fabricant | Dose dans les essais lus | Indication testée |
 |---|---|---|---|
 | Verisol | Gelita | 2,5 g/j (et 5 g/j), 8 semaines à 6 mois (PMID 23949208, 26561784) | élasticité, cellulite |
@@ -58,7 +58,7 @@ Les méta-analyses agrègent des produits, doses (souvent 2,5 à 10 g/j, non ext
 ## Formes disponibles et statut
 - **France/UE** : complément alimentaire ou aliment. Aucune allégation de santé autorisée : les allégations « maintien d'articulations normales » pour le collagène et l'hydrolysat de collagène ont été refusées (registre UE des allégations, avis EFSA 2011;9(6):2247, consulté le 2026-10-03).
 - Origines : bovine, porcine, marine (poisson).
-- **AMA** : non concerné (aliment protéique) ; pour un sportif contrôlé, le risque est la contamination du produit (voir [protéines](proteines.md#formes-et-statut)).
+- **AMA** : non concerné (aliment protéique) ; pour un sportif contrôlé, le risque est la contamination du produit (voir [protéines](proteines.md#formes-disponibles-et-statut)).
 
 ## Sécurité, interactions, incompatibilités
 - Pas d'effet indésirable noté dans l'essai Verisol de 8 semaines [B] (PMID 23949208). Les méta-analyses lues ne rapportent pas de signal de sécurité dans leurs résumés ; données à long terme absentes [?].

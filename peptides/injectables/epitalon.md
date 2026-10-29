@@ -42,7 +42,7 @@ Vérifié dans PubMed (« epitalon », « epithalon », « epithalamin ») : auc
 ## Concentrations étudiées vs concentrations vendues
 Sans objet (règle 7 : pas de posologie). Les études in vitro utilisent des concentrations en culture non transposables à une dose chez l'humain ; la dose chez l'humain n'est pas établie [?].
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **France / UE** : aucune autorisation de mise sur le marché ni statut de complément alimentaire trouvés ; pas de fiche dans les bases consultées (recherche non exhaustive : BDPM et base EMA non interrogées depuis cette session) [?]. Un peptide injectable de ce type est, en pratique, un produit non autorisé.
 - **ANSM** : la mise en garde « “Peptides” vendus en ligne : ne les utilisez pas, ils peuvent être dangereux » (2026-07-02, mise à jour 2026-08-31) cite comme exemples le rétatrutide, le BP180, le TB500, le GH, le GHK-Cu, le BPC-157, le NAD+, « etc. » ; l'épitalon ne figure pas dans la liste d'exemples reprise dans [TB-500](tb-500.md) et [BPC-157](bpc-157.md) ; le message général (produits non évalués, non autorisés) s'applique à l'ensemble des « peptides » vendus en ligne (ANSM, consulté 2026-10-03 via les fiches du dépôt ; page non relue pour cette fiche).
 - **AMA** : statut de l'épitalon sur la Liste des interdictions 2026 **non vérifié** (liste non consultée pour cette fiche) [?]. Pour un sportif, un peptide non autorisé relève de la clause S0 (substances non approuvées) ou d'une catégorie voisine : à confirmer sur la liste de l'année avant toute décision. Détention : voir l'arrêté cité dans [TB-500](tb-500.md), dont la liste n'a pas été relue pour l'épitalon [?].

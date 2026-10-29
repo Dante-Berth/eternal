@@ -92,7 +92,7 @@ Conclusion : l'allégation « anti-âge » repose sur un résultat post hoc, d'a
 - Rides : aucune donnée trouvée [?] (voir [alimentation et peau](../../peau/actifs/alimentation.md)).
 - Chute de cheveux chez la femme : seul essai repéré, un complément oméga 3&6 + antioxydants (essai randomisé contre témoin, 120 femmes, 6 mois), première autrice salariée des Laboratoires Innéov, fabricant [B] (PMID 25573272) ; voir [alimentation et cheveux](../../cheveux/actifs/alimentation.md).
 
-## Concentrations (doses) étudiées vs vendues
+## Concentrations étudiées vs concentrations vendues
 - Cochrane : 0,5 à plus de 5 g/j de LCn3 ; pas de différence d'effet selon la dose pour les événements cardiovasculaires (PMID 32114706).
 - Récupération : ≥ 2 g/j d'EPA+DHA pendant ≥ 6 semaines dans le sous-groupe favorable (PMID 41891174).
 - Allégations UE : « fonction cardiaque normale » à 250 mg/j d'EPA+DHA ; « fonctionnement normal du cerveau » et « vision normale » à 250 mg/j de DHA (règlement (UE) n° 432/2012 ; registre UE des allégations, consulté le 2026-10-03). Ces doses relèvent de la nutrition, pas d'un effet thérapeutique.

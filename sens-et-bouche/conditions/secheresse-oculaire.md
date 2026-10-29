@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Sécheresse oculaire
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Les oméga-3 par voie orale sont le complément le plus vendu ; l'essai le plus solide est négatif : DREAM, 535 patients, pas de différence avec le placebo à 12 mois [B, ECR unique n=535] (PMID 29652551).
 - La Cochrane (34 ECR) trouve peu ou pas de bénéfice sur les symptômes, un petit gain de test de Schirmer (+0,68 mm/5 min) jugé non cliniquement pertinent [A, faible à modérée certitude] (PMID 31847055).
 - Une méta-analyse plus récente de 19 ECR conclut à un bénéfice net (symptômes g = -1,05) : contradiction à lire avec prudence [A, contradictoire] (PMID 38002640).

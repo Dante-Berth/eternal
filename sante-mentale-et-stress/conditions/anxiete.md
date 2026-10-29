@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Anxiété et troubles anxieux (anxiété généralisée)
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Le traitement de fond repose sur la TCC et les antidépresseurs (HAS 2024, texte lu). TCC contre placebo : effet modéré (g = 0,56 ; 41 essais, 2 843 patients), plus petit dans les essais récents (g = 0,24) [A] (PMID 29451967, 36534317). Escitalopram, duloxétine, venlafaxine et prégabaline battent le placebo de 2,5 à 3,1 points d'échelle HAM-A [A] (PMID 30712879).
 - Exercice : effet petit à modéré sur l'anxiété (SMD −0,47 ; méta-méta-analyse de 1 079 essais) [A, essais non aveugles] (PMID 41667154). La pleine conscience (MBSR) a été non inférieure à l'escitalopram dans un seul grand essai, sans bras placebo [B, ECR unique n=276] (PMID 36350591).
 - Benzodiazépines : efficaces à court terme [A] (PMID 40544830), mais la HAS plafonne le traitement à 12 semaines, arrêt progressif compris ; chez le sujet âgé, chutes (OR 1,42) et démence (OR 1,39, association observationnelle) [A, observationnel] (PMID 29402652, 29926372).
@@ -61,7 +61,7 @@ Réseau de 2025 (100 essais, 28 637 participants, 1980-2020) : la plupart des an
 - Alcool : interaction directe avec les benzodiazépines (HAS) et cause toxique à rechercher ; pas de chiffre de relation causale alcool-anxiété relu ici [?]. Voir [tabac et alcool](../../prevention-et-depistage/conditions/tabac-et-alcool.md).
 - Sommeil : insomnie et anxiété s'entretiennent ; voir [sommeil](../../mode-de-vie/sommeil.md). Un réseau de 24 ECR chez des patients TAG avec insomnie classe l'acupuncture et la stimulation magnétique transcrânienne avec psychothérapie en tête, sur des essais majoritairement chinois [A, faible certitude] (PMID 41244878).
 
-## Statuts réglementaires en France
+## Statut réglementaire (France/UE)
 - **Benzodiazépines anxiolytiques** : médicaments sur ordonnance ; HAS : prescription limitée à 12 semaines (fiche HAS du 11 juillet 2024, consultée le 2026-10-08). La durée maximale réglementaire de 12 semaines (anxiolytiques) et 4 semaines (hypnotiques) provient d'un tableau ANSM relevé par recherche web, document non ouvert (consulté le 2026-10-08) [?].
 - **Prégabaline (Lyrica et génériques)** : liste I, ordonnance sécurisée, prescription limitée à 6 mois, remboursement de 65 % pour la présentation de 56 gélules de 75 mg ; SMR « faible » dans le trouble anxieux généralisé (avis de la Commission de la transparence du 03/05/2017) ; la page n'indique pas le remboursement spécifique à l'indication TAG, et un article de 2019 affirme qu'elle n'est pas remboursée dans le TAG : contradiction non résolue [?] (BDPM, fiche CIS 63096099, mise à jour du 29/09/2026, consultée le 2026-10-08).
 - **Hydroxyzine** : indiquée dans les manifestations mineures de l'anxiété, restrictions de 2015 (sources secondaires : Vidal, ANSM via recherche web, consultées le 2026-10-08) ; BDPM non ouverte pour cette spécialité [?].

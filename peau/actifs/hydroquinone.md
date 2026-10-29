@@ -33,7 +33,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 - Les essais utilisent surtout 4 % (PMID 39673630, PMID 41149049, PMID 40590795). Durées et schémas : non extraits [?].
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - Préparations dermatologiques à 4 % dans les essais ; dans la formule de Kligman, associée à un rétinoïde et à un corticoïde.
 - **Cosmétique : interdite dans l'UE.** L'hydroquinone figure à l'annexe II (substances interdites) du règlement (CE) 1223/2009, entrée 1339, avec une exception renvoyant à l'entrée 14 de l'annexe III ; le règlement (UE) 2021/1099 y a ajouté la désoxyarbutine (entrée 1657) parce qu'elle libère de l'hydroquinone (texte du règlement consulté via le Journal officiel de l'UE republié, 2026-10-13). Un produit « éclaircissant » du commerce qui en contient est donc non conforme ; la DGDDI a retiré 253 références de produits éclaircissants en 2022, dont plusieurs pour hydroquinone (sante.fr, « Produits à visée éclaircissante », consulté le 2026-10-13).
 - Usage médical (préparation prescrite) : cadre exact (préparation magistrale, ANSM) non vérifié [?].
@@ -48,7 +48,7 @@ sources_verifiees: partielle
 - « Sérum éclaircissant sans hydroquinone aussi efficace » : cystéamine 5 % égale l'hydroquinone sur le MASI dans 7 essais, mais sur un seul actif précis (PMID 39673630) ; la plupart des « éclaircissants » du commerce ne sont pas évalués [?].
 - « L'hydroquinone est sans danger parce qu'elle est classique » : l'ochronose limite l'usage prolongé (PMID 39685940).
 
-## Produits notables (liens vers /produits)
+## Produits notables
 Aucune fiche produit à ce jour.
 
 Voir aussi : [acide tranexamique](acide-tranexamique.md), [rétinoïdes](retinoides.md), [acide azélaïque](acide-azelaique.md), [vitamine C](vitamine-c.md), [protection solaire](protection-solaire.md).

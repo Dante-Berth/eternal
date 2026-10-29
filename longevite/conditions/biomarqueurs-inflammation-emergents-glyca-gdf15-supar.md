@@ -61,7 +61,7 @@ Fiche « examen ». Trois marqueurs présentés comme des « hs-CRP en mieux » 
 - Rôle plausible aujourd'hui : recherche, stratification chez des patients à risque résiduel (BARI 2D), ou démarche d'auto-expérimentation avec les limites décrites dans [auto-expérimentation](../protocoles/auto-experimentation.md).
 - Ne remplace pas les marqueurs causaux validés : [ApoB](../../cardio-metabolique/conditions/biomarqueur-apob.md), tension, glycémie ([bilans](bilans-biologiques.md)).
 
-## Statut réglementaire
+## Statut réglementaire (France/UE)
 Statut CE/IVD, disponibilité en laboratoire de biologie médicale français, nomenclature et remboursement pour GlycA, GDF-15 et suPAR : non consultés [?]. Ces dosages peuvent être proposés hors nomenclature dans des offres « longévité » ; ne pas y voir un gage de validité.
 
 ## Erreurs fréquentes

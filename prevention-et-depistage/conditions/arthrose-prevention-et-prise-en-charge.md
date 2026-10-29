@@ -12,7 +12,7 @@ sources_verifiees: partielle
 
 Focus sur l'arthrose du genou (la mieux étudiée), avec ce qui s'applique à la hanche et aux mains quand les sources le disent. Aucun médicament ne ralentit la maladie dans les sources lues ; les deux leviers solides sont le poids et l'exercice.
 
-## TL;DR (5 lignes max)
+## TL;DR
 - **Exercice** : Cochrane 2024, 139 ECR (12 468 participants) : face aux soins usuels, douleur -13,1 points sur 100 (10,4-15,9), certitude faible ; fonction +12,5 points (9,7-15,3), certitude modérée [A, certitude faible à modérée] (PMID 39625083). La plupart des essais ont un risque de biais incertain ou élevé (94 % pour les biais de performance).
 - **Poids** : excès de poids = principal facteur de risque modifiable (surpoids OR 1,98 ; obésité OR 2,66 pour l'apparition de douleur de genou ; 24,6 % des cas attribuables au poids) [A, observationnel] (PMID 25447976). IDEA (n=454) : régime + exercice, perte de poids 11,4 % : douleur 3,6/20 vs 4,8 (régime seul) et 4,7 (exercice seul) [B, ECR unique n=454] (PMID 24065013).
 - **Sémaglutide 2,4 mg** chez obèses avec arthrose du genou : poids -13,7 % vs -3,2 %, douleur WOMAC -41,7 vs -27,5 points, 68 semaines [B, ECR unique n=407] (PMID 39476339) ; statut AMM de cette indication non vérifié [?].

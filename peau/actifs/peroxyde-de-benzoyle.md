@@ -32,7 +32,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 - Une revue narrative conclut à une efficacité égale à 2,5, 5 et 10 %, avec une dermite irritante dépendante de la concentration aux plus fortes teneurs [B, revue narrative] (PMID 19761357). Une revue systématique de 111 articles trouve une efficacité comparable à 2,5 % et à 5 % [B, hétérogène] (PMID 42592775). Les teneurs de chaque essai du réseau cité plus haut ne sont pas extraites des résumés lus. Un essai sur une crème à l'acide salicylique n'a pas trouvé d'infériorité face au peroxyde 5 % (voir [AHA et BHA](aha-bha.md), PMID 37941097).
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - Gels, crèmes et lotions ; associations fixes avec l'adapalène ou la clindamycine.
 - **France : médicament sur ordonnance.** Cutacnyl 2,5 %, 5 % et 10 % (Galderma) : indication « acné vulgaire », liste II, sur ordonnance uniquement, remboursable à 30 %, AMM valide (BDPM, fiches Cutacnyl, consulté le 2026-10-13 ; RCP du 25/04/2017). La Commission de la transparence a rendu le 2026-01-28 un avis sur une demande de radiation déposée pour ces trois spécialités et a maintenu ses conclusions de 2019, faute de données cliniques fournies par le laboratoire (HAS, consulté le 2026-10-13) ; la portée exacte de cette radiation (remboursement ou commercialisation) n'est pas précisée sur la page lue, vérifier la disponibilité en pharmacie.
 - Association adapalène 0,1 % / peroxyde 2,5 % (Epiduo, Galderma) : liste I, sur ordonnance uniquement, non remboursée (SMR modéré, ASMR V), AMM valide ; **contre-indiquée pendant la grossesse et en cas de projet de grossesse** (BDPM, consulté le 2026-10-13 ; RCP du 21/10/2024).
@@ -50,7 +50,7 @@ sources_verifiees: partielle
 - « Il faut un produit complexe » : les monothérapies ne diffèrent pas entre elles ; les associations gagnent, mais l'ajout de clindamycine est inutile pour les comédons (PMID 38943431).
 - « Les probiotiques font aussi bien » : 5 RCT, 332 patients, aucune réduction significative des lésions face au placebo ou au peroxyde (PMID 41853869).
 
-## Produits notables (liens vers /produits)
+## Produits notables
 - [Cutacnyl 5 %](../produits/cutacnyl-peroxyde-de-benzoyle-5.md) : peroxyde seul, ordonnance, 3,16 € remboursé à 30 %.
 - [Epiduo 0,1 %/2,5 %](../produits/epiduo-adapalene-peroxyde-0-1-2-5.md) : association adapalène + peroxyde, prix libre non remboursé.
 - Association libre possible avec [Différine adapalène 0,1 %](../produits/differine-adapalene-0-1.md).

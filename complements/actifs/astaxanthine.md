@@ -75,7 +75,7 @@ Lecture : le « effet photoprotecteur » repose sur un petit essai industriel ; 
 - Recherche PubMed sur « astaxanthin lifespan longevity » : aucun essai humain sur la mortalité, la durée de vie ou des biomarqueurs de vieillissement trouvé [?].
 - Chez le rat vieilli par D-galactose, effet protecteur sur foie et cerveau [C] (PMID 42177227). Modèle de vieillissement accéléré, non transposable à l'humain.
 
-## Concentrations (doses) étudiées vs vendues
+## Concentrations étudiées vs concentrations vendues
 - Études sur la peau : 3 à 6 mg/j (PMID 32202443) ; essai MED : 4 mg/j (PMID 29941810) ; yeux enfants : 4 mg/j (PMID 40014233).
 - Essais sportifs : 4 à 28 mg/j (PMID 41710469) ; 12 mg/j sur 28 jours (PMID 42426781) ; les gains de performance ne ressortent qu'avec ≥ 20 mg dans un sous-groupe (PMID 38243785).
 - Aucune dose-réponse humaine robuste : le choix de 12 mg n'est étayé que par la surenchère commerciale [M].

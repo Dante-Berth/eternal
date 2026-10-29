@@ -36,7 +36,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 Sans objet (règle 7 : pas de posologie). Le contenu réel des sprays vendus en ligne est inconnu sans analyse.
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **Ocytocine injectable (obstétrique)** : médicament hospitalier ; non concerné par cette fiche.
 - **Spray nasal « Ocytocine 44,44 UI/mL »** : sans AMM en France ni à l'étranger ; accès compassionnel pré-précoce de l'ANSM accordé le 2021-12-20 (initialement pour les nouveau-nés et nourrissons de moins de 6 mois avec Prader-Willi, élargi après avis du centre de référence aux enfants plus âgés le 2022-12-07) ; 123 demandes acceptées à la fin de la période couverte par le rapport n°8, publié en mai 2026 (ANSM, rapports d'accès compassionnel, consultés le 2026-10-12 par résultat de recherche).
 - **Sprays vendus en ligne** : produits non autorisés ; ANSM, page « peptides vendus en ligne » (2026-08-31, consultée le 2026-10-11) : ne cite pas l'ocytocine nommément.

@@ -25,10 +25,10 @@ Anthocyanes antioxydantes/anti-inflammatoires : hypothèse [?].
 | Courbatures | [A] contradictoire (PMID 41945263 vs PMID 42666369) |
 | Force/fonction | [A, forte hétérogénéité] force maximale améliorée dans l'analyse principale, saut à 48 h seulement (PMID 41945263) ; aucun avantage net sur la force à 48 h dans une NMA de 30 essais (PMID 42666369) |
 
-## Doses étudiées vs vendues
+## Concentrations étudiées vs concentrations vendues
 Hétérogènes ; non extraites ici [?]. Teneur réelle en anthocyanes des produits vendus : inconnue [?].
 
-## Formes et statut
+## Formes disponibles et statut
 Aliment/jus, gélules. Complément alimentaire (non revérifié). Sucres du jus : à noter.
 
 ## Sécurité

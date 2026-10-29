@@ -57,7 +57,7 @@ PROMINENT montre que baisser les triglycérides et le cholestérol remnant **san
 ## Que faire de triglycérides ou de remnants élevés
 Les leviers à preuve passent par le poids, l'alimentation (alcool, sucres rapides, graisses), l'activité physique, l'équilibre du diabète, puis un avis médical pour les médicaments : détail dans [alimentation](../../mode-de-vie/alimentation.md), [exercice physique](../../mode-de-vie/exercice-physique.md), [ApoB, lipides et statines](apob-lipides-et-statines.md). **La priorité reste le LDL-C/ApoB/non-HDL-C**, pas le chiffre de triglycérides. Pas de dosage de médicament ici.
 
-## Statut en France
+## Statut réglementaire (France/UE)
 Examens de biologie médicale prescrits (bilan lipidique standard). Remboursement et nomenclature : non retrouvés dans les sources officielles consultées [?]. Aucun statut AMA pertinent (examen).
 
 ## Erreurs fréquentes

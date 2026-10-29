@@ -56,7 +56,7 @@ Un tag [A] ne dit pas que l'effet est grand : l'effet « durée de rhume » est 
 - Étude pharmacocinétique (7 sujets) : pas de bénéfice net identifié au-delà de 400 mg/j, et doses « sûres » inférieures à 1 000 mg/j selon les auteurs en 1996 ; ces conclusions reposent sur 7 volontaires et ne valent pas recommandation actuelle [B] (PMID 8623000).
 - En pharmacie : comprimés effervescents ou à croquer à 500 mg et 1 g (Laroscorbine, Vitamine C UPSA, Vitascorbol, Vitamine C Arrow) ; posologie d'AMM : 1 comprimé de 1 g par jour au maximum, un mois (BDPM, consultée le 2026-10-13).
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 Faits réglementaires, sans tag de preuve.
 - **Médicaments** (BDPM, consultée le 2026-10-13) :
   - Laroscorbine 1 g comprimé effervescent (CIS 69435752, Bayer, commercialisée) : « traitement d'appoint de l'asthénie fonctionnelle », adultes et plus de 15 ans, 1 comprimé/j, limité à 1 mois. Contre-indiquée en cas de néphrolithiase ou antécédent (notamment oxalo-calcique), d'hyperoxalurie, d'insuffisance rénale sévère, chez les moins de 15 ans ; contient du sodium (0,257 g par comprimé).

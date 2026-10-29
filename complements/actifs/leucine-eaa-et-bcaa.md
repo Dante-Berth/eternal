@@ -38,7 +38,7 @@ La leucine active la voie mTORC1, qui déclenche la synthèse protéique muscula
 ### Pourquoi la qualité de la protéine entière pèse plus que la leucine
 Dans un essai de 9 mois (63 adultes non entraînés), la masse maigre augmente de 3,3 kg avec la whey contre 1,8 kg avec le soja et 2,3 kg avec un glucide, malgré un apport en protéines équivalent entre whey et soja ; la leucine à jeun était corrélée à la réponse, ce qui est une corrélation, pas une preuve de cause [B, ECR n=63] (PMID 24015719). Le gain de la whey peut tenir à sa composition entière en acides aminés, pas à la seule leucine : cet essai ne le tranche pas [?].
 
-## Concentrations (doses) étudiées vs vendues
+## Concentrations étudiées vs concentrations vendues
 - BCAA : 5,6 g en un coup après musculation (PMID 28638350) ; 4,5 g de leucine + 1,5 g de valine + 1,5 g d'isoleucine par jour (60/20/20) pendant 12 semaines chez des patients âgés (PMID 40381110). Une revue de 2021 retient 2-10 g/j de BCAA (2:1:1) pour la récupération (PMID 33586928) [B, revue systématique].
 - Leucine : 7,5 g/j dans l'essai négatif (PMID 40926079). Besoin minimal de leucine publié : 55 mg/kg/j (PMID 27934654).
 - EAA : doses variables selon les essais, non relevées ici [?].

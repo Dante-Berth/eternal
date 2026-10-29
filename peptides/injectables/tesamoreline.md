@@ -36,7 +36,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 Sans objet : pas de posologie dans cette fiche. Le produit pharmaceutique est une présentation médicale à usage hospitalier/ambulatoire encadré ; les « tésamoréline » vendus en ligne ont un contenu réel inconnu sans analyse.
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **États-Unis** : médicament Egrifta (versions successives, dont Egrifta WR), indiqué dans la lipodystrophie du VIH (DailyMed, consulté le 2026-10-14). Approbation FDA d'origine le 2010-11-10, application 022505 (devenue BLA 022505), statut « Prescription » (openFDA Drugs@FDA, consulté le 2026-10-14).
 - **UE** : la demande d'AMM d'Egrifta a été retirée par Ferrer Internacional le 21 juin 2012 (EMA, page EPAR Egrifta : « The application for this medicine has been withdrawn », consultée le 2026-10-14) ; le CHMP n'avait pas pu conclure à un rapport bénéfice-risque positif (voir [sécrétagogues de la GH](secretagogues-gh.md), qui cite le détail).
 - **France** : aucune occurrence « tésamoréline » dans les fichiers CIS_bdpm et CIS_COMPO_bdpm de la base publique des médicaments (BDPM, téléchargés le 2026-10-14). Accès par autorisation d'accès compassionnel ou importation : non consulté [?].

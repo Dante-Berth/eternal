@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Stéatose hépatique métabolique (MASLD / MASH)
 
-## TL;DR (5 lignes max)
+## TL;DR
 - Le levier de base est la perte de poids : dans les essais avec biopsies appariées (26 études, 1 963 participants), la résolution de la MASH sans aggravation de la fibrose atteint 12 % en moyenne, 25 % avec une perte observée > 3 % [A, hétérogénéité I² 76 %] (PMID 41510965).
 - L'exercice aérobie réduit la graisse hépatique indépendamment de la perte de poids : OR 4,86 (1,72-13,8) d'une baisse relative ≥ 30 % de la graisse IRM [B, analyse groupée post hoc de 3 ECR, n=88] (PMID 38847589).
 - Médicaments : résmétirom 80 mg, résolution de la NASH 25,9 % vs 9,7 % placebo, fibrose améliorée 24,2 % vs 14,2 % à 52 semaines [B, ECR unique n=966] (PMID 38324483) ; sémaglutide 2,4 mg, résolution 62,9 % vs 34,3 %, fibrose 36,8 % vs 22,4 % à 72 semaines (analyse intermédiaire) [B, ECR unique n=800] (PMID 40305708).

@@ -29,7 +29,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 - Doses des cas et essais : non extraites des résumés lus [?]. Les compléments grand public contiennent souvent des doses très supérieures aux apports habituels ; teneurs des produits : à lire sur chaque étiquette.
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - Complément alimentaire (gélules, comprimés) ; la biotine est aussi dans des multivitamines.
 - **Statut France : complément alimentaire, vitamine (nutriment).** L'arrêté du 9 mai 2006 fixe la liste des nutriments autorisés et leurs doses journalières maximales (DJM) ; en 2011 le Conseil d'État a invalidé les DJM de plusieurs vitamines, dont la B8 (biotine), faute de limite supérieure de sécurité validée au niveau européen (Anses, avis 2023-SA-0165 du 31 juillet 2024, consulté le 2026-10-13). Le projet d'arrêté de mise à jour soumis à l'Anses prévoit « quantum satis » pour la biotine ; le comité d'experts de l'Anses estime ne pas pouvoir se positionner sur cette DJM faute de données d'apport (même avis). Dose maximale réellement applicable aujourd'hui (lignes directrices DGCCRF de 2019, arrêté en vigueur) : non relue à la source [?].
 - **Allégation de santé UE autorisée : « la biotine contribue au maintien de cheveux normaux »** (aussi peau et muqueuses normales), uniquement pour un aliment au moins « source de biotine » ; règlement (UE) 432/2012, avis EFSA 2009;7(9):1209 et 2010;8(10):1728 (Registre UE des allégations nutritionnelles et de santé, version PDF générée le 2013-02-14, consulté le 2026-10-13). Cette allégation ne dit rien de la pousse ni de la chute. La relation « ongles normaux » est refusée dans le même registre (« non-authorised », EFSA 2010;8(10):1728). Registre ancien : modifications ultérieures non vérifiées [?].
@@ -45,7 +45,7 @@ sources_verifiees: partielle
 - « La biotine fait pousser les cheveux » : la revue systématique n'établit un bénéfice que chez des patients à carence ou pathologie, pas chez le sujet sain (PMID 28879195).
 - « Plus la dose est forte, mieux c'est » : aucune donnée dose-réponse lue pour les cheveux [?] ; l'interférence avec les analyses est, elle, documentée (PMID 36889777).
 
-## Produits notables (liens vers /produits)
+## Produits notables
 - [Vitavea Biotine 10 000 µg](../produits/vitavea-biotine-10000-ug-gelule.md) : 10 mg par gélule, 6-7 €/mois (prix relevés le 2026-10-13).
 - [Solgar Biotine 1000 µg](../produits/solgar-biotine-1000-ug-gelule.md) : 1 mg par gélule, 6-7 €/mois (prix relevés le 2026-10-13).
 - Les pages marchandes lues ne mentionnent pas l'interférence avec les analyses [?].

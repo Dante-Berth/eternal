@@ -58,7 +58,7 @@ Lecture : une « HbA1c prédiabétique » sans anémie, sans carence en fer et a
 - Confirmer par une glycémie veineuse à jeun, rechercher une carence en fer ou une anémie, répéter à 3–6 mois.
 - Les leviers qui baissent le risque de diabète sont le mode de vie intensif (perte de poids, activité) puis la metformine ou le tirzépatide selon le profil : détail et niveaux de preuve dans [glycémie et prédiabète](glycemie-et-prediabete.md). Pas de schéma ici.
 
-## Statut en France
+## Statut réglementaire (France/UE)
 - Examen de biologie médicale. Dépistage recommandé en France par **glycémie veineuse à jeun** ; l'Assurance maladie écrit que l'HbA1c « en tant qu'outil de dépistage n'est pas recommandé[e], ni remboursé[e] pour l'instant en France » (ameli, page lue le 2026-10-13, d'après la [fiche liée](glycemie-et-prediabete.md)). Pour le suivi des diabétiques, un extrait de recherche ameli.fr indique un dosage recommandé au moins 2 fois par an et un diabète de type 2 reconnu en ALD avec examens pris en charge à 100 % (page non ouverte, extrait consulté le 2026-10-17 ; règles actuelles à vérifier sur ameli). Prix de l'examen hors remboursement : non relevé [?].
 
 ## Erreurs fréquentes

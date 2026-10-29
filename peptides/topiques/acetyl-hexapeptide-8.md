@@ -35,7 +35,7 @@ sources_verifiees: partielle
 - Concentrations des essais humains cités : non données dans les résumés (PMID 28150423, 36909866, 41668671) [?].
 - Vendu : concentration non déclarée sur The Ordinary Multi-Peptide (voir [fiche produit](../produits/the-ordinary-multi-peptide-copper-peptides-1.md)).
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **Topique cosmétique** : ingrédient INCI « Acetyl Hexapeptide-8 » présent dans des produits vendus en France (INCI du sérum The Ordinary, consulté le 2026-10-06). La fiche CosIng n'a pas pu être consultée (API et pages inaccessibles depuis cette session, 2026-10-06) : fonctions et restrictions UE à vérifier [?].
 - **Injectable** : aucune autorisation ; l'étude rat citée ci-dessus n'a montré aucun effet. Règle 7 : pas de détail d'usage.
 - **AMA** : non nommé dans la Liste 2026 d'après le décret n° 2025-1226 (Légifrance, consulté le 2026-10-03, non réexaminé aujourd'hui).

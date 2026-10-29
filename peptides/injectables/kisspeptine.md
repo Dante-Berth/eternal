@@ -31,7 +31,7 @@ sources_verifiees: partielle
 ## Concentrations étudiées vs concentrations vendues
 Sans objet (règle 7 : pas de posologie). Contenu réel des flacons vendus en ligne inconnu sans analyse.
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - Aucun médicament à base de kisspeptine autorisé en France trouvé ; ANSM, BDPM, EMA : non consultées [?].
 - **AMA** : kisspeptine-10 sur la liste des substances interdites depuis 2024 d'après la publication de Gand (Colpaert et al., 2024) ; liste 2026 non revérifiée [?].
 - La page ANSM sur les « peptides » vendus en ligne (2026-08-31, consultée le 2026-10-11) ne cite pas la kisspeptine nommément.

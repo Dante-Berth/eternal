@@ -20,7 +20,7 @@ sources_verifiees: partielle
 - Proposé : inhibition de la 5α-réductase (comme le finastéride, mais plus faible) et effet anti-inflammatoire ; l'huile de courge a « montré un blocage de la 5α-réductase et des effets antiandrogéniques chez le rat » [C] (PMID 24864154, introduction du résumé). Pas de dosage de DHT dans les résumés lus : mécanisme chez l'humain non démontré [?].
 - Même « mécanisme » supposé = mêmes réserves : l'effet clinique sur la prostate est nul dans les ECR de qualité (PMID 22551330).
 
-## Preuves par indication (avec tags)
+## Preuves par indication
 | Indication | Résultat | Preuve |
 |---|---|---|
 | HBP / symptômes urinaires | Cochrane 2012 : 17 ECR, 2 008 hommes, 4 à 72 semaines, 320 mg/j le plus souvent ; pas d'amélioration du score de symptômes ni du débit maximal vs placebo, y compris à 2-3 fois la dose (PMID 22551330) | [A] négatif |

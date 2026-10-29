@@ -36,7 +36,7 @@ sources_verifiees: partielle
 - Essai principal : 3 ppm (soit 0,0003 %) de pal-KTTKS [B] (PMID 18492182). Concentration de l'essai n=21 : non donnée dans le résumé [?].
 - Vendu : concentration du pentapeptide-4 rarement déclarée ; aucune fiche produit de ce repo ne le contient (le sérum The Ordinary contient d'autres palmitoyl-peptides). À rapprocher d'une dose de 3 ppm : un « 5 % de peptides » marketing ne renseigne pas sur l'actif étudié [M].
 
-## Formes disponibles et statut de chacune
+## Formes disponibles et statut
 - **Topique cosmétique** : INCI « Palmitoyl Pentapeptide-4 », ingrédient courant en cosmétique. La fiche CosIng n'a pas pu être consultée depuis cette session (API et pages inaccessibles, 2026-10-06) : fonctions et restrictions UE à vérifier [?].
 - **Injectable / oral** : aucun usage autorisé ; non documenté ici.
 - **AMA** : non nommé dans la Liste 2026 d'après le décret n° 2025-1226 (Légifrance, consulté le 2026-10-03, non réexaminé aujourd'hui).
