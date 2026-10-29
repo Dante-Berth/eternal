@@ -5,7 +5,7 @@ categorie: complements
 cibles: [cerveau, sante-mentale, cheveux]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-21
+derniere_maj: 2026-10-29
 sources_verifiees: partielle
 ---
 # Mélatonine
@@ -22,6 +22,14 @@ sources_verifiees: partielle
 
 ## Mécanisme
 Hormone pinéale, signal de nuit du rythme circadien ; agit sur les récepteurs MT1/MT2. Prise au bon moment, elle décale l'horloge ; au mauvais moment, elle retarde l'adaptation (PMID 12076414). Son effet sur le sommeil dépend de l'écart entre la prise et l'épisode de sommeil, et du fait d'être insomniaque ou non (PMID 38888087). Les récepteurs MT2 sont aussi présents sur le pancréas : la mélatonine présente au moment d'un repas dégrade la tolérance au glucose, surtout chez les porteurs du variant MTNR1B à risque de diabète (PMID 26440713).
+
+## Physiologie, métabolisme et alimentation
+- **Récepteurs** : deux sous-types de récepteurs couplés aux protéines G, MT1 (gène MTNR1A) et MT2 (MTNR1B) ; des variants de MT2 sont associés au diabète de type 2 (revue IUPHAR, PMID 27314810).
+- **Métabolisme** : CYP1A2 est l'enzyme principale (voir « Interactions » plus bas) (PMID 11317475). Demi-vie courte (de l'ordre de 20 à 50 minutes selon Wikipédia) : chiffre non vérifié dans une source primaire ici [?] ; la référence que l'article anglais lui associe (PMID 28648359) est en fait une méta-analyse d'efficacité dont le résumé ne mentionne aucune demi-vie.
+- **Production endogène** : pic nocturne, supprimé par la lumière (notamment bleue) ; les chiffres circulants (environ 30 µg/j, 80-120 pg/mL la nuit) viennent de Wikipédia sans source primaire lue [?]. Ordre de grandeur utile : le pic mesuré avec 0,4 mg chez le sujet âgé (405 pg/mL) dépasse déjà les taux physiologiques (PMID 22348451).
+- **Alimentation** : la mélatonine existe dans des aliments végétaux. Cerises acides : 13,46 ng/g (Montmorency) et 2,06 ng/g (Balaton), soit des taux supérieurs à ceux du sang mais des milliers de fois inférieurs à une dose de complément [D, dosage analytique, pas d'essai de supplémentation] (PMID 11600041). L'effet clinique d'un apport alimentaire n'est pas établi [?]. Les affirmations sur les noix (triplement de la mélatonine sanguine chez le rat) ne sont pas vérifiées ici [?].
+- **Agonistes** : ramelteon, tasimelteon (rythme non-24 h du non-voyant) et agomélatine (antidépresseur) agissent sur les mêmes récepteurs ; le délire postopératoire inclut les agonistes dans la méta-analyse (PMID 41690769). Leur détail n'est pas traité ici [?].
+- **Chez le non-voyant** : méta-analyse de 12 ECR : la mélatonine améliore le rythme veille-sommeil, la latence en insomnie primaire et le retard de phase [A] (PMID 28648359).
 
 ## Preuves par indication
 
@@ -147,6 +155,9 @@ Cause de l'insomnie (apnée, anxiété, dépression, médicaments, horaires), in
 Aucune fiche produit. Préférer, si un médecin l'estime utile, une forme médicamenteuse dont la dose est garantie.
 
 ## Sources
+- PMID 28648359 — Auld F et al., *Sleep Med Rev* 2017. doi:10.1016/j.smrv.2016.06.005
+- PMID 11600041 — Burkhardt S et al., *J Agric Food Chem* 2001. doi:10.1021/jf010321+
+- PMID 27314810 — Jockers R et al., *Br J Pharmacol* 2016, IUPHAR Review 20. doi:10.1111/bph.13536
 - PMID 12076414 — Herxheimer A, Petrie KJ, *Cochrane Database Syst Rev* 2002. doi:10.1002/14651858.CD001520
 - PMID 26731279 — Tortorolo F et al., *Medwave* 2015, « Is melatonin useful for jet lag? »
 - PMID 23691095 — Ferracioli-Oda E et al., *PLoS One* 2013. doi:10.1371/journal.pone.0063773
