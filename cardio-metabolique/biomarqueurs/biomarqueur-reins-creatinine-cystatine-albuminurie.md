@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueur : fonction rénale (créatinine, cystatine C, eGFR, albuminurie)"
-type: condition
+type: biomarqueur
 categorie: cardio-metabolique
 cibles: [coeur-metabolisme, prevention, longevite]
+mesure: mixte
 preuve_globale: A
 statut_fr: acte_medical
 derniere_maj: 2026-10-16
@@ -10,7 +11,7 @@ sources_verifiees: partielle
 ---
 # Biomarqueur : fonction rénale (créatinine, cystatine C, eGFR, albuminurie)
 
-Fiche « examen ». Le rein est un marqueur de risque cardiovasculaire et de mortalité, pas seulement un organe à surveiller. Prévention : [maladie rénale chronique](../../prevention-et-depistage/conditions/prevention-maladie-renale-chronique.md). Voisines : [tension artérielle](tension-arterielle.md), [glycémie et prédiabète](glycemie-et-prediabete.md), [HbA1c](biomarqueur-hba1c.md), [CRP](biomarqueur-crp-hscrp.md).
+Fiche « examen ». Le rein est un marqueur de risque cardiovasculaire et de mortalité, pas seulement un organe à surveiller. Prévention : [maladie rénale chronique](../../prevention-et-depistage/conditions/prevention-maladie-renale-chronique.md). Voisines : [tension artérielle](../conditions/tension-arterielle.md), [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md), [HbA1c](biomarqueur-hba1c.md), [CRP](biomarqueur-crp-hscrp.md).
 
 ## TL;DR
 - **Deux mesures indépendantes, à demander ensemble : eGFR (filtration) et albuminurie (RAC, rapport albumine/créatinine urinaire).** Dans 14 cohortes de population générale (105 872 sujets avec RAC), la mortalité est stable entre eGFR 75 et 105 puis monte : HR toutes causes 1,18 à eGFR 60, 1,57 à 45, 3,14 à 15 (réf. 95) ; la RAC est liée à la mortalité de façon log-linéaire sans seuil, et eGFR et RAC se multiplient sans interaction [A, méta-analyse de cohortes] (PMID 20483451).
@@ -47,7 +48,7 @@ Lecture : association pronostique (observationnelle), pas démonstration qu'agir
 - **Muscle et créatine** : un sportif musclé ou un utilisateur de créatine peut avoir une créatinine plus haute donc un eGFR « bas » sans maladie rénale. Mesurer la cystatine C est l'arbitrage logique ; l'effet de la créatine sur la créatinine est traité dans la [fiche créatine](../../complements/actifs/creatine.md). Magnitude chiffrée ici : non recherchée [?].
 - **Sarcopénie, grand âge, régime pauvre en viande** : créatinine basse donc eGFR surestimé : mécanisme physiologique, chiffres non extraits [?].
 - **Une seule valeur ne fait pas le diagnostic** : durée de plus de 3 mois dans la définition de la maladie rénale chronique (KDIGO, non relu [?]).
-- **NfL** (marqueur de dégâts neuronaux) : la randomisation mendélienne suggère qu'une fonction rénale plus basse augmente le NfL sanguin ; à lire avec l'eGFR en main : [biomarqueurs plasmatiques d'Alzheimer](../../cerveau/conditions/biomarqueurs-alzheimer-ptau217-nfl.md) [B, GWAS + randomisation mendélienne] (PMID 39251807).
+- **NfL** (marqueur de dégâts neuronaux) : la randomisation mendélienne suggère qu'une fonction rénale plus basse augmente le NfL sanguin ; à lire avec l'eGFR en main : [biomarqueurs plasmatiques d'Alzheimer](../../cerveau/biomarqueurs/biomarqueurs-alzheimer-ptau217-nfl.md) [B, GWAS + randomisation mendélienne] (PMID 39251807).
 
 ## Que faire d'un résultat anormal
 - Pas de protocole ici : confirmation, recherche de cause (diabète, hypertension, médicaments, obstruction) et traitement relèvent du médecin / néphrologue.

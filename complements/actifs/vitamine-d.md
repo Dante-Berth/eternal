@@ -17,7 +17,7 @@ sources_verifiees: partielle
 - Ces essais portent surtout sur des sujets non carencés. Ils ne disent rien sur la correction d'une carence documentée (dosage sanguin et avis médical) [?].
 - Les effets « extra-osseux » vantés viennent surtout de cohortes observationnelles : causalité non démontrée [?].
 
-Dosage sanguin, méthodes et indications : [biomarqueur vitamine D (25-OH-D)](../../prevention-et-depistage/conditions/biomarqueur-vitamine-d-25-oh.md).
+Dosage sanguin, méthodes et indications : [biomarqueur vitamine D (25-OH-D)](../../prevention-et-depistage/biomarqueurs/biomarqueur-vitamine-d-25-oh.md).
 
 ## Mécanisme
 Hormone stéroïde dérivée du cholestérol ; son rôle dans l'absorption du calcium est établi, mais les résultats des ECR ci-dessous montrent que la supplémentation systématique ne se traduit pas par un bénéfice clinique chez le sujet non carencé. Détail du mécanisme non revérifié dans cette fiche [?].

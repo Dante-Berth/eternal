@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueur : NT-proBNP et troponine ultra-sensible en prévention"
-type: condition
+type: biomarqueur
 categorie: cardio-metabolique
 cibles: [coeur-metabolisme, prevention, longevite]
+mesure: sang
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-10-16
@@ -10,7 +11,7 @@ sources_verifiees: partielle
 ---
 # Biomarqueur : NT-proBNP et troponine ultra-sensible en prévention
 
-Fiche « examen ». Ces deux dosages servent d'abord à l'urgence (douleur thoracique, dyspnée) et au suivi de l'insuffisance cardiaque ; cette fiche ne traite que leur usage chez une personne **sans maladie cardiovasculaire connue**. Autres marqueurs : [ApoB](biomarqueur-apob.md), [Lp(a)](biomarqueur-lipoproteine-a.md), [CRP / hs-CRP](biomarqueur-crp-hscrp.md). Tension et facteurs classiques : [tension artérielle](tension-arterielle.md).
+Fiche « examen ». Ces deux dosages servent d'abord à l'urgence (douleur thoracique, dyspnée) et au suivi de l'insuffisance cardiaque ; cette fiche ne traite que leur usage chez une personne **sans maladie cardiovasculaire connue**. Autres marqueurs : [ApoB](biomarqueur-apob.md), [Lp(a)](biomarqueur-lipoproteine-a.md), [CRP / hs-CRP](biomarqueur-crp-hscrp.md). Tension et facteurs classiques : [tension artérielle](../conditions/tension-arterielle.md).
 
 ## TL;DR
 - Le **NT-proBNP** prédit surtout l'**insuffisance cardiaque** : sur 95 617 sujets sans maladie CV (40 études), comparaison tiers supérieur vs inférieur : RR 1,76 (1,56-1,98) pour coronaire + AVC, 2,00 (1,77-2,26) en y ajoutant l'insuffisance cardiaque ; ajouter le NT-proBNP aux facteurs classiques augmente le C-index de 0,012 (coronaire + AVC) et de 0,019 (avec insuffisance cardiaque) [A, données individuelles] (PMID 27599814).
@@ -47,7 +48,7 @@ STOP-HF : 1 374 sujets avec facteurs de risque CV (âge moyen 64,8 ans, 39 cabin
 - Variation d'un dosage à l'autre (biologique et analytique) : non recherchée [?].
 
 ## Que faire d'un résultat élevé
-Consulter : le médecin cherche la cause (tension, rythme cardiaque, reins, échographie). Pas d'auto-interprétation ni de traitement préventif sur le chiffre seul. Leviers généraux : [tension artérielle](tension-arterielle.md), [exercice physique](../../mode-de-vie/exercice-physique.md), [alimentation](../../mode-de-vie/alimentation.md), [statines](../actifs/statines.md).
+Consulter : le médecin cherche la cause (tension, rythme cardiaque, reins, échographie). Pas d'auto-interprétation ni de traitement préventif sur le chiffre seul. Leviers généraux : [tension artérielle](../conditions/tension-arterielle.md), [exercice physique](../../mode-de-vie/exercice-physique.md), [alimentation](../../mode-de-vie/alimentation.md), [statines](../actifs/statines.md).
 
 ## Statut réglementaire (France/UE)
 Examens de biologie médicale prescrits. Cotation NABM, prix, indications remboursées : non retrouvés dans les sources officielles consultées [?]. Aucun statut AMA pertinent.

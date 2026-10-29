@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueur : foie (ALAT, GGT, FIB-4, élastométrie / Fibroscan)"
-type: condition
+type: biomarqueur
 categorie: cardio-metabolique
 cibles: [coeur-metabolisme, prevention, longevite]
+mesure: mixte
 preuve_globale: A
 statut_fr: acte_medical
 derniere_maj: 2026-10-16
@@ -10,7 +11,7 @@ sources_verifiees: partielle
 ---
 # Biomarqueur : foie (ALAT, GGT, FIB-4, élastométrie / Fibroscan)
 
-Fiche « examen ». Les transaminases disent s'il y a une agression du foie ; elles ne disent **pas** s'il y a de la fibrose, qui est ce qui fait le pronostic. Maladie correspondante : [stéatose hépatique métabolique (MASLD)](../../prevention-et-depistage/conditions/steatose-hepatique-metabolique-masld.md). Voisines : [HbA1c](biomarqueur-hba1c.md), [glycémie et prédiabète](glycemie-et-prediabete.md), [alcool](../../prevention-et-depistage/conditions/tabac-et-alcool.md), [cancer du foie](../../prevention-et-depistage/conditions/cancer-foie-carcinome-hepatocellulaire.md).
+Fiche « examen ». Les transaminases disent s'il y a une agression du foie ; elles ne disent **pas** s'il y a de la fibrose, qui est ce qui fait le pronostic. Maladie correspondante : [stéatose hépatique métabolique (MASLD)](../../prevention-et-depistage/conditions/steatose-hepatique-metabolique-masld.md). Voisines : [HbA1c](biomarqueur-hba1c.md), [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md), [alcool](../../prevention-et-depistage/conditions/tabac-et-alcool.md), [cancer du foie](../../prevention-et-depistage/conditions/cancer-foie-carcinome-hepatocellulaire.md).
 
 ## TL;DR
 - **FIB-4 = test de première ligne bon marché pour exclure la fibrose avancée**, calculé à partir de l'âge, ASAT, ALAT et plaquettes : âge × ASAT / (plaquettes × √ALAT). Méta-analyse de 36 études, 14 992 patients NAFLD sur biopsie : à son seuil bas, sensibilité 69 %, spécificité 64 %, AUC 0,76 pour la fibrose ≥ F3 [A, méta-analyse, précision moyenne] (PMID 35193993).

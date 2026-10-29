@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueurs : fibrinogène et vitesse de sédimentation (VS)"
-type: condition
+type: biomarqueur
 categorie: cardio-metabolique
 cibles: [coeur-metabolisme, prevention]
+mesure: sang
 preuve_globale: A
 statut_fr: acte_medical
 derniere_maj: 2026-10-16
@@ -49,7 +50,7 @@ La VS (vitesse de sédimentation des globules rouges) dépend surtout du fibrino
 - VS élevée avec symptômes (douleurs des ceintures, céphalées d'apparition tardive, fièvre prolongée, amaigrissement) : orientation clinique, à confier au médecin (usage non sourcé ici [?]).
 
 ## Que faire
-- Prévention : ne pas doser. Si besoin d'un indicateur d'inflammation, une hs-CRP bien prélevée ([CRP](biomarqueur-crp-hscrp.md)) ; l'essentiel du risque se traite sur [ApoB](biomarqueur-apob.md), [tension](tension-arterielle.md), [glycémie](glycemie-et-prediabete.md) et le tabac.
+- Prévention : ne pas doser. Si besoin d'un indicateur d'inflammation, une hs-CRP bien prélevée ([CRP](biomarqueur-crp-hscrp.md)) ; l'essentiel du risque se traite sur [ApoB](biomarqueur-apob.md), [tension](../conditions/tension-arterielle.md), [glycémie](../conditions/glycemie-et-prediabete.md) et le tabac.
 - Fibrinogène haut mesuré par hasard : chercher une cause (infection, tabac, obésité, maladie inflammatoire) et ne pas traiter le chiffre seul.
 
 ## Statut réglementaire (France/UE)

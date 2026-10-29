@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueur : ApoA-I (apolipoprotéine A-I) et HDL"
-type: condition
+type: biomarqueur
 categorie: cardio-metabolique
 cibles: [coeur-metabolisme, prevention, longevite]
+mesure: sang
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-10-16
@@ -10,10 +11,10 @@ sources_verifiees: partielle
 ---
 # Biomarqueur : ApoA-I (apolipoprotéine A-I) et HDL
 
-Fiche « examen ». ApoA-I est la protéine principale des HDL ; c'est le pendant « protecteur » de l'[ApoB](biomarqueur-apob.md). Lipides, statines et cibles : [ApoB, lipides et statines](apob-lipides-et-statines.md).
+Fiche « examen ». ApoA-I est la protéine principale des HDL ; c'est le pendant « protecteur » de l'[ApoB](biomarqueur-apob.md). Lipides, statines et cibles : [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md).
 
 ## TL;DR
-- **Utilité clinique limitée.** Dans 37 cohortes (165 544 sujets), ajouter ApoB/ApoA-I à cholestérol total + HDL-C ne change presque pas la discrimination du risque (C-index +0,0006) [A, cohortes] (PMID 22797450, chiffre repris de la [fiche liée](apob-lipides-et-statines.md)). Le dosage n'est pas un examen de routine.
+- **Utilité clinique limitée.** Dans 37 cohortes (165 544 sujets), ajouter ApoB/ApoA-I à cholestérol total + HDL-C ne change presque pas la discrimination du risque (C-index +0,0006) [A, cohortes] (PMID 22797450, chiffre repris de la [fiche liée](../conditions/apob-lipides-et-statines.md)). Le dosage n'est pas un examen de routine.
 - **Pas de preuve que monter l'ApoA-I protège.** En randomisation mendélienne (339 210 personnes, UK Biobank), l'élévation génétique de l'ApoA-I augmente l'ApoA-I et le HDL-C **sans association avec les événements cardiovasculaires**, y compris à LDL-C résiduel élevé [B, randomisation mendélienne] (PMID 42335479).
 - L'essai AEGIS-II (perfusion d'ApoA-I, CSL112) **n'a pas atteint son critère principal** ; une analyse exploratoire suggérait un bénéfice quand le LDL-C ≥ 100 mg/dL, hypothèse non confirmée par la génétique ci-dessus [B, ECR unique, analyse exploratoire] (PMID 40009132, revue).
 - Aucun complément n'est démontré pour « monter l'ApoA-I » avec un bénéfice sur les événements [?].

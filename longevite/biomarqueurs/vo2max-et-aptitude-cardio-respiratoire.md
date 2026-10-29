@@ -1,8 +1,9 @@
 ---
 titre: "VO2max et aptitude cardio-respiratoire (prédicteur de mortalité, mesure, montres)"
-type: condition
+type: biomarqueur
 categorie: longevite
 cibles: [longevite, coeur-metabolisme]
+mesure: fonctionnel
 preuve_globale: B
 statut_fr: non_applicable
 derniere_maj: 2026-10-16
@@ -68,6 +69,6 @@ Le tableau classe les affirmations sur le marqueur, pas des traitements.
 - PMID 39083800, Caserman P et al., JMIR Biomed Eng 2024, doi:10.2196/59459 (résumé relu ; symbole VO2max altéré dans l'extrait, détail du sous-groupe non relu).
 - PMID 34242652, Peterman JE et al., Prog Cardiovasc Dis 2021, doi:10.1016/j.pcad.2021.07.001 (résumé relu).
 - PMID 29472009, Khan H et al., Am J Cardiol 2018, doi:10.1016/j.amjcard.2018.01.003 (résumé relu).
-- Fiches liées : [Exercice physique](../../mode-de-vie/exercice-physique.md), [Sarcopénie](sarcopenie.md), [Mitochondries](mitochondries.md).
+- Fiches liées : [Exercice physique](../../mode-de-vie/exercice-physique.md), [Sarcopénie](../conditions/sarcopenie.md), [Mitochondries](../conditions/mitochondries.md).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueur : thyroïde (TSH, T4 libre, anti-TPO)"
-type: condition
+type: biomarqueur
 categorie: longevite
 cibles: [longevite, prevention]
+mesure: sang
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-10-17
@@ -10,7 +11,7 @@ sources_verifiees: partielle
 ---
 # Biomarqueur : thyroïde (TSH, T4 libre, anti-TPO)
 
-Fiche « examen ». Bilan général : [bilans biologiques](bilans-biologiques.md). La TSH est dosée en première intention ; la T4 libre confirme et classe la situation. Les anticorps anti-TPO ne sont pas traités en détail ici [?].
+Fiche « examen ». Bilan général : [bilans biologiques](../conditions/bilans-biologiques.md). La TSH est dosée en première intention ; la T4 libre confirme et classe la situation. Les anticorps anti-TPO ne sont pas traités en détail ici [?].
 
 ## TL;DR
 - **Hypothyroïdie fruste (TSH élevée, T4 libre normale) chez la personne âgée : pas de bénéfice démontré de la lévothyroxine.** Revue systématique 2026 (8 études, 4 892 sujets ≥ 60 ans, TSH 4,5–10 mUI/L) : aucun gain de qualité de vie ni baisse des événements cardiovasculaires (RR 0,88–0,94 dans les 2 ECR, intervalles incluant 1) [B, revue systématique, 2 ECR + 6 cohortes] (PMID 41922998).

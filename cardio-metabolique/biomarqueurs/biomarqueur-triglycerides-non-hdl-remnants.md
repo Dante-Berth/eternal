@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueur : triglycérides, non-HDL-C et remnants"
-type: condition
+type: biomarqueur
 categorie: cardio-metabolique
 cibles: [coeur-metabolisme, prevention, longevite]
+mesure: sang
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-10-16
@@ -10,7 +11,7 @@ sources_verifiees: partielle
 ---
 # Biomarqueur : triglycérides, non-HDL-C et remnants
 
-Fiche « examen » pour les lipides **hors LDL-C**. LDL-C, cibles et statines : [ApoB, lipides et statines](apob-lipides-et-statines.md), [statines](../actifs/statines.md). Comptage des particules : [ApoB](biomarqueur-apob.md). Oméga-3 : [oméga-3](../../complements/actifs/omega-3.md).
+Fiche « examen » pour les lipides **hors LDL-C**. LDL-C, cibles et statines : [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md), [statines](../actifs/statines.md). Comptage des particules : [ApoB](biomarqueur-apob.md). Oméga-3 : [oméga-3](../../complements/actifs/omega-3.md).
 
 ## TL;DR
 - Le **non-HDL-C** (cholestérol total − HDL-C) additionne le cholestérol de toutes les particules athérogènes (LDL, VLDL, remnants, Lp(a)). Sur 302 430 sujets (68 cohortes) : HR coronaire 1,50 (1,39-1,61) par écart-type, contre 0,99 (0,94-1,05) pour les triglycérides seuls ; les auteurs concluent qu'on peut évaluer le risque lipidique **sans jeûne et sans tenir compte des triglycérides** [A, données individuelles] (PMID 19903920).
@@ -26,7 +27,7 @@ Fiche « examen » pour les lipides **hors LDL-C**. LDL-C, cibles et statines : 
 - Unités : mmol/L ou mg/dL (1 mmol/L de cholestérol ≈ 39 mg/dL ; 1 mmol/L de triglycérides ≈ 89 mg/dL, conversion hors résumé).
 
 ## Seuils de signalement (laboratoire, échantillon non à jeun)
-Seuils d'alerte du consensus EAS/EFLM 2016, pas des cibles thérapeutiques : triglycérides ≥ 2 mmol/L (175 mg/dL) ; cholestérol remnant calculé ≥ 0,9 mmol/L (35 mg/dL) ; non-HDL-C calculé ≥ 3,9 mmol/L (150 mg/dL) ; LDL-C ≥ 3 mmol/L (115 mg/dL) ; ApoB ≥ 1,0 g/L ; à jeun, triglycérides ≥ 1,7 mmol/L (150 mg/dL) [consensus d'experts] (PMID 27122601). Les cibles de traitement des recommandations ESC/EAS ne sont pas relues ici [?] (voir [ApoB, lipides et statines](apob-lipides-et-statines.md)).
+Seuils d'alerte du consensus EAS/EFLM 2016, pas des cibles thérapeutiques : triglycérides ≥ 2 mmol/L (175 mg/dL) ; cholestérol remnant calculé ≥ 0,9 mmol/L (35 mg/dL) ; non-HDL-C calculé ≥ 3,9 mmol/L (150 mg/dL) ; LDL-C ≥ 3 mmol/L (115 mg/dL) ; ApoB ≥ 1,0 g/L ; à jeun, triglycérides ≥ 1,7 mmol/L (150 mg/dL) [consensus d'experts] (PMID 27122601). Les cibles de traitement des recommandations ESC/EAS ne sont pas relues ici [?] (voir [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md)).
 
 ## Ce que les chiffres prédisent
 | Question | Résultat | Preuve |
@@ -55,7 +56,7 @@ PROMINENT montre que baisser les triglycérides et le cholestérol remnant **san
 - Prélèvement : non à jeun accepté en routine (PMID 27122601) ; variation d'un prélèvement à l'autre : non recherchée [?].
 
 ## Que faire de triglycérides ou de remnants élevés
-Les leviers à preuve passent par le poids, l'alimentation (alcool, sucres rapides, graisses), l'activité physique, l'équilibre du diabète, puis un avis médical pour les médicaments : détail dans [alimentation](../../mode-de-vie/alimentation.md), [exercice physique](../../mode-de-vie/exercice-physique.md), [ApoB, lipides et statines](apob-lipides-et-statines.md). **La priorité reste le LDL-C/ApoB/non-HDL-C**, pas le chiffre de triglycérides. Pas de dosage de médicament ici.
+Les leviers à preuve passent par le poids, l'alimentation (alcool, sucres rapides, graisses), l'activité physique, l'équilibre du diabète, puis un avis médical pour les médicaments : détail dans [alimentation](../../mode-de-vie/alimentation.md), [exercice physique](../../mode-de-vie/exercice-physique.md), [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md). **La priorité reste le LDL-C/ApoB/non-HDL-C**, pas le chiffre de triglycérides. Pas de dosage de médicament ici.
 
 ## Statut réglementaire (France/UE)
 Examens de biologie médicale prescrits (bilan lipidique standard). Remboursement et nomenclature : non retrouvés dans les sources officielles consultées [?]. Aucun statut AMA pertinent (examen).

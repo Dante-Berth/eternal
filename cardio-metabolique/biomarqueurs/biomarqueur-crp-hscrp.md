@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueur : protéine C-réactive (CRP, hs-CRP)"
-type: condition
+type: biomarqueur
 categorie: cardio-metabolique
 cibles: [coeur-metabolisme, prevention, longevite]
+mesure: sang
 preuve_globale: A
 statut_fr: acte_medical
 derniere_maj: 2026-10-16
@@ -41,7 +42,7 @@ Protéine de phase aiguë produite par le foie sous l'effet de l'IL-6 ; reflète
 
 ## Que faire d'une CRP élevée
 - Ne pas la traiter isolément : chercher une cause (infection, maladie inflammatoire, obésité, tabac, apnée du sommeil, parodontite) ; répéter le dosage après disparition d'un épisode aigu (délais : [?]).
-- Si la CRP reste élevée dans un contexte de risque : traiter les facteurs classiques ([ApoB/LDL](apob-lipides-et-statines.md), [tension](tension-arterielle.md), [glycémie](glycemie-et-prediabete.md)) ; pas de traitement anti-inflammatoire validé en prévention primaire à partir de ce dosage seul [?].
+- Si la CRP reste élevée dans un contexte de risque : traiter les facteurs classiques ([ApoB/LDL](../conditions/apob-lipides-et-statines.md), [tension](../conditions/tension-arterielle.md), [glycémie](../conditions/glycemie-et-prediabete.md)) ; pas de traitement anti-inflammatoire validé en prévention primaire à partir de ce dosage seul [?].
 - Entraînement en résistance régulier : CRP −0,74 mg/L (MD) chez ≥ 60 ans ; effet sur le risque clinique non démontré (PMID 39740358) [A].
 
 ## Statut réglementaire (France/UE)

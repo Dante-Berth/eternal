@@ -41,7 +41,7 @@ Pas de risque propre à un score. Un régime « anti-inflammatoire » pratique r
 
 Statut réglementaire : sans objet.
 
-Voir aussi : [régime méditerranéen](regime-mediterraneen.md) · [régime nordique](regime-nordique.md) · [CRP / hs-CRP](../../cardio-metabolique/conditions/biomarqueur-crp-hscrp.md) · [comparatif des régimes](regimes-comparatif.md).
+Voir aussi : [régime méditerranéen](regime-mediterraneen.md) · [régime nordique](regime-nordique.md) · [CRP / hs-CRP](../../cardio-metabolique/biomarqueurs/biomarqueur-crp-hscrp.md) · [comparatif des régimes](regimes-comparatif.md).
 
 ## Sources
 - PMID 35524691 — Zhang et al., *Adv Nutr* 2022. doi:10.1093/advances/nmac049

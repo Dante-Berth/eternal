@@ -44,7 +44,7 @@ Pas d'effet indésirable rapporté dans les résumés lus. Diabète traité : ad
 
 Statut réglementaire : sans objet.
 
-Voir aussi : [glycémie et prédiabète](../../cardio-metabolique/conditions/glycemie-et-prediabete.md) · [HbA1c](../../cardio-metabolique/conditions/biomarqueur-hba1c.md) · [légumineuses](legumineuses.md) · [céréales complètes vs raffinées](cereales-completes-et-raffinees.md) · [pomme de terre et frites](pomme-de-terre-et-frites.md) · [comparatif des régimes](regimes-comparatif.md).
+Voir aussi : [glycémie et prédiabète](../../cardio-metabolique/conditions/glycemie-et-prediabete.md) · [HbA1c](../../cardio-metabolique/biomarqueurs/biomarqueur-hba1c.md) · [légumineuses](legumineuses.md) · [céréales complètes vs raffinées](cereales-completes-et-raffinees.md) · [pomme de terre et frites](pomme-de-terre-et-frites.md) · [comparatif des régimes](regimes-comparatif.md).
 
 ## Sources
 - PMID 34348965 — Chiavaroli L. et al., *BMJ* 2021. doi:10.1136/bmj.n1651

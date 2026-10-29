@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueur : ApoB (apolipoprotéine B)"
-type: condition
+type: biomarqueur
 categorie: cardio-metabolique
 cibles: [coeur-metabolisme, prevention, longevite]
+mesure: sang
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-10-16
@@ -10,18 +11,18 @@ sources_verifiees: partielle
 ---
 # Biomarqueur : ApoB (apolipoprotéine B)
 
-Fiche « examen » : quoi mesurer, comment lire le résultat, ce qu'on en fait. Traitements, cibles de LDL-C et statut des médicaments : [ApoB, lipides et statines](apob-lipides-et-statines.md) et [statines](../actifs/statines.md).
+Fiche « examen » : quoi mesurer, comment lire le résultat, ce qu'on en fait. Traitements, cibles de LDL-C et statut des médicaments : [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md) et [statines](../actifs/statines.md).
 
 ## TL;DR
-- L'ApoB **compte les particules** athérogènes (une molécule d'ApoB par particule : LDL, VLDL, remnants, Lp(a)), là où le LDL-C mesure le cholestérol qu'elles transportent (voir [ApoB, lipides et statines](apob-lipides-et-statines.md), PMID 28444290).
+- L'ApoB **compte les particules** athérogènes (une molécule d'ApoB par particule : LDL, VLDL, remnants, Lp(a)), là où le LDL-C mesure le cholestérol qu'elles transportent (voir [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md), PMID 28444290).
 - Gain de prédiction **faible en population générale** : ajouter ApoB/ApoA-I à cholestérol total + HDL-C change le C-index de +0,0006 (37 cohortes, 165 544 sujets) [A, cohortes] (PMID 22797450). La supériorité de l'ApoB sur le non-HDL-C est débattue, pas établie (randomisation mendélienne : le non-HDL-C suffit) [B] (PMID 36125206).
 - Utilité réelle : quand LDL-C et nombre de particules **divergent** (triglycérides élevés, diabète, syndrome métabolique) [B, cohortes] (voir Discordance).
-- **Aucun essai randomisé n'a comparé un traitement guidé par l'ApoB à un traitement guidé par le LDL-C** [?] (recherche PubMed 2026-10-13 dans [la fiche liée](apob-lipides-et-statines.md)) : l'ApoB n'a pas de traitement propre, c'est un moyen de suivre la même baisse de LDL.
+- **Aucun essai randomisé n'a comparé un traitement guidé par l'ApoB à un traitement guidé par le LDL-C** [?] (recherche PubMed 2026-10-13 dans [la fiche liée](../conditions/apob-lipides-et-statines.md)) : l'ApoB n'a pas de traitement propre, c'est un moyen de suivre la même baisse de LDL.
 - Prix, remboursement et nomenclature en France : non établis [?] (voir Statut).
 
 ## Mécanisme et ce que mesure l'examen
 - Une particule athérogène = une ApoB. ApoB ≈ nombre de particules ; LDL-C ≈ cargo en cholestérol. Une personne peut avoir peu de cholestérol par particule mais beaucoup de particules (profil « petites LDL ») : LDL-C « normal », ApoB élevée.
-- Les remnants riches en triglycérides sont environ 4 fois plus athérogènes par particule que le LDL (randomisation mendélienne) [B] (PMID 39322327, cité dans la [fiche liée](apob-lipides-et-statines.md)).
+- Les remnants riches en triglycérides sont environ 4 fois plus athérogènes par particule que le LDL (randomisation mendélienne) [B] (PMID 39322327, cité dans la [fiche liée](../conditions/apob-lipides-et-statines.md)).
 - Unités : g/L ou mg/dL (1 g/L = 100 mg/dL). Ne pas comparer à un seuil d'une autre unité.
 
 ## Discordance ApoB / LDL-C
@@ -39,13 +40,13 @@ Lecture : la discordance identifie un risque résiduel, mais les seuils varient 
 - Variation intra-individuelle de l'ApoB : non recherchée [?] (comparer avec d'autres marqueurs : voir [auto-expérimentation](../../longevite/protocoles/auto-experimentation.md)). Deux mesures à quelques jours d'écart ne servent pas à « confirmer » un chiffre.
 
 ## Que faire d'un ApoB élevée
-Les mêmes leviers que pour le LDL-C, sans seuil d'ApoB validé par un essai : alimentation, activité physique, perte de poids, puis traitement médicamenteux décidé par le médecin selon le risque global (SCORE2). Détail et preuves : [ApoB, lipides et statines](apob-lipides-et-statines.md), [alimentation](../../mode-de-vie/alimentation.md), [exercice physique](../../mode-de-vie/exercice-physique.md). Pas de dosage ni de schéma ici.
+Les mêmes leviers que pour le LDL-C, sans seuil d'ApoB validé par un essai : alimentation, activité physique, perte de poids, puis traitement médicamenteux décidé par le médecin selon le risque global (SCORE2). Détail et preuves : [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md), [alimentation](../../mode-de-vie/alimentation.md), [exercice physique](../../mode-de-vie/exercice-physique.md). Pas de dosage ni de schéma ici.
 
 ## Statut réglementaire (France/UE)
 Examen de biologie médicale prescrit. Cotation NABM, prix, remboursement : non retrouvés dans les sources officielles consultées (recherche web des 2026-10-16 et 2026-10-17 ; la page Biol'AM d'ameli, datée du 2026-10-09, renvoie à des fichiers XLSX par code d'acte que je n'ai pas ouverts) [?].
 
 ## Erreurs fréquentes
-- Viser « ApoB basse » comme objectif en soi, ou acheter des compléments « pour l'ApoB » : pas d'essai de cible, pas de complément démontré sur les événements (voir [fiche liée](apob-lipides-et-statines.md)).
+- Viser « ApoB basse » comme objectif en soi, ou acheter des compléments « pour l'ApoB » : pas d'essai de cible, pas de complément démontré sur les événements (voir [fiche liée](../conditions/apob-lipides-et-statines.md)).
 - Faire doser l'ApoB seule sans le bilan lipidique ni le risque global.
 - Comparer ApoB (g/L) et LDL-C (mmol/L) sans conversion, ou deux laboratoires entre eux.
 

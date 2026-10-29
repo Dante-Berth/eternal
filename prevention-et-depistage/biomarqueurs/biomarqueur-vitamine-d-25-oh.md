@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueur : vitamine D (25-OH-D)"
-type: condition
+type: biomarqueur
 categorie: prevention-et-depistage
 cibles: [prevention, muscle-os, longevite]
+mesure: sang
 preuve_globale: A
 statut_fr: acte_medical
 derniere_maj: 2026-10-17
@@ -10,7 +11,7 @@ sources_verifiees: partielle
 ---
 # Biomarqueur : vitamine D (25-OH-D)
 
-Fiche « examen ». Supplémentation et preuves d'efficacité : [vitamine D](../../complements/actifs/vitamine-d.md) et [Uvedose](../../complements/produits/uvedose-100000-ui.md). Ostéoporose et chutes : [ostéoporose](../../longevite/conditions/osteoporose-et-densite-osseuse.md), [chutes et fractures](prevention-chutes-et-fractures.md).
+Fiche « examen ». Supplémentation et preuves d'efficacité : [vitamine D](../../complements/actifs/vitamine-d.md) et [Uvedose](../../complements/produits/uvedose-100000-ui.md). Ostéoporose et chutes : [ostéoporose](../../longevite/conditions/osteoporose-et-densite-osseuse.md), [chutes et fractures](../conditions/prevention-chutes-et-fractures.md).
 
 ## TL;DR
 - **Le dosage n'est pas un examen de routine** : la HAS le réserve à 6 situations, que la nomenclature (NABM) reprend comme condition limitative de remboursement (document de l'Assurance Maladie, voir « Statut en France »). Une revue 2026 rapporte que l'Endocrine Society 2024 décourage le dépistage systématique chez l'adulte sain (texte de la recommandation non relu) [B, revue narrative] (PMID 42397501).

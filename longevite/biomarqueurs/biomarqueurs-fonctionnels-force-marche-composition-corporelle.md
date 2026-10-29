@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueurs fonctionnels : force de préhension, vitesse de marche, DEXA"
-type: condition
+type: biomarqueur
 categorie: longevite
 cibles: [longevite, muscle-os]
+mesure: fonctionnel
 preuve_globale: B
 statut_fr: non_applicable
 derniere_maj: 2026-10-16
@@ -18,7 +19,7 @@ sources_verifiees: partielle
 
 ## Mécanismes
 - Ces tests intègrent muscle, système nerveux, cœur-poumons et état général : un marqueur global, sans mécanisme unique. Mécanisme causal non recherché [?].
-- La force est le critère central de la sarcopénie dans EWGSOP2, la masse musculaire sert à confirmer et la performance physique à juger la gravité [B, consensus] (PMID 30312372). Voir [Sarcopénie](sarcopenie.md).
+- La force est le critère central de la sarcopénie dans EWGSOP2, la masse musculaire sert à confirmer et la performance physique à juger la gravité [B, consensus] (PMID 30312372). Voir [Sarcopénie](../conditions/sarcopenie.md).
 
 ## Traitements classés par niveau de preuve
 Le tableau classe les marqueurs.
@@ -53,11 +54,11 @@ Le tableau classe les marqueurs.
 ## Ce que peu de gens savent (sourcé uniquement)
 - Dans PURE, la force de préhension n'était pas associée aux chutes ni aux fractures (PMID 25982160) [B].
 - Dans la méta-analyse de Li et al., la masse maigre par DXA était associée à la mortalité moins fortement que par BIA ou scanner (PMID 33997304) [B].
-- Remboursement de la DEXA en France pour la composition corporelle (distinct de l'ostéodensitométrie, voir [ostéoporose](osteoporose-et-densite-osseuse.md)), dose de rayonnement : non consultés [?].
+- Remboursement de la DEXA en France pour la composition corporelle (distinct de l'ostéodensitométrie, voir [ostéoporose](../conditions/osteoporose-et-densite-osseuse.md)), dose de rayonnement : non consultés [?].
 
 ## Quand consulter
 - Faiblesse récente, perte de poids involontaire, marche ralentie nette ou chutes : consulter, ce n'est pas un chiffre à optimiser mais un signal clinique.
-- Évaluation gériatrique de la sarcopénie : voir [Sarcopénie](sarcopenie.md).
+- Évaluation gériatrique de la sarcopénie : voir [Sarcopénie](../conditions/sarcopenie.md).
 
 ## Sources
 - PMID 29425700, García-Hermoso A et al., Arch Phys Med Rehabil 2018, doi:10.1016/j.apmr.2018.01.008 (résumé relu).
@@ -72,6 +73,6 @@ Le tableau classe les marqueurs.
 - PMID 30312372, Cruz-Jentoft AJ et al., Age Ageing 2019, doi:10.1093/ageing/afy169 (résumé relu).
 - PMID 36270627, Slater GJ et al., Int J Sport Nutr Exerc Metab 2023, doi:10.1123/ijsnem.2022-0125 (résumé relu).
 - PMID 41662990, Oliver CJ et al., Clin Nutr ESPEN 2026, doi:10.1016/j.clnesp.2026.102959 (résumé relu).
-- Fiches liées : [Sarcopénie](sarcopenie.md), [Ostéoporose](osteoporose-et-densite-osseuse.md), [Bilans biologiques](bilans-biologiques.md).
+- Fiches liées : [Sarcopénie](../conditions/sarcopenie.md), [Ostéoporose](../conditions/osteoporose-et-densite-osseuse.md), [Bilans biologiques](../conditions/bilans-biologiques.md).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

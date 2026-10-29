@@ -1,8 +1,9 @@
 ---
 titre: "Horloges épigénétiques et âge biologique (GrimAge, DunedinPACE, tests grand public)"
-type: condition
+type: biomarqueur
 categorie: longevite
 cibles: [longevite, prevention]
+mesure: sang
 preuve_globale: B
 statut_fr: non_applicable
 derniere_maj: 2026-10-16
@@ -35,7 +36,7 @@ Il n'y a pas de traitement : le tableau classe le mesurable et l'intervenable.
 | Test grand public (TruAge et équivalents) | non vérifié | [?] validité clinique ; allégations [M] | non consulté | non consulté |
 
 ## Protocoles : débutant / intermédiaire / avancé
-- Débutant : ne pas acheter de test pour décider d'un traitement. Les leviers à preuve clinique sont ailleurs : [exercice](../../mode-de-vie/exercice-physique.md), [sommeil](../../mode-de-vie/sommeil.md), [bilans biologiques](bilans-biologiques.md).
+- Débutant : ne pas acheter de test pour décider d'un traitement. Les leviers à preuve clinique sont ailleurs : [exercice](../../mode-de-vie/exercice-physique.md), [sommeil](../../mode-de-vie/sommeil.md), [bilans biologiques](../conditions/bilans-biologiques.md).
 - Intermédiaire : si un test est fait, le considérer comme une mesure bruitée. Un seul résultat ne vaut pas une tendance ; pas de comparaison entre laboratoires ou entre versions d'algorithme (aucune donnée de concordance inter-laboratoires trouvée [?]).
 - Avancé : exiger la version « composantes principales » ou des réplicats ; noter que l'amplitude d'un changement doit dépasser le bruit de mesure. Aucune valeur de changement minimal cliniquement pertinent n'est établie [?].
 
@@ -43,7 +44,7 @@ Il n'y a pas de traitement : le tableau classe le mesurable et l'intervenable.
 - Lire « âge biologique = 38 ans » comme un diagnostic. Les modèles sont validés pour prédire des événements en groupe, pas pour classer un individu.
 - Traiter une baisse d'horloge après un complément comme preuve d'efficacité : sans contrôle randomisé et sans réplicats, la variation peut être du bruit (PMID 36277076).
 - Croire que toutes les horloges mesurent la même chose : GrimAge intègre le tabac, DunedinPACE une vitesse (PMID 30669119, 35029144).
-- Les horloges ne sont pas des télomères : voir [Télomères](telomeres.md) pour une autre mesure, également limitée.
+- Les horloges ne sont pas des télomères : voir [Télomères](../conditions/telomeres.md) pour une autre mesure, également limitée.
 
 ## Mythes marketing démontés
 - « Inverser son âge biologique » : le seul ECR vérifié (CALERIE) montre un ralentissement modeste de DunedinPACE, aucun changement des horloges d'âge (PhenoAge, GrimAge) ; les auteurs notent qu'un test de l'hypothèse de géroscience exige des critères cliniques à long terme (PMID 37118425). Pas d'inversion démontrée [B].
@@ -56,7 +57,7 @@ Il n'y a pas de traitement : le tableau classe le mesurable et l'intervenable.
 - Statut réglementaire en France/UE des tests grand public (marquage CE, interdiction éventuelle de tests génétiques sans prescription) : non consulté [?].
 
 ## Quand consulter
-- Un test « d'âge biologique » ne remplace pas un bilan médical. Pour le risque cardio-métabolique, voir [bilans biologiques](bilans-biologiques.md) et les fiches biomarqueurs (ApoB, Lp(a), HbA1c).
+- Un test « d'âge biologique » ne remplace pas un bilan médical. Pour le risque cardio-métabolique, voir [bilans biologiques](../conditions/bilans-biologiques.md) et les fiches biomarqueurs (ApoB, Lp(a), HbA1c).
 - Un résultat « mauvais » ne justifie aucun traitement ; en parler à un médecin si anxiété ou décision de supplément.
 
 ## Sources
@@ -67,6 +68,6 @@ Il n'y a pas de traitement : le tableau classe le mesurable et l'intervenable.
 - PMID 31767039, Bell CG et al., DNA methylation aging clocks: challenges and recommendations, Genome Biol 2019, doi:10.1186/s13059-019-1824-y (résumé relu).
 - PMID 33677984, Cronjé HT et al., Epigenomics 2021, doi:10.2217/epi-2020-0333 (résumé relu).
 - PMID 42792116, Taktaz F et al., Antioxidants (Basel) 2026, doi:10.3390/antiox15091075 (résumé relu).
-- Fiches liées : [Télomères](telomeres.md), [Mitochondries](mitochondries.md), [jeûne et restriction calorique](../../mode-de-vie/nutrition/jeune-intermittent-et-restriction-calorique.md).
+- Fiches liées : [Télomères](../conditions/telomeres.md), [Mitochondries](../conditions/mitochondries.md), [jeûne et restriction calorique](../../mode-de-vie/nutrition/jeune-intermittent-et-restriction-calorique.md).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

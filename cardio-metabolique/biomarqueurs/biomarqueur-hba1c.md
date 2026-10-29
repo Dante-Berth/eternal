@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueur : HbA1c (hémoglobine glyquée)"
-type: condition
+type: biomarqueur
 categorie: cardio-metabolique
 cibles: [coeur-metabolisme, prevention, longevite]
+mesure: sang
 preuve_globale: A
 statut_fr: acte_medical
 derniere_maj: 2026-10-16
@@ -10,10 +11,10 @@ sources_verifiees: partielle
 ---
 # Biomarqueur : HbA1c (hémoglobine glyquée)
 
-Fiche « examen ». Définitions du prédiabète, traitements, CGM et compléments « glycémie » : [Glycémie et prédiabète](glycemie-et-prediabete.md) (seuils ADA/HAS, limites de l'HbA1c, mythes). Cette fiche ajoute ce que prédit le chiffre, sa variabilité et ses biais.
+Fiche « examen ». Définitions du prédiabète, traitements, CGM et compléments « glycémie » : [Glycémie et prédiabète](../conditions/glycemie-et-prediabete.md) (seuils ADA/HAS, limites de l'HbA1c, mythes). Cette fiche ajoute ce que prédit le chiffre, sa variabilité et ses biais.
 
 ## TL;DR
-- L'HbA1c reflète la glycémie moyenne des ≈ 3 derniers mois (dépend de la durée de vie des globules rouges) ; seuils ADA 2026 : 5,7–6,4 % prédiabète, ≥ 6,5 % diabète (voir [fiche liée](glycemie-et-prediabete.md)).
+- L'HbA1c reflète la glycémie moyenne des ≈ 3 derniers mois (dépend de la durée de vie des globules rouges) ; seuils ADA 2026 : 5,7–6,4 % prédiabète, ≥ 6,5 % diabète (voir [fiche liée](../conditions/glycemie-et-prediabete.md)).
 - **Prédiction cardiovasculaire quasi nulle en plus des facteurs classiques** : sur 294 998 personnes sans diabète ni maladie CV connus (73 études), ajouter l'HbA1c change le C-index de +0,0018 ; association en **J** avec le risque CV [A, données individuelles] (PMID 24668104). Ne pas chercher à la « minimiser ».
 - Pronostic du prédiabète défini par HbA1c : HR de diabète 5,55 (2,77–11,12) pour 5,7–6,4 % et 10,10 (3,59–28,43) pour 6,0–6,4 %, mais **certitude faible** ; 33 à 59 % reviennent à la normale en 1 à 5 ans [A, 103 cohortes, Cochrane] (PMID 30371961).
 - Variabilité entre deux dosages du même sujet sain : CV médian 1,7 % ; 8,3–8,4 % chez le diabétique ; augmente avec le niveau d'HbA1c [A, méta-analyse de petites études] (PMID 37531355).
@@ -21,7 +22,7 @@ Fiche « examen ». Définitions du prédiabète, traitements, CGM et complémen
 - France : dépistage du diabète par **glycémie veineuse à jeun**, pas par HbA1c (voir Statut).
 
 ## Mécanisme
-Le glucose se fixe sur l'hémoglobine dans le globule rouge ; plus la glycémie moyenne est haute, plus la fraction glyquée augmente. Elle intègre surtout le dernier mois. Elle ne dit rien de la variabilité dans la journée (voir [CGM](glycemie-et-prediabete.md)).
+Le glucose se fixe sur l'hémoglobine dans le globule rouge ; plus la glycémie moyenne est haute, plus la fraction glyquée augmente. Elle intègre surtout le dernier mois. Elle ne dit rien de la variabilité dans la journée (voir [CGM](../conditions/glycemie-et-prediabete.md)).
 
 ## Ce que le chiffre prédit
 | Question | Résultat | Preuve |
@@ -36,7 +37,7 @@ Les auteurs de la Cochrane recommandent la prudence avant d'intervenir de façon
 
 ## Variabilité et répétition du dosage
 - Chez le sujet sain, le CV intra-individuel médian est de 1,7 % (IQR 1,3–2,2 %) ; chez le diabétique de type 1 ou 2 autour de 8,3–8,4 % (PMID 37531355). Autour de 5,7 %, 1,7 % représente ≈ ±0,1 point : une variation de 0,1 point n'a pas de signification.
-- ADA 2026 : proche du seuil, refaire à 3–6 mois ; en cas de tests discordants, répéter celui qui dépasse le seuil (voir [fiche liée](glycemie-et-prediabete.md), PMID 41358893).
+- ADA 2026 : proche du seuil, refaire à 3–6 mois ; en cas de tests discordants, répéter celui qui dépasse le seuil (voir [fiche liée](../conditions/glycemie-et-prediabete.md), PMID 41358893).
 
 ## Causes d'erreur à connaître
 | Facteur | Effet | Preuve |
@@ -56,10 +57,10 @@ Lecture : une « HbA1c prédiabétique » sans anémie, sans carence en fer et a
 
 ## Que faire d'un résultat élevé
 - Confirmer par une glycémie veineuse à jeun, rechercher une carence en fer ou une anémie, répéter à 3–6 mois.
-- Les leviers qui baissent le risque de diabète sont le mode de vie intensif (perte de poids, activité) puis la metformine ou le tirzépatide selon le profil : détail et niveaux de preuve dans [glycémie et prédiabète](glycemie-et-prediabete.md). Pas de schéma ici.
+- Les leviers qui baissent le risque de diabète sont le mode de vie intensif (perte de poids, activité) puis la metformine ou le tirzépatide selon le profil : détail et niveaux de preuve dans [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md). Pas de schéma ici.
 
 ## Statut réglementaire (France/UE)
-- Examen de biologie médicale. Dépistage recommandé en France par **glycémie veineuse à jeun** ; l'Assurance maladie écrit que l'HbA1c « en tant qu'outil de dépistage n'est pas recommandé[e], ni remboursé[e] pour l'instant en France » (ameli, page lue le 2026-10-13, d'après la [fiche liée](glycemie-et-prediabete.md)). Pour le suivi des diabétiques, un extrait de recherche ameli.fr indique un dosage recommandé au moins 2 fois par an et un diabète de type 2 reconnu en ALD avec examens pris en charge à 100 % (page non ouverte, extrait consulté le 2026-10-17 ; règles actuelles à vérifier sur ameli). Prix de l'examen hors remboursement : non relevé [?].
+- Examen de biologie médicale. Dépistage recommandé en France par **glycémie veineuse à jeun** ; l'Assurance maladie écrit que l'HbA1c « en tant qu'outil de dépistage n'est pas recommandé[e], ni remboursé[e] pour l'instant en France » (ameli, page lue le 2026-10-13, d'après la [fiche liée](../conditions/glycemie-et-prediabete.md)). Pour le suivi des diabétiques, un extrait de recherche ameli.fr indique un dosage recommandé au moins 2 fois par an et un diabète de type 2 reconnu en ALD avec examens pris en charge à 100 % (page non ouverte, extrait consulté le 2026-10-17 ; règles actuelles à vérifier sur ameli). Prix de l'examen hors remboursement : non relevé [?].
 
 ## Erreurs fréquentes
 - Se faire doser l'HbA1c « pour la longévité » sans glycémie à jeun ni ferritine.

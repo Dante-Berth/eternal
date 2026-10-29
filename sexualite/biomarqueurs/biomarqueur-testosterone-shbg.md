@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueur : testostérone, SHBG, testostérone libre calculée (homme)"
-type: condition
+type: biomarqueur
 categorie: sexualite
 cibles: [hormones-sexualite, longevite]
+mesure: sang
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-10-17
@@ -10,7 +11,7 @@ sources_verifiees: partielle
 ---
 # Biomarqueur : testostérone, SHBG, testostérone libre calculée (homme)
 
-Fiche « examen » : comment doser, quand croire le chiffre. Symptômes et traitement : [baisse de désir et testostérone](baisse-libido-homme-et-testosterone.md), [testostérone (TRT)](../actifs/testosterone.md), [boosters de testostérone](../../complements/actifs/boosters-de-testosterone.md).
+Fiche « examen » : comment doser, quand croire le chiffre. Symptômes et traitement : [baisse de désir et testostérone](../conditions/baisse-libido-homme-et-testosterone.md), [testostérone (TRT)](../actifs/testosterone.md), [boosters de testostérone](../../complements/actifs/boosters-de-testosterone.md).
 
 ## TL;DR
 - Le diagnostic d'hypogonadisme masculin demande **des critères cliniques ET biochimiques** ; un chiffre bas sans symptômes, ou des symptômes sans chiffre bas répété, ne suffit pas (recommandations EAU 2026, résumé relu) [B, recommandation d'experts] (PMID 42177105).

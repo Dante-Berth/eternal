@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueurs d'inflammation : ratio neutrophiles/lymphocytes (NLR) et indices dérivés de la NFS"
-type: condition
+type: biomarqueur
 categorie: longevite
 cibles: [longevite, prevention, coeur-metabolisme]
+mesure: sang
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-10-16
@@ -10,7 +11,7 @@ sources_verifiees: partielle
 ---
 # Biomarqueurs d'inflammation : ratio neutrophiles/lymphocytes (NLR) et indices dérivés de la NFS
 
-Fiche « examen ». Le NLR se calcule sur une numération formule sanguine (NFS) déjà prescrite : coût marginal nul. La question est de savoir s'il apporte quelque chose. Comparaison avec les autres marqueurs : [panorama des biomarqueurs d'inflammation](biomarqueurs-inflammation-panorama.md). Marqueur de référence : [CRP / hs-CRP](../../cardio-metabolique/conditions/biomarqueur-crp-hscrp.md).
+Fiche « examen ». Le NLR se calcule sur une numération formule sanguine (NFS) déjà prescrite : coût marginal nul. La question est de savoir s'il apporte quelque chose. Comparaison avec les autres marqueurs : [panorama des biomarqueurs d'inflammation](biomarqueurs-inflammation-panorama.md). Marqueur de référence : [CRP / hs-CRP](../../cardio-metabolique/biomarqueurs/biomarqueur-crp-hscrp.md).
 
 ## TL;DR
 - **Verdict : calculable gratuitement sur une NFS existante, mais pas un outil de décision individuel.** Il prédit des événements (surtout chez des patients), n'a ni seuil universel ni gain démontré de prédiction au-delà des scores classiques en population générale.
@@ -38,14 +39,14 @@ NLR = neutrophiles absolus / lymphocytes absolus. Les neutrophiles montent avec 
 L'hétérogénéité extrême (I² = 99 %) de la méta-analyse sur la pneumonie illustre le problème : chaque étude choisit son seuil, et un résultat « significatif » n'indique pas quel chiffre prendre pour décider.
 
 ## Limites pratiques
-- **Variabilité** : le NLR varie avec l'infection récente, un effort intense, la prise de corticoïdes, le stress aigu. Variabilité intra-individuelle du NLR : non retrouvée [?]. Pour la CRP, elle est de l'ordre de 41 % ([CRP](../../cardio-metabolique/conditions/biomarqueur-crp-hscrp.md)).
+- **Variabilité** : le NLR varie avec l'infection récente, un effort intense, la prise de corticoïdes, le stress aigu. Variabilité intra-individuelle du NLR : non retrouvée [?]. Pour la CRP, elle est de l'ordre de 41 % ([CRP](../../cardio-metabolique/biomarqueurs/biomarqueur-crp-hscrp.md)).
 - **Pas spécifique** : un NLR haut dit « stress ou inflammation », comme la CRP, sans dire d'où cela vient.
 - **Aucun levier ciblé** : pas de traitement validé qui cible le NLR ; on traite la cause (tabac, obésité viscérale, sommeil, infection chronique) et les facteurs classiques.
 - Les articles récents de type « NLR et mortalité chez les patients X dans NHANES » sont des analyses de bases existantes, répétées sur chaque sous-population ; elles ne remplacent pas un essai ni une validation externe [?, jugement de lecture, non quantifié].
 
 ## Que faire
 - Le NLR est déjà sur votre NFS : le regarder est gratuit, y réagir seul ne l'est pas. Un NLR élevé isolé sur un seul prélèvement : le refaire hors infection avant d'en tirer quoi que ce soit.
-- Pour suivre l'inflammation de bas grade, la [hs-CRP](../../cardio-metabolique/conditions/biomarqueur-crp-hscrp.md) reste le marqueur le mieux documenté et le seul pour lequel il existe des essais d'intervention sur les événements.
+- Pour suivre l'inflammation de bas grade, la [hs-CRP](../../cardio-metabolique/biomarqueurs/biomarqueur-crp-hscrp.md) reste le marqueur le mieux documenté et le seul pour lequel il existe des essais d'intervention sur les événements.
 - Ne pas acheter de « score d'inflammation » reposant sur NLR/SII : aucun avantage démontré par rapport à ses composantes.
 
 ## Statut réglementaire (France/UE)

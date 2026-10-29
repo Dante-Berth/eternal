@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueur : interleukine-6 (IL-6)"
-type: condition
+type: biomarqueur
 categorie: cardio-metabolique
 cibles: [coeur-metabolisme, prevention, longevite]
+mesure: sang
 preuve_globale: A
 statut_fr: acte_medical
 derniere_maj: 2026-10-16
@@ -57,7 +58,7 @@ Cytokine produite par les cellules immunitaires, l'endothélium, les adipocytes 
 Conclusion : les essais sélectionnent les patients sur la hs-CRP, pas sur l'IL-6. Le dosage d'IL-6 n'ajoute pas d'action possible à celui de la hs-CRP.
 
 ## Que faire
-- Prévention : ne pas doser l'IL-6. Si inflammation suspectée, hs-CRP une fois la période d'infection ou d'effort intense passée ([CRP](biomarqueur-crp-hscrp.md)), puis traiter les facteurs classiques ([ApoB](biomarqueur-apob.md), [tension](tension-arterielle.md), [glycémie](glycemie-et-prediabete.md)).
+- Prévention : ne pas doser l'IL-6. Si inflammation suspectée, hs-CRP une fois la période d'infection ou d'effort intense passée ([CRP](biomarqueur-crp-hscrp.md)), puis traiter les facteurs classiques ([ApoB](biomarqueur-apob.md), [tension](../conditions/tension-arterielle.md), [glycémie](../conditions/glycemie-et-prediabete.md)).
 - Haut risque (maladie cardiovasculaire + maladie rénale chronique + hs-CRP élevée) : discuter avec le cardiologue ou le néphrologue de l'inclusion dans un essai ; le ziltivekimab n'est pas un traitement disponible. Statut réglementaire (aucune AMM retrouvée dans ce que j'ai consulté, BDPM non consulté) : [?].
 
 ## Erreurs fréquentes

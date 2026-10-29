@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueurs d'inflammation : panorama comparatif et inflammaging"
-type: condition
+type: biomarqueur
 categorie: longevite
 cibles: [longevite, prevention, coeur-metabolisme]
+mesure: sang
 preuve_globale: A
 statut_fr: acte_medical
 derniere_maj: 2026-10-16
@@ -10,10 +11,10 @@ sources_verifiees: partielle
 ---
 # Biomarqueurs d'inflammation : panorama comparatif et inflammaging
 
-Fiche de synthèse. Elle classe dix marqueurs en « utile / peu utile / inutile hors recherche » et fait le point sur l'« inflammaging » : ce qui est démontré, ce qui ne l'est pas. Détail par marqueur : [CRP / hs-CRP](../../cardio-metabolique/conditions/biomarqueur-crp-hscrp.md), [IL-6](../../cardio-metabolique/conditions/biomarqueur-il6-interleukine-6.md), [fibrinogène et VS](../../cardio-metabolique/conditions/biomarqueur-fibrinogene-et-vs.md), [NLR et indices de la NFS](biomarqueurs-inflammation-ratio-neutrophiles-lymphocytes-nlr.md), [GlycA, GDF-15, suPAR](biomarqueurs-inflammation-emergents-glyca-gdf15-supar.md). Bilan global : [bilans biologiques de prévention](bilans-biologiques.md).
+Fiche de synthèse. Elle classe dix marqueurs en « utile / peu utile / inutile hors recherche » et fait le point sur l'« inflammaging » : ce qui est démontré, ce qui ne l'est pas. Détail par marqueur : [CRP / hs-CRP](../../cardio-metabolique/biomarqueurs/biomarqueur-crp-hscrp.md), [IL-6](../../cardio-metabolique/biomarqueurs/biomarqueur-il6-interleukine-6.md), [fibrinogène et VS](../../cardio-metabolique/biomarqueurs/biomarqueur-fibrinogene-et-vs.md), [NLR et indices de la NFS](biomarqueurs-inflammation-ratio-neutrophiles-lymphocytes-nlr.md), [GlycA, GDF-15, suPAR](biomarqueurs-inflammation-emergents-glyca-gdf15-supar.md). Bilan global : [bilans biologiques de prévention](../conditions/bilans-biologiques.md).
 
 ## TL;DR
-- **Un seul marqueur d'inflammation a un dossier solide : la hs-CRP**, et son apport reste modeste : association à la maladie coronaire (RR 1,37 par ×3) mais aussi à la mortalité non vasculaire (RR 1,54), variabilité intra-individuelle ≈ 41 % [A] (PMID 20031199, 39485740, repris de la [fiche CRP](../../cardio-metabolique/conditions/biomarqueur-crp-hscrp.md)). Les autres marqueurs prédisent aussi en cohorte, mais aucun n'a un meilleur dossier d'action.
+- **Un seul marqueur d'inflammation a un dossier solide : la hs-CRP**, et son apport reste modeste : association à la maladie coronaire (RR 1,37 par ×3) mais aussi à la mortalité non vasculaire (RR 1,54), variabilité intra-individuelle ≈ 41 % [A] (PMID 20031199, 39485740, repris de la [fiche CRP](../../cardio-metabolique/biomarqueurs/biomarqueur-crp-hscrp.md)). Les autres marqueurs prédisent aussi en cohorte, mais aucun n'a un meilleur dossier d'action.
 - **Les marqueurs ne sont pas interchangeables avec des objectifs de traitement** : ce sont des témoins. Le test d'un traitement anti-inflammatoire n'a fonctionné que quand l'inflammation baissait réellement et sur des patients cardiaques (CANTOS, colchicine), pas pour le méthotrexate (aucune baisse d'IL-6 ou de CRP, aucun bénéfice).
 - **Inflammaging** : l'augmentation des marqueurs avec l'âge est réelle dans les populations industrialisées mais pas universelle (Tsimane et Orang Asli : peu ou pas d'association avec l'âge) ; le bénéfice de cibler l'inflammation est démontré en prévention cardiovasculaire secondaire, **pas** pour prolonger la vie ou la durée de vie en bonne santé [?].
 - Le plus utile pour la plupart des gens : contrôler les causes (tabac, obésité viscérale, inactivité, sommeil) plutôt que de multiplier les dosages.
@@ -26,10 +27,10 @@ Critères : preuve de prédiction (cohortes, méta-analyses), preuve d'intervent
 | **hs-CRP** | **Utile** (avec réserves) | Meilleur dossier : méta-analyse [A] de 160 309 sujets, seuil de risque en prévention secondaire, essais d'intervention qui ont ciblé l'inflammation chez des patients sélectionnés par une hs-CRP élevée (CANTOS : hs-CRP ≥ 2 mg/L) ; mais non spécifique et très variable (PMID 20031199, 28845751). |
 | **Ferritine** | **Utile, mais pour le fer** | Marqueur de réserves en fer, aussi réactif de phase aiguë : à lire avec la CRP. Mortalité minimale à 60 µg/L (femmes) et 125 µg/L (hommes) dans une cohorte danoise de 161 921 sujets, courbe en U, y compris si CRP ≥ 10 mg/L [B, cohorte] (PMID 36218336). Pas un marqueur d'inflammaging. |
 | **Albumine** | **Utile comme signal de gravité/nutrition, pas comme marqueur d'inflammaging** | Réactif de phase aiguë négatif : sa baisse prédit une survie plus courte dans de nombreuses maladies hospitalières [B, revue narrative] (PMID 37762957). Déjà sur beaucoup de bilans. Valeur prédictive chez le sujet sain : non relue [?]. |
-| **VS** | **Peu utile** | Prédit la mortalité en cohorte (HR 1,23 pour 20–50 mm/h, 1,89 au-delà de 50 ; Rotterdam, n = 5 226) [B] (PMID 30537394) ; examen d'orientation clinique, non spécifique, augmente avec l'âge. Voir [fibrinogène et VS](../../cardio-metabolique/conditions/biomarqueur-fibrinogene-et-vs.md). |
-| **Fibrinogène** | **Peu utile** | Preuve épidémiologique ancienne mais aucune action ciblée ; non meilleur que la CRP dans la cohorte chinoise relue dans la fiche dédiée. Voir [fibrinogène et VS](../../cardio-metabolique/conditions/biomarqueur-fibrinogene-et-vs.md). |
+| **VS** | **Peu utile** | Prédit la mortalité en cohorte (HR 1,23 pour 20–50 mm/h, 1,89 au-delà de 50 ; Rotterdam, n = 5 226) [B] (PMID 30537394) ; examen d'orientation clinique, non spécifique, augmente avec l'âge. Voir [fibrinogène et VS](../../cardio-metabolique/biomarqueurs/biomarqueur-fibrinogene-et-vs.md). |
+| **Fibrinogène** | **Peu utile** | Preuve épidémiologique ancienne mais aucune action ciblée ; non meilleur que la CRP dans la cohorte chinoise relue dans la fiche dédiée. Voir [fibrinogène et VS](../../cardio-metabolique/biomarqueurs/biomarqueur-fibrinogene-et-vs.md). |
 | **NLR** | **Peu utile** | Gratuit sur la NFS, mais pas de seuil, dépend de l'âge ; n'améliore pas le C-index de Framingham (0,8709 → 0,8713) en population générale [B] (PMID 24388541). Voir [fiche NLR](biomarqueurs-inflammation-ratio-neutrophiles-lymphocytes-nlr.md). |
-| **IL-6** | **Inutile hors recherche** | Prédit chez les ≥ 60 ans (RR de mortalité 1,49, cardiovasculaire 1,69 pour le tertile haut vs bas ; 9 études, 9 087 sujets) [B, méta-analyse d'observationnelles] (PMID 28866452) mais pas mieux que la hs-CRP, dosage peu standardisé, aucun seuil d'action ([fiche IL-6](../../cardio-metabolique/conditions/biomarqueur-il6-interleukine-6.md)). |
+| **IL-6** | **Inutile hors recherche** | Prédit chez les ≥ 60 ans (RR de mortalité 1,49, cardiovasculaire 1,69 pour le tertile haut vs bas ; 9 études, 9 087 sujets) [B, méta-analyse d'observationnelles] (PMID 28866452) mais pas mieux que la hs-CRP, dosage peu standardisé, aucun seuil d'action ([fiche IL-6](../../cardio-metabolique/biomarqueurs/biomarqueur-il6-interleukine-6.md)). |
 | **GlycA** | **Inutile hors recherche** | Stable et prédit les infections sévères et la calcification coronaire [B] (PMID 27136058, 38636622), mais rien ne change dans la décision. |
 | **GDF-15** | **Inutile hors recherche** | Prédit la mortalité (OR 3,38) [B] (PMID 20854422) mais suit surtout la fragilité d'organe (cœur, reins, tabac) ; monte sous metformine (PMID 24312445, 39868911). |
 | **suPAR** | **Inutile hors recherche** | Prédit en population générale (HR 1,74–2,09 après Framingham) [B] (PMID 22909410), capte un risque résiduel hors hs-CRP chez des patients (PMID 42579565) mais aucun traitement ciblé, dosages non standardisés (PMID 42580608). |
@@ -40,14 +41,14 @@ Conditions pour sortir de « inutile hors recherche » : dosage standardisé, se
 **Démontré**
 - **Des marqueurs plus hauts avec l'âge** : NLR, PLR et SII augmentent avec l'âge (Rotterdam, n = 8 711) [B] (PMID 30002404) ; la hs-CRP, l'IL-6 et la VS aussi dans les cohortes citées. Ferrucci décrit l'inflammageing comme présente chez la plupart des sujets âgés, associée à morbidité, invalidité, fragilité et décès prématuré [B, revue] (PMID 30065258).
 - **Association avec la mortalité** : IL-6 (RR 1,49 toutes causes chez ≥ 60 ans) [B] (PMID 28866452) ; VS (HR 1,23 et 1,89) [B] (PMID 30537394) ; CRP (RR 1,54 non vasculaire) [A] (PMID 20031199). L'association ne distingue pas cause et conséquence : un état de santé qui se dégrade augmente aussi les marqueurs.
-- **Causalité cardiovasculaire, chez des patients** : canakinumab (anti-IL-1β) sur 10 061 patients ayant eu un infarctus et une hs-CRP ≥ 2 mg/L : HR 0,85 (0,74–0,98) pour 150 mg sur le critère principal, sans modifier les lipides [A, ECR] (PMID 28845751) ; colchicine 0,5 mg/j chez 5 522 coronariens chroniques : HR 0,69 (0,57–0,83) [A, ECR] (PMID 32865380). Un essai de méthotrexate faible dose (4 786 patients) est négatif : HR 0,96 (0,79–1,16), sans baisse d'IL-1β, d'IL-6 ni de CRP [A, ECR] (PMID 30415610). Lecture : l'inflammation est une cible en prévention secondaire, à condition de la réduire vraiment ; le canakinumab a un coût (infections, voir [fiche CRP](../../cardio-metabolique/conditions/biomarqueur-crp-hscrp.md)).
+- **Causalité cardiovasculaire, chez des patients** : canakinumab (anti-IL-1β) sur 10 061 patients ayant eu un infarctus et une hs-CRP ≥ 2 mg/L : HR 0,85 (0,74–0,98) pour 150 mg sur le critère principal, sans modifier les lipides [A, ECR] (PMID 28845751) ; colchicine 0,5 mg/j chez 5 522 coronariens chroniques : HR 0,69 (0,57–0,83) [A, ECR] (PMID 32865380). Un essai de méthotrexate faible dose (4 786 patients) est négatif : HR 0,96 (0,79–1,16), sans baisse d'IL-1β, d'IL-6 ni de CRP [A, ECR] (PMID 30415610). Lecture : l'inflammation est une cible en prévention secondaire, à condition de la réduire vraiment ; le canakinumab a un coût (infections, voir [fiche CRP](../../cardio-metabolique/biomarqueurs/biomarqueur-crp-hscrp.md)).
 - **Dépend de l'environnement** : dans une étude comparant cohortes industrialisées (InCHIANTI, Singapour) et deux populations non industrialisées (Tsimane, Orang Asli), l'axe inflammatoire ne se retrouve pas chez ces dernières et n'est pas associé aux maladies liées à l'âge ; les auteurs concluent que l'inflammaging, mesuré ainsi, est « largement un sous-produit des modes de vie industrialisés » [B] (PMID 40588649).
 
 **Non démontré**
 - **Qu'abaisser l'inflammation de bas grade prolonge la vie ou la durée de vie en bonne santé chez le sujet sans maladie** : aucun essai retrouvé [?]. Les essais positifs portent sur des coronariens (hs-CRP élevée à l'inclusion pour CANTOS).
 - **Un bénéfice hors cardiovasculaire** : Ferrucci écrit que savoir si moduler l'inflammation améliore l'évolution des problèmes non cardiovasculaires est controversé, et que l'effet sur fragilité et multimorbidité repose sur des mécanismes qui « requièrent confirmation chez l'humain » [B, revue] (PMID 30065258).
 - **Un score d'inflammaging validé en pratique** : Franceschi propose de nouveaux biomarqueurs (méthylation, glycomique, métabolomique) pour évaluer l'âge biologique [revue, hypothèse] (PMID 30046148) ; voir [horloges épigénétiques](horloges-epigenetiques-et-age-biologique.md). Un score pour décider d'un traitement : non établi [?].
-- **Que les compléments « anti-inflammatoires » réduisent le risque** : une baisse de CRP isolée n'est pas un critère clinique (voir [fiche CRP](../../cardio-metabolique/conditions/biomarqueur-crp-hscrp.md)).
+- **Que les compléments « anti-inflammatoires » réduisent le risque** : une baisse de CRP isolée n'est pas un critère clinique (voir [fiche CRP](../../cardio-metabolique/biomarqueurs/biomarqueur-crp-hscrp.md)).
 - **Le statut en France de la colchicine à 0,5 mg/j en prévention cardiovasculaire** : non consulté (BDPM) [?].
 
 ## Leviers non médicamenteux documentés
@@ -63,7 +64,7 @@ Aucune de ces baisses n'est démontrée comme réduisant les événements en deh
 2. NLR : regarder la NFS déjà faite ; ne pas en faire un objectif.
 3. Ferritine : pour le fer, avec CRP ; albumine si bilan hospitalier ou suspicion de dénutrition.
 4. Ne pas payer IL-6, GlycA, GDF-15, suPAR pour guider une décision.
-5. Les facteurs causaux restent prioritaires : [ApoB](../../cardio-metabolique/conditions/biomarqueur-apob.md), tension, glycémie.
+5. Les facteurs causaux restent prioritaires : [ApoB](../../cardio-metabolique/biomarqueurs/biomarqueur-apob.md), tension, glycémie.
 
 ## Statut réglementaire (France/UE)
 Les dosages courants (CRP, ferritine, albumine, VS, NFS) sont des examens de biologie médicale ; remboursement et cotation exacts non consultés [?]. Pour GlycA, GDF-15, suPAR : voir la [fiche dédiée](biomarqueurs-inflammation-emergents-glyca-gdf15-supar.md) (non consulté [?]).
@@ -77,7 +78,7 @@ Les dosages courants (CRP, ferritine, albumine, VS, NFS) sont des examens de bio
 ## Mythes marketing démontés
 - **« L'inflammaging est la cause du vieillissement et il faut la traiter »** : démontré comme facteur de risque et cible cardiovasculaire chez des patients, pas comme traitement du vieillissement ; absente ou sans lien avec l'âge dans des populations non industrialisées (PMID 40588649, 30065258).
 - **« Un panel inflammation complet évalue votre âge biologique »** : aucune source relue ne valide un tel panel pour décider ; les horloges épigénétiques ont leur propre fiche (voir [horloges](horloges-epigenetiques-et-age-biologique.md)).
-- **« Baissez votre CRP avec ce complément »** : voir [fiche CRP](../../cardio-metabolique/conditions/biomarqueur-crp-hscrp.md).
+- **« Baissez votre CRP avec ce complément »** : voir [fiche CRP](../../cardio-metabolique/biomarqueurs/biomarqueur-crp-hscrp.md).
 
 ## Ce que peu de gens savent (sourcé uniquement)
 - Le méthotrexate à faible dose, anti-inflammatoire classique, n'a pas réduit la CRP ni l'IL-6 dans CIRT et n'a pas réduit les événements ; le bénéfice semble lié à la réduction effective de l'inflammation (PMID 30415610, 28845751).

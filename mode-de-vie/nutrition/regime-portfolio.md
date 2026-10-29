@@ -41,7 +41,7 @@ Les stérols végétaux (margarines enrichies) : statut et plafond d'apport rel�
 
 Statut réglementaire : sans objet pour le régime.
 
-Voir aussi : [noix et fruits à coque](noix-et-fruits-a-coque.md) · [avoine et β-glucanes](avoine-et-beta-glucanes.md) · [légumineuses](legumineuses.md) · [biomarqueur ApoB](../../cardio-metabolique/conditions/biomarqueur-apob.md) · [comparatif des régimes](regimes-comparatif.md).
+Voir aussi : [noix et fruits à coque](noix-et-fruits-a-coque.md) · [avoine et β-glucanes](avoine-et-beta-glucanes.md) · [légumineuses](legumineuses.md) · [biomarqueur ApoB](../../cardio-metabolique/biomarqueurs/biomarqueur-apob.md) · [comparatif des régimes](regimes-comparatif.md).
 
 ## Sources
 - PMID 29807048 — Chiavaroli L. et al., *Prog Cardiovasc Dis* 2018. doi:10.1016/j.pcad.2018.05.004

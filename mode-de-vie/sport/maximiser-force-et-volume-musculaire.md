@@ -33,7 +33,7 @@ Fiche de synthèse : elle classe les leviers par poids de preuve en renvoyant au
 5. **Énergie et protéines** : surplus modeste pour maximiser la prise, déficit = frein à la masse ; protéines jusqu'à ~1,6 g/kg/j d'apport total puis plateau [A] (PMID 28698222). Une méta-analyse bayésienne note que les effets significatifs viennent d'essais non appariés en énergie : le gain peut venir des calories totales [A] (PMID 41433039). Détail : [prise de masse](../nutrition/prise-de-masse-surplus-calorique-et-recomposition.md), [protéines](../../complements/actifs/proteines.md).
 6. **Sommeil 7 à 9 h** (avis de revue [B], PMID 42099260) : [sommeil et croissance musculaire](sommeil-recuperation-et-croissance-musculaire.md).
 7. **Créatine** : seul complément à effet démontré sur la masse et la force, avec l'entraînement ; sans musculation peu ou pas d'effet [A] (PMID 42027564, 42141930) : [créatine](../../complements/actifs/creatine.md). En France, plafond de 3 g/jour par portion journalière (arrêté du 26 septembre 2016, source citée dans la fiche créatine).
-8. **Suivi** : force de préhension, charges soulevées, composition corporelle ; la masse maigre mesurée prédit moins bien la mortalité que la force [B] : [biomarqueurs fonctionnels](../../longevite/conditions/biomarqueurs-fonctionnels-force-marche-composition-corporelle.md).
+8. **Suivi** : force de préhension, charges soulevées, composition corporelle ; la masse maigre mesurée prédit moins bien la mortalité que la force [B] : [biomarqueurs fonctionnels](../../longevite/biomarqueurs/biomarqueurs-fonctionnels-force-marche-composition-corporelle.md).
 
 ## Classement preuve/prix
 | Levier | Preuve | Coût |

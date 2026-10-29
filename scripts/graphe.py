@@ -87,7 +87,7 @@ def trouver(fiches, motif):
     return res
 
 
-ORDRE_TYPES = [("condition", "Conditions"), ("actif", "Actifs"), ("produit", "Produits"),
+ORDRE_TYPES = [("condition", "Conditions"), ("biomarqueur", "Biomarqueurs"), ("actif", "Actifs"), ("produit", "Produits"),
                ("acte", "Actes"), ("protocole", "Protocoles")]
 
 

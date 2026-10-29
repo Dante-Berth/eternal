@@ -34,7 +34,7 @@ sources_verifiees: partielle
 | Tests génétiques grand public : conséquences | 43 articles : faux positifs / variants rares mal interprétés, interprétation tierce, minorité avec impact psychologique négatif, professionnels réservés | [B, revue systématique] (PMID 36994636) |
 
 ## Protocoles : débutant / intermédiaire / avancé
-- **Débutant** : faire d'abord les mesures classiques et les dépistages recommandés (voir [Prévention de l'AVC et de l'infarctus](prevention-avc-et-infarctus.md), [ApoB, lipides et statines](../../cardio-metabolique/conditions/apob-lipides-et-statines.md), [Lp(a)](../../cardio-metabolique/conditions/biomarqueur-lipoproteine-a.md) qui est une cause génétique mesurable par une prise de sang). Le PRS n'a pas de place avant ces étapes.
+- **Débutant** : faire d'abord les mesures classiques et les dépistages recommandés (voir [Prévention de l'AVC et de l'infarctus](prevention-avc-et-infarctus.md), [ApoB, lipides et statines](../../cardio-metabolique/conditions/apob-lipides-et-statines.md), [Lp(a)](../../cardio-metabolique/biomarqueurs/biomarqueur-lipoproteine-a.md) qui est une cause génétique mesurable par une prise de sang). Le PRS n'a pas de place avant ces étapes.
 - **Intermédiaire** : un antécédent familial net (infarctus précoce, cancer du sein ou de l'ovaire jeune) justifie une consultation d'oncogénétique ou de génétique cardiovasculaire en France, pas un test commercial.
 - **Avancé** : un PRS intégré dans un score de risque, interprété par un médecin, peut faire pencher une décision limite (statine) : c'est ce que suggère MI-GENES, sur 207 sujets [B, post hoc] (PMID 40151934). Pour les cancers, l'usage du PRS pour moduler le dépistage fait l'objet d'essais (type WISDOM, MyPeBS), non lus ici [?].
 

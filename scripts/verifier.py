@@ -25,20 +25,22 @@ CLES = ["titre", "type", "categorie", "cibles", "preuve_globale", "statut_fr", "
 CLES_TYPE = {
     "produit": ["actif_principal", "concentration", "prix_mois_eur", "prix_date"],
     "acte": ["cout_eur", "prix_date"],
+    "biomarqueur": ["mesure"],
 }
 CIBLES = {"cheveux", "peau", "cerveau", "sante-mentale", "muscle-os", "coeur-metabolisme",
           "hormones-sexualite", "sens-bouche", "prevention", "longevite"}
 ENUMS = {
-    "type": {"condition", "actif", "produit", "protocole", "acte"},
+    "type": {"condition", "actif", "produit", "protocole", "acte", "biomarqueur"},
     "categorie": {d for d in os.listdir(RACINE) if os.path.isfile(os.path.join(RACINE, d, "_index.md"))},
     "preuve_globale": {"A", "B", "C", "D", "M", "?"},
     "sources_verifiees": {"true", "partielle", "false"},
     "statut_fr": {"cosmetique", "complement_alimentaire", "aliment", "medicament_sans_ordonnance",
                   "medicament_ordonnance", "hors_amm", "dispositif_medical", "acte_medical",
                   "non_autorise", "non_applicable", "mixte"},
+    "mesure": {"sang", "urine", "fonctionnel", "imagerie", "genetique", "mixte"},
 }
 DOSSIER_TYPE = {"conditions": "condition", "actifs": "actif", "produits": "produit",
-                "protocoles": "protocole", "actes": "acte", "topiques": "actif", "injectables": "actif"}
+                "protocoles": "protocole", "actes": "acte", "biomarqueurs": "biomarqueur", "topiques": "actif", "injectables": "actif"}
 
 RE_LIEN = re.compile(r"\[[^\]]*\]\(([^)\s]+)\)")
 RE_TAG = re.compile(r"\[([ABCDM?])([^\]]*)\](?!\()")

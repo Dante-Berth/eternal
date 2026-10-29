@@ -2,7 +2,7 @@
 
 ## Conditions
 - [Déclin cognitif et neurodégénérescence](conditions/declin-cognitif-et-neurodegenerescence.md)
-- [Biomarqueurs plasmatiques d'Alzheimer (p-tau217, Aβ42/40, NfL)](conditions/biomarqueurs-alzheimer-ptau217-nfl.md)
+- [Biomarqueurs plasmatiques d'Alzheimer (p-tau217, Aβ42/40, NfL)](biomarqueurs/biomarqueurs-alzheimer-ptau217-nfl.md)
 - [Insomnie chronique](../sante-mentale-et-stress/conditions/insomnie.md)
 
 ## Actifs

@@ -95,7 +95,7 @@ Champ obligatoire `cibles:` : ce que la fiche sert, indépendamment de son dossi
 ```yaml
 ---
 titre: "GHK-Cu"
-type: actif            # condition | actif | produit | protocole | acte
+type: actif            # condition | biomarqueur | actif | produit | protocole | acte
 categorie: peptides    # = nom du dossier de premier niveau
 cibles: [peau]         # une ou plusieurs (voir « Cibles ») ; la première est la principale
 preuve_globale: C      # meilleur niveau de preuve disponible : A | B | C | D | M | ?
@@ -105,10 +105,10 @@ sources_verifiees: true   # true | partielle | false (définitions dans methodol
 ---
 ```
 
-Produits : ajouter `actif_principal`, `concentration`, `prix_mois_eur`, `prix_date`. Actes : ajouter `cout_eur`, `prix_date`.
+Produits : ajouter `actif_principal`, `concentration`, `prix_mois_eur`, `prix_date`. Actes : ajouter `cout_eur`, `prix_date`. Biomarqueurs : ajouter `mesure` (sang | urine | fonctionnel | imagerie | genetique | mixte) et, si un seul marqueur, `unite`.
 
 ## Templates
-Sections obligatoires, dans l'ordre : `_templates/fiche-<type>.md` (condition, actif, produit, acte, protocole). Les templates font foi ; ne pas les recopier ici.
+Sections obligatoires, dans l'ordre : `_templates/fiche-<type>.md` (condition, biomarqueur, actif, produit, acte, protocole). Les templates font foi ; ne pas les recopier ici.
 
 ## Top 3 (index de catégorie)
 Critères, dans cet ordre : 1) preuve de l'actif principal, 2) concentration efficace, 3) prix, 4) tolérance. Justifier chaque classement en une ligne.

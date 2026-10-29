@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueurs plasmatiques d'Alzheimer (p-tau217, Aβ42/40, NfL)"
-type: condition
+type: biomarqueur
 categorie: cerveau
 cibles: [cerveau, prevention, longevite]
+mesure: sang
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-10-16
@@ -10,7 +11,7 @@ sources_verifiees: partielle
 ---
 # Biomarqueurs plasmatiques d'Alzheimer (p-tau217, Aβ42/40, NfL)
 
-Fiche « examen ». Des prises de sang qui détectent la **pathologie** amyloïde/tau d'Alzheimer ; ce n'est ni un test de risque pour bien portants, ni un test de « cerveau jeune ». Contexte : [déclin cognitif et neurodégénérescence](declin-cognitif-et-neurodegenerescence.md), [prévention de la démence](../../prevention-et-depistage/conditions/prevention-demence-alzheimer.md). Rein et NfL : [fonction rénale](../../cardio-metabolique/conditions/biomarqueur-reins-creatinine-cystatine-albuminurie.md).
+Fiche « examen ». Des prises de sang qui détectent la **pathologie** amyloïde/tau d'Alzheimer ; ce n'est ni un test de risque pour bien portants, ni un test de « cerveau jeune ». Contexte : [déclin cognitif et neurodégénérescence](../conditions/declin-cognitif-et-neurodegenerescence.md), [prévention de la démence](../../prevention-et-depistage/conditions/prevention-demence-alzheimer.md). Rein et NfL : [fonction rénale](../../cardio-metabolique/biomarqueurs/biomarqueur-reins-creatinine-cystatine-albuminurie.md).
 
 ## TL;DR
 - **Indication validée : patient avec troubles cognitifs, en consultation mémoire.** La recommandation de l'Alzheimer's Association (2025) : un test sanguin avec ≥ 90 % de sensibilité et ≥ 75 % de spécificité peut servir de triage ; avec ≥ 90 % de sensibilité et de spécificité, il peut remplacer TEP amyloïde ou LCR. De nombreux tests commerciaux n'atteignent pas ces seuils avec un seul seuil de coupure ; le test ne remplace pas l'évaluation clinique [guideline, fondée sur une revue systématique] (PMID 40729527).
@@ -45,7 +46,7 @@ Une revue (PMID 37220625) résume que p-tau217 a montré la meilleure précision
 - Impact psychologique et assurantiel d'un résultat positif chez un asymptomatique : non recherché [?].
 
 ## Que faire d'un résultat anormal
-Pas d'auto-interprétation. Un résultat positif en dehors d'un bilan cognitif ne fait pas un diagnostic. Les options (confirmation par TEP/LCR, traitements anti-amyloïdes éventuels, essais) relèvent d'un spécialiste ; statut et éligibilité de ces traitements en France : non recherchés [?]. Leviers de réduction du risque de déclin : [exercice, entraînement cognitif, alimentation](declin-cognitif-et-neurodegenerescence.md).
+Pas d'auto-interprétation. Un résultat positif en dehors d'un bilan cognitif ne fait pas un diagnostic. Les options (confirmation par TEP/LCR, traitements anti-amyloïdes éventuels, essais) relèvent d'un spécialiste ; statut et éligibilité de ces traitements en France : non recherchés [?]. Leviers de réduction du risque de déclin : [exercice, entraînement cognitif, alimentation](../conditions/declin-cognitif-et-neurodegenerescence.md).
 
 ## Statut réglementaire (France/UE)
 Tests réalisés en laboratoire spécialisé ou à l'étranger. Autorisation (marquage CE / IVDR), remboursement, disponibilité en France : non consultés [?]. Les offres directes au consommateur ne sont pas évaluées : [?].
@@ -57,7 +58,7 @@ Tests réalisés en laboratoire spécialisé ou à l'étranger. Autorisation (ma
 
 ## Mythes marketing démontés
 - **« Test sanguin pour savoir si vous aurez Alzheimer »** : les études ci-dessus portent sur des patients symptomatiques ; l'usage prédictif chez les bien portants est [?].
-- **« Les compléments baissent vos taux de p-tau/NfL »** : aucune donnée retrouvée [?]. Le BDNF n'a pas bougé sous suppléments dans une NMA sur MCI (voir [déclin cognitif](declin-cognitif-et-neurodegenerescence.md)).
+- **« Les compléments baissent vos taux de p-tau/NfL »** : aucune donnée retrouvée [?]. Le BDNF n'a pas bougé sous suppléments dans une NMA sur MCI (voir [déclin cognitif](../conditions/declin-cognitif-et-neurodegenerescence.md)).
 
 ## Ce que peu de gens savent (sourcé uniquement)
 - Les médecins généralistes identifiaient la maladie d'Alzheimer clinique avec 61 % de justesse, contre 91 % avec le score sanguin dans la même étude (PMID 39068545), mais avec le conflit d'intérêts cité.

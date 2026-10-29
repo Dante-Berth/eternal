@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueur : insuline à jeun, HOMA-IR et capteurs de glucose (CGM)"
-type: condition
+type: biomarqueur
 categorie: cardio-metabolique
 cibles: [coeur-metabolisme, prevention, longevite]
+mesure: mixte
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-10-16
@@ -10,7 +11,7 @@ sources_verifiees: partielle
 ---
 # Biomarqueur : insuline à jeun, HOMA-IR et capteurs de glucose (CGM)
 
-Fiche « examen ». Seuils de glycémie, prédiabète, traitements et détail du CGM (valeurs normales, essais, statut HAS) : [Glycémie et prédiabète](glycemie-et-prediabete.md). Cette fiche ajoute ce que prédisent l'insuline et le HOMA-IR, leur variabilité, et la place réelle du capteur chez le non-diabétique. L'HbA1c a sa propre fiche : [HbA1c](biomarqueur-hba1c.md).
+Fiche « examen ». Seuils de glycémie, prédiabète, traitements et détail du CGM (valeurs normales, essais, statut HAS) : [Glycémie et prédiabète](../conditions/glycemie-et-prediabete.md). Cette fiche ajoute ce que prédisent l'insuline et le HOMA-IR, leur variabilité, et la place réelle du capteur chez le non-diabétique. L'HbA1c a sa propre fiche : [HbA1c](biomarqueur-hba1c.md).
 
 ## TL;DR
 - Insuline à jeun et HOMA-IR sont associés à la mortalité chez le non-diabétique, mais sur peu d'études : 7 études, 26 976 adultes ; mortalité toutes causes RR 1,34 (1,11-1,62) pour le HOMA-IR, RR 1,13 (1,00-1,27, non significatif) pour l'insuline seule [A, études observationnelles, peu nombreuses] (PMID 28811358). L'association avec la mortalité cardiovasculaire repose sur 2 études (HOMA-IR RR 2,11 ; 1,01-4,41), jugée « peu fiable » par les auteurs.
@@ -38,8 +39,8 @@ Lecture : association probable avec le risque, mais (1) population, dosage et se
 - **Valeurs de référence** (153 sujets sains non obèses, 7-80 ans, Dexcom G6, jusqu'à 10 jours) : glycémie moyenne 98-99 mg/dL (104 après 60 ans) ; 96 % du temps entre 70 et 140 mg/dL ; 2,1 % du temps (30 min/j) au-dessus de 140 ; CV 17 % [B, étude prospective] (PMID 31127824). Un capteur en vie courante affiche donc des excursions brèves même chez un sujet sain.
 - **Usage guidé par un capteur** : revue systématique de 7 études (2020-2025, synthèse narrative) : marcher avant le pic post-prandial réduit glucose, insuline et peptide C ; le capteur sert de levier de motivation ; critères de substitution seulement [B] (PMID 41246623).
 - **Hypothèse non testée** : une revue narrative récente propose un parcours « CGM + alimentation + jeûne + metformine/acarbose » pour la prévention cardiovasculaire, tout en écrivant que les essais à critères durs manquent et que le cadre reste « hypothesis-generating » [B, revue narrative, hypothèse] (PMID 42654410).
-- Aucun essai trouvé avec incidence du diabète ou événement cardiovasculaire comme critère chez le non-diabétique (voir la [fiche liée](glycemie-et-prediabete.md)) [?].
-- **Statut en France** : voir la [fiche liée](glycemie-et-prediabete.md) (avis HAS lus pour les diabétiques traités par insuline ; rien trouvé pour les personnes sans diabète). Capteurs grand public : marquage CE et disponibilité en France non vérifiés ici [?].
+- Aucun essai trouvé avec incidence du diabète ou événement cardiovasculaire comme critère chez le non-diabétique (voir la [fiche liée](../conditions/glycemie-et-prediabete.md)) [?].
+- **Statut en France** : voir la [fiche liée](../conditions/glycemie-et-prediabete.md) (avis HAS lus pour les diabétiques traités par insuline ; rien trouvé pour les personnes sans diabète). Capteurs grand public : marquage CE et disponibilité en France non vérifiés ici [?].
 
 ## Qui, quand, comment
 - Pas de recommandation de dosage systématique de l'insuline retrouvée dans ce travail [?]. En pratique, la glycémie à jeun et l'HbA1c suffisent pour dépister le prédiabète ([HbA1c](biomarqueur-hba1c.md)).
@@ -47,7 +48,7 @@ Lecture : association probable avec le risque, mais (1) population, dosage et se
 - Conditions de prélèvement (jeûne, durée, traitements) : à respecter à l'identique d'un bilan à l'autre ; durée de jeûne optimale non vérifiée [?].
 
 ## Que faire d'un HOMA-IR élevé
-Les leviers à preuve sont ceux du syndrome métabolique et du prédiabète, pas un « traitement de l'insuline » : perte de poids, activité physique, alimentation, puis avis médical pour les médicaments. Détail et preuves : [glycémie et prédiabète](glycemie-et-prediabete.md), [exercice physique](../../mode-de-vie/exercice-physique.md), [alimentation](../../mode-de-vie/alimentation.md), [metformine](../../longevite/actifs/metformine.md), [sémaglutide et GLP-1](../../longevite/actifs/semaglutide-et-glp1.md). Pas de schéma ici.
+Les leviers à preuve sont ceux du syndrome métabolique et du prédiabète, pas un « traitement de l'insuline » : perte de poids, activité physique, alimentation, puis avis médical pour les médicaments. Détail et preuves : [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md), [exercice physique](../../mode-de-vie/exercice-physique.md), [alimentation](../../mode-de-vie/alimentation.md), [metformine](../../longevite/actifs/metformine.md), [sémaglutide et GLP-1](../../longevite/actifs/semaglutide-et-glp1.md). Pas de schéma ici.
 
 ## Statut réglementaire (France/UE)
 Insuline à jeun : examen de biologie médicale sur prescription. Cotation NABM, prix et remboursement : non retrouvés dans les sources officielles consultées [?]. Aucun statut AMA pertinent (examen).
@@ -66,7 +67,7 @@ Insuline à jeun : examen de biologie médicale sur prescription. Cotation NABM,
 Chez les hommes finlandais suivis 20 ans, l'insuline et le HOMA-IR étaient associés à la mortalité coronaire, la **glycémie à jeun non** (HR 1,26, IC 0,90-1,76) : un sujet « normoglycémique » peut avoir un HOMA-IR élevé [B] (PMID 24974303). Reste un résultat de cohorte unique.
 
 ## Quand consulter
-Glycémie à jeun ou HbA1c au-dessus des seuils ([glycémie et prédiabète](glycemie-et-prediabete.md)), soif intense, perte de poids inexpliquée, antécédent familial de diabète avec tour de taille élevé : avis médical. Ne pas attendre un HOMA-IR.
+Glycémie à jeun ou HbA1c au-dessus des seuils ([glycémie et prédiabète](../conditions/glycemie-et-prediabete.md)), soif intense, perte de poids inexpliquée, antécédent familial de diabète avec tour de taille élevé : avis médical. Ne pas attendre un HOMA-IR.
 
 ## Sources
 - PMID 28811358 — Zhang X et al., Fasting insulin, insulin resistance, and risk of cardiovascular or all-cause mortality in non-diabetic adults: a meta-analysis. *Biosci Rep* 2017 (résumé relu).

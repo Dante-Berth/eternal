@@ -1,8 +1,9 @@
 ---
 titre: "Biomarqueurs d'inflammation émergents : GlycA, GDF-15, suPAR"
-type: condition
+type: biomarqueur
 categorie: longevite
 cibles: [longevite, prevention, coeur-metabolisme]
+mesure: sang
 preuve_globale: B
 statut_fr: mixte
 derniere_maj: 2026-10-16
@@ -10,7 +11,7 @@ sources_verifiees: partielle
 ---
 # Biomarqueurs d'inflammation émergents : GlycA, GDF-15, suPAR
 
-Fiche « examen ». Trois marqueurs présentés comme des « hs-CRP en mieux » : plus stables ou plus prédictifs dans les cohortes, mais sans essai d'intervention ni seuil d'action. Comparaison d'ensemble : [panorama des biomarqueurs d'inflammation](biomarqueurs-inflammation-panorama.md). Référence : [CRP / hs-CRP](../../cardio-metabolique/conditions/biomarqueur-crp-hscrp.md).
+Fiche « examen ». Trois marqueurs présentés comme des « hs-CRP en mieux » : plus stables ou plus prédictifs dans les cohortes, mais sans essai d'intervention ni seuil d'action. Comparaison d'ensemble : [panorama des biomarqueurs d'inflammation](biomarqueurs-inflammation-panorama.md). Référence : [CRP / hs-CRP](../../cardio-metabolique/biomarqueurs/biomarqueur-crp-hscrp.md).
 
 ## TL;DR
 - **Verdict : intéressants en recherche, inutiles à doser pour décider de quoi que ce soit aujourd'hui.** Tous trois prédisent des événements en cohorte (souvent indépendamment de la hs-CRP), aucun n'a de traitement ou de seuil validé, et aucun n'est démontré comme améliorant la décision individuelle.
@@ -32,7 +33,7 @@ Fiche « examen ». Trois marqueurs présentés comme des « hs-CRP en mieux » 
 
 **Preuve.**
 - Wiklund 2010 : OR de décès 3,38 (1,38–8,26) chez 876 hommes, validé dans une cohorte de jumeaux (n = 324), indépendant de l'IL-6, de la CRP et des télomères [B] (PMID 20854422).
-- Wallentin 2013 (ULSAM, 940 hommes de 71 ans, 10 ans de suivi) : par écart-type de log-GDF-15, +48 % de mortalité cardiovasculaire, +48 % de mortalité totale, +46 % de mortalité par cancer ; au départ associé indépendamment au tabac, au diabète, à la troponine T ultrasensible, au NT-proBNP, à la cystatine C et à la CRP [B] (PMID 24312445). Autrement dit : un marqueur de **fragilité globale** (cœur, reins, métabolisme, tabac), pas un marqueur propre de l'inflammation. Voir [NT-proBNP/troponine](../../cardio-metabolique/conditions/biomarqueur-nt-probnp-troponine.md) et [reins/cystatine](../../cardio-metabolique/conditions/biomarqueur-reins-creatinine-cystatine-albuminurie.md) pour les marqueurs voisins.
+- Wallentin 2013 (ULSAM, 940 hommes de 71 ans, 10 ans de suivi) : par écart-type de log-GDF-15, +48 % de mortalité cardiovasculaire, +48 % de mortalité totale, +46 % de mortalité par cancer ; au départ associé indépendamment au tabac, au diabète, à la troponine T ultrasensible, au NT-proBNP, à la cystatine C et à la CRP [B] (PMID 24312445). Autrement dit : un marqueur de **fragilité globale** (cœur, reins, métabolisme, tabac), pas un marqueur propre de l'inflammation. Voir [NT-proBNP/troponine](../../cardio-metabolique/biomarqueurs/biomarqueur-nt-probnp-troponine.md) et [reins/cystatine](../../cardio-metabolique/biomarqueurs/biomarqueur-reins-creatinine-cystatine-albuminurie.md) pour les marqueurs voisins.
 - Causalité : une randomisation mendélienne (5 SNP) associe un GDF-15 plus élevé génétiquement à plus de fibrillation atriale, d'AVC cardio-embolique, de maladie coronaire et d'infarctus [B, génétique] (PMID 33115406). Cela va à l'encontre de l'idée d'un marqueur purement passif, mais seul le début du résumé a été relu (autres issues cardiovasculaires, absence d'effet éventuel) [?].
 - Modifiable ? Dans un essai randomisé de 12 semaines chez 91 prédiabétiques, l'exercice aérobie a abaissé le GDF-15 (383 vs 556 ng/L témoins), alors que le groupe metformine (non randomisé avec les deux autres) l'a **augmenté** (811 ng/L) [B, ECR court, groupe metformine non randomisé] (PMID 39868911). Piège : baisser son GDF-15 n'est pas forcément « bon » ; la metformine ([fiche](../actifs/metformine.md)) l'élève, sans que cela prouve un effet délétère.
 - Effet sur les événements d'une baisse de GDF-15 : non trouvé [?].
@@ -52,14 +53,14 @@ Fiche « examen ». Trois marqueurs présentés comme des « hs-CRP en mieux » 
 |---|---|---|---|---|
 | Prédit les événements en cohorte | Oui [A] (PMID 20031199) | Oui [B] | Oui [B] | Oui [B] |
 | Spécificité « inflammation » | Moyenne | Moyenne | Faible (cœur, reins, tabac) | Moyenne |
-| Essai d'intervention sur événements | Oui (CANTOS, voir [CRP](../../cardio-metabolique/conditions/biomarqueur-crp-hscrp.md)) | Non | Non | Non |
+| Essai d'intervention sur événements | Oui (CANTOS, voir [CRP](../../cardio-metabolique/biomarqueurs/biomarqueur-crp-hscrp.md)) | Non | Non | Non |
 | Mode de vie le fait baisser | Oui (entraînement en résistance) | Non trouvé [?] | Exercice oui [B] | Tabac, mode de vie [B] |
 | Accès | Large | Non consulté [?] | Non consulté [?] | Non consulté [?] |
 
 ## Utilité réelle
 - Pour le grand public : **aucune action n'en découle**. Un suPAR ou un GDF-15 élevé conduit à chercher une cause (tabac, rein, cœur, diabète, infection chronique) que l'on peut déjà explorer avec les examens courants.
 - Rôle plausible aujourd'hui : recherche, stratification chez des patients à risque résiduel (BARI 2D), ou démarche d'auto-expérimentation avec les limites décrites dans [auto-expérimentation](../protocoles/auto-experimentation.md).
-- Ne remplace pas les marqueurs causaux validés : [ApoB](../../cardio-metabolique/conditions/biomarqueur-apob.md), tension, glycémie ([bilans](bilans-biologiques.md)).
+- Ne remplace pas les marqueurs causaux validés : [ApoB](../../cardio-metabolique/biomarqueurs/biomarqueur-apob.md), tension, glycémie ([bilans](../conditions/bilans-biologiques.md)).
 
 ## Statut réglementaire (France/UE)
 Statut CE/IVD, disponibilité en laboratoire de biologie médicale français, nomenclature et remboursement pour GlycA, GDF-15 et suPAR : non consultés [?]. Ces dosages peuvent être proposés hors nomenclature dans des offres « longévité » ; ne pas y voir un gage de validité.
