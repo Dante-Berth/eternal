@@ -28,6 +28,6 @@ Corriger sur place : chiffre faux → chiffre du résumé ; PMID qui ne correspo
 
 ## 4. Clore
 - `derniere_maj` = date du jour ; `sources_verifiees: true` seulement si plus aucun « non vérifié » ni référence non relue.
-- Répercuter les changements de conclusion dans les fiches liées (`python3 scripts/graphe.py --fiche <nom>` : liens entrants), le `_index.md` (Top 3) et le README.
-- `python3 scripts/verifier.py` : 0 erreur, puis commit si demandé (`Catégorie : relecture …`).
+- Répercuter les changements de conclusion dans les fiches liées (`python3 scripts/graphe.py --fiche <nom>` : liens entrants), les thèmes de `vues/themes/` (Top 3) et le README.
+- `python3 scripts/verifier.py` : 0 erreur, puis commit si demandé (`Thème : relecture …`).
 - Message final : corrections faites (avec les PMID concernés), références supprimées, [?] restants.

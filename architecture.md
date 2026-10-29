@@ -1,6 +1,6 @@
 # Architecture cible : du dépôt de fiches à une base de connaissances pour une application
 
-Proposition du 2026-10-29, à valider. Objectif final : une application de suivi médical et d'optimisation qui enregistre les données biologiques d'une personne, et un LLM branché sur ce dépôt qui conseille quoi faire ou quoi améliorer, avec une vue **holistique** (un levier agit sur plusieurs systèmes, et deux objectifs peuvent entrer en conflit).
+Validée le 2026-10-29 ; étapes 0 à 3 réalisées le même jour (voir § 7). Objectif final : une application de suivi médical et d'optimisation qui enregistre les données biologiques d'une personne, et un LLM branché sur ce dépôt qui conseille quoi faire ou quoi améliorer, avec une vue **holistique** (un levier agit sur plusieurs systèmes, et deux objectifs peuvent entrer en conflit).
 
 ## 1. Constat mesuré (2026-10-29, `graphe/graphe.json` et scripts ad hoc)
 
@@ -62,18 +62,21 @@ Les **systèmes** sont les 10 valeurs actuelles de `cibles` (cheveux, peau, cerv
 │   ├── produits/
 │   └── actes/
 ├── donnees/
-│   ├── vocabulaire.yaml    # systèmes, familles, statuts, populations, contre-indications, unités
-│   └── interactions.yaml   # paires d'actifs : mécanisme, gravité, conduite, source
-├── schema/                 # JSON Schema du frontmatter, un par type
-├── vues/                   # GÉNÉRÉ : une page par système, par famille ; remplace les _index.md et cibles.md
+│   ├── vocabulaire.json    # FAIT : types, cibles, familles, mesures, statuts (lu par verifier.py)
+│   └── interactions.json   # À FAIRE : paires d'actifs : mécanisme, gravité, conduite, source
+├── vues/
+│   ├── index.md, cibles/, familles/   # FAIT, GÉNÉRÉ par graphe.py
+│   └── themes/             # FAIT : les 13 anciens _index.md, éditoriaux (Top 3, regroupements)
 ├── _templates/
 ├── scripts/                # verifier, verifier_sources, deplacer, graphe, compiler, extraire_affirmations
 └── build/                  # non versionné : connaissances.sqlite, morceaux.jsonl, graphe
 ```
 
-Pourquoi `vues/` est généré : aujourd'hui 13 `_index.md`, `cibles.md` et une partie du README sont tenus à la main ou par hook ; avec un rangement à plat, toutes les listes se déduisent du frontmatter. Seule la synthèse éditoriale du README reste écrite.
+Pourquoi `vues/` est généré : avec un rangement à plat, toutes les listes exhaustives se déduisent du frontmatter. Restent écrits à la main : la synthèse du README et les thèmes de `vues/themes/` (regroupements choisis, Top 3).
 
-## 5. Frontmatter étendu (progressif, validé par `schema/`)
+Choix d'outillage : JSON plutôt que YAML pour `donnees/`, et pas de JSON Schema, parce que les scripts n'utilisent que la bibliothèque standard de Python ; la validation se fait dans `verifier.py` à partir de `vocabulaire.json`.
+
+## 5. Frontmatter étendu (progressif, validé par `verifier.py`)
 
 Champs communs ajoutés : `alias` (noms commerciaux et synonymes, pour la recherche et pour que le LLM reconnaisse « MK-677 » = ibutamoren), `famille` (remplace `categorie` pour les actifs), `contre_indications` et `populations_a_risque` (vocabulaire contrôlé).
 
@@ -113,10 +116,10 @@ delai_evaluation_semaines: 8           # seulement si sourcé
 
 | Étape | Contenu | Risque |
 |---|---|---|
-| 0. Conventions | ce document, `donnees/vocabulaire.yaml`, `schema/`, validation dans `verifier.py` | nul |
-| 1. Hygiène | harmoniser les titres de section sur les templates (script), fusionner les doublons, renommer les 2 collisions de noms | faible |
-| 2. Biomarqueurs | type `biomarqueur`, template, reclassement des ~25 fiches | faible |
-| 3. Rangement à plat | déplacement en lot vers `fiches/<type>/` (logique de `deplacer.py`), `categorie` → `famille`, index générés dans `vues/`, mise à jour de CLAUDE.md et des skills | moyen (tous les liens réécrits ; réversible par git) |
+| 0. Conventions | FAIT : ce document, `donnees/vocabulaire.json`, validation dans `verifier.py` | nul |
+| 1. Hygiène | FAIT pour les titres (171 fiches) et les collisions de noms (9 fiches renommées) ; RESTE la fusion des doublons ; harmoniser les titres de section sur les templates (script), fusionner les doublons, renommer les 2 collisions de noms | faible |
+| 2. Biomarqueurs | FAIT (24 fiches, champ `mesure`) ; type `biomarqueur`, template, reclassement des ~25 fiches | faible |
+| 3. Rangement à plat | FAIT (400 fiches, 2 187 liens conservés, champ `famille` sur 287 fiches) ; déplacement en lot vers `fiches/<type>/` (logique de `deplacer.py`), `categorie` → `famille`, index générés dans `vues/`, mise à jour de CLAUDE.md et des skills | moyen (tous les liens réécrits ; réversible par git) |
 | 4. Champs structurés | biomarqueurs d'abord (unités, plages, `influence_par`) car le suivi en dépend ; puis contre-indications et interactions ; puis `effets`, extraits automatiquement des lignes « tag + PMID » puis relus | long, incrémental |
 | 5. Compilation | `compiler.py` → SQLite + morceaux + tests | faible |
 | 6. Application | dépôt séparé, prototype personnel | hors de ce dépôt |

@@ -5,8 +5,8 @@ Usage :
   python3 scripts/deplacer.py ancien.md nouveau.md [ancien2.md nouveau2.md ...]
 
 Chemins relatifs à la racine du dépôt. Réécrit les liens vers les fiches déplacées et
-les liens sortants des fiches déplacées. Ne modifie ni le frontmatter (categorie, type)
-ni les _index.md : à faire ensuite, puis lancer scripts/verifier.py.
+les liens sortants des fiches déplacées. Ne modifie pas le frontmatter : si le type change,
+corriger `type` (le dossier fiches/<type>s/ doit correspondre), puis lancer scripts/verifier.py.
 """
 import os
 import re

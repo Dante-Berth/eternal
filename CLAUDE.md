@@ -50,45 +50,50 @@ Si les données manquent, l'écrire. Ne jamais combler un vide par une extrapola
 
 ## Arborescence
 
+Le dépôt est la base de connaissances d'une future application de suivi et d'optimisation (finalité et étapes : [architecture.md](architecture.md)). Un seul axe dans les dossiers, le **type** ; tout le reste (cible, famille, statut) est dans le frontmatter.
+
 ```text
 /
-├── CLAUDE.md, README.md (tableau de bord « ce qui marche » + catégories), methodologie.md
+├── CLAUDE.md, README.md (tableau de bord « ce qui marche »), methodologie.md, architecture.md
+├── fiches/
+│   ├── conditions/        # états, maladies, objectifs de santé
+│   ├── biomarqueurs/      # ce qui se mesure (sang, test fonctionnel, imagerie…)
+│   ├── actifs/            # leviers : médicaments, compléments, peptides, aliments, comportements
+│   ├── produits/          # produits commerciaux (jamais d'injectable non autorisé)
+│   ├── protocoles/
+│   └── actes/
+├── vues/
+│   ├── index.md, cibles/, familles/   # GÉNÉRÉS par graphe.py (hook de pré-commit) : ne pas éditer
+│   └── themes/            # pages éditoriales : regroupements, Top 3, fiches transversales
+├── donnees/vocabulaire.json  # valeurs permises du frontmatter (types, cibles, familles, mesures, statuts)
+├── _templates/            # fiche-<type>.md
 ├── .claude/skills/        # nouvelle-fiche, relecture
-├── scripts/
-│   ├── verifier.py        # liens, frontmatter, pied de page, Sources, index ; --dette, --pmid
-│   ├── verifier_sources.py # PMID croisés Europe PMC / OpenAlex (rétractations, DOI)
-│   ├── deplacer.py        # déplacer une fiche en réécrivant tous les liens
-│   └── graphe.py          # carte des fiches → graphe/ (non versionné) ; --fiche, --pmid, --suggestions, --tags
-├── _templates/            # fiche-condition, fiche-actif, fiche-produit, fiche-acte, fiche-protocole
-├── cheveux/  peau/        # conditions/ actifs/ produits/ actes/ protocoles/
-├── cerveau/  recuperation/  # conditions/ actifs/ protocoles/
-├── longevite/             # conditions/ actifs/ protocoles/ (molécules « anti-âge », bilans, télomères…)
-├── sexualite/             # conditions/ actifs/ (érection, désir, testostérone)
-├── complements/           # actifs/ produits/ (compléments transversaux : créatine, oméga-3, mélatonine…)
-├── peptides/              # topiques/ injectables/ produits/ (topiques uniquement)
-└── mode-de-vie/           # sommeil.md, exercice-physique.md, alimentation.md (synthèses) + sport/ + nutrition/
+└── scripts/
+    ├── verifier.py        # liens, frontmatter, vocabulaire, pied de page, Sources, arborescence ; --dette, --pmid
+    ├── verifier_sources.py # PMID croisés Europe PMC / OpenAlex (rétractations, DOI)
+    ├── deplacer.py        # renommer une fiche en réécrivant tous les liens
+    └── graphe.py          # vues/ + graphe/ (non versionné) ; --fiche, --cible, --pmid, --suggestions, --tags
 ```
 
-Les dossiers de premier niveau sont des catégories (lieu de rangement) ; `cibles` est la vue par sujet. Chaque catégorie a un `_index.md` qui liste toutes ses fiches ; le README lie chaque catégorie. `verifier.py` le contrôle. Dossier prévu, à créer au besoin : `peptides/oraux/`.
+`verifier.py` refuse un `.md` hors de `fiches/<type>/`, `vues/` ou `_templates/`, un type qui ne correspond pas au dossier, et un identifiant (nom de fichier) en double.
 
 ## Carte du dépôt (graphe)
-`python3 scripts/graphe.py` génère `graphe/graphe.json` (par fiche : frontmatter, liens entrants et sortants, PMID) et `graphe/graphe.html` (carte interactive). Le graphe ne contient que les liens, le frontmatter et les PMID écrits dans les fiches : aucune relation déduite.
+`python3 scripts/graphe.py` génère les vues, `graphe/graphe.json` (par fiche : frontmatter, liens entrants et sortants, PMID) et `graphe/graphe.html` (carte interactive). Le graphe ne contient que les liens, le frontmatter et les PMID écrits dans les fiches : aucune relation déduite.
 - Avant d'explorer le dépôt à la main : `--fiche <nom>` donne les voisins d'une fiche, `--pmid <n>` les fiches et les lignes qui citent une étude.
 - Quand une conclusion change : mettre à jour les fiches listées en liens entrants, et les autres fiches qui citent le même PMID.
 - `--suggestions` : fiches qui partagent ≥ 3 PMID sans lien entre elles (liens croisés probablement manquants). `--tags` : même PMID tagué sans lettre commune d'une fiche à l'autre (à examiner, pas forcément une erreur).
 
-## Cibles
-Champ obligatoire `cibles:` : ce que la fiche sert, indépendamment de son dossier. Valeurs permises (vérifiées par `verifier.py`) : `cheveux`, `peau`, `cerveau`, `sante-mentale`, `muscle-os`, `coeur-metabolisme`, `hormones-sexualite`, `sens-bouche`, `prevention`, `longevite` (vieillissement en général, molécules « anti-âge »). Une fiche transversale en a plusieurs (créatine : `muscle-os`, `cerveau`). `cibles.md` (généré par `graphe.py`, régénéré par le hook de pré-commit) liste les fiches de chaque cible ; `graphe.py --cible <nom>` fait de même en terminal. C'est ce champ, pas le dossier, qui répond à « tout ce que le dépôt dit sur le muscle ».
+## Cibles et familles
+- `cibles:` (obligatoire) : les systèmes du corps que la fiche sert ; la première est la principale. Valeurs et définitions : `donnees/vocabulaire.json` (`cheveux`, `peau`, `cerveau`, `sante-mentale`, `muscle-os`, `coeur-metabolisme`, `hormones-sexualite`, `sens-bouche`, `prevention`, `longevite`). Mettre **toutes** les cibles où la fiche a un effet documenté, favorable ou défavorable : c'est la base de la vue holistique (`vues/cibles/<cible>.md` affiche, pour chaque fiche, les autres systèmes touchés).
+- `famille:` (actifs et produits) : `medicament`, `complement`, `peptide`, `cosmetique`, `alimentation`, `comportement`, `dispositif`. Un cas mixte (ginkgo complément et médicament) prend la famille de l'usage principal ; le détail va dans `statut_fr` et le corps.
+- Ajouter une valeur : d'abord dans `donnees/vocabulaire.json`, puis dans les fiches.
 
 ## Où ranger une fiche
-- Une molécule ou un levier = une seule fiche, avec une section par indication. Avant de créer, chercher si elle existe déjà.
-- Rangée dans la catégorie de son **usage principal autorisé** (tadalafil → `sexualite/`, minoxidil → `cheveux/`). Les usages détournés (« longévité », « muscle ») sont une section de la fiche, et un lien depuis l'index de la catégorie concernée.
-- Dossier transversal si elle sert plusieurs catégories sans usage principal net : complément → `complements/actifs/`, peptide → `peptides/`, comportement → `mode-de-vie/`.
-- Mode de vie : les trois synthèses restent à la racine du dossier ; le détail sport va dans `sport/`, le détail nutrition dans `nutrition/`.
-- Exception assumée : l'alimentation a une fiche par catégorie (`<categorie>/actifs/alimentation-<categorie>.md`) plus la synthèse `mode-de-vie/alimentation.md`, qui renvoie à chacune.
-- Produits : dans le `produits/` de la famille de leur actif principal. Jamais de produit injectable non autorisé.
-- Déplacer une fiche : `python3 scripts/deplacer.py ancien.md nouveau.md`, puis corriger `categorie` dans le frontmatter et les `_index.md`.
-- Noms de fichiers : minuscules, tirets, sans accents (`alopecie-androgenetique.md`).
+- Dossier = type : `fiches/<type>s/<nom>.md`. Le nom de fichier est l'identifiant, unique dans tout `fiches/` (minuscules, tirets, sans accents : `alopecie-androgenetique.md`).
+- Une molécule ou un levier = une seule fiche, avec une section par indication et toutes ses cibles. Avant de créer : `ls fiches/*/ | grep <mot>` et `grep -ril "<nom>" fiches`.
+- Une fiche nouvelle apparaît seule dans les vues générées ; l'ajouter aussi au(x) thème(s) éditorial(aux) pertinent(s) de `vues/themes/` (sinon elle risque d'être orpheline : aucun lien entrant).
+- Exception assumée : l'alimentation a une fiche par système (`alimentation-cerveau.md`, `alimentation-peau.md`…) plus la synthèse `alimentation.md`, qui renvoie à chacune.
+- Renommer une fiche : `python3 scripts/deplacer.py ancien.md nouveau.md` (réécrit tous les liens).
 
 ## Frontmatter YAML (toutes les fiches)
 
@@ -96,7 +101,6 @@ Champ obligatoire `cibles:` : ce que la fiche sert, indépendamment de son dossi
 ---
 titre: "GHK-Cu"
 type: actif            # condition | biomarqueur | actif | produit | protocole | acte
-categorie: peptides    # = nom du dossier de premier niveau
 famille: peptide       # actifs et produits : medicament | complement | peptide | cosmetique | alimentation | comportement | dispositif
 cibles: [peau]         # une ou plusieurs (voir « Cibles ») ; la première est la principale
 preuve_globale: C      # meilleur niveau de preuve disponible : A | B | C | D | M | ?
@@ -111,13 +115,13 @@ Produits : ajouter `actif_principal`, `concentration`, `prix_mois_eur`, `prix_da
 ## Templates
 Sections obligatoires, dans l'ordre : `_templates/fiche-<type>.md` (condition, biomarqueur, actif, produit, acte, protocole). Les templates font foi ; ne pas les recopier ici.
 
-## Top 3 (index de catégorie)
+## Top 3 (thèmes éditoriaux)
 Critères, dans cet ordre : 1) preuve de l'actif principal, 2) concentration efficace, 3) prix, 4) tolérance. Justifier chaque classement en une ligne.
 
 ## Avant tout commit
 - `python3 scripts/verifier.py` : 0 erreur.
 - Un hook git (`.githooks/pre-commit`) refuse le commit s'il y a une erreur. Après un clone : `git config core.hooksPath .githooks`.
-- Message de commit : `Catégorie : ce qui change` (ex. `Longévité : relecture télomères`).
+- Message de commit : `Thème : ce qui change` (ex. `Longévité : relecture télomères`, `Structure : …` pour l'organisation du dépôt).
 - Terminer par un récapitulatif : affirmations taguées [?] et points à approfondir.
 
 ## Pied de page de chaque fiche (dernière ligne, exacte)

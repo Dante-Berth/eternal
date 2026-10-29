@@ -11,7 +11,8 @@ Les règles 1 à 8 du CLAUDE.md s'appliquent à chaque ligne. Cette procédure d
 - Lire `methodologie.md` et le template `_templates/fiche-<type>.md`.
 - Chercher si la molécule ou le levier a déjà une fiche (`grep -ril "<nom>" --include=*.md .`). Si oui : ajouter une section d'indication à la fiche existante, ne pas créer de doublon.
 - Repérer les fiches voisines à relier : `python3 scripts/graphe.py --fiche <sujet proche>`.
-- Choisir l'emplacement avec la section « Où ranger une fiche » du CLAUDE.md. Nom de fichier : minuscules, tirets, sans accents.
+- Emplacement : `fiches/<type>s/<nom>.md` (section « Où ranger une fiche » du CLAUDE.md). Nom de fichier unique dans `fiches/`, minuscules, tirets, sans accents.
+- Cibles : toutes les cibles où l'effet est documenté, favorable ou défavorable (vue holistique) ; famille pour un actif ou un produit (`donnees/vocabulaire.json`).
 
 ## 2. Rechercher (ordre de methodologie.md)
 1. Preuves de référence : Cochrane, grosses méta-analyses, essais pivots, recommandations (HAS, EADV, ISSN…). MCP PubMed `search_articles` avec filtres `Meta-Analysis[pt]`, `Randomized Controlled Trial[pt]`, tri par pertinence.
@@ -36,12 +37,12 @@ Les règles 1 à 8 du CLAUDE.md s'appliquent à chaque ligne. Cette procédure d
 ## 5. Relier
 - Liens croisés : actif ↔ produit ↔ condition ↔ protocole, et depuis les fiches transversales concernées (sommeil, exercice, alimentation…).
 - Une étude déjà citée ailleurs (`python3 scripts/graphe.py --pmid <n>`) : reprendre le même chiffre et le même tag, ou expliquer l'écart. `--suggestions` signale les fiches qui partagent ≥ 3 PMID sans lien.
-- Ajouter la fiche au `_index.md` de sa catégorie (le vérificateur l'exige). Produit : revoir le Top 3 preuve/prix de la catégorie (critères : preuve de l'actif, concentration efficace, prix, tolérance ; une ligne de justification chacun).
+- Les vues par cible et par famille se régénèrent seules (hook). Ajouter la fiche au(x) thème(s) pertinent(s) de `vues/themes/`. Produit : revoir le Top 3 preuve/prix du thème (critères : preuve de l'actif, concentration efficace, prix, tolérance ; une ligne de justification chacun).
 - README : mettre à jour « Ce qui marche vraiment » ou « Argent gaspillé » si la fiche change la synthèse, avec la date de l'état.
-- Nouvelle catégorie : dossier de premier niveau + `_index.md` + lien dans la section Catégories du README.
+- Nouveau thème éditorial : `vues/themes/<nom>.md` (apparaît seul dans `vues/index.md`) et lien dans la section Naviguer du README. Nouvelle cible ou famille : `donnees/vocabulaire.json` d'abord.
 
 ## 6. Contrôler et livrer
 - `python3 scripts/verifier.py` : 0 erreur. Traiter aussi les avertissements introduits (PMID hors Sources, tag hors échelle, fiche orpheline).
 - Gros lot de références : `python3 scripts/verifier_sources.py` (rétractations, DOI discordants).
-- Commit si demandé, message au format du dépôt : `Catégorie : ce qui change` (ex. `Peau : fiche niacinamide et produit The Ordinary`).
+- Commit si demandé, message au format du dépôt : `Thème : ce qui change` (ex. `Peau : fiche niacinamide et produit The Ordinary`).
 - Message final : fiches créées, affirmations restées [?], points à approfondir (dont statuts réglementaires non consultés).
