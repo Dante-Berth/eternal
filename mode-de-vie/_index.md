@@ -72,6 +72,7 @@ Café et thé : voir [caféine](../cerveau/actifs/cafeine.md) et [thé et santé
 - [Exercices polyarticulaires](sport/exercices-polyarticulaires.md)
 - [Musculation et récepteurs androgéniques (testostérone, AR musculaire)](sport/musculation-et-recepteurs-androgeniques.md)
 - [Hypertrophie : volume, fréquence, proximité de l'échec, charge, tempo et repos](sport/hypertrophie-volume-frequence-et-proximite-de-lechec.md)
+- [Maximiser la force et le volume musculaire (synthèse par ordre de preuve)](sport/maximiser-force-et-volume-musculaire.md)
 - [Sommeil et croissance musculaire](sport/sommeil-recuperation-et-croissance-musculaire.md)
 - [Zone 2 et endurance](sport/zone-2-et-endurance.md)
 - [HIIT, zone 5 et VO2max](sport/hiit-et-zone-5-vo2max.md)
