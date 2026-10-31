@@ -5,7 +5,7 @@ cibles: [longevite, prevention]
 mesure: sang
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-10-16
+derniere_maj: 2026-10-31
 sources_verifiees: partielle
 ---
 # Horloges épigénétiques et âge biologique
