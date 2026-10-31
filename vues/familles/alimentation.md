@@ -1,9 +1,10 @@
 # Famille : alimentation
 
-Aliment, groupe d'aliments ou régime. 54 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Aliment, groupe d'aliments ou régime. 55 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (54)
+## Actifs (55)
 
+- [AGEs alimentaires (produits de glycation avancée) : réduire l'exposition](../../fiches/actifs/ages-glycation-alimentaire.md) [B] — coeur-metabolisme, longevite, prevention
 - [Ail et oignon (Allium)](../../fiches/actifs/ail-et-oignon.md) [A] — coeur-metabolisme, prevention
 - [Alimentation : ce qui revient partout](../../fiches/actifs/alimentation.md) [B] — coeur-metabolisme, cerveau, peau, longevite
 - [Alimentation et cerveau](../../fiches/actifs/alimentation-cerveau.md) [B] — cerveau

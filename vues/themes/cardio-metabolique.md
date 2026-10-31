@@ -26,6 +26,7 @@ Périmètre : ce qui pèse le plus sur la mortalité et la durée de vie en bonn
 
 ## Actifs
 - [Statines](../../fiches/actifs/statines.md)
+- [AGEs alimentaires : réduire l'exposition](../../fiches/actifs/ages-glycation-alimentaire.md)
 
 ## À écrire (non commencé)
 Ézétimibe et inhibiteurs de PCSK9, obésité et perte de poids, MASLD (foie gras), apnée du sommeil, sel et potassium, score de risque cardiovasculaire.
