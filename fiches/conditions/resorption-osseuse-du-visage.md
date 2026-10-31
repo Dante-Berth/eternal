@@ -4,7 +4,7 @@ type: condition
 cibles: [peau, sens-bouche, muscle-os]
 preuve_globale: B
 statut_fr: mixte
-derniere_maj: 2026-10-22
+derniere_maj: 2026-10-31
 sources_verifiees: partielle
 ---
 # Résorption osseuse du visage (orbites, maxillaire, mâchoire)
@@ -64,7 +64,9 @@ Si un antirésorptif (bisphosphonate, dénosumab) est pris, toute extraction ou 
 
 ## Mythes marketing démontés
 - « Fillers ou compléments qui reconstruisent l'os du visage » : aucune donnée trouvée sur une action anti-résorptive osseuse [?]. Un filler comble un volume, il ne modifie pas le remodelage osseux (mécanisme connu, mais non testé dans les sources lues).
-- « Mewing / posture de la langue / gymnastique faciale pour sculpter la mâchoire » : non recherché dans cette fiche [?].
+- « Mewing / posture de la langue / gymnastique faciale pour sculpter la mâchoire adulte » : recherche PubMed du 2026-10-31 sur « mewing » : 22 résultats, uniquement des commentaires ou des analyses sociologiques (PMID 41739658, 31005620, 42580741, 40069550, 42674114) ; aucun essai ni étude d'imagerie osseuse trouvé dans ces résultats [?]. Une recherche sur l'entraînement masticatoire ou les exercices faciaux et la densité osseuse mandibulaire n'a pas non plus produit d'essai exploitable dans les premiers résultats (tri non exhaustif) [?]. Les rares données sur la charge mécanique restent la corrélation masséter-os alvéolaire ci-dessus [B, transversal].
+- « Micro-fractures / bone smashing (se frapper le visage pour que l'os se reconstruise plus dense) » : recherche PubMed du 2026-10-31 (microfracture, bone smashing, micro-ostéoperforation et visage) : zéro résultat [?]. La seule littérature trouvée décrit le phénomène sur les réseaux (« bonesmashing » : 32 millions de personnes touchées, 98 % d'hommes parmi les publications ; discours pseudoscientifique et minimisation du risque) (PMID 42674114) [B, étude transversale de réseaux sociaux, aucune donnée osseuse]. L'argument « l'os se renforce après une microlésion » est un mécanisme général du remodelage osseux, jamais testé sur le visage. Risques plausibles à ne pas minimiser : fracture réelle, atteinte nerveuse, dents ; non sourcés dans ce que j'ai lu (le résumé ne chiffre aucune blessure) [?]. Un coup ne cible ni l'endroit ni la dose : cela ne fait pas du « remodelage dirigé ».
+- Pourquoi ça séduit : la résorption est réelle et le pic du mythe vise surtout de jeunes hommes qui cherchent une mâchoire plus marquée (PMID 42674114), pas la prévention du vieillissement.
 - « Vitamine K2 pour les mâchoires » : seule une corrélation transversale (n = 54) ; aucun essai de supplémentation sur la crête ou la mandibule trouvé [?] (PMID 42733907).
 
 ## Ce que peu de gens savent (sourcé uniquement)
@@ -89,6 +91,8 @@ Dent mobile, gencive qui saigne ou recule, perte de dent récente, dentier qui b
 - PMID 40045256 — Zhang G et al., *BMC Oral Health* 2025. doi:10.1186/s12903-025-05735-7
 - PMID 42168355 — Pruthi G, *Evid Based Dent* 2026. doi:10.1038/s41432-026-01225-z (commentaire de Pereira Santos RM et al., *Oral Dis* 2026)
 - PMID 42458118 — Sampaio P et al., *Oral Maxillofac Surg* 2026. doi:10.1007/s10006-026-01602-z
+- PMID 42674114 — Grillo R et al., *J Stomatol Oral Maxillofac Surg* 2026. doi:10.1016/j.jormas.2026.102971 (résumé relu)
+- PMID 41739658, 31005620, 42580741, 40069550 — commentaires ou analyses sociologiques sur le mewing (titres et métadonnées seulement, pas de résumé disponible pour les trois premiers)
 - PMID 15485642 — Jonasson G, Kiliaridis S, *Arch Oral Biol* 2004. doi:10.1016/j.archoralbio.2004.07.005
 - PMID 16223099 — Jonasson G, *Swed Dent J Suppl* 2005 (thèse, résumé relu)
 - PMID 8669235 — Tegelberg A, Kopp S, *Acta Odontol Scand* 1996. doi:10.3109/00016359609003503
