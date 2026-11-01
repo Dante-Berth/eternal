@@ -1,14 +1,14 @@
 # Cible : cerveau
 
-Cognition, neurologie. 70 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Cognition, neurologie. 71 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
 ## Conditions (5)
 
 [Déclin cognitif et neurodégénérescence](../../fiches/conditions/declin-cognitif-et-neurodegenerescence.md) [A] · [Insomnie chronique](../../fiches/conditions/insomnie.md) [A] (aussi : sante-mentale) · [Prévention de la démence et de la maladie d'Alzheimer](../../fiches/conditions/prevention-demence-alzheimer.md) [B] (aussi : prevention, longevite) · [Tabac et alcool](../../fiches/conditions/tabac-et-alcool.md) [A] (aussi : prevention, coeur-metabolisme) · [Tumeurs cérébrales : facteurs de risque et associations](../../fiches/conditions/tumeurs-cerebrales.md) [B] (aussi : prevention)
 
-## Biomarqueurs (1)
+## Biomarqueurs (2)
 
-[Biomarqueurs plasmatiques d'Alzheimer (p-tau217, Aβ42/40, NfL)](../../fiches/biomarqueurs/biomarqueurs-alzheimer-ptau217-nfl.md) [B] (aussi : prevention, longevite)
+[Biomarqueur : vitamine B12 et folates (B12 sérique, holotranscobalamine, acide méthylmalonique, folates)](../../fiches/biomarqueurs/biomarqueur-vitamine-b12-folates.md) [B] (aussi : prevention, coeur-metabolisme) · [Biomarqueurs plasmatiques d'Alzheimer (p-tau217, Aβ42/40, NfL)](../../fiches/biomarqueurs/biomarqueurs-alzheimer-ptau217-nfl.md) [B] (aussi : prevention, longevite)
 
 ## Actifs (54)
 
