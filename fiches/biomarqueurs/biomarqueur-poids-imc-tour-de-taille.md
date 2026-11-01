@@ -135,13 +135,13 @@ Notes sur les seuils :
 - PMID 19299006, Prospective Studies Collaboration, Lancet 2009, doi:10.1016/S0140-6736(09)60318-4 (résumé relu).
 - PMID 27423262, Global BMI Mortality Collaboration, Lancet 2016 (résumé relu).
 - PMID 14726171, WHO Expert Consultation, Lancet 2004, doi:10.1016/S0140-6736(03)15268-3 (résumé relu).
-- PMID 39824205, Rubino F et al. (Commission Lancet Diabetes Endocrinol), Lancet Diabetes Endocrinol 2025, doi:10.1016/S2213-8587(24)00316-4 (résumé relu, tronqué sur les critères).
-- PMID 20125098, Okorodudu DO et al., Int J Obes 2010 (résumé relu).
-- PMID 18283284, Romero-Corral A et al., Int J Obes 2008 (résumé relu, tronqué).
-- PMID 26551006, Sahakyan KR et al., Ann Intern Med 2015 (résumé relu).
-- PMID 22106927, Ashwell M et al., Obes Rev 2012 (résumé relu).
-- PMID 21386691, Poston WS et al., J Occup Environ Med 2011 (résumé relu).
-- PMID 23993123, Batsis JA et al., Am J Cardiol 2013 (résumé relu, tronqué).
+- PMID 39824205, Rubino et al. (Commission Lancet Diabetes Endocrinol), Lancet Diabetes Endocrinol 2025, doi:10.1016/S2213-8587(24)00316-4 (résumé relu, tronqué sur les critères).
+- PMID 20125098, Okorodudu et al., Int J Obes 2010 (résumé relu).
+- PMID 18283284, Romero-Corral et al., Int J Obes 2008 (résumé relu, tronqué).
+- PMID 26551006, Sahakyan et al., Ann Intern Med 2015 (résumé relu).
+- PMID 22106927, Ashwell et al., Obes Rev 2012 (résumé relu).
+- PMID 21386691, Poston et al., J Occup Environ Med 2011 (résumé relu).
+- PMID 23993123, Batsis et al., Am J Cardiol 2013 (résumé relu, tronqué).
 - PMID 41692034 (Cochrane, jeûne intermittent) : repris de la fiche liée, non relu dans ce cycle.
 - HAS, Guide du parcours de soins : surpoids et obésité de l'adulte, validé le 2023-01-11, mis à jour en février 2024 (texte de la synthèse PDF lu, consulté le 2026-11-01). HAS, Surpoids et obésité : repérer plus tôt et mieux prendre en charge, 2011-10-06, et page « prise en charge médicale de premier recours » (consultées le 2026-11-01).
 - NICE, Overweight and obesity management NG246, publiée le 2025-01-14, mise à jour le 2026-01-08 (texte lu, consulté le 2026-11-01).
