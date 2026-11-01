@@ -5,7 +5,7 @@ cibles: [coeur-metabolisme, prevention, longevite]
 mesure: sang
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-01
 sources_verifiees: partielle
 ---
 # Biomarqueur : ApoA-I (apolipoprotéine A-I) et HDL
@@ -31,6 +31,18 @@ ApoA-I est la protéine structurale des HDL et intervient dans le transport inve
 | « HDL-C élevé protège » | Non : niacine, fibrates et inhibiteurs de CETP n'ont pas réduit les événements chez des patients sous statine ; la randomisation mendélienne suggère que le HDL-C n'est probablement pas une cause directe ; relation en U : un HDL-C très élevé (≥ 80 mg/dL chez l'homme, ≥ 100 mg/dL chez la femme) est associé à une mortalité totale et cardiovasculaire plus haute | [B, revue narrative] (PMID 37437107) |
 
 Lecture : le rapport ApoB/ApoA-I est un outil de population, pas une cible individuelle. **Un HDL-C ou une ApoA-I « élevée » ne compense pas un LDL-C/ApoB élevé**, et les médicaments qui augmentent le HDL (niacine, fibrates, inhibiteurs de CETP) n'ont pas réduit les événements chez des patients sous statine [B, revue narrative] (PMID 37437107).
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Conversion : ApoA-I, 1 g/L = 100 mg/dL ; HDL-C, 1 mmol/L = 38,67 mg/dL. Recommandation : ESC/EAS 2019 (Mach F et al., *Eur Heart J* 2020, PMID 31504418), texte lu sur academic.oup.com, consulté le 2026-11-01.
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| ApoA-I | g/L | non retrouvé [?] | aucune plage de référence ni cible retrouvée ; l'ESC/EAS 2019 ne fixe pas d'objectif | | |
+| HDL-C | | non retrouvé [?] | seuil bas homme/femme : absent du texte ESC/EAS 2019 lu, aucun objectif de traitement | | |
+| HDL-C | mmol/L (mg/dL) | jusqu'à 2,3 (90) | associé à un risque plus bas ; au-delà, ne prédit plus le risque | adulte | ESC/EAS 2019, consulté le 2026-11-01 |
+| HDL-C | mg/dL | ≥ 80 (homme), ≥ 100 (femme) | associé à une mortalité totale et cardiovasculaire plus haute (pronostique, pas un seuil de traitement) | adulte | [B, revue narrative] PMID 37437107 |
+
+Voir [LDL-C, cholestérol total et HDL-C](biomarqueur-ldl-cholesterol-total-hdl.md) pour les cibles de LDL-C.
 
 ## Qui, quand, comment
 - Pas de recommandation retrouvée pour un dosage systématique de l'ApoA-I [?]. L'ESC/EAS 2019 (PMID 31591002) discute les apolipoprotéines, détail non relu (texte inaccessible).
@@ -64,6 +76,7 @@ HDL-C très bas, LDL-C/ApoB très élevé ou antécédents familiaux d'événeme
 - PMID 42335479 — Luo S et al., drug-target MR : ApoA-I et résultats cardiovasculaires. *Atherosclerosis* 2026. doi:10.1016/j.atherosclerosis.2026.120815
 - PMID 40009132 — Lan NSR, Watts GF, Quo Vadis after AEGIS. *Curr Atheroscler Rep* 2025. doi:10.1007/s11883-025-01281-3
 - PMID 37437107 — Razavi AC et al., Does Elevated High-Density Lipoprotein Cholesterol Protect Against Cardiovascular Disease? *J Clin Endocrinol Metab* 2024. doi:10.1210/clinem/dgad406
+- PMID 31504418 — Mach F et al., 2019 ESC/EAS Guidelines for the management of dyslipidaemias. *Eur Heart J* 2020 (texte lu sur academic.oup.com, consulté le 2026-11-01).
 - PMID 31591002 — ESC/EAS guidelines 2019 (résumé non disponible).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
