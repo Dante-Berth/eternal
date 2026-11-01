@@ -5,7 +5,7 @@ cibles: [coeur-metabolisme, prevention, longevite]
 mesure: sang
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-01
 sources_verifiees: partielle
 ---
 # Biomarqueur : HbA1c (hémoglobine glyquée)
@@ -22,6 +22,31 @@ Fiche « examen ». Définitions du prédiabète, traitements, CGM et complémen
 
 ## Mécanisme
 Le glucose se fixe sur l'hémoglobine dans le globule rouge ; plus la glycémie moyenne est haute, plus la fraction glyquée augmente. Elle intègre surtout le dernier mois. Elle ne dit rien de la variabilité dans la journée (voir [CGM](../conditions/glycemie-et-prediabete.md)).
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Conversions : HbA1c (mmol/mol) = (HbA1c % − 2,15) × 10,929 (5,7 % ≈ 39 ; 6,5 % ≈ 48 mmol/mol). Glycémie : 1 g/L = 100 mg/dL. Les tests sur glycémie à jeun et HGPO : [fiche dédiée](biomarqueur-glycemie-a-jeun-hgpo.md).
+
+Seuils diagnostiques officiels (aucun tag de preuve) :
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| HbA1c | % (mmol/mol) | 5,7–6,4 (39–47) | prédiabète | adulte | ADA, Standards of Care 2026, PMID 41358893 (via la [fiche liée](../conditions/glycemie-et-prediabete.md), 2026-10-13) |
+| HbA1c | % (mmol/mol) | ≥ 6,5 (≥ 48) | diabète (diagnostic) ; confirmer par un 2e test | adulte | ADA 2026, PMID 41358893 |
+| HbA1c | % | 6,0–6,4 | prédiabète selon les seuils ESC 2020 | adulte | cité par une synthèse HAS de juillet 2025 (via la fiche liée, non relu dans le texte ESC) [?] |
+| HbA1c | % | tout seuil | critère de diagnostic ou de dépistage en France | adulte, France | aucun seuil HbA1c dans le texte HAS lu ; l'HbA1c n'est ni recommandée ni remboursée pour le dépistage (ameli, 2026-10-13) |
+| HbA1c | % | ≥ 6,5 | seuil de diagnostic OMS | adulte | non relu dans le rapport OMS ici [?] |
+| HbA1c | % | — | cible de traitement du diabétique | diabétique traité | non traité, cibles individualisées [?] |
+| HbA1c | % | — | valeurs selon l'origine, l'âge, la grossesse | par population | non retrouvé comme seuils officiels distincts [?] ; écarts d'origine : voir « Causes d'erreur » |
+
+Seuils pronostiques issus d'études (tag + PMID) :
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| HbA1c | % | 5,7–6,4 | passage au diabète : HR 5,55 (2,77–11,12) [A, certitude faible] | adultes en prédiabète, 4 études, 5 223 sujets | PMID 30371961 |
+| HbA1c | % | 6,0–6,4 | passage au diabète : HR 10,10 (3,59–28,43) [A, certitude faible] | adultes en prédiabète, 6 études, 4 532 sujets | PMID 30371961 |
+| HbA1c | % | — | association en J avec le risque CV ; C-index +0,0018 [A, données individuelles] | 294 998 adultes sans diabète ni MCV | PMID 24668104 |
+| HbA1c | points | +0,66 (0,31–1,00) | majoration liée à la carence en fer [A, 30 études] | carence en fer / anémie ferriprive | PMID 42828220 |
+| HbA1c | points | ≈ 0,1 | variation sans signification (CV intra-individuel 1,7 %) [A, méta-analyse de petites études] | sujet sain | PMID 37531355 |
 
 ## Ce que le chiffre prédit
 | Question | Résultat | Preuve |
