@@ -5,7 +5,7 @@ cibles: [coeur-metabolisme, prevention, longevite]
 mesure: sang
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-01
 sources_verifiees: partielle
 ---
 # Biomarqueur : triglycérides, non-HDL-C et remnants
@@ -48,6 +48,25 @@ Lecture : les remnants pèsent, mais **le cholestérol qu'ils portent et leur no
 
 PROMINENT montre que baisser les triglycérides et le cholestérol remnant **sans baisser l'ApoB** ne suffit pas, ce qui renforce l'idée que le nombre de particules compte plus que le chiffre de triglycérides. REDUCE-IT n'établit pas que la baisse des triglycérides explique son bénéfice : le mécanisme est débattu et non tranché dans les résumés lus [?]. Statut en France de l'icosapent éthyl et du pemafibrate : non consulté (BDPM) [?]. Oméga-3 en compléments : voir la [fiche oméga-3](../actifs/omega-3.md).
 
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Conversion : cholestérol, 1 mmol/L = 38,67 mg/dL ; triglycérides, 1 mmol/L ≈ 88,5 mg/dL (la fiche utilise 89 plus haut) ; 1 g/L = 100 mg/dL. Recommandation : ESC/EAS 2019 (Mach F et al., *Eur Heart J* 2020, PMID 31504418), texte lu sur academic.oup.com, consulté le 2026-11-01. Cibles de LDL-C : voir [LDL-C, cholestérol total et HDL-C](biomarqueur-ldl-cholesterol-total-hdl.md).
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| Non-HDL-C | mmol/L (mg/dL) | < 2,2 (< 85) | objectif secondaire | risque très élevé | ESC/EAS 2019, consulté le 2026-11-01 |
+| Non-HDL-C | mmol/L (mg/dL) | < 2,6 (< 100) | objectif secondaire | risque élevé | ESC/EAS 2019, consulté le 2026-11-01 |
+| Non-HDL-C | mmol/L (mg/dL) | < 3,4 (< 130) | objectif secondaire | risque modéré | ESC/EAS 2019, consulté le 2026-11-01 |
+| Triglycérides | mmol/L (mg/dL) | < 1,7 (< 150) | risque plus faible ; au-dessus, chercher d'autres facteurs de risque (pas d'objectif thérapeutique) | adulte | ESC/EAS 2019, consulté le 2026-11-01 |
+| Triglycérides | mmol/L (mg/dL) | ≥ 2 (175) | seuil de signalement, échantillon non à jeun | adulte | consensus EAS/EFLM 2016, PMID 27122601 |
+| Triglycérides | mmol/L (mg/dL) | ≥ 1,7 (150) | seuil de signalement, à jeun | adulte | consensus EAS/EFLM 2016, PMID 27122601 |
+| Triglycérides | mmol/L (mg/dL) | > 5 (440) | envisager un prélèvement à jeun | adulte | consensus EAS/EFLM 2016, PMID 27122601 |
+| Cholestérol remnant (calculé) | mmol/L (mg/dL) | ≥ 0,9 (35) | seuil de signalement | adulte, non à jeun | consensus EAS/EFLM 2016, PMID 27122601 |
+| Non-HDL-C (calculé) | mmol/L (mg/dL) | ≥ 3,9 (150) | seuil de signalement | adulte, non à jeun | consensus EAS/EFLM 2016, PMID 27122601 |
+| Non-HDL-C, objectif en risque faible | | non retrouvé [?] | absent du texte ESC/EAS 2019 lu (règle : 0,8 mmol/L/30 mg/dL au-dessus de la cible de LDL-C) | | |
+| Triglycérides, seuil de risque de pancréatite | | non retrouvé [?] | non recherché | | |
+
+La Figure 1 de la mise à jour 2025 n'a pas été lue ; le texte lu donne les cibles de LDL-C comme inchangées [?].
+
 ## Qui, quand, comment
 - Triglycérides et non-HDL-C sortent du bilan lipidique standard ; pas d'examen supplémentaire. Le cholestérol remnant est une ligne calculée que certains laboratoires n'impriment pas.
 - Cas où ce bilan pèse le plus : triglycérides élevés, diabète de type 2, syndrome métabolique, obésité abdominale, consommation d'alcool importante (lien alcool-triglycérides non sourcé ici [?]).
@@ -78,6 +97,7 @@ Les remnants riches en triglycérides sont au moins 3,9 fois plus athérogènes 
 Triglycérides très élevés, douleurs abdominales intenses, xanthomes, antécédent familial d'infarctus précoce, diabète : avis médical ; seuils de risque de pancréatite non sourcés ici [?].
 
 ## Sources
+- PMID 31504418 — Mach F et al., 2019 ESC/EAS Guidelines for the management of dyslipidaemias. *Eur Heart J* 2020 (texte lu sur academic.oup.com, consulté le 2026-11-01).
 - PMID 19903920 — Emerging Risk Factors Collaboration (Di Angelantonio E), Major lipids, apolipoproteins, and risk of vascular disease. *JAMA* 2009 (résumé relu).
 - PMID 27122601 — Nordestgaard BG et al., Fasting is not routinely required for determination of a lipid profile: EAS/EFLM consensus. *Eur Heart J* 2016 (résumé relu).
 - PMID 23265341 — Varbo A et al., Remnant cholesterol as a causal risk factor for ischemic heart disease. *J Am Coll Cardiol* 2013 (résumé relu).
