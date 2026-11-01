@@ -3,9 +3,10 @@ titre: "Biomarqueur : foie (ALAT, GGT, FIB-4, élastométrie / Fibroscan)"
 type: biomarqueur
 cibles: [coeur-metabolisme, prevention, longevite]
 mesure: mixte
+unite: ""                # plusieurs marqueurs (UI/L, µmol/L, kPa, FIB-4 sans unité)
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-01
 sources_verifiees: partielle
 ---
 # Biomarqueur : foie (ALAT, GGT, FIB-4, élastométrie / Fibroscan)
@@ -30,10 +31,36 @@ Fiche « examen ». Les transaminases disent s'il y a une agression du foie ; el
 
 Définition du FIB-4 : développé à l'origine pour la fibrose chez des patients VIH/VHC (832 patients, AUC 0,765 pour les stades Ishak 4-6, seuils 1,45 et 3,25) [B, étude de développement, population différente] (PMID 16729309) ; son usage en MASLD est une extension validée par les méta-analyses ci-dessus.
 
-## Seuils utilisés dans la littérature
-- FIB-4 : < 1,3 / 1,3 à 2,67 / > 2,67 pour le pronostic dans PMID 37290471 ; le seuil bas varie de 1,3 à 1,67 selon les études (PMID 39048521).
-- LSM-VCTE : < 10 / 10 à < 20 / ≥ 20 kPa pour le pronostic dans PMID 37290471.
-- Seuils de décision officiels (AASLD 2023, EASL 2021) : textes cités (PMID 36727674 sans résumé, PMID 34166721 avec résumé général), détails non relus ici [?].
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Conversions : enzymes en UI/L (= U/L) ; bilirubine 1 mg/dL = 17,1 µmol/L (1,2 mg/dL ≈ 20 µmol/L) ; Fibroscan en kPa ; plaquettes en G/L (= 10⁹/L) dans le FIB-4. Le « normal » de laboratoire varie selon le réactif, le sexe et l'âge : l'intervalle imprimé sur le compte rendu prime.
+
+Deux familles de seuils, à ne pas mélanger : l'intervalle de référence des laboratoires (large, bâti sur une population générale qui inclut des stéatoses) et la valeur « vraiment normale » des sociétés savantes (plus basse).
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| ALAT | UI/L | 29–33 | ALAT « vraiment normale » : au-dessus, à explorer (limite haute) | Homme | ACG 2016 (PMID 27995906), AASLD 2023 (PMC10735173), consultés le 2026-11-01 |
+| ALAT | UI/L | 19–25 | ALAT « vraiment normale » : au-dessus, à explorer (limite haute) | Femme | ACG 2016 (PMID 27995906), AASLD 2023 (PMC10735173), consultés le 2026-11-01 |
+| ALAT | UI/L | < 50 (3 laboratoires sur 6), < 46 ou < 41 (1 chacun) | Limite haute de laboratoire | Homme | Conseil scientifique du Luxembourg, 2024-11-13, 6 laboratoires, à titre indicatif ; consulté le 2026-11-01 |
+| ALAT | UI/L | < 35 (3 sur 6), < 29 ou < 33 (1 chacun) | Limite haute de laboratoire | Femme | Idem |
+| ASAT | UI/L | < 50 (3 laboratoires sur 6), < 33 ou < 40 | Limite haute de laboratoire | Homme | Idem |
+| ASAT | UI/L | < 35 (3 sur 6), < 27 ou < 32 | Limite haute de laboratoire | Femme | Idem |
+| ALAT | × limite haute du laboratoire | < 2 / 2–5 / 5–15 / > 15 | Perturbation limite / très modérée / modérée / sévère | Adulte | Conseil scientifique du Luxembourg 2024 (reprend DynaMed 2019, non relu) |
+| GGT | UI/L | < 60 (3 laboratoires), < 45–71 selon labo | Limite haute de laboratoire | Homme | Conseil scientifique du Luxembourg 2024, à titre indicatif |
+| GGT | UI/L | < 40 (3 laboratoires), < 36–42 selon labo | Limite haute de laboratoire | Femme | Idem |
+| Phosphatases alcalines | UI/L | 40–129 (5 laboratoires sur 6), 40–150 (1) | Intervalle de laboratoire | Homme | Idem |
+| Phosphatases alcalines | UI/L | 35–104 (5 laboratoires sur 6), 40–150 (1) | Intervalle de laboratoire | Femme | Idem |
+| Bilirubine totale | mg/dL | < 1,2 (4 laboratoires sur 6), < 24 µmol/L (1) | Limite haute de laboratoire | Adulte | Idem |
+| FIB-4 | sans unité | < 1,3 | Faible risque de fibrose avancée : suivi en soins primaires, réévaluation périodique | Adulte < 65 ans | AASLD 2023 (PMC10735173), figure 2 et tableau 5, consulté le 2026-11-01 |
+| FIB-4 | sans unité | 1,3–2,67 | Risque intermédiaire : examen secondaire (élastométrie ou test sanguin spécialisé) | Adulte < 65 ans | Idem |
+| FIB-4 | sans unité | > 2,67 | Risque élevé : orientation hépatologue envisagée | Adulte < 65 ans | Idem (le texte dit « > 2,67 », le tableau 5 « ≥ 2,67 ») |
+| FIB-4 | sans unité | < 2,0 (seuil bas) | Seuil à utiliser à la place de 1,3 après 65 ans | Adulte ≥ 65 ans | AASLD 2023, figure 2 |
+| FIB-4 | sans unité | – | Faible exactitude avant 35 ans | Adulte < 35 ans | AASLD 2023, figure 2 et tableau 5 |
+| Élastométrie (VCTE) | kPa | < 8 | Fibrose avancée improbable | MASLD | AASLD 2023, section élastographie et tableau 5 |
+| Élastométrie (VCTE) | kPa | 8–12 | Zone grise, NASH fibrosante possible | MASLD | Idem |
+| Élastométrie (VCTE) | kPa | > 12 | Fibrose avancée probable | MASLD | Idem |
+| Élastométrie (VCTE) | kPa | ≥ 20 | Cirrhose probable | MASLD | AASLD 2023, tableau 5 |
+
+Seuils pronostiques issus d'études (tag + PMID) : FIB-4 < 1,3 / 1,3–2,67 / > 2,67 et VCTE < 10 / 10 à < 20 / ≥ 20 kPa pour prédire les événements hépatiques sur 2 518 patients [A, méta-analyse de données individuelles] (PMID 37290471) ; le seuil bas du FIB-4 varie de 1,3 à 1,67 selon les études (PMID 39048521). Seuils EASL 2021 (PMID 34166721, résumé général seulement) : non relus [?]. Les valeurs de laboratoire ci-dessus viennent de 6 laboratoires luxembourgeois, pas de laboratoires français : à confirmer sur le compte rendu. Recommandation française (HAS) sur le bilan hépatique : non retrouvée [?]. GGT et bilirubine : seuils de décision non retrouvés [?]. Une fiche à part pour ASAT, phosphatases alcalines et bilirubine n'est pas justifiée : sources de seuils uniquement de laboratoire.
 
 ## Ce que dit la preuve
 | Question | Résultat | Preuve |
@@ -75,7 +102,7 @@ Examens de biologie (ALAT, ASAT, GGT, NFS plaquettes) prescrits ; FIB-4 se calcu
 - Le FIB-4 a été conçu pour une autre maladie (VIH/VHC) avant d'être appliqué à la MASLD (PMID 16729309).
 
 ## Quand consulter
-FIB-4 en zone intermédiaire ou haute, LSM élevée, ALAT/GGT durablement élevées, ou diabète avec stéatose : avis hépatologue / médecin. Seuils d'orientation officiels : non relus [?].
+FIB-4 en zone intermédiaire ou haute, LSM élevée, ALAT/GGT durablement élevées, ou diabète avec stéatose : avis hépatologue / médecin. Seuils d'orientation FIB-4 et kPa : voir le tableau (AASLD 2023).
 
 ## Sources
 - PMID 35193993 — Han S et al., Accuracy of noninvasive scoring systems in NAFLD: meta-analysis. *Gut Liver* 2022. doi:10.5009/gnl210391
@@ -85,7 +112,9 @@ FIB-4 en zone intermédiaire ou haute, LSM élevée, ALAT/GGT durablement élev�
 - PMID 30614883 — Rahmani J et al., Elevated liver enzymes and cardiovascular mortality. *Eur J Gastroenterol Hepatol* 2019. doi:10.1097/MEG.0000000000001353
 - PMID 31122026 — Yang P et al., GGT and mortality in coronary artery disease. *Angiology* 2019. doi:10.1177/0003319719850058
 - PMID 16729309 — Sterling RK et al., FIB-4 development in HIV/HCV coinfection. *Hepatology* 2006. doi:10.1002/hep.21178
-- PMID 36727674 — Rinella ME et al., AASLD Practice Guidance on NAFLD. *Hepatology* 2023 (résumé non disponible). doi:10.1097/HEP.0000000000000323
+- PMID 36727674 — Rinella ME et al., AASLD Practice Guidance on NAFLD. *Hepatology* 2023 (résumé non disponible ; texte intégral PMC10735173 lu en partie, premiers 100 000 caractères, le 2026-11-01). doi:10.1097/HEP.0000000000000323
+- PMID 27995906 — Kwo PY et al., ACG Clinical Guideline: Evaluation of Abnormal Liver Chemistries. *Am J Gastroenterol* 2017. doi:10.1038/ajg.2016.517
+- Conseil scientifique du domaine de la santé (Luxembourg), « Le bilan biologique hépato-biliaire en médecine générale », version longue, mise à jour du 2024-11-13 (conseil-scientifique.public.lu, consulté le 2026-11-01).
 - PMID 34166721 — EASL Clinical Practice Guidelines on non-invasive tests, 2021 update. *J Hepatol* 2021. doi:10.1016/j.jhep.2021.05.025
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
