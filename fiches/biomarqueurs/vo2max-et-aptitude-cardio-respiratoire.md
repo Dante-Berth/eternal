@@ -3,9 +3,10 @@ titre: "VO2max et aptitude cardio-respiratoire (prédicteur de mortalité, mesur
 type: biomarqueur
 cibles: [longevite, coeur-metabolisme]
 mesure: fonctionnel
+unite: "ml/kg/min"
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-01
 sources_verifiees: partielle
 ---
 # VO2max et aptitude cardio-respiratoire
@@ -19,6 +20,30 @@ sources_verifiees: partielle
 ## Mécanismes
 - CRF = capacité du système cardio-respiratoire et musculaire à fournir et utiliser l'oxygène à l'effort maximal. Le mécanisme causal de la protection n'a pas été recherché ici [?].
 - Biais plausible : une bonne CRF reflète aussi l'absence de maladie préexistante (causalité inverse) ; les cohortes ajustent mais ne l'éliminent pas.
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Conversion : 1 MET = 3,5 ml O2/kg/min (convention). Les valeurs ci-dessous sont des **références de population** (médiane du 50e percentile de personnes apparemment en bonne santé, mesure directe sur tapis ou vélo avec analyse des gaz), pas des seuils diagnostiques : il n'existe pas de recommandation officielle (HAS, ESC, OMS) qui définisse un VO2max « normal » ou « pathologique » que j'aie retrouvée [?]. Les valeurs par décennie intermédiaire (30–69 ans) et les autres percentiles figurent dans des tableaux des articles FRIEND que je n'ai pas pu lire (texte intégral sans les tableaux) : non retrouvés [?]. Ne pas comparer une valeur de montre à ces références (voir plus bas).
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| VO2max | ml/kg/min | 48,0 | médiane (50e percentile) à 20–29 ans, tapis | hommes sans maladie cardiovasculaire, États-Unis | FRIEND, Kaminsky et al., Mayo Clin Proc 2015 (PMID 26455884), résumé relu |
+| VO2max | ml/kg/min | 24,4 | médiane à 70–79 ans, tapis | hommes, États-Unis | PMID 26455884 |
+| VO2max | ml/kg/min | 37,6 | médiane à 20–29 ans, tapis | femmes, États-Unis | PMID 26455884 |
+| VO2max | ml/kg/min | 18,3 | médiane à 70–79 ans, tapis | femmes, États-Unis | PMID 26455884 |
+| VO2max | ml/kg/min | 49,5 | médiane à 20–29 ans, tapis | hommes, base internationale FRIEND-I (3 pays) | Peterman et al., Mayo Clin Proc 2020 (PMID 31883698), résumé relu |
+| VO2max | ml/kg/min | 30,8 | médiane à 70–79 ans, tapis | hommes, FRIEND-I | PMID 31883698 |
+| VO2max | ml/kg/min | 40,6 | médiane à 20–29 ans, tapis | femmes, FRIEND-I | PMID 31883698 |
+| VO2max | ml/kg/min | 25,0 | médiane à 70–79 ans, tapis | femmes, FRIEND-I | PMID 31883698 |
+| VO2max | ml/kg/min | 41,9 puis 19,5 | médianes à 20–29 puis 70–79 ans, vélo | hommes, États-Unis | Kaminsky et al., Mayo Clin Proc 2017 (PMID 27938891), résumé relu |
+| VO2max | ml/kg/min | 31,0 puis 14,8 | médianes à 20–29 puis 70–79 ans, vélo | femmes, États-Unis | PMID 27938891 |
+| VO2max | % par décennie | ≈ 10 % (FRIEND 2015) ; 9 % (FRIEND-I) ; 13,5 % ou 4,0 ml/kg/min (mise à jour 2022, tapis) | déclin moyen par décennie | adultes apparemment en bonne santé | PMID 26455884 ; PMID 31883698 ; Kaminsky et al., Mayo Clin Proc 2022 (PMID 34809986) |
+| Capacité d'effort | METs | 7,9 (≈ 27,7 ml/kg/min) | seuil entre aptitude « faible » et « intermédiaire » dans la méta-analyse ; RR de mortalité 1,40 pour faible vs intermédiaire | adultes (hommes et femmes, études de cohortes) | [B, méta-analyse de cohortes] (PMID 19454641) |
+| Variation de CRF | METs | +1 | mortalité toutes causes : RR 0,87 par MET en plus (association) | adultes | [B, méta-analyse de cohortes] (PMID 19454641) |
+
+Notes :
+- Les médianes diffèrent selon le pays (les auteurs de FRIEND citent des valeurs norvégiennes plus élevées que les américaines) et selon le mode d'exercice (vélo plus bas que tapis) : se comparer à la référence qui correspond à son test (PMID 26455884, 34809986, 27938891).
+- La mise à jour 2022 (22 379 tests, 20–89 ans) donne des références de tapis de 1,5 à 4,6 ml/kg/min plus basses que celles de 2015 ; ses tableaux ne sont pas repris ici (PMID 34809986).
+- Un autre jeu de seuils (classes « faible, correct, bon, excellent » par âge et sexe, issues du Cooper Institute) est largement diffusé ; il repose sur des valeurs estimées par la charge sur tapis, et la source primaire n'a pas été lue : non repris [?]. FRIEND note que ces valeurs estimées surestiment le VO2 à haute intensité (PMID 26455884).
 
 ## Traitements classés par niveau de preuve
 Le tableau classe les affirmations sur le marqueur, pas des traitements.
@@ -67,6 +92,10 @@ Le tableau classe les affirmations sur le marqueur, pas des traitements.
 - PMID 35072942, Molina-Garcia P et al., Sports Med 2022, doi:10.1007/s40279-021-01639-y (résumé relu).
 - PMID 39083800, Caserman P et al., JMIR Biomed Eng 2024, doi:10.2196/59459 (résumé relu ; symbole VO2max altéré dans l'extrait, détail du sous-groupe non relu).
 - PMID 34242652, Peterman JE et al., Prog Cardiovasc Dis 2021, doi:10.1016/j.pcad.2021.07.001 (résumé relu).
+- PMID 26455884, Kaminsky et al., Mayo Clin Proc 2015, doi:10.1016/j.mayocp.2015.07.026 (résumé et texte intégral relus ; tableaux de percentiles illisibles).
+- PMID 31883698, Peterman et al., Mayo Clin Proc 2020 (résumé relu).
+- PMID 27938891, Kaminsky et al., Mayo Clin Proc 2017 (résumé relu).
+- PMID 34809986, Kaminsky et al., Mayo Clin Proc 2022 (résumé relu).
 - PMID 29472009, Khan H et al., Am J Cardiol 2018, doi:10.1016/j.amjcard.2018.01.003 (résumé relu).
 - Fiches liées : [Exercice physique](../actifs/exercice-physique.md), [Sarcopénie](../conditions/sarcopenie.md), [Mitochondries](../conditions/mitochondries.md).
 
