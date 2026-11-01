@@ -3,9 +3,10 @@ titre: "Biomarqueur : thyroïde (TSH, T4 libre, anti-TPO)"
 type: biomarqueur
 cibles: [longevite, prevention]
 mesure: sang
+unite: ""                # plusieurs marqueurs (TSH mUI/L, T4 libre pmol/L, anti-TPO UI/mL)
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-10-17
+derniere_maj: 2026-11-01
 sources_verifiees: partielle
 ---
 # Biomarqueur : thyroïde (TSH, T4 libre, anti-TPO)
@@ -21,6 +22,26 @@ Fiche « examen ». Bilan général : [bilans biologiques](../conditions/bilans-
 ## Mécanisme
 La TSH hypophysaire monte quand la thyroïde produit trop peu d'hormone ; la T4 libre reflète l'hormone circulante. TSH élevée + T4 libre normale = « fruste » (subclinique) ; TSH élevée + T4 libre basse = hypothyroïdie avérée, qui se traite à tout âge (PMID 42768899).
 
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Conversions : TSH en mUI/L (= µUI/mL) ; T4 libre en pmol/L (1 ng/dL ≈ 12,9 pmol/L, facteur usuel non sourcé ici) ; anti-TPO en UI/mL. Le HAS précise que l'intervalle de référence varie selon les kits de dosage des laboratoires : celui imprimé sur le compte rendu fait foi. Bornes numériques de l'intervalle de référence de la TSH et de la T4 libre chez l'adulte, et seuil de positivité des anti-TPO : non retrouvés dans le texte HAS [?].
+
+Seuils diagnostiques (recommandation officielle, sans tag de preuve) :
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| TSH | mUI/L | > intervalle de référence du laboratoire sur 2 prélèvements ≥ 6 semaines d'écart, T4L normale | Hypothyroïdie fruste | Adulte | HAS, Prise en charge des hypothyroïdies chez l'adulte, déc. 2022, consulté le 2026-11-01 (3.2.2) |
+| TSH | mUI/L | > 10 avec T4L < intervalle de référence | Hypothyroïdie avérée | Adulte | HAS, Prise en charge des hypothyroïdies chez l'adulte, déc. 2022, consulté le 2026-11-01 (3.2.2) |
+| TSH | mUI/L | 4–10 | Traitement à envisager seulement si signe clinique, anti-TPO positifs, antécédent ou facteur de risque cardiovasculaire, ou goitre (décision partagée, deux dosages à 6–12 semaines d'écart avant tout traitement) | Adulte | HAS, Prise en charge des hypothyroïdies chez l'adulte, déc. 2022, consulté le 2026-11-01 |
+| TSH | mUI/L | > 10 avec T4L normale | Traitement recommandé | Adulte | HAS, Prise en charge des hypothyroïdies chez l'adulte, déc. 2022, consulté le 2026-11-01 |
+| TSH | mUI/L | limite haute = décennie d'âge (p. ex. 8 pour 80–89 ans) | Limite supérieure proposée de l'intervalle de référence, qui n'est pas un seuil de traitement | ≥ 60 ans | HAS, Prise en charge des hypothyroïdies chez l'adulte, déc. 2022, consulté le 2026-11-01 (9.1.2.1) |
+| TSH | mUI/L | ≤ 4 (à défaut de valeurs par trimestre) | Limite supérieure utilisable à tout trimestre, ≈ 0,5 mUI/L sous la limite de population générale | Grossesse | HAS, Prise en charge des hypothyroïdies chez l'adulte, déc. 2022, consulté le 2026-11-01 (10.3) |
+| TSH | mUI/L | > 4 confirmée | Hypothyroïdie fruste : traitement par lévothyroxine recommandé | Désir de grossesse | HAS, Prise en charge des hypothyroïdies chez l'adulte, déc. 2022, consulté le 2026-11-01 (11.2, 11.3) |
+| TSH | mUI/L | > 2,5 et < 4 | Traitement à discuter (avis spécialisé, décision partagée) en cas d'AMP, ou d'antécédents de fausses couches avec anti-TPO positifs | Désir de grossesse | HAS, Prise en charge des hypothyroïdies chez l'adulte, déc. 2022, consulté le 2026-11-01 (11.3) |
+| TSH | mUI/L | 1er trimestre 2,5 ; 2e 3,0 ; 3e 3,5 (limites hautes, si valeurs locales indisponibles) | Limites supérieures de l'intervalle de référence ; antérieures au HAS, qui retient 4 en bloc | Grossesse | ETA 2014, recommandation 2 (PMID 25114871), consulté le 2026-11-01 |
+| T4 libre | pmol/L | < 2,5e centile de l'intervalle propre à la grossesse, TSH normale | Hypothyroxinémie isolée (traitement non recommandé aux 2e-3e trimestres) | Grossesse | ETA 2014 (PMID 25114871), consulté le 2026-11-01 |
+
+Les recommandations ATA 2026 sur la grossesse (PMID 42219800, résumé lu) remplacent celles de 2017 ; leurs seuils chiffrés de TSH : texte intégral non lu [?]. L'ETA 2014 est donc possiblement dépassée. Les cibles de TSH sous traitement ne sont pas des seuils de référence : cible avant conception, TSH entre la limite inférieure et proche de 2,5 mUI/L (HAS 11.3, débattue dans le texte). Seuil pronostique issu d'études : voir ci-dessous la cible 4–10 mUI/L de l'âgé, revue narrative [B, revue narrative] (PMID 42768899), qui diverge de la limite par décennie du HAS ; ne pas les mélanger.
+
 ## Ce que dit la preuve
 | Question | Résultat | Preuve |
 |---|---|---|
@@ -31,7 +52,7 @@ La TSH hypophysaire monte quand la thyroïde produit trop peu d'hormone ; la T4 
 | Hyperthyroïdie fruste | Risque de fibrillation atriale et fractures ; souvent d'origine iatrogène | [B, revue narrative] (PMID 42768899) |
 
 ## Qui, quand, comment
-- **Recommandations HAS (décembre 2022), telles que relayées par La Revue du Praticien du 14 mars 2023** (texte HAS non ouvert : certificat du site non vérifiable depuis le terminal) : TSH en première intention ; hypothyroïdie fruste = TSH élevée sur **deux prélèvements espacés d'au moins 6 semaines** avec T4 libre normale ; traitement non systématique, à discuter si TSH entre 4 et 10 mUI/L avec un critère associé (signes cliniques, anti-TPO positifs, goitre, facteurs de risque cardiovasculaire) ; **anticorps anti-TPO non systématiques**, pour rechercher une origine auto-immune ; **après 65 ans, TSH seulement sur signes d'appel** (symptômes évocateurs, déclin cognitif récent, amiodarone) ; limite haute de TSH = la décennie d'âge à partir de 60 ans (8 mUI/L pour 80–89 ans). Le texte relayé ne mentionne **aucun dépistage en population générale**.
+- **Recommandations HAS (décembre 2022), telles que relayées par La Revue du Praticien du 14 mars 2023** (texte HAS ouvert et relu le 2026-11-01, voir le tableau des seuils) : TSH en première intention ; hypothyroïdie fruste = TSH élevée sur **deux prélèvements espacés d'au moins 6 semaines** avec T4 libre normale ; traitement non systématique, à discuter si TSH entre 4 et 10 mUI/L avec un critère associé (signes cliniques, anti-TPO positifs, goitre, facteurs de risque cardiovasculaire) ; **anticorps anti-TPO non systématiques**, pour rechercher une origine auto-immune ; **après 65 ans, TSH seulement sur signes d'appel** (symptômes évocateurs, déclin cognitif récent, amiodarone) ; limite haute de TSH = la décennie d'âge à partir de 60 ans (8 mUI/L pour 80–89 ans). Le texte relayé ne mentionne **aucun dépistage en population générale**.
 - Désaccord entre sources : la revue allemande cite une cible de 4–10 mUI/L chez l'âgé (PMID 42768899), la HAS une limite haute selon la décennie d'âge. Ne pas les mélanger : décision par le médecin.
 - **Biotine** : une directive de l'European Thyroid Association 2026 classe la biotine parmi les causes d'interférence avec les immunodosages thyroïdiens (PMID 42466561). Avec des réactifs anciens, > 500 ng/mL de biotine faussent la T4 libre à la hausse ; les réactifs récents tolèrent 1 000 à 3 000 ng/mL selon le test, et la tolérance varie selon la marque (PMID 40417451). Le délai d'arrêt avant la prise de sang n'est pas donné dans les résumés lus : demander au laboratoire [?] (voir [biotine](../actifs/biotine.md)).
 
@@ -62,6 +83,9 @@ Fatigue inexpliquée avec frilosité, prise de poids, constipation, peau sèche 
 - PMID 42466561 — Campi I et al., 2026 ETA guideline on interference in immunoassay measurements used in assessment of thyroid function. *Eur Thyroid J* 2026. doi:10.1530/ETJ-26-0011
 - PMID 40417451 — Chiu KC et al., Biotin interference in routine clinical immunoassays. *Pract Lab Med* 2025. doi:10.1016/j.plabm.2025.e00472
 - HAS, recommandations de bonne pratique sur les dysthyroïdies de l'adulte (décembre 2022), relayées par La Revue du Praticien, « Dysthyroïdies : nouvelles recos de la HAS », 14 mars 2023 (larevuedupraticien.fr, consulté le 2026-10-17).
+- HAS, Prise en charge des hypothyroïdies chez l'adulte, déc. 2022, consulté le 2026-11-01 (has-sante.fr, PDF recommandation_prise_en_charge_des_hypothyroidies_chez_ladulte_mel.pdf, 37 p.).
+- PMID 25114871 — Lazarus J et al., 2014 European Thyroid Association guidelines for the management of subclinical hypothyroidism in pregnancy and in children. *Eur Thyroid J* 2014 (recommandations 1-2 et 12-13 lues dans PMC4109520).
+- PMID 42219800 — American Thyroid Association 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum. *Thyroid* 2026 (résumé lu).
 - PMID 41922998 — Tuesta-Nole JR et al., Levothyroxine for subclinical hypothyroidism in older adults. *BMC Geriatr* 2026. doi:10.1186/s12877-026-07369-y
 - PMID 42768899 — Bojunga J, Indications for Dose Adjustment of Thyroid Hormones in Older Patients. *Dtsch Arztebl Int* 2026. doi:10.3238/arztebl.m2026.0161
 - PMID 42732446 — Hag Elagib MA et al., Cardiometabolic Outcomes and Levothyroxine Treatment Effects in Subclinical Hypothyroidism. *Cureus* 2026. doi:10.7759/cureus.114468
