@@ -77,6 +77,8 @@ Lecture : la spironolactone est un traitement plausible et très utilisé, mais 
 Médicament sur ordonnance, à discuter avec un médecin. Aucun produit autorisé dans cette indication (usage hors AMM) ; le choix d'un générique relève du prescripteur.
 - [Aldactone 25 mg](../produits/aldactone-25-mg-comprime.md) : spécialité de référence (Pfizer), boîte de 30 à 3,63 € hors honoraire (BDPM, 2026-10-13).
 
+Fiches « examen » liées : [potassium et ionogramme](../biomarqueurs/biomarqueur-ionogramme-calcium-magnesium.md)
+
 ## Sources
 - PMID 15787815 — Sinclair R., Wewerinke M., Jolley D., *Br J Dermatol* 2005, antiandrogènes oraux. doi:10.1111/j.1365-2133.2005.06218.x
 - PMID 35899211 — Liang Y. et al., *Front Med* 2022, ECR minoxidil ± spironolactone ± microneedling. doi:10.3389/fmed.2022.905140

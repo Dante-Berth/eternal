@@ -67,6 +67,8 @@ sources_verifiees: partielle
 ## Produits notables
 Aucune fiche produit à ce jour. Voir aussi [métformine](metformine.md), [vitamines, aliments et absorption](vitamines-aliments-et-absorption.md), [fer et ferritine](fer-et-ferritine.md), [zinc](zinc.md), [effluvium télogène](../conditions/effluvium-telogene.md), [légumineuses](legumineuses.md).
 
+Fiches « examen » liées : [dosages B12 et folates (seuils)](../biomarqueurs/biomarqueur-vitamine-b12-folates.md)
+
 ## Sources
 1. Wang et al. *Cochrane Database Syst Rev* 2018 — PMID 29543316 — [DOI](https://doi.org/10.1002/14651858.CD004655.pub3)
 2. Mazur et al. *Front Pharmacol* 2025 — PMID 41487531 — [DOI](https://doi.org/10.3389/fphar.2025.1602976)

@@ -56,6 +56,8 @@ Cause de la carence (règles abondantes, alimentation, saignement digestif, mala
 ## Produits notables
 [Tardyferon 80 mg](../produits/tardyferon-80-mg.md) (médicament remboursé).
 
+Fiches « examen » liées : [bilan biologique du fer (seuils)](../biomarqueurs/biomarqueur-fer-ferritine-transferrine.md)
+
 ## Sources
 - PMID 27087396 — Low MS et al., *Cochrane Database Syst Rev* 2016. doi:10.1002/14651858.CD009747.pub2
 - PMID 29626044 — Houston BL et al., *BMJ Open* 2018.

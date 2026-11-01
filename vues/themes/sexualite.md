@@ -8,6 +8,7 @@ Dossier ouvert le 2026-10-08 ; premières fiches seulement. Hors périmètre ici
 - [Dysfonction érectile](../../fiches/conditions/dysfonction-erectile.md)
 - [Baisse de désir chez l'homme et testostérone](../../fiches/conditions/baisse-libido-homme-et-testosterone.md)
 - [Biomarqueur : testostérone, SHBG, testostérone libre calculée](../../fiches/biomarqueurs/biomarqueur-testosterone-shbg.md)
+- [Biomarqueur : bilan hormonal de la femme](../../fiches/biomarqueurs/biomarqueur-bilan-hormonal-femme.md)
 - [Trouble du désir sexuel hypoactif chez la femme](../../fiches/conditions/desir-sexuel-hypoactif-femme.md)
 
 ## Actifs

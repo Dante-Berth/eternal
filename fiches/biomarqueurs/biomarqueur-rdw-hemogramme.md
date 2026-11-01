@@ -60,6 +60,8 @@ Chez les sujets déjà à risque cardiovasculaire élevé, l'association RDW–m
 ## Quand consulter
 RDW élevé avec anémie, fatigue, essoufflement ou perte de poids ; ou résultat persistant à plusieurs contrôles.
 
+Fiches « examen » liées : [NFS et anémie](biomarqueur-nfs-hemoglobine-anemie.md)
+
 ## Sources
 - PMID 38481148 — Xing B, Liu P, Staged rehabilitation training, inflammatory factors and RDW after cardiac valve replacement. *BMC Cardiovasc Disord* 2024. doi:10.1186/s12872-024-03743-z
 - PMID 3358371 — Saxena S et al., Red blood cell distribution width in untreated pernicious anemia. *Am J Clin Pathol* 1988. doi:10.1093/ajcp/89.5.660

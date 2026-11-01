@@ -105,6 +105,8 @@ Aucun (règle 7).
 
 Voir aussi : [Sécrétagogues de la GH](secretagogues-gh.md), [BPC-157](bpc-157.md), [TB-500](tb-500.md), [Kisspeptine](kisspeptine.md), [Testostérone](testosterone.md), [Créatine](creatine.md).
 
+Fiches « examen » liées : [dosage de l'IGF-1](../biomarqueurs/biomarqueur-igf1-dhea-s.md)
+
 ## Sources
 1. Liu H et al. *Ann Intern Med* 2007 — PMID 17227934 — [DOI](https://doi.org/10.7326/0003-4819-146-2-200701160-00005)
 2. Rudman D et al. *N Engl J Med* 1990 — PMID 2355952 — [DOI](https://doi.org/10.1056/NEJM199007053230101)

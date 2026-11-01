@@ -61,6 +61,8 @@ Les premiers résultats génétiques publiés (OR 1,15) étaient en partie un bi
 ## Quand consulter
 Fatigue inhabituelle avec anémie, fourmillements ou troubles de la marche, régime végan strict sans supplémentation, traitement prolongé par metformine ou antiacide : avis médical pour doser B12/folates.
 
+Fiches « examen » liées : [B12 et folates](biomarqueur-vitamine-b12-folates.md)
+
 ## Sources
 - PMID 12387654 — Homocysteine Studies Collaboration, Homocysteine and risk of ischemic heart disease and stroke: a meta-analysis. *JAMA* 2002 (résumé relu).
 - PMID 22363213 — Clarke R et al., Homocysteine and coronary heart disease: meta-analysis of MTHFR case-control studies avoiding publication bias. *PLoS Med* 2012 (résumé relu).

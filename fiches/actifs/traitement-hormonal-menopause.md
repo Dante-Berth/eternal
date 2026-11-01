@@ -59,6 +59,8 @@ Aucune fiche produit à ce jour.
 
 Voir aussi : [ostéoporose et densité osseuse](../conditions/osteoporose-et-densite-osseuse.md), [DHEA](dhea.md), [désir sexuel hypoactif de la femme](../conditions/desir-sexuel-hypoactif-femme.md), [bilans biologiques](../conditions/bilans-biologiques.md).
 
+Fiches « examen » liées : [bilan hormonal de la femme](../biomarqueurs/biomarqueur-bilan-hormonal-femme.md)
+
 ## Sources
 1. MacLennan AH et al. *Cochrane Database Syst Rev* 2004 — PMID 15495039 — [DOI](https://doi.org/10.1002/14651858.CD002978.pub2)
 2. Manson JE et al. *JAMA* 2017 — PMID 28898378 — [DOI](https://doi.org/10.1001/jama.2017.11217)

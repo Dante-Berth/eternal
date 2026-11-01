@@ -58,6 +58,8 @@ Aucun (statut incertain en France, dopage possible).
 
 Voir aussi : [bilans biologiques](../conditions/bilans-biologiques.md), [ostéoporose et densité osseuse](../conditions/osteoporose-et-densite-osseuse.md), [stress chronique et cortisol](../conditions/stress-chronique-et-cortisol.md).
 
+Fiches « examen » liées : [dosage du DHEA-S](../biomarqueurs/biomarqueur-igf1-dhea-s.md)
+
 ## Sources
 1. Li Y et al. *Exp Gerontol* 2020 — PMID 33045358 — [DOI](https://doi.org/10.1016/j.exger.2020.111110)
 2. Hu Y et al. *Complement Ther Med* 2021 — PMID 33220453 — [DOI](https://doi.org/10.1016/j.ctim.2020.102620)

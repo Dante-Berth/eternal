@@ -6,6 +6,7 @@
 - [Alopécie androgénétique](../../fiches/conditions/alopecie-androgenetique.md)
 - [Alopécie androgénétique chez la femme](../../fiches/conditions/alopecie-androgenetique-femme.md)
 - [Effluvium télogène](../../fiches/conditions/effluvium-telogene.md)
+- [Biomarqueur : fer, ferritine, coefficient de saturation](../../fiches/biomarqueurs/biomarqueur-fer-ferritine-transferrine.md)
 - [Épaississement et diamètre du cheveu](../../fiches/conditions/epaississement-et-diametre-du-cheveu.md)
 - [Mode de vie, sport et cheveux](../../fiches/conditions/mode-de-vie-et-cheveux.md)
 

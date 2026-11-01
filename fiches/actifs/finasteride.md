@@ -61,6 +61,8 @@ Prix indicatif : génériques 1 mg vendus environ 8 à 27 € la boîte de 28 co
 Médicament sur ordonnance, à discuter avec un médecin. Le choix pratique est entre un générique oral 1 mg (le moins cher) et le spray Fincrezo (exposition systémique moindre, prix non relevé).
 Fiche produit : [Finastéride Zydus France 1 mg](../produits/finasteride-zydus-1mg-comprime.md) (statut, risques, alerte ANSM, ce que le médecin évalue).
 
+Fiches « examen » liées : [PSA](../biomarqueurs/biomarqueur-psa.md)
+
 ## Sources
 - PMID 9777765 — Kaufman K.D. et al., *J Am Acad Dermatol* 1998, essais pivots. doi:10.1016/s0190-9622(98)70007-6
 - PMID 11809594 — Finasteride Male Pattern Hair Loss Study Group, *Eur J Dermatol* 2002, 5 ans.

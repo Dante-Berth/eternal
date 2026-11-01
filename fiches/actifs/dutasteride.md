@@ -61,6 +61,8 @@ AMA : non cité dans les communications 2026 consultées (AFLD) ; texte intégra
 ## Produits notables
 Pas de fiche produit : médicament sur ordonnance et hors AMM pour les cheveux. Ce qu'un médecin peut évaluer : intérêt après échec ou réponse insuffisante au finastéride, projet parental, antécédents psychiatriques, PSA de référence. Alternatives autorisées à meilleure base réglementaire : [finastéride](finasteride.md) 1 mg oral ou spray, [minoxidil](minoxidil.md).
 
+Fiches « examen » liées : [PSA](../biomarqueurs/biomarqueur-psa.md)
+
 ## Sources
 - PMID 28294070 — Arif T. et al., *Curr Clin Pharmacol* 2017, revue. doi:10.2174/1574884712666170310111125
 - PMID 17110217 — Olsen E.A. et al., *J Am Acad Dermatol* 2006. doi:10.1016/j.jaad.2006.05.007

@@ -55,6 +55,8 @@ Aucune fiche produit à ce jour.
 
 Voir aussi : [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md), [tension artérielle](../conditions/tension-arterielle.md), [berbérine](berberine.md), [coenzyme Q10](coenzyme-q10.md), [oméga-3](omega-3.md).
 
+Fiches « examen » liées : [LDL-C, cholestérol total, HDL-C](../biomarqueurs/biomarqueur-ldl-cholesterol-total-hdl.md)
+
 ## Sources
 1. Chou R et al. *JAMA* 2022 — PMID 35997724 — [DOI](https://doi.org/10.1001/jama.2022.12138)
 2. Taylor F et al. *Cochrane Database Syst Rev* 2013 — PMID 23440795 — [DOI](https://doi.org/10.1002/14651858.CD004816.pub5)

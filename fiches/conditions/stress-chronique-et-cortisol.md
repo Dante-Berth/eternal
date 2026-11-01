@@ -109,6 +109,8 @@ Ce sont des pistes à discuter, pas des prescriptions.
 
 Voir aussi : [Anxiété](anxiete.md) · [Dépression](depression.md).
 
+Fiches « examen » liées : [dosage du cortisol](../biomarqueurs/biomarqueur-cortisol.md)
+
 ## Sources
 - PMID 42691284 — Johnson BT et al., *Health Psychol* 2026. doi:10.1037/hea0001636 (résumé relu).
 - PMID 41987765 — Khanal MK et al., *Health Psychol Rev* 2026. doi:10.1080/17437199.2026.2652892 (résumé relu).

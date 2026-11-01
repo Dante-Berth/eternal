@@ -62,6 +62,8 @@ Aucune fiche produit.
 
 Voir aussi : [baisse de libido et testostérone](../conditions/baisse-libido-homme-et-testosterone.md), [tadalafil](tadalafil.md), [dysfonction érectile](../conditions/dysfonction-erectile.md), [DHEA](dhea.md), [bilans biologiques](../conditions/bilans-biologiques.md).
 
+Fiches « examen » liées : [PSA](../biomarqueurs/biomarqueur-psa.md)
+
 ## Sources
 1. Lincoff AM et al. *N Engl J Med* 2023 — PMID 37326322 — [DOI](https://doi.org/10.1056/NEJMoa2215025)
 2. Bhasin S et al. *JAMA Netw Open* 2023 — PMID 38150256 — [DOI](https://doi.org/10.1001/jamanetworkopen.2023.48692)

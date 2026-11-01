@@ -77,6 +77,8 @@ Repères tirés des fiches existantes, sans posologie médicamenteuse :
 - Avant un programme de musculation en cas de maladie cardiovasculaire, d'[ostéoporose](osteoporose-et-densite-osseuse.md) fracturaire ou de douleurs articulaires importantes.
 - Avant toute testostérone : bilan hormonal et prostatique, indication médicale uniquement.
 
+Fiches « examen » liées : [poids, IMC, tour de taille](../biomarqueurs/biomarqueur-poids-imc-tour-de-taille.md)
+
 ## Sources
 - PMID 30312372 — Cruz-Jentoft AJ et al., EWGSOP2, *Age Ageing* 2019. doi:10.1093/ageing/afy169 (résumé et tableau des seuils du texte intégral relus).
 - PMID 38520141 — Kirk B et al., GLIS, *Age Ageing* 2024. doi:10.1093/ageing/afae052 (résumé relu).

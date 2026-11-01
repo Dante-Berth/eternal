@@ -71,6 +71,8 @@ Les deux causes principales de MRC sont l'hypertension et le diabète (ameli.fr,
 - Urines mousseuses ou sang dans les urines, gonflement des chevilles, baisse du volume d'urine.
 - Avant tout traitement long par AINS ou lorsque vous prenez diurétique et IEC/sartan.
 
+Fiches « examen » liées : [ionogramme](../biomarqueurs/biomarqueur-ionogramme-calcium-magnesium.md)
+
 ## Sources
 - PMID 27383068 — Hill NR et al., *PLoS One*, prévalence mondiale de la MRC (résumé relu).
 - PMID 37787795 — Grams ME et al. (CKD Prognosis Consortium), *JAMA* 2023 (résumé relu).

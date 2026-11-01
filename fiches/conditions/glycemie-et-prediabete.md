@@ -121,6 +121,8 @@ La plupart des méta-analyses trouvées portent sur des **diabétiques de type 2
 
 Voir aussi : [Audition et perte auditive](audition-et-perte-auditive.md) · [Dents et parodontite](dents-et-parodontite.md).
 
+Fiches « examen » liées : [glycémie à jeun et HGPO](../biomarqueurs/biomarqueur-glycemie-a-jeun-hgpo.md)
+
 ## Sources
 - PMID 41358893 — American Diabetes Association Professional Practice Committee, « 2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2026 », *Diabetes Care* 2026. doi:10.2337/dc26-S002 (résumé relu ; seuils et mises en garde lus dans le texte intégral PMC12690183, première moitié du texte, consulté le 2026-10-08).
 - PMID 19878986 — Knowler WC et al., DPPOS 10 ans, *Lancet* 2009. doi:10.1016/S0140-6736(09)61457-4 (résumé relu).

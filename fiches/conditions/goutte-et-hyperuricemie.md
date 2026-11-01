@@ -77,6 +77,8 @@ Hyperuricémie chronique (excès de production, surtout défaut d'élimination r
 - Douleur articulaire fébrile : éliminer une arthrite septique.
 - Maladie rénale chronique ou cardiopathie avec uricémie élevée : avis médical.
 
+Fiches « examen » liées : [acide urique](../biomarqueurs/biomarqueur-acide-urique.md)
+
 ## Sources
 - PMID 27457514 — Richette P et al., *Ann Rheum Dis* 2017, EULAR goutte (résumé relu).
 - PMID 30343856 — Doherty M et al., *Lancet* 2018 (résumé relu).

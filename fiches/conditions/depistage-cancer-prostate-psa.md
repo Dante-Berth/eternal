@@ -99,6 +99,8 @@ Pas de protocole thérapeutique ; démarche de décision partagée.
 - Avant de débuter finastéride, dutastéride ou testostérone : parler du PSA.
 - Un PSA ≥ 3 ng/ml : urologue ; confirmer par un nouveau dosage et décider de l'IRM.
 
+Fiches « examen » liées : [dosage du PSA](../biomarqueurs/biomarqueur-psa.md)
+
 ## Sources
 - PMID 42820647 — Franco JVA et al., *BJU Int* 2026 (version abrégée de la revue Cochrane). doi:10.1111/bju.70455
 - PMID 42134821 — Franco JVA et al., *Cochrane Database Syst Rev* 2026. Résumé relu partiellement (chiffres tirés de la version abrégée).

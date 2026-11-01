@@ -23,6 +23,13 @@ Périmètre : ce qui pèse le plus sur la mortalité et la durée de vie en bonn
 - [Triglycérides, non-HDL-C et remnants](../../fiches/biomarqueurs/biomarqueur-triglycerides-non-hdl-remnants.md)
 - [Fonction rénale : créatinine, cystatine C, eGFR, albuminurie](../../fiches/biomarqueurs/biomarqueur-reins-creatinine-cystatine-albuminurie.md)
 - [Foie : ALAT, GGT, FIB-4, élastométrie (Fibroscan)](../../fiches/biomarqueurs/biomarqueur-foie-alat-ggt-fib4-fibroscan.md)
+- [LDL-C, cholestérol total et HDL-C](../../fiches/biomarqueurs/biomarqueur-ldl-cholesterol-total-hdl.md)
+- [Glycémie à jeun et HGPO](../../fiches/biomarqueurs/biomarqueur-glycemie-a-jeun-hgpo.md)
+- [Acide urique](../../fiches/biomarqueurs/biomarqueur-acide-urique.md)
+- [Ionogramme, calcémie et magnésémie](../../fiches/biomarqueurs/biomarqueur-ionogramme-calcium-magnesium.md)
+- [Poids, IMC, tour de taille](../../fiches/biomarqueurs/biomarqueur-poids-imc-tour-de-taille.md)
+- [Tension artérielle : mesure et seuils](../../fiches/biomarqueurs/biomarqueur-tension-arterielle.md)
+- [Fréquence cardiaque de repos et HRV](../../fiches/biomarqueurs/biomarqueur-frequence-cardiaque-repos-hrv.md)
 
 ## Actifs
 - [Statines](../../fiches/actifs/statines.md)

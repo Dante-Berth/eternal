@@ -104,6 +104,8 @@ Lecture : une « HbA1c prédiabétique » sans anémie, sans carence en fer et a
 ## Quand consulter
 HbA1c ≥ 6,5 % ou glycémie à jeun ≥ 1,26 g/L (confirmation et prise en charge) ; soif intense, polyurie, amaigrissement inexpliqué. Anémie, carence en fer, drépanocytose ou autre hémoglobinopathie : demander une glycémie plutôt que l'HbA1c.
 
+Fiches « examen » liées : [bilan du fer (une carence fausse l'HbA1c)](biomarqueur-fer-ferritine-transferrine.md)
+
 ## Sources
 - PMID 24668104 — Emerging Risk Factors Collaboration, Glycated hemoglobin measurement and prediction of cardiovascular disease. *JAMA* 2014. doi:10.1001/jama.2014.1873
 - PMID 30371961 — Richter B et al., Development of type 2 diabetes in people with intermediate hyperglycaemia. *Cochrane Database Syst Rev* 2018. doi:10.1002/14651858.CD012661.pub2

@@ -68,6 +68,8 @@ Note : la ligne coût-efficacité est une modélisation, hors échelle des tags 
 - Essais récents de dépistage par montre (type eBRAVE-AF) : non cherchés.
 - Seuil de charge de FA justifiant l'anticoagulation, anticoagulants : fiche à créer.
 
+Fiches « examen » liées : [fréquence cardiaque et HRV](../biomarqueurs/biomarqueur-frequence-cardiaque-repos-hrv.md)
+
 ## Sources
 1. Barrera et al. *JACC Adv* 2025 — PMID 41182224
 2. Nazarian S et al. *J Med Internet Res* 2021 — PMID 34448706

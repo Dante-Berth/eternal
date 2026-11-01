@@ -45,6 +45,8 @@ Pas de protocole cosmétique validé. Consultation → bilan → correction de l
 ## Quand consulter
 Chute > 6 mois, perte de poids rapide, signes thyroïdiens, ou traitement GLP-1 en cours avec chute importante.
 
+Fiches « examen » liées : [bilan du fer](../biomarqueurs/biomarqueur-fer-ferritine-transferrine.md)
+
 ## Sources
 - PMID 41607990 — Thamotharan et al., *Cureus* 2025, ferritine et TE (100 femmes). doi:10.7759/cureus.100249
 - PMID 39950230 — Karakoyun et al., *J Cosmet Dermatol* 2025, 2851 femmes avec TE (rétrospectif). doi:10.1111/jocd.70037

@@ -117,6 +117,8 @@ Voir aussi : [Stress chronique et cortisol](stress-chronique-et-cortisol.md) · 
 
 Voir aussi, aliments étudiés : [betterave et nitrates](../actifs/betterave-et-nitrates.md) · [cacao](../actifs/cacao-et-chocolat-noir.md) · [ail et oignon](../actifs/ail-et-oignon.md) · [grenade](../actifs/grenade.md) · [légumineuses](../actifs/legumineuses.md).
 
+Fiches « examen » liées : [mesure et seuils de la tension](../biomarqueurs/biomarqueur-tension-arterielle.md) · [poids, IMC, tour de taille](../biomarqueurs/biomarqueur-poids-imc-tour-de-taille.md)
+
 ## Sources
 - PMID 26724178 — Ettehad D et al., *Lancet* 2016. doi:10.1016/S0140-6736(15)01225-8 (résumé relu).
 - PMID 33933205 — Blood Pressure Lowering Treatment Trialists' Collaboration, *Lancet* 2021. doi non relevé dans la sortie ; titre « Pharmacological blood pressure lowering for primary and secondary prevention of cardiovascular disease across different levels of blood pressure » (résumé relu).

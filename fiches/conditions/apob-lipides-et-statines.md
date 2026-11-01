@@ -127,6 +127,8 @@ Pas de dose ni de schéma de prescription dans ce dépôt. Ce qu'un médecin év
 - Toute prise de levure de riz rouge avec une statine ou un fibrate.
 - Avant d'arrêter un traitement hypolipémiant pour symptômes.
 
+Fiches « examen » liées : [LDL-C, cholestérol total, HDL-C](../biomarqueurs/biomarqueur-ldl-cholesterol-total-hdl.md)
+
 ## Sources
 - PMID 21067804 — Cholesterol Treatment Trialists' (CTT) Collaboration, *Lancet* 2010 (26 ECR, 170 000 participants). Résumé relu.
 - PMID 22607822 — Mihaylova B et al., CTT, *Lancet* 2012 (statines à faible risque). Résumé relu.
