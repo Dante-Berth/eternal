@@ -5,7 +5,7 @@ cibles: [hormones-sexualite, longevite]
 mesure: sang
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-10-17
+derniere_maj: 2026-11-01
 sources_verifiees: partielle
 ---
 # Biomarqueur : testostérone, SHBG, testostérone libre calculée (homme)
@@ -22,6 +22,20 @@ Fiche « examen » : comment doser, quand croire le chiffre. Symptômes et trait
 - **Testostérone totale** : fraction liée à la SHBG + à l'albumine + fraction libre. C'est le dosage de référence du diagnostic.
 - **SHBG** : protéine de transport ; quand elle change, la testostérone totale change sans que l'activité biologique suive. D'où le calcul de la fraction libre (PMID 42177105).
 - Œstradiol, DHEA-S, LH/FSH : une recherche PubMed (2026-10-17) n'a retrouvé aucune recommandation ou essai exploitable pour leur usage chez l'homme en bonne santé [?]. Ne pas les doser « pour la longévité » sans indication médicale.
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Conversion (calcul à partir de la masse molaire 288,4) : testostérone 1 nmol/L ≈ 0,288 ng/mL ≈ 28,8 ng/dL, soit 12 nmol/L ≈ 346 ng/dL. SHBG en nmol/L.
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| Testostérone totale (matin, à jeun, 7 h-10 h) | nmol/L | ≤ 12 | Seuil biochimique à associer à des symptômes pour le diagnostic d'hypogonadisme (confirmer par un second dosage) | Homme symptomatique | EAU Guidelines on Sexual and Reproductive Health, résumé 2026, Corona, PMID 42177105 (consulté le 2026-11-01) |
+| Écart entre deux dosages du matin | % | ≥ 52 | Différence interprétable comme vraie (au-dessous : variabilité biologique) | Hommes sains de 50 à 70 ans et plus (n=87) | Collier, PMID 20400148 [B, étude de 87 sujets] |
+| Variabilité de la testostérone totale du matin | % | 18,7 (jour à jour) ; 12,9 (dans la journée) | Variation biologique normale | idem | PMID 20400148 [B] |
+| Testostérone libre calculée (testostérone totale + SHBG + albumine) | nmol/L | non retrouvé [?] | Seuil chiffré non relu ; à envisager si la SHBG est probablement modifiée, utilité chez le sujet sain limitée | Homme avec SHBG atypique | PMID 42177105 |
+| SHBG | nmol/L | non retrouvé [?] | Intervalle de référence par âge non relu | Homme adulte | [?] |
+| Testostérone totale, femme | nmol/L | non retrouvé [?] | Hors périmètre de cette fiche (homme) | Femme | [?] |
+
+Les seuils des autres sociétés savantes (Endocrine Society, AUA, ISSAM, seuils en ng/dL) : non relus dans une source consultée [?]. Un seuil de laboratoire n'est pas un seuil diagnostique : il varie selon la méthode (LC-MS/MS préférée, immunodosage acceptable) (PMID 42177105).
 
 ## Conditions de prélèvement (EAU 2026)
 | Point | Recommandation | Source |
