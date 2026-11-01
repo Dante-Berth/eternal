@@ -1,14 +1,14 @@
 # Cible : hormones-sexualite
 
-Hormones, sexualité, fertilité. 23 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Hormones, sexualité, fertilité. 24 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
 ## Conditions (3)
 
 [Baisse de désir chez l'homme et testostérone](../../fiches/conditions/baisse-libido-homme-et-testosterone.md) [A] · [Dysfonction érectile](../../fiches/conditions/dysfonction-erectile.md) [A] · [Trouble du désir sexuel hypoactif chez la femme](../../fiches/conditions/desir-sexuel-hypoactif-femme.md) [A]
 
-## Biomarqueurs (4)
+## Biomarqueurs (5)
 
-[Biomarqueur : bilan hormonal de la femme (œstradiol, FSH, LH, progestérone, prolactine, AMH)](../../fiches/biomarqueurs/biomarqueur-bilan-hormonal-femme.md) [B] (aussi : prevention) · [Biomarqueur : cortisol (sérique, salivaire, urinaire, réponse au réveil)](../../fiches/biomarqueurs/biomarqueur-cortisol.md) [A] (aussi : sante-mentale, coeur-metabolisme) · [Biomarqueur : PSA (antigène prostatique spécifique) : seuils, densité, vélocité](../../fiches/biomarqueurs/biomarqueur-psa.md) [B] (aussi : prevention) · [Biomarqueur : testostérone, SHBG, testostérone libre calculée (homme)](../../fiches/biomarqueurs/biomarqueur-testosterone-shbg.md) [B] (aussi : longevite)
+[Biomarqueur : bilan hormonal de la femme (œstradiol, FSH, LH, progestérone, prolactine, AMH)](../../fiches/biomarqueurs/biomarqueur-bilan-hormonal-femme.md) [B] (aussi : prevention) · [Biomarqueur : cortisol (sérique, salivaire, urinaire, réponse au réveil)](../../fiches/biomarqueurs/biomarqueur-cortisol.md) [A] (aussi : sante-mentale, coeur-metabolisme) · [Biomarqueur : IGF-1 et DHEA-S (valeurs par âge et sexe, pièges de la « longévité »)](../../fiches/biomarqueurs/biomarqueur-igf1-dhea-s.md) [B] (aussi : longevite, muscle-os) · [Biomarqueur : PSA (antigène prostatique spécifique) : seuils, densité, vélocité](../../fiches/biomarqueurs/biomarqueur-psa.md) [B] (aussi : prevention) · [Biomarqueur : testostérone, SHBG, testostérone libre calculée (homme)](../../fiches/biomarqueurs/biomarqueur-testosterone-shbg.md) [B] (aussi : longevite)
 
 ## Actifs (16)
 

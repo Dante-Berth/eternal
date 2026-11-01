@@ -1,14 +1,14 @@
 # Cible : muscle-os
 
-Muscle, os, articulations, récupération. 87 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Muscle, os, articulations, récupération. 88 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
 ## Conditions (8)
 
 [Arthrose : poids, exercice et ce qui est vendu pour les articulations](../../fiches/conditions/arthrose-prevention-et-prise-en-charge.md) [A] (aussi : prevention) · [Ostéoporose et densité osseuse](../../fiches/conditions/osteoporose-et-densite-osseuse.md) [A] (aussi : prevention, longevite) · [Prévention des chutes et des fractures chez les personnes âgées](../../fiches/conditions/prevention-chutes-et-fractures.md) [A] (aussi : prevention) · [Récupération au quotidien (sommeil, fatigue, outils d'appoint)](../../fiches/conditions/recuperation-quotidien.md) [B] (aussi : sante-mentale) · [Récupération musculaire post-effort (EIMD / DOMS)](../../fiches/conditions/recuperation-musculaire.md) [A] · [Résorption osseuse du visage (orbites, maxillaire, mâchoire)](../../fiches/conditions/resorption-osseuse-du-visage.md) [B] (aussi : peau, sens-bouche) · [Sarcopénie](../../fiches/conditions/sarcopenie.md) [A] (aussi : longevite) · [Surentraînement, inflammation de bas grade et stress hormétiques](../../fiches/conditions/surentrainement-et-inflammation-de-bas-grade.md) [C] (aussi : longevite, prevention)
 
-## Biomarqueurs (4)
+## Biomarqueurs (5)
 
-[Biomarqueur : ionogramme sanguin (sodium, potassium, chlore, bicarbonates), calcémie et magnésémie](../../fiches/biomarqueurs/biomarqueur-ionogramme-calcium-magnesium.md) [B] (aussi : coeur-metabolisme, prevention) · [Biomarqueur : poids, IMC, tour de taille, rapport taille/taille](../../fiches/biomarqueurs/biomarqueur-poids-imc-tour-de-taille.md) [B] (aussi : coeur-metabolisme, longevite, prevention) · [Biomarqueur : vitamine D (25-OH-D)](../../fiches/biomarqueurs/biomarqueur-vitamine-d-25-oh.md) [A] (aussi : prevention, longevite) · [Biomarqueurs fonctionnels : force de préhension, vitesse de marche, DEXA](../../fiches/biomarqueurs/biomarqueurs-fonctionnels-force-marche-composition-corporelle.md) [B] (aussi : longevite)
+[Biomarqueur : IGF-1 et DHEA-S (valeurs par âge et sexe, pièges de la « longévité »)](../../fiches/biomarqueurs/biomarqueur-igf1-dhea-s.md) [B] (aussi : longevite, hormones-sexualite) · [Biomarqueur : ionogramme sanguin (sodium, potassium, chlore, bicarbonates), calcémie et magnésémie](../../fiches/biomarqueurs/biomarqueur-ionogramme-calcium-magnesium.md) [B] (aussi : coeur-metabolisme, prevention) · [Biomarqueur : poids, IMC, tour de taille, rapport taille/taille](../../fiches/biomarqueurs/biomarqueur-poids-imc-tour-de-taille.md) [B] (aussi : coeur-metabolisme, longevite, prevention) · [Biomarqueur : vitamine D (25-OH-D)](../../fiches/biomarqueurs/biomarqueur-vitamine-d-25-oh.md) [A] (aussi : prevention, longevite) · [Biomarqueurs fonctionnels : force de préhension, vitesse de marche, DEXA](../../fiches/biomarqueurs/biomarqueurs-fonctionnels-force-marche-composition-corporelle.md) [B] (aussi : longevite)
 
 ## Actifs (60)
 
