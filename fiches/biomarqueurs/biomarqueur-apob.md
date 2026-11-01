@@ -5,7 +5,7 @@ cibles: [coeur-metabolisme, prevention, longevite]
 mesure: sang
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-01
 sources_verifiees: partielle
 ---
 # Biomarqueur : ApoB (apolipoprotéine B)
@@ -31,6 +31,20 @@ Fiche « examen » : quoi mesurer, comment lire le résultat, ce qu'on en fait. 
 | Hypercholestérolémie familiale hétérozygote génétiquement confirmée (424 patients, 61 événements) | Ratio ApoB/LDL-C ≥ 0,31 g/mmol : événements 27,6 % vs 11,8 % ; HR ajusté 38,55 (IC 3,72–399,36), **estimation instable** (effectifs trop petits) | [B, hypothèse de travail] (PMID 41617625) |
 
 Lecture : la discordance identifie un risque résiduel, mais les seuils varient d'une étude à l'autre et aucun n'a été validé par un essai de prise en charge [?].
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Conversion : 1 g/L = 100 mg/dL. Les cibles ESC sont en mg/dL, les laboratoires français rendent en g/L (65 mg/dL = 0,65 g/L). Recommandation : ESC/EAS 2019 (Mach F et al., *Eur Heart J* 2020, PMID 31504418), texte lu sur academic.oup.com, consulté le 2026-11-01 ; tableaux de cibles en images non lus pour la classe et le niveau de preuve.
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| ApoB | mg/dL | < 65 | objectif secondaire (après le LDL-C) | risque cardiovasculaire très élevé | ESC/EAS 2019, consulté le 2026-11-01 |
+| ApoB | mg/dL | < 80 | objectif secondaire | risque élevé | ESC/EAS 2019, consulté le 2026-11-01 |
+| ApoB | mg/dL | < 100 | objectif secondaire | risque modéré | ESC/EAS 2019, consulté le 2026-11-01 |
+| ApoB | g/L | ≥ 1,0 | seuil de signalement du laboratoire (pas une cible de traitement) | adulte, échantillon non à jeun | consensus EAS/EFLM 2016, PMID 27122601 (repris de la [fiche triglycérides](biomarqueur-triglycerides-non-hdl-remnants.md)) |
+| ApoB | mg/dL | ≥ 90 | seuil de discordance avec le ratio LDL-C/cholestérol total (0,60) associé à plus d'événements | cohortes américaines, prévention | [B, cohortes] PMID 42105322 |
+| ApoB, objectif en risque faible | | non retrouvé [?] | absent du texte ESC/EAS 2019 lu | | |
+
+La mise à jour 2025 de l'ESC/EAS ne donne pas de cible d'ApoB dans le texte lu (cibles de LDL-C « inchangées » ; Figure 1 non lue) [?]. Voir aussi [LDL-C, cholestérol total et HDL-C](biomarqueur-ldl-cholesterol-total-hdl.md).
 
 ## Qui, quand, comment
 - Deux comparaisons de 2026 des recommandations : l'ACC/AHA 2026 donne plus de poids opérationnel à l'ApoB, au non-HDL-C, à la Lp(a) et au score calcique ; l'ESC/EAS 2025 reste fondé sur des objectifs de LDL-C par catégorie de risque [B, revues narratives comparatives] (PMID 42287590, 42579320). Cibles chiffrées d'ApoB et indications précises : non lues dans ces résumés [?]. ESC/EAS 2019 (PMID 31591002) : texte intégral non accessible.
@@ -68,6 +82,8 @@ LDL-C très élevé ou antécédent familial d'infarctus précoce : avis médica
 - PMID 41617625 — Genedy N, Zouwail S, ApoB/LDL-C discordance in HeFH. *J Clin Lipidol* 2025. doi:10.1016/j.jacl.2025.11.008
 - PMID 28444290 — Ference BA et al., LDL cause ASCVD, consensus EAS. *Eur Heart J* 2017.
 - PMID 39322327 — remnants riches en triglycérides, randomisation mendélienne (repris de la fiche liée ; titre non relu ici).
+- PMID 27122601 — Nordestgaard BG et al., Fasting is not routinely required for determination of a lipid profile: EAS/EFLM consensus. *Eur Heart J* 2016 (résumé relu dans la [fiche triglycérides](biomarqueur-triglycerides-non-hdl-remnants.md)).
+- PMID 31504418 — Mach F et al., 2019 ESC/EAS Guidelines for the management of dyslipidaemias. *Eur Heart J* 2020 (texte lu sur academic.oup.com, consulté le 2026-11-01).
 - PMID 31591002 — ESC/EAS guidelines for the management of dyslipidaemias 2019. *Atherosclerosis* 2019 (résumé non disponible).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
