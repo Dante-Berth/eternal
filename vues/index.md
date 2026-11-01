@@ -2,20 +2,20 @@
 
 Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-401 fiches dans `fiches/` : 70 conditions, 24 biomarqueurs, 230 actifs, 58 produits, 9 actes, 10 protocoles.
+402 fiches dans `fiches/` : 70 conditions, 24 biomarqueurs, 231 actifs, 58 produits, 9 actes, 10 protocoles.
 
 ## Par cible (système du corps)
 
 - [cheveux](cibles/cheveux.md) — cheveux et cuir chevelu (42)
 - [peau](cibles/peau.md) — peau (62)
-- [cerveau](cibles/cerveau.md) — cognition, neurologie (69)
+- [cerveau](cibles/cerveau.md) — cognition, neurologie (70)
 - [sante-mentale](cibles/sante-mentale.md) — stress, anxiété, humeur, sommeil psychique (26)
-- [muscle-os](cibles/muscle-os.md) — muscle, os, articulations, récupération (84)
-- [coeur-metabolisme](cibles/coeur-metabolisme.md) — cœur, vaisseaux, lipides, glycémie, poids, foie, rein (129)
+- [muscle-os](cibles/muscle-os.md) — muscle, os, articulations, récupération (85)
+- [coeur-metabolisme](cibles/coeur-metabolisme.md) — cœur, vaisseaux, lipides, glycémie, poids, foie, rein (130)
 - [hormones-sexualite](cibles/hormones-sexualite.md) — hormones, sexualité, fertilité (20)
 - [sens-bouche](cibles/sens-bouche.md) — vue, audition, dents (14)
 - [prevention](cibles/prevention.md) — dépistage, vaccins, cancers, risques (127)
-- [longevite](cibles/longevite.md) — vieillissement en général, molécules « anti-âge » (106)
+- [longevite](cibles/longevite.md) — vieillissement en général, molécules « anti-âge » (107)
 
 ## Par famille (actifs et produits)
 
@@ -24,7 +24,7 @@ Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pa
 - [peptide](familles/peptide.md) — peptide topique ou injectable (40)
 - [cosmetique](familles/cosmetique.md) — actif ou produit cosmétique (24)
 - [alimentation](familles/alimentation.md) — aliment, groupe d'aliments ou régime (55)
-- [comportement](familles/comportement.md) — exercice, sommeil, exposition (froid, chaleur, son…) (29)
+- [comportement](familles/comportement.md) — exercice, sommeil, exposition (froid, chaleur, son…) (30)
 - [dispositif](familles/dispositif.md) — dispositif médical (1)
 
 ## Thèmes (pages éditoriales : regroupements, Top 3, fiches transversales)

@@ -5,7 +5,7 @@ famille: comportement
 cibles: [cerveau, longevite]
 preuve_globale: A
 statut_fr: non_applicable
-derniere_maj: 2026-10-18
+derniere_maj: 2026-11-01
 sources_verifiees: true
 ---
 # Lactate, zone 5, souffrance et BDNF
@@ -24,7 +24,7 @@ Le lien « effort intense → lactate → BDNF → cerveau » est une chaîne bi
 1. **Lactate** : produit dès l'effort modéré, il augmente fortement en zone 5 car la part de ATP issue de la glycolyse monte. Il est capté par le muscle, le cœur et le cerveau comme carburant (« lactate shuttle ») [B] (PMID 40879933). Chez des rameurs, le bicarbonate qui annule l'acidose (pH 7,36 vs 7,02) n'a pas changé la captation cérébrale de lactate ni le rapport métabolique cérébral [B, n=6] (PMID 21098003) : l'acidité n'est donc pas le moteur de cette captation.
 2. **Signal vers le cerveau (souris)** : voie lactate → SIRT1 → PGC-1α → FNDC5 (irisine) → BDNF hippocampique [C] (PMID 30692222). Voie parallèle : HCAR1 → VEGFA → capillaires cérébraux, abolie chez les souris sans HCAR1 [C] (PMID 28534495). Une autre voie, sans lactate, passe par FNDC5/irisine induit par l'endurance [C] (PMID 24120943).
 3. **Dissociation chez la souris âgée** : après un entraînement HIIT long, la mémoire et les comportements s'améliorent mais pas avec le lactate seul ; à l'inverse, seul le lactate (500 mg/kg) élève la voie BDNF/PGC-1α/SIRT1 hippocampique, pas le HIIT [C] (PMID 38293399). Le lactate n'explique donc pas à lui seul les effets du HIIT, même chez le rongeur.
-4. **Transposition à l'humain** : doses de lactate chez la souris (1-2 g/kg par voie périphérique dans les études citées) non comparables à une lactatémie d'effort ; aucun essai humain de lactate (perfusion ou oral) sur cognition ou BDNF examiné ici [?].
+4. **Transposition à l'humain** : doses de lactate chez la souris (1-2 g/kg par voie périphérique dans les études citées) non comparables à une lactatémie d'effort ; un seul essai humain isole le lactate : perfusion pendant l'effort, BDNF mature plasmatique +115 % contre +55 % à l'effort seul, cognition non testée [B] (PMID 38706964) ; un essai monobras de perfusion chez des sujets âgés améliore la cognition sans groupe contrôle [B, n=36] (PMID 41376120) ; détail dans [lactate-et-longevite.md](lactate-et-longevite.md).
 
 ## Preuves par indication
 
@@ -71,7 +71,7 @@ Critères du dépôt : 1) niveau de preuve chez l'humain, 2) taille de l'effet s
 | 9 | **Régimes méditerranéen et MIND** | Signal surtout observationnel, pas d'effet mémoire démontré par ECR ici ; voir [alimentation et cerveau](alimentation-cerveau.md) | [B] |
 | 10 | **Créatine** | Effet mémoire incertain ; l'EFSA a refusé l'allégation en 2024 ; voir [creatine.md](creatine.md) | [A, contradictoire] |
 | 11 | **Caféine** | Utile surtout après privation de sommeil ; sujet reposé : [?] ; voir [cafeine.md](cafeine.md) | [?] |
-| - | **Lactate (injection, boisson, « boosters »)** | Aucun essai humain trouvé | [C], souris seulement |
+| - | **Lactate (injection, boisson, « boosters »)** | Pas d'essai contrôlé sur la cognition ; BDNF sanguin plus haut avec perfusion pendant l'effort (PMID 38706964) ; voir [lactate-et-longevite.md](lactate-et-longevite.md) | [B, BDNF sanguin seulement] |
 | - | **« Boosters de BDNF » en complément** | Marketing ; BDNF non modifié par les suppléments dans la NMA MCI (voir [declin-cognitif-et-neurodegenerescence.md](../conditions/declin-cognitif-et-neurodegenerescence.md)) | [M] |
 
 Limites : les rangs 5 à 9 viennent d'essais petits et de populations différentes (seniors avec déclin léger, sujets sains) ; ils ne sont pas comparables entre eux et ne mesurent pas des effets équivalents. Les rangs 1 à 4 sont des méta-analyses d'essais d'exercice, dont les effets sont eux aussi hétérogènes. Le classement est un jugement qualitatif sur la qualité des preuves, pas un score calculé. Aucun aliment ne s'avère un « booster de BDNF » démontré chez l'humain [?].
@@ -99,12 +99,14 @@ Effort physique : aucun statut réglementaire (non applicable). Compléments ou 
 Aucun. Pas de fiche produit pour des compléments « lactate » ou « boosters de BDNF » (non recherchés).
 
 ## À approfondir
-- Essais humains de lactate exogène (perfusion, oral) sur BDNF et cognition : une recherche PubMed a renvoyé 87 résultats mal ciblés, non triés.
+- Essais humains de lactate exogène sur la cognition avec groupe contrôle : voir [lactate-et-longevite.md](lactate-et-longevite.md) (perfusion monobras et perfusion pendant l'effort trouvées, pas d'essai contrôlé sur la cognition).
 - BDNF sanguin vs cérébral (plaquettes, muscle) ; imagerie cérébrale après HIIT.
 - Seuils lactate (LT1/LT2) et définition des zones : voir zone 2.
 
 ## Sources
 Résumés lus via PubMed MCP ; chiffres tirés des résumés. Aucun conflit d'intérêts industriel visible dans les affiliations.
+- PMID 38706964 : Edman S et al. Pro-BDNF, but not mature BDNF, is expressed in human skeletal muscle. Function (Oxf) 2024, [DOI](https://doi.org/10.1093/function/zqae005).
+- PMID 41376120 : Kemna RE et al. Acute effects of lactate infusion on metabolism, AD biomarkers, and cognition: the LEAN study. Alzheimers Dement 2025, [DOI](https://doi.org/10.1002/alz.70984).
 - PMID 30692222 : El Hayek L et al. Lactate mediates the effects of exercise on learning and memory through SIRT1-dependent activation of hippocampal BDNF. J Neurosci 2019, [DOI](https://doi.org/10.1523/JNEUROSCI.1661-18.2019).
 - PMID 28534495 : Morland C et al. Exercise induces cerebral VEGF and angiogenesis via the lactate receptor HCAR1. Nat Commun 2017, [DOI](https://doi.org/10.1038/ncomms15557).
 - PMID 24120943 : Wrann CD et al. Exercise induces hippocampal BDNF through a PGC-1α/FNDC5 pathway. Cell Metab 2013, [DOI](https://doi.org/10.1016/j.cmet.2013.09.008).

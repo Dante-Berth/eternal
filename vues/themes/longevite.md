@@ -31,6 +31,7 @@ Périmètre : ce qui est proposé pour « ralentir le vieillissement ». Règle 
 - [Inhibiteurs de la myostatine et de l'activine (bimagrumab, apitegromab…)](../../fiches/actifs/inhibiteurs-de-la-myostatine-et-de-lactivine.md)
 - [Traitement hormonal de la ménopause (THM)](../../fiches/actifs/traitement-hormonal-menopause.md)
 - [Fisétine](../../fiches/actifs/fisetine.md)
+- [Lactate et longévité (effort, sénescence, lactate exogène)](../../fiches/actifs/lactate-et-longevite.md)
 
 ## Protocoles
 - [Auto-expérimentation (N-of-1)](../../fiches/protocoles/auto-experimentation.md)

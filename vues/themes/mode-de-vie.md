@@ -80,6 +80,7 @@ Café et thé : voir [caféine](../../fiches/actifs/cafeine.md) et [thé et sant
 - [HIIT, zone 5 et VO2max](../../fiches/actifs/hiit-et-zone-5-vo2max.md)
 - [Exercice et cognition : intensité, type, volume et autres modérateurs](../../fiches/actifs/exercice-intensite-volume-et-cognition-moderateurs.md)
 - [Lactate, zone 5, souffrance et BDNF](../../fiches/actifs/lactate-zone-5-souffrance-et-bdnf.md)
+- [Lactate et longévité](../../fiches/actifs/lactate-et-longevite.md)
 - [Athlètes et cognition : comparaison des sports (études observationnelles, chocs répétés)](../../fiches/actifs/athletes-et-cognition-comparaison-des-sports.md)
 - [Entraînement de puissance et vitesse](../../fiches/actifs/entrainement-de-puissance-et-vitesse.md)
 - [Entraînement concurrent et périodisation](../../fiches/actifs/entrainement-concurrent-et-periodisation.md)

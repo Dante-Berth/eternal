@@ -1,8 +1,8 @@
 # Famille : comportement
 
-Exercice, sommeil, exposition (froid, chaleur, son…). 29 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Exercice, sommeil, exposition (froid, chaleur, son…). 30 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (29)
+## Actifs (30)
 
 - [Adaptations neurales et force maximale](../../fiches/actifs/adaptations-neurales-et-force-maximale.md) [A] — muscle-os
 - [Athlètes et cognition : que montrent les comparaisons entre sports ?](../../fiches/actifs/athletes-et-cognition-comparaison-des-sports.md) [B] — cerveau, longevite
@@ -17,6 +17,7 @@ Exercice, sommeil, exposition (froid, chaleur, son…). 29 fiches. Page génér�
 - [HIIT, sprint intervals et zone 5 (VO2max)](../../fiches/actifs/hiit-et-zone-5-vo2max.md) [A] — coeur-metabolisme, longevite
 - [Hypertrophie : volume, fréquence, proximité de l'échec, charge, tempo et repos](../../fiches/actifs/hypertrophie-volume-frequence-et-proximite-de-lechec.md) [A] — muscle-os
 - [Immersion en eau froide / cryothérapie](../../fiches/actifs/immersion-froide.md) [A] — muscle-os
+- [Lactate et longévité](../../fiches/actifs/lactate-et-longevite.md) [B] — longevite, cerveau, coeur-metabolisme, muscle-os
 - [Lactate, zone 5, souffrance et BDNF](../../fiches/actifs/lactate-zone-5-souffrance-et-bdnf.md) [A] — cerveau, longevite
 - [Musculation et récepteurs androgéniques : testostérone circulante, AR musculaire et hypertrophie](../../fiches/actifs/musculation-et-recepteurs-androgeniques.md) [B] — muscle-os
 - [Musique accordée à 432 Hz](../../fiches/actifs/musique-432-hz.md) [B] — cerveau, sante-mentale
