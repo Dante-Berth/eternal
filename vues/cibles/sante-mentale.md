@@ -1,10 +1,14 @@
 # Cible : sante-mentale
 
-Stress, anxiété, humeur, sommeil psychique. 26 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Stress, anxiété, humeur, sommeil psychique. 27 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
 ## Conditions (5)
 
 [Anxiété et troubles anxieux (anxiété généralisée)](../../fiches/conditions/anxiete.md) [A] · [Dépression caractérisée de l'adulte](../../fiches/conditions/depression.md) [A] · [Insomnie chronique](../../fiches/conditions/insomnie.md) [A] (aussi : cerveau) · [Récupération au quotidien (sommeil, fatigue, outils d'appoint)](../../fiches/conditions/recuperation-quotidien.md) [B] (aussi : muscle-os) · [Stress chronique et cortisol : comment le réduire](../../fiches/conditions/stress-chronique-et-cortisol.md) [A]
+
+## Biomarqueurs (1)
+
+[Biomarqueur : cortisol (sérique, salivaire, urinaire, réponse au réveil)](../../fiches/biomarqueurs/biomarqueur-cortisol.md) [A] (aussi : hormones-sexualite, coeur-metabolisme)
 
 ## Actifs (17)
 
