@@ -3,9 +3,10 @@ titre: "Biomarqueur : fonction rénale (créatinine, cystatine C, eGFR, albuminu
 type: biomarqueur
 cibles: [coeur-metabolisme, prevention, longevite]
 mesure: mixte
+unite: ""                # plusieurs marqueurs (mL/min/1,73 m², mg/g, µmol/L, mg/L)
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-01
 sources_verifiees: partielle
 ---
 # Biomarqueur : fonction rénale (créatinine, cystatine C, eGFR, albuminurie)
@@ -27,6 +28,29 @@ Fiche « examen ». Le rein est un marqueur de risque cardiovasculaire et de mor
 | RAC urinaire (albumine/créatinine) | Atteinte de la barrière glomérulaire ; risque CV | Variabilité intra-individuelle, effort, infection : non relu ici [?] | PMID 20483451 |
 
 Équation 2021 : l'équation créatinine sans « race » sous-estime le GFR mesuré chez les Noirs (médiane -3,6 mL/min/1,73 m²) et le surestime chez les non-Noirs (+3,9) ; l'équation créatinine-cystatine C sans race est plus exacte et réduit l'écart entre groupes [B, développement/validation] (PMID 34554658).
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Conversions : créatinine 1 mg/dL = 88,4 µmol/L (unité française usuelle : µmol/L) ; RAC 1 mg/g = 0,113 mg/mmol, soit 30 mg/g ≈ 3 mg/mmol (KDIGO 2024, tableau de conversion). Cystatine C : mg/L. eGFR : mL/min/1,73 m².
+
+Seuils diagnostiques (recommandation officielle, sans tag de preuve). La maladie rénale chronique est définie par des anomalies de structure ou de fonction rénale présentes depuis au moins 3 mois ; une valeur isolée ne suffit pas (KDIGO 2024, nomenclature et Practice Point 1.1.3.2). Un eGFR < 60 ou une RAC ≥ 30 mg/g sont les marqueurs de l'atteinte rénale (KDIGO 2024, tableau 3).
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| eGFR | mL/min/1,73 m² | ≥ 90 | G1 : normal ou élevé (maladie rénale seulement si autre marqueur d'atteinte) | Adulte | KDIGO 2024, consulté le 2026-11-01 |
+| eGFR | mL/min/1,73 m² | 60–89 | G2 : légèrement diminué (idem) | Adulte | KDIGO 2024, consulté le 2026-11-01 |
+| eGFR | mL/min/1,73 m² | 45–59 | G3a : légèrement à modérément diminué | Adulte | KDIGO 2024, consulté le 2026-11-01 |
+| eGFR | mL/min/1,73 m² | 30–44 | G3b : modérément à sévèrement diminué | Adulte | KDIGO 2024, consulté le 2026-11-01 |
+| eGFR | mL/min/1,73 m² | 15–29 | G4 : sévèrement diminué | Adulte | KDIGO 2024, consulté le 2026-11-01 |
+| eGFR | mL/min/1,73 m² | < 15 | G5 : insuffisance rénale (défaillance) | Adulte | KDIGO 2024, consulté le 2026-11-01 |
+| RAC urinaire | mg/g | < 30 | A1 : normale à légèrement augmentée (< 3 mg/mmol ; excrétion < 30 mg/24 h) | Adulte | KDIGO 2024, consulté le 2026-11-01 |
+| RAC urinaire | mg/g | 30–300 | A2 : modérément augmentée (3–30 mg/mmol ; 30–300 mg/24 h) | Adulte | KDIGO 2024, consulté le 2026-11-01 |
+| RAC urinaire | mg/g | > 300 | A3 : sévèrement augmentée (> 30 mg/mmol ; > 300 mg/24 h) | Adulte | KDIGO 2024, consulté le 2026-11-01 |
+| Créatinine sérique | µmol/L | non retrouvé [?] | Intervalle de référence par sexe : les sites grand public consultés donnent des bornes discordantes (p. ex. femme 45–90 à 60–107, homme 60–110 à 80–115) ; aucune source officielle retrouvée. Utiliser l'intervalle imprimé sur le compte rendu du laboratoire | Femme / homme | non retrouvé [?] |
+| Cystatine C | mg/L | non retrouvé [?] | Intervalle de référence : dépend du réactif et du laboratoire, non sourcé ici | Adulte | non retrouvé [?] |
+
+Seuils pronostiques issus d'études (tag + PMID) : mortalité stable entre eGFR 75 et 105, HR 1,18 à eGFR 60 (réf. 95), puis en hausse ; RAC liée à la mortalité sans seuil [A, méta-analyse de cohortes] (PMID 20483451). Fréquence de suivi par stade : KDIGO 2024, figure 13 (non détaillée ici) [?].
+
+Équation CKD-EPI 2021 (créatinine, sans variable race), créatinine Scr en mg/dL : eGFR = 142 × min(Scr/κ, 1)^α × max(Scr/κ, 1)^−1,200 × 0,9938^âge × 1,012 (si femme) ; κ = 0,7 (femme) ou 0,9 (homme) ; α = −0,241 (femme) ou −0,302 (homme). Les constantes sont tirées du tableau 2 du texte intégral (PMC8822996), relu le 2026-11-01 [B, développement/validation] (PMID 34554658). Une même créatinine donne donc un eGFR différent selon le sexe. L'équation combinée créatinine-cystatine C 2021 (intercept 135, âge 0,9961, femme 0,963) sert à affiner l'estimation ; KDIGO 2024 la recommande si la cystatine C est disponible (Recommandation 1.1.2.1, grade 1B) et quand l'eGFR créatinine est moins exact et que le GFR conditionne une décision (Recommandation 1.2.2.1, 1C). KDIGO 2024 déconseille d'utiliser la race dans le calcul (Practice Point 1.2.4.2).
 
 ## Ce que dit la preuve
 | Question | Résultat | Preuve |
@@ -81,6 +105,7 @@ eGFR < 60, RAC ≥ 10 mg/g (limite à partir de laquelle le risque monte dans PM
 - PMID 24004120 — Shlipak MG et al., Cystatin C versus creatinine in determining risk based on kidney function. *N Engl J Med* 2013. doi:10.1056/NEJMoa1214234
 - PMID 22762315 — Inker LA et al., Estimating GFR from serum creatinine and cystatin C. *N Engl J Med* 2012. doi:10.1056/NEJMoa1114248
 - PMID 34554658 — Inker LA et al., New creatinine- and cystatin C-based equations to estimate GFR without race. *N Engl J Med* 2021. doi:10.1056/NEJMoa2102953
+- KDIGO 2024 CKD Guideline, texte intégral, *Kidney Int* 2024;105(4S):S117-S314 (kdigo.org, consulté le 2026-11-01), même document que PMID 38490803 ci-dessous.
 - PMID 38490803 — KDIGO 2024 Clinical Practice Guideline for CKD. *Kidney Int* 2024 (résumé non disponible). doi:10.1016/j.kint.2023.10.018
 - PMID 39251807 — Ahmad S et al., GWAS meta-analysis of blood NfL. *Commun Biol* 2024. doi:10.1038/s42003-024-06804-3
 
