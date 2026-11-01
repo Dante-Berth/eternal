@@ -4,7 +4,7 @@ type: condition
 cibles: [hormones-sexualite]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-10-08
+derniere_maj: 2026-11-01
 sources_verifiees: partielle
 ---
 # Baisse de désir chez l'homme et testostérone
@@ -13,10 +13,13 @@ sources_verifiees: partielle
 - Une testostérone basse n'explique pas toute baisse de libido : le traitement n'a de sens que si un hypogonadisme est confirmé par un médecin [?] (critères diagnostiques non vérifiés ici).
 - Chez l'homme obèse avec hypogonadisme fonctionnel, testostérone + programme de mode de vie : gain minime sur l'IIEF (différence moyenne 1,29, IC 0,07–2,50) [A, faible certitude] ; confiance faible ou très faible dans la plupart des comparaisons.
 - Testostérone : hausse de l'hématocrite [A] ; signal d'arythmie (OR 1,58, IC 1,21–2,05) dans une méta-analyse de 31 essais [A], signification clinique incertaine.
+- Stress, déficit énergétique et sommeil dégradé peuvent freiner l'axe hypothalamo-hypophysaire (GnRH/LH) et baisser la testostérone de façon centrale et réversible, sans défaillance testiculaire : revue narrative 2026 [B] (PMID 42044038). Un bilan avec LH et SHBG permet de distinguer ce cas d'un hypogonadisme testiculaire ; voir [testostérone, SHBG](../biomarqueurs/biomarqueur-testosterone-shbg.md).
 - Clomifène vs testostérone : testostérone sérique comparable avec le gel, mais libido (ADAM) moindre sous clomifène [A, faible certitude].
 
 ## Mécanismes
-Non extraits dans cette session [?].
+- Suppression centrale liée au stress : déficit énergétique sévère, perturbation du sommeil et stress psychogène incontrôlable réduisent la pulsatilité de GnRH et de LH, donc la production testiculaire, et augmentent souvent la SHBG, ce qui abaisse la testostérone libre ; des tests de stimulation par hCG montrent des cellules de Leydig qui répondent encore. Le facteur déterminant est l'énergie disponible, pas le type d'exercice : la musculation avec apport suffisant ne baisse pas la testostérone de base [B, revue narrative, résumé lu uniquement] (PMID 42044038).
+- « Exercise-Hypogonadal Male Condition » : testostérone basale basse sans élévation de LH chez des hommes pratiquant l'endurance de longue durée ; décrite comme peu fréquente ; prise en charge proposée : ajustement de l'entraînement et de l'alimentation [B, revues courtes] (PMID 32724267, PMID 30063407). Un cas rapporté (adolescent coureur, malnutrition, libido basse, pas d'érections matinales) s'est résolu sans traitement hormonal [B, cas unique] (PMID 30212398). Applicabilité à un homme en surplus calorique et surtout en musculation : non établie [?].
+- Autres mécanismes (obésité, prolactine, thyroïde, apnée du sommeil, médicaments, causes psychogènes) : non extraits [?].
 
 ## Traitements classés par niveau de preuve
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
@@ -49,6 +52,10 @@ Voir aussi : [Dépistage du cancer de la prostate (PSA)](depistage-cancer-prosta
 ## Sources
 - PMID 42704281 — Yang et al., J Sex Med 2026 (NMA, 23 essais, n=1899, hypogonadisme fonctionnel de l'obèse).
 - PMID 42836912 — Qin et al., Endocrine 2026 (31 essais, n=9437, sécurité cardiovasculaire).
+- PMID 42044038 — Friedl & Nindl, J Clin Endocrinol Metab 2026 (revue : suppression de la testostérone associée au stress, adaptation centrale ou hypogonadisme).
+- PMID 32724267 — Lane, Magallanes et al., Arch Med Deporte 2019 (Exercise-Hypogonadal Male Condition).
+- PMID 30063407 — Hooper, Tenforde et al., Phys Sportsmed 2018 (traitement de la testostérone basse associée à l'exercice).
+- PMID 30212398 — cas rapporté, Med Sci Sports Exerc 2019 (malnutrition relative et EHMC).
 - PMID 42435198 — Constantinou et al., Eur J Clin Pharmacol 2026 (clomifène vs testostérone, 11 études, n=1512).
 - - BDPM (fichiers de téléchargement), https://base-donnees-publique.medicaments.gouv.fr/telechargement — consulté le 2026-10-08 : testostérone (Besins, Desma, AndroGel, Testavan, Nebido) et Clomid ; avis de la Commission de la transparence (testostérone Besins, 2023-12-06 : SMR important dans le traitement substitutif des hypogonadismes masculins confirmés cliniquement et biologiquement ; Clomid, 2019-05-22).
 - Non vérifiés : liste AMA 2026 (accès au site refusé le 2026-10-08) ; critères diagnostiques de l'hypogonadisme.
