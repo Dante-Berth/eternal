@@ -3,6 +3,7 @@ titre: "Biomarqueur : bilan du fer (ferritine, saturation de la transferrine, fe
 type: biomarqueur
 cibles: [prevention, cheveux, coeur-metabolisme]
 mesure: sang
+marqueurs: [ferritine, cst, fer-serique, transferrine]
 unite: ""
 preuve_globale: A
 statut_fr: acte_medical

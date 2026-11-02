@@ -3,6 +3,7 @@ titre: "Biomarqueurs plasmatiques d'Alzheimer (p-tau217, Aβ42/40, NfL)"
 type: biomarqueur
 cibles: [cerveau, prevention, longevite]
 mesure: sang
+marqueurs: []
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-10-16

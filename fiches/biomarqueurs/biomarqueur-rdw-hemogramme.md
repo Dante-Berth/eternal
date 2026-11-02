@@ -3,6 +3,7 @@ titre: "Biomarqueur : RDW (largeur de distribution des globules rouges)"
 type: biomarqueur
 cibles: [longevite, coeur-metabolisme, prevention]
 mesure: sang
+marqueurs: [rdw]
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-10-17

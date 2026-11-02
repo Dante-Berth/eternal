@@ -3,6 +3,7 @@ titre: "Biomarqueur : vitamine B12 et folates (B12 sérique, holotranscobalamine
 type: biomarqueur
 cibles: [prevention, cerveau, coeur-metabolisme]
 mesure: sang
+marqueurs: [b12, holotranscobalamine, acide-methylmalonique, folates, homocysteine]
 unite: ""
 preuve_globale: B
 statut_fr: acte_medical

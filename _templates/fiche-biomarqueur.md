@@ -3,6 +3,7 @@ titre: ""
 type: biomarqueur
 cibles: []               # une ou plusieurs : cheveux | peau | cerveau | sante-mentale | muscle-os | coeur-metabolisme | hormones-sexualite | sens-bouche | prevention | longevite
 mesure:                  # sang | urine | fonctionnel | imagerie | genetique | mixte
+marqueurs: []             # identifiants de donnees/marqueurs.json (ex. [ldl-c, hdl-c]) ; [] si aucun marqueur chiffré
 unite: ""                # unité usuelle en France (ex. g/L) ; vide si plusieurs marqueurs
 preuve_globale:
 statut_fr: acte_medical

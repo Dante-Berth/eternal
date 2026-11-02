@@ -3,6 +3,7 @@ titre: "Biomarqueurs d'inflammation émergents : GlycA, GDF-15, suPAR"
 type: biomarqueur
 cibles: [longevite, prevention, coeur-metabolisme]
 mesure: sang
+marqueurs: []
 preuve_globale: B
 statut_fr: mixte
 derniere_maj: 2026-10-16

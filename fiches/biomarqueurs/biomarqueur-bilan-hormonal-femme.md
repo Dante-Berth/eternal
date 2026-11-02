@@ -3,6 +3,7 @@ titre: "Biomarqueur : bilan hormonal de la femme (œstradiol, FSH, LH, progesté
 type: biomarqueur
 cibles: [hormones-sexualite, prevention]
 mesure: sang
+marqueurs: [fsh, lh, oestradiol, progesterone, prolactine, amh]
 unite: ""
 preuve_globale: B
 statut_fr: acte_medical

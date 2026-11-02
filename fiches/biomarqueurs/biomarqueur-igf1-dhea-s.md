@@ -3,6 +3,7 @@ titre: "Biomarqueur : IGF-1 et DHEA-S (valeurs par âge et sexe, pièges de la �
 type: biomarqueur
 cibles: [longevite, hormones-sexualite, muscle-os]
 mesure: sang
+marqueurs: [igf1, dhea-s]
 unite: ""
 preuve_globale: B
 statut_fr: acte_medical

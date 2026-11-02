@@ -3,6 +3,7 @@ titre: "Biomarqueur : triglycérides, non-HDL-C et remnants"
 type: biomarqueur
 cibles: [coeur-metabolisme, prevention, longevite]
 mesure: sang
+marqueurs: [triglycerides, non-hdl-c, ldl-c, hdl-c]
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-11-01

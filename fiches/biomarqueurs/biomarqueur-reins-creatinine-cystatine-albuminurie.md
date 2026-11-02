@@ -3,6 +3,7 @@ titre: "Biomarqueur : fonction rénale (créatinine, cystatine C, eGFR, albuminu
 type: biomarqueur
 cibles: [coeur-metabolisme, prevention, longevite]
 mesure: mixte
+marqueurs: [egfr, rac, creatinine, cystatine-c]
 unite: ""                # plusieurs marqueurs (mL/min/1,73 m², mg/g, µmol/L, mg/L)
 preuve_globale: A
 statut_fr: acte_medical

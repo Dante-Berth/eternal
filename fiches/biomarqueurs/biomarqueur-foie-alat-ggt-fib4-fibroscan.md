@@ -3,6 +3,7 @@ titre: "Biomarqueur : foie (ALAT, GGT, FIB-4, élastométrie / Fibroscan)"
 type: biomarqueur
 cibles: [coeur-metabolisme, prevention, longevite]
 mesure: mixte
+marqueurs: [alat, asat, ggt, pal, bilirubine, fib4, elastometrie]
 unite: ""                # plusieurs marqueurs (UI/L, µmol/L, kPa, FIB-4 sans unité)
 preuve_globale: A
 statut_fr: acte_medical

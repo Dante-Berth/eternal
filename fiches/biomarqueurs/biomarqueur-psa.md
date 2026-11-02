@@ -3,6 +3,7 @@ titre: "Biomarqueur : PSA (antigène prostatique spécifique) : seuils, densité
 type: biomarqueur
 cibles: [prevention, hormones-sexualite]
 mesure: sang
+marqueurs: [psa, psa-densite]
 unite: "ng/mL"
 preuve_globale: B
 statut_fr: acte_medical

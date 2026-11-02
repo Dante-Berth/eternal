@@ -3,6 +3,7 @@ titre: "Biomarqueur : NT-proBNP et troponine ultra-sensible en prévention"
 type: biomarqueur
 cibles: [coeur-metabolisme, prevention, longevite]
 mesure: sang
+marqueurs: [nt-probnp, troponine-us]
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-10-16

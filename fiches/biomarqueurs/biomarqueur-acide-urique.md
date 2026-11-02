@@ -3,6 +3,7 @@ titre: "Biomarqueur : acide urique (uricémie)"
 type: biomarqueur
 cibles: [prevention, coeur-metabolisme]
 mesure: sang
+marqueurs: [uricemie]
 unite: "µmol/L"
 preuve_globale: B
 statut_fr: acte_medical

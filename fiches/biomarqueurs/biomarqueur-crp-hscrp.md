@@ -3,6 +3,7 @@ titre: "Biomarqueur : protéine C-réactive (CRP, hs-CRP)"
 type: biomarqueur
 cibles: [coeur-metabolisme, prevention, longevite]
 mesure: sang
+marqueurs: [crp-us]
 preuve_globale: A
 statut_fr: acte_medical
 derniere_maj: 2026-10-16

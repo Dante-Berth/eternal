@@ -3,6 +3,7 @@ titre: "Biomarqueur : ApoB (apolipoprotéine B)"
 type: biomarqueur
 cibles: [coeur-metabolisme, prevention, longevite]
 mesure: sang
+marqueurs: [apob]
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-11-01

@@ -3,6 +3,7 @@ titre: "Biomarqueur : cortisol (sérique, salivaire, urinaire, réponse au réve
 type: biomarqueur
 cibles: [hormones-sexualite, sante-mentale, coeur-metabolisme]
 mesure: mixte
+marqueurs: [cortisol]
 unite: ""
 preuve_globale: A
 statut_fr: acte_medical

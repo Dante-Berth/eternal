@@ -3,6 +3,7 @@ titre: "Biomarqueur : ApoA-I (apolipoprotéine A-I) et HDL"
 type: biomarqueur
 cibles: [coeur-metabolisme, prevention, longevite]
 mesure: sang
+marqueurs: [apoa1, hdl-c]
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-11-01

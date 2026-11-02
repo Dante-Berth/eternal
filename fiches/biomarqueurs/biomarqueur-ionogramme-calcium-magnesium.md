@@ -3,6 +3,7 @@ titre: "Biomarqueur : ionogramme sanguin (sodium, potassium, chlore, bicarbonate
 type: biomarqueur
 cibles: [coeur-metabolisme, muscle-os, prevention]
 mesure: sang
+marqueurs: [sodium, potassium, chlore, bicarbonates, calcium, magnesium]
 unite: ""
 preuve_globale: B
 statut_fr: acte_medical

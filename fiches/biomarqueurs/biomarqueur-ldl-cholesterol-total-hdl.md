@@ -3,6 +3,7 @@ titre: "Biomarqueur : LDL-C, cholestérol total et HDL-C"
 type: biomarqueur
 cibles: [coeur-metabolisme, prevention, longevite]
 mesure: sang
+marqueurs: [ldl-c, hdl-c, cholesterol-total, non-hdl-c, apob, triglycerides]
 unite: ""
 preuve_globale: A
 statut_fr: acte_medical

@@ -3,6 +3,7 @@ titre: "Biomarqueurs d'inflammation : ratio neutrophiles/lymphocytes (NLR) et in
 type: biomarqueur
 cibles: [longevite, prevention, coeur-metabolisme]
 mesure: sang
+marqueurs: [nlr]
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-10-16

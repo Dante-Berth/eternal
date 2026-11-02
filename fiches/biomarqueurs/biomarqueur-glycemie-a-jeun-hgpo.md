@@ -3,6 +3,7 @@ titre: "Biomarqueur : glycémie à jeun et hyperglycémie provoquée (HGPO)"
 type: biomarqueur
 cibles: [coeur-metabolisme, prevention, longevite]
 mesure: sang
+marqueurs: [glycemie-jeun, glycemie-hgpo-2h]
 unite: "g/L"
 preuve_globale: B
 statut_fr: acte_medical

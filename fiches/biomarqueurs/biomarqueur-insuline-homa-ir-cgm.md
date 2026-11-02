@@ -3,6 +3,7 @@ titre: "Biomarqueur : insuline à jeun, HOMA-IR et capteurs de glucose (CGM)"
 type: biomarqueur
 cibles: [coeur-metabolisme, prevention, longevite]
 mesure: mixte
+marqueurs: [insuline, homa-ir]
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-10-16

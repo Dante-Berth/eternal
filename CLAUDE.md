@@ -66,6 +66,7 @@ Le dépôt est la base de connaissances d'une future application de suivi et d'o
 │   ├── index.md, cibles/, familles/   # GÉNÉRÉS par graphe.py (hook de pré-commit) : ne pas éditer
 │   └── themes/            # pages éditoriales : regroupements, Top 3, fiches transversales
 ├── donnees/vocabulaire.json  # valeurs permises du frontmatter (types, cibles, familles, mesures, statuts)
+├── donnees/marqueurs.json    # identifiants stables des marqueurs, unité usuelle, conversions (lu par verifier.py et l'app)
 ├── _templates/            # fiche-<type>.md
 ├── .claude/skills/        # nouvelle-fiche, relecture
 └── scripts/
@@ -109,6 +110,8 @@ derniere_maj: 2026-10-03
 sources_verifiees: true   # true | partielle | false (définitions dans methodologie.md)
 ---
 ```
+
+Biomarqueurs : `marqueurs: [id, …]` (identifiants de `donnees/marqueurs.json`, `[]` si aucun marqueur chiffré). Chaque marqueur a une fiche principale (`fiche` dans marqueurs.json) qui le liste ; une autre fiche peut le lister aussi. Ajouter un marqueur : d’abord dans `marqueurs.json` (unité usuelle, conversions), puis dans la fiche.
 
 Produits : ajouter `actif_principal`, `concentration`, `prix_mois_eur`, `prix_date`. Actes : ajouter `cout_eur`, `prix_date`. Biomarqueurs : ajouter `mesure` (sang | urine | fonctionnel | imagerie | genetique | mixte) et, si un seul marqueur, `unite`.
 

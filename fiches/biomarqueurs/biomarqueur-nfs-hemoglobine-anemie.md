@@ -3,6 +3,7 @@ titre: "Biomarqueur : NFS et anémie (hémoglobine, VGM, leucocytes, plaquettes)
 type: biomarqueur
 cibles: [prevention, longevite]
 mesure: sang
+marqueurs: [hemoglobine, vgm, neutrophiles, plaquettes, leucocytes]
 unite: ""
 preuve_globale: B
 statut_fr: acte_medical

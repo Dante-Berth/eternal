@@ -3,6 +3,7 @@ titre: "Biomarqueurs : fibrinogène et vitesse de sédimentation (VS)"
 type: biomarqueur
 cibles: [coeur-metabolisme, prevention]
 mesure: sang
+marqueurs: [fibrinogene, vs]
 preuve_globale: A
 statut_fr: acte_medical
 derniere_maj: 2026-10-16

@@ -27,8 +27,9 @@ CLES_TYPE = {
     "actif": ["famille"],
     "produit": ["famille", "actif_principal", "concentration", "prix_mois_eur", "prix_date"],
     "acte": ["cout_eur", "prix_date"],
-    "biomarqueur": ["mesure"],
+    "biomarqueur": ["mesure", "marqueurs"],
 }
+MARQUEURS = json.load(open(os.path.join(RACINE, "donnees", "marqueurs.json"), encoding="utf-8"))["marqueurs"]
 CIBLES = set(VOCAB["cibles"])
 ENUMS = {k: set(VOCAB[k]) for k in ("type", "famille", "mesure", "preuve_globale", "sources_verifiees", "statut_fr")}
 DOSSIER_TYPE = {"conditions": "condition", "biomarqueurs": "biomarqueur", "actifs": "actif",
@@ -119,10 +120,53 @@ def verifier_pmid(liste):
     return 0
 
 
+def liste_fm(valeur):
+    return [x.strip() for x in valeur.strip("[]").split(",") if x.strip()]
+
+
+def verifier_marqueurs(fiches_fm):
+    """donnees/marqueurs.json : identifiants, unités, conversions ; cohérence avec `marqueurs:` des fiches."""
+    erreurs, ids = [], set()
+    for x in MARQUEURS:
+        mid = x.get("id", "")
+        if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", mid):
+            erreurs.append(f"marqueurs.json : identifiant invalide '{mid}'")
+        if mid in ids:
+            erreurs.append(f"marqueurs.json : identifiant en double '{mid}'")
+        ids.add(mid)
+        for k in ("nom", "fiche", "unite"):
+            if not x.get(k):
+                erreurs.append(f"marqueurs.json : {mid} : '{k}' absent")
+        fm = fiches_fm.get(x.get("fiche"))
+        if fm is None:
+            erreurs.append(f"marqueurs.json : {mid} : fiche '{x.get('fiche')}' introuvable")
+        elif fm.get("type") != "biomarqueur":
+            erreurs.append(f"marqueurs.json : {mid} : la fiche '{x['fiche']}' n'est pas un biomarqueur")
+        elif mid not in liste_fm(fm.get("marqueurs", "")):
+            erreurs.append(f"marqueurs.json : {mid} : absent de `marqueurs:` de la fiche '{x['fiche']}'")
+        vues = {x.get("unite")}
+        for cv in x.get("conversions", []):
+            if not cv.get("unite") or cv["unite"] in vues:
+                erreurs.append(f"marqueurs.json : {mid} : conversion sans unité ou en double ({cv.get('unite')})")
+            vues.add(cv.get("unite"))
+            if not isinstance(cv.get("facteur"), (int, float)) or cv["facteur"] <= 0 or \
+                    not isinstance(cv.get("decalage", 0), (int, float)):
+                erreurs.append(f"marqueurs.json : {mid} : facteur/décalage invalide ({cv.get('unite')})")
+    for fid, fm in fiches_fm.items():
+        for mid in liste_fm(fm.get("marqueurs", "")):
+            if mid not in ids:
+                erreurs.append(f"{fid} : marqueur '{mid}' absent de donnees/marqueurs.json")
+        if fm.get("type") == "biomarqueur" and liste_fm(fm.get("marqueurs", "")):
+            principaux = [x["id"] for x in MARQUEURS if x["fiche"] == fid]
+            if not principaux:
+                erreurs.append(f"{fid} : liste des marqueurs mais aucun n'a cette fiche pour fiche principale")
+    return erreurs
+
+
 def main():
     erreurs, avert, dette, cibles = [], [], [], defaultdict(int)
     textes = {c: open(os.path.join(RACINE, c), encoding="utf-8").read() for c in fichiers_md()}
-    tous_pmid = set()
+    tous_pmid, fiches_fm = set(), {}
 
     for c, t in textes.items():
         nom = os.path.basename(c)
@@ -151,6 +195,7 @@ def main():
         if fm is None:
             erreurs.append(f"{c} : frontmatter absent")
             continue
+        fiches_fm[os.path.basename(c)[:-3]] = fm
         for k in CLES + CLES_TYPE.get(fm.get("type"), []):
             if not fm.get(k):
                 erreurs.append(f"{c} : clé '{k}' absente ou vide")
@@ -201,6 +246,7 @@ def main():
         if len(cs) > 1:
             erreurs.append(f"identifiant {nom[:-3]} en double : {', '.join(cs)}")
 
+    erreurs += verifier_marqueurs(fiches_fm)
     for e in erreurs:
         print("ERREUR", e)
     for a in avert:

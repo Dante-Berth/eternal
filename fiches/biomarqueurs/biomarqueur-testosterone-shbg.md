@@ -3,6 +3,7 @@ titre: "Biomarqueur : testostérone, SHBG, testostérone libre calculée (homme)
 type: biomarqueur
 cibles: [hormones-sexualite, longevite]
 mesure: sang
+marqueurs: [testosterone, shbg]
 preuve_globale: B
 statut_fr: acte_medical
 derniere_maj: 2026-11-01

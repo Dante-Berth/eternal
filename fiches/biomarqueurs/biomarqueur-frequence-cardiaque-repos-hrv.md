@@ -3,6 +3,7 @@ titre: "Biomarqueur : fréquence cardiaque de repos et variabilité (HRV)"
 type: biomarqueur
 cibles: [coeur-metabolisme, longevite, prevention]
 mesure: fonctionnel
+marqueurs: [fc-repos, sdnn, rmssd]
 unite: ""
 preuve_globale: B
 statut_fr: acte_medical

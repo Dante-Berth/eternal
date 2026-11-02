@@ -3,6 +3,7 @@ titre: "Biomarqueurs fonctionnels : force de préhension, vitesse de marche, DEX
 type: biomarqueur
 cibles: [longevite, muscle-os]
 mesure: fonctionnel
+marqueurs: []
 preuve_globale: B
 statut_fr: non_applicable
 derniere_maj: 2026-10-16

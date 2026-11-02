@@ -3,6 +3,7 @@ titre: "Biomarqueur : thyroïde (TSH, T4 libre, anti-TPO)"
 type: biomarqueur
 cibles: [longevite, prevention]
 mesure: sang
+marqueurs: [tsh, t4-libre]
 unite: ""                # plusieurs marqueurs (TSH mUI/L, T4 libre pmol/L, anti-TPO UI/mL)
 preuve_globale: B
 statut_fr: acte_medical

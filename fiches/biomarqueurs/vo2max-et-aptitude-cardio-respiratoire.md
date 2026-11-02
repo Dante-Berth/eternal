@@ -3,6 +3,7 @@ titre: "VO2max et aptitude cardio-respiratoire (prédicteur de mortalité, mesur
 type: biomarqueur
 cibles: [longevite, coeur-metabolisme]
 mesure: fonctionnel
+marqueurs: [vo2max]
 unite: "ml/kg/min"
 preuve_globale: B
 statut_fr: non_applicable

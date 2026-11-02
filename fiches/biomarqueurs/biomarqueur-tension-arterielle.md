@@ -3,6 +3,7 @@ titre: "Biomarqueur : tension artérielle (cabinet, automesure, MAPA)"
 type: biomarqueur
 cibles: [coeur-metabolisme, prevention, longevite]
 mesure: fonctionnel
+marqueurs: [pa-systolique, pa-diastolique]
 unite: "mmHg"
 preuve_globale: A
 statut_fr: acte_medical

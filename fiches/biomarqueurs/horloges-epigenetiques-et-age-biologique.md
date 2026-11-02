@@ -3,6 +3,7 @@ titre: "Horloges épigénétiques et âge biologique (GrimAge, DunedinPACE, test
 type: biomarqueur
 cibles: [longevite, prevention]
 mesure: sang
+marqueurs: []
 preuve_globale: B
 statut_fr: non_applicable
 derniere_maj: 2026-10-31

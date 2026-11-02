@@ -3,6 +3,7 @@ titre: "Biomarqueur : HbA1c (hémoglobine glyquée)"
 type: biomarqueur
 cibles: [coeur-metabolisme, prevention, longevite]
 mesure: sang
+marqueurs: [hba1c]
 preuve_globale: A
 statut_fr: acte_medical
 derniere_maj: 2026-11-01

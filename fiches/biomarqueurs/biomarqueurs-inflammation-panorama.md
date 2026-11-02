@@ -3,6 +3,7 @@ titre: "Biomarqueurs d'inflammation : panorama comparatif et inflammaging"
 type: biomarqueur
 cibles: [longevite, prevention, coeur-metabolisme]
 mesure: sang
+marqueurs: []
 preuve_globale: A
 statut_fr: acte_medical
 derniere_maj: 2026-10-16

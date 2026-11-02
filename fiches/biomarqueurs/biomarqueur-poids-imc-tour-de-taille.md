@@ -3,6 +3,7 @@ titre: "Biomarqueur : poids, IMC, tour de taille, rapport taille/taille"
 type: biomarqueur
 cibles: [coeur-metabolisme, longevite, muscle-os, prevention]
 mesure: fonctionnel
+marqueurs: [imc, tour-de-taille, whtr, rapport-taille-hanches]
 unite: ""
 preuve_globale: B
 statut_fr: acte_medical

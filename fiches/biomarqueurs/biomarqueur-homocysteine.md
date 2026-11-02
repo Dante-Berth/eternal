@@ -3,6 +3,7 @@ titre: "Biomarqueur : homocystéine"
 type: biomarqueur
 cibles: [coeur-metabolisme, prevention, longevite]
 mesure: sang
+marqueurs: [homocysteine]
 preuve_globale: A
 statut_fr: acte_medical
 derniere_maj: 2026-10-16
