@@ -1,5 +1,5 @@
 {
-  "_doc": "Identifiants stables des marqueurs. `fiche` = fiche principale du marqueur (id = nom de fichier sans .md) ; d'autres fiches peuvent le lister dans `marqueurs:`. `unite` = unité usuelle (celle des résultats de laboratoire en France) ; `conversions[]` : valeur dans l'unité usuelle = valeur × facteur + decalage (défaut 0). Un marqueur sans conversion fiable n'en déclare pas. Valider avec scripts/verifier.py.",
+  "_doc": "Identifiants stables des marqueurs. `fiche` = fiche principale du marqueur (id = nom de fichier sans .md) ; d'autres fiches peuvent le lister dans `marqueurs:`. `unite` = unité usuelle (celle des résultats de laboratoire en France) ; `conversions[]` : valeur dans l'unité usuelle = valeur × facteur + decalage (défaut 0). Un marqueur sans conversion fiable n'en déclare pas. `forme: \"paire\"` : la mesure est un couple [systolique, diastolique] ; absent = une valeur. Valider avec scripts/verifier.py.",
   "schema_version": 1,
   "marqueurs": [
     {"id": "uricemie", "nom": "Uricémie", "fiche": "biomarqueur-acide-urique", "unite": "µmol/L", "conversions": [{"unite": "mg/dL", "facteur": 59.48}]},
@@ -68,8 +68,11 @@
     {"id": "creatinine", "nom": "Créatinine sérique", "fiche": "biomarqueur-reins-creatinine-cystatine-albuminurie", "unite": "µmol/L", "conversions": [{"unite": "mg/dL", "facteur": 88.4}]},
     {"id": "cystatine-c", "nom": "Cystatine C", "fiche": "biomarqueur-reins-creatinine-cystatine-albuminurie", "unite": "mg/L"},
     {"id": "rdw", "nom": "RDW", "fiche": "biomarqueur-rdw-hemogramme", "unite": "%"},
-    {"id": "pa-systolique", "nom": "Pression artérielle systolique", "fiche": "biomarqueur-tension-arterielle", "unite": "mmHg"},
-    {"id": "pa-diastolique", "nom": "Pression artérielle diastolique", "fiche": "biomarqueur-tension-arterielle", "unite": "mmHg"},
+    {"id": "pa-cabinet", "nom": "Pression artérielle au cabinet", "fiche": "biomarqueur-tension-arterielle", "unite": "mmHg", "forme": "paire"},
+    {"id": "pa-domicile", "nom": "Pression artérielle à domicile (automesure)", "fiche": "biomarqueur-tension-arterielle", "unite": "mmHg", "forme": "paire"},
+    {"id": "mapa-24h", "nom": "MAPA, moyenne de 24 h", "fiche": "biomarqueur-tension-arterielle", "unite": "mmHg", "forme": "paire"},
+    {"id": "mapa-jour", "nom": "MAPA, moyenne de jour", "fiche": "biomarqueur-tension-arterielle", "unite": "mmHg", "forme": "paire"},
+    {"id": "mapa-nuit", "nom": "MAPA, moyenne de nuit", "fiche": "biomarqueur-tension-arterielle", "unite": "mmHg", "forme": "paire"},
     {"id": "testosterone", "nom": "Testostérone totale", "fiche": "biomarqueur-testosterone-shbg", "unite": "nmol/L", "conversions": [{"unite": "ng/dL", "facteur": 0.03467}]},
     {"id": "shbg", "nom": "SHBG", "fiche": "biomarqueur-testosterone-shbg", "unite": "nmol/L"},
     {"id": "tsh", "nom": "TSH", "fiche": "biomarqueur-thyroide-tsh-t4-anti-tpo", "unite": "mUI/L"},
@@ -78,7 +81,7 @@
     {"id": "holotranscobalamine", "nom": "Holotranscobalamine", "fiche": "biomarqueur-vitamine-b12-folates", "unite": "pmol/L"},
     {"id": "acide-methylmalonique", "nom": "Acide méthylmalonique", "fiche": "biomarqueur-vitamine-b12-folates", "unite": "nmol/L"},
     {"id": "folates", "nom": "Folates sériques", "fiche": "biomarqueur-vitamine-b12-folates", "unite": "nmol/L", "conversions": [{"unite": "ng/mL", "facteur": 2.266}]},
-    {"id": "vitamine-d", "nom": "Vitamine D (25-OH-D)", "fiche": "biomarqueur-vitamine-d-25-oh", "unite": "ng/mL", "conversions": [{"unite": "nmol/L", "facteur": 0.4006}]},
+    {"id": "vitamine-d-25-oh", "nom": "Vitamine D (25-OH-D)", "fiche": "biomarqueur-vitamine-d-25-oh", "unite": "nmol/L", "conversions": [{"unite": "ng/mL", "facteur": 2.496}]},
     {"id": "vo2max", "nom": "VO2max", "fiche": "vo2max-et-aptitude-cardio-respiratoire", "unite": "ml/kg/min"},
     {"id": "nlr", "nom": "Ratio neutrophiles/lymphocytes (NLR)", "fiche": "biomarqueurs-inflammation-ratio-neutrophiles-lymphocytes-nlr", "unite": "sans unité"}
   ]

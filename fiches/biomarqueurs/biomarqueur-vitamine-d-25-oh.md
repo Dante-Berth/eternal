@@ -3,7 +3,7 @@ titre: "Biomarqueur : vitamine D (25-OH-D)"
 type: biomarqueur
 cibles: [prevention, muscle-os, longevite]
 mesure: sang
-marqueurs: [vitamine-d]
+marqueurs: [vitamine-d-25-oh]
 preuve_globale: A
 statut_fr: acte_medical
 derniere_maj: 2026-10-17

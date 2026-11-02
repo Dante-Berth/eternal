@@ -144,6 +144,8 @@ def verifier_marqueurs(fiches_fm):
             erreurs.append(f"marqueurs.json : {mid} : la fiche '{x['fiche']}' n'est pas un biomarqueur")
         elif mid not in liste_fm(fm.get("marqueurs", "")):
             erreurs.append(f"marqueurs.json : {mid} : absent de `marqueurs:` de la fiche '{x['fiche']}'")
+        if x.get("forme", "paire") != "paire":
+            erreurs.append(f"marqueurs.json : {mid} : forme '{x['forme']}' inconnue (seule 'paire' existe)")
         vues = {x.get("unite")}
         for cv in x.get("conversions", []):
             if not cv.get("unite") or cv["unite"] in vues:
