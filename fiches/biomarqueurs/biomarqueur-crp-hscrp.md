@@ -6,7 +6,7 @@ mesure: sang
 marqueurs: [crp-us]
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-02
 sources_verifiees: partielle
 ---
 # Biomarqueur : protéine C-réactive (CRP, hs-CRP)
@@ -25,6 +25,17 @@ Autres marqueurs d'inflammation : [IL-6](biomarqueur-il6-interleukine-6.md) et [
 
 ## Mécanisme
 Protéine de phase aiguë produite par le foie sous l'effet de l'IL-6 ; reflète l'inflammation systémique (infection, obésité, tabac, maladie chronique). Elle est associée à l'athérosclérose mais n'est pas démontrée comme cause : l'hypothèse de l'inflammation comme cible thérapeutique repose sur des essais comme CANTOS (PMID 29265905) et sur des revues [B, hypothèse testée par CANTOS] (PMID 26837745, titre seul).
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Aucun seuil diagnostique officiel : la hs-CRP sert à estimer un risque, pas à poser un diagnostic. Les bornes ci-dessous sont celles des études citées, qui n'utilisent pas toutes les mêmes. 1 mg/dL = 10 mg/L.
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| hs-CRP | mg/L | < 1,0 | catégorie de référence (risque le plus bas) ; RR coronaire 1,58 (1,37–1,83) pour > 3,0 contre < 1,0, après ajustement Framingham | adultes à risque cardiovasculaire intermédiaire | [A, méta-analyse de cohortes] Buckley 2009, PMID 19805771 |
+| hs-CRP | mg/L | > 3,0 | classée « élevée » : mortalité toutes causes HR 1,27 (1,13–1,44) | hommes finlandais de 42 à 61 ans | [B, cohorte] Kunutsor 2022, PMID 36255556 |
+| hs-CRP | mg/L | 2–4 | risque d'événements cardiovasculaires cliniquement plus élevé (relation non linéaire) ; les études retiennent des seuils de 0,5 à 5,0 mg/L | prévention secondaire (maladie athéroscléreuse établie) | [A, méta-analyse] Piccolo 2025, PMID 41397850 |
+| hs-CRP | mg/L | 1,0–3,0 | catégorie intermédiaire des recommandations CDC/AHA 2003 | adulte | seuils non retrouvés dans le texte : résumé indisponible, titre vérifié seulement (Pearson 2003, PMID 12551878) [?] |
+| CRP | mg/L | > 10 | seuil habituel de CRP très élevée (infection, maladie inflammatoire) | adulte | non retrouvé : aucune source lue [?] |
 
 ## Ce que dit la preuve
 | Question | Résultat | Preuve |
@@ -76,5 +87,6 @@ CRP > 10 mg/L ou fièvre, perte de poids, douleurs articulaires, toux persistant
 - PMID 42765120 — Dupont A, biologie et suivi des sportifs. *Ann Biol Clin* 2026.
 - PMID 39387709 — ginseng et marqueurs CV/inflammatoires (repris de la fiche ginseng).
 - PMID 26837745 — Ridker PM, From CRP to IL-6 to IL-1. *Circ Res* 2016 (titre seul).
+- PMID 12551878 — Pearson TA et al., Markers of inflammation and cardiovascular disease (CDC/AHA). *Circulation* 2003. doi:10.1161/01.cir.0000052939.59093.45 (titre vérifié ; résumé indisponible, texte non lu).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

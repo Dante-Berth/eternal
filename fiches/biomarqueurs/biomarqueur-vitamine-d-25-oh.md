@@ -6,7 +6,7 @@ mesure: sang
 marqueurs: [vitamine-d-25-oh]
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-10-17
+derniere_maj: 2026-11-02
 sources_verifiees: partielle
 ---
 # Biomarqueur : vitamine D (25-OH-D)
@@ -22,6 +22,16 @@ Fiche « examen ». Supplémentation et preuves d'efficacité : [vitamine D](../
 
 ## Mécanisme et ce que mesure l'examen
 La 25-OH-D est le métabolite de stockage, le marqueur retenu pour évaluer le statut. Unités : 1 ng/mL = 2,5 nmol/L (conversion standard).
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Conversion : 1 ng/mL = 2,5 nmol/L (donc 12 ng/mL = 30 nmol/L ; 30 ng/mL = 75 nmol/L). Les seuils dépendent de la méthode de dosage (voir plus bas) et aucun n'est validé par un essai de supplémentation chez des sujets non carencés.
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| 25-OH-D | nmol/L (ng/mL) | < 30 (< 12) | déficit sévère : atteintes osseuses bien documentées en dessous | adulte | [B, revue narrative] Dalamaga 2026, PMID 42397501 |
+| 25-OH-D | nmol/L (ng/mL) | 30–74 (12–29) | zone discutée : suffisance débattue, bénéfice de la supplémentation non démontré chez les sujets non carencés | adulte | PMID 42397501 ; [A] PMID 30293909 (fractures RR 1,00) |
+| 25-OH-D | nmol/L (ng/mL) | ≥ 75 (≥ 30) | « suffisance » de la recommandation Endocrine Society 2011, avec une plage préférée de 40–60 ng/mL ; cible non validée par essais d'événements | adulte | [B, revue] Holick 2024, PMID 39486479 (rapporte la recommandation de 2011 dont il est l'auteur) [?] |
+| 25-OH-D | nmol/L (ng/mL) | — | seuil sanguin de toxicité | adulte | non retrouvé [?] |
 
 ## Ce que dit la preuve
 | Question | Résultat | Preuve |
@@ -72,5 +82,6 @@ Douleurs osseuses diffuses, faiblesse musculaire proximale, fractures ou chutes 
 - PMID 40512300 — Torres-Naranjo JF et al., Joint position on vitamin D prescription in the adult Mexican population. *Arch Osteoporos* 2025. doi:10.1007/s11657-025-01563-y
 - Assurance Maladie (Cnam), « Dosage de la vitamine D : conditions de prise en charge par l'Assurance Maladie après avis de la HAS », ameli.fr/node/4965 (fiche de 2014, mention Octobre 2016), consultée le 2026-10-17.
 - HAS, « Utilité clinique du dosage de la vitamine D », note de cadrage 2013, has-sante.fr, consultée le 2026-10-06 (via la fiche [bilans biologiques](../conditions/bilans-biologiques.md)).
+- PMID 39486479 — Holick MF, Revisiting Vitamin D Guidelines: A Critical Appraisal of the Literature. *Endocr Pract* 2024. doi:10.1016/j.eprac.2024.10.011 (auteur de la recommandation de 2011 qu'il défend).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

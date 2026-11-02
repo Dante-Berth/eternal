@@ -6,7 +6,7 @@ mesure: sang
 marqueurs: [lpa]
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-02
 sources_verifiees: partielle
 ---
 # Biomarqueur : lipoprotéine(a), Lp(a)
@@ -23,6 +23,16 @@ Fiche « examen ». Le traitement du LDL-C et les médicaments ciblant la Lp(a) 
 
 ## Mécanisme
 Particule de type LDL liée à l'apolipoprotéine(a). Elle contient une ApoB (donc compte dans l'[ApoB](biomarqueur-apob.md)). Mécanismes proposés : athérogène, pro-thrombotique et pro-inflammatoire : [C, hypothèse de revue] non détaillés ici [?].
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Pas de conversion fiable mg/dL ↔ nmol/L (dépend du dosage et de la taille de l'isoforme) : la méta-analyse citée écrit 50 mg/dL ≈ 125 nmol/L. Raisonner dans l'unité rendue par le laboratoire.
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| Lp(a) | mg/dL | 5 | valeur de comparaison ; au-delà, risque d'événements athéroscléreux croissant de façon log-linéaire | patients de 6 essais de statine | [A] Bhatia 2024, PMID 39492722 |
+| Lp(a) | mg/dL (nmol/L) | > 50 (≈ 125) | risque accru à tous les niveaux de LDL-C atteints sous statine ; HR 1,38 (1,06–1,79) dans le quartile de LDL-C le plus bas, HR 1,90 (1,46–2,48) avec LDL-C du 4e quartile | patients de 6 essais de statine | [A, co-auteurs employés par Novartis] Bhatia 2024, PMID 39492722 |
+| Lp(a) | nmol/L | > 105 | seuil de risque cité par l'ESC/EAS 2025 | adulte | [B, consensus] doi 10.1093/eurheartj/ehaf190, lu le 2026-10-13 via la [fiche liée](../conditions/apob-lipides-et-statines.md), non relu ici |
+| Lp(a) | mg/dL (nmol/L) | — | zone intermédiaire « grey zone » de l'EAS 2022 (à re-mesurer) | adulte | bornes non retrouvées dans les résumés lus (PMID 36036785, 39219855) [?] |
 
 ## Interprétation du résultat
 | Niveau | Lecture | Preuve |
@@ -94,5 +104,6 @@ Résultat > 50 mg/dL (≈ 125 nmol/L), ou antécédent familial d'événement ca
 - PMID 12964817 — variabilité intra-individuelle de la Lp(a) chez 70 diabétiques (repris de [auto-expérimentation](../protocoles/auto-experimentation.md), titre non relu ici).
 - PMID 26754058, 27733255 — L-carnitine et niacine sur la Lp(a) (repris de la fiche liée).
 - ESC/EAS 2025 : doi 10.1093/eurheartj/ehaf190 (consulté le 2026-10-13, via la fiche liée).
+- PMID 36036785 — Kronenberg F et al., Lipoprotein(a) in ASCVD and aortic stenosis: an EAS consensus statement. *Eur Heart J* 2022. doi:10.1093/eurheartj/ehac361 (résumé lu ; bornes de risque non lues).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
