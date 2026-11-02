@@ -6,7 +6,7 @@ mesure: sang
 marqueurs: []
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-10-31
+derniere_maj: 2026-11-02
 sources_verifiees: partielle
 ---
 # Horloges épigénétiques et âge biologique
@@ -22,6 +22,15 @@ sources_verifiees: partielle
 - GrimAge : combine sept substituts méthylation de protéines plasmatiques (dont PAI-1 et GDF-15) et un estimateur de paquets-années de tabac. Les auteurs rapportent une prédiction de la mortalité supérieure aux autres horloges testées (Cox P=2,0E-75), et des liens avec coronaropathie et cancer [B, cohortes] (PMID 30669119). Conséquence : une part du signal est du tabac et de l'inflammation, pas un « âge » au sens large.
 - DunedinPACE : vitesse de vieillissement, entraînée sur le déclin longitudinal de 19 indicateurs d'organes sur deux décennies (cohorte Dunedin), avec exclusion des sondes peu reproductibles. Les auteurs rapportent une fiabilité test-retest élevée, des associations avec morbidité, invalidité et mortalité, des effets comparables à GrimAge et une prédiction incrémentale au-delà de GrimAge [B, cohortes ; financement NIA/MRC] (PMID 35029144).
 - Limites générales d'interprétation (mécanismes mal compris, biais de populations sous-représentées, usage éthique) : revue de Bell et al. [B, revue] (PMID 31767039). Dans une cohorte de 120 hommes noirs sud-africains âgés, les horloges sous-estimaient l'âge des plus vieux et chacune portait une fraction différente de l'information [B, petite cohorte] (PMID 33677984).
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Ces mesures n'ont pas de valeur de référence clinique. La seule borne lue est une limite de fiabilité.
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| Horloges épigénétiques (GrimAge, DunedinPACE, PhenoAge) | années, ou vitesse de vieillissement | aucun seuil clinique validé trouvé | pas de valeur « normale » ni de borne qui déclenche une décision ; un résultat se compare à une cohorte | adultes | non retrouvé : aucune source lue ne propose de seuil ; allégations des tests grand public [M] [?] |
+| Horloges classiques, erreur technique entre réplicats | années | jusqu'à 9 ans d'écart entre réplicats d'un même échantillon (six horloges) | limite de lecture : un écart plus petit que le bruit de la puce n'est pas interprétable seul | échantillons répliqués | [B, étude de fiabilité] Higgins-Chen 2022, PMID 36277076 |
+| Âge perçu du visage | années | seuil : non retrouvé | marqueur d'âge apparent sans borne clinique lue | jumeaux danois de 70 ans et plus | non retrouvé : aucun seuil sourcé ici [?] |
 
 ## Traitements classés par niveau de preuve
 Il n'y a pas de traitement : le tableau classe le mesurable et l'intervenable.

@@ -6,7 +6,7 @@ mesure: sang
 marqueurs: []
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-02
 sources_verifiees: partielle
 ---
 # Biomarqueurs plasmatiques d'Alzheimer (p-tau217, Aβ42/40, NfL)
@@ -30,6 +30,20 @@ Fiche « examen ». Des prises de sang qui détectent la **pathologie** amyloïd
 | GFAP | Activation astrocytaire | Hors périmètre, non recherché | [?] |
 
 Une revue (PMID 37220625) résume que p-tau217 a montré la meilleure précision pour distinguer Aβ-PET positif et négatif, même chez des sujets cognitivement non atteints, et qu'une combinaison Aβ ratio + âge + APOE ε4 par LC-MS était la meilleure pour l'amyloïdose cérébrale [revue narrative, études jusqu'à janvier 2023, non systématique].
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Aucun seuil en concentration n'est universel : les valeurs de coupure dépendent du dosage. Les seuils lus ci-dessous sont des seuils de performance, ou des proportions de patients en zone intermédiaire avec une approche à deux seuils.
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| Test sanguin Alzheimer (p-tau217, %p-tau217, Aβ42/40) | sensibilité et spécificité (%) | sensibilité ≥ 90 % et spécificité ≥ 75 % | performance minimale pour un usage en triage | adultes avec troubles cognitifs en consultation mémoire | [B, guideline fondée sur une revue systématique] Palmqvist 2025, PMID 40729527 |
+| Test sanguin Alzheimer (p-tau217, %p-tau217, Aβ42/40) | sensibilité et spécificité (%) | sensibilité ≥ 90 % et spécificité ≥ 90 % | performance minimale pour remplacer TEP amyloïde ou LCR ; beaucoup de tests commerciaux n'y arrivent pas avec un seul seuil | adultes avec troubles cognitifs en consultation mémoire | [B, guideline fondée sur une revue systématique] Palmqvist 2025, PMID 40729527 |
+| p-tau217 plasmatique | deux seuils (sensibilité 90 % et spécificité 90 %) | zone intermédiaire de 2,8 % à 13,7 % des patients pour les 7 dosages sur 9 les plus performants | les valeurs entre les deux seuils ne concluent pas ; seuils des fabricants et de la littérature de performance variable dans cette cohorte | 431 patients de 10 centres mémoire chinois (64 % amyloïde-PET positifs) | [B, étude transversale multicentrique] Lv 2026, PMID 42633973 |
+| rapport p-tau217/Aβ42 (Lumipulse) | deux seuils (sensibilité 95 % et spécificité 95 %) | 10 % à 15 % des participants en zone intermédiaire | précision de 93 % avec ces deux seuils ; les valeurs de coupure en pg/mL ne figurent pas dans le résumé | cohorte australienne AIBL (continuum Alzheimer) | [B, étude de cohorte, fabricant co-auteur] Doecke 2025, PMID 40976838 |
+| p-tau217 plasmatique | AUC | 0,671 (IC 0,597–0,746) pour la positivité au TEP tau | précision modérée vis-à-vis du TEP tau, meilleure en démence (0,785) ; l'approche à deux seuils réduit la zone intermédiaire | ADNI : 229 sans trouble cognitif, 149 MCI, 41 démence | [B, étude de cohorte] Abtahi 2026, PMID 42665661 |
+| p-tau217 plasmatique | pg/mL (selon le dosage) | seuil de positivité par plateforme : non retrouvé | seuil dépendant du dosage ; aucune valeur lue | consultation mémoire | non retrouvé : aucun résumé relu ne donne de valeur de coupure en concentration [?] |
+| NfL plasmatique | pg/mL | seuil pathologique ou valeurs de référence par âge : non retrouvé | marqueur non spécifique ; dépend aussi de la fonction rénale | adultes | non retrouvé : aucune source lue donne un seuil [?] |
+| Aβ42/Aβ40 plasmatique | rapport sans unité | seuil de positivité : non retrouvé | dépend de la méthode (spectrométrie de masse ou immunodosage) | consultation mémoire | non retrouvé : aucune source lue donne un seuil [?] |
 
 ## Ce que dit la preuve
 | Question | Résultat | Preuve |
@@ -74,5 +88,9 @@ Troubles de mémoire ou de cognition persistants, avis neurologue / consultation
 - PMID 37220625 — Pais MV et al., Plasma biomarkers of AD: review of assays. *J Alzheimers Dis Rep* 2023. doi:10.3233/ADR-230029
 - PMID 39369283 — Mielke MM et al., Considerations for widespread implementation of BBMs of AD. *Alzheimers Dement* 2024. doi:10.1002/alz.14150
 - PMID 39251807 — Ahmad S et al., GWAS meta-analysis of blood NfL. *Commun Biol* 2024. doi:10.1038/s42003-024-06804-3
+- PMID 42633973 — Lv X et al., comparaison de neuf dosages plasmatiques de p-tau217 pour l'amyloïde. *Sci Bull* 2026. doi:10.1016/j.scib.2026.08.018
+- PMID 40976838 — Doecke JD et al., Lumipulse p-tau217 et Aβ42/40 comme tests confirmatoires. *Alzheimers Dement* 2025. doi:10.1002/alz.70707
+- PMID 42665661 — Abtahi Y et al., p-tau217 plasmatique à deux seuils vs TEP tau. *Sci Rep* 2026. doi:10.1038/s41598-026-66315-5
+- PMID 42601653 — Jiang M et al., performance transversale et longitudinale de p-tau217 et p-tau217/Aβ42. *Ann Neurol* 2026. doi:10.1002/ana.78322 (vérifié ; non utilisé dans le tableau)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

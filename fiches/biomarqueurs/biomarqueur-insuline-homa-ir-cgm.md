@@ -6,7 +6,7 @@ mesure: mixte
 marqueurs: [insuline, homa-ir]
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-02
 sources_verifiees: partielle
 ---
 # Biomarqueur : insuline à jeun, HOMA-IR et capteurs de glucose (CGM)
@@ -24,6 +24,18 @@ Fiche « examen ». Seuils de glycémie, prédiabète, traitements et détail du
 - L'insulinorésistance : il faut plus d'insuline pour obtenir le même effet sur le glucose. Le HOMA-IR dérive de deux dosages à jeun (insuline et glycémie) ; la formule exacte n'est pas relue ici. La mesure de référence est le clamp euglycémique hyperinsulinémique, lourd et réservé à la recherche (PMID 42082197, comparaison clamp vs indices, 13 sujets, résumé relu).
 - Le HOMA-IR ne dit rien de la glycémie après repas ni de la sécrétion d'insuline en réponse à un repas.
 - Dosage de l'insuline : standardisation entre laboratoires et seuils par méthode : non recherchés [?]. Comparer deux résultats du même laboratoire.
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Conversion : 1 µUI/mL = 6,0 pmol/L (facteur du moteur : pmol/L × 0,1667 = µUI/mL). Aucun seuil officiel d'insulinorésistance n'a été retrouvé ; les seuils ci-dessous sont des points de coupure statistiques (indice de Youden) pour prédire un diabète futur, propres à une cohorte, et ne définissent pas une « insulinorésistance ».
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| Insuline à jeun | µUI/mL | ≥ 9 à 15 (selon l'horizon de suivi) | point de coupure optimal pour prédire un diabète de type 2 incident à 3, 6 ou 9 ans | femme adulte d'âge moyen sans diabète (cohorte ARIC) | [B, cohorte] Xing 2025, PMID 40087045 |
+| Insuline à jeun | µUI/mL | ≥ 11 à 12 (selon l'horizon de suivi) | point de coupure optimal pour prédire un diabète de type 2 incident | homme adulte d'âge moyen sans diabète (cohorte ARIC) | [B, cohorte] PMID 40087045 |
+| HOMA-IR | sans unité | ≥ 2,4 à 3,2 (selon l'horizon de suivi) | point de coupure optimal pour prédire un diabète de type 2 incident (AUC 0,69-0,78) | femme adulte d'âge moyen sans diabète (cohorte ARIC) | [B, cohorte] PMID 40087045 |
+| HOMA-IR | sans unité | ≥ 2,8 à 3,2 (selon l'horizon de suivi) | point de coupure optimal pour prédire un diabète de type 2 incident | homme adulte d'âge moyen sans diabète (cohorte ARIC) | [B, cohorte] PMID 40087045 |
+| HOMA-IR | sans unité | — | seuil d'insulinorésistance validé (diagnostic ou cible) | adulte | non retrouvé [?] |
+| Insuline à jeun | µUI/mL | — | valeur de référence par méthode de dosage | adulte | non retrouvé [?] |
 
 ## Ce que le chiffre prédit
 | Question | Résultat | Preuve |
@@ -77,5 +89,6 @@ Glycémie à jeun ou HbA1c au-dessus des seuils ([glycémie et prédiabète](../
 - PMID 41246623 — Ahmed N et al., CGM in non-diabetic individuals for cardiovascular prevention: systematic review. *Cureus* 2025. doi:10.7759/cureus.94460 (résumé relu, tronqué).
 - PMID 42654410 — Văcărescu C, Cozma D, CGM as a candidate precision tool for cardiovascular prevention and healthy longevity, narrative review. *Medicina (Kaunas)* 2026. doi:10.3390/medicina62081513 (résumé relu).
 - PMID 42082197 — Sanchez-Delgado G et al., insulin sensitivity combining CGM and urinary C-peptide excretion. *Diabetes Obes Metab* 2026. doi:10.1111/dom.70802 (résumé relu).
+- PMID 40087045 — Xing Z et al., Sex-specific optimal cut-off points for metabolic health indicators to predict incident type 2 diabetes mellitus. *Nutr Metab Cardiovasc Dis* 2025. doi:10.1016/j.numecd.2025.103963 (résumé relu).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

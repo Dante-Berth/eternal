@@ -6,7 +6,7 @@ mesure: sang
 marqueurs: []
 preuve_globale: B
 statut_fr: mixte
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-02
 sources_verifiees: partielle
 ---
 # Biomarqueurs d'inflammation émergents : GlycA, GDF-15, suPAR
@@ -47,6 +47,18 @@ Fiche « examen ». Trois marqueurs présentés comme des « hs-CRP en mieux » 
 - Essai BARI 2D (n = 2 277 diabétiques coronariens) : suPAR prédit les événements (HR 1,40 par écart-type, 1,27–1,55) y compris chez ceux dont la hs-CRP s'est normalisée (HR 1,45, 1,04–2,03) ; le suPAR **n'a pas baissé** sous les traitements testés alors que la hs-CRP oui [B, analyse ancillaire] (PMID 42579565). Intéressant : il capterait un risque résiduel que la hs-CRP ne voit pas, mais aucune thérapie ciblée n'en découle.
 - Modifiable par le mode de vie : arrêt du tabac sur 4 semaines (48 fumeurs, suPAR 3,2 → niveau des non-fumeurs 1,9 ng/mL, CRP inchangée) [B, ECR petit] (PMID 26799247) ; sur 5 ans (n = 3 225), régime déséquilibré +5,9 %, inactivité +12,8 %, tabac quotidien +17,6 % de suPAR ; HR de mortalité 2,03 (1,22–3,37) par doublement [B, cohorte] (PMID 30679937).
 - Revue systématique pour la traduction clinique (2026) : les dosages diffèrent selon les isoformes détectées (ELISA, turbidimétrie, chimiluminescence) [B, revue] (PMID 42580608). Standardisation : un frein à l'usage clinique.
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Aucun seuil clinique validé n'a été retrouvé pour ces trois marqueurs. Les seules valeurs lues dans un résumé sont des niveaux observés dans des cohortes, dépendants du dosage (ELISA pour le suPAR) et non transposables à un autre kit.
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| GlycA | µmol/L | — | seuil de risque ou de normalité | adulte | non retrouvé [?] |
+| GDF-15 | ng/L | — | seuil de risque ou de normalité (les études relues expriment le risque par écart-type de log-GDF-15, PMID 24312445) | adulte | non retrouvé [?] |
+| suPAR | ng/mL | médiane 1,9 (IQR 1,7–2,2) | niveau observé chez des non-fumeurs, pas un seuil | adultes jeunes, Danemark (n = 46) | [B, ECR petit] Eugen-Olsen 2016, PMID 26799247 |
+| suPAR | ng/mL | médiane 3,2 (IQR 2,5–3,9) | niveau observé chez des fumeurs, pas un seuil | fumeurs, Danemark (n = 48) | [B] PMID 26799247 |
+| suPAR | ng/mL | moyenne 2,93 (« bas ») vs 4,73 (« haut ») | groupes d'analyse : mortalité 1,6 % vs 3,8 % en 6,1 ans ; pas un seuil | population générale, Danemark (Inter99, n = 3 225) | [B, cohorte] Haupt 2019, PMID 30679937 |
+| suPAR | ng/mL | — | seuil d'action ou de normalité | adulte | non retrouvé [?] |
 
 ## Tableau comparatif
 | | hs-CRP | GlycA | GDF-15 | suPAR |

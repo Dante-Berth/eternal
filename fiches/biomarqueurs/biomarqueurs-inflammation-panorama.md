@@ -6,7 +6,7 @@ mesure: sang
 marqueurs: []
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-02
 sources_verifiees: partielle
 ---
 # Biomarqueurs d'inflammation : panorama comparatif et inflammaging
@@ -36,6 +36,17 @@ Critères : preuve de prédiction (cohortes, méta-analyses), preuve d'intervent
 | **suPAR** | **Inutile hors recherche** | Prédit en population générale (HR 1,74–2,09 après Framingham) [B] (PMID 22909410), capte un risque résiduel hors hs-CRP chez des patients (PMID 42579565) mais aucun traitement ciblé, dosages non standardisés (PMID 42580608). |
 
 Conditions pour sortir de « inutile hors recherche » : dosage standardisé, seuil d'action défini, et essai montrant qu'agir sur le marqueur change les événements. Aucun des quatre n'est dans ce cas dans les sources relues [?].
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Les seuils sont dans les fiches par marqueur, pour ne pas les dupliquer ; cette fiche de synthèse n'en définit aucun.
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| hs-CRP | mg/L | voir la fiche | seuils et sources dans [CRP / hs-CRP](biomarqueur-crp-hscrp.md) | adulte | renvoi, aucun seuil ici |
+| IL-6 | pg/mL | voir la fiche | seuils et sources dans [IL-6](biomarqueur-il6-interleukine-6.md) | adulte | renvoi, aucun seuil ici |
+| Fibrinogène, VS | g/L ; mm/h | voir la fiche | seuils et sources dans [fibrinogène et VS](biomarqueur-fibrinogene-et-vs.md) | adulte | renvoi, aucun seuil ici |
+| NLR | sans unité | voir la fiche | intervalles de référence dans [NLR](biomarqueurs-inflammation-ratio-neutrophiles-lymphocytes-nlr.md) | adulte | renvoi, aucun seuil ici |
+| GlycA, GDF-15, suPAR | µmol/L ; ng/L ; ng/mL | — | aucun seuil validé ; voir [GlycA, GDF-15, suPAR](biomarqueurs-inflammation-emergents-glyca-gdf15-supar.md) | adulte | non retrouvé [?] |
 
 ## Inflammaging : démontré ou non
 **Démontré**

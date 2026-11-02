@@ -6,7 +6,7 @@ mesure: sang
 marqueurs: [nt-probnp, troponine-us]
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-02
 sources_verifiees: partielle
 ---
 # Biomarqueur : NT-proBNP et troponine ultra-sensible en prévention
@@ -24,6 +24,20 @@ Fiche « examen ». Ces deux dosages servent d'abord à l'urgence (douleur thora
 - NT-proBNP : fragment libéré quand les parois cardiaques sont étirées (surcharge de pression/volume). Il monte aussi avec l'âge, chez la femme et avec la créatinine (déterminants listés dans PMID 17764210, revue systématique 2006, résumé relu) ; l'insuffisance rénale déplace les seuils : chez l'insuffisant cardiaque, les seuils pronostiques de NT-proBNP passent de 825 ng/L (DFG ≥ 90) à 4 608 ng/L (DFG < 30) [B, cohorte de patients, hors prévention] (PMID 30416028).
 - Troponine ultra-sensible : protéine du muscle cardiaque ; avec les dosages récents, elle est détectable chez la plupart des gens sans maladie, d'où la notion de « concentration dans la normale » (PMID 28750699). Une élévation au-dessus du 99e percentile concerne ≈ 5 % des sujets de la communauté et est associée à un triplement de la mortalité (RR 3,07 ; 2,32-4,06) et de la mortalité CV (RR 3,30 ; 1,77-6,12) [A, observationnel, 21 études, 64 855 sujets] (PMID 26547760).
 - Un chiffre élevé indique une atteinte ou une charge sur le cœur, **pas sa cause** : fibrillation atriale, insuffisance rénale, hypertension, effort intense récent peuvent l'expliquer (ces causes ne sont pas toutes sourcées dans les résumés lus [?]).
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Unités : NT-proBNP en ng/L (= pg/mL) ; troponine ultra-sensible en ng/L. Les seuils lus ci-dessous concernent l'urgence ou l'insuffisance cardiaque, pas la prévention ; aucun seuil de prévention n'a été retrouvé.
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| NT-proBNP | ng/L | < 300 | exclusion rapide d'une insuffisance cardiaque aiguë (sensibilité 96,7 % chez l'obèse) | patient dyspnéique aux urgences | [B, étude diagnostique prospective] Kozhuharov 2022, PMID 35851710 (seuil « recommandé » rapporté) |
+| NT-proBNP | ng/L | > 450 | confirmation d'une insuffisance cardiaque aiguë | patient dyspnéique aux urgences, âge < 50 ans | [B, étude diagnostique prospective] PMID 35851710 |
+| NT-proBNP | ng/L | > 900 | confirmation d'une insuffisance cardiaque aiguë | patient dyspnéique aux urgences, âge 50-75 ans | [B, étude diagnostique prospective] PMID 35851710 |
+| NT-proBNP | ng/L | > 1800 | confirmation d'une insuffisance cardiaque aiguë | patient dyspnéique aux urgences, âge > 75 ans | [B, étude diagnostique prospective] PMID 35851710 |
+| NT-proBNP | ng/L | ≥ 825 (DFG ≥ 90) à ≥ 4608 (DFG < 30) | meilleur seuil pronostique de mortalité, croissant avec l'atteinte rénale | insuffisant cardiaque chronique (hors prévention) | [B, méta-analyse de données de patients] Aimo 2018, PMID 30416028 |
+| Troponine T ultra-sensible | ng/L | ≥ 13 (DFG ≥ 90) à ≥ 40 (DFG < 30) | meilleur seuil pronostique de mortalité, croissant avec l'atteinte rénale | insuffisant cardiaque chronique (hors prévention) | [B, méta-analyse de données de patients] PMID 30416028 |
+| NT-proBNP | ng/L | — | seuil de risque en prévention primaire (sujet sans maladie) | adulte sans maladie CV | non retrouvé [?] |
+| Troponine ultra-sensible | ng/L | — | 99e percentile (dépend du réactif, T vs I) | adulte | non retrouvé [?] |
 
 ## Ce que les chiffres prédisent
 | Question | Résultat | Preuve |
@@ -79,5 +93,6 @@ Essoufflement, douleur thoracique, palpitations, œdèmes, malaise : avis médic
 - PMID 26139583 — Ledwidge MT et al., Cost-effectiveness of natriuretic peptide-based screening and collaborative care: STOP-HF. *Eur J Heart Fail* 2015 (titre vérifié seulement).
 - PMID 30416028 — Aimo A et al., hs-TnT, NT-proBNP and GFR: multimarker strategy in chronic heart failure. *Int J Cardiol* 2018 (résumé relu ; patients insuffisants cardiaques).
 - PMID 17764210 — Balion C et al., Testing for BNP and NT-proBNP in the diagnosis and prognosis of heart failure. *Evid Rep Technol Assess* 2006 (résumé relu).
+- PMID 35851710 — Kozhuharov N et al., Clinical effect of obesity on NT-proBNP cut-off concentrations for the diagnosis of acute heart failure. *Eur J Heart Fail* 2022. doi:10.1002/ejhf.2618 (résumé relu).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

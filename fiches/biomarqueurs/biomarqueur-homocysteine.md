@@ -6,7 +6,7 @@ mesure: sang
 marqueurs: [homocysteine]
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-02
 sources_verifiees: partielle
 ---
 # Biomarqueur : homocystéine
@@ -24,6 +24,15 @@ Fiche « examen ». Statut B12/folates, formes de vitamines et supplémentation 
 - Acide aminé soufré intermédiaire du métabolisme de la méthionine ; remis en méthionine grâce à la B12 et aux folates, ou orienté vers la cystéine (vitamine B6). Un déficit en B12/folates fait monter l'homocystéine (voir la [fiche B12/folates](../actifs/vitamine-b12-et-folates.md), qui cite l'avis EFSA PMID 42109795).
 - Unité : µmol/L. Seuil de « hyperhomocystéinémie », valeurs de référence par méthode et âge, effet du jeûne et du délai de centrifugation du prélèvement : non vérifiés ici [?].
 - Rare maladie héréditaire (homocystinurie) : hors périmètre ; elle donne des taux très élevés et un tableau clinique spécifique, non sourcé ici [?].
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Unité usuelle : µmol/L. Aucun seuil d'hyperhomocystéinémie ni valeur de référence n'a pu être lu dans un résumé vérifié ce jour ; la seule valeur chiffrée lue est un écart (pas un seuil).
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| Homocystéine | µmol/L | — | seuil d'hyperhomocystéinémie | adulte | non retrouvé [?] |
+| Homocystéine | µmol/L | — | valeur de référence par méthode, âge et sexe | adulte | non retrouvé [?] |
+| Homocystéine | µmol/L | — | cible à atteindre par traitement | adulte | non retrouvé [?] ; les essais d'abaissement n'ont pas réduit infarctus ni mortalité [A] (PMID 28816346) |
 
 ## Ce que le chiffre prédit
 | Question | Résultat | Preuve |

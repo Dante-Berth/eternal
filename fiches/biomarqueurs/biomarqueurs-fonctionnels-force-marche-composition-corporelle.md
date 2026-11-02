@@ -6,7 +6,7 @@ mesure: fonctionnel
 marqueurs: []
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-02
 sources_verifiees: partielle
 ---
 # Biomarqueurs fonctionnels : force de préhension, vitesse de marche, DEXA
@@ -20,6 +20,24 @@ sources_verifiees: partielle
 ## Mécanismes
 - Ces tests intègrent muscle, système nerveux, cœur-poumons et état général : un marqueur global, sans mécanisme unique. Mécanisme causal non recherché [?].
 - La force est le critère central de la sarcopénie dans EWGSOP2, la masse musculaire sert à confirmer et la performance physique à juger la gravité [B, consensus] (PMID 30312372). Voir [Sarcopénie](../conditions/sarcopenie.md).
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Les définitions de la sarcopénie ne s'accordent pas (kappa 0,17 entre EWGSOP2 et SDOC) : un seuil dépend du consensus choisi et de la population.
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| Force de préhension (sarcopénie AWGS 2019) | kg | < 28 chez l'homme ; < 18 chez la femme | force musculaire basse | adultes asiatiques, contexte de consensus | [B, consensus] Chen 2020, PMID 32033882 |
+| Vitesse de marche sur 6 m (sarcopénie AWGS 2019) | m/s | < 1,0 | performance physique basse | adultes asiatiques | [B, consensus] Chen 2020, PMID 32033882 |
+| Short Physical Performance Battery (AWGS 2019) | points | ≤ 9 | performance physique basse | adultes asiatiques | [B, consensus] Chen 2020, PMID 32033882 |
+| Lever de chaise 5 fois (AWGS 2019) | secondes | ≥ 12 | performance physique basse | adultes asiatiques | [B, consensus] Chen 2020, PMID 32033882 |
+| Masse maigre appendiculaire par DXA, ajustée à la taille (AWGS 2019) | kg/m² | < 7,0 chez l'homme ; < 5,4 chez la femme | masse musculaire basse (le résumé indexé écrit « kg/min », coquille probable pour kg/m²) | adultes asiatiques | [B, consensus] Chen 2020, PMID 32033882 |
+| Masse maigre par impédancemétrie, ajustée à la taille (AWGS 2019) | kg/m² | < 7,0 chez l'homme ; < 5,7 chez la femme | masse musculaire basse (même coquille d'unité dans le résumé) | adultes asiatiques | [B, consensus] Chen 2020, PMID 32033882 |
+| Périmètre du mollet (dépistage AWGS 2019) | cm | < 34 chez l'homme ; < 33 chez la femme | dépistage de la sarcopénie | adultes asiatiques | [B, consensus] Chen 2020, PMID 32033882 |
+| Force de préhension (EWGSOP2, appliquée dans des cohortes d'hommes) | kg | < 27 | force basse | hommes blancs de 74 ans en moyenne, 4 cohortes | [B, méta-analyse de cohortes] Westbury 2023, PMID 36604970 |
+| Masse maigre appendiculaire, indice (EWGSOP2, appliquée dans des cohortes d'hommes) | kg/m² | < 7,0 | masse basse | hommes blancs de 74 ans en moyenne | [B, méta-analyse de cohortes] Westbury 2023, PMID 36604970 |
+| Préhension et vitesse de marche (SDOC, appliquée dans des cohortes d'hommes) | kg ; m/s | préhension < 35,5 ; vitesse < 0,8 (version modifiée : < 1,0) | sarcopénie selon SDOC ; accord faible avec EWGSOP2 (κ = 0,17) | hommes blancs de 74 ans en moyenne | [B, méta-analyse de cohortes] Westbury 2023, PMID 36604970 |
+| Seuils EWGSOP2 (femmes ; vitesse de marche ; force non appliquée aux hommes) | kg ; m/s | non retrouvé | le résumé du consensus annonce des seuils chiffrés sans les donner | adultes âgés | non retrouvé : valeurs absentes du résumé de Cruz-Jentoft 2019, PMID 30312372 [?] |
+| Masse grasse et maigre par DEXA (composition corporelle) | kg ou % | seuil de masse grasse ou de masse maigre « saine » : non retrouvé | aucune borne lue | adultes | non retrouvé : aucune source lue [?] |
 
 ## Traitements classés par niveau de preuve
 Le tableau classe les marqueurs.
@@ -74,5 +92,6 @@ Le tableau classe les marqueurs.
 - PMID 36270627, Slater GJ et al., Int J Sport Nutr Exerc Metab 2023, doi:10.1123/ijsnem.2022-0125 (résumé relu).
 - PMID 41662990, Oliver CJ et al., Clin Nutr ESPEN 2026, doi:10.1016/j.clnesp.2026.102959 (résumé relu).
 - Fiches liées : [Sarcopénie](../conditions/sarcopenie.md), [Ostéoporose](../conditions/osteoporose-et-densite-osseuse.md), [Bilans biologiques](../conditions/bilans-biologiques.md).
+- PMID 32033882, Chen LK et al., Asian Working Group for Sarcopenia 2019, J Am Med Dir Assoc 2020, doi:10.1016/j.jamda.2019.12.012 (résumé relu).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

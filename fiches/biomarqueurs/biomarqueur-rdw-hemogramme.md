@@ -6,7 +6,7 @@ mesure: sang
 marqueurs: [rdw]
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-10-17
+derniere_maj: 2026-11-02
 sources_verifiees: partielle
 ---
 # Biomarqueur : RDW (largeur de distribution des globules rouges)
@@ -22,6 +22,16 @@ Fiche « examen ». Le RDW est déjà sur la numération formule sanguine (NFS) 
 
 ## Mécanisme
 Le RDW mesure la variabilité de taille des globules rouges (anisocytose). Il monte quand l'érythropoïèse est perturbée. Exemple documenté : dans l'anémie de Biermer non traitée (26 patients), le RDW moyen est de 21,7 % contre 13,2 % chez les témoins, mais **31 % des patients avaient un RDW normal** : un RDW normal n'exclut donc pas une carence en B12 [B, série de cas] (PMID 3358371). Autres causes (fer, folates, inflammation, foie, reins) : non sourcées dans les résumés relus [?]. Il ne dit pas laquelle.
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Aucun seuil officiel de risque : la plage de référence dépend de l'analyseur et du laboratoire. Les bornes ci-dessous sont celles des études citées.
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| RDW | % | 12,5–14,5 | plage de référence citée dans l'étude | adultes > 40 ans, NHANES III | [B, cohorte] Katamreddy 2022, PMID 35229542 |
+| RDW | % | < 13 | catégorie de référence ; mortalité cardiovasculaire à 20 ans 1,3 % (risque ASCVD faible), 7,7 % (intermédiaire), 24,6 % (élevé) | adultes > 40 ans, NHANES III | [B, cohorte] Katamreddy 2022, PMID 35229542 |
+| RDW | % | > 14 | mortalité cardiovasculaire HR ajusté 2,79 (faible), 2,02 (intermédiaire), 1,18 (élevé) contre < 13 | adultes > 40 ans, NHANES III | [B, cohorte] Katamreddy 2022, PMID 35229542 |
+| RDW | % | 13,2 ± 1,1 | valeur moyenne des témoins ; moyenne 21,7 ± 9,1 dans l'anémie de Biermer non traitée, 31 % des patients avec RDW normal | 26 patients et témoins | [B, série de cas] Saxena 1988, PMID 3358371 |
+| RDW | % | seuil de risque pour la mortalité toutes causes | non retrouvé : aucune borne lue dans les résumés relus [?] | adulte | non retrouvé [?] |
 
 ## Ce que dit la preuve
 | Question | Résultat | Preuve |

@@ -6,7 +6,7 @@ mesure: sang
 marqueurs: [il6]
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-02
 sources_verifiees: partielle
 ---
 # Biomarqueur : interleukine-6 (IL-6)
@@ -22,6 +22,14 @@ Fiche « examen ». Voisine de [CRP / hs-CRP](biomarqueur-crp-hscrp.md) (la CRP 
 
 ## Mécanisme
 Cytokine produite par les cellules immunitaires, l'endothélium, les adipocytes et le muscle à l'effort. Elle déclenche la production hépatique de CRP et de fibrinogène (protéines de phase aiguë). Le récepteur de l'IL-6 (IL6R) relaie le signal ; un variant fonctionnel (Asp358Ala) augmente l'IL6R et l'IL-6 circulantes, et diminue la CRP de 7,5 % et le fibrinogène de 1,0 % par copie [A, génétique] (PMID 22421339). Cette logique de « randomisation mendélienne » rend l'IL-6 plus candidate à la causalité que la CRP.
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Aucun seuil validé en prévention ni plage de référence retrouvée : le moteur ne donne aucun statut à l'IL-6. Les associations d'études sont exprimées par écart-type de log-IL-6, pas par seuil.
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| IL-6 | pg/mL | 4,9 (médiane) | valeur médiane à l'inclusion de ZEUS, population à haut risque : description, pas cible | ASCVD + maladie rénale chronique + hs-CRP ≥ 2 mg/L | [B, protocole d'essai] Ridker 2026, PMID 41369941 |
+| IL-6 | écart-type de log-IL-6 | +1 écart-type | risque coronaire RR 1,25 (1,19–1,32) en méta-analyse ; HR 1,26 (1,08–1,46) après facteurs classiques (cohorte danoise) | adultes de cohortes prospectives | [A, méta-analyse] Kaptoge 2013, PMID 24026779 |
+| IL-6 | pg/mL | valeurs usuelles / seuil d'action | non retrouvé : aucune plage lue [?] | adulte | non retrouvé [?] |
 
 ## Ce que dit la preuve
 | Question | Résultat | Preuve |

@@ -6,7 +6,7 @@ mesure: sang
 marqueurs: [fibrinogene, vs]
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-02
 sources_verifiees: partielle
 ---
 # Biomarqueurs : fibrinogène et vitesse de sédimentation (VS)
@@ -24,6 +24,15 @@ Fiche « examen ». Comparaison avec [CRP / hs-CRP](biomarqueur-crp-hscrp.md) et
 ## Mécanisme
 Le fibrinogène est une protéine de coagulation (précurseur de la fibrine) et de phase aiguë, fabriquée par le foie sous l'effet de l'IL-6, comme la CRP. Il monte avec l'inflammation, le tabac, l'obésité et l'âge. Il est à la fois marqueur d'inflammation et facteur de la coagulation et de la viscosité sanguine : l'association avec le risque ne dit pas lequel de ces rôles compte. Une variante génétique du récepteur de l'IL-6 qui réduit le risque coronaire n'abaisse le fibrinogène que de 1,0 % par copie, contre 7,5 % pour la CRP [A, génétique] (PMID 22421339).
 La VS (vitesse de sédimentation des globules rouges) dépend surtout du fibrinogène et des immunoglobulines, et aussi de l'hématocrite et de l'âge (mécanisme classique, non sourcé ici [?]).
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Aucun seuil d'action : l'association du fibrinogène avec le risque est log-linéaire, sans seuil. Valeur de référence et seuils de la VS non lus.
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| Fibrinogène | g/L | +1 g/L (usuel) | CHD HR 2,42 (2,24–2,60), AVC HR 2,06 (1,83–2,33), mortalité non vasculaire HR 2,03 (1,90–2,18) ; environ 1,8 après facteurs classiques ; pas de seuil dans la plage étudiée | adultes sans maladie connue, 40 ans et plus | [A, méta-analyse] Danesh 2005, PMID 16219884 |
+| Fibrinogène | g/L | 3,01 (moyenne géométrique) | valeur moyenne de la cohorte, sans association avec les événements coronaires ni l'AVC | adultes chinois de 30 à 79 ans | [B, cas-témoins nichés] Karim 2020, PMID 32221345 |
+| Fibrinogène | g/L | plage de référence, seuil haut | non retrouvé : aucune borne lue [?] | adulte | non retrouvé [?] |
+| VS | mm/h | valeur de référence, seuil haut (selon âge et sexe) | non retrouvé : aucune source lue [?] | adulte | non retrouvé [?] |
 
 ## Ce que dit la preuve
 | Question | Résultat | Preuve |

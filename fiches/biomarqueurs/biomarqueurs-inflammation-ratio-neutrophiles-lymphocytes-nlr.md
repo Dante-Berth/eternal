@@ -6,7 +6,7 @@ mesure: sang
 marqueurs: [nlr]
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-02
 sources_verifiees: partielle
 ---
 # Biomarqueurs d'inflammation : ratio neutrophiles/lymphocytes (NLR) et indices dérivés de la NFS
@@ -25,6 +25,17 @@ Fiche « examen ». Le NLR se calcule sur une numération formule sanguine (NFS)
 NLR = neutrophiles absolus / lymphocytes absolus. Les neutrophiles montent avec le stress et l'inflammation, les lymphocytes baissent (stress, corticoïdes, infection sévère). Indices dérivés calculés sur la même NFS :
 - **PLR** (plaquettes/lymphocytes) et **SII** (neutrophiles × plaquettes / lymphocytes) : valeurs de référence Rotterdam PLR 120 (61–239), SII 459 (189–1 168) ; le PLR et le SII sont plus hauts chez la femme [B] (PMID 30002404).
 - Les variantes avec albumine, triglycérides, etc. (ex. TyG-NLR, albumine-NLR) se multiplient : dans NHANES 2001-2018 (15 388 sujets), le quartile le plus élevé de TyG × NLR est associé à +63 % de mortalité toutes causes, alors que le TyG seul n'est pas associé à la mortalité [B, cohorte] (PMID 39720246). Un indice composite qui « marche » dans une base épidémiologique n'est pas pour autant meilleur que ses composantes prises séparément : non comparé dans cette fiche [?].
+
+## Valeurs, unités et seuils (avec la source de chaque seuil)
+Le NLR est un rapport sans unité. Aucun seuil de décision universel n'est publié ; les bornes ci-dessous sont des intervalles de référence ou des catégories d'analyse, pas des seuils d'action. Les PLR et SII dérivés sont dans la section « Ce que c'est ».
+
+| Marqueur | Unité | Borne | Signification | Population | Source |
+|---|---|---|---|---|---|
+| NLR | sans unité | 0,83–3,92 (moyenne 1,76) | intervalle de référence à 95 % | ≥ 45 ans, Pays-Bas (Rotterdam, n = 8 711) | [B, cohorte] Fest 2018, PMID 30002404 |
+| NLR | sans unité | 0,74–4,94 | intervalle de référence à 95 % (CRP < 8 mg/L) | 18–75 ans, médecine générale, Danemark | [B, registre] Christiansen 2019, PMID 30638080 |
+| NLR | sans unité | 0,89–8,80 | intervalle de référence à 95 % (CRP < 8 mg/L) | > 76 ans, médecine générale, Danemark | [B, registre] PMID 30638080 |
+| NLR | sans unité | > 4,5 (vs < 1,5) | catégorie la plus haute de l'analyse : HR ajusté de mort coronaire 2,68 (1,07–6,72) ; catégories d'analyse, pas un seuil d'action | 30–79 ans sans maladie coronaire, États-Unis (NHANES III) | [B, post hoc] Shah 2014, PMID 24388541 |
+| NLR | sans unité | — | seuil de décision clinique universel | adulte | non retrouvé [?] |
 
 ## Ce que dit la preuve
 | Question | Résultat | Preuve |
