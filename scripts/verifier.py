@@ -30,6 +30,13 @@ CLES_TYPE = {
     "biomarqueur": ["mesure", "marqueurs"],
 }
 MARQUEURS = json.load(open(os.path.join(RACINE, "donnees", "marqueurs.json"), encoding="utf-8"))["marqueurs"]
+def _json_optionnel(nom):
+    chemin = os.path.join(RACINE, "donnees", nom)
+    return json.load(open(chemin, encoding="utf-8")) if os.path.exists(chemin) else {}
+
+
+HABITUDES = _json_optionnel("habitudes.json").get("habitudes", [])
+INTERACTIONS = _json_optionnel("interactions.json")
 CIBLES = set(VOCAB["cibles"])
 ENUMS = {k: set(VOCAB[k]) for k in ("type", "famille", "mesure", "preuve_globale", "sources_verifiees", "statut_fr")}
 DOSSIER_TYPE = {"conditions": "condition", "biomarqueurs": "biomarqueur", "actifs": "actif",
@@ -165,6 +172,66 @@ def verifier_marqueurs(fiches_fm):
     return erreurs
 
 
+STATUTS_INTERACTION = {"documente", "plausible", "non_demontre", "aucune_donnee"}
+MECANISMES = {"pharmacocinetique", "pharmacodynamique", "additif", "chimique", "inconnu"}
+GRAVITES = {"inconnue", "mineure", "moderee", "majeure"}
+SLUG = r"[a-z0-9]+(-[a-z0-9]+)*"
+
+
+def verifier_interactions(fiches_fm, tous_pmid):
+    """donnees/habitudes.json et donnees/interactions.json : références existantes, statuts permis, sources réelles."""
+    erreurs, hab_ids = [], set()
+    for h in HABITUDES:
+        hid = h.get("id", "")
+        if not re.fullmatch(SLUG, hid) or hid in hab_ids:
+            erreurs.append(f"habitudes.json : identifiant invalide ou en double '{hid}'")
+        hab_ids.add(hid)
+        if not h.get("nom"):
+            erreurs.append(f"habitudes.json : {hid} : 'nom' absent")
+        if h.get("fiche") and h["fiche"] not in fiches_fm:
+            erreurs.append(f"habitudes.json : {hid} : fiche '{h['fiche']}' introuvable")
+    substances = INTERACTIONS.get("substances", {})
+    for sid, s in substances.items():
+        if not re.fullmatch(SLUG, sid) or not s.get("nom"):
+            erreurs.append(f"interactions.json : substance '{sid}' invalide")
+        for inclus in s.get("inclut", []):
+            if inclus not in substances:
+                erreurs.append(f"interactions.json : substance '{sid}' inclut '{inclus}' inconnue")
+    vus = set()
+    for x in INTERACTIONS.get("interactions", []):
+        iid = x.get("id", "")
+        if iid in vus or not re.fullmatch(SLUG + "(--" + SLUG + ")?", iid):
+            erreurs.append(f"interactions.json : identifiant invalide ou en double '{iid}'")
+        vus.add(iid)
+        for cote in ("a", "b"):
+            ref = x.get(cote, {})
+            if len(ref) != 1 or next(iter(ref), None) not in ("fiche", "substance", "habitude"):
+                erreurs.append(f"interactions.json : {iid} : côté {cote} doit avoir exactement une clé fiche, substance ou habitude")
+                continue
+            genre, cible = next(iter(ref.items()))
+            existe = {"fiche": cible in fiches_fm, "substance": cible in substances, "habitude": cible in hab_ids}[genre]
+            if not existe:
+                erreurs.append(f"interactions.json : {iid} : {genre} '{cible}' introuvable")
+        for cle, permis in (("statut", STATUTS_INTERACTION), ("mecanisme", MECANISMES), ("gravite", GRAVITES),
+                            ("preuve", set(VOCAB["preuve_globale"]))):
+            if x.get(cle) not in permis:
+                erreurs.append(f"interactions.json : {iid} : {cle} = '{x.get(cle)}' hors liste")
+        if not x.get("effet"):
+            erreurs.append(f"interactions.json : {iid} : 'effet' absent")
+        sources = x.get("sources", [])
+        if x.get("statut") in ("documente", "plausible", "non_demontre") and not sources:
+            erreurs.append(f"interactions.json : {iid} : statut {x.get('statut')} sans source")
+        for s in sources:
+            if "pmid" in s:
+                if s["pmid"] not in tous_pmid:
+                    erreurs.append(f"interactions.json : {iid} : PMID {s['pmid']} absent de toutes les fiches (l'ajouter d'abord à la fiche, vérifié)")
+            elif not s.get("texte"):
+                erreurs.append(f"interactions.json : {iid} : source sans pmid ni texte")
+        if x.get("conduite") and not any("texte" in s for s in sources):
+            erreurs.append(f"interactions.json : {iid} : conduite sans texte officiel en source")
+    return erreurs
+
+
 def main():
     erreurs, avert, dette, cibles = [], [], [], defaultdict(int)
     textes = {c: open(os.path.join(RACINE, c), encoding="utf-8").read() for c in fichiers_md()}
@@ -249,6 +316,7 @@ def main():
             erreurs.append(f"identifiant {nom[:-3]} en double : {', '.join(cs)}")
 
     erreurs += verifier_marqueurs(fiches_fm)
+    erreurs += verifier_interactions(fiches_fm, tous_pmid)
     for e in erreurs:
         print("ERREUR", e)
     for a in avert:

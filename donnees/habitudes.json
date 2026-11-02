@@ -1,0 +1,12 @@
+{
+  "_doc": "Habitudes (aliments, boissons, mode de vie) que la personne peut déclarer. `fiche` : fiche de la bibliothèque qui en parle, ou null. Une habitude n'a d'intérêt pour le moteur que si une interaction de interactions.json la vise : les habitudes sans interaction écrite sont déclarables mais ne produisent aucune alerte.",
+  "schema_version": 1,
+  "habitudes": [
+    {"id": "vitamine-k-alimentaire", "nom": "Apport alimentaire en vitamine K (légumes verts à feuilles, choux, huiles)", "fiche": "legumes-verts-a-feuilles"},
+    {"id": "pamplemousse", "nom": "Pamplemousse et jus de pamplemousse", "fiche": null},
+    {"id": "alcool", "nom": "Alcool", "fiche": null},
+    {"id": "tabac", "nom": "Tabac", "fiche": null},
+    {"id": "cafe", "nom": "Café et caféine", "fiche": "cafeine"},
+    {"id": "the", "nom": "Thé", "fiche": "the-et-sante"}
+  ]
+}
