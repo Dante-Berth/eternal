@@ -22,6 +22,8 @@ Périmètre : ce qui est proposé pour « ralentir le vieillissement ». Règle 
 
 ## Actifs
 - [Metformine (usage longévité)](../../fiches/actifs/metformine.md)
+- [Acarbose (usage longévité)](../../fiches/actifs/acarbose.md)
+- [Inhibiteurs du SGLT2 (empagliflozine, dapagliflozine) hors indication diabète](../../fiches/actifs/sglt2-inhibiteurs.md)
 - [Rapamycine (sirolimus)](../../fiches/actifs/rapamycine.md)
 - [NMN, nicotinamide riboside et NAD+](../../fiches/actifs/nmn-et-nad.md)
 - [Urolithine A](../../fiches/actifs/urolithine-a.md)

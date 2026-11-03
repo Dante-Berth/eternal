@@ -69,7 +69,7 @@ Les deux essais d'obésité et l'essai SELECT sont financés par les fabricants 
 ## Produits notables
 Aucune fiche produit : médicaments sur ordonnance, à discuter avec un médecin. Pour la version non autorisée vendue en ligne, voir [rétatrutide](retatrutide.md).
 
-Voir aussi : [Glycémie et prédiabète](../conditions/glycemie-et-prediabete.md).
+Voir aussi : [Glycémie et prédiabète](../conditions/glycemie-et-prediabete.md), [inhibiteurs du SGLT2](sglt2-inhibiteurs.md), [acarbose](acarbose.md) (autres médicaments cardiométaboliques candidats « longévité »).
 
 Fiches « examen » liées : [poids, IMC, tour de taille](../biomarqueurs/biomarqueur-poids-imc-tour-de-taille.md)
 
