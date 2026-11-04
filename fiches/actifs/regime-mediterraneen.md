@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [coeur-metabolisme, cerveau, longevite, prevention]
 preuve_globale: B
 statut_fr: aliment
-derniere_maj: 2026-10-23
+derniere_maj: 2026-11-04
 sources_verifiees: partielle
 ---
 # Régime méditerranéen
@@ -16,6 +16,7 @@ sources_verifiees: partielle
 - **Après un événement cardiovasculaire (prévention secondaire)** : cohortes, mortalité toutes causes HR 0,71-0,74 pour l'adhésion maximale ; un seul sous-groupe d'essais randomisés suggère un bénéfice (mortalité CV RR 0,40 ; 0,19-0,83), avec 52 % de cohortes à risque de biais élevé [B] (PMID 42134945, PMID 42463337).
 - **Diabète de type 2** : prévention, HR 0,92 (0,90-0,94) par augmentation d'adhésion, certitude modérée, cohortes (24 études, 991 878 personnes) ; l'unique essai inclus HR 0,75 (0,56-1,01), non significatif [B] (PMID 41241045).
 - **Cognition et dépression** : associations de cohortes, hétérogènes ; très peu d'essais [B] (PMID 39797935, PMID 41259881, PMID 38219230). Aucune preuve qu'un régime change l'évolution d'une démence installée [?].
+- **Cancer** : méta-analyse de 126 études de cohorte, > 8 millions de personnes, adhésion associée à une mortalité par cancer plus faible (RR 0,97) et à un risque réduit de plusieurs cancers digestifs et ORL (tête et cou, cavité orale, estomac, foie, colorectal), certitude modérée, pas d'essai randomisé [B] (PMID 42044540).
 - **Ce n'est pas un aliment ni un supplément** : l'effet, s'il existe, est celui d'un ensemble (huile d'olive vierge extra, noix, légumineuses, légumes, poisson) ; on ne sait pas quelle partie porte le bénéfice [?].
 
 ## Mécanisme
@@ -45,7 +46,8 @@ Hypothèses non tranchées. Dans PREDIMED, une signature de métabolites urinair
 | Polyarthrite rhumatoïde | cohorte UK Biobank 117 341 : HR 0,713 (0,580-0,876) pour le quartile le plus élevé ; méta-analyse de 6 études OR 0,838 | [B] (PMID 40335749) |
 | Os (PREDIMED-Plus : Méditerranéen hypocalorique + activité physique vs Méditerranéen libre, 3 ans, 924 personnes) | densité lombaire préservée chez les femmes, pas chez les hommes ; contenu minéral total et prévalence de faible DMO inchangés ; l'effet du régime seul n'est pas isolé | [B, ECR secondaire] (PMID 40198072) |
 | Fragilité (PREDIMED-Plus, transversal, 6 874 personnes) | adhésion maximale, pré-fragilité OR 0,705 ; fragilité OR 0,479 non significatif (p = 0,097) | [B, transversal] (PMID 41411872) |
-| Cancer, longévité, perte de poids durable | non recherchés dans cette fiche | [?] |
+| Cancer, prévention primaire | 126 études, > 8 M personnes : mortalité par cancer RR 0,97 (0,96-0,99) par point d'adhésion ; cancers tête et cou RR 0,88, cavité orale 0,83, estomac 0,93, foie/vésicule biliaire 0,94, colorectal 0,95, vessie 0,96, sein 0,95 ; certitude modérée (NUTRIGRADE) ; cohortes, pas d'essai randomisé | [B] (PMID 42044540) |
+| Longévité, perte de poids durable | non recherchés dans cette fiche | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
 - **Dans PREDIMED, le bras « huile d'olive » recevait de l'huile vierge extra gratuite et le bras « noix » des noix mélangées** ; le groupe témoin recevait un conseil de réduire les graisses et de petits cadeaux non alimentaires (PMID 29897866). Les quantités journalières exactes ne sont pas dans le résumé [?].
@@ -75,7 +77,7 @@ Hypothèses non tranchées. Dans PREDIMED, une signature de métabolites urinair
 - **« Prouvé par un grand essai »** : l'essai fondateur a été retiré en 2018 puis republié avec des analyses corrigées ; les conclusions ont survécu, mais avec un niveau de preuve inférieur à celui d'un essai propre [B] (PMID 29897866, PMID 23432189).
 - **« Le vin rouge est bon pour le cœur »** : composante contestée ; essai en cours (PMID 41208411) [?].
 - **« Plus de pâtes, pizza et fromage »** : le modèle étudié repose sur des végétaux peu transformés, des légumineuses, des noix, de l'huile vierge extra ; les plats « italiens » industriels ne sont pas le régime testé [B, revue] (PMID 41208411).
-- **« Il protège de tout (cancer, Alzheimer, vieillissement) »** : résultats cognitifs hétérogènes (Alzheimer 0,70 dans une méta-analyse, OR 0,92 dans une autre, aucune association avec la démence ou la progression du trouble léger dans la seconde) [B] (PMID 39797935, PMID 41259881) ; cancer et longévité non recherchés [?].
+- **« Il protège de tout (cancer, Alzheimer, vieillissement) »** : résultats cognitifs hétérogènes (Alzheimer 0,70 dans une méta-analyse, OR 0,92 dans une autre, aucune association avec la démence ou la progression du trouble léger dans la seconde) [B] (PMID 39797935, PMID 41259881) ; pour le cancer, l'association est réelle mais modeste (mortalité RR 0,97, cohortes) et ne concerne pas tous les cancers [B] (PMID 42044540) ; longévité non recherchée [?].
 - **« Ça fait maigrir »** : l'effet de poids de la version libre n'a pas été relu ici ; la version hypocalorique avec activité physique est un autre traitement (PMID 40198072) [?].
 - **« Compléter avec de l'huile de poisson revient au même »** : les gélules d'oméga-3 ne reproduisent pas le bénéfice des cohortes (voir [poissons gras](poissons-gras-omega-3-et-mercure.md)).
 
@@ -105,6 +107,7 @@ Voir aussi : [alimentation, synthèse transversale](alimentation.md), [alimentat
 - PMID 41408634 — Domínguez-López et al., *BMC Med* 2025. doi:10.1186/s12916-025-04587-w
 - PMID 40344371 — Hernando-Redondo J et al., *Mol Nutr Food Res* 2025. doi:10.1002/mnfr.70050
 - PMID 41208411 — Barbería-Latasa M, Martínez-González MA, *Cardiovasc Res* 2025. doi:10.1093/cvr/cvaf218
+- PMID 42044540 — Brunello A et al., *Nutrition* 2026. doi:10.1016/j.nut.2026.113131
 - Règlement (UE) n° 1169/2011, annexe II (EUR-Lex, consulté le 2026-10-14).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
