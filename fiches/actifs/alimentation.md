@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [coeur-metabolisme, cerveau, peau, longevite]
 preuve_globale: B
 statut_fr: aliment
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-04
 sources_verifiees: partielle
 ---
 # Alimentation : synthèse transversale
@@ -27,6 +27,7 @@ Quatre fiches détaillent l'alimentation par objectif : [cerveau](alimentation-c
 | Cacao riche en flavanols | [A] effet net à ≥ 500 mg de flavanols/j et ≥ 8 sem. (PMID 42641106) | [B] deux petits essais contradictoires sur la photoprotection (PMID 19735513, 24970388) | — | — |
 | Alcool | [B] léger-modéré RR 0,88, fort RR 1,18 pour la démence ; observationnel (PMID 41376207) | [B] associé au vieillissement prématuré (PMID 42145807) | [B] plus de chute (PMID 40836838) | — |
 | Ultra-transformés, sucre | [B] démence HR 1,58, quintile 5 vs 1 (PMID 42233196) | [C] dégâts du sucre surtout précliniques | [B] boissons sucrées et chute (PMID 40836838) | — |
+| Ultra-transformés, toutes causes confondues | [B] 51 cohortes, 8 819 894 adultes : mortalité toutes causes HR 1,18 (1,10-1,26), dose-réponse +100 g/j → HR 1,03 (1,02-1,05) ; même association pour maladies CV, cancer, obésité, diabète, dépression, maladies digestives ; preuve faible à modérée, observationnelle (PMID 42773062) | [B] même source, pas de résultat cutané isolé | [B] même source, pas de résultat capillaire isolé | [B] même source, pas de résultat sportif isolé |
 | Poissons gras, oméga-3 | voir [oméga-3](omega-3.md) | [?] rides | [B] un seul essai repéré, industriel | [A, contradictoire] |
 
 ## Régime méditerranéen, jeûne, restriction, protéines : état des preuves
@@ -85,5 +86,6 @@ Voir aussi : [Tension artérielle](../conditions/tension-arterielle.md) · [ApoB
 - PMID 41376207 — Zhang et al., *Intern Med J* 2025 (alcool et démence). doi:10.1111/imj.70288
 - PMID 42233196 — Lee et al., *Am J Public Health* 2026 (ultra-transformés et démence). doi:10.2105/AJPH.2026.308505
 - PMID 29897866 — Estruch et al., *N Engl J Med* 2018 (PREDIMED, publication corrigée). doi:10.1056/NEJMoa1800389
+- PMID 42773062 — Liu X. et al., *Fam Med Community Health* 2026 (ultra-transformés, 51 cohortes, 8,8 M adultes, dose-réponse). doi:10.1136/fmch-2026-003925
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
