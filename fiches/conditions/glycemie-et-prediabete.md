@@ -4,16 +4,18 @@ type: condition
 cibles: [coeur-metabolisme]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-13
+derniere_maj: 2026-11-04
 sources_verifiees: partielle
 ---
 # Glycémie et prédiabète
 
 ## TL;DR
 - Prédiabète (ADA 2026) : glycémie à jeun 100-125 mg/dL, glycémie à 2 h d'une charge de 75 g de glucose 140-199 mg/dL, ou HbA1c 5,7-6,4 %. Une fois confirmé, il ne se traite pas par des compléments : la seule intervention prouvée est le mode de vie, la metformine venant en second.
-- Mode de vie intensif (DPP) : -58 % de diabète à 2,8 ans contre -31 % pour la metformine ; à 15 ans, -27 % (HR 0,73) contre -18 % (HR 0,82) [B, ECR unique n=3150 et suivi observationnel]. L'effet s'érode, il ne se « verrouille » pas (PMID 19878986, 26377054).
+- Mode de vie intensif (DPP) : -58 % de diabète à 2,8 ans contre -31 % pour la metformine ; à 15 ans, -27 % (HR 0,73) contre -18 % (HR 0,82) [B, ECR unique n=3150 et suivi observationnel]. L'effet s'érode, il ne se « verrouille » pas (PMID 19878986, 26377054). Le mode de vie marche surtout sur l'intolérance au glucose (IGT) : méta-analyse de 27 ECR stratifiés par phénotype, RR 0,69 en IGT isolée et 0,56 en IFG+IGT combinés, mais pas d'effet net sur l'IFG isolée seule (RR 0,85, non significatif) [A, populations mêlées] (PMID 39643008).
+- Agonistes du GLP-1 chez l'obèse prédiabétique : le sémaglutide ramène 81 % des participants à la normoglycémie contre 14 % sous placebo en 52 semaines (STEP 10, PMID 39089293) [B, ECR unique n=207, financé par Novo Nordisk] ; une méta-analyse de 8 ECR confirme l'effet du sémaglutide et du liraglutide (OR global 4,62) mais la juge de **faible certitude** (PMID 41398448) [A, faible certitude]. Non testé : la prévention du diabète à long terme après arrêt, et l'effet chez le prédiabétique de poids normal.
 - Cochrane : metformine vs mode de vie intensif, pas de différence démontrée (RR 0,80, IC 0,47-1,37) ; vs conseils usuels, RR 0,50 [A, certitude modérée]. Aucune donnée sur la mortalité ni les complications (PMID 31794067).
 - CGM chez le non-diabétique, « pics glycémiques », vinaigre, cannelle, berbérine : aucun essai ne mesure l'incidence du diabète ou un événement clinique chez le prédiabétique [?]. Cannelle et berbérine ont de petits ECR de 12 semaines chez des prédiabétiques (n=18 à 54) sur la glycémie ; la plupart des méta-analyses portent sur des diabétiques de type 2 ; le vinaigre n'a pas d'ECR prédiabète trouvé.
+- Agoniste du GLP-1 (sémaglutide) chez l'obèse prédiabétique : 81 % de retour à la normoglycémie à 1 an contre 14 % sous placebo [B, ECR unique n=207, financé par Novo Nordisk] (PMID 39089293) ; une méta-analyse de 8 ECR confirme l'effet mais le juge de faible certitude [A, faible certitude] (PMID 41398448). Le mode de vie, lui, agit surtout sur l'intolérance au glucose (IGT), pas sur l'hyperglycémie à jeun isolée (PMID 39643008) [A].
 - Le prédiabète n'est pas une fatalité : le retour à une glycémie normale est associé à -68 % de diabète incident (HR 0,32) [B, méta-analyse de cohortes], sans bénéfice net démontré sur le risque cardiovasculaire (PMID 41881867).
 
 ## Mécanismes
@@ -41,6 +43,7 @@ Seuils ADA (Standards of Care 2026, section 2, texte intégral PMC lu le 2026-10
 | Metformine | Réduit la production hépatique de glucose | [A, certitude modérée] vs placebo/conseils : RR 0,50 ; vs mode de vie intensif : pas de différence (PMID 31794067) | médicament sur ordonnance (liste I, remboursé à 65 %) ; l'indication de l'AMM est le diabète de type 2 (« en particulier en cas de surcharge pondérale » quand régime et exercice ne suffisent pas), le prédiabète n'y figure pas : usage hors AMM (BDPM, GLUCOPHAGE 850 mg, consulté le 2026-10-13) | non relevé |
 | Pioglitazone | Insulino-sensibilisateur | [A, faible certitude] RR 0,40 vs placebo (6 études) (PMID 33210751) | médicament sur ordonnance ; indication européenne : diabète de type 2 en 2e ou 3e intention, pas de prédiabète ; contre-indiqué en cas d'insuffisance cardiaque (antécédent compris), d'insuffisance hépatique ou de cancer de la vessie (RCP européen Actos, EMA, texte mis à jour 08/2023, lu le 2026-10-13 ; BDPM non atteinte) | non relevé |
 | Tirzepatide (agoniste GIP/GLP-1) | Perte de poids | [B, ECR unique n=1032 prédiabétiques avec obésité, sous-groupe d'un ECR n=2539] sur 176 semaines : diabète 1,3 % vs 13,3 % sous placebo (HR 0,07) ; poids -12,3 à -19,7 % vs -1,3 % ; financé par Lilly (PMID 39536238). Autres GLP-1 : voir [sémaglutide et GLP-1](../actifs/semaglutide-et-glp1.md) | médicament sur ordonnance ; AMM européenne « contrôle du poids » (IMC ≥ 30, ou ≥ 27 avec une comorbidité dont le prédiabète), pas d'indication « prédiabète » seule ; Mounjaro affiché remboursé à 65 % sur la BDPM, conditions non relues (RCP Mounjaro, EMA, et BDPM, consultés le 2026-10-13) | voir la fiche |
+| Sémaglutide (agoniste GLP-1) | Perte de poids, ralentissement de la vidange gastrique | [B, ECR unique n=207 obésité + prédiabète, financé par Novo Nordisk] STEP 10, 52 semaines + 28 semaines sans traitement : retour à la normoglycémie 81 % (103/127) vs 14 % (9/64) sous placebo (OR 19,8 ; IC 8,7-45,2) ; poids -13,9 % vs -2,7 % (PMID 39089293). Méta-analyse de 8 ECR (14 564 participants, tous en obésité) : sémaglutide et liraglutide normalisent la glycémie vs placebo (OR global 4,62 ; IC 2,85-7,49), pas l'exénatide ; certitude globale **faible**, forte hétérogénéité (I² 92 %) [A, faible certitude] (PMID 41398448) | médicament sur ordonnance ; AMM « contrôle du poids », pas d'indication « prédiabète » seule (voir tirzepatide ci-dessus et [sémaglutide et GLP-1](../actifs/semaglutide-et-glp1.md)) | voir la fiche |
 | Vinaigre de cidre, cannelle, berbérine | Allégués : ralentissement de la vidange, insulino-sensibilisation | Surtout des essais chez le diabétique de type 2 ; petits ECR prédiabète pour cannelle et berbérine, aucun trouvé pour le vinaigre (voir ci-dessous) | cannelle et berbérine : compléments alimentaires, aucune allégation de santé autorisée pour la berbérine (ANSES) ; vinaigre : aliment, statut non sourcé [?] | non relevé |
 
 ### Mode de vie : DPP et Da Qing
@@ -109,6 +112,7 @@ La plupart des méta-analyses trouvées portent sur des **diabétiques de type 2
 
 ## Ce que peu de gens savent (sourcé uniquement)
 - Dans Da Qing, l'effet du mode de vie est aussi marqué chez les personnes dont la glycémie à jeun est normale (< 100 mg/dL), avec un retard de 6,41 ans de l'apparition du diabète, contre 2,21 ans si la glycémie à jeun est ≥ 100 mg/dL (PMID 34212465) [B, analyse post hoc].
+- Le mode de vie ne marche pas pareil selon le type de prédiabète : il réduit bien le diabète en cas d'intolérance au glucose (glycémie à 2 h anormale, RR 0,69 seule ou 0,56 combinée à une glycémie à jeun anormale), mais pas de façon significative en cas d'hyperglycémie à jeun isolée (RR 0,85) ; une glycémie à jeun seule anormale pourrait avoir besoin d'une approche différente, non précisée par la méta-analyse (PMID 39643008) [A, populations mêlées].
 - Chez les femmes sans antécédent de diabète gestationnel, la metformine n'a pas réduit le diabète en 10 ans de DPPOS alors que le mode de vie l'a réduit de 30 % (PMID 25706240) [B, sous-groupe].
 - Les revues sur le CGM chez le non-diabétique concluent toutes à des données rares ; l'ADA 2026 dit que les preuves ne soutiennent pas son usage pour le dépistage (PMID 41358893, 41246623).
 
@@ -156,6 +160,9 @@ Fiches « examen » liées : [glycémie à jeun et HGPO](../biomarqueurs/biomarq
 - PMID 24731674 — Li G et al., Da Qing, 23 ans, *Lancet Diabetes Endocrinol* 2014. doi:10.1016/S2213-8587(14)70057-9 (résumé relu).
 - PMID 31036503 — Gong Q et al., Da Qing, 30 ans, *Lancet Diabetes Endocrinol* 2019. doi:10.1016/S2213-8587(19)30093-2 (résumé relu).
 - PMID 39536238 — Jastreboff AM et al., tirzepatide, obésité et prédiabète sur 3 ans (SURMOUNT-1), *N Engl J Med* 2025. doi:10.1056/NEJMoa2410819 (résumé relu).
+- PMID 39089293 — McGowan BM et al., sémaglutide 2,4 mg, obésité et prédiabète (STEP 10), *Lancet Diabetes Endocrinol* 2024. doi:10.1016/S2213-8587(24)00182-7 (résumé relu ; financement Novo Nordisk).
+- PMID 41398448 — Tsironikos GI et al., agonistes du GLP-1 et retour à la normoglycémie dans le prédiabète, méta-analyse, *Diabetes Metab Res Rev* 2026. doi:10.1002/dmrr.70114 (résumé relu).
+- PMID 39643008 — Rong J et al., mode de vie selon le phénotype de prédiabète (IFG/IGT), méta-analyse, *Diabetes Res Clin Pract* 2025. doi:10.1016/j.diabres.2024.111939 (résumé relu).
 - PMID 19502543 — Lin HJ et al., glycémie postprandiale et mortalité cardiovasculaire chez le non-diabétique, *Diabetes Care* 2009. doi:10.2337/dc08-2337 (résumé relu).
 - PMID 40538565 — Ma Y et al., CGM temps réel et éducation chez le prédiabétique, *Diabetes Metab Syndr Obes* 2025. doi:10.2147/DMSO.S511187 (résumé relu).
 - PMID 40362826 — Basiri R et al., nutrition individualisée et CGM, prédiabète, *Nutrients* 2025. doi:10.3390/nu17091507 (résumé relu).
