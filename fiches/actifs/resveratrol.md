@@ -74,7 +74,7 @@ Aucune fiche produit. Voir aussi [NMN et NAD+](nmn-et-nad.md) (même logique « 
 - PMID 23185430, Gertz M et al., « A molecular mechanism for direct sirtuin activation by resveratrol », 2012 (titre seul relu).
 - PMID 22750234, Planas JM et al., biodisponibilité du trans-resvératrol et transporteurs ABC, 2012 (résumé relu).
 - PMID 22055504, Timmers S et al., 30 jours de resvératrol chez hommes obèses, 2011 (résumé relu).
-- PMID 33480264, Delpino FM, Figueiredo LM, « Resveratrol supplementation and type 2 diabetes: a systematic review and meta-analysis », 2022 (résumé relu).
+- PMID 33480264, Delpino FM, Figueiredo LM, « Resveratrol supplementation and type 2 diabetes: a systematic review and meta-analysis », Crit Rev Food Sci Nutr 2021 (résumé relu).
 - PMID 31978258, Jeyaraman MM et al., « Resveratrol for adults with type 2 diabetes mellitus », Cochrane 2020 (résumé relu).
 - PMID 40842160, Lahouti M et al., méta-analyse indices anthropométriques, 2025 (résumé relu).
 - PMID 23878368, Gliemann L et al., « Resveratrol blunts the positive effects of exercise training on cardiovascular health in aged men », 2013 (résumé relu).
