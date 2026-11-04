@@ -13,7 +13,7 @@ sources_verifiees: partielle
 - **Les montres détectent bien la fibrillation atriale (FA)** : sensibilité 95 %, spécificité 97 % sur 26 études et 17 349 patients, Apple Watch 94 % / 97 % [A, hétérogénéité très élevée, I² 71 à 99 %] (PMID 41182224).
 - **Détecter n'est pas prévenir un AVC.** Les deux grands essais randomisés de dépistage par ECG prolongé ou enregistreur implantable n'ont pas montré de baisse nette des AVC : LOOP (enregistreur implantable, 6 004 sujets, AVC HR 0,80, IC 0,61-1,05, NS) [B, ECR unique n=6 004] (PMID 34469766) ; GUARD-AF (patch 14 jours, 11 905 sujets, arrêté tôt, AVC 0,7 % vs 0,6 %) [B, ECR unique n=11 905] (PMID 39230544).
 - **Seul STROKESTOP est positif, de justesse** : critère composite HR 0,96 (IC 0,92-1,00, p = 0,045), chez des 75-76 ans invités à un dépistage par ECG intermittent sur 14 jours [B, ECR unique n=28 768] (PMID 34469764).
-- **Aucun essai randomisé de dépistage par montre grand public sur des événements cliniques identifié** [?].
+- **Aucun essai randomisé de dépistage par montre grand public sur des événements cliniques identifié** [?]. Place de la FA dans le risque global d'AVC : [prévention de l'AVC et de l'infarctus](prevention-avc-et-infarctus.md).
 - Dans l'Apple Heart Study, seulement 0,52 % des utilisateurs ont reçu une alerte ; parmi ceux ayant un patch ECG analysable, 34 % avaient une FA [B, étude ouverte non randomisée, n=419 297] (PMID 31722151). Financée par Apple.
 
 ## Mécanismes

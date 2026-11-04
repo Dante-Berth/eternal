@@ -64,6 +64,7 @@ Sans objet (règle 7 : pas de posologie). Le contenu réel d'un flacon vendu com
 - Peptides falsifiés achetés sur des pharmacies en ligne illégales (Belgique) : quantité très variable, pureté de 5 à 75 % pour les peptides à cystéine, arsenic et plomb au-delà des limites ICH parentérales [B] (PMID 30029448). Sécrétagogues de la GH non spécifiquement testés dans cette étude.
 - Mauvaise molécule : des produits vendus comme « follistatine » ne contenaient la molécule annoncée que dans 9 cas sur 17 [B] (PMID 31758732).
 - Endotoxines : aucune étude trouvée sur des flacons de ces sécrétagogues [?].
+- Mêmes analyses de produits saisis citées dans la fiche [rétatrutide](retatrutide.md).
 
 ## Mythes marketing démontés
 - « Remonter la GH = rajeunir » : l'essai de MK-677 chez le sujet âgé remonte GH et IGF-1 au niveau d'un adulte jeune, mais sans gain de force ni de fonction ; l'IGF-1 monté n'est pas un bénéfice clinique [B] (PMID 18981485). Aucune donnée sur la longévité ou la mortalité [?].

@@ -53,7 +53,7 @@ Hors essais (marché gris) : à ces risques s'ajoutent ceux du produit lui-même
 
 ## Qualité des produits du marché gris
 - Aucune étude publiée dans PubMed n'a analysé des flacons de rétatrutide vendus en ligne (recherche du 2026-10-07) [?]. Les certificats d'analyse affichés par les vendeurs ne sont pas une source indépendante.
-- Données sur d'autres peptides du même marché : 337 produits du marché noir analysés par le laboratoire antidopage de Cologne (PMID 25168622) ; pureté de 5 à 75 % pour certains peptides de pharmacies en ligne illégales, métaux lourds au-delà des limites pour l'injection (PMID 30029448) ; « follistatine » réellement présente dans 9 produits sur 17 (PMID 31758732) [B, analyses de produits saisis ou achetés].
+- Données sur d'autres peptides du même marché : 337 produits du marché noir analysés par le laboratoire antidopage de Cologne (PMID 25168622) ; pureté de 5 à 75 % pour certains peptides de pharmacies en ligne illégales, métaux lourds au-delà des limites pour l'injection (PMID 30029448) ; « follistatine » réellement présente dans 9 produits sur 17 (PMID 31758732) [B, analyses de produits saisis ou achetés]. Mêmes analyses citées dans la fiche [sécrétagogues de GH](secretagogues-gh.md).
 - GLP-1 vendus en ligne : l'EMA a signalé des stylos Ozempic falsifiés dans la chaîne de distribution européenne (voir [sémaglutide et GLP-1](semaglutide-et-glp1.md)).
 
 ## Mythes marketing démontés
