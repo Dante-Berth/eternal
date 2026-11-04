@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [cerveau]
 preuve_globale: A
 statut_fr: aliment
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-04
 sources_verifiees: partielle
 ---
 # Caféine
@@ -14,10 +14,11 @@ sources_verifiees: partielle
 - **Performance sportive** : ergogène sur l'endurance aérobie, la force, l'endurance musculaire, la puissance et la vitesse ; qualité des preuves surtout « modérée », effet plus marqué en aérobie qu'en anaérobie, études surtout chez de jeunes hommes [A] (doi:10.1136/bjsports-2018-100278). Chez la femme en résistance : force maximale g = 0,17, certitude faible [A, faible certitude] (doi:10.3389/fphys.2026.1892370).
 - **Sommeil** : le coût est réel. 24 études : −45 min de sommeil total, −7 % d'efficacité, +9 min de latence ; pour ne pas perdre de sommeil, ~9 h avant le coucher pour un café (107 mg/250 mL) et ~13 h pour un pré-workout (217,5 mg) [A] (doi:10.1016/j.smrv.2023.101764).
 - **Théine = caféine** : même molécule (voir plus bas ; source PubMed directe non trouvée [?]).
-- **Limite sûre UE (EFSA 2015)** : 400 mg/j adulte, 200 mg/j femme enceinte ou allaitante, 200 mg en une prise (relevé par recherche web, page EFSA non consultable : à confirmer, [?]).
+- **Limite sûre UE (EFSA 2015)** : 400 mg/j adulte, 200 mg/j femme enceinte ou allaitante, 200 mg en une prise (EFSA NDA Panel, *EFSA Journal* 2015;13(5):4102, avis du 27 mai 2015, consulté le 2026-11-04).
 - **Café et mortalité, diabète, Parkinson** : associations favorables en cohortes ; causalité non établie [B].
 - **Cognition** : l'essentiel de l'effet démontré concerne la restauration après privation de sommeil (voir [déclin cognitif](../conditions/declin-cognitif-et-neurodegenerescence.md) pour le long terme) ; chez le sujet reposé, [?] pas de méta-analyse trouvée.
-- **AMA** : retirée de la liste d'interdiction le 1er janvier 2004, mise sous programme de surveillance (recherche web, source officielle non chargée [?]).
+- **Arythmies (fibrillation atriale)** : pas d'augmentation du risque dans les méta-analyses de cohortes, effet protecteur possible à haute dose [B] (doi:10.1159/000489843, doi:10.1016/j.cjca.2013.12.026, doi:10.1136/heartjnl-2013-303950).
+- **AMA** : non interdite, sous programme de surveillance (USADA, fiche substance caféine, consultée le 2026-11-04 ; date de retrait couramment citée comme 2004, non confirmée sur document AMA primaire).
 
 ## Mécanisme
 Antagoniste des récepteurs de l'adénosine, d'où l'éveil ; effets aussi sur la dopamine et le glutamate d'après une revue narrative [B] (doi:10.3390/ijerph22081171). Au niveau EEG, la baisse de puissance alpha est un signe fréquent mais non universel, sans « signature » reproductible ; un changement EEG n'équivaut pas à une meilleure performance cognitive [B] (doi:10.3390/nu18172898).
@@ -53,7 +54,7 @@ Doses : les essais cités utilisent 3 mg/kg ; 3–6 mg/kg dans les études sur l
 ### Tension, rythme cardiaque
 - Revue parapluie : la caféine aiguë est associée à une hausse de la tension artérielle (méta-analyses d'ECR) [A] (doi:10.1146/annurev-nutr-071816-064941).
 - Café après infarctus : mortalité cardiovasculaire plus basse (HR 0,70) sans surrisque de MACE, 6 cohortes [B] (doi:10.1016/j.numecd.2020.07.016).
-- Arythmies, fibrillation atriale : [?] aucune méta-analyse récupérée.
+- Fibrillation atriale : 4 méta-analyses de cohortes concordantes, pas d'augmentation du risque. Abdelfattah et al. (176 675 sujets) : incidence plus basse au-delà de 436 mg/j [B] (doi:10.1159/000489843). Cheng et al. (228 465 sujets, dose-réponse) : RR 0,94 (IC 0,90–0,99) par tranche de 300 mg/j supplémentaires [B] (doi:10.1016/j.cjca.2013.12.026). Caldeira et al. (115 993 sujets) : OR 0,92 (IC 0,82–1,04), jusqu'à 13 % de réduction dans les études de meilleure qualité [B] (doi:10.1136/heartjnl-2013-303950). Essai n-of-1 chez 446 patients en FA paroxystique : la caféine auto-déclarée comme déclencheur n'augmentait pas le risque d'épisode, contrairement à l'alcool [B, ECR n=446] (doi:10.1001/jamacardio.2021.5010).
 
 ### Café et maladies chroniques (cohortes, pas de causalité)
 - Revue parapluie : café associé à une baisse probable du risque de maladies cardiovasculaires, mortalité, Parkinson et diabète de type 2 ; pour la caféine : Parkinson et diabète aussi, mais **perte de grossesse en hausse** [B] (doi:10.1146/annurev-nutr-071816-064941).
@@ -63,7 +64,7 @@ Doses : les essais cités utilisent 3 mg/kg ; 3–6 mg/kg dans les études sur l
 - Biais possibles : survivant, tabac, causalité inverse (non évalués ici) [?].
 
 ### Tolérance, sevrage
-Revue narrative : adaptation (baisse des récepteurs de l'adénosine), tolérance, puis sevrage (maux de tête, irritabilité, fatigue) [B] (doi:10.3390/ijerph22081171). Durée et fréquence du sevrage : [?].
+Revue narrative : adaptation (baisse des récepteurs de l'adénosine), tolérance, puis sevrage (maux de tête, irritabilité, fatigue) [B] (doi:10.3390/ijerph22081171). Le sevrage peut apparaître dès 100 mg/j après seulement 3 à 7 jours de consommation régulière à plus forte dose ; symptômes principaux : somnolence, difficulté de concentration, troubles de l'humeur, syndrome pseudo-grippal, céphalée [B, revue] (doi:10.1016/j.fct.2021.112228). En périopératoire, le sevrage majore l'incidence de céphalées, prévenue efficacement par une supplémentation en caféine [B, revue de portée] (doi:10.1186/s12871-021-01320-x). Durée précise (délai de résolution) : non chiffrée dans ces revues [?].
 
 ### Variabilité génétique
 - Revue systématique (26 études, 1,85 million de sujets) : CYP1A2, ADORA2A, AHR et autres gènes associés à la consommation habituelle (écarts de 3 à 32 % de tasses/j par allèle) [B] (doi:10.1186/s12967-024-05737-z).
@@ -78,14 +79,17 @@ Revue narrative : adaptation (baisse des récepteurs de l'adénosine), toléranc
 
 ## Formes disponibles et statut
 - Aliment (café, thé, cacao, boissons) ; complément alimentaire plafonné à 200 mg/j (voir ci-dessus) ; chewing-gum sportif.
-- **Limites EFSA** : 400 mg/j adulte non enceinte, 200 mg/j grossesse, 200 mg/j allaitement, 200 mg en dose unique (EFSA NDA Panel, EFSA J 2015;13(5):4102, doi:10.2903/j.efsa.2015.4102 ; chiffres relevés via résultats de recherche web le 2026-10-06, la page EFSA renvoyait HTTP 403 : confirmer sur le texte officiel). L'OMS : [?] non vérifié.
-- **AMA** : retirée de la liste des interdictions au 1er janvier 2004, en programme de surveillance (relevé web 2026-10-06 ; la page AMA n'a pas pu être chargée : confirmer sur la liste et le programme de surveillance en vigueur).
+- **Limites EFSA** : 400 mg/j adulte non enceinte (≈ 5,7 mg/kg/j), 200 mg/j grossesse et allaitement, 200 mg en dose unique (≈ 3 mg/kg) ; 100 mg en dose unique peut déjà perturber le sommeil chez certains adultes (EFSA NDA Panel, *EFSA Journal* 2015;13(5):4102, avis du 27 mai 2015, doi:10.2903/j.efsa.2015.4102, consulté le 2026-11-04). L'OMS n'a pas publié de limite chiffrée équivalente trouvée [?].
+- **AMA** : non interdite, substance sous programme de surveillance (USADA, fiche substance caféine, consultée le 2026-11-04). Date de retrait de la liste des interdictions (couramment citée comme 2004) non retrouvée sur un document AMA primaire [?].
 
 ## Sécurité, interactions, incompatibilités
-- **Grossesse** : méta-analyse dose-réponse de 60 publications : +14 % d'avortement spontané, +19 % de mort-née, +7 % de faible poids, +10 % de PAG pour un incrément de 100 [mg] de caféine (l'abrégé écrit « 100 g », coquille probable) ; pas de seuil sans association ; associations modestes, possible biais [B] (doi:10.1007/s10654-014-9944-x).
+- **Grossesse** : méta-analyse dose-réponse de 60 publications : +14 % d'avortement spontané, +19 % de mort-née, +7 % de faible poids, +10 % de PAG pour un incrément de 100 [mg] de caféine (l'abrégé écrit « 100 g », coquille probable) ; pas de seuil sans association ; associations modestes, possible biais [B] (doi:10.1007/s10654-014-9944-x). Une seconde méta-analyse dose-réponse (14 études, 130 456 participantes) converge : chaque 100 mg/j supplémentaire est associé à +7 % de risque de perte de grossesse (IC 3–12 %) ; risque significatif à partir de 350 mg/j (RR 1,40) et surtout ≥ 700 mg/j (RR 1,72), confusion résiduelle possible (tabac, symptômes de grossesse) [B] (doi:10.1017/S1368980015002463).
 - **Anxiété, tachycardie** : fréquentes chez les sujets sensibles (tachycardie de 92 % avec caféine seule dans l'ECR des lutteurs) [B] (doi:10.1080/15502783.2025.2564238).
 - **Sujet âgé** : demi-vie prolongée, sensibilité accrue [B] (doi:10.3390/ijerph22081171).
-- **Interactions** : la revue de pharmacocinétique analyse l'effet du tabac et des contraceptifs oraux sur la clairance de la caféine (doi:10.3389/fphar.2022.752826) ; sens et ampleur par médicament non extraits [?]. Fluvoxamine, ciprofloxacine, lithium : [?] non vérifiés par PubMed dans cette fiche ; demander au pharmacien.
+- **Interactions** : la revue de pharmacocinétique analyse l'effet du tabac et des contraceptifs oraux sur la clairance de la caféine (doi:10.3389/fphar.2022.752826) ; sens et ampleur par médicament non extraits [?].
+  - **Fluvoxamine** (ISRS, inhibiteur puissant du CYP1A2) : une dose unique de 100 mg deux fois/j réduit la clairance orale de la caféine d'un facteur ~10 et multiplie par ~11 sa demi-vie (4,9 h vs 56 h), sans effet détectable sur la performance psychomotrice dans cet essai, mais accumulation possible en prise quotidienne [B, ECR croisé n=7] (doi:10.1111/j.1365-2125.2005.02467.x). Même à dose non thérapeutique (10 mg x2/j), l'AUC de la caféine double ; à 25 mg x2/j elle est multipliée par 5 [B, ECR n=10] (doi:10.1067/mcp.2002.121788).
+  - **Ciprofloxacine** (fluoroquinolone, inhibiteur CYP1A2) : modifie significativement l'AUC et la clairance de la caféine chez des volontaires sains, avec un effet plus marqué chez les femmes [B, ECR croisé n=24] (doi:10.2165/00003088-200342110-00004). Parmi les fluoroquinolones, l'énoxacine est la plus inhibitrice, suivie de la ciprofloxacine ; fleroxacine, ofloxacine et sparfloxacine n'ont pas d'effet notable [B, revue] (PMID 8383921, *Am J Med* 1993, pas de DOI indexé).
+  - **Lithium** : la caféine à forte dose augmente le tremblement associé au lithium [B, revue] (doi:10.2165/00023210-200923050-00004) ; une revue sur les boissons au cola rapporte une baisse de la concentration sérique de lithium et de son efficacité en cas de coconsommation [B, revue narrative] (doi:10.1016/j.clnu.2019.01.029).
 - **Restless legs, démence frontotemporale** : effet délétère possible [B, revue narrative] (doi:10.3390/ijerph22081171).
 
 ## Produits notables
@@ -93,7 +97,7 @@ Revue narrative : adaptation (baisse des récepteurs de l'adénosine), toléranc
 
 ## Mythes marketing démontés
 - **« La caféine du thé est différente et plus douce »** : même molécule ; la différence de ressenti n'est pas établie [?].
-- **« Le café déshydrate »** : [?] non traité ici.
+- **« Le café déshydrate »** : plutôt faux aux doses usuelles. Revue de la littérature (Medline 1966–2002) : un effet diurétique aigu existe seulement après une forte dose (≥ 250–300 mg) chez des sujets sevrés de caféine depuis plusieurs jours ; une forte tolérance s'installe chez les consommateurs réguliers, et les doses habituelles (tasse de thé ou de café, soda) n'ont pas d'effet diurétique net. Aucune preuve que la consommation habituelle de boissons caféinées entraîne une perte hydrique supérieure au volume ingéré [B, revue] (doi:10.1046/j.1365-277x.2003.00477.x).
 - **« Le café est bon pour la santé »** : associations de cohortes, causalité non démontrée ; la caféine augmente la tension et dégrade le sommeil [A] (doi:10.1146/annurev-nutr-071816-064941, doi:10.1016/j.smrv.2023.101764).
 - **« Booster cognitif »** : surtout une compensation de fatigue (voir cognition).
 - **« Pré-workout = énergie »** : doses ≈ 217 mg, à ≥ 13 h du coucher pour préserver le sommeil [A].
@@ -122,8 +126,22 @@ Voir aussi : [Anxiété](../conditions/anxiete.md).
 - doi:10.3390/nu18101489 ; doi:10.3390/nu18172898 — Chmiel J et al., *Nutrients* 2026 (ERP, EEG). PubMed 42196950, 42739069.
 - doi:10.1111/nure.12120 — Camfield DA et al., *Nutr Rev* 2014. PubMed 24946991.
 - doi:10.1016/j.biopsycho.2007.09.008 — Haskell CF et al., *Biol Psychol* 2008. PubMed 18006208.
+- doi:10.1159/000489843 — Abdelfattah R et al., *Cardiology* 2018. PubMed 29966128.
+- doi:10.1016/j.cjca.2013.12.026 — Cheng M et al., *Can J Cardiol* 2014. PubMed 24680173.
+- doi:10.1136/heartjnl-2013-303950 — Caldeira D et al., *Heart* 2013. PubMed 24009307.
+- doi:10.1001/jamacardio.2021.5010 — Marcus GM et al., *JAMA Cardiol* 2022 (essai n-of-1 I-STOP-AFib). PubMed 34775507.
+- doi:10.1046/j.1365-277x.2003.00477.x — Maughan RJ, Griffin J., *J Hum Nutr Diet* 2003. PubMed 19774754.
+- doi:10.1016/j.fct.2021.112228 — Agritelley MS, Goldberger JJ., *Food Chem Toxicol* 2021. PubMed 33932520.
+- doi:10.1186/s12871-021-01320-x — Bright M et al., *BMC Anesthesiol* 2021. PubMed 33789583.
+- doi:10.1111/j.1365-2125.2005.02467.x — Culm-Merdek KE et al., *Br J Clin Pharmacol* 2005. PubMed 16236038.
+- doi:10.1067/mcp.2002.121788 — Christensen M et al., *Clin Pharmacol Ther* 2002. PubMed 11907488.
+- doi:10.2165/00003088-200342110-00004 — Kim MK et al., *Clin Pharmacokinet* 2003. PubMed 12908854.
+- PMID 8383921 — Sörgel F, Kinzig M., *Am J Med* 1993 (pas de DOI indexé).
+- doi:10.2165/00023210-200923050-00004 — Grandjean EM, Aubry JM., *CNS Drugs* 2009. PubMed 19453201.
+- doi:10.1016/j.clnu.2019.01.029 — Nomani H et al., *Clin Nutr* 2019. PubMed 30782418.
+- doi:10.1017/S1368980015002463 — Chen LW et al., *Public Health Nutr* 2016 (dose-réponse perte de grossesse, +7 %/100 mg/j). PubMed 26329421.
 - Arrêté du 26 septembre 2016, annexe I, Légifrance (JORFTEXT000033197580), consulté le 2026-10-06.
-- EFSA NDA Panel, *EFSA J* 2015;13(5):4102, doi:10.2903/j.efsa.2015.4102 (chiffres via recherche web, non vérifiés sur le texte).
-- AMA : relevé via recherche web, non vérifié sur source officielle.
+- EFSA NDA Panel, *EFSA Journal* 2015;13(5):4102, doi:10.2903/j.efsa.2015.4102, avis du 27 mai 2015, consulté le 2026-11-04 (texte complet lu via efsa.onlinelibrary.wiley.com).
+- USADA, « Caffeine » (fiche substance), usada.org, consultée le 2026-11-04 : caféine non interdite, sous programme de surveillance AMA. Date de retrait de la liste des interdictions (2004) non confirmée sur document AMA primaire.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
