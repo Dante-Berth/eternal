@@ -2,7 +2,7 @@
 
 Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-418 fiches dans `fiches/` : 70 conditions, 38 biomarqueurs, 233 actifs, 58 produits, 9 actes, 10 protocoles.
+419 fiches dans `fiches/` : 70 conditions, 38 biomarqueurs, 234 actifs, 58 produits, 9 actes, 10 protocoles.
 
 ## Par cible (système du corps)
 
@@ -10,17 +10,17 @@ Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pa
 - [peau](cibles/peau.md) — peau (62)
 - [cerveau](cibles/cerveau.md) — cognition, neurologie (71)
 - [sante-mentale](cibles/sante-mentale.md) — stress, anxiété, humeur, sommeil psychique (27)
-- [muscle-os](cibles/muscle-os.md) — muscle, os, articulations, récupération (88)
-- [coeur-metabolisme](cibles/coeur-metabolisme.md) — cœur, vaisseaux, lipides, glycémie, poids, foie, rein (142)
+- [muscle-os](cibles/muscle-os.md) — muscle, os, articulations, récupération (89)
+- [coeur-metabolisme](cibles/coeur-metabolisme.md) — cœur, vaisseaux, lipides, glycémie, poids, foie, rein (143)
 - [hormones-sexualite](cibles/hormones-sexualite.md) — hormones, sexualité, fertilité (24)
 - [sens-bouche](cibles/sens-bouche.md) — vue, audition, dents (14)
-- [prevention](cibles/prevention.md) — dépistage, vaccins, cancers, risques (139)
+- [prevention](cibles/prevention.md) — dépistage, vaccins, cancers, risques (140)
 - [longevite](cibles/longevite.md) — vieillissement en général, molécules « anti-âge » (116)
 
 ## Par famille (actifs et produits)
 
 - [medicament](familles/medicament.md) — molécule pharmaceutique, autorisée ou expérimentale (hors peptides) (43)
-- [complement](familles/complement.md) — complément alimentaire ou ingrédient de complément (98)
+- [complement](familles/complement.md) — complément alimentaire ou ingrédient de complément (99)
 - [peptide](familles/peptide.md) — peptide topique ou injectable (40)
 - [cosmetique](familles/cosmetique.md) — actif ou produit cosmétique (24)
 - [alimentation](familles/alimentation.md) — aliment, groupe d'aliments ou régime (55)

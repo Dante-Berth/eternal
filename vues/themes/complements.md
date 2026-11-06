@@ -13,6 +13,7 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [Protéines](../../fiches/actifs/proteines.md)
 - [Vitamine D](../../fiches/actifs/vitamine-d.md)
 - [Magnésium](../../fiches/actifs/magnesium.md)
+- [Calcium (alimentation vs compléments)](../../fiches/actifs/calcium.md)
 - [L-carnitine (LCLT, acétyl-L-carnitine)](../../fiches/actifs/l-carnitine.md)
 - [Astaxanthine](../../fiches/actifs/astaxanthine.md)
 - [Thé et santé](../../fiches/actifs/the-et-sante.md)

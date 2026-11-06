@@ -1,8 +1,8 @@
 # Famille : complement
 
-Complément alimentaire ou ingrédient de complément. 98 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Complément alimentaire ou ingrédient de complément. 99 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (73)
+## Actifs (74)
 
 - [5-HTP (5-hydroxytryptophane, Griffonia)](../../fiches/actifs/5-htp.md) [B] — sante-mentale
 - [Acide alpha-lipoïque (ALA)](../../fiches/actifs/acide-alpha-lipoique.md) [A] — coeur-metabolisme, longevite
@@ -18,6 +18,7 @@ Complément alimentaire ou ingrédient de complément. 98 fiches. Page généré
 - [Boswellia (encens indien, acides boswelliques)](../../fiches/actifs/boswellia.md) [A] — muscle-os
 - [Butyrate et tributyrine](../../fiches/actifs/butyrate-et-tributyrine.md) [B] — prevention, coeur-metabolisme
 - [Bêta-alanine](../../fiches/actifs/beta-alanine.md) [A] — muscle-os
+- [Calcium (alimentation vs compléments)](../../fiches/actifs/calcium.md) [A] — muscle-os, coeur-metabolisme, prevention
 - [Cannelle](../../fiches/actifs/cannelle.md) [A] — coeur-metabolisme
 - [Carnosine et ansérine](../../fiches/actifs/carnosine-et-anserine.md) [A] — cerveau, coeur-metabolisme, longevite
 - [Choline](../../fiches/actifs/choline.md) [B] — cerveau, prevention
