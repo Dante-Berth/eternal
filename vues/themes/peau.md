@@ -6,6 +6,7 @@
 - [Acné](../../fiches/conditions/acne.md)
 - [Rosacée](../../fiches/conditions/rosacee.md)
 - [Dermatite atopique (eczéma)](../../fiches/conditions/dermatite-atopique.md)
+- [Psoriasis](../../fiches/conditions/psoriasis.md)
 - [Rides, vieillissement cutané et sillons nasogéniens](../../fiches/conditions/rides-et-sillons-nasogeniens.md)
 - [Mode de vie et peau (sport, sommeil, tabac, soleil)](../../fiches/conditions/mode-de-vie-et-peau.md)
 - [Résorption osseuse du visage (orbites, maxillaire, mâchoire)](../../fiches/conditions/resorption-osseuse-du-visage.md)
