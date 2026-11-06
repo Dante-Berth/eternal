@@ -4,7 +4,7 @@ type: condition
 cibles: [sens-bouche]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-08
+derniere_maj: 2026-11-06
 sources_verifiees: partielle
 ---
 # Vue : DMLA, cataracte et vieillissement de l'œil
@@ -20,28 +20,29 @@ sources_verifiees: partielle
 - DMLA (dégénérescence maculaire liée à l'âge) : atteinte de la macula, zone centrale de la rétine, après 50 ans. Forme sèche (drusen, atrophie géographique) et forme néovasculaire (vaisseaux anormaux sous la rétine, saignements, perte rapide de la vision centrale) (définition de l'AMD : Cochrane, PMID 37702300 ; description de la forme humide : PMID 17021318).
 - Rationale des compléments : le stress oxydant lié à l'absorption de la lumière par la rétine serait en cause ; les antioxydants pourraient freiner la progression (hypothèse de départ de la Cochrane, PMID 37702300). Hypothèse, pas un mécanisme établi : l'essai AREDS2 montre que lutéine/zéaxanthine, caroténoïdes maculaires, n'améliorent pas le critère principal (PMID 23644932).
 - Cataracte : opacification du cristallin. Le tabagisme actuel est associé à la cataracte avec le niveau de preuve observationnel le plus élevé de la revue parapluie (« class I »), ainsi que le tabagisme passé (« class II ») [A, observationnel] (PMID 36575624). Association ne vaut pas preuve de causalité : aucun essai randomisé d'arrêt du tabac sur la cataracte n'a été trouvé [?].
-- Lumière UV et corticoïdes comme causes de cataracte : cités dans la demande de la fiche, mais non vérifiés par une référence relue ici [?]. Recherche PubMed menée sur l'exposition solaire et la cataracte, aucun résumé relu.
+- Lumière UV : méta-analyse de 31 études épidémiologiques, exposition solaire la plus forte vs la plus faible, OR poolé 1,15 (IC 1,09-1,21) pour la cataracte liée à l'âge ; cortical OR 1,03 (1,02-1,03), nucléaire 1,00 et sous-capsulaire postérieure 0,99 sans association ; résumé relu, hétérogénéité non rapportée dans le résumé [A, observationnel] (PMID 34805407). Soudeurs : OR 1,22 (0,79-1,90) dans les pays à revenu élevé, 2,95 (1,68-5,19) dans les pays à revenu faible ou intermédiaire ; preuve limitée [A, observationnel, hétérogène] (PMID 41589434).
+- Corticoïdes comme cause de cataracte : recherche PubMed du 2026-11-06 (« corticosteroid cataract meta-analysis ») : les résultats relus portent sur les corticoïdes après chirurgie, aucune étude du risque de cataracte induite lue [?].
 - Glaucome : neuropathie optique associée à une pression intraoculaire souvent élevée ; mais le glaucome à pression « normale » existe, et la tonométrie seule a une sensibilité de 0,48 pour le repérer (voir plus bas) (PMID 35608575).
-- Presbytie : perte de l'accommodation du cristallin avec l'âge, corrigée par des verres. Non recherchée dans PubMed pour cette fiche (recherche d'essais sur lunettes de lecture prêtes à l'emploi : aucun résultat exploitable) [?].
+- Presbytie : perte de l'accommodation du cristallin avec l'âge, corrigée par des verres ; non recherchée dans PubMed pour cette fiche, voir la section Presbytie.
 
 ## Traitements classés par niveau de preuve
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
-| Formule AREDS (vitamine C 500 mg, vitamine E 400 UI, bêta-carotène 15 mg, zinc 80 mg et cuivre 2 mg) | antioxydants et zinc | Antioxydants + zinc vs placebo : progression vers la DMLA avancée OR 0,72 (IC99 % 0,52-0,98) ; perte d'au moins 15 lettres OR 0,73 (0,54-0,99) ; 3 640 participants, 6,3 ans [B, ECR unique n=3 640] (PMID 11594942). Cochrane : progression vers la forme tardive OR 0,72 (0,58-0,90) pour les vitamines antioxydantes, preuve de certitude modérée, surtout AREDS ; 26 études, 11 952 personnes [A, certitude modérée] (PMID 37702300) | complément alimentaire (statut des produits vendus en France non consulté) [?] | non relevé |
-| Formule AREDS2 (lutéine 10 mg + zéaxanthine 2 mg à la place du bêta-carotène) | pigments maculaires | Essai AREDS2 : lutéine + zéaxanthine vs placebo, HR 0,90 (IC98,7 % 0,76-1,07), non significatif ; oméga-3 DHA 350 mg + EPA 650 mg, HR 0,97 (0,82-1,16), non significatif [B, ECR unique n=4 203] (PMID 23644932). Dans la Cochrane, remplacer le bêta-carotène par lutéine/zéaxanthine donne HR 0,82 (0,69-0,96) pour la forme tardive, analyse exploratoire de sous-groupe [B, exploratoire] (PMID 37702300) | complément alimentaire [?] | non relevé |
+| Formule AREDS (vitamine C 500 mg, vitamine E 400 UI, bêta-carotène 15 mg, zinc 80 mg et cuivre 2 mg) | antioxydants et zinc | Antioxydants + zinc vs placebo : progression vers la DMLA avancée OR 0,72 (IC99 % 0,52-0,98) ; perte d'au moins 15 lettres OR 0,73 (0,54-0,99) ; 3 640 participants, 6,3 ans [B, ECR unique n=3 640] (PMID 11594942). Cochrane : progression vers la forme tardive OR 0,72 (0,58-0,90) pour les vitamines antioxydantes, preuve de certitude modérée, surtout AREDS ; 26 études, 11 952 personnes [A, certitude modérée] (PMID 37702300) | complément alimentaire (statut des produits vendus en France non consulté, voir Statut réglementaire) | non relevé |
+| Formule AREDS2 (lutéine 10 mg + zéaxanthine 2 mg à la place du bêta-carotène) | pigments maculaires | Essai AREDS2 : lutéine + zéaxanthine vs placebo, HR 0,90 (IC98,7 % 0,76-1,07), non significatif ; oméga-3 DHA 350 mg + EPA 650 mg, HR 0,97 (0,82-1,16), non significatif [B, ECR unique n=4 203] (PMID 23644932). Dans la Cochrane, remplacer le bêta-carotène par lutéine/zéaxanthine donne HR 0,82 (0,69-0,96) pour la forme tardive, analyse exploratoire de sous-groupe [B, exploratoire] (PMID 37702300) | complément alimentaire | non relevé |
 | Lutéine/zéaxanthine seules vs placebo | idem | Progression vers la forme tardive RR 0,94 (0,87-1,01), certitude faible ; 1 étude, 4 176 participants [A, faible certitude] (PMID 37702300) | complément alimentaire | non relevé |
-| Vitamine E seule | antioxydant | 1 204 personnes, 7 événements de DMLA tardive, estimation incertaine (RR 1,36 ; 0,31-6,05), certitude très faible [?] (PMID 37702300) | complément alimentaire | non relevé |
+| Vitamine E seule | antioxydant | 1 204 personnes, 7 événements de DMLA tardive, estimation incertaine (RR 1,36 ; 0,31-6,05), certitude très faible [A, certitude très faible] (PMID 37702300) | complément alimentaire | non relevé |
 | Anti-VEGF intravitréens : ranibizumab (Lucentis), aflibercept (Eylea), bevacizumab (hors AMM) | bloquent le facteur VEGF-A | MARINA (716 patients, 24 mois) : 94,5 % (0,3 mg) et 94,6 % (0,5 mg) perdent moins de 15 lettres à 12 mois vs 62,2 % avec injection factice ; gain de 15 lettres ou plus : 24,8 % et 33,8 % vs 5,0 % [B, ECR pivot n=716] (PMID 17021318). CATT (1 208 patients) : bevacizumab équivalent au ranibizumab au même rythme, +8,0 vs +8,5 lettres à 1 an ; événements indésirables systémiques graves 24,1 % vs 19,0 % (RR 1,29 ; 1,01-1,66) [B, ECR unique n=1 208] (PMID 21526923). Biosimilaires vs produits de référence : pas de différence d'acuité ni d'effets indésirables graves oculaires (1,4 % vs 1,2 %) ; 9 ECR, 3 814 personnes, tous financés par l'industrie [A, certitude modérée à élevée] (PMID 38829176) | médicament sur ordonnance, liste I, réservé à l'ophtalmologie (voir Statuts) | non relevé |
-| Lunettes filtrant la lumière bleue | filtre une partie du spectre visible | Fatigue visuelle : pas de différence (diff. moyenne 9,76 unités, IC -33,95 à 53,47 ; n=120), acuité inchangée ; sommeil : résultats contradictoires ; 17 ECR de 5 à 156 participants, suivi maximal 5 semaines, aucun à faible risque de biais [A, faible certitude] (PMID 37593770) | dispositif ou verre optique ; non consulté [?] | variable, non relevé |
+| Lunettes filtrant la lumière bleue | filtre une partie du spectre visible | Fatigue visuelle : pas de différence (diff. moyenne 9,76 unités, IC -33,95 à 53,47 ; n=120), acuité inchangée ; sommeil : résultats contradictoires ; 17 ECR de 5 à 156 participants, suivi maximal 5 semaines, aucun à faible risque de biais [A, faible certitude] (PMID 37593770) | dispositif ou verre optique ; statut non consulté | variable, non relevé |
 | Oméga-3 contre l'œil sec | anti-inflammatoire supposé | DREAM : 3 000 mg EPA+DHA/j pendant 12 mois vs placebo d'huile d'olive ; OSDI -13,9 vs -12,5 points, différence -1,9 (IC -5,0 à 1,1) ; ni coloration cornéenne, ni temps de rupture du film lacrymal n'ont changé ; n=535 randomisés [B, ECR unique n=535] (PMID 29652551) | complément alimentaire | voir [oméga-3](../actifs/omega-3.md) |
-| Compléments « pour la vue » à base de myrtille, carotte, autres | non établi | Recherche PubMed sur la myrtille et la fonction visuelle : 0 résultat exploitable ; aucun essai pertinent trouvé [?] | complément alimentaire | non relevé |
+| Compléments « pour la vue » à base de myrtille, carotte, autres | non établi | Recherche PubMed sur la myrtille et la fonction visuelle : 0 résultat exploitable ; aucun essai pertinent trouvé (recherche 2026-10-08) [?] | complément alimentaire | non relevé |
 
 Conflits d'intérêts et réserves :
 - AREDS (financement du National Eye Institute) : l'essai a été mené avant l'ère des anti-VEGF ; les participants à faible risque (drusen petits, 1 063 personnes) ne tirent presque aucun bénéfice : probabilité de progression à 5 ans de 1,3 % seulement (PMID 11594942).
 - AREDS2 : presque tous les participants prenaient aussi la formule AREDS d'origine, donc l'essai teste un ajout et non lutéine/zéaxanthine contre rien (PMID 37702300).
 - Bêta-carotène : plus de cancers du poumon dans le groupe bêta-carotène (23 cas, 2,0 %) que sans (11 cas, 0,9 %), p nominal = 0,04, surtout chez les anciens fumeurs (PMID 23644932). L'AREDS d'origine déconseillait la formule aux fumeurs (PMID 11594942).
 - Biosimilaires : la Cochrane précise que toutes les études incluses étaient soutenues par l'industrie (PMID 38829176).
-- Les traitements de l'atrophie géographique (forme sèche), comme les inhibiteurs du complément, ont été vus dans des analyses post hoc de PubMed (par ex. PMID 40449644), mais ni leur efficacité ni leur statut en France n'ont été relus pour cette fiche [?].
+- Atrophie géographique (forme sèche) : le pegcetacoplan (inhibiteur du complément) a été testé dans OAKS et DERBY (ECR de phase 3, 24 mois, contre injection factice). Analyse post hoc de 888 patients, financée par le fabricant (plusieurs auteurs salariés d'Apellis) : lésions à ≥ 250 µm de la fovéa, déclin d'acuité visuelle « directionnellement » moindre (+5,6 ; p=0,0785) et de qualité de vie (+4,0 ; p=0,0905), non significatifs ; lésions < 250 µm, aucune différence d'acuité [B, post hoc, non significatif, financement industriel] (PMID 40449644). Le résultat principal des essais n'a pas été relu. Aucune spécialité à base de pegcetacoplan ou d'avacincaptad dans les fichiers ouverts de la BDPM (consulté le 2026-11-06).
 
 ## Dépistage
 - Fréquence recommandée : la HAS recommande une surveillance régulière de la vision chez les plus de 50 ans avec facteurs de risque (antécédents familiaux, obésité, alimentation pauvre en oméga-3 ou riche en graisses saturées, tabac) avec examen ophtalmologique tous les 1 à 2 ans et autosurveillance (grille d'Amsler). Source : fiche mémo HAS « Repérage plus précoce de la DMLA », novembre 2022, vue par résumé de recherche seulement, la page HAS a renvoyé une erreur 403 (consulté le 2026-10-08) ; les chiffres exacts sont à vérifier sur le texte [?].
@@ -52,24 +53,25 @@ Conflits d'intérêts et réserves :
 ## Statut réglementaire (France/UE)
 - Lucentis 10 mg/mL (ranibizumab) : liste I, prescription réservée aux spécialistes et services d'ophtalmologie, taux de remboursement 100 %, prix 310,45 € (seringue préremplie) ; indications remboursées : DMLA exsudative rétrofovéolaire, œdème maculaire diabétique avec acuité ≤ 5/10, œdème maculaire après occlusion veineuse rétinienne, néovascularisation choroïdienne de la forte myopie ; AMM du 2014-01-23 ; dernier avis SMR du 2021-07-07 (BDPM, consulté le 2026-10-08).
 - Eylea 114,3 mg/mL (aflibercept) : avis HAS favorable pour la DMLA exsudative rétrofovéolaire seulement ; SMR insuffisant pour les autres situations (HAS, avis de 2024, résultat de recherche, consulté le 2026-10-08). Eylea 40 mg/mL jugé sans amélioration du service médical rendu (ASMR V) face au Lucentis (HAS, résultat de recherche, consulté le 2026-10-08).
-- Bevacizumab (Avastin) : cité par la HAS comme option de première intention sous cadre temporaire (RTU) (résultat de recherche, texte non lu, consulté le 2026-10-08) [?].
-- Compléments AREDS : statut des produits vendus en France (DGCCRF), allégations autorisées (« lutéine et vision »), prix : non consultés [?].
-- Lunettes et lentilles : remboursement par l'Assurance maladie et les mutuelles, dispositifs « 100 % santé » : non consultés [?].
-- Chirurgie de la cataracte : acte médical, remboursement non consulté [?].
+- Bevacizumab (Avastin 25 mg/mL) : à la BDPM (2026-11-06), seulement la forme intraveineuse, usage hospitalier et oncologie, sans indication ophtalmologique ; l'usage intravitréen est hors AMM. Cadre temporaire (RTU) cité dans un résultat de recherche HAS du 2026-10-08, texte non lu (page HAS inaccessible le 2026-11-06) [?].
+- Autres anti-VEGF à la BDPM (consulté le 2026-11-06), tous liste I, prescription réservée aux spécialistes et services d'ophtalmologie, remboursés à 100 % : Eylea 40 mg/mL en seringue préremplie (324,92 €, commercialisé), Eylea 114,3 mg/mL en seringue préremplie (392,56 €, commercialisé ; le flacon n'est pas commercialisé), Vabysmo 120 mg/mL (375,13 €), Beovu 120 mg/mL (348,68 €), et les biosimilaires du ranibizumab Byooviz et Ranivisio (309,43 €). Prix hors honoraires, indications non relues.
+- Compléments AREDS : statut des produits vendus en France (DGCCRF), allégations autorisées (« lutéine et vision »), prix : non consultés ; la BDPM (fichier de composition, 2026-11-06) ne contient aucune lutéine ni zéaxanthine, ce qui est cohérent avec un statut de complément alimentaire sans le prouver [?].
+- Lunettes et lentilles : remboursement (Assurance maladie, mutuelles, « 100 % santé ») : non consulté [?].
+- Chirurgie de la cataracte : acte médical ; remboursement et tarif non consultés (CCAM non ouverte) [?].
 - AMA : non pertinent pour cette fiche ; non consulté.
 
 ## Cataracte : chirurgie, prévention
-- Chirurgie : traitement de référence quand la gêne fonctionnelle le justifie ; efficacité sur l'acuité, taux de complications (rupture capsulaire, endophtalmie, opacification capsulaire postérieure) et indications : une recherche PubMed a donné des revues Cochrane sur les techniques (phaco vs petite incision, laser), aucune relue ici [?]. Le chiffre de l'efficacité n'est donc pas donné.
+- Chirurgie : traitement de référence quand la gêne fonctionnelle le justifie. Aucun essai de la chirurgie contre l'absence de chirurgie n'a été trouvé, et le gain d'acuité de la chirurgie par rapport à l'absence de chirurgie n'est donc pas chiffré [?]. Entre techniques : revue parapluie de 4 revues (phacoémulsification vs petite incision manuelle) : acuité corrigée sans différence constante à aucun moment, complications globalement similaires ; avantage précoce de l'acuité non corrigée pour la phaco (OR 1,40 ; RR 0,90) non maintenu plus tard [A, revue parapluie] (PMID 41393572). Chirurgie assistée par laser femtoseconde vs phaco standard, Cochrane de 42 ECR (5 831 adultes) : probablement peu ou pas de différence de complications, d'acuité et de qualité de vie ; déchirure capsulaire postérieure Peto OR 0,50 (0,25-1,00), certitude faible ; 16 études avec liens financiers avec le fabricant [A, certitude faible à modérée] (PMID 37369549).
 - Prévention : arrêt du tabac (association la plus robuste, voir plus haut) [A, observationnel] (PMID 36575624). Apports alimentaires en oméga-3, lutéine, zéaxanthine et vitamine C : associations de niveau « suggestif » (class III) dans la même revue, donc la plus faible des catégories retenues, observationnelles [A, observationnel, faible] (PMID 36575624).
-- Compléments pour prévenir la cataracte : aucun effet démontré dans les sources lues ; recherche Cochrane sur les antioxydants et la cataracte sans résultat [?].
+- Compléments pour prévenir la cataracte : revue de synthèse NIH (2006) : les multivitamines et minéraux n'ont pas d'effet significatif sur la cataracte dans les ECR [A, ancien] (PMID 16880453). Méta-analyse de 2014 (12 cohortes, 2 ECR) : multivitamines/minéraux associés à moins de cataracte nucléaire (RR 0,73 ; 0,64-0,82) et corticale (0,81 ; 0,68-0,94), pas de cataracte sous-capsulaire postérieure (0,96) ni de chirurgie (1,00) ; les chiffres viennent des cohortes, donc de l'association, avec facteurs de confusion possibles ; les auteurs concluent à des preuves suffisantes, ce que l'on ne retient pas pour des cohortes [A, surtout observationnel] (PMID 24590236). Pas d'effet de vitamine isolée démontré dans les sources lues.
 - Voir [tabac et alcool](tabac-et-alcool.md), [protection solaire](../actifs/protection-solaire.md) pour le volet UV de la peau (pas pour l'œil).
 
 ## Myopie
 - Chez l'enfant, la revue Cochrane en réseau (104 études, 17 509 enfants) classe en tête la lumière rouge répétée à faible intensité (variation de l'équivalent sphérique de +0,80 D vs contrôles ; certitude très faible) et l'atropine à forte dose ≥ 0,5 % (+0,90 D ; certitude modérée) ; l'atropine à faible dose < 0,1 % : +0,25 D, certitude très faible ; orthokératologie : -0,18 mm d'allongement axial, certitude modérée [A, certitude faible à modérée] (PMID 39945354). Les estimations viennent de comparaisons directes car le réseau est peu connecté ; peu d'études sur les effets après l'arrêt du traitement.
-- Chez l'adulte, le sujet de la fiche est la myopie forte comme facteur de risque : non recherché [?].
+- Chez l'adulte, la myopie forte comme facteur de risque : non recherchée [?].
 
 ## Presbytie et lunettes
-- Non traité par une référence vérifiée [?]. Recherche d'essais sur les lunettes de lecture : rien d'exploitable. À faire : correction optique par un ophtalmologiste ou un opticien selon l'ordonnance, ordonnance valable pour le renouvellement par l'opticien (règle non consultée).
+- Aucune référence vérifiée ; recherche d'essais sur les lunettes de lecture : rien d'exploitable [?]. Correction optique par un ophtalmologiste ou un opticien selon l'ordonnance ; règle de renouvellement par l'opticien non consultée.
 
 ## Protocoles : débutant / intermédiaire / avancé
 - Débutant : examen ophtalmologique tous les 1 à 2 ans si facteurs de risque après 50 ans (HAS, résumé de recherche) ; arrêt du tabac ; grille d'Amsler en autosurveillance, un œil à la fois.
@@ -78,16 +80,16 @@ Conflits d'intérêts et réserves :
 
 ## Erreurs fréquentes
 - Attendre qu'un œil se dégrade : l'autre œil compense, et la déformation des lignes droites n'est visible qu'en fermant un œil (conseil HAS, autosurveillance).
-- Prendre un multivitaminé « vue » sans DMLA diagnostiquée, avec un zinc ou un bêta-carotène à des doses non comparables à celles des essais : composition et doses des produits vendus non relevées [?].
+- Prendre un multivitaminé « vue » sans DMLA diagnostiquée, avec un zinc ou un bêta-carotène à des doses non comparables à celles des essais (doses des produits vendus non relevées).
 - Croire que les lunettes anti-lumière bleue protègent la rétine : aucun des 17 essais n'a mesuré la santé de la macula (PMID 37593770).
 - Confondre dépistage du glaucome (tonométrie seule, sensibilité 0,48) et examen complet (OCT, champ visuel) (PMID 35608575).
 
 ## Mythes marketing démontés
-- « Compléments pour la vue » : seules la formule AREDS/AREDS2 chez des patients avec DMLA intermédiaire ou avancée d'un œil ont des données [B] ; hors DMLA, aucun essai positif trouvé dans nos sources [?]. Allégation marque : [M].
+- « Compléments pour la vue » : seules la formule AREDS/AREDS2 chez des patients avec DMLA intermédiaire ou avancée d'un œil ont des données [B] ; hors DMLA, aucun essai positif trouvé dans nos sources. Allégation marque : [M].
 - « La lutéine protège la vue » : pas de réduction significative de la progression dans AREDS2 [B, ECR unique n=4 203] (PMID 23644932). La Cochrane conclut à une réduction faible et incertaine (RR 0,94 ; 0,87-1,01) (PMID 37702300).
-- « Les oméga-3 soulagent l'œil sec » : DREAM ne montre aucun avantage sur placebo [B, ECR unique n=535] (PMID 29652551). Les essais plus petits et favorables n'ont pas été relus ici [?].
+- « Les oméga-3 soulagent l'œil sec » : DREAM ne montre aucun avantage sur placebo [B, ECR unique n=535] (PMID 29652551). Les essais plus petits et favorables n'ont pas été relus ici.
 - « Lunettes anti-lumière bleue contre la fatigue des écrans » : pas de différence de fatigue visuelle à court terme ; effets sur le sommeil non tranchés [A, faible certitude] (PMID 37593770). Effet rapporté défavorable à la marge : maux de tête, inconfort, humeur plus basse dans quelques essais (même source).
-- « La carotte améliore la vue » et « la myrtille aiguise la vision nocturne » : aucun essai trouvé [?], donc rien de démontré. L'astaxanthine, vendue aussi pour la vue, a une revue de 9 ECR aux bénéfices modestes sur la fatigue visuelle et rien sur la myopie : voir [astaxanthine](../actifs/astaxanthine.md).
+- « La carotte améliore la vue » et « la myrtille aiguise la vision nocturne » : aucun essai trouvé (recherche 2026-10-08), donc rien de démontré [?]. L'astaxanthine, vendue aussi pour la vue, a une revue de 9 ECR aux bénéfices modestes sur la fatigue visuelle et rien sur la myopie : voir [astaxanthine](../actifs/astaxanthine.md).
 
 ## Ce que peu de gens savent (sourcé uniquement)
 - Dans l'étude AREDS d'origine, les personnes à faible risque (1 063 participants) n'avaient que 1,3 % de probabilité de progresser en 5 ans : la supplémentation n'a pas de sens pour elles (PMID 11594942). La Cochrane chiffre le bénéfice à environ 4 cas évités sur 1 000 en DMLA précoce, contre 78 sur 1 000 en DMLA intermédiaire (PMID 37702300).
@@ -95,7 +97,7 @@ Conflits d'intérêts et réserves :
 - Le bevacizumab, médicament de cancérologie utilisé hors AMM, a un effet sur la vue équivalent au ranibizumab au même rythme d'injection (CATT, financement public NEI) [B, ECR unique n=1 208] (PMID 21526923), mais plus d'hospitalisations (RR 1,29) dont la cause n'est pas élucidée par l'essai.
 
 ## Quand consulter
-Urgence ophtalmologique, le jour même (signes d'alerte courants, non sourcés ici dans une recommandation lue [?]) : baisse brutale de la vision d'un œil, voile ou rideau noir, éclairs lumineux avec nouvelles mouches volantes, œil rouge douloureux avec baisse de vue, halos et nausées. Rapidement (HAS, résumé de recherche) : lignes droites déformées, tache sombre centrale, difficultés de lecture malgré les lunettes. Et en dehors de l'urgence : examen tous les 1 à 2 ans après 50 ans avec facteur de risque (voir Dépistage).
+Urgence ophtalmologique, le jour même (signes d'alerte courants, non sourcés ici dans une recommandation lue) : baisse brutale de la vision d'un œil, voile ou rideau noir, éclairs lumineux avec nouvelles mouches volantes, œil rouge douloureux avec baisse de vue, halos et nausées. Rapidement (HAS, résumé de recherche) : lignes droites déformées, tache sombre centrale, difficultés de lecture malgré les lunettes. Et en dehors de l'urgence : examen tous les 1 à 2 ans après 50 ans avec facteur de risque (voir Dépistage).
 
 ## Sources
 - PMID 37702300 — Evans JR, Lawrenson JG, *Cochrane Database Syst Rev* 2023. doi:10.1002/14651858.CD000254.pub5 (résumé relu).
@@ -110,9 +112,17 @@ Urgence ophtalmologique, le jour même (signes d'alerte courants, non sourcés i
 - PMID 35608574 — USPSTF, *JAMA* 2022. doi:10.1001/jama.2022.7013 (résumé relu).
 - PMID 36575624 — Kai JY et al., *Br J Ophthalmol* 2023. doi:10.1136/bjo-2022-322325 (résumé relu ; pas de conflit déclaré).
 - PMID 39945354 — Lawrenson JG et al., Cochrane 2025. doi:10.1002/14651858.CD014758.pub3 (résumé relu en grande partie, partie finale non relue).
-- PMID 40449644 — Chiang A et al., *Am J Ophthalmol* 2025 (titre seul vu, résumé non relu ; non utilisé pour un chiffre).
+- PMID 40449644 — Chiang A et al., *Am J Ophthalmol* 2025 (post hoc OAKS/DERBY, pegcetacoplan). doi:10.1016/j.ajo.2025.05.023 (résumé relu ; auteurs liés au fabricant).
 - HAS, fiche mémo « Des recommandations pour un repérage plus précoce de la DMLA », 2022-11-08 (résumé de recherche seulement, page en 403, consulté le 2026-10-08).
 - BDPM, Lucentis 10 mg/mL, fiche extrait (consulté le 2026-10-08).
+- BDPM, fichiers ouverts CIS_bdpm, CIS_CPD_bdpm, CIS_CIP_bdpm, CIS_COMPO_bdpm : anti-VEGF, Avastin, pegcetacoplan, avacincaptad (consultés le 2026-11-06).
+- HAS, fiche mémo DMLA : page inaccessible par outil le 2026-11-06 (contenu non récupéré).
+- PMID 34805407 — Li X et al., *Biomed Res Int* 2021 (exposition solaire et cataracte). doi:10.1155/2021/8748463 (résumé relu).
+- PMID 41589434 — Bjerager J et al., *Acta Ophthalmol* 2026 (soudure et cataracte). doi:10.1111/aos.70066 (résumé relu).
+- PMID 41393572 — Haji O et al., *Cureus* 2025 (revue parapluie, phaco vs petite incision). doi:10.7759/cureus.96753 (résumé relu).
+- PMID 37369549 — Narayan A et al., Cochrane 2023 (laser femtoseconde vs phaco). doi:10.1002/14651858.CD010735.pub3 (résumé relu).
+- PMID 24590236 — Zhao LQ et al., *Nutrients* 2014 (multivitamines et cataracte). doi:10.3390/nu6030931 (résumé relu).
+- PMID 16880453 — Huang HY et al., *Ann Intern Med* 2006 (multivitamines, conférence NIH). doi:10.7326/0003-4819-145-5-200609050-00135 (résumé relu).
 - HAS, avis de la Commission de la transparence sur Eylea (résultat de recherche, consulté le 2026-10-08).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
