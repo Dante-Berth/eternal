@@ -1,8 +1,8 @@
 # Famille : complement
 
-Complément alimentaire ou ingrédient de complément. 99 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Complément alimentaire ou ingrédient de complément. 100 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (74)
+## Actifs (75)
 
 - [5-HTP (5-hydroxytryptophane, Griffonia)](../../fiches/actifs/5-htp.md) [B] — sante-mentale
 - [Acide alpha-lipoïque (ALA)](../../fiches/actifs/acide-alpha-lipoique.md) [A] — coeur-metabolisme, longevite
@@ -72,6 +72,7 @@ Complément alimentaire ou ingrédient de complément. 99 fiches. Page généré
 - [Tongkat ali (Eurycoma longifolia)](../../fiches/actifs/tongkat-ali.md) [A] — hormones-sexualite, muscle-os
 - [Urolithine A](../../fiches/actifs/urolithine-a.md) [B] — longevite
 - [Vinaigre de cidre](../../fiches/actifs/vinaigre-de-cidre.md) [A] — coeur-metabolisme
+- [Vitamine A (rétinol) et bêta-carotène](../../fiches/actifs/vitamine-a-et-beta-carotene.md) [A] — prevention, muscle-os, sens-bouche
 - [Vitamine B12 et folates (B9)](../../fiches/actifs/vitamine-b12-et-folates.md) [A] — prevention, cerveau
 - [Vitamine C orale (acide ascorbique)](../../fiches/actifs/vitamine-c-orale.md) [A] — prevention, coeur-metabolisme, peau
 - [Vitamine D](../../fiches/actifs/vitamine-d.md) [A] — muscle-os, prevention

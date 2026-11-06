@@ -1,14 +1,14 @@
 # Cible : sens-bouche
 
-Vue, audition, dents. 14 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Vue, audition, dents. 15 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
 ## Conditions (9)
 
 [Audition, perte auditive et acouphènes](../../fiches/conditions/audition-et-perte-auditive.md) [A] · [Cancer de la bouche et dépistage oral](../../fiches/conditions/cancer-de-la-bouche-depistage.md) [B] (aussi : prevention) · [Dents et parodontite (caries, gencives)](../../fiches/conditions/dents-et-parodontite.md) [A] · [Glaucome](../../fiches/conditions/glaucome.md) [A] (aussi : prevention) · [Myopie de l'enfant et de l'adolescent](../../fiches/conditions/myopie-enfant-adolescent.md) [A] (aussi : prevention) · [Résorption osseuse du visage (orbites, maxillaire, mâchoire)](../../fiches/conditions/resorption-osseuse-du-visage.md) [B] (aussi : peau, muscle-os) · [Rétinopathie diabétique et dépistage](../../fiches/conditions/retinopathie-diabetique.md) [B] (aussi : coeur-metabolisme, prevention) · [Sécheresse oculaire](../../fiches/conditions/secheresse-oculaire.md) [A] · [Vue : DMLA, cataracte et vieillissement de l'œil](../../fiches/conditions/vue-dmla-et-cataracte.md) [A]
 
-## Actifs (4)
+## Actifs (5)
 
-**complement** : [Astaxanthine](../../fiches/actifs/astaxanthine.md) [A] (aussi : peau) · [Ginkgo biloba](../../fiches/actifs/ginkgo.md) [A] (aussi : cerveau) · [Lutéine et zéaxanthine](../../fiches/actifs/luteine-et-zeaxanthine.md) [B] (aussi : prevention)
+**complement** : [Astaxanthine](../../fiches/actifs/astaxanthine.md) [A] (aussi : peau) · [Ginkgo biloba](../../fiches/actifs/ginkgo.md) [A] (aussi : cerveau) · [Lutéine et zéaxanthine](../../fiches/actifs/luteine-et-zeaxanthine.md) [B] (aussi : prevention) · [Vitamine A (rétinol) et bêta-carotène](../../fiches/actifs/vitamine-a-et-beta-carotene.md) [A] (aussi : prevention, muscle-os)
 
 **peptide** : [Carnosine topique et N-acétylcarnosine](../../fiches/actifs/carnosine-topique.md) [D] (aussi : peau)
 

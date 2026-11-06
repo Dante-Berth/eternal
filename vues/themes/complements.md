@@ -61,6 +61,7 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [Lutéine et zéaxanthine](../../fiches/actifs/luteine-et-zeaxanthine.md)
 - [Sélénium](../../fiches/actifs/selenium.md)
 - [Vitamine E (alpha-tocophérol)](../../fiches/actifs/vitamine-e.md)
+- [Vitamine A (rétinol) et bêta-carotène](../../fiches/actifs/vitamine-a-et-beta-carotene.md)
 - [Spiruline et chlorelle](../../fiches/actifs/spiruline-et-chlorelle.md)
 - [Cannelle](../../fiches/actifs/cannelle.md)
 - [Vinaigre de cidre](../../fiches/actifs/vinaigre-de-cidre.md)
