@@ -5,21 +5,21 @@ famille: complement
 cibles: [muscle-os, coeur-metabolisme]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-06
 sources_verifiees: partielle
 ---
 # L-carnitine (tartrate, acétyl-L-carnitine, propionyl)
 
 ## TL;DR
-- **Récupération musculaire (L-carnitine tartrate, LCLT)** : de petits essais (n=10 à 80, tous [B]) trouvent des CK, de la myoglobine et des courbatures plus basses après un effort, surtout avec 2 g/j de carnitine pendant 3 à 5 semaines. Pas de méta-analyse trouvée ; plusieurs essais viennent du même groupe de recherche (Kraemer, Volek) [B].
-- **Performance** : aucun effet net démontré. Un essai chez l'adulte actif de 45–52 ans trouve moins de dommages mais **aucun effet sur la force ni la puissance** [B] (PMID 20045157). La revue systématique de 11 études sur la performance n'est pas une méta-analyse [B].
-- **Perte de poids** : méta-analyse de 9 ECR (n=911) : environ −1,3 kg de poids, effet qui diminue avec la durée [A] (PMID 27335245). Aucun effet « brûleur de graisse » démontré chez le sujet entraîné en bonne santé [?].
+- **Récupération musculaire (L-carnitine tartrate, LCLT)** : de petits essais (n=10 à 80, tous [B]) trouvent des CK, de la myoglobine et des courbatures plus basses après un effort, surtout avec 2 g/j de carnitine pendant 3 à 5 semaines. Une méta-analyse de 7 ECR confirme moins de courbatures et des CK, myoglobine et LDH plus bas à 24 h seulement, sans effet au-delà [A] (PMID 32154768) ; plusieurs essais primaires viennent du même groupe (Kraemer, Volek) [B].
+- **Performance** : aucun effet net démontré. Un essai chez l'adulte actif de 45–52 ans trouve moins de dommages mais **aucun effet sur la force ni la puissance** [B] (PMID 20045157). La revue systématique de 11 études (pas une méta-analyse) rapporte un gain à haute intensité avec 3 à 4 g en aigu ou 2 à 2,72 g/j pendant 9 à 24 semaines, rien à intensité modérée [B] (PMID 34959912).
+- **Perte de poids** : méta-analyse de 9 ECR (n=911) : environ −1,3 kg de poids, effet qui diminue avec la durée [A] (PMID 27335245). Aucun essai ou méta-analyse trouvé sur un effet « brûleur de graisse » chez le sujet entraîné en bonne santé [?].
 - **Sécurité** : la carnitine alimente la voie microbiote → TMA → TMAO. Un ECR de 12 semaines (LCLT 1 g/j) montre une hausse du TMAO plasmatique [B] (PMID 37533033). Le lien TMAO → événements cardiovasculaires est observationnel, et l'effet est surestimé selon une méta-analyse parapluie de 2026 [A, observationnel] (PMID 42778937). Aucun essai de la supplémentation sur des événements cardiovasculaires trouvé [?].
 - **Cognition (acétyl-L-carnitine)** : Cochrane sur la démence d'Alzheimer : pas de bénéfice objectif [A, négatif] (PMID 12804452).
-- **France** : statut du complément non vérifié ici (BDPM, ANSES) [?] ; statut AMA non vérifié [?].
+- **France** : spécialité Levocarnil (lévocarnitine) à la BDPM, liste I, prescription hospitalière (consulté le 2026-11-06) ; statut du complément (arrêté, ANSES) et statut AMA non consultés [?].
 
 ## Mécanisme
-La carnitine transporte les acides gras à longue chaîne vers la mitochondrie pour la bêta-oxydation (PMID 16901595, PMID 34959912) [B, revues]. L'organisme la synthétise (foie, rein) et l'apporte par l'alimentation ; le déficit en dehors de maladies (dialyse, maladies métaboliques) n'est pas documenté ici [?]. Le raisonnement marketing « plus de carnitine = plus de graisse brûlée » suppose que la carnitine musculaire limite l'oxydation chez un sujet non carencé : non démontré dans les sources lues [?].
+La carnitine transporte les acides gras à longue chaîne vers la mitochondrie pour la bêta-oxydation (PMID 16901595, PMID 34959912) [B, revues]. L'organisme la synthétise (foie, rein) et l'apporte par l'alimentation ; en dialyse, le déficit est décrit comme fréquent (réduction de l'apport et de la synthèse rénale, épuration par la dialyse) (PMID 40864195, énoncé de l'introduction) ; un déficit chez l'adulte sain n'a pas été recherché [?]. Le raisonnement marketing « plus de carnitine = plus de graisse brûlée » suppose que la carnitine musculaire limite l'oxydation chez un sujet non carencé : non démontré dans les sources lues [?].
 
 Autres mécanismes proposés pour la récupération : baisse du stress oxydant et des marqueurs de la purine, augmentation des récepteurs aux androgènes musculaires (PMID 20045157, PMID 16826026) [B, biomarqueurs, pas des critères cliniques]. La carnitine freine aussi l'entrée des hormones thyroïdiennes dans le noyau (voir sécurité) (PMID 11502782).
 
@@ -33,11 +33,11 @@ Autres mécanismes proposés pour la récupération : baisse du stress oxydant e
 | Crossover, 10 hommes, 2 g/j de LCLT, 3 semaines (PMID 12930169) | moins de dommage tissulaire en IRM de la cuisse après squats ; hormones peu modifiées sauf IGFBP-3 | [B, n=10] |
 | Crossover, 10 hommes entraînés en résistance (PMID 16826026) | contenu en récepteurs aux androgènes plus élevé avant l'effort sous LCLT | [B, n=10, biomarqueur] |
 
-Lecture honnête : les effets sont sur des **marqueurs** (CK, myoglobine) et sur des symptômes subjectifs, avec de petits effectifs. Je n'ai trouvé aucune méta-analyse isolant la carnitine seule sur la récupération [?], et aucun effet clair sur la performance mesurée. Les CK sont un marqueur biologique, pas un gain de santé en soi. Sur la méthode, les essais crossover sont courts (3 semaines). Voir [récupération musculaire](../conditions/recuperation-musculaire.md).
+Lecture honnête : les effets sont sur des **marqueurs** (CK, myoglobine) et sur des symptômes subjectifs, avec de petits effectifs. La méta-analyse de 7 ECR (PMID 32154768) va dans le même sens (courbatures, CK, myoglobine et LDH à 24 h seulement, effet limité à l'entraînement en résistance et aux sujets non entraînés selon les auteurs) [A] ; aucun effet clair sur la performance mesurée. Les CK sont un marqueur biologique, pas un gain de santé en soi. Sur la méthode, les essais crossover sont courts (3 semaines). Voir [récupération musculaire](../conditions/recuperation-musculaire.md).
 
 ### Performance sportive
-- Revue systématique de 11 études (L-carnitine, LCLT, propionyl/glycine-propionyl-L-carnitine ; 1 à 3 g/j en chronique pendant 4 à 24 semaines, 3 à 4 g en aigu) : certaines études rapportent moins d'effort perçu, plus de puissance en test de type Wingate, plus de répétitions à la presse (PMID 34959912) ; revue sans méta-analyse, résultats hétérogènes selon les protocoles [B]. Je n'ai lu que le début du résumé : la conclusion globale de la revue n'a pas été vérifiée [?].
-- Chez le sujet entraîné non carencé, aucune méta-analyse de la performance trouvée [?]. Les effets les mieux décrits portent sur la récupération (ci-dessus), pas sur la performance maximale (PMID 20045157).
+- Revue systématique de 11 études (L-carnitine, LCLT, propionyl/glycine-propionyl-L-carnitine ; 1 à 3 g/j en chronique pendant 4 à 24 semaines, 3 à 4 g en aigu) : certaines études rapportent moins d'effort perçu, plus de puissance en test de type Wingate, plus de répétitions à la presse (PMID 34959912) ; revue sans méta-analyse, résultats hétérogènes selon les protocoles [B]. Résumé relu en entier (2026-11-06) : 3 à 4 g pris 60 à 90 min avant le test, ou 2 à 2,72 g/j pendant 9 à 24 semaines, améliorent la performance à haute intensité ; aucune amélioration à intensité modérée.
+- Chez le sujet entraîné non carencé, aucune méta-analyse de la performance trouvée (recherche PubMed « carnitine, performance, méta-analyse, randomisé » du 2026-11-06 : 3 résultats, aucun sur la performance) [?]. Les effets les mieux décrits portent sur la récupération (ci-dessus), pas sur la performance maximale (PMID 20045157).
 
 ### Masse maigre, composition corporelle, perte de graisse
 | Indication | Résultat | Preuve |
@@ -46,16 +46,16 @@ Lecture honnête : les effets sont sur des **marqueurs** (CK, myoglobine) et sur
 | Méta-analyse parapluie (8 méta-analyses, 16 352 sujets) | poids ES −1,11, IMC ES −0,33, tour de taille ES −1,34 ; I² ≈ 90 % pour poids et IMC | [A, forte hétérogénéité] (PMID 40298161) |
 | Centenaires fatigués, 2 g/j, ECR n=66 | masse grasse −1,8 kg vs +0,6 kg, masse musculaire +3,8 kg vs +0,8 kg (placebo) | [B, ECR n=66, centenaires] (PMID 18065594) |
 
-Lecture honnête : un effet de l'ordre de 1 kg est cliniquement mince ; l'hétérogénéité est forte et la méta-régression indique un effet qui s'érode. La méta-analyse parapluie recoupe des méta-analyses qui partagent les mêmes essais. Le gain de masse musculaire de 3,8 kg chez les centenaires est surprenant par son ampleur et n'a pas été répliqué dans les sources lues [?]. Aucune donnée trouvée chez le sujet jeune entraîné sur la masse maigre [?].
+Lecture honnête : un effet de l'ordre de 1 kg est cliniquement mince ; l'hétérogénéité est forte et la méta-régression indique un effet qui s'érode. La méta-analyse parapluie recoupe des méta-analyses qui partagent les mêmes essais. Le gain de masse musculaire de 3,8 kg chez les centenaires est surprenant par son ampleur et n'a pas été répliqué dans les sources lues ; un pilote de 24 semaines chez 65–70 ans en bonne santé (1,5 g/j de LCLT) ne trouve aucun changement de composition corporelle ni de force [B, ECR pilote] (PMID 29473908). Aucune donnée trouvée chez le sujet jeune entraîné sur la masse maigre [?].
 
 ### Fatigue, âge, sarcopénie
 - ECR chez 66 centenaires avec fatigue à l'effort, 2 g/j de lévocarnitine : fatigue physique et mentale réduites, MMSE +4,1 vs +0,6 [B, ECR n=66, centenaires] (PMID 18065594). Population très particulière, peu transposable à un adulte de 50 ans.
-- Sarcopénie : une recherche PubMed sur « carnitine sarcopenia older adults » a renvoyé 45 résultats que je n'ai pas lus : [?].
+- Sarcopénie : aucun ECR chez le sujet âgé sarcopénique non malade trouvé. Femmes de 65–70 ans en bonne santé, 1,5 g/j de LCLT pendant 24 semaines : ni force ni inflammation (IL-6, TNF-α, CRP) ni IGF-1 modifiées [B, ECR pilote] (PMID 29473908). Dans l'insuffisance rénale terminale, une méta-analyse d'ECR de faible qualité note une masse musculaire accrue sous L-carnitine en critère secondaire [A, faible qualité, secondaire] (PMID 35565785). Cirrhotiques sarcopéniques en attente de greffe : mortalité post-greffe 16,7 % vs 55,6 % [B, ECR ouvert n=53, mono-centre] (PMID 40962224), population très spécifique.
 
 ### Cognition
 - Acétyl-L-carnitine dans la démence d'Alzheimer (Cochrane, 11 essais, recherche arrêtée en 2003) : bénéfice sur l'impression clinique globale à 12 et 24 semaines (OR 2,33 ; 3,91), **aucun bénéfice** sur la cognition, la sévérité ou l'autonomie ; les auteurs jugent le résultat possiblement dû au hasard (comparaisons multiples) [A, négatif] (PMID 12804452). Revue ancienne.
 - Adulte sain : aucun essai ou méta-analyse trouvé [?].
-- Dépression chronique (dysthymie) : une méta-analyse en réseau classe l'acétyl-L-carnitine plus efficace que le placebo (OR 5,67), mais le résumé ne détaille pas le nombre ni la taille des essais ; je le traite comme hypothèse, pas comme preuve [A, preuves limitées] (PMID 24448972).
+- Dépression chronique (dysthymie) : une méta-analyse en réseau classe l'acétyl-L-carnitine plus efficace que le placebo (OR 5,67), mais le résumé ne détaille pas le nombre ni la taille des essais ; je le traite comme hypothèse, pas comme preuve [A, preuves limitées] (PMID 24448972). Une méta-analyse plus récente (14 ECR et 1 étude ouverte, 809 participants ; 10 études poolées) conclut à une baisse des symptômes dépressifs vs placebo, mais le résumé ne donne ni l'effet chiffré ni le risque de biais, et l'affirmation « comparable aux antidépresseurs » n'est pas vérifiée : à lire en texte intégral [A, non relu en détail] (PMID 42261369).
 
 ### Diabète, résistance à l'insuline
 | Population | Résultat | Preuve |
@@ -71,7 +71,7 @@ Lecture honnête : effet réel mais petit ; la carnitine ne remplace pas un trai
 - Récupération : 2 g/j de carnitine sous forme de tartrate, 3 semaines (PMID 12930169, 20045157) ; 5 semaines dans l'ECR n=80 (dose non relevée dans le résumé) (PMID 34684429).
 - ECR sur le TMAO : 1 g/j de LCLT pendant 12 semaines, avec leucine (PMID 37533033).
 - Seuil de sécurité : un « niveau observé sûr » de 2 000 mg/j de L-carnitine en prise chronique, calculé par une analyse de risque signée par un syndicat de l'industrie des compléments (CRN) ; au-delà, données jugées insuffisantes [B, revue de l'industrie] (PMID 16901595).
-- **Doses vendues en France** : non relevées, aucun produit vérifié ici [?]. À distinguer : la dose est exprimée soit en tartrate, soit en L-carnitine équivalente ; comparer les étiquettes à la dose de carnitine équivalente des essais.
+- **Doses vendues en France** : un seul produit relevé, Carnipure en gélules (Nutrimuscle) : 1 636 mg de carnitine pour 4 gélules, environ 20 €/mois (site de marque, 2026-10-12, voir [fiche produit](../produits/l-carnitine-carnipure-nutrimuscle.md)) ; les autres produits n'ont pas été relevés. À distinguer : la dose est exprimée soit en tartrate, soit en L-carnitine équivalente ; comparer les étiquettes à la dose de carnitine équivalente des essais.
 
 ## Formes disponibles et statut
 | Forme | Usage étudié | Remarque |
@@ -81,8 +81,8 @@ Lecture honnête : effet réel mais petit ; la carnitine ne remplace pas un trai
 | Acétyl-L-carnitine (ALCAR) | cognition, démence, humeur | efficacité nulle dans l'Alzheimer (Cochrane) |
 | Propionyl-L-carnitine / glycine-propionyl | performance (revue) | peu d'essais isolés |
 
-- **France/UE** : la carnitine est vendue comme complément alimentaire ; le statut exact (liste des substances autorisées, arrêté du 26 septembre 2016) et l'éventuelle spécialité à base de lévocarnitine inscrite à la BDPM n'ont pas été vérifiés ici : à contrôler sur la BDPM et sur Légifrance [?].
-- **AMA** : statut non vérifié sur la liste des interdictions en vigueur ; ne pas présumer. Le risque pour un sportif contrôlé reste la contamination du produit : préférer un produit certifié antidopage [?].
+- **France/UE** : la carnitine est vendue comme complément alimentaire ; le statut exact (liste des substances autorisées, arrêté du 26 septembre 2016) et n'ont pas été consultés (Légifrance en erreur 403 le 2026-11-06) [?]. Médicament : la BDPM (fichiers ouverts CIS, CPD, CIP, consultés le 2026-11-06) liste deux spécialités Alfasigma, Levocarnil 1 g/5 ml injectable (AMM 1988) et Levocarnil 100 mg/ml solution buvable (AMM 1986), toutes deux liste I, prescription hospitalière, remboursées à 65 % (indications non relues).
+- **AMA** : statut non vérifié (page et PDF de la liste 2026 inaccessibles par outil le 2026-11-06) ; ne pas présumer. Le risque pour un sportif contrôlé reste la contamination du produit : préférer un produit certifié antidopage [?].
 
 ## Sécurité, interactions, incompatibilités
 - **TMAO** : la carnitine alimentaire est transformée par le microbiote en TMA, puis en TMAO par le foie, via le γ-butyrobétaïne (PMID 34949826). Dans l'ECR n=27 de femmes ménopausées sous LCLT 1 g/j, le TMAO plasmatique était plus élevé que sous placebo (p<0,001), sans variation de la densité osseuse [B, ECR n=27] (PMID 37533033). Chez des patients PKU, l'excrétion urinaire de TMAO était plus élevée avec la carnitine dans l'alimentation médicale [B] (PMID 29490096).
@@ -92,8 +92,8 @@ Lecture honnête : effet réel mais petit ; la carnitine ne remplace pas un trai
   - Aucun essai randomisé n'a testé la supplémentation en carnitine sur des événements cardiovasculaires dans les sources lues [?]. Position honnête : hausse du TMAO prouvée, conséquence clinique **inconnue**, signal observationnel faible. Prudence raisonnable en cas de maladie cardiovasculaire, d'insuffisance rénale ou de risque élevé.
 - **Hormones thyroïdiennes** : la carnitine antagonise l'action périphérique des hormones thyroïdiennes (ECR n=50, femmes sous lévothyroxine à dose suppressive, 2 ou 4 g/j, 6 mois : moins de symptômes d'hyperthyroïdie) [B, ECR n=50] (PMID 11502782). Conséquence théorique : atténuation possible de l'effet de la lévothyroxine ; non testée chez l'hypothyroïdien traité [?]. Avis médical si thyroïde.
 - **Anticoagulants** : aucune étude trouvée dans PubMed (recherche « carnitine acenocoumarol INR » : 0 résultat) ; interaction non documentée dans mes sources [?]. Un article de 2006 (Hathcock, industrie) affirme l'absence d'interaction mais ne fait pas autorité ici (PMID 16901595).
-- **Odeur de poisson, troubles digestifs** : non retrouvés dans les résumés lus ; fréquence inconnue [?]. L'odeur corporelle de poisson est plausible par production de TMA, mais non sourcée ici [?].
-- **Insuffisance rénale, dialyse, grossesse** : populations particulières (la carnitine est utilisée en dialyse sous contrôle médical) ; données non lues en détail [?]. Avis médical obligatoire.
+- **Odeur de poisson, troubles digestifs** : non retrouvés dans les résumés lus ; recherche PubMed ciblée (carnitine, effets indésirables, odeur de poisson, essai randomisé, 2026-11-06) : 0 résultat ; fréquence inconnue [?]. L'odeur corporelle de poisson est plausible par production de TMA, mais non sourcée ici [?].
+- **Insuffisance rénale, dialyse, grossesse** : populations particulières ; en dialyse pédiatrique, une revue systématique (9 études, 194 patients, dont 3 ECR) décrit un gain d'hémoglobine et une baisse des besoins en EPO dans une cohorte, qualité limitée (PMID 40864195) ; dialyse adulte et grossesse non lues. Avis médical obligatoire.
 - **Niveau de sécurité global** : « sûr jusqu'à 2 000 mg/j » est une évaluation de l'industrie, à nuancer (PMID 16901595).
 
 ## Mythes marketing démontés
@@ -104,10 +104,10 @@ Lecture honnête : effet réel mais petit ; la carnitine ne remplace pas un trai
 - **« Sans effet secondaire, c'est naturel »** : le TMAO augmente sous LCLT [B] (PMID 37533033).
 
 ## Produits notables
-[Carnitine Carnipure® Nutrimuscle](../produits/l-carnitine-carnipure-nutrimuscle.md) ; autres produits non relevés [?].
+[Carnitine Carnipure® Nutrimuscle](../produits/l-carnitine-carnipure-nutrimuscle.md) ; autres produits non relevés.
 
 ## Sources
-Recherche menée uniquement via PubMed (MCP), résumés lus ; 2026-10-06.
+Recherche via PubMed (MCP), résumés lus ; 2026-10-06 et 2026-11-06.
 - PMID 34684429 — Stefan M et al., *Nutrients* 2021 (ECR n=80, LCLT 5 semaines). doi:10.3390/nu13103432
 - PMID 20045157 — Ho JY et al., *Metabolism* 2010 (crossover, adultes de 45–52 ans). doi:10.1016/j.metabol.2009.11.012
 - PMID 12930169 — Kraemer WJ et al., *J Strength Cond Res* 2003 (crossover n=10). (DOI non reproduit : contient des chevrons)
@@ -127,6 +127,13 @@ Recherche menée uniquement via PubMed (MCP), résumés lus ; 2026-10-06.
 - PMID 29490096 — Stroup BM et al., *J Nutr* 2018 (PKU, TMAO urinaire). doi:10.1093/jn/nxx039
 - PMID 11502782 — Benvenga S et al., *J Clin Endocrinol Metab* 2001 (carnitine, hyperthyroïdie). doi:10.1210/jcem.86.8.7747
 - PMID 16901595 — Hathcock JN, Shao A, *Regul Toxicol Pharmacol* 2006 (analyse de risque, niveau observé sûr). doi:10.1016/j.yrtph.2006.06.007
-- Statuts FR/UE et AMA : non consultés [?].
+- BDPM, fichiers ouverts CIS_bdpm, CIS_COMPO_bdpm, CIS_CPD_bdpm, CIS_CIP_bdpm (Levocarnil, CIS 60016589 et 67578132), consultés le 2026-11-06.
+- Complément (arrêté, ANSES), Légifrance (403) et liste AMA : non consultés le 2026-11-06 [?].
+- PMID 32154768 — Yarizadh H et al., *J Am Coll Nutr* 2020 (méta-analyse de 7 ECR, dommages musculaires). doi:10.1080/07315724.2019.1661804
+- PMID 29473908 — Sawicka AK et al., *Nutrients* 2018 (ECR pilote, femmes de 65–70 ans). doi:10.3390/nu10020255
+- PMID 35565785 — March DS et al., *Nutrients* 2022 (méta-analyse, sarcopénie en insuffisance rénale terminale). doi:10.3390/nu14091817
+- PMID 40962224 — El-Razek Salama MA et al., *Clin Nutr ESPEN* 2025 (ECR ouvert, cirrhose et greffe). doi:10.1016/j.clnesp.2025.09.008
+- PMID 42261369 — Kumar R et al., *Neuropsychiatr Dis Treat* 2026 (ALC et troubles de l'humeur). doi:10.2147/NDT.S586506
+- PMID 40864195 — Chen J et al., *Pediatr Nephrol* 2025 (dialyse pédiatrique). doi:10.1007/s00467-025-06929-5
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
