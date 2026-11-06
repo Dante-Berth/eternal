@@ -15,7 +15,7 @@ sources_verifiees: partielle
 - AREDS2 (4 203 patients à risque de DMLA avancée) : lutéine 10 mg + zéaxanthine 2 mg vs placebo, HR de progression 0,90 (IC 98,7 % 0,76-1,07), non significatif [B, ECR unique n=4 203] (PMID 23644932).
 - Cochrane 2023 : lutéine/zéaxanthine seules, progression vers la forme tardive RR 0,94 (0,87-1,01), certitude faible ; une seule étude (4 176 participants), presque tous sous formule AREDS [A, faible certitude] (PMID 37702300).
 - Pas de recommandation de prise « en prévention » avant un diagnostic de DMLA intermédiaire posé par l'ophtalmologue ; aucun effet démontré sur la cognition ; cataracte : non recherchée.
-- Sécurité : la formule AREDS d'origine avec bêta-carotène augmente le cancer du poumon chez les fumeurs et anciens fumeurs (AREDS2 : 2,0 % vs 0,9 %, p nominal = 0,04) ; pas ce risque avec lutéine/zéaxanthine.
+- Sécurité : la formule AREDS d'origine avec bêta-carotène augmente le cancer du poumon chez les fumeurs et anciens fumeurs (AREDS2 : 2,0 % vs 0,9 %, p nominal = 0,04) ; pas ce risque avec lutéine/zéaxanthine. Voir [vitamine A et bêta-carotène](vitamine-a-et-beta-carotene.md).
 
 ## Mécanisme
 - La lutéine et la zéaxanthine s'accumulent dans la macula (pigment maculaire) et filtrent la lumière bleue. Les suppléments augmentent la densité optique du pigment maculaire (MPOD) : WMD 0,07 chez les patients atteints de DMLA (IC 0,03-0,11) et 0,09 chez les sujets sains (IC 0,05-0,14), 20 ECR, 1 764 participants [A] (PMID 27420092). Le lien entre cette hausse et une vision durablement meilleure ou une maladie évitée n'est pas démontré par ces essais.
