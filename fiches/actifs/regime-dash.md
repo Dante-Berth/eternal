@@ -47,7 +47,7 @@ Pas d'effet indésirable rapporté dans les résumés lus. Le régime élève l'
 
 Statut réglementaire : sans objet (pattern alimentaire).
 
-Voir aussi : [tension artérielle](../conditions/tension-arterielle.md) · [régime méditerranéen](regime-mediterraneen.md) · [MIND](regime-mind.md) · [synthèse alimentation](alimentation.md).
+Voir aussi : [tension artérielle](../conditions/tension-arterielle.md) · [sodium et potassium](sodium-et-potassium.md) · [régime méditerranéen](regime-mediterraneen.md) · [MIND](regime-mind.md) · [synthèse alimentation](alimentation.md).
 
 ## Sources
 - PMID 32330233 — Filippou C.D. et al., *Adv Nutr* 2020. doi:10.1093/advances/nmaa041
