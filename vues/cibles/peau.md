@@ -1,10 +1,10 @@
 # Cible : peau
 
-Peau. 64 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Peau. 65 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
-## Conditions (6)
+## Conditions (7)
 
-[Acné](../../fiches/conditions/acne.md) [A] (aussi : sante-mentale, hormones-sexualite) · [Dépistage du mélanome et des cancers de la peau](../../fiches/conditions/depistage-cancer-peau-melanome.md) [B] (aussi : prevention) · [Mode de vie et rides : sport, sommeil, alimentation, tabac, alcool](../../fiches/conditions/mode-de-vie-et-peau.md) [B] (aussi : longevite) · [Rides du visage, vieillissement cutané et sillons nasogéniens](../../fiches/conditions/rides-et-sillons-nasogeniens.md) [A] · [Résorption osseuse du visage (orbites, maxillaire, mâchoire)](../../fiches/conditions/resorption-osseuse-du-visage.md) [B] (aussi : sens-bouche, muscle-os) · [SOPK (syndrome des ovaires polykystiques)](../../fiches/conditions/sopk-syndrome-ovaires-polykystiques.md) [A] (aussi : hormones-sexualite, coeur-metabolisme, cheveux, sante-mentale)
+[Acné](../../fiches/conditions/acne.md) [A] (aussi : sante-mentale, hormones-sexualite) · [Dermatite atopique (eczéma atopique)](../../fiches/conditions/dermatite-atopique.md) [A] (aussi : prevention) · [Dépistage du mélanome et des cancers de la peau](../../fiches/conditions/depistage-cancer-peau-melanome.md) [B] (aussi : prevention) · [Mode de vie et rides : sport, sommeil, alimentation, tabac, alcool](../../fiches/conditions/mode-de-vie-et-peau.md) [B] (aussi : longevite) · [Rides du visage, vieillissement cutané et sillons nasogéniens](../../fiches/conditions/rides-et-sillons-nasogeniens.md) [A] · [Résorption osseuse du visage (orbites, maxillaire, mâchoire)](../../fiches/conditions/resorption-osseuse-du-visage.md) [B] (aussi : sens-bouche, muscle-os) · [SOPK (syndrome des ovaires polykystiques)](../../fiches/conditions/sopk-syndrome-ovaires-polykystiques.md) [A] (aussi : hormones-sexualite, coeur-metabolisme, cheveux, sante-mentale)
 
 ## Actifs (27)
 
