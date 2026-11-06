@@ -65,6 +65,8 @@ Limites : « meilleure qualité » signifie la moins faible d'un champ pauvre ; 
 ## Produits notables
 Aucune fiche produit dans ce dépôt. Voir [alopécie androgénétique](../conditions/alopecie-androgenetique.md), [alimentation et cheveux](alimentation-cheveux.md), [finastéride](finasteride.md), [dutastéride](dutasteride.md), [boosters de testostérone](boosters-de-testosterone.md) (même logique marketing « anti-DHT »), [zinc](zinc.md).
 
+Voir aussi : [hyperplasie bénigne de la prostate](../conditions/hyperplasie-benigne-prostate.md).
+
 ## Sources
 - PMID 22551330, MacDonald et al., « Serenoa repens monotherapy for benign prostatic hyperplasia (BPH): an updated Cochrane systematic review », BJU Int 2012 (résumé relu).
 - PMID 31952967, Russo et al., réseau de méta-analyses *Serenoa repens* vs placebo vs alpha-bloquants, Eur Urol Focus 2021 (résumé relu).

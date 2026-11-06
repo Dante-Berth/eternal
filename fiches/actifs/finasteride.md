@@ -63,6 +63,8 @@ Fiche produit : [Finastéride Zydus France 1 mg](../produits/finasteride-zydus-1
 
 Fiches « examen » liées : [PSA](../biomarqueurs/biomarqueur-psa.md)
 
+Voir aussi : [hyperplasie bénigne de la prostate](../conditions/hyperplasie-benigne-prostate.md).
+
 ## Sources
 - PMID 9777765 — Kaufman K.D. et al., *J Am Acad Dermatol* 1998, essais pivots. doi:10.1016/s0190-9622(98)70007-6
 - PMID 11809594 — Finasteride Male Pattern Hair Loss Study Group, *Eur J Dermatol* 2002, 5 ans.

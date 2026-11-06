@@ -63,6 +63,8 @@ Pas de fiche produit : médicament sur ordonnance et hors AMM pour les cheveux. 
 
 Fiches « examen » liées : [PSA](../biomarqueurs/biomarqueur-psa.md)
 
+Voir aussi : [hyperplasie bénigne de la prostate](../conditions/hyperplasie-benigne-prostate.md).
+
 ## Sources
 - PMID 28294070 — Arif T. et al., *Curr Clin Pharmacol* 2017, revue. doi:10.2174/1574884712666170310111125
 - PMID 17110217 — Olsen E.A. et al., *J Am Acad Dermatol* 2006. doi:10.1016/j.jaad.2006.05.007
