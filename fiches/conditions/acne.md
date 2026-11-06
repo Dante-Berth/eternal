@@ -16,19 +16,19 @@ sources_verifiees: partielle
 - La qualité des essais est moyenne à très faible et les résultats sont incohérents entre comparaisons directes et indirectes (PMID 35789996) : les classements sont des ordres de grandeur, pas des vérités.
 
 ## Mécanismes
-- Acné vulgaire : maladie inflammatoire chronique du follicule pilo-sébacé. Piliers classiques (hyperséborrhée sous androgènes, hyperkératinisation folliculaire, *Cutibacterium acnes*, inflammation) : non revérifiés pour cette fiche [?].
+- Acné vulgaire : maladie inflammatoire chronique du follicule pilo-sébacé. Quatre piliers : hyperkératinisation folliculaire, production de sébum, colonisation par *Cutibacterium acnes*, inflammation, avec un rôle central des androgènes sur la glande sébacée (PMID 42312792, résumé de revue) ; la production de sébum sous androgènes est décrite comme nécessaire au développement de l'acné [B, revue narrative] (PMID 38146664).
 - Acné de l'adulte, surtout féminine : revue systématique de 20 articles liant l'hyperandrogénie, des antécédents familiaux et une alimentation à index glycémique élevé au développement de l'acné adulte ; le lien alimentaire passe par insuline, IGF-1, puis stimulation de la glande sébacée (PMID 40309637) [B, revue d'études observationnelles, mécanisme supposé].
 
 ## Traitements classés par niveau de preuve
 
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
-| Rétinoïde + peroxyde de benzoyle (topique, [Epiduo](../produits/epiduo-adapalene-peroxyde-0-1-2-5.md)) | Kératolytique + antibactérien oxydant | [A, faible certitude] : acné légère à modérée, différence moyenne de réduction des lésions 26 % vs placebo (IC 17-35 %) (PMID 35789996) ; réduction supérieure des lésions inflammatoires, non inflammatoires et totales vs placebo (PMID 38943431) | Médicament sur ordonnance, grossesse contre-indiquée (voir [peroxyde](../actifs/peroxyde-de-benzoyle.md)) | non vérifié [?] |
+| Rétinoïde + peroxyde de benzoyle (topique, [Epiduo](../produits/epiduo-adapalene-peroxyde-0-1-2-5.md)) | Kératolytique + antibactérien oxydant | [A, faible certitude] : acné légère à modérée, différence moyenne de réduction des lésions 26 % vs placebo (IC 17-35 %) (PMID 35789996) ; réduction supérieure des lésions inflammatoires, non inflammatoires et totales vs placebo (PMID 38943431) | Médicament sur ordonnance (liste I), non remboursable, grossesse contre-indiquée (voir [peroxyde](../actifs/peroxyde-de-benzoyle.md)) ; BDPM consultée le 2026-11-06 | prix libre, non fixé par la BDPM (30 g et 45 g) |
 | Peroxyde de benzoyle seul ([Cutacnyl](../produits/cutacnyl-peroxyde-de-benzoyle-5.md)) | Antibactérien oxydant | [A, faible certitude] : meilleur que le placebo (PMID 38943431) | Médicament sur ordonnance | voir fiche produit |
 | Adapalène seul ([Différine](../produits/differine-adapalene-0-1.md)), trétinoïne ([Effederm](../produits/effederm-tretinoine-0-05.md)) | Rétinoïde topique | [A, faible certitude] : tous les agents seuls battent le placebo sauf le tazarotène (lésions inflammatoires et non inflammatoires) (PMID 38943431) ; [rétinoïdes](../actifs/retinoides.md) | Médicament sur ordonnance | voir fiches produit |
 | Rétinoïde + clindamycine topique | Rétinoïde + antibiotique | [A, faible certitude] : option la plus efficace en acné modérée à sévère parmi les topiques, réduction moyenne de 44 % des lésions vs placebo (PMID 35789996) ; la clindamycine n'ajoute rien sur les lésions non inflammatoires (PMID 38943431) | Médicament sur ordonnance | non vérifié [?] |
 | [Acide azélaïque](../actifs/acide-azelaique.md) | Antibactérien, anti-kératinisant | [A] meilleur que le véhicule, probablement moins que le peroxyde de benzoyle (voir fiche) | Voir fiche | voir fiche |
-| Isotrétinoïne orale | Réduction de la glande sébacée (mécanisme non revérifié [?]) | [A, faible certitude] : meilleur traitement oral en acné modérée à sévère, 58 % de réduction (IC 37-79 %) à dose cumulée ≥ 120 mg/kg (PMID 35789996) | Médicament sur ordonnance, réservé au dermatologue ; statut exact et programme de prévention de grossesse : non consultés dans la BDPM [?] | non vérifié [?] |
+| Isotrétinoïne orale | Réduction de la production de sébum (PMID 38146664, résumé : l'isotrétinoïne orale module le sébum) | [A, faible certitude] : meilleur traitement oral en acné modérée à sévère, 58 % de réduction (IC 37-79 %) à dose cumulée ≥ 120 mg/kg (PMID 35789996) | Liste I, prescription initiale réservée aux dermatologues, renouvellement non restreint, 65 % ; programme de prévention des grossesses obligatoire chez la femme en âge de procréer (BDPM et ANSM, consultées le 2026-11-06) | Curacné 40 mg, 30 capsules : 37,53 € honoraire compris (BDPM, 2026-11-06) ; coût mensuel dépend de la dose, non calculé |
 | Tétracycline orale + peroxyde + rétinoïde topique | Antibiotique + topiques | [A, faible certitude] : 44 % de réduction en acné modérée à sévère (PMID 35789996) ; les tétracyclines orales sont moins bien tolérées que le placebo | Médicament sur ordonnance | non vérifié [?] |
 | Antibiotiques oraux, contraceptifs hormonaux | | [A, faible certitude] : pas d'efficacité démontrée après ajustement du biais en acné légère à modérée (PMID 35789996) | Médicament sur ordonnance | |
 | [Spironolactone](../actifs/spironolactone.md) | Antiandrogène, hors AMM dans l'acné | Voir fiche | Voir fiche | voir fiche |
@@ -65,7 +65,7 @@ Non prescription : ce que la littérature appuie, à valider avec un médecin.
 
 ## Sécurité
 - Topiques (peroxyde, rétinoïdes) : irritation, sécheresse ; tolérance inférieure au placebo (PMID 35789996). Statut et contre-indications : [peroxyde](../actifs/peroxyde-de-benzoyle.md) (association adapalène-peroxyde contre-indiquée pendant la grossesse selon le RCP cité).
-- Isotrétinoïne orale : effets mucocutanés (chéilite, prurit, sécheresse) rapportés dans la méta-analyse (PMID 40868102) ; tératogénicité, bilan biologique, contraception : connaissance générale non sourcée dans cette fiche, à vérifier dans le RCP/ANSM [?]. Ne jamais se procurer d'isotrétinoïne hors circuit médical.
+- Isotrétinoïne orale : effets mucocutanés (chéilite, prurit, sécheresse) rapportés dans la méta-analyse (PMID 40868102) ; tératogénicité : contre-indication absolue pendant la grossesse, malformations graves (cerveau, visage, cœur) chez plus de 30 % des fœtus exposés selon l'ANSM (point d'information du 21/10/2020, mis à jour le 30/03/2021, consulté le 2026-11-06) ; environ 175 grossesses exposées par an en France depuis 2010 (même source). Programme de prévention : contraception ≥ 1 mois avant, pendant et ≥ 1 mois après le traitement ; test de grossesse avant, chaque mois dans les 3 jours précédant la consultation, et 1 mois après l'arrêt ; accord de soins signé, carte-patiente ; prescription et délivrance limitées à 30 jours. Troubles psychiatriques (anxiété, dépression, idées suicidaires) rapportés : surveillance de l'humeur demandée par l'ANSM. Bilan biologique : non recherché dans cette fiche [?]. Ne jamais se procurer d'isotrétinoïne hors circuit médical.
 - Tétracyclines orales : moins bien tolérées que le placebo (PMID 35789996).
 - Spironolactone : hyperkaliémie, troubles menstruels (voir [fiche](../actifs/spironolactone.md)).
 - Incompatibilités entre actifs : irritation accrue de l'association rétinoïde + peroxyde (voir fiche peroxyde) ; exfoliants (AHA/BHA) en plus d'un rétinoïde : prudence (voir [AHA et BHA](../actifs/aha-bha.md)).
@@ -75,7 +75,9 @@ Non prescription : ce que la littérature appuie, à valider avec un médecin.
 
 ## Statut réglementaire
 - Peroxyde de benzoyle (Cutacnyl) et association adapalène-peroxyde (Epiduo) : médicaments sur ordonnance en France (BDPM, consulté le 2026-10-13 par la fiche [peroxyde](../actifs/peroxyde-de-benzoyle.md)).
-- Isotrétinoïne orale, clindamycine topique, tétracyclines : statut, remboursement et conditions de prescription non consultés pour cette fiche (BDPM/ANSM) [?].
+- Epiduo : BDPM (consultée le 2026-11-06) : liste I, « prix libre, médicament non remboursable », SMR modéré (CT du 18/01/2012).
+- Isotrétinoïne orale (exemple Curacné 40 mg, Pierre Fabre) : liste I, médicament à surveillance particulière, prescription initiale réservée aux spécialistes en dermatologie, renouvellement non restreint, remboursée à 65 %, SMR important (CT du 21/09/2022), indication : acnés sévères résistantes aux traitements classiques (BDPM, consultée le 2026-11-06 ; RCP du 25/06/2026). ANSM, « Traitement contre l'acné : règles de bon usage de l'isotrétinoïne », 21/10/2020, mis à jour le 30/03/2021 (consulté le 2026-11-06) : dernière intention, cure habituelle de 4 à 6 mois.
+- Clindamycine topique, tétracyclines orales : statut et remboursement non consultés (BDPM) [?].
 - Statut AMA : non pertinent pour les traitements cités, non recherché.
 
 ## Sources
@@ -89,6 +91,8 @@ Références relues contre leur résumé PubMed (consulté le 2026-11-06), sauf 
 7. Telkkälä A et al. *Health Sci Rep* 2025 — PMID 40309637 — [DOI](https://doi.org/10.1002/hsr2.70697)
 8. Ilari S et al. *Nutrients* 2024 — PMID 39519424 — [DOI](https://doi.org/10.3390/nu16213591)
 9. Jian X et al. *Crit Rev Food Sci Nutr* 2024 — PMID 39682053 — [DOI](https://doi.org/10.1080/10408398.2024.2440063)
-10. BDPM via la fiche [peroxyde de benzoyle](../actifs/peroxyde-de-benzoyle.md) (consulté le 2026-10-13).
+10. PMID 38146664 — Del Rosso JQ, Kircik L, *J Dermatolog Treat* 2023 — [DOI](https://doi.org/10.1080/09546634.2023.2296855) ; PMID 42312792 — Torres-Zegarra C, Warnken SG, *Curr Opin Pediatr* 2026 — [DOI](https://doi.org/10.1097/MOP.0000000000001589). Résumés lus le 2026-11-06.
+11. BDPM : fiches Epiduo et Curacné 40 mg (consultées le 2026-11-06) ; ANSM, bon usage de l'isotrétinoïne (21/10/2020, MAJ 30/03/2021, consulté le 2026-11-06).
+12. BDPM via la fiche [peroxyde de benzoyle](../actifs/peroxyde-de-benzoyle.md) (consulté le 2026-10-13).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
