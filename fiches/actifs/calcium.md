@@ -44,12 +44,12 @@ Constituant minéral de l'os ; la calcémie est régulée finement (vitamine D, 
 ## Concentrations étudiées vs concentrations vendues
 - Essai WHI : 1000 mg de calcium élémentaire (carbonate) + 400 UI D3/j [A] (PMID 16481635) ; essai de 2014 : ~1200 mg/j de calcium total, dont des comprimés de citrate de 200 mg [B] (PMID 24937025).
 - Doses vendues en pharmacie/web : non relevées dans cette fiche [?].
-- Apports de référence (ANC ANSES, VNR européenne 800 mg/j) : non consultés [?].
+- Apports de référence (consultés le 2026-11-06) : ANSES, référence nutritionnelle pour la population 950 mg/j à partir de 25 ans, 1000 mg/j à 18-24 ans, mêmes valeurs pour la femme enceinte ou allaitante, limite supérieure 2500 mg/j (tableau ANSES « références nutritionnelles en vitamines et minéraux », lu via un résumé de recherche, pas la page elle-même) ; EFSA 2015 : même PRI de 950 mg/j. VNR d'étiquetage UE : 800 mg/j (règlement 1169/2011, annexe XIII, lu sur legislation.gov.uk, version britannique reprise de l'UE ; amendements éventuels non vérifiés). Les adultes français consomment en moyenne ~810 mg/j (étude CCAF 2016 citée par un site secondaire, non retenu comme preuve).
 
 ## Formes disponibles et statut
 - Alimentation : produits laitiers, eaux minérales calciques, légumes verts, sardines avec arêtes ; non évalué ici par source primaire [?].
 - Compléments : carbonate, citrate et autres sels ; différences d'absorption ou de risque entre sels non recherchées [?].
-- Statut France/UE : complément alimentaire (DGCCRF) ; certaines spécialités calcium + vitamine D sont des médicaments, statut BDPM non consulté ce jour [?]. Statut AMA/WADA : non consulté [?].
+- Statut France/UE : complément alimentaire (DGCCRF) ; certaines spécialités calcium + vitamine D sont des médicaments, statut BDPM non consulté ce jour [?]. Statut AMA/WADA : recherche du 2026-11-06 sans mention du calcium dans la liste 2026 (entrée en vigueur le 1er janvier 2026) ; liste PDF non lue en entier [?].
 
 ## Sécurité, interactions, incompatibilités
 - Calculs rénaux, hypercalciurie, hypercalcémie [A, B] (voir ci-dessus). Antécédent de lithiase calcique : avis médical.
@@ -78,5 +78,6 @@ Aucune fiche produit calcium. Pour les compléments combinés, voir [vitamine D3
 - PMID 26473773 — Bolland MJ, Grey A, Reid IR, *Climacteric* 2015. doi:10.3109/13697137.2015.1098266
 - PMID 25114781 — Bolland MJ, Grey A, Reid IR, *Ther Adv Drug Saf* 2013. doi:10.1177/2042098613499790
 - PMID 26440516 — Bolland MJ et al., *PLoS One* 2015. doi:10.1371/journal.pone.0139975
+- Réglementaire / références : ANSES (références nutritionnelles vitamines et minéraux, 2026-11-06, via résumé de recherche) ; EFSA, *EFSA Journal* 2015, doi:10.2903/j.efsa.2015.4101 ; règlement (UE) 1169/2011 annexe XIII (legislation.gov.uk, 2026-11-06). Les huit PMID ci-dessus ont été revérifiés le 2026-11-06 : titres, auteurs, chiffres et types d'étude concordent.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
