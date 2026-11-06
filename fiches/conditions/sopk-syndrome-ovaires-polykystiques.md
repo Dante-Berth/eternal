@@ -24,13 +24,13 @@ sources_verifiees: partielle
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
 | Mode de vie (alimentation, exercice) | Poids, insuline, lipides | [A, faible certitude] : exercice seul vs témoin, insuline à jeun −2,44 µUI/mL, HOMA-IR −0,57, LDL −7,39 mg/dL (qualité très faible à faible) (PMID 30755271) ; perte de poids avant conception : IMC −0,34 kg/m² seulement, naissances vivantes sans différence (PMID 41035114) | non applicable | variable |
-| Létrozole (infertilité) | Inhibiteur de l'aromatase, ovulation | [B, ECR unique n=750] : naissances vivantes cumulées 27,5 % vs 19,1 % sous clomifène, RR 1,44 (1,10 à 1,87) (PMID 25006718) | médicament sur ordonnance ; indication SOPK non vérifiée en BDPM [?] | non recherché |
+| Létrozole (infertilité) | Inhibiteur de l'aromatase, ovulation | [B, ECR unique n=750] : naissances vivantes cumulées 27,5 % vs 19,1 % sous clomifène, RR 1,44 (1,10 à 1,87) (PMID 25006718) | médicament sur ordonnance ; hors AMM dans le SOPK : le RCP Femara (BDPM, consulté le 2026-11-06) ne mentionne que le cancer du sein de la femme ménopausée | non recherché |
 | Contraceptif oral combiné | Cycles, hyperandrogénie | Recommandé par la ligne directrice adolescente pour cycles irréguliers et hyperandrogénie clinique (faibles doses) (PMID 40069730) | médicament sur ordonnance | non recherché |
-| [Metformine](../actifs/metformine.md) | Sensibilité à l'insuline | [A, faible certitude] : vs pilule, moins efficace sur le cycle (Peto OR 0,08 ; 0,01 à 0,45) et la testostérone totale, mais baisse davantage l'insuline à jeun (−3,46) ; 4 ECR, 104 patientes, ancienne (2007) (PMID 17261574) ; envisageable chez l'adolescente pour métabolisme et cycle (PMID 40069730) | hors AMM dans le SOPK [?] (BDPM non consultée) | non recherché |
+| [Metformine](../actifs/metformine.md) | Sensibilité à l'insuline | [A, faible certitude] : vs pilule, moins efficace sur le cycle (Peto OR 0,08 ; 0,01 à 0,45) et la testostérone totale, mais baisse davantage l'insuline à jeun (−3,46) ; 4 ECR, 104 patientes, ancienne (2007) (PMID 17261574) ; envisageable chez l'adolescente pour métabolisme et cycle (PMID 40069730) | hors AMM dans le SOPK : Glucophage indiqué dans le diabète de type 2 (BDPM, consulté le 2026-11-06) | non recherché |
 | [Spironolactone](../actifs/spironolactone.md) | Antiandrogène | Hirsutisme : voir la fiche ; efficacité dans le SOPK en tant que tel non étudiée ici [?] | AMM hirsutisme chez l'adulte (BDPM, consultée le 2026-10-13, via fiche spironolactone) | voir fiche |
-| [Inositol](../actifs/inositol.md) | Signal insuline | [A, faible certitude] : preuve « limitée et non concluante » (PMID 38163998) ; voir la fiche | complément alimentaire | voir fiche |
+| [Inositol](../actifs/inositol.md) | Signal insuline | [A, faible certitude] : preuve « limitée et non concluante » : 30 essais (n=2230), 19 poolés ; bénéfices possibles sur certains paramètres métaboliques, DCI possible sur l'ovulation, metformine peut-être meilleure sur rapport taille-hanches et hirsutisme (PMID 38163998) ; voir la fiche | complément alimentaire | voir fiche |
 | [Régime à faible index glycémique](../actifs/regime-faible-index-glycemique.md) | Réponse glycémique | [A, hétérogénéité forte] : HOMA-IR −0,78 (10 ECR, 403 femmes) ; pas d'effet sur le poids (voir la fiche) | non applicable | — |
-| Régime cétogène | Faible teneur en glucides | méta-analyse récente (PMID 39978319) : résultats chiffrés non relus ici [?] | non applicable | — |
+| Régime cétogène | Faible teneur en glucides | [A, faible certitude] méta-analyse de 7 études, femmes en surpoids ou obèses (PMID 39978319) : baisse de poids, d'IMC, de HOMA-IR, de LDL, de triglycérides, de LH et de testostérone, hausse de SHBG (SMD du résumé, signes incohérents dans le texte ; chiffres non repris). Petites études, probablement non randomisées pour certaines : à relire en texte intégral | non applicable | — |
 
 ## Protocoles : débutant / intermédiaire / avancé
 - Débutant : consulter pour confirmer le diagnostic et exclure d'autres causes ; bilan hormonal ([bilan hormonal femme](../biomarqueurs/biomarqueur-bilan-hormonal-femme.md), [testostérone, SHBG](../biomarqueurs/biomarqueur-testosterone-shbg.md)) ; activité physique ([exercice physique](../actifs/exercice-physique.md)) et alimentation ([synthèse](../actifs/alimentation.md)).
@@ -45,7 +45,7 @@ sources_verifiees: partielle
 ## Mythes marketing démontés
 - « Inositol = metformine naturelle » : absence de différence significative sur 8 ECR, mais absence de différence n'est pas équivalence ; voir [inositol](../actifs/inositol.md) [A, faible certitude].
 - Compléments « équilibrant les hormones » (cure, tisanes, etc.) : aucune donnée recherchée dans cette fiche [?].
-- Le régime cétogène comme traitement : preuves non relues ici [?].
+- Le régime cétogène comme traitement : méta-analyse de seulement 7 études, effets annoncés sur tous les paramètres mais grossesses/naissances vivantes trop rares pour conclure (PMID 39978319) ; pas de comparaison à un autre régime.
 
 ## Ce que peu de gens savent (sourcé uniquement)
 - Le risque accru de complications de grossesse (miscarriage, diabète gestationnel, hypertension, prééclampsie) est établi sur 63 études observationnelles, aggravé dans les phénotypes hyperandrogéniques, et disparaît dans les grossesses assistées [B, observationnel] (PMID 30674081). Les troubles hypertensifs de grossesse : OR 2,02 (1,83 à 2,22), significatif après ajustement sur âge, IMC et parité [B, observationnel] (PMID 34655376).
@@ -72,7 +72,8 @@ sources_verifiees: partielle
 - PMID 34176074 : Anagnostis P et al., Endocrine 2021, diabète de type 2.
 - PMID 30674081 : Bahri Khomami M et al., Obes Rev 2019, complications de grossesse.
 - PMID 34655376 : Pan et al., Endocrine 2021, troubles hypertensifs de grossesse.
-- PMID 38163998 et 39978319 : cités via les fiches inositol et résumé PubMed ; PMID 38163998 non relu directement ici.
-- Statut réglementaire : BDPM via la fiche spironolactone (consultée le 2026-10-13) ; autres statuts non consultés.
+- PMID 38163998 : Fitz V et al., J Clin Endocrinol Metab 2024, inositol (résumé relu 2026-11-06).
+- PMID 39978319 : Turetta C et al., Gynecol Obstet Invest 2025, régime cétogène (résumé relu 2026-11-06).
+- Statut réglementaire : BDPM Femara et Glucophage consultés le 2026-11-06 ; spironolactone via sa fiche (2026-10-13) ; pilule combinée, prix, RCP metformine (effets indésirables, contre-indications) non consultés.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
