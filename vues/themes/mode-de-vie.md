@@ -18,6 +18,7 @@ Leviers transversaux, qui servent toutes les catégories. Trois fiches de synth�
 ## Nutrition : régimes
 - [Régime méditerranéen](../../fiches/actifs/regime-mediterraneen.md)
 - [Régime DASH](../../fiches/actifs/regime-dash.md)
+- [Sodium et potassium : sel et substituts de sel](../../fiches/actifs/sodium-et-potassium.md)
 - [Régime MIND](../../fiches/actifs/regime-mind.md)
 - [Régimes végétarien et végétalien](../../fiches/actifs/regime-vegetarien-vegetalien.md)
 - [Régime cétogène et pauvre en glucides](../../fiches/actifs/regime-cetogene-et-pauvre-en-glucides.md)
@@ -27,6 +28,7 @@ Leviers transversaux, qui servent toutes les catégories. Trois fiches de synth�
 - [Régime nordique](../../fiches/actifs/regime-nordique.md)
 - [Régime japonais](../../fiches/actifs/regime-japonais.md)
 - [Régime pauvre en FODMAP (SII)](../../fiches/actifs/regime-low-fodmap.md)
+- [Syndrome du côlon irritable (vue d'ensemble des leviers)](../../fiches/conditions/syndrome-colon-irritable.md)
 - [Régime anti-inflammatoire et indice inflammatoire alimentaire (DII)](../../fiches/actifs/regime-anti-inflammatoire.md)
 - [Régime à faible index glycémique](../../fiches/actifs/regime-faible-index-glycemique.md)
 - [Régime Portfolio (cholestérol)](../../fiches/actifs/regime-portfolio.md)

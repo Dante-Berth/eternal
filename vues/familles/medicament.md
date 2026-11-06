@@ -1,8 +1,8 @@
 # Famille : medicament
 
-Molécule pharmaceutique, autorisée ou expérimentale (hors peptides). 43 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Molécule pharmaceutique, autorisée ou expérimentale (hors peptides). 44 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (31)
+## Actifs (32)
 
 - [Acarbose (usage longévité)](../../fiches/actifs/acarbose.md) [B] — coeur-metabolisme, longevite
 - [Acide azélaïque](../../fiches/actifs/acide-azelaique.md) [A] — peau
@@ -13,6 +13,7 @@ Molécule pharmaceutique, autorisée ou expérimentale (hors peptides). 43 fiche
 - [Flibansérine](../../fiches/actifs/flibanserine.md) [A] — hormones-sexualite
 - [Hydroquinone (mélasma)](../../fiches/actifs/hydroquinone.md) [A] — peau
 - [Inhibiteurs de la myostatine et de l'activine (bimagrumab, apitegromab, trévogrumab, follistatine…)](../../fiches/actifs/inhibiteurs-de-la-myostatine-et-de-lactivine.md) [A] — muscle-os, longevite
+- [Inhibiteurs de la pompe à protons (IPP)](../../fiches/actifs/inhibiteurs-pompe-protons-ipp.md) [A] — prevention, muscle-os, cerveau
 - [Inhibiteurs du SGLT2 (empagliflozine, dapagliflozine) hors indication diabète](../../fiches/actifs/sglt2-inhibiteurs.md) [A] — coeur-metabolisme, longevite
 - [Kétoconazole topique](../../fiches/actifs/ketoconazole.md) [B] — cheveux
 - [Lithium à faible dose (carbonate, orotate)](../../fiches/actifs/lithium-faible-dose.md) [B] — cerveau, sante-mentale

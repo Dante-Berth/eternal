@@ -1,8 +1,8 @@
 # Famille : alimentation
 
-Aliment, groupe d'aliments ou régime. 55 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Aliment, groupe d'aliments ou régime. 56 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (55)
+## Actifs (56)
 
 - [AGEs alimentaires (produits de glycation avancée) : réduire l'exposition](../../fiches/actifs/ages-glycation-alimentaire.md) [B] — coeur-metabolisme, longevite, prevention
 - [Ail et oignon (Allium)](../../fiches/actifs/ail-et-oignon.md) [A] — coeur-metabolisme, prevention
@@ -56,6 +56,7 @@ Aliment, groupe d'aliments ou régime. 55 fiches. Page générée par `python3 s
 - [Régimes végétarien et végétalien (vegan)](../../fiches/actifs/regime-vegetarien-vegetalien.md) [A] — coeur-metabolisme, prevention, muscle-os
 - [Sarrasin, quinoa et pseudo-céréales](../../fiches/actifs/sarrasin-quinoa-et-pseudo-cereales.md) [B] — coeur-metabolisme, prevention
 - [Seigle et orge](../../fiches/actifs/seigle-et-orge.md) [A] — coeur-metabolisme, prevention
+- [Sodium et potassium (sel, substituts de sel)](../../fiches/actifs/sodium-et-potassium.md) [A] — coeur-metabolisme, prevention
 - [Tomate, carotte, poivron rouge et aliments colorés (caroténoïdes, vitamine C)](../../fiches/actifs/tomate-carotte-poivron-et-aliments-colores.md) [B] — coeur-metabolisme, prevention
 - [Vitamines : sources alimentaires et absorption](../../fiches/actifs/vitamines-aliments-et-absorption.md) [A] — coeur-metabolisme, longevite
 - [Œufs](../../fiches/actifs/oeufs.md) [A] — coeur-metabolisme, prevention

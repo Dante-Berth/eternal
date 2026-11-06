@@ -40,11 +40,13 @@ Périmètre : dépistages organisés, tabac, alcool, vaccins. Souvent les levier
 - [Goutte et hyperuricémie](../../fiches/conditions/goutte-et-hyperuricemie.md)
 - [Cancer de l'estomac et éradication d'Helicobacter pylori](../../fiches/conditions/cancer-estomac-helicobacter-pylori.md)
 - [Cancer de l'œsophage et endobrachyœsophage (Barrett)](../../fiches/conditions/cancer-oesophage-barrett.md)
+- [Inhibiteurs de la pompe à protons (IPP) : risques au long cours, déprescription](../../fiches/actifs/inhibiteurs-pompe-protons-ipp.md)
 - [Cancer du foie (carcinome hépatocellulaire)](../../fiches/conditions/cancer-foie-carcinome-hepatocellulaire.md)
 - [Cancer du pancréas : facteurs de risque et absence de dépistage](../../fiches/conditions/cancer-pancreas.md)
 - [Stéatose hépatique métabolique (MASLD / MASH)](../../fiches/conditions/steatose-hepatique-metabolique-masld.md)
 - [Prévention du cancer colorectal hors dépistage](../../fiches/conditions/prevention-cancer-colorectal-hors-depistage.md)
 - [Maladie cœliaque et intolérances : quand dépister](../../fiches/conditions/maladie-coeliaque-et-intolerances.md)
+- [Syndrome du côlon irritable : ce qui soulage vraiment](../../fiches/conditions/syndrome-colon-irritable.md)
 
 ## Vaccins de l'adulte
 - [Zona (Shingrix) et lien démence](../../fiches/actifs/vaccin-zona-shingrix.md)
