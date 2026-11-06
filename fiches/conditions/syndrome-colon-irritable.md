@@ -1,0 +1,88 @@
+---
+titre: "Syndrome du côlon irritable (intestin irritable) : ce qui soulage vraiment"
+type: condition
+cibles: [prevention, sante-mentale]
+preuve_globale: A
+statut_fr: non_applicable
+derniere_maj: 2026-11-06
+sources_verifiees: partielle
+---
+# Syndrome du côlon irritable (SII)
+
+## TL;DR
+- Le SII est classé comme un trouble de l'interaction intestin-cerveau (et non plus « fonctionnel » au sens d'imaginaire) ; le diagnostic repose sur les symptômes et l'élimination d'une cause organique, pas sur un examen positif (PMID 33903147).
+- **Régime pauvre en FODMAP** : le mieux étayé des leviers alimentaires. Méta-analyse en réseau, 13 ECR, 944 patients : RR de non-amélioration 0,67 (0,48-0,91) vs régime habituel [A] (PMID 34376515). Revue parapluie : RR 1,48 (1,14-1,93), certitude GRADE modérée, mais essais courts [A] (PMID 39110917). Voir [regime-low-fodmap](../actifs/regime-low-fodmap.md).
+- **Thérapies cérébro-intestinales** (TCC, hypnose dirigée sur l'intestin, psychothérapie dynamique) : efficaces sur les symptômes globaux, certitude faible à très faible. Hypnose : RR de non-amélioration 0,79 (0,66-0,95), 12 essais, 1507 patients ; TCC : 0,65 (0,53-0,80), 9 essais, 1150 patients [A, faible certitude] (PMID 41077057).
+- **Menthe poivrée (huile en gélules gastro-résistantes)** : supérieure au placebo, mais certitude très faible et plus d'effets indésirables [A, très faible certitude] (PMID 35942669).
+- **Probiotiques** : certaines souches seulement, certitude faible à très faible dans presque toutes les analyses [A, faible certitude] (PMID 37541528). Voir [probiotiques](../actifs/probiotiques.md).
+- **Psyllium (fibres solubles)** : un seul ECR de médecine générale convaincant [B, ECR unique n=275] (PMID 19713235) ; l'insoluble (son) n'aide pas dans cet essai. Voir [psyllium-et-fibres-solubles](../actifs/psyllium-et-fibres-solubles.md).
+- Aucun de ces leviers n'a une certitude élevée : la plupart des essais ne sont pas à faible risque de biais et la publication sélective est suspectée (PMID 41077057, PMID 42362221).
+
+## Mécanismes
+Interaction intestin-cerveau perturbée (sensibilité viscérale, motricité, microbiote, facteurs psychologiques) : cadre posé par les recommandations britanniques (PMID 33903147). Poids relatif de chaque mécanisme : [?] non détaillé ici.
+
+## Traitements classés par niveau de preuve
+| Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
+|---|---|---|---|---|
+| Régime pauvre en FODMAP (avec diététicien) | réduction des glucides fermentescibles | [A] RR 0,67 (0,48-0,91) (PMID 34376515) ; GRADE modéré, court terme (PMID 39110917) | non applicable | [?] non relevé |
+| TCC spécifique au SII (dont contact minimal / internet) | modification des réactions aux symptômes | [A, faible certitude] CBT RR 0,65 (0,53-0,80) ; CBT internet à contact minimal 0,77 (0,61-0,96) (PMID 41077057) | acte de psychothérapie, [?] remboursement non consulté | [?] |
+| Hypnothérapie dirigée sur l'intestin | relaxation guidée, modulation de la perception viscérale | [A, faible certitude] RR 0,79 (0,66-0,95) (PMID 41077057) ; suivi non contrôlé de 2 ans : 62-65 % de répondeurs maintenus [B] (PMID 40491242) | acte de psychothérapie, [?] | [?] |
+| Antidépresseurs tricycliques / IRSNa (usage hors indication) | modulation de la douleur viscérale | [A, faible certitude] IRSNa RR 0,49 (0,32-0,75), aucun essai à faible risque de biais ; tricycliques 0,60 (0,43-0,85) (PMID 42362221) | médicament sur ordonnance, hors AMM pour le SII [?] non vérifié BDPM | [?] |
+| Huile essentielle de menthe poivrée | antispasmodique | [A, très faible certitude] 10 ECR, 1030 patients : RR global 0,65 (0,43-0,98), NNT 4 ; douleur 0,76 (0,62-0,93), NNT 7 ; événements indésirables RR 1,57 (1,04-2,37) (PMID 35942669) | voir « Statut réglementaire » | [?] |
+| Probiotiques | microbiote, barrière intestinale | [A, faible certitude] 82 ECR, 10 332 patients ; certitude modérée pour les souches *Escherichia*, faible pour *Lactobacillus* et *L. plantarum* 299V, très faible pour les combinaisons ; événements indésirables non augmentés (PMID 37541528) | complément alimentaire (voir fiche) | voir fiche |
+| Psyllium (10 g/j) | fibre soluble, régule le transit | [B, ECR unique n=275] répondeurs à 1 mois 57 % vs 35 % placebo (RR 1,60 ; 1,13-2,26), 36 % d'abandons sous psyllium (PMID 19713235) ; fibres solubles « améliorent » les symptômes mais effet faible et certitude faible à très faible [A, faible certitude] (PMID 39110917) | voir fiche | voir fiche |
+| Activité physique | motricité, stress, inflammation | [A, faible certitude] méta-analyse en réseau de 16 études : aérobie modérée et Pilates améliorent IBS-SSS et qualité de vie ; échantillons petits, résumé sans chiffres cités ici (PMID 41756281) | non applicable | 0 |
+
+## Protocoles : débutant / intermédiaire / avancé
+Pas de protocole de dosage détaillé ici ; ordre logique d'après l'état des preuves, à discuter avec un médecin :
+- **Débutant** : confirmer le diagnostic avec un médecin (éliminer cœliaque, MICI, etc. : voir [maladie-coeliaque-et-intolerances](maladie-coeliaque-et-intolerances.md)), hygiène alimentaire de base, fibres solubles si constipation, activité physique régulière.
+- **Intermédiaire** : régime pauvre en FODMAP en trois phases (éviction courte, réintroduction, personnalisation), de préférence avec un diététicien ; ne pas rester en éviction stricte.
+- **Avancé** : thérapie cérébro-intestinale (TCC, hypnose) ; en cas de douleur dominante, le médecin peut évaluer un neuromodulateur à faible dose (voir tableau).
+
+## Erreurs fréquentes
+- Rester en régime FODMAP strict indéfiniment : risque de carences et d'altération du microbiote (voir [regime-low-fodmap](../actifs/regime-low-fodmap.md)).
+- Prendre un probiotique au hasard : l'effet dépend de la souche, et la certitude reste faible (PMID 37541528).
+- Prendre du psyllium sans assez d'eau : risque d'obstruction (voir [psyllium-et-fibres-solubles](../actifs/psyllium-et-fibres-solubles.md)).
+- Considérer les thérapies psychologiques comme « c'est dans la tête » : leur efficacité est comparable en ordre de grandeur à celle de plusieurs traitements médicamenteux, avec les mêmes limites de preuve (PMID 42362221).
+
+## Mythes marketing démontés
+- « Probiotique qui guérit le côlon irritable » : amélioration possible pour certaines souches, jamais guérison ; certitude faible à très faible (PMID 37541528) [A, faible certitude].
+- « Les nutriments naturels soulagent le SII » : la revue parapluie de 58 méta-analyses (175 essais) conclut que les effets des interventions nutritionnelles sont surtout petits, de certitude faible à très faible, hors probiotiques et régime pauvre en FODMAP (PMID 39110917).
+- « Test d'intolérance alimentaire par IgG pour guider le régime » : [?] non recherché dans cette fiche.
+- Association de menthe poivrée et carvi (Menthacarin) : les essais poolés concernent la dyspepsie fonctionnelle, pas le SII ; l'étude est du fabricant (affiliations Schwabe) (PMID 36502789).
+
+## Ce que peu de gens savent (sourcé uniquement)
+- L'hypnose garde des répondeurs à 2 ans chez 62-65 % des patients suivis après un programme infirmier (étude de suivi sans groupe contrôle) (PMID 40491242).
+- Les effets des fibres insolubles (son) n'ont pas été supérieurs au placebo dans l'ECR de Bijkerk ; seul le psyllium a bénéficié (PMID 19713235) [B, ECR unique n=275].
+- Une approche « personnalisée » (choisir la thérapie psychologique selon la dynamique des symptômes) n'a pas fait mieux que l'allocation inverse dans un essai pilote de 79 patients (PMID 42837716) [B, ECR pilote].
+
+## Statut réglementaire
+- Antidépresseurs, antispasmodiques sur ordonnance : médicaments ; indication SII exacte et remboursement [?] non consultés (BDPM non interrogée pour cette fiche).
+- Huile de menthe poivrée en gélules et probiotiques : vendus en France comme compléments alimentaires ou médicaments à base de plantes selon le produit ; statut précis [?] non consulté (BDPM/DGCCRF).
+- Psyllium : voir [psyllium-et-fibres-solubles](../actifs/psyllium-et-fibres-solubles.md) (laxatif de lest, BDPM consultée le 2026-10-14 dans cette fiche).
+
+## Sécurité, populations à risque
+- Menthe poivrée : événements indésirables plus fréquents que le placebo (RR 1,57 ; 1,04-2,37) ; le critère « reflux gastro-œsophagien » figure parmi ceux analysés, détails non lus dans le résumé (PMID 35942669). Interactions, grossesse, enfants : [?] non recherchés.
+- Probiotiques : pas de sur-risque d'événements indésirables dans 55 essais, mais populations immunodéprimées non étudiées ici [?] (PMID 37541528).
+- Psyllium : eau suffisante, contre-indications du RCP (occlusion, sténose, MICI) : voir sa fiche.
+- Régime pauvre en FODMAP : à éviter sans avis chez les personnes à risque de trouble du comportement alimentaire [?] non sourcé ici ; voir sa fiche.
+
+## Quand consulter
+- Avant tout autodiagnostic : le diagnostic de SII suppose l'élimination d'autres causes. Signes qui justifient un avis rapide : sang dans les selles, perte de poids inexpliquée, anémie, symptômes nouveaux après 50 ans, diarrhée nocturne, antécédent familial de cancer colorectal ou de MICI. Liste classique [?] non vérifiée contre une source dans cette fiche ; voir [depistage-cancer-colorectal](depistage-cancer-colorectal.md).
+- Douleur persistante malgré les mesures de base : médecin ou gastro-entérologue.
+
+## Sources
+- PMID 34376515 — Black C.J. et al., *Gut* 2022. Efficacy of a low FODMAP diet in irritable bowel syndrome: systematic review and network meta-analysis. doi:10.1136/gutjnl-2021-325214 (déjà citée dans regime-low-fodmap, titre et auteur revérifiés par eutils ; chiffres repris de cette fiche)
+- PMID 39110917 — Zeraattalab-Motlagh S. et al., *Nutr Rev* 2025. Nutritional interventions in adult patients with IBS: umbrella review. doi:10.1093/nutrit/nuae107
+- PMID 35942669 — Ingrosso M.R. et al., *Aliment Pharmacol Ther* 2022. Peppermint oil in IBS: systematic review and meta-analysis. doi:10.1111/apt.17179
+- PMID 36502789 — Madisch A. et al., *Dig Dis* 2022. Menthacarin: systematic review and meta-analysis. doi:10.1159/000528553
+- PMID 41077057 — Thakur E.R. et al., *Lancet Gastroenterol Hepatol* 2025. Efficacy of behavioural therapies for IBS: network meta-analysis. doi:10.1016/S2468-1253(25)00238-9
+- PMID 42362221 — Khasawneh M. et al., *Gut* 2026. Gut-brain neuromodulators and brain-gut behaviour therapies for IBS: network meta-analysis. doi:10.1136/gutjnl-2026-339311
+- PMID 40491242 — Lövdahl J. et al., *United European Gastroenterol J* 2025. Nurse-administered gut-directed hypnotherapy for IBS: two-year follow-up. doi:10.1002/ueg2.70060
+- PMID 42837716 — Rämisch M. et al., *J Psychosom Res* 2026. Personalized psychotherapy in IBS: pilot RCT (PIONEER-IBS). doi:10.1016/j.jpsychores.2026.113003
+- PMID 37541528 — Goodoory V.C. et al., *Gastroenterology* 2023. Efficacy of probiotics in IBS. doi:10.1053/j.gastro.2023.07.018
+- PMID 19713235 — Bijkerk C.J. et al., *BMJ* 2009. Soluble or insoluble fibre in IBS in primary care? Randomised placebo controlled trial (chiffres repris de la fiche psyllium, titre et auteur revérifiés par eutils)
+- PMID 33903147 — Vasant D.H. et al., *Gut* 2021. British Society of Gastroenterology guidelines on the management of IBS. doi:10.1136/gutjnl-2021-324598
+- PMID 41756281 — Quan Z. et al., *Front Immunol* 2026. Exercise interventions in IBS: network meta-analysis. doi:10.3389/fimmu.2026.1730624
+
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

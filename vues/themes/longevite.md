@@ -18,6 +18,7 @@ Périmètre : ce qui est proposé pour « ralentir le vieillissement ». Règle 
 - [Biomarqueurs d'inflammation : ratio neutrophiles/lymphocytes (NLR) et indices de la NFS](../../fiches/biomarqueurs/biomarqueurs-inflammation-ratio-neutrophiles-lymphocytes-nlr.md)
 - [Biomarqueurs d'inflammation émergents : GlycA, GDF-15, suPAR](../../fiches/biomarqueurs/biomarqueurs-inflammation-emergents-glyca-gdf15-supar.md)
 - [Biomarqueur : thyroïde (TSH, T4 libre, anti-TPO)](../../fiches/biomarqueurs/biomarqueur-thyroide-tsh-t4-anti-tpo.md)
+- [Hypothyroïdie subclinique (fruste)](../../fiches/conditions/hypothyroidie-subclinique.md)
 - [Biomarqueur : RDW (largeur de distribution des globules rouges)](../../fiches/biomarqueurs/biomarqueur-rdw-hemogramme.md)
 
 ## Actifs

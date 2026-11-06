@@ -1,10 +1,10 @@
 # Cible : hormones-sexualite
 
-Hormones, sexualité, fertilité. 24 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Hormones, sexualité, fertilité. 25 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
-## Conditions (3)
+## Conditions (4)
 
-[Baisse de désir chez l'homme et testostérone](../../fiches/conditions/baisse-libido-homme-et-testosterone.md) [A] · [Dysfonction érectile](../../fiches/conditions/dysfonction-erectile.md) [A] · [Trouble du désir sexuel hypoactif chez la femme](../../fiches/conditions/desir-sexuel-hypoactif-femme.md) [A]
+[Baisse de désir chez l'homme et testostérone](../../fiches/conditions/baisse-libido-homme-et-testosterone.md) [A] · [Dysfonction érectile](../../fiches/conditions/dysfonction-erectile.md) [A] · [Hypothyroïdie subclinique (fruste)](../../fiches/conditions/hypothyroidie-subclinique.md) [A] (aussi : prevention, longevite) · [Trouble du désir sexuel hypoactif chez la femme](../../fiches/conditions/desir-sexuel-hypoactif-femme.md) [A]
 
 ## Biomarqueurs (5)
 
