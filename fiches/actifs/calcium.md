@@ -55,7 +55,7 @@ Constituant minéral de l'os ; la calcémie est régulée finement (vitamine D, 
 - Calculs rénaux, hypercalciurie, hypercalcémie [A, B] (voir ci-dessus). Antécédent de lithiase calcique : avis médical.
 - Les effets digestifs (constipation, événements gastro-intestinaux aigus) sont cités par Bolland [B] (PMID 26473773, revue narrative).
 - Association avec dose élevée de vitamine D : cumul de l'hypercalcémie possible ; mesurer calcémie et 25-OH D chez le patient à risque (voir [ionogramme calcium-magnésium](../biomarqueurs/biomarqueur-ionogramme-calcium-magnesium.md) et [25-OH vitamine D](../biomarqueurs/biomarqueur-vitamine-d-25-oh.md)).
-- Interactions médicamenteuses (lévothyroxine, bisphosphonates oraux, quinolones, fer) : connues en pratique mais non recherchées ici [?].
+- Interactions médicamenteuses (lévothyroxine, bisphosphonates oraux, quinolones, fer) : connues en pratique mais non recherchées ici [?]. Pour le fer : le calcium figure parmi les inhibiteurs de l'absorption du fer non héminique dans une revue sur modèle (PMID 11029010) ; voir [fer et ferritine](fer-et-ferritine.md).
 - Insuffisance rénale : le surrisque vasculaire des chélateurs calciques y est décrit [B] (PMID 28956363) ; avis néphrologique.
 
 ## Mythes marketing démontés
@@ -79,5 +79,6 @@ Aucune fiche produit calcium. Pour les compléments combinés, voir [vitamine D3
 - PMID 25114781 — Bolland MJ, Grey A, Reid IR, *Ther Adv Drug Saf* 2013. doi:10.1177/2042098613499790
 - PMID 26440516 — Bolland MJ et al., *PLoS One* 2015. doi:10.1371/journal.pone.0139975
 - Réglementaire / références : ANSES (références nutritionnelles vitamines et minéraux, 2026-11-06, via résumé de recherche) ; EFSA, *EFSA Journal* 2015, doi:10.2903/j.efsa.2015.4101 ; règlement (UE) 1169/2011 annexe XIII (legislation.gov.uk, 2026-11-06). Les huit PMID ci-dessus ont été revérifiés le 2026-11-06 : titres, auteurs, chiffres et types d'étude concordent.
+- PMID 11029010 — Zijp IM et al., *Crit Rev Food Sci Nutr* 2000.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

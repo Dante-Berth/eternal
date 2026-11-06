@@ -5,7 +5,7 @@ famille: complement
 cibles: [prevention, cheveux, muscle-os]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-10
+derniere_maj: 2026-11-06
 sources_verifiees: partielle
 ---
 # Fer et ferritine
@@ -31,32 +31,51 @@ Le fer entre dans l'hémoglobine, la myoglobine et des enzymes du métabolisme �
 | Insuffisance cardiaque avec carence | [A] | Fer intraveineux (carboxymaltose), 3 essais, 4 501 patients : moins d'hospitalisations (RR 0,86), pas d'effet sur la mortalité (PMID 37632415). Usage médical hospitalier. |
 | Chute de cheveux diffuse | [B] | Revue : association ferritine basse – alopécie, études de petite taille, aucun essai randomisé de traitement (PMID 20888064). |
 
-## Concentrations étudiées vs concentrations vendues
-Dose et schéma (quotidien, un jour sur deux) relèvent du médecin ou du pharmacien. Les formes comparées : le bisglycinate ferreux donne moins d'effets digestifs que les autres sels (IRR 0,36) et plus d'hémoglobine chez la femme enceinte [A] (PMID 36728680). La méta-analyse sur le sulfate ferreux ne trouve pas de relation entre dose et effets digestifs (PMID 25700159). Teneur réelle des compléments vendus en France : non recherchée [?].
+## Formes, schéma de prise et prix
+Dose et schéma relèvent du médecin ou du pharmacien. Ce que disent les études :
+- **Sulfate ferreux** (référence des essais) : effets digestifs OR 2,32 contre placebo, sans relation dose-effet [A] (PMID 25700159).
+- **Bisglycinate ferreux** : 17 essais, mais seulement 4 sur adultes non enceintes ou hommes (non méta-analysés). Contre les autres sels : moins d'effets digestifs (IRR 0,36) et plus d'hémoglobine chez la femme enceinte (SMD 0,54) ; pas de différence chez l'enfant ; ferritine : tendance non significative [A, hétérogène] (PMID 36728680). Chez l'adulte non enceinte, avantage non démontré [?].
+- **Fumarate** : aucune méta-analyse comparative trouvée ; pas de donnée sur sa tolérance relative [?]. Le sulfate, le fumarate et le bisglycinate sont des sels de fer(II) ; le pyrophosphate ferrique (formes « sucrosomiales ») est un fer(III).
+- **Prise à jour alterné** : essai randomisé de 66 femmes carencées (ferritine < 30 ng/mL, 42 jours) : 21 mg de fer un jour sur deux (pyrophosphate ferrique micronisé associé à un modulateur du microbiote) a élevé la ferritine comme 30 mg/jour de pyrophosphate sucrosomial, avec peu d'effets digestifs ; l'hémoglobine est restée stable ; auteurs liés au fabricant [B, ECR unique n=66] (PMID 42927507). Cohorte observationnelle non randomisée (171 femmes anémiques, sulfate ferreux) : hémoglobine à 3 mois 12,79 vs 12,68 g/dL (24 h vs 48 h, p = 0,692), mais recours au fer IV plus fréquent en alterné (26,8 % vs 13,9 %, p = 0,056) ; équivalence non démontrable [B] (PMID 42577054). Chez la femme enceinte, une revue narrative juge le quotidien plus efficace pour maintenir le statut, mais plus d'effets secondaires (PMID 42681977). Aucune méta-analyse d'ECR sur ce point trouvée dans PubMed [?].
+- **Prix (compléments, fer élément 14 mg/gélule)** : environ 0,17 à 0,30 € la gélule, soit 5 à 9 €/mois à 1 gélule/jour (Nat&Form 8,90 € les 30 sur une pharmacie en ligne ; Novoma 90 gélules à 0,22 €/gélule sur Atida ; relevé via recherche web, prix de vendeurs, jamais une preuve, 2026-11-06). Le médicament [Tardyferon 80 mg](../produits/tardyferon-80-mg.md) (80 mg de fer élément, sulfate) coûte 3,7 à 8,1 € par mois, remboursable : à efficacité documentée supérieure, il est moins cher.
+- Teneur réelle mesurée des compléments : non recherchée [?].
+
+## Absorption : ce qui l'aide, ce qui la gêne
+- **Vitamine C** : l'idée reçue « toujours avec de la vitamine C » est contredite par un essai d'équivalence randomisé (440 patients, anémie ferriprive) : hémoglobine à 2 semaines +2,00 vs +1,84 g/dL (différence 0,16, IC95 % −0,03 à 0,35), ferritine à 8 semaines +35,8 vs +34,5 ng/mL, effets indésirables 20,9 % vs 20,5 % [B, ECR unique n=440] (PMID 33136134). Essai ouvert, monocentrique, à doses de fer élevées (100 mg trois fois par jour) : ne dit rien des faibles doses. Voir [vitamine C orale](vitamine-c-orale.md).
+- **Thé, café, calcium, céréales complètes** : revue sur modèle de calcul, financée par un industriel (Unilever) : polyphénols, phytates et calcium inhibent l'absorption du fer non héminique ; vitamine C et viande/poisson l'augmentent et compensent l'inhibition du thé en repas standard ; conseil de boire le thé entre les repas [B, revue et modèle] (PMID 11029010). Chiffres d'inhibition par le café ou le calcium en complément : non relus [?]. Voir [calcium](calcium.md).
+- **IPP et antiacides** : mécanisme plausible (acidité gastrique). Série de 50 patients carencés sous oméprazole, sans groupe témoin : après 3 mois de sulfate ferreux, ferritine +10,2 µg/L et hémoglobine +0,8 g/dL en moyenne, réponse normale de l'hémoglobine chez 16 % [B, rétrospective sans témoin] (PMID 21150767). Contradiction partielle : analyse post hoc de deux essais chez insuffisants rénaux sous citrate ferrique, sans effet des anti-sécrétoires gastriques sur ferritine et saturation [B, autre sel de fer, autre population] (PMID 35821366). Voir [IPP](inhibiteurs-pompe-protons-ipp.md).
+- **Chirurgie bariatrique (bypass)** : sur 23 patients carencés, un seul a absorbé suffisamment après 100 mg de sulfate ferreux [B] (PMID 23918279) ; la voie IV est alors souvent nécessaire.
+- **Helicobacter pylori, maladie cœliaque** : causes de carence réfractaire au fer oral (revue française, PMID 21196096) [B, revue narrative]. Voir [maladie cœliaque](../conditions/maladie-coeliaque-et-intolerances.md).
+- Règles pratiques résumées dans un texte de recommandations pratiques (un auteur, non systématique) : sels ferreux le matin à jeun, avec de l'eau, ni avec lait, thé ou café, verre d'eau plein pour éviter l'œsophagite de contact [B, avis d'expert] (PMID 41060063). Le jeûne n'est pas validé par essai randomisé ici [?].
 
 ## Formes disponibles et statut
 - Médicaments (sulfate ferreux : Tardyferon 80 mg, 50 mg réservé à la femme enceinte) : remboursables, indiqués dans l'anémie par carence en fer et la prévention chez la femme enceinte à risque (BDPM, fiches mises à jour le 2026-08-31 et 2026-08-03 ; HAS, SMR important, avis de 2021, consultés le 2026-10-10 via recherche web).
-- Compléments alimentaires : statut et plafond réglementaire non consultés [?].
-- Fer intraveineux : acte hospitalier.
+- Compléments alimentaires : plafond de 14 mg de fer par jour pour la population générale (arrêté du 9 mai 2006 ; fiche DGCCRF « Compléments alimentaires destinés à la population générale »), avec mise en garde pour les personnes ayant une maladie d'accumulation du fer (hémochromatose, polyglobulie). Valeurs relayées par un résumé de recherche web du 2026-11-06 ; PDF DGCCRF non lu (accès refusé). Un avis ANSES (NUT2023SA0165, mise à jour de l'arrêté de 2006) existe : valeurs finales et entrée en vigueur non vérifiées [?]. Un avis Afssa de 2006 signale un risque pro-oxydant d'un apport élevé hors anémie ferriprive (non relu).
+- Fer intraveineux (carboxymaltose, etc.) : acte hospitalier ou de ville sous prescription médicale ; statut BDPM/ANSM et risques (réactions d'hypersensibilité, hypophosphatémie) non consultés [?].
 - AMA : le fer n'est pas une substance interdite ; en revanche l'érythropoïétine et les méthodes de dopage sanguin le sont. Liste 2026 non relue pour le fer spécifiquement [?].
 
 ## Sécurité, interactions, incompatibilités
-- Effets digestifs : OR 2,32 contre placebo (43 essais, 6 831 adultes), constipation RR 2,07 et diarrhée RR 2,13 chez la femme réglée (PMID 25700159, 27087396) [A].
-- Surcharge en fer (hémochromatose), risque en cas de prise prolongée sans carence, interactions (thé, calcium, IPP, lévothyroxine) : non sourcés ici [?]. Raison de plus pour doser avant de prendre.
-- Dosage à faire avant : une ferritine « normale » basse ou une inflammation faussent la lecture.
+- **Effets digestifs** : OR 2,32 contre placebo (43 essais, 6 831 adultes) ; chez la femme réglée constipation RR 2,07 et diarrhée RR 2,13, douleur abdominale RR 1,55 (IC 0,99-2,41, non significatif), nausées non significatives [A] (PMID 25700159, 27087396).
+- **Surcharge et hémochromatose** : le fer est déconseillé en cas d'hémochromatose (DGCCRF, cf. plus haut). Une revue narrative chinoise note que les hommes, tout au long de la vie, et les femmes ménopausées sont exposés à un risque de surcharge, et que les besoins en fer sont plus bas que chez la femme réglée [B, revue narrative] (PMID 37023911). Le diagnostic repose sur la saturation de la transferrine et la ferritine : voir [bilan du fer](../biomarqueurs/biomarqueur-fer-ferritine-transferrine.md) (hémochromatose HFE suspectée si CST > 45-50 % avec ferritine élevée, EASL 2022, PMID 35662478). Part des hommes ou non-carencés qui subissent un dommage réel d'une supplémentation courte : non établie [?].
+- **Non-carencés** : les bénéfices sur fatigue, humeur ou mémoire disparaissent si l'on exclut les carencés (PMID 40945632) ; chez des athlètes à ferritine plus haute, effet minime voire nul sur la ferritine (PMID 38407751). Donc pas d'intérêt démontré, et un risque théorique de surcharge : doser avant.
+- **Fer IV** : bénéfice établi en insuffisance cardiaque carencée (PMID 37632415) et, chez la femme enceinte anémique, 29 ECR, 11 771 participantes : hémoglobine +0,59 g/dL, ferritine +50,9 ng/mL, transfusions RR 0,63, effets mineurs RR 0,56, sans événement grave rapporté [A] (PMID 42776532). Dans les MICI, OR 1,45 pour une hausse d'hémoglobine en faveur du IV (méta-analyse de qualité limitée, 7 études dont 1 non randomisée) [A, faible qualité] (PMID 41458685). Réservé aux carences documentées avec échec ou intolérance du fer oral, ou besoin de rapidité.
+- **Interactions** : voir « Absorption » (IPP, calcium, thé et café). Lévothyroxine (espacer de 4 h selon son RCP), quinolones, cyclines, bisphosphonates : non sourcés ici [?]. Voir [calcium](calcium.md).
+- Dosage à faire avant : une ferritine « normale » basse ou une inflammation faussent la lecture ([bilan du fer](../biomarqueurs/biomarqueur-fer-ferritine-transferrine.md)).
 
 ## Mythes marketing démontés
 - « Fer anti-chute de cheveux » : seule l'association avec une ferritine basse est documentée [B] ; chez qui a des réserves normales, aucune donnée [?].
 - « Ma ferritine est dans la norme du labo, donc tout va bien » : les anciennes normes (15 ng/mL) sont jugées trop basses par l'ASH 2026 (PMID 42747316) ; juger avec un médecin.
+- « Prends-le avec de la vitamine C » : un essai d'équivalence (n=440) ne trouve pas de gain d'hémoglobine ni de ferritine avec 200 mg de vitamine C [B] (PMID 33136134).
+- « Le bisglycinate est mieux absorbé donc mieux pour tous » : avantage montré surtout chez la femme enceinte [A] ; chez l'adulte non enceinte, non démontré (PMID 36728680).
 - « Fer = performance » : chez les athlètes, la ferritine monte mais la performance mesurée n'est pas établie (PMID 38407751).
 
 ## Ce qu'un médecin pourrait évaluer
-Cause de la carence (règles abondantes, alimentation, saignement digestif, maladie cœliaque), ferritine + CRP + saturation, choix oral ou intraveineux ; voir [bilans biologiques](../conditions/bilans-biologiques.md).
+Cause de la carence (règles abondantes, alimentation, saignement digestif, maladie cœliaque), ferritine + CRP + saturation, choix oral ou intraveineux ; voir [bilans biologiques](../conditions/bilans-biologiques.md) ; dépistage d'une surcharge ou d'une hémochromatose si le patient est un homme ou ménopausée avec ferritine haute.
 
 ## Produits notables
 [Tardyferon 80 mg](../produits/tardyferon-80-mg.md) (médicament remboursé).
 
-Fiches « examen » liées : [bilan biologique du fer (seuils)](../biomarqueurs/biomarqueur-fer-ferritine-transferrine.md)
+Fiches liées : [bilan biologique du fer (seuils)](../biomarqueurs/biomarqueur-fer-ferritine-transferrine.md) ; [IPP](inhibiteurs-pompe-protons-ipp.md) ; [calcium](calcium.md) ; [alimentation et cheveux](alimentation-cheveux.md) (carences et chute : association seulement).
 
 ## Sources
 - PMID 27087396 — Low MS et al., *Cochrane Database Syst Rev* 2016. doi:10.1002/14651858.CD009747.pub2
@@ -69,6 +88,21 @@ Fiches « examen » liées : [bilan biologique du fer (seuils)](../biomarqueurs/
 - PMID 36728680 — Fischer JAJ et al., *Nutr Rev* 2023.
 - PMID 20888064 — St Pierre SA et al., *J Am Acad Dermatol* 2010.
 - PMID 42747316 — Powers JM et al., *Blood Adv* 2026, lignes directrices ASH ; seuils vus via la presse (uspharmacist.com, patientcareonline.com), consultés le 2026-10-10.
+- PMID 42927507 — Valerii MC et al., *Eur J Nutr* 2026.
+- PMID 42577054 — Ramos Peñafiel CO et al., *Front Nutr* 2026.
+- PMID 42681977 — Wasserfallen L, Moretti D, *Curr Opin Clin Nutr Metab Care* 2026.
+- PMID 33136134 — Li N et al., *JAMA Netw Open* 2020.
+- PMID 11029010 — Zijp IM et al., *Crit Rev Food Sci Nutr* 2000.
+- PMID 21150767 — Ajmera AV et al., *Am J Ther* 2012.
+- PMID 35821366 — Ito K, Yokoyama K, *Int Urol Nephrol* 2023.
+- PMID 23918279 — Gesquiere I et al., *Obes Surg* 2014.
+- PMID 21196096 — Chaabane NB et al., *Presse Med* 2010.
+- PMID 41060063 — Andrade C, *J Clin Psychiatry* 2025.
+- PMID 37023911 — Li X et al., *Reprod Toxicol* 2023.
+- PMID 42776532 — Sales SK et al., *JAMA Netw Open* 2026.
+- PMID 41458685 — Alharbi BS et al., *Cureus* 2025.
+- PMID 35662478 — EASL 2022, *J Hepatol* (recommandations hémochromatose), seuils lus dans le résumé.
+- Plafond 14 mg : arrêté du 9 mai 2006 et fiche DGCCRF, via résumé de recherche web du 2026-11-06 ; avis ANSES NUT2023SA0165 non lu. Prix : pharmacie-lamalgue.fr, atida.fr, 2026-11-06.
 - BDPM Tardyferon 80 mg et 50 mg (base-donnees-publique.medicaments.gouv.fr), HAS avis Tardyferon (has-sante.fr/jcms/p_3245669), consultés le 2026-10-10.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

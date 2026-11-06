@@ -46,7 +46,7 @@ Non extraites des abstracts : aucune dose recommandée ici [?]. Un médecin ou d
 ## Sécurité, interactions, incompatibilités
 - Excès de sélénium, zinc, niacine : alopécie, dermatite, ongles [B] (PMID 40688823, 42710827).
 - Biotine : peut interférer avec des tests de laboratoire [B] (PMID 40627570) ; à signaler avant une prise de sang (troponine/thyroïde : non précisé dans l'abstract).
-- Fer : ne pas supplémenter sans dosage (non sourcé ici).
+- Fer : ne pas supplémenter sans dosage (aucun essai de supplémentation sur les cheveux ; les bénéfices du fer portent sur la fatigue chez les carencés) : voir [fer et ferritine](fer-et-ferritine.md).
 
 ## Produits notables
 Nutrafol et autres : à traiter en fiches produit, avec la mention du conflit d'intérêts possible. Collagène : [collagène oral](collagene-oral.md) ; seul un essai capillaire lu [B].

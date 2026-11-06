@@ -41,7 +41,7 @@ Synthèse : umbrella review de 42 méta-analyses, majoritairement observationnel
 | Démence | umbrella review de 11 méta-analyses : la majorité ne retrouve pas de lien, une seule méta-analyse de haute confiance en trouve un, preuve de faible certitude, causalité jugée peu probable (PMID 41087608). Méta-analyse 2026 de 23 études : HR 1,18 (1,02-1,37), non différent des anti-H2 (HR 1,04 ; 0,89-1,20), dépendant du choix du comparateur et du traitement des biais temporels (PMID 42951866). L'ECR de 3 ans suivait la démence comme critère de sécurité sans excès (PMID 31152740) | [A, contradictoire] |
 | Hypomagnésémie | cas cliniques décrits (ex. crise convulsive, QT long, hypocalcémie après 8 ans d'oméprazole, corrigée seulement à l'arrêt) (PMID 42969997) ; fréquence et seuil de risque : non quantifiés ici | [B, cas clinique] ; fréquence [?] |
 | Carence en B12 | lien fréquemment décrit (voir [vitamine-b12-et-folates](vitamine-b12-et-folates.md) et le [biomarqueur](../biomarqueurs/biomarqueur-vitamine-b12-folates.md)) ; chiffre vérifié sur une méta-analyse : non retrouvé ici | [?] |
-| Carence en fer | mécanisme plausible (acidité nécessaire à l'absorption du fer non héminique) ; donnée chiffrée non vérifiée (voir [fer-et-ferritine](fer-et-ferritine.md)) | [?] |
+| Carence en fer | mécanisme plausible (acidité nécessaire à l'absorption du fer non héminique) ; série de 50 patients carencés sous oméprazole : réponse au sulfate ferreux souvent insuffisante (hémoglobine normale chez 16 %), sans groupe témoin ; un autre travail, avec un autre sel de fer, ne trouve pas d'effet (voir [fer-et-ferritine](fer-et-ferritine.md), PMID 21150767, 35821366) | [B, faible] |
 
 Lecture : les chiffres de fractures, d'infections et de cancer gastrique viennent de comparaisons entre utilisateurs et non-utilisateurs, qui diffèrent par l'âge, les comorbidités et l'indication. Un RR de 1,2 est compatible avec un simple marqueur de fragilité.
 
@@ -88,5 +88,7 @@ Aucune fiche produit (médicaments génériques et spécialités : pas de classe
 - PMID 41983734 — Andrade C, J Clin Psychiatry 2026 : IPP et démence, revue narrative, avis sur la déprescription.
 - PMID 42295601 — Aikpitanyi J et al., Appl Health Econ Health Policy 2026 : évaluations économiques de la déprescription.
 - Réglementaire, consulté le 2026-11-06 : ANSM, dossier « Bon usage des inhibiteurs de la pompe à protons (IPP) » (ansm.sante.fr) ; BDPM (RCP clopidogrel et oméprazole, via recherche) ; CRAT (lecrat.fr, fiches oméprazole). Les 12 PMID ci-dessus ont été revérifiés le 2026-11-06 : titres, auteurs et chiffres concordent.
+- PMID 21150767 — Ajmera AV et al., *Am J Ther* 2012.
+- PMID 35821366 — Ito K, Yokoyama K, *Int Urol Nephrol* 2023.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
