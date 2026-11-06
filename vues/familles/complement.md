@@ -1,8 +1,8 @@
 # Famille : complement
 
-Complément alimentaire ou ingrédient de complément. 100 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Complément alimentaire ou ingrédient de complément. 101 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (75)
+## Actifs (76)
 
 - [5-HTP (5-hydroxytryptophane, Griffonia)](../../fiches/actifs/5-htp.md) [B] — sante-mentale
 - [Acide alpha-lipoïque (ALA)](../../fiches/actifs/acide-alpha-lipoique.md) [A] — coeur-metabolisme, longevite
@@ -42,6 +42,7 @@ Complément alimentaire ou ingrédient de complément. 100 fiches. Page génér�
 - [HMB (β-hydroxy-β-méthylbutyrate)](../../fiches/actifs/hmb.md) [A] — muscle-os
 - [Huperzine A](../../fiches/actifs/huperzine-a.md) [A] — cerveau
 - [Inositol (myo-inositol, D-chiro-inositol)](../../fiches/actifs/inositol.md) [A] — hormones-sexualite, coeur-metabolisme, sante-mentale
+- [Iode](../../fiches/actifs/iode.md) [A] — hormones-sexualite, cerveau, prevention
 - [L-carnitine (tartrate, acétyl-L-carnitine, propionyl)](../../fiches/actifs/l-carnitine.md) [A] — muscle-os, coeur-metabolisme
 - [L-théanine](../../fiches/actifs/l-theanine.md) [A] — cerveau, sante-mentale
 - [Lactoferrine (bovine)](../../fiches/actifs/lactoferrine.md) [A] — prevention, coeur-metabolisme

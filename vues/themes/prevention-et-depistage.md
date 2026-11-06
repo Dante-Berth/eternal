@@ -7,6 +7,7 @@ Périmètre : dépistages organisés, tabac, alcool, vaccins. Souvent les levier
 ## Conditions
 - [Dépistage du cancer colorectal](../../fiches/conditions/depistage-cancer-colorectal.md)
 - [Dépistage du cancer de la prostate (PSA)](../../fiches/conditions/depistage-cancer-prostate-psa.md)
+- [Hyperplasie bénigne de la prostate (traitements, effet sur le PSA)](../../fiches/conditions/hyperplasie-benigne-prostate.md)
 - [Dépistage du cancer du sein](../../fiches/conditions/depistage-cancer-sein.md)
 - [Dépistage du cancer du col de l'utérus et vaccination HPV](../../fiches/conditions/depistage-cancer-col-uterus.md)
 - [Dépistage du cancer du poumon (fumeurs)](../../fiches/conditions/depistage-cancer-poumon.md)

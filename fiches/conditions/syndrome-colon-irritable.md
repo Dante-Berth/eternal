@@ -15,7 +15,7 @@ sources_verifiees: partielle
 - **Thérapies cérébro-intestinales** (TCC, hypnose dirigée sur l'intestin, psychothérapie dynamique) : efficaces sur les symptômes globaux, certitude faible à très faible. Hypnose : RR de non-amélioration 0,79 (0,66-0,95), 12 essais, 1507 patients ; TCC : 0,65 (0,53-0,80), 9 essais, 1150 patients [A, faible certitude] (PMID 41077057).
 - **Menthe poivrée (huile en gélules gastro-résistantes)** : supérieure au placebo, mais certitude très faible et plus d'effets indésirables [A, très faible certitude] (PMID 35942669).
 - **Probiotiques** : certaines souches seulement, certitude faible à très faible dans presque toutes les analyses [A, faible certitude] (PMID 37541528). Voir [probiotiques](../actifs/probiotiques.md).
-- **Psyllium (fibres solubles)** : un seul ECR de médecine générale convaincant [B, ECR unique n=275] (PMID 19713235) ; l'insoluble (son) n'aide pas dans cet essai. Voir [psyllium-et-fibres-solubles](../actifs/psyllium-et-fibres-solubles.md).
+- **Psyllium (fibres solubles)** : un seul ECR de médecine générale convaincant [B, ECR unique n=275] (PMID 19713235) ; le son (insoluble) n'est supérieur au placebo qu'au 3e mois, non significatif en analyse du pire cas. Voir [psyllium-et-fibres-solubles](../actifs/psyllium-et-fibres-solubles.md).
 - Aucun de ces leviers n'a une certitude élevée : la plupart des essais ne sont pas à faible risque de biais et la publication sélective est suspectée (PMID 41077057, PMID 42362221).
 
 ## Mécanismes
@@ -30,7 +30,7 @@ Interaction intestin-cerveau perturbée (sensibilité viscérale, motricité, mi
 | Antidépresseurs tricycliques / IRSNa (usage hors indication) | modulation de la douleur viscérale | [A, faible certitude] IRSNa RR 0,49 (0,32-0,75), aucun essai à faible risque de biais ; tricycliques 0,60 (0,43-0,85) (PMID 42362221) | médicament sur ordonnance, hors AMM pour le SII [?] non vérifié BDPM | [?] |
 | Huile essentielle de menthe poivrée | antispasmodique | [A, très faible certitude] 10 ECR, 1030 patients : RR global 0,65 (0,43-0,98), NNT 4 ; douleur 0,76 (0,62-0,93), NNT 7 ; événements indésirables RR 1,57 (1,04-2,37) (PMID 35942669) | voir « Statut réglementaire » | [?] |
 | Probiotiques | microbiote, barrière intestinale | [A, faible certitude] 82 ECR, 10 332 patients ; certitude modérée pour les souches *Escherichia*, faible pour *Lactobacillus* et *L. plantarum* 299V, très faible pour les combinaisons ; événements indésirables non augmentés (PMID 37541528) | complément alimentaire (voir fiche) | voir fiche |
-| Psyllium (10 g/j) | fibre soluble, régule le transit | [B, ECR unique n=275] répondeurs à 1 mois 57 % vs 35 % placebo (RR 1,60 ; 1,13-2,26), 36 % d'abandons sous psyllium (PMID 19713235) ; fibres solubles « améliorent » les symptômes mais effet faible et certitude faible à très faible [A, faible certitude] (PMID 39110917) | voir fiche | voir fiche |
+| Psyllium (10 g/j) | fibre soluble, régule le transit | [B, ECR unique n=275] répondeurs à 1 mois 57 % vs 35 % placebo (RR 1,60 ; 1,13-2,26) ; 64 % de complétion à 3 mois sous psyllium (donc 36 % d'abandons), contre 60 % sous placebo et 56 % sous son (PMID 19713235) ; fibres solubles « améliorent » les symptômes mais effet faible et certitude faible à très faible [A, faible certitude] (PMID 39110917) | voir fiche | voir fiche |
 | Activité physique | motricité, stress, inflammation | [A, faible certitude] méta-analyse en réseau de 16 études : aérobie modérée et Pilates améliorent IBS-SSS et qualité de vie ; échantillons petits, résumé sans chiffres cités ici (PMID 41756281) | non applicable | 0 |
 
 ## Protocoles : débutant / intermédiaire / avancé
@@ -43,6 +43,7 @@ Pas de protocole de dosage détaillé ici ; ordre logique d'après l'état des p
 - Rester en régime FODMAP strict indéfiniment : risque de carences et d'altération du microbiote (voir [regime-low-fodmap](../actifs/regime-low-fodmap.md)).
 - Prendre un probiotique au hasard : l'effet dépend de la souche, et la certitude reste faible (PMID 37541528).
 - Prendre du psyllium sans assez d'eau : risque d'obstruction (voir [psyllium-et-fibres-solubles](../actifs/psyllium-et-fibres-solubles.md)).
+- Prendre la menthe poivrée hors forme gastro-résistante en cas de reflux : la monographie européenne de l'EMA (consultée le 2026-11-06 via recherche, version en vigueur non confirmée) demande des capsules gastro-résistantes avalées entières, 30 minutes avant les repas, et signale une aggravation possible des brûlures chez les patients avec reflux ou hernie hiatale ; l'essai poolé comptait déjà le reflux parmi les événements indésirables (PMID 35942669).
 - Considérer les thérapies psychologiques comme « c'est dans la tête » : leur efficacité est comparable en ordre de grandeur à celle de plusieurs traitements médicamenteux, avec les mêmes limites de preuve (PMID 42362221).
 
 ## Mythes marketing démontés
@@ -53,22 +54,23 @@ Pas de protocole de dosage détaillé ici ; ordre logique d'après l'état des p
 
 ## Ce que peu de gens savent (sourcé uniquement)
 - L'hypnose garde des répondeurs à 2 ans chez 62-65 % des patients suivis après un programme infirmier (étude de suivi sans groupe contrôle) (PMID 40491242).
-- Les effets des fibres insolubles (son) n'ont pas été supérieurs au placebo dans l'ECR de Bijkerk ; seul le psyllium a bénéficié (PMID 19713235) [B, ECR unique n=275].
+- Dans l'ECR de Bijkerk, le son n'a battu le placebo qu'au 3e mois (RR 1,70 ; 1,12-2,57), résultat non significatif en pire cas (1,45 ; 0,97-2,16), avec plus d'abandons précoces (symptômes aggravés) ; le psyllium a été supérieur dès le 1er mois (PMID 19713235) [B, ECR unique n=275].
 - Une approche « personnalisée » (choisir la thérapie psychologique selon la dynamique des symptômes) n'a pas fait mieux que l'allocation inverse dans un essai pilote de 79 patients (PMID 42837716) [B, ECR pilote].
 
 ## Statut réglementaire
 - Antidépresseurs, antispasmodiques sur ordonnance : médicaments ; indication SII exacte et remboursement [?] non consultés (BDPM non interrogée pour cette fiche).
+- Huile de menthe poivrée : l'EMA a une monographie de plante médicinale (indication : spasmes digestifs mineurs, flatulences et douleurs abdominales, notamment dans le SII ; formes gastro-résistantes, cures de 3 mois maximum) ; doses et âge minimal varient selon les versions lues (EMA, 2026-11-06 via recherche). Grossesse et enfant : non trouvés [?].
 - Huile de menthe poivrée en gélules et probiotiques : vendus en France comme compléments alimentaires ou médicaments à base de plantes selon le produit ; statut précis [?] non consulté (BDPM/DGCCRF).
 - Psyllium : voir [psyllium-et-fibres-solubles](../actifs/psyllium-et-fibres-solubles.md) (laxatif de lest, BDPM consultée le 2026-10-14 dans cette fiche).
 
 ## Sécurité, populations à risque
-- Menthe poivrée : événements indésirables plus fréquents que le placebo (RR 1,57 ; 1,04-2,37) ; le critère « reflux gastro-œsophagien » figure parmi ceux analysés, détails non lus dans le résumé (PMID 35942669). Interactions, grossesse, enfants : [?] non recherchés.
+- Menthe poivrée : événements indésirables plus fréquents que le placebo (RR 1,57 ; 1,04-2,37) ; le critère « reflux gastro-œsophagien » figure parmi ceux analysés, détails non lus dans le résumé (PMID 35942669). Interactions, grossesse, enfants : [?] non trouvés dans la monographie EMA lue via recherche (2026-11-06).
 - Probiotiques : pas de sur-risque d'événements indésirables dans 55 essais, mais populations immunodéprimées non étudiées ici [?] (PMID 37541528).
 - Psyllium : eau suffisante, contre-indications du RCP (occlusion, sténose, MICI) : voir sa fiche.
 - Régime pauvre en FODMAP : à éviter sans avis chez les personnes à risque de trouble du comportement alimentaire [?] non sourcé ici ; voir sa fiche.
 
 ## Quand consulter
-- Avant tout autodiagnostic : le diagnostic de SII suppose l'élimination d'autres causes. Signes qui justifient un avis rapide : sang dans les selles, perte de poids inexpliquée, anémie, symptômes nouveaux après 50 ans, diarrhée nocturne, antécédent familial de cancer colorectal ou de MICI. Liste classique [?] non vérifiée contre une source dans cette fiche ; voir [depistage-cancer-colorectal](depistage-cancer-colorectal.md).
+- Avant tout autodiagnostic : le diagnostic de SII suppose l'élimination d'autres causes. Signes d'alarme qui excluent le diagnostic de SII posé seul et justifient une exploration : saignement rectal, perte de poids inexpliquée et involontaire, anémie, masse abdominale ou rectale, antécédent familial de cancer colorectal ou d'ovaire, marqueurs inflammatoires élevés, début tardif (NICE CG61, lu via recherche le 2026-11-06 : seuil d'âge de 60 ans, et changement persistant du transit chez les plus de 60 ans ; le seuil de 50 ans précédemment écrit ici n'a pas été retrouvé). Diarrhée nocturne et antécédent de MICI : non retrouvés dans cette source [?]. L'âge de début du dépistage organisé relève de la fiche dédiée : voir [depistage-cancer-colorectal](depistage-cancer-colorectal.md).
 - Douleur persistante malgré les mesures de base : médecin ou gastro-entérologue.
 
 ## Sources
@@ -84,5 +86,6 @@ Pas de protocole de dosage détaillé ici ; ordre logique d'après l'état des p
 - PMID 19713235 — Bijkerk C.J. et al., *BMJ* 2009. Soluble or insoluble fibre in IBS in primary care? Randomised placebo controlled trial (chiffres repris de la fiche psyllium, titre et auteur revérifiés par eutils)
 - PMID 33903147 — Vasant D.H. et al., *Gut* 2021. British Society of Gastroenterology guidelines on the management of IBS. doi:10.1136/gutjnl-2021-324598
 - PMID 41756281 — Quan Z. et al., *Front Immunol* 2026. Exercise interventions in IBS: network meta-analysis. doi:10.3389/fimmu.2026.1730624
+- Références institutionnelles consultées le 2026-11-06 : NICE CG61 (nice.org.uk, signes d'alarme) ; EMA, monographie Mentha x piperita aetheroleum. Les 12 PMID ont été revérifiés le 2026-11-06 : titres, auteurs, chiffres et types d'étude concordent (PMID 34376515 : publication en ligne 2021, volume papier 2022).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

@@ -60,6 +60,7 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [Choline](../../fiches/actifs/choline.md)
 - [Lutéine et zéaxanthine](../../fiches/actifs/luteine-et-zeaxanthine.md)
 - [Sélénium](../../fiches/actifs/selenium.md)
+- [Iode](../../fiches/actifs/iode.md)
 - [Vitamine E (alpha-tocophérol)](../../fiches/actifs/vitamine-e.md)
 - [Vitamine A (rétinol) et bêta-carotène](../../fiches/actifs/vitamine-a-et-beta-carotene.md)
 - [Spiruline et chlorelle](../../fiches/actifs/spiruline-et-chlorelle.md)

@@ -6,6 +6,7 @@ Dossier ouvert le 2026-10-08 ; premières fiches seulement. Hors périmètre ici
 
 ## Conditions
 - [Dysfonction érectile](../../fiches/conditions/dysfonction-erectile.md)
+- [Hyperplasie bénigne de la prostate et troubles urinaires](../../fiches/conditions/hyperplasie-benigne-prostate.md)
 - [Baisse de désir chez l'homme et testostérone](../../fiches/conditions/baisse-libido-homme-et-testosterone.md)
 - [Biomarqueur : testostérone, SHBG, testostérone libre calculée](../../fiches/biomarqueurs/biomarqueur-testosterone-shbg.md)
 - [Biomarqueur : bilan hormonal de la femme](../../fiches/biomarqueurs/biomarqueur-bilan-hormonal-femme.md)
