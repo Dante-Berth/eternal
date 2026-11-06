@@ -25,6 +25,15 @@ Les règles 1 à 8 du CLAUDE.md s'appliquent à chaque ligne. Cette procédure d
 - Noter les conflits d'intérêts visibles (affiliations industrielles, financement fabricant) : ils changent la lecture.
 - Référence invérifiable : pas de référence, affirmation taguée [?].
 
+## 3 bis. Checklist avant de rédiger (évite les [?] évitables)
+Un [?] est légitime seulement s'il note une vraie absence de donnée (règle 8). Une lacune de recherche se comble avant la rédaction :
+- Réglementaire : fichiers ouverts BDPM (CIS_bdpm, CIS_CPD_bdpm, CIS_CIP_bdpm, CIS_HAS_SMR), ANSM, CRAT (grossesse), ANSES (apports, plafonds) ; noter la date. Si une page est inaccessible, l'écrire (« inaccessible le AAAA-MM-JJ »), ne pas la laisser en [?] muet.
+- Prix et remboursement : BDPM (CIS_CIP) pour un médicament ; deux vendeurs pour un produit.
+- Pour chaque traitement cité : une méta-analyse ou un ECR relu (`Meta-Analysis[pt]`, `Randomized Controlled Trial[pt]`), sinon dire qu'il n'y en a pas.
+- Recommandations : au moins une société savante ou la HAS.
+- Ne pas écrire une section annexe (mécanisme, compléments, coûts) si on n'a pas de source : mieux vaut une fiche plus courte qu'une ligne [?] de remplissage.
+- Un point non lu s'écrit « non lu » ou « non consulté » avec le motif, et compte dans la dette : ne jamais retirer un [?] en reformulant sans avoir comblé la lacune.
+
 ## 4. Rédiger
 - Frontmatter complet (spécification dans le CLAUDE.md, dont `cibles:`), `derniere_maj` = date du jour.
 - `sources_verifiees: true` seulement si toutes les références ont été relues contre leur résumé et qu'il ne reste aucun « non vérifié » ; sinon `partielle`.
