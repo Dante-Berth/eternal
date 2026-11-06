@@ -8,6 +8,7 @@ Périmètre : ce qui pèse le plus sur la mortalité et la durée de vie en bonn
 - [Tension artérielle](../../fiches/conditions/tension-arterielle.md)
 - [ApoB, lipides et statines](../../fiches/conditions/apob-lipides-et-statines.md)
 - [Glycémie et prédiabète](../../fiches/conditions/glycemie-et-prediabete.md)
+- [SOPK (syndrome des ovaires polykystiques)](../../fiches/conditions/sopk-syndrome-ovaires-polykystiques.md)
 
 ## Biomarqueurs (fiches « examen »)
 - [ApoB](../../fiches/biomarqueurs/biomarqueur-apob.md)

@@ -1,10 +1,10 @@
 # Cible : hormones-sexualite
 
-Hormones, sexualité, fertilité. 26 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Hormones, sexualité, fertilité. 27 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
-## Conditions (5)
+## Conditions (6)
 
-[Acné](../../fiches/conditions/acne.md) [A] (aussi : peau, sante-mentale) · [Baisse de désir chez l'homme et testostérone](../../fiches/conditions/baisse-libido-homme-et-testosterone.md) [A] · [Dysfonction érectile](../../fiches/conditions/dysfonction-erectile.md) [A] · [Hypothyroïdie subclinique (fruste)](../../fiches/conditions/hypothyroidie-subclinique.md) [A] (aussi : prevention, longevite) · [Trouble du désir sexuel hypoactif chez la femme](../../fiches/conditions/desir-sexuel-hypoactif-femme.md) [A]
+[Acné](../../fiches/conditions/acne.md) [A] (aussi : peau, sante-mentale) · [Baisse de désir chez l'homme et testostérone](../../fiches/conditions/baisse-libido-homme-et-testosterone.md) [A] · [Dysfonction érectile](../../fiches/conditions/dysfonction-erectile.md) [A] · [Hypothyroïdie subclinique (fruste)](../../fiches/conditions/hypothyroidie-subclinique.md) [A] (aussi : prevention, longevite) · [SOPK (syndrome des ovaires polykystiques)](../../fiches/conditions/sopk-syndrome-ovaires-polykystiques.md) [A] (aussi : coeur-metabolisme, peau, cheveux, sante-mentale) · [Trouble du désir sexuel hypoactif chez la femme](../../fiches/conditions/desir-sexuel-hypoactif-femme.md) [A]
 
 ## Biomarqueurs (5)
 
