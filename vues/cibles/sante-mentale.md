@@ -1,10 +1,10 @@
 # Cible : sante-mentale
 
-Stress, anxiété, humeur, sommeil psychique. 30 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Stress, anxiété, humeur, sommeil psychique. 31 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
-## Conditions (8)
+## Conditions (9)
 
-[Acné](../../fiches/conditions/acne.md) [A] (aussi : peau, hormones-sexualite) · [Anxiété et troubles anxieux (anxiété généralisée)](../../fiches/conditions/anxiete.md) [A] · [Dépression caractérisée de l'adulte](../../fiches/conditions/depression.md) [A] · [Insomnie chronique](../../fiches/conditions/insomnie.md) [A] (aussi : cerveau) · [Récupération au quotidien (sommeil, fatigue, outils d'appoint)](../../fiches/conditions/recuperation-quotidien.md) [B] (aussi : muscle-os) · [SOPK (syndrome des ovaires polykystiques)](../../fiches/conditions/sopk-syndrome-ovaires-polykystiques.md) [A] (aussi : hormones-sexualite, coeur-metabolisme, peau, cheveux) · [Stress chronique et cortisol : comment le réduire](../../fiches/conditions/stress-chronique-et-cortisol.md) [A] · [Syndrome du côlon irritable (intestin irritable) : ce qui soulage vraiment](../../fiches/conditions/syndrome-colon-irritable.md) [A] (aussi : prevention)
+[Acné](../../fiches/conditions/acne.md) [A] (aussi : peau, hormones-sexualite) · [Anxiété et troubles anxieux (anxiété généralisée)](../../fiches/conditions/anxiete.md) [A] · [Dépression caractérisée de l'adulte](../../fiches/conditions/depression.md) [A] · [Fibromyalgie](../../fiches/conditions/fibromyalgie.md) [A] (aussi : muscle-os, cerveau) · [Insomnie chronique](../../fiches/conditions/insomnie.md) [A] (aussi : cerveau) · [Récupération au quotidien (sommeil, fatigue, outils d'appoint)](../../fiches/conditions/recuperation-quotidien.md) [B] (aussi : muscle-os) · [SOPK (syndrome des ovaires polykystiques)](../../fiches/conditions/sopk-syndrome-ovaires-polykystiques.md) [A] (aussi : hormones-sexualite, coeur-metabolisme, peau, cheveux) · [Stress chronique et cortisol : comment le réduire](../../fiches/conditions/stress-chronique-et-cortisol.md) [A] · [Syndrome du côlon irritable (intestin irritable) : ce qui soulage vraiment](../../fiches/conditions/syndrome-colon-irritable.md) [A] (aussi : prevention)
 
 ## Biomarqueurs (1)
 

@@ -7,6 +7,7 @@
 - [Biomarqueurs plasmatiques d'Alzheimer (p-tau217, Aβ42/40, NfL)](../../fiches/biomarqueurs/biomarqueurs-alzheimer-ptau217-nfl.md)
 - [Insomnie chronique](../../fiches/conditions/insomnie.md)
 - [Migraine : prévention de fond](../../fiches/conditions/migraine-prevention.md)
+- [Fibromyalgie](../../fiches/conditions/fibromyalgie.md)
 
 ## Actifs
 - [Alimentation et cerveau](../../fiches/actifs/alimentation-cerveau.md)
