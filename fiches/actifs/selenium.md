@@ -19,7 +19,7 @@ sources_verifiees: partielle
 - Un seul usage a un rationnel solide : corriger une carence documentée.
 
 ## Mécanisme
-- Constituant des sélénoprotéines (glutathion peroxydase, désiodases thyroïdiennes). Les carences, rares en Europe dans la population générale d'après les avis EFSA, entraînent des atteintes musculaires et cardiaques. Statut en France : l'ANSES (avis 2023-SA-0165) note que les données de composition des aliments en sélénium sont très incertaines et que des apports usuels dépassent la limite de sécurité chez une part des enfants (p. ex. 44,2 % des garçons et 24,5 % des filles de 1-3 ans au-dessus de la limite de 70 µg/j retenue pour cet âge, étude de consommation INCA3) ; prévalence de carence en adultes français : aucune donnée trouvée [?]. L'hypothèse antioxydante n'a pas été confirmée par les essais d'intervention (PMID 22419320, 29376219).
+- Constituant des sélénoprotéines (glutathion peroxydase, désiodases thyroïdiennes). Les carences, rares en Europe dans la population générale d'après les avis EFSA, entraînent des atteintes musculaires et cardiaques. Voir aussi [iode](iode.md) (autre oligo-élément de la thyroïde, courbe en U). Statut en France : l'ANSES (avis 2023-SA-0165) note que les données de composition des aliments en sélénium sont très incertaines et que des apports usuels dépassent la limite de sécurité chez une part des enfants (p. ex. 44,2 % des garçons et 24,5 % des filles de 1-3 ans au-dessus de la limite de 70 µg/j retenue pour cet âge, étude de consommation INCA3) ; prévalence de carence en adultes français : aucune donnée trouvée [?]. L'hypothèse antioxydante n'a pas été confirmée par les essais d'intervention (PMID 22419320, 29376219).
 
 ## Preuves par indication
 | Indication | Résultat | Preuve |

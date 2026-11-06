@@ -17,7 +17,7 @@ TSH élevée avec T4 libre normale. Les seuils, l'interprétation et les recomma
 - Exceptions où cette conclusion ne s'applique pas (BMJ) : femmes enceintes ou en projet de grossesse, TSH > 20 mUI/L ; peut-être aussi symptômes sévères et adultes ≤ 30 ans (PMID 31088853). L'ordre de grandeur de ces cas échappe à l'essai TRUST (TSH ≤ 20, ≥ 65 ans).
 - **Sélénium** : baisse des anticorps anti-TPO dans la thyroïdite de Hashimoto, sans bénéfice clinique démontré [A, anticorps seulement, hétérogène] (PMID 38243784, 27683225).
 - **Biotine** : fausse certains dosages thyroïdiens (voir plus bas) ; l'arrêter avant le bilan.
-- **Iode** : supplémentation sans indication non démontrée utile (aucun essai retrouvé) [?].
+- **Iode** ([fiche](../actifs/iode.md)) : supplémentation sans indication non démontrée utile (aucun essai retrouvé) [?].
 
 ## Mécanismes
 La TSH monte pour compenser une production hormonale légèrement insuffisante. Dans les régions suffisantes en iode, la cause dominante est auto-immune (thyroïdite de Hashimoto, anti-TPO) ; la carence en iode reste la première cause mondiale (PMID 21893493). Une TSH élevée isolée peut aussi être transitoire (d'où deux dosages à ≥ 6 semaines d'écart, HAS 2022, voir la fiche biomarqueur).
@@ -29,7 +29,7 @@ La TSH monte pour compenser une production hormonale légèrement insuffisante. 
 | Lévothyroxine | T4 de remplacement | [A, aucun bénéfice clinique chez l'adulte] (PMID 31088853) ; [B, ECR unique n=737] chez l'âgé (PMID 28402245) | médicament sur ordonnance (BDPM non consultée) | non établi [?] |
 | Sélénium | Cofacteur des désiodases et de la glutathion peroxydase | [A, anticorps seulement, hétérogène] (PMID 38243784) ; aucun effet sur TSH, qualité de vie, échographie sans lévothyroxine selon la méta-analyse de 2017 [A, faible certitude] (PMID 27683225) | complément alimentaire | voir [sélénium](../actifs/selenium.md) |
 | Vitamine D (Hashimoto) | Modulation immune supposée | baisse des anti-TPO : [A, hétérogène, 12 ECR n=862] (PMID 38206745) ; bénéfice clinique non établi | complément | voir [vitamine D](../actifs/vitamine-d.md) |
-| Iode | Substrat de l'hormone | carence : cause démontrée de goitre/hypothyroïdie (PMID 21893493) ; supplémentation en zone suffisante : [?] | complément / sel iodé | non établi [?] |
+| [Iode](../actifs/iode.md) | Substrat de l'hormone | carence : cause démontrée de goitre/hypothyroïdie (PMID 21893493) ; supplémentation en zone suffisante : [?] | complément / sel iodé | non établi [?] |
 
 ## Quand traiter, quand surveiller
 - **Traiter (consensus)** : TSH > 10 mUI/L, désir de grossesse ou grossesse avec TSH > 4, selon la HAS 2022 (seuils et sources dans [la fiche biomarqueur](../biomarqueurs/biomarqueur-thyroide-tsh-t4-anti-tpo.md)). La recommandation BMJ exclut explicitement ces cas de son « non » (PMID 31088853).
@@ -45,7 +45,7 @@ La TSH monte pour compenser une production hormonale légèrement insuffisante. 
 ## Sécurité
 - Lévothyroxine : surdosage = hyperthyroïdie iatrogène, fibrillation atriale, perte osseuse (PMID 42768899, revue narrative) ; interactions d'absorption (calcium, fer) : non recherchées dans cette fiche [?].
 - Sélénium : documenté dans [sélénium](../actifs/selenium.md) ; effets indésirables comparables au placebo dans la méta-analyse (OR 0,89 ; 0,46–1,75) (PMID 38243784) ; la limite de sécurité ANSES est rappelée dans cette fiche. Ne pas cumuler sans comptabiliser les apports.
-- Iode à forte dose : risque de dysfonction thyroïdienne en excès ; source : non retrouvée dans cette recherche [?].
+- Iode à forte dose : risque de dysfonction thyroïdienne en excès (PMID 30891786, revue narrative ; voir [iode](../actifs/iode.md)).
 - Biotine : voir ci-dessous.
 
 ## Biotine et dosage
@@ -63,7 +63,7 @@ La biotine à forte dose fausse les immunodosages à streptavidine : T4 libre fa
 - Poursuivre la lévothyroxine sans réévaluation (PMID 42768899).
 
 ## Mythes marketing démontés
-- **« Complexes thyroïde » iode + sélénium + tyrosine** : aucun essai retrouvé sur la TSH ou les symptômes de l'hypothyroïdie subclinique [?] ; l'iode en excès est une cause possible de dysfonction thyroïdienne (source à retrouver) [?].
+- **« Complexes thyroïde » iode + sélénium + tyrosine** : aucun essai retrouvé sur la TSH ou les symptômes de l'hypothyroïdie subclinique [?] ; l'iode en excès est une cause possible de dysfonction thyroïdienne (PMID 30891786, revue narrative ; voir [iode](../actifs/iode.md)).
 - **« Le sélénium soigne Hashimoto »** : baisse des anticorps, pas de bénéfice clinique démontré (PMID 27683225, 38243784) [A, anticorps seulement].
 - **« La lévothyroxine redonne de l'énergie »** : TRUST, écart 0,4 point sur la fatigue (IC −2,1 à 2,9) (PMID 28402245).
 - **« TSH > 2,5 = anormale »** : voir la fiche biomarqueur ; hors grossesse et projet de grossesse, aucun consensus.
@@ -77,6 +77,7 @@ Grossesse ou désir de grossesse ; TSH > 10 ; goitre ou nodule ; fatigue avec fr
 ## Sources
 - PMID 31088853 — Bekkering GE et al., Thyroid hormones treatment for subclinical hypothyroidism: a clinical practice guideline. *BMJ* 2019. doi:10.1136/bmj.l2006
 - PMID 28402245 — Stott DJ et al., Thyroid Hormone Therapy for Older Adults with Subclinical Hypothyroidism (TRUST). *N Engl J Med* 2017. doi:10.1056/NEJMoa1603825
+- PMID 30891786 — Farebrother J et al., Excess iodine intake: sources, assessment, and effects on thyroid function. *Ann N Y Acad Sci* 2019. doi:10.1111/nyas.14041
 - PMID 41922998 — Tuesta-Nole JR et al., Levothyroxine for subclinical hypothyroidism in older adults. *BMC Geriatr* 2026. doi:10.1186/s12877-026-07369-y
 - PMID 38243784 — Huwiler VV et al., Selenium supplementation in Hashimoto thyroiditis, meta-analysis. *Thyroid* 2024. doi:10.1089/thy.2023.0556
 - PMID 27683225 — Insufficient documentation for clinical efficacy of selenium supplementation in chronic autoimmune thyroiditis. *Endocrine* 2016. doi:10.1007/s12020-016-1098-z
