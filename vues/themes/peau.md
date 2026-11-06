@@ -3,6 +3,7 @@
 > Page éditoriale (regroupements choisis à la main). Liste exhaustive et générée : [vues par cible et par famille](../index.md). Une fiche peut figurer dans plusieurs thèmes.
 
 ## Conditions
+- [Acné](../../fiches/conditions/acne.md)
 - [Rides, vieillissement cutané et sillons nasogéniens](../../fiches/conditions/rides-et-sillons-nasogeniens.md)
 - [Mode de vie et peau (sport, sommeil, tabac, soleil)](../../fiches/conditions/mode-de-vie-et-peau.md)
 - [Résorption osseuse du visage (orbites, maxillaire, mâchoire)](../../fiches/conditions/resorption-osseuse-du-visage.md)
