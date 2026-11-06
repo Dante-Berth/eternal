@@ -1,10 +1,10 @@
 # Cible : cerveau
 
-Cognition, neurologie. 72 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Cognition, neurologie. 73 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
-## Conditions (5)
+## Conditions (6)
 
-[Déclin cognitif et neurodégénérescence](../../fiches/conditions/declin-cognitif-et-neurodegenerescence.md) [A] · [Insomnie chronique](../../fiches/conditions/insomnie.md) [A] (aussi : sante-mentale) · [Prévention de la démence et de la maladie d'Alzheimer](../../fiches/conditions/prevention-demence-alzheimer.md) [B] (aussi : prevention, longevite) · [Tabac et alcool](../../fiches/conditions/tabac-et-alcool.md) [A] (aussi : prevention, coeur-metabolisme) · [Tumeurs cérébrales : facteurs de risque et associations](../../fiches/conditions/tumeurs-cerebrales.md) [B] (aussi : prevention)
+[Déclin cognitif et neurodégénérescence](../../fiches/conditions/declin-cognitif-et-neurodegenerescence.md) [A] · [Insomnie chronique](../../fiches/conditions/insomnie.md) [A] (aussi : sante-mentale) · [Migraine : prévention de fond](../../fiches/conditions/migraine-prevention.md) [A] (aussi : prevention) · [Prévention de la démence et de la maladie d'Alzheimer](../../fiches/conditions/prevention-demence-alzheimer.md) [B] (aussi : prevention, longevite) · [Tabac et alcool](../../fiches/conditions/tabac-et-alcool.md) [A] (aussi : prevention, coeur-metabolisme) · [Tumeurs cérébrales : facteurs de risque et associations](../../fiches/conditions/tumeurs-cerebrales.md) [B] (aussi : prevention)
 
 ## Biomarqueurs (2)
 

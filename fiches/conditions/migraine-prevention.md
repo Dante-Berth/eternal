@@ -1,0 +1,105 @@
+---
+titre: "Migraine : prévention de fond"
+type: condition
+cibles: [cerveau, prevention]
+preuve_globale: A
+statut_fr: mixte
+derniere_maj: 2026-11-06
+sources_verifiees: partielle
+---
+# Migraine : prévention de fond
+
+## TL;DR
+- Prévention de fond = réduire le nombre de jours de migraine par mois, pas traiter la crise. Les effets moyens sont modestes : environ 2 jours de migraine en moins par mois contre placebo pour les meilleurs traitements, y compris les anti-CGRP [A].
+- Médicaments de fond avec le plus de preuves : anti-CGRP injectables (érénumab, frémanezumab, galcanézumab, eptinézumab), atogépant (gépant oral), et chez l'adulte épisodique topiramate, propranolol, valproate [A].
+- Compléments : la riboflavine 400 mg/j est le mieux étayé [A, certitude modérée] ; la CoQ10 est plausible mais fragile [A, faible certitude] ; le magnésium est contradictoire d'une méta-analyse à l'autre [A, contradictoire] ; la mélatonine est probablement modeste [A, contradictoire].
+- Sommeil et exercice : liés à la migraine, mais peu d'essais ciblés. La TCC-I numérique a réduit les jours de céphalée dans la revue citée [B] ; l'exercice aérobie en appoint est prometteur sans être établi [B].
+- Aucune de ces approches ne dispense d'un diagnostic médical et d'un suivi par agenda des crises.
+
+## Mécanismes
+- Le peptide lié au gène de la calcitonine (CGRP) joue un rôle central dans la physiopathologie de la migraine (PMID 42346827, résumé), d'où les anticorps anti-CGRP et les gépants.
+- Lien avec le sommeil : relation décrite comme bidirectionnelle, les troubles du sommeil modifiant fréquence et sévérité des crises et inversement (PMID 41874004, résumé).
+- Mécanismes proposés pour riboflavine, CoQ10, magnésium (métabolisme mitochondrial) : non recherchés dans les sources lues [?]. Voir [mitochondries](mitochondries.md) pour le cadre général.
+
+## Traitements classés par niveau de preuve
+| Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
+|---|---|---|---|---|
+| Anti-CGRP injectables (érénumab, frémanezumab, galcanézumab, eptinézumab) | Blocage du CGRP ou de son récepteur | [A] ; chronique : −1,8 à −2,3 jours de migraine/mois vs placebo (PMID 42081823) | Médicament sur ordonnance ; conditions de prise en charge non consultées | [?] non relevé |
+| Atogépant (gépant oral) | Antagoniste du récepteur CGRP | [A] ; chronique : −2,10 jours/mois (IC −3,06 à −1,14) vs placebo (PMID 42081823) | Médicament sur ordonnance ; statut exact non consulté | [?] non relevé |
+| Rimégépant (gépant oral) | idem | [A] ; chronique : −1,20 jour/mois, non significatif (IC −2,59 à 0,19) (PMID 42081823) | Médicament sur ordonnance ; statut exact non consulté | [?] non relevé |
+| Topiramate, propranolol, valproate | Antiépileptiques et bêtabloquant utilisés de longue date | [A] : efficacité significative, 44 essais, 4 612 participants (PMID 40978493) ; en chronique, peu d'essais et risque de biais élevé (PMID 42081823) | Médicaments sur ordonnance | [?] non relevé |
+| Riboflavine (vitamine B2) 400 mg/j | Non établi | [A, certitude modérée] : −1,95 crise/mois (IC −2,42 à −1,49) (PMID 42985988) | Complément alimentaire (statut non consulté) | [?] non relevé |
+| CoQ10 300-400 mg/j | Non établi | [A, faible certitude] : fréquence −1,52 (PMID 33402403) ; une autre méta-analyse sans effet significatif sur 2 essais, 97 adultes (PMID 30764890) | Complément alimentaire | [?] non relevé |
+| Magnésium | Non établi | [A, contradictoire] : −2,51 crises (PMID 39404918) vs aucun bénéfice détecté (PMID 42985988, PMID 30764890) | Complément alimentaire | [?] non relevé |
+| Mélatonine | Non établi | [A, contradictoire] : −1,54 jour de céphalée/mois, 9 ECR, 788 patients (PMID 41627537) ; effet nul rapporté dans une revue sommeil-migraine (PMID 41874004) | Voir [mélatonine](../actifs/melatonine.md) | [?] non relevé |
+| Vitamine D3, vitamines B6/B12 | Non établi | [A, très faible certitude] : estimations issues de 1 à 2 petits essais (PMID 42985988) | Complément alimentaire | [?] non relevé |
+| Acupuncture | Non établi | [A] : supérieure au placebo, mais pas à la fausse acupuncture (PMID 42764688) | Acte : statut et remboursement non consultés | [?] non relevé |
+| TCC-I numérique (insomnie) | Traitement du sommeil | [B] : a réduit les jours de céphalée (PMID 41874004) | Non consulté | [?] |
+| Exercice aérobie en appoint (migraine chronique) | Non établi | [B] : fréquence, durée et intensité réduites en association aux médicaments (PMID 37735140) | Non applicable | 0 |
+| Renforcement cervical | Non établi | [B, faible certitude] : handicap SMD 0,69 ; fréquence et intensité non significatives (PMID 42501000) | Acte kinésithérapie | [?] |
+
+Lecture : l'écart d'efficacité des anti-CGRP contre placebo est d'environ 2 jours par mois, soit « au mieux modeste » selon les auteurs d'une méta-analyse en réseau (PMID 38057728). Aucun essai éligible n'existait pour propranolol, amitriptyline et candésartan en migraine chronique (PMID 38057728) : absence de preuve de bonne qualité, pas preuve d'inefficacité.
+
+## Protocoles : débutant / intermédiaire / avancé
+- **Débutant** : agenda des crises (jours de migraine, déclencheurs, médicaments pris) ; horaires de sommeil réguliers ; activité aérobie régulière ; vérifier l'abus d'antalgiques (voir Erreurs fréquentes).
+- **Intermédiaire** : discuter avec un médecin d'un essai de riboflavine (dose des essais : 400 mg/j) ou de CoQ10, évalué sur plusieurs mois avec l'agenda ; TCC-I numérique si insomnie associée ; voir [insomnie](insomnie.md) et [sommeil](../actifs/sommeil.md).
+- **Avancé** : traitement de fond sur ordonnance (topiramate, propranolol, anti-CGRP, gépant) choisi avec un neurologue selon comorbidités, grossesse possible et échecs antérieurs. Les doses et schémas relèvent du prescripteur et ne sont pas rédigés ici.
+
+## Erreurs fréquentes
+- Juger un traitement de fond sur une crise : l'effet se mesure en jours de migraine par mois, sur des semaines à mois, d'où l'agenda.
+- Empiler magnésium, CoQ10, riboflavine, mélatonine, vitamine D en même temps : on ne sait plus ce qui agit, et les preuves sont de certitude faible à modérée.
+- Prendre des antalgiques ou triptans trop souvent : la céphalée par abus médicamenteux n'a pas été recherchée dans cette fiche [?] ; à discuter avec un médecin.
+- Conclure que le magnésium « marche » ou « ne marche pas » sur une seule méta-analyse : trois lectures divergentes ci-dessus.
+
+## Mythes marketing démontés
+- « Cocktail magnésium-B2-CoQ10 naturel qui remplace les traitements de fond » : seule la riboflavine seule a une certitude modérée, les autres nœuds sont de certitude faible à très faible [A]. Pas d'essai du cocktail commercial lu [?].
+- « Les anti-CGRP éliminent la migraine » : −2 jours/mois en moyenne contre placebo en chronique [A] (PMID 42081823).
+- « Acupuncture spécifique » : l'effet existe contre placebo mais ne se distingue pas de la fausse acupuncture (PMID 42764688), ce qui pose la question de son mécanisme propre.
+
+## Ce que peu de gens savent (sourcé uniquement)
+- Le rimégépant en prévention n'a pas démontré d'effet significatif en migraine chronique dans cette revue (−1,20 jour, IC incluant 0), contrairement à l'atogépant (PMID 42081823).
+- Les anti-CGRP semblent augmenter légèrement le risque d'infection (RR 1,08 ; NNH 287 au global), surtout galcanézumab et eptinézumab (PMID 40281424). Effet faible, à connaître chez les immunodéprimés.
+- Pour la riboflavine, l'effet « 200 mg » rapporté auparavant venait d'un essai pédiatrique (PMID 42985988).
+- Mélatonine : moins efficace que l'amitriptyline sur la durée et la sévérité des crises, mais moins de somnolence (PMID 41627537).
+
+## Sécurité
+- **Anti-CGRP et gépants** : événements indésirables fréquents mais rares événements graves ; aucune différence significative d'événements graves contre placebo (PMID 36786548). Réactions au site d'injection fréquentes avec les anticorps injectables (PMID 39365169). Légère hausse du risque infectieux (PMID 40281424).
+- **Topiramate, amitriptyline** : troubles neurologiques et digestifs (PMID 39365169). Valproate : risques chez la femme en âge de procréer, non recherchés dans les sources lues [?] ; à discuter avec un médecin.
+- **Magnésium** : proportion d'événements indésirables la plus élevée dans le réseau (descriptif seulement, PMID 42985988). Interactions et doses : voir [magnésium](../actifs/magnesium.md).
+- **Mélatonine** : voir [mélatonine](../actifs/melatonine.md) (interactions, dose, grossesse).
+- **CoQ10** : voir [coenzyme Q10](../actifs/coenzyme-q10.md).
+- Grossesse, allaitement, enfants : non traités ici [?]. Chez l'enfant, la riboflavine et d'autres traitements ont des signaux issus d'essais isolés (PMID 39388181).
+
+## Statut réglementaire
+- Statut AMM, remboursement, conditions de prescription des anti-CGRP et gépants en France : non consultés (BDPM, HAS non interrogées pour cette fiche) [?]. À vérifier avant toute décision.
+- Compléments (riboflavine, CoQ10, magnésium, mélatonine) : voir les fiches actifs respectives pour le statut français.
+- Aucun de ces actifs n'est concerné par la liste AMA pour cet usage (non vérifié pour l'année en cours : propranolol et autres bêtabloquants sont à contrôler par un sportif de compétition) [?].
+
+## Quand consulter
+- Première migraine, céphalée inhabituelle, brutale ou différente de d'habitude, déficit neurologique, fièvre : consultation urgente (signes d'alerte, non sourcés ici, à valider par un médecin).
+- Plus de 4 jours de migraine par mois ou crises invalidantes : discuter un traitement de fond.
+- Prise d'antalgiques fréquente, aura chez une femme sous contraception œstroprogestative, grossesse envisagée : avis médical avant tout traitement.
+
+## Liens
+[Insomnie](insomnie.md) · [Sommeil](../actifs/sommeil.md) · [Exercice physique](../actifs/exercice-physique.md) · [Magnésium](../actifs/magnesium.md) · [Coenzyme Q10](../actifs/coenzyme-q10.md) · [Mélatonine](../actifs/melatonine.md) · [Vitamine D](../actifs/vitamine-d.md) · [Oméga-3](../actifs/omega-3.md) · [Probiotiques](../actifs/probiotiques.md) · [Stress chronique et cortisol](stress-chronique-et-cortisol.md) · [Apnée du sommeil](apnee-du-sommeil.md)
+
+## Sources
+- PMID 42985988 — Ahmed M et al., *Headache* 2026 (méta-analyse en réseau vitamines et nutraceutiques). doi:10.1111/head.70268
+- PMID 39404918 — Talandashti MK et al., *Neurol Sci* 2025 (suppléments, dose-réponse). doi:10.1007/s10072-024-07794-0
+- PMID 30764890 — Okoli GN et al., *Can J Neurol Sci* 2019 (vitamines et minéraux). doi:10.1017/cjn.2018.394
+- PMID 33402403 — Sazali S et al., *BMJ Open* 2021 (CoQ10). doi:10.1136/bmjopen-2020-039358
+- PMID 41627537 — Abouelmagd ME et al., *Curr Pain Headache Rep* 2026 (mélatonine). doi:10.1007/s11916-025-01461-5
+- PMID 42081823 — Khalili M et al., *Ann Intern Med* 2026 (prophylaxie pharmacologique de la migraine chronique). doi:10.7326/ANNALS-25-02221
+- PMID 38057728 — Naghdi S et al., *J Headache Pain* 2023 (migraine chronique, méta-analyse en réseau). doi:10.1186/s10194-023-01696-w
+- PMID 39365169 — Mistry H et al., *Health Technol Assess* 2024. doi:10.3310/AYWA5297
+- PMID 40978493 — Wu J et al., *Front Pharmacol* 2025 (préventifs oraux). doi:10.3389/fphar.2025.1620887
+- PMID 36786548 — Messina R et al., *Cephalalgia* 2023 (sécurité anti-CGRP et gépants). doi:10.1177/03331024231152169
+- PMID 40281424 — Straburzyński M et al., *J Headache Pain* 2025 (risque infectieux). doi:10.1186/s10194-025-02040-0
+- PMID 42346827 — Ciubotaru A et al., *Med Sci* 2026 (CGRP, migraine vestibulaire ; cité pour le rôle du CGRP). doi:10.3390/medsci14020288
+- PMID 42764688 — Zhu Q et al., *Pain Res Manag* 2026 (acupuncture). doi:10.1155/prm/7778112
+- PMID 41874004 — Sforza M et al., *Eur J Neurol* 2026 (migraine et sommeil). doi:10.1111/ene.70420
+- PMID 37735140 — Onan D et al., *J Integr Neurosci* 2023 (kinésithérapie, migraine chronique). doi:10.31083/j.jin2205126
+- PMID 42501000 — Burus J et al., *Cephalalgia* 2026 (renforcement cervical). doi:10.1177/03331024261471179
+- PMID 39388181 — Kohandel Gargari O et al., *JAMA Netw Open* 2024 (migraine pédiatrique). doi:10.1001/jamanetworkopen.2024.38666
+
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
