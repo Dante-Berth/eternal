@@ -13,7 +13,7 @@ sources_verifiees: partielle
 ## TL;DR
 - Les IPP (oméprazole, ésoméprazole, lansoprazole, pantoprazole, rabéprazole) sont les médicaments de référence du reflux gastro-œsophagien (RGO) et de la protection gastrique ; leur efficacité de base n'est pas discutée ici, mais les essais d'efficacité dans le RGO n'ont pas été recherchés [?].
 - Les risques d'usage prolongé viennent surtout d'études observationnelles : 42 méta-analyses revues, certitude GRADE très basse pour la plupart des critères [A, faible certitude] (PMID 34114655). Association ne veut pas dire causalité : biais d'indication, causalité inverse.
-- Le seul gros essai randomisé de sécurité (pantoprazole 40 mg vs placebo, 17 598 participants, 3 ans) ne retrouve aucun excès d'événement, sauf infections entériques (1,4 % vs 1,0 %) [B, ECR unique n=17 598] (PMID 31152740).
+- Le seul gros essai randomisé de sécurité (pantoprazole 40 mg vs placebo, 17 598 participants, 3 ans) ne retrouve aucun excès d'événement, sauf infections entériques (1,4 % vs 1,0 %) ; C. difficile environ deux fois plus fréquent sous pantoprazole mais 13 événements seulement, non significatif [B, ECR unique n=17 598] (PMID 31152740).
 - Le vrai problème pratique : la prescription au long cours sans indication réévaluée. Déprescrire quand l'indication a disparu est la recommandation raisonnable ; ne jamais arrêter seul un IPP prescrit pour ulcère, œsophagite sévère, Barrett ou protection gastrique sous antiagrégant/anticoagulant.
 
 ## Mécanisme
@@ -52,18 +52,19 @@ Lecture : les chiffres de fractures, d'infections et de cancer gastrique viennen
 - Indications où l'arrêt n'est pas anodin : Barrett, œsophagite sévère, antécédent d'ulcère compliqué, traitement antiagrégant/anticoagulant à risque digestif, corticoïdes + AINS. Décision médicale.
 
 ## Concentrations étudiées vs vendues
-Dose de l'ECR de sécurité : pantoprazole 40 mg/jour (PMID 31152740). Les doses d'AMM par indication, et les doses en vente libre : non consultées [?].
+Dose de l'ECR de sécurité : pantoprazole 40 mg/jour (PMID 31152740). Doses d'AMM par indication : non consultées [?].
 
 ## Formes disponibles et statut
-- France/UE : IPP délivrés sur ordonnance et, pour certains (oméprazole, ésoméprazole, pantoprazole, lansoprazole à faible dose, brèves durées), accessibles sans ordonnance en pharmacie pour des symptômes de reflux occasionnels : statut exact par molécule et durée maximale non consultés dans la BDPM pour cette fiche [?].
-- Statut AMA : non vérifié (liste AMA 2026 non consultée) [?].
+- France/UE : médicaments. Selon l'ANSM (page « bon usage des IPP », publiée le 21/09/2026, mise à jour le 29/09/2026, consultée le 2026-11-06) : certains IPP (oméprazole, ésoméprazole) sont disponibles sans ordonnance, réservés à l'adulte, 14 jours maximum ; sur ordonnance, 4 semaines en traitement initial ; indications citées : brûlures d'estomac, RGO, ulcères, Zollinger-Ellison. Statut par molécule dans la BDPM (pantoprazole, lansoprazole, rabéprazole) : non consulté [?].
+- Statut AMA : recherche du 2026-11-06 sans mention des IPP dans la liste 2026 ; liste PDF non lue en entier [?].
 
 ## Sécurité, interactions, incompatibilités
 - Effets rapportés : voir tableau de risques ci-dessus ; infections entériques et C. difficile en premier lieu.
-- Interactions : inhibition du CYP2C19 par certains IPP, rappelée dans une revue (PMID 41983734) ; exemples précis (clopidogrel, méthotrexate, lévothyroxine…) non vérifiés ici [?].
-- Absorption de minéraux : interactions IPP et [magnésium](magnesium.md), fer et B12 : voir ci-dessus. Mesurer ionogramme/magnésium ([biomarqueur](../biomarqueurs/biomarqueur-ionogramme-calcium-magnesium.md)) et B12 en cas d'usage au long cours ou de symptômes (crampes, tétanie, arythmie, fourmillements) est une option à discuter avec le médecin.
-- Populations à risque : plus de 65 ans, ostéoporose ([osteoporose-et-densite-osseuse](../conditions/osteoporose-et-densite-osseuse.md)), diabète de type 2 et femmes ménopausées (OR poolé de fracture 1,61 ; 1,36-1,90, 8 études observationnelles, qualité modeste) [B] (PMID 42063912), insuffisance rénale ([prévention MRC](../conditions/prevention-maladie-renale-chronique.md)), diurétiques (risque d'hypomagnésémie : non vérifié [?]).
-- Grossesse, allaitement, enfant : non recherchés [?].
+- Interactions : inhibition du CYP2C19 par certains IPP (PMID 41983734). Clopidogrel : les RCP du clopidogrel (BDPM, consultée le 2026-11-06 via recherche) déconseillent l'association avec l'oméprazole et l'ésoméprazole, car le CYP2C19 participe à son activation ; le RCP de l'oméprazole dit de même. L'ANSM indique de façon générale que les IPP peuvent réduire l'efficacité ou entraîner le surdosage d'autres médicaments, sans nommer de molécule (2026-11-06). Méthotrexate, antirétroviraux (atazanavir, nelfinavir), lévothyroxine : non vérifiés [?].
+- Absorption de minéraux : interactions IPP et [magnésium](magnesium.md), fer et B12 : voir ci-dessus. L'ANSM recommande aux professionnels de doser le magnésium avant et pendant un traitement prolongé, ou en association avec la digoxine ou des diurétiques (2026-11-06). Mesurer ionogramme/magnésium ([biomarqueur](../biomarqueurs/biomarqueur-ionogramme-calcium-magnesium.md)) et B12 en cas d'usage au long cours ou de symptômes (crampes, tétanie, arythmie, fourmillements) est une option à discuter avec le médecin.
+- Populations à risque : plus de 65 ans, ostéoporose ([osteoporose-et-densite-osseuse](../conditions/osteoporose-et-densite-osseuse.md)), diabète de type 2 et femmes ménopausées (OR poolé de fracture 1,61 ; 1,36-1,90, 8 études observationnelles, qualité modeste) [B] (PMID 42063912), insuffisance rénale ([prévention MRC](../conditions/prevention-maladie-renale-chronique.md)), diurétiques et digoxine (risque d'hypomagnésémie : dosage du magnésium recommandé par l'ANSM).
+- Grossesse, allaitement : le CRAT (fiches oméprazole, 2025, consultées le 2026-11-06 via recherche) note de très nombreuses données chez la femme enceinte sans effet malformatif, fœtal ou néonatal retenu ; utilisable quel que soit le terme ; allaitement envisageable (moins de 1 % de la dose maternelle dans le lait), à préférer ésoméprazole ou oméprazole pour lansoprazole et rabéprazole faute de données. L'ANSM ne traite pas ce point. Enfant : automédication réservée à l'adulte ; usage pédiatrique non recherché [?].
+- Signes d'alarme à ne pas masquer par un IPP en automédication (dysphagie, vomissements, amaigrissement, saignement digestif) : l'ANSM demande seulement de consulter si les symptômes persistent après 14 jours ou s'aggravent ; liste détaillée non retrouvée sur sa page [?].
 
 ## Mythes marketing démontés
 - « Protecteur d'estomac » à prendre systématiquement avec tout médicament : la protection n'est justifiée que sur facteurs de risque digestifs ; chez des patients cardiovasculaires stables sous aspirine/rivaroxaban, l'ECR ne montre pas de baisse des événements digestifs hauts globaux (PMID 31054846).
@@ -86,6 +87,6 @@ Aucune fiche produit (médicaments génériques et spécialités : pas de classe
 - PMID 42969997 — Hassan Y et al., Indian J Pharmacol 2026 : cas d'hypomagnésémie sévère sous oméprazole.
 - PMID 41983734 — Andrade C, J Clin Psychiatry 2026 : IPP et démence, revue narrative, avis sur la déprescription.
 - PMID 42295601 — Aikpitanyi J et al., Appl Health Econ Health Policy 2026 : évaluations économiques de la déprescription.
-- Réglementaire (BDPM, ANSM, liste AMA) : non consulté.
+- Réglementaire, consulté le 2026-11-06 : ANSM, dossier « Bon usage des inhibiteurs de la pompe à protons (IPP) » (ansm.sante.fr) ; BDPM (RCP clopidogrel et oméprazole, via recherche) ; CRAT (lecrat.fr, fiches oméprazole). Les 12 PMID ci-dessus ont été revérifiés le 2026-11-06 : titres, auteurs et chiffres concordent.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
