@@ -29,7 +29,8 @@ Cofacteur d'enzymes impliquées dans l'énergie, la contraction musculaire et l'
 | Tension artérielle | [A] PAS −2,81 mmHg (IC −4,32 à −1,29) ; PAD −2,05 (−3,23 à −0,88) ; dose médiane 365 mg/j, 12 semaines ; pas de relation dose-réponse ; forte hétérogénéité (PMID 41000008) |
 | Insomnie de l'âgé | [A, très faible certitude] 3 ECR, risque de biais modéré à élevé ; durée totale de sommeil +16 min, non significatif (PMID 33865376) |
 | Courbatures, récupération, performance | [B] revue de 4 études, magnésium seul, effets favorables décrits, très peu d'études (PMID 38970118) |
-| Stress, fatigue, humeur, migraine | non étudiés dans les sources lues [?] |
+| Stress, fatigue, humeur | non étudiés dans les sources lues [?] |
+| Migraine (prévention) | [A, contradictoire] : les méta-analyses divergent, voir [migraine-prevention](../conditions/migraine-prevention.md) |
 | Prévention de la carence chez le sportif | recommandation « besoins +10-20 % » avancée par les auteurs de PMID 38970118 à partir de 4 études [?] |
 
 ## Concentrations étudiées vs concentrations vendues
