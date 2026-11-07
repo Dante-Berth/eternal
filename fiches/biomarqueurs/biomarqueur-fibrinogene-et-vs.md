@@ -6,7 +6,7 @@ mesure: sang
 marqueurs: [fibrinogene, vs]
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-11-02
+derniere_maj: 2026-11-07
 sources_verifiees: partielle
 ---
 # Biomarqueurs : fibrinogène et vitesse de sédimentation (VS)
@@ -18,12 +18,12 @@ Fiche « examen ». Comparaison avec [CRP / hs-CRP](biomarqueur-crp-hscrp.md) et
 - Fibrinogène : méta-analyse de 154 211 participants (31 études prospectives), HR par g/L de fibrinogène « usuel » : 2,42 (2,24–2,60) pour la maladie coronaire, 2,06 (1,83–2,33) pour l'AVC, 2,03 (1,90–2,18) pour la mortalité non vasculaire, ramenés à environ 1,8 après facteurs de risque classiques [A] (PMID 16219884). Les auteurs écrivent que la causalité reste à étudier.
 - **Ce qu'il apporte de plus que la CRP** : l'association du fibrinogène avec la maladie coronaire reste « essentiellement inchangée » après ajustement sur la CRP (sous-groupe de 7 011 sujets) [A] (PMID 16219884) ; à l'inverse, l'association de la CRP tombe de RR 1,37 à 1,23 après ajustement sur le fibrinogène [A] (PMID 20031199). Les deux marqueurs se chevauchent, mais le fibrinogène seul n'est pas un marqueur plus utilisable en pratique : aucune action possible n'en découle.
 - Dans une cohorte chinoise (China Kadoorie Biobank, 9 380 sujets avec fibrinogène), la CRP restait associée aux infarctus et AVC, **pas le fibrinogène** : OR par écart-type 1,67 (1,44–1,94) pour les événements coronaires avec la CRP ; aucune association pour le fibrinogène [B, cas-témoins nichés] (PMID 32221345).
-- VS : valeur prédictive en prévention cardiovasculaire non retrouvée [?]. Examen d'orientation clinique plutôt que de prévention (usage clinique non sourcé ici).
+- VS : chez 28 374 adultes de soins primaires au Qatar (appariés, transversal, dont 9 517 avec maladie auto-immune), ajouter la VS et la CRP n'améliore ni le net benefit ni la calibration d'un modèle de risque cardiovasculaire [B, transversale] (PMID 42835576). Aucune cohorte prospective de prévention retrouvée [?]. Examen d'orientation clinique plutôt que de prévention (usage clinique non sourcé ici).
 - Prix et remboursement en France : non établis [?].
 
 ## Mécanisme
 Le fibrinogène est une protéine de coagulation (précurseur de la fibrine) et de phase aiguë, fabriquée par le foie sous l'effet de l'IL-6, comme la CRP. Il monte avec l'inflammation, le tabac, l'obésité et l'âge. Il est à la fois marqueur d'inflammation et facteur de la coagulation et de la viscosité sanguine : l'association avec le risque ne dit pas lequel de ces rôles compte. Une variante génétique du récepteur de l'IL-6 qui réduit le risque coronaire n'abaisse le fibrinogène que de 1,0 % par copie, contre 7,5 % pour la CRP [A, génétique] (PMID 22421339).
-La VS (vitesse de sédimentation des globules rouges) dépend surtout du fibrinogène et des immunoglobulines, et aussi de l'hématocrite et de l'âge (mécanisme classique, non sourcé ici [?]).
+La VS (vitesse de sédimentation des globules rouges) dépend de l'hématocrite : la VS corrigée à un hématocrite de 0,35 change les valeurs de référence [B, méthode] (PMID 16812950). Elle augmente avec l'âge et corrèle au fibrinogène chez 840 sujets de référence [B, méthode TEST1, pas Westergren] (PMID 11434396). Rôle des immunoglobulines : non sourcé ici [?].
 
 ## Valeurs, unités et seuils (avec la source de chaque seuil)
 Aucun seuil d'action : l'association du fibrinogène avec le risque est log-linéaire, sans seuil. Valeur de référence et seuils de la VS non lus.
@@ -45,14 +45,14 @@ Aucun seuil d'action : l'association du fibrinogène avec le risque est log-lin�
 | Cohorte asiatique (CKB) | CRP associée aux événements coronaires et à l'AVC ; fibrinogène non associé | [B, cas-témoins nichés] (PMID 32221345) |
 | Fibrinogène : valeur ajoutée aux scores de risque, reclassement | non recherchée ici | [?] |
 | Fibrinogène : baisse par un traitement et effet clinique | non recherché ici (les anti-IL-6 le baissent mais sans résultat d'événements retrouvé) | [?] |
-| VS et risque cardiovasculaire en prévention | aucune étude pertinente retrouvée (recherches PubMed du 2026-10-16) | [?] |
+| VS et risque cardiovasculaire en prévention | transversal (PMID 42835576) : la VS n'ajoute rien à la CRP ; aucune cohorte prospective retrouvée | [B, transversale] ; prospectif [?] |
 
 ## Pourquoi le fibrinogène et la VS perdent contre la hs-CRP
 - **Pas de seuil d'action** : association log-linéaire sans seuil (PMID 16219884), donc aucune valeur au-delà de laquelle une conduite change.
 - **Pas d'intervention testée** : la hs-CRP sert de critère d'inclusion dans les essais d'anti-inflammatoires (voir [IL-6](biomarqueur-il6-interleukine-6.md) : ziltivekimab, inclusion à hs-CRP ≥ 2 mg/L). Aucun essai retrouvé n'a sélectionné ses patients sur le fibrinogène ou la VS [?].
 - **Non-spécificité** : mortalité non vasculaire aussi associée au fibrinogène (HR 2,03), comme pour la CRP.
 - **Cohorte contemporaine non européenne** : l'effet du fibrinogène disparaît dans un échantillon chinois, l'effet de la CRP persiste (PMID 32221345). Une seule cohorte, hors Europe, avec un LDL-C moyen bas (91,6 mg/dL) : à ne pas généraliser.
-- **VS plus lente et moins précise** : variation avec l'âge, l'anémie, le sexe ; non sourcé ici [?].
+- **VS** : varie avec l'âge et le sexe (plus haute après 70 ans, PMID 11434396) et avec l'hématocrite (PMID 16812950) ; « plus lente et moins précise » que la CRP : non sourcé ici [?].
 
 ## Quand le fibrinogène ou la VS servent à autre chose
 - Un fibrinogène bas ou très haut est un examen de coagulation, pas de prévention : hors périmètre de cette fiche (non recherché [?]).
@@ -84,6 +84,9 @@ Examens de biologie médicale prescrits (fibrinogène, VS). Cotation NABM, prix,
 VS ou fibrinogène très élevés sans cause évidente, ou avec fièvre, douleurs inflammatoires, perte de poids, troubles visuels : consultation (seuils non sourcés ici [?]).
 
 ## Sources
+- PMID 11434396 — Piva E, Sanzari MC, Servidio G, Plebani M, Length of sedimentation reaction in undiluted blood (ESR): variations with sex and age and reference limits. *Clin Chem Lab Med* 2001. doi:10.1515/CCLM.2001.071
+- PMID 16812950 — Giavarina D, Capuzzo S, Pizzolato U, Soffiati G, Length of erythrocyte sedimentation rate (ESR) adjusted for the hematocrit: reference values for the TEST 1 method. *Clin Lab* 2006.
+- PMID 42835576 — Al-Khinji A et al., Autoimmune disorders and cardiovascular disease: a matched cross-sectional analysis in Qatari primary care. *Am Heart J Plus* 2026. doi:10.1016/j.ahjo.2026.100907
 - PMID 16219884 — Fibrinogen Studies Collaboration (Danesh J et al.), Plasma fibrinogen level and the risk of major cardiovascular diseases and nonvascular mortality: an individual participant meta-analysis. *JAMA* 2005. doi:10.1001/jama.294.14.1799
 - PMID 20031199 — Emerging Risk Factors Collaboration, Kaptoge S et al., CRP concentration and risk of CHD, stroke and mortality. *Lancet* 2010 (repris de la fiche [CRP](biomarqueur-crp-hscrp.md)).
 - PMID 32221345 — Karim MA et al., Systemic inflammation is associated with incident stroke and heart disease in East Asians. *Sci Rep* 2020. doi:10.1038/s41598-020-62391-3
