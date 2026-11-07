@@ -41,6 +41,7 @@ Périmètre : ce qui est proposé pour « ralentir le vieillissement ». Règle 
 - [Auto-expérimentation (N-of-1)](../../fiches/protocoles/auto-experimentation.md)
 - [Empiler des molécules, interactions et rotation par cycles](../../fiches/protocoles/empiler-des-molecules-et-rotation.md)
 - [Maximiser l'espérance de vie : leviers classés par poids de preuve](../../fiches/protocoles/maximiser-esperance-de-vie.md)
+- [Nutrition pour la longévité et le muscle : aliments d'abord, compléments ciblés](../../fiches/protocoles/nutrition-longevite-et-muscle.md)
 
 ## Fiches transversales
 - [Créatine](../../fiches/actifs/creatine.md) · [Oméga-3 (EPA/DHA)](../../fiches/actifs/omega-3.md) · [Vitamine D](../../fiches/actifs/vitamine-d.md) · [Protéines](../../fiches/actifs/proteines.md)

@@ -1,6 +1,6 @@
 # Cible : muscle-os
 
-Muscle, os, articulations, récupération. 92 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Muscle, os, articulations, récupération. 93 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
 ## Conditions (9)
 
@@ -26,6 +26,6 @@ Muscle, os, articulations, récupération. 92 fiches. Page générée par `pytho
 
 **complement** : [Bêta-Alanine Carnosyn® en poudre — Nutrimuscle](../../fiches/produits/beta-alanine-carnosyn-nutrimuscle-poudre.md) [A] · [Carnitine Carnipure® en gélules — Nutrimuscle](../../fiches/produits/l-carnitine-carnipure-nutrimuscle.md) [B] (aussi : coeur-metabolisme) · [Citrulline (L-citrulline base) en poudre — Nutrimuscle](../../fiches/produits/citrulline-base-nutrimuscle-poudre.md) [A] · [Collagène Peptides Peptan en poudre — Nutrimuscle](../../fiches/produits/collagene-peptan-nutrimuscle.md) [A] (aussi : peau) · [Créatine (Creapure) en poudre — Nutrimuscle](../../fiches/produits/creatine-creapure-nutrimuscle.md) [A] (aussi : cerveau) · [Créatine monohydrate neutre 500 g — Decathlon](../../fiches/produits/creatine-monohydrate-decathlon.md) [A] (aussi : cerveau) · [Isolat de protéine de pois — Bulk](../../fiches/produits/proteine-pois-isolat-bulk.md) [B] · [Magnésium bisglycinate, malate et liposomé — Nutri&Co](../../fiches/produits/magnesium-nutri-and-co-bisglycinate-malate-liposome.md) [B] (aussi : sante-mentale) · [Taurine en gélules — Nutrimuscle](../../fiches/produits/taurine-nutrimuscle-gelules.md) [A] (aussi : coeur-metabolisme) · [Uvedose 100 000 UI (vitamine D3, médicament)](../../fiches/produits/uvedose-100000-ui.md) [A] (aussi : prevention) · [Vitamine D3 lanoline en gouttes — Nutri&Co](../../fiches/produits/vitamine-d3-nutri-and-co-lanoline.md) [A] (aussi : prevention) · [Whey Native — Nutrimuscle](../../fiches/produits/whey-native-nutrimuscle.md) [A] · [Zymad 10 000 UI/ml, gouttes (vitamine D3, médicament)](../../fiches/produits/zymad-vitamine-d3.md) [A] (aussi : prevention)
 
-## Protocoles (2)
+## Protocoles (3)
 
-[Maximiser la force et le volume musculaire : ce qui compte, dans l'ordre](../../fiches/protocoles/maximiser-force-et-volume-musculaire.md) [A] · [Protocole débutant — récupération musculaire](../../fiches/protocoles/protocole-debutant-recuperation.md) [A]
+[Maximiser la force et le volume musculaire : ce qui compte, dans l'ordre](../../fiches/protocoles/maximiser-force-et-volume-musculaire.md) [A] · [Nutrition pour la longévité et le muscle : aliments d'abord, compléments ciblés](../../fiches/protocoles/nutrition-longevite-et-muscle.md) [B] (aussi : longevite, coeur-metabolisme) · [Protocole débutant — récupération musculaire](../../fiches/protocoles/protocole-debutant-recuperation.md) [A]

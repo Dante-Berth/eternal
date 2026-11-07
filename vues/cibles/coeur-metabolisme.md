@@ -1,6 +1,6 @@
 # Cible : coeur-metabolisme
 
-Cœur, vaisseaux, lipides, glycémie, poids, foie, rein. 146 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Cœur, vaisseaux, lipides, glycémie, poids, foie, rein. 147 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
 ## Conditions (18)
 
@@ -25,3 +25,7 @@ Cœur, vaisseaux, lipides, glycémie, poids, foie, rein. 146 fiches. Page géné
 ## Produits (7)
 
 **complement** : [Carnitine Carnipure® en gélules — Nutrimuscle](../../fiches/produits/l-carnitine-carnipure-nutrimuscle.md) [B] (aussi : muscle-os) · [EGCg extrait de thé vert 400 mg — NOW Foods](../../fiches/produits/extrait-the-vert-egcg-now-foods.md) [B] (aussi : cerveau) · [Matcha de cérémonie bio Premium — Aromandise](../../fiches/produits/matcha-bio-ceremonial-aromandise.md) [B] (aussi : cerveau) · [Omacor 1000 mg (oméga-3 esters éthyliques)](../../fiches/produits/omacor-1000-mg.md) [A] (aussi : cerveau) · [Oméga 3 EPAX — Nutri&Co](../../fiches/produits/nutri-and-co-omega-3-epax.md) [A] (aussi : cerveau) · [Oméga 3 Epax — Nutrimuscle](../../fiches/produits/omega-3-epax-nutrimuscle.md) [A] (aussi : cerveau) · [Taurine en gélules — Nutrimuscle](../../fiches/produits/taurine-nutrimuscle-gelules.md) [A] (aussi : muscle-os)
+
+## Protocoles (1)
+
+[Nutrition pour la longévité et le muscle : aliments d'abord, compléments ciblés](../../fiches/protocoles/nutrition-longevite-et-muscle.md) [B] (aussi : longevite, muscle-os)

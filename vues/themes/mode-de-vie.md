@@ -77,6 +77,7 @@ Café et thé : voir [caféine](../../fiches/actifs/cafeine.md) et [thé et sant
 - [Musculation et récepteurs androgéniques (testostérone, AR musculaire)](../../fiches/actifs/musculation-et-recepteurs-androgeniques.md)
 - [Hypertrophie : volume, fréquence, proximité de l'échec, charge, tempo et repos](../../fiches/actifs/hypertrophie-volume-frequence-et-proximite-de-lechec.md)
 - [Maximiser la force et le volume musculaire (synthèse par ordre de preuve)](../../fiches/protocoles/maximiser-force-et-volume-musculaire.md)
+- [Nutrition pour la longévité et le muscle : aliments d'abord, compléments ciblés](../../fiches/protocoles/nutrition-longevite-et-muscle.md)
 - [Sommeil et croissance musculaire](../../fiches/actifs/sommeil-recuperation-et-croissance-musculaire.md)
 - [Zone 2 et endurance](../../fiches/actifs/zone-2-et-endurance.md)
 - [HIIT, zone 5 et VO2max](../../fiches/actifs/hiit-et-zone-5-vo2max.md)
