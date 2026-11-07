@@ -5,7 +5,7 @@ famille: medicament
 cibles: [muscle-os, longevite]
 preuve_globale: A
 statut_fr: non_autorise
-derniere_maj: 2026-10-13
+derniere_maj: 2026-11-07
 sources_verifiees: partielle
 ---
 # Inhibiteurs de la myostatine et de l'activine (bimagrumab, apitegromab, trévogrumab, follistatine…)
@@ -49,7 +49,7 @@ Fiche de réduction des risques (règle 7) : mécanisme, état réel des preuves
 | **MYO-029 (stamulumab)**, dystrophies de l'adulte | Sûr, hypersensibilité cutanée aux fortes doses ; aucune amélioration de force ou de fonction (essai non dimensionné pour l'efficacité) | [B, ECR unique n=116] (PMID 18335515) |
 | **ACE-031** (leurre ActRIIB) | Femmes ménopausées saines, dose unique : masse maigre +3,3 %, volume de cuisse +5,1 % à J29 ; chez des garçons Duchenne : essai arrêté (épistaxis, télangiectasies) | [B, ECR n=48] (PMID 23169607) ; [B, ECR unique] (PMID 27462804) |
 | **Follistatine en thérapie génique** (AAV, intramusculaire), myosite à inclusions | Marche de 6 min +56,0 m/an vs −25,8 m/an chez 8 témoins non traités appariés (P = 0,01) ; 6 traités, avec programme d'exercice | [B, n=6, non randomisé] (PMID 28279643) |
-| **Trévogrumab ± garetosmab + sémaglutide**, obésité | Essai de phase 2 de 1 005 participants, enregistré (NCT06299098, Regeneron), actif non recrutant, fin de collecte primaire prévue 2026-06-16 selon ClinicalTrials.gov ; résultats publiés évalués par les pairs non retrouvés dans PubMed | [?] |
+| **Trévogrumab ± garetosmab + sémaglutide**, obésité | Essai de phase 2 de 1 005 participants, enregistré (NCT06299098, Regeneron), actif non recrutant, fin de collecte primaire prévue 2026-06-16 selon ClinicalTrials.gov ; résultats publiés évalués par les pairs non retrouvés (PubMed, 2026-11-07 : seulement des revues qui citent le trévogrumab en pipeline, PMID 39481534 et PMID 40320499) | [?] |
 | **Garetosmab** (anti-activine A), fibrodysplasia ossifiante progressive | Moins de nouvelles lésions osseuses hétérotopiques (19 sous placebo vs 1 et 2 sous garetosmab) ; indication osseuse, pas musculaire | [B, ECR unique n=63] (PMID 42805227) |
 | Gain de muscle chez le sujet sain entraîné, effet en plus de la musculation, tolérance au-delà de 2 ans | Aucun essai trouvé | [?] |
 
@@ -59,7 +59,7 @@ Lecture : toutes les populations testées sont malades, âgées, obèses ou immo
 Volontairement non chiffré (règle 7). Les anticorps cliniques s'administrent en perfusion ou injection par des équipes médicales avec suivi ; aucune dose « de gym » n'a de base clinique. Les produits « follistatine » du marché gris n'ont pas de concentration vérifiable : 8 produits sur 17 testés ne contenaient pas de follistatine (PMID 31758732).
 
 ## Formes disponibles et statut
-- **Apitegromab (Isembyld, apitegromab-mstn)** : autorisé par la FDA le 2026-09-11 pour l'amyotrophie spinale chez les adultes et enfants de 2 ans et plus qui reçoivent déjà un traitement ciblant SMN2, première thérapie de ce type ciblant le muscle (FDA, communiqué du 2026-09-11, consulté le 2026-10-13). Dossier européen : validation de la demande par l'EMA annoncée par le laboratoire en mars 2025 ; **décision de l'EMA et statut en France (BDPM, ANSM, accès précoce) non retrouvés** [?].
+- **Apitegromab (Isembyld, apitegromab-mstn)** : autorisé par la FDA le 2026-09-11 pour l'amyotrophie spinale chez les adultes et enfants de 2 ans et plus qui reçoivent déjà un traitement ciblant SMN2, première thérapie de ce type ciblant le muscle (FDA, communiqué du 2026-09-11, consulté le 2026-10-13). Dossier européen : validation annoncée par le laboratoire en mars 2025. Une recherche web du 2026-11-07 (page EMA non ouverte) indique un retrait de la demande européenne le 2026-08-13 et un avis provisoire défavorable de l'EMA ; **statut en France (BDPM, ANSM, accès précoce) non retrouvé** [?]. **Contradiction à lever** : cette même recherche indique une date cible FDA du 2026-09-30, alors que la ligne FDA ci-dessus cite une autorisation le 2026-09-11 ; la source FDA n'a pas été relue [?].
 - **Bimagrumab, trévogrumab, taldefgrobep, landogrozumab, domagrozumab** : expérimentaux, aucune autorisation retrouvée. Le bimagrumab reste en phase 2 avec le tirzépatide (Lilly, NCT06643728, actif non recrutant ; NCT05933499, Massachusetts General Hospital, en recrutement), selon ClinicalTrials.gov (consulté le 2026-10-13). Statut en France/UE (BDPM, ANSM, EMA) non vérifié sur les sites officiels [?].
 - **Garetosmab** : phase 3 positive dans la fibrodysplasia ossifiante progressive (Lancet 2026) ; une monographie de pharmacie hospitalière de 2026 (Am J Health Syst Pharm, « Garetosmab-grts ») existe, mais l'autorisation et son périmètre ne sont pas vérifiés [?].
 - **Follistatine** : aucun médicament autorisé ; thérapie génique uniquement dans des essais académiques ; produits vendus en ligne sans statut légal (PMID 31758732).
@@ -77,8 +77,8 @@ Volontairement non chiffré (règle 7). Les anticorps cliniques s'administrent e
 - **Marché gris** : produits nommés « follistatine 344 » avec contenu absent dans 8 cas sur 17, étiquette étiquetée à histidine (His-tag) dans tous ceux qui en contenaient, et présence possible de peptides de croissance non déclarés (PMID 31758732). Risques généraux (contamination, endotoxines, sous-dosage) : voir [sécrétagogues de GH](secretagogues-gh.md) et [SARMs et anabolisants](sarms-et-anabolisants.md). Pas de bénéfice démontré chez l'humain sain en échange de ces risques [?].
 
 ## Conflits d'intérêts industriels signalés
-- Les essais de bimagrumab chez les sarcopéniques, obèses diabétiques et myosite à inclusions ont été menés et rédigés avec des auteurs salariés de **Novartis** (affiliations visibles dans PubMed pour PMID 33439265 et PMID 33074327 ; financement Novartis indiqué pour PMID 36098133). L'essai de phase 2 bimagrumab + sémaglutide publié en 2026 comporte des auteurs affiliés à **Eli Lilly** et un consultant indépendant (PMID 41772149).
-- Landogrozumab : financé par **Eli Lilly** (PMID 26516121). Apitegromab : **Scholar Rock** (PMID 40818473). Garetosmab, trévogrumab : **Regeneron** (ClinicalTrials.gov, NCT06299098 ; OPTIMA PMID 42805227, financeur non lu dans le résumé).
+- Les essais de bimagrumab chez les sarcopéniques, obèses diabétiques et myosite à inclusions ont été menés et rédigés avec des auteurs salariés de **Novartis** (affiliations visibles dans PubMed pour PMID 33439265 et PMID 33074327 ; financement Novartis indiqué pour PMID 36098133). L'essai de phase 2 bimagrumab + sémaglutide publié en 2026 comporte des auteurs affiliés à **Eli Lilly** (affiliations PubMed ; une mention de consultant indépendant n'apparaît pas dans le résumé et n'est pas vérifiée) (PMID 41772149).
+- Landogrozumab : financé par **Eli Lilly** (PMID 26516121). Apitegromab : **Scholar Rock** (PMID 40818473). Garetosmab : **Regeneron** (affiliations et financement de PMID 42805227 dans PubMed) ; trévogrumab : **Regeneron** selon ClinicalTrials.gov (NCT06299098).
 - Essais académiques indépendants : méta-analyses de PMID 39251484 et PMID 42530342 (agrégation de ces mêmes essais promoteurs) ; thérapie génique de la follistatine (équipe universitaire, PMID 28279643). Aucun essai comparatif indépendant de grande taille identifié [?].
 
 ## Mythes marketing démontés
@@ -139,5 +139,7 @@ Résultats publiés évalués par les pairs de l'essai trévogrumab/garetosmab +
 30. FDA, « FDA approves first therapy to target muscle loss in spinal muscular atrophy », 2026-09-11 — https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-therapy-target-muscle-loss-spinal-muscular-atrophy (consulté le 2026-10-13).
 31. ClinicalTrials.gov NCT06299098 (Regeneron, trévogrumab ± garetosmab + sémaglutide), NCT06643728 (Lilly, bimagrumab + tirzépatide), NCT05933499 (Massachusetts General Hospital), consultés le 2026-10-13.
 32. DSHS Köln, laboratoire antidopage, page « S4 Hormones and metabolic modulators » reproduisant la liste AMA du 2026-01-01 (mise à jour 2026-06-01), https://www.dshs-koeln.de/ (consultée le 2026-10-13) ; texte à recontrôler sur wada-ama.org.
+33. Metabolism 2024 (Stefanakis K, Kokkorakis M, Mantzoros CS) — PMID 39481534 — [DOI](https://doi.org/10.1016/j.metabol.2024.156057) — revue, citée pour le pipeline trévogrumab/garetosmab (recherche PubMed 2026-11-07).
+34. Ryan DH, Rev Endocr Metab Disord 2025 — PMID 40320499 — [DOI](https://doi.org/10.1007/s11154-025-09967-4) — revue, citée pour le statut du bimagrumab (recherche PubMed 2026-11-07).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
