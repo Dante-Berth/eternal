@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os, prevention]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-22
+derniere_maj: 2026-11-07
 sources_verifiees: partielle
 ---
 # Vitamine D
@@ -30,16 +30,16 @@ Hormone stéroïde dérivée du cholestérol ; son rôle dans l'absorption du ca
 | Cancer invasif | [B, ECR unique n=25871] HR 0,96 (IC 0,88-1,06) ; mortalité par cancer HR 0,83 (0,67-1,02), non significatif (PMID 30415629) |
 | Événements cardiovasculaires majeurs | [B, ECR unique n=25871] HR 0,97 (0,85-1,12) ; mortalité toutes causes HR 0,99 (0,87-1,12) (PMID 30415629) |
 | Dépression (ancillaire VITAL-DEP, 2000 UI/j, 18 353 sujets ≥ 50 ans, 5,3 ans) | dépression ou symptômes cliniquement pertinents HR 0,97 (0,87-1,09) ; score PHQ-8 inchangé ; ne soutient pas la prévention de la dépression [B, ECR unique n=18353] (PMID 32749491) |
-| Infections respiratoires aiguës | 25 ECR, 11 321 sujets (données individuelles) : aOR 0,88 (0,81-0,96) ; en prise quotidienne ou hebdomadaire aOR 0,81, absent avec bolus ; baseline 25-OH-D < 25 nmol/L aOR 0,30 (0,17-0,53) contre 0,75 (0,60-0,95) au-dessus ; effets indésirables graves inchangés [A] (PMID 30675873). Mise à jour en données agrégées : 37 essais, OR 0,92 (0,86-0,99), hétérogénéité notable ; effet protecteur surtout à 400-1000 UI/j (OR 0,70) et chez 1-15 ans (OR 0,71), pas de sous-groupe par taux de base significatif [A, effet faible] (PMID 33798465) |
+| Infections respiratoires aiguës | 25 ECR, 11 321 sujets (données individuelles) : aOR 0,88 (0,81-0,96) ; en prise quotidienne ou hebdomadaire aOR 0,81, absent avec bolus ; baseline 25-OH-D < 25 nmol/L aOR 0,30 (0,17-0,53) contre 0,75 (0,60-0,95) au-dessus ; effets indésirables graves inchangés [A] (PMID 30675873). Mise à jour en données agrégées : 37 essais, OR 0,92 (0,86-0,99), hétérogénéité notable ; OR 0,70 à 400-1000 UI/j (10 études) et OR 0,71 chez 1-15 ans (15 études), sans interaction significative avec la dose, la fréquence, la durée ni l'âge ; aucun sous-groupe par taux de base significatif [A, effet faible] (PMID 33798465) |
 | Maladies auto-immunes (VITAL, critère secondaire) | HR 0,78 (0,61-0,99 ; P=0,05) à 5,3 ans [B, ECR unique n=25871] (PMID 35082139) ; après 2 ans sans traitement (7 ans), HR 0,98 (0,83-1,17) : l'effet n'a pas persisté (PMID 38272846) [B] |
 | Forme de la vitamine : cholécalciférol vs calcifédiol | méta-analyse de 17 études (1 575 sujets, essais randomisés et non randomisés mélangés) : calcifédiol élève plus le 25-OH-D que le cholécalciférol ; mesure du taux sanguin, pas un critère clinique [B] (PMID 39385006) |
-| Force musculaire, sarcopénie | La méta-analyse en réseau 2026 mentionne des combinaisons whey/acides aminés + vitamine D, mais ne permet pas d'isoler la vitamine D (très faible certitude) (PMID 42712362) [?] |
+| Force musculaire, sarcopénie | Revue systématique en réseau 2026, adultes âgés avec sarcopénie (PMID 42712362) : la combinaison whey/acides aminés + vitamine D avec exercice fonctionnel n'est associée qu'à une amélioration possible du TUG ; l'effet de la vitamine D seule n'est pas isolé [?] |
 | Prévention de maladies via un taux sanguin > 30 ng/mL | [?] revue narrative fondée sur des cohortes, qui reconnaît que les ECR « montrent rarement des bénéfices » (PMID 39861407) ; association, pas preuve causale |
 | Correction d'une carence | non couverte par les sources lues ; avis médical [?] |
 
 Lecture : l'effet respiratoire est réel mais petit. L'analyse en données individuelles le concentre chez les très carencés ; la mise à jour en données agrégées ne retrouve pas de différence significative selon le taux de base. Il ne justifie pas à lui seul une supplémentation chez le sujet non carencé.
 
-Limite : VITAL a testé 2000 UI/j sur 5,3 ans chez des sujets ≥ 50 ans (hommes) ou ≥ 55 ans (femmes) ; la méta-analyse de 2018 n'a pas trouvé de bénéfice même au-delà de 800 UI/j. Les auteurs de la revue narrative (PMID 39861407) invoquent des taux de base élevés et des doses modestes pour expliquer l'absence d'effet dans les ECR : argument non testé.
+Limite : VITAL a testé 2000 UI/j sur 5,3 ans chez des adultes âgés ; la méta-analyse de 2018 n'a pas trouvé de bénéfice même au-delà de 800 UI/j. Les auteurs de la revue narrative (PMID 39861407) invoquent des taux de base élevés et des doses modestes pour expliquer l'absence d'effet dans les ECR : argument non testé.
 
 ## Concentrations étudiées vs concentrations vendues
 - Étudiée : 2000 UI/j (VITAL), soit 50 µg (1 µg = 40 UI, conversion standard).
@@ -54,7 +54,7 @@ Limite : VITAL a testé 2000 UI/j sur 5,3 ans chez des sujets ≥ 50 ans (hommes
 - Dopage : statut AMA non vérifié (wada-ama.org inaccessible, 2026-10-06) [?].
 
 ## Sécurité, interactions, incompatibilités
-- **Surdosage** : toxicité définie dans des recommandations pédiatriques indiennes par une 25(OH)D > 100 ng/mL avec hypercalcémie et/ou hypercalciurie (PMID 34969941, population pédiatrique, avis de comité) [?]. VITAL (2000 UI/j, 5,3 ans) : aucun excès d'hypercalcémie ni d'autres événements indésirables [B, ECR unique n=25871] (PMID 30415629). Au-dessus de la limite de 100 µg/j : pas de bénéfice démontré, risque non quantifié ici [?].
+- **Surdosage** : toxicité définie dans des recommandations pédiatriques indiennes (avis de comité, 2021) par une 25(OH)D > 100 ng/mL avec hypercalcémie et/ou hypercalciurie (PMID 34969941, population pédiatrique). VITAL (2000 UI/j, 5,3 ans) : aucun excès d'hypercalcémie ni d'autres événements indésirables [B, ECR unique n=25871] (PMID 30415629). Au-dessus de la limite de 100 µg/j : pas de bénéfice démontré, risque non quantifié ici [?].
 - **Interactions médicamenteuses** (diurétiques thiazidiques, digitaliques, corticoïdes, anticonvulsivants, orlistat, etc.) : non retrouvées dans des sources vérifiées pour cette fiche [?] ; à vérifier dans le RCP (BDPM) ou avec un pharmacien.
 - **Populations à risque** : sarcoïdose, hyperparathyroïdie, hypercalcémie, lithiase calcique, insuffisance rénale : non documentées ici [?] ; avis médical avant toute dose supérieure à l'apport usuel.
 - **Association calcium** : les compléments de calcium n'ont pas été étudiés ici [?].
@@ -86,7 +86,7 @@ Voir aussi : [ostéoporose et densité osseuse](../conditions/osteoporose-et-den
 - PMID 35082139 — Hahn et al., *BMJ* 2022 (VITAL, auto-immunité). doi:10.1136/bmj-2021-066452
 - PMID 38272846 — Costenbader et al., *Arthritis Rheumatol* 2024. doi:10.1002/art.42811
 - PMID 39385006 — Bouden et al., *Eur J Clin Nutr* 2024. doi:10.1038/s41430-024-01520-x
-- PMID 42712362 — Yang B et al., *Front Nutr* 2026. doi:10.3389/fnut.2026.1892302
+- PMID 42712362 — Yang B et al., *Front Nutr* 2026. doi:10.3389/fnut.2026.1892302. Revue systématique en réseau sur supplémentation protéique et exercice (sarcopénie) ; la vitamine D n'y est qu'une co-intervention.
 - ANSES, avis saisine n° 2023-SA-0165, 2024-07-31 (doses journalières maximales proposées, LSS), consulté le 2026-10-06.
 - Règlement (UE) n° 1169/2011, annexe XIII (VNR), relevé indirectement, consulté le 2026-10-06.
 
