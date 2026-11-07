@@ -7,7 +7,7 @@ marqueurs: [fc-repos, sdnn, rmssd]
 unite: ""
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-11-01
+derniere_maj: 2026-11-07
 sources_verifiees: partielle
 ---
 # Biomarqueur : fréquence cardiaque de repos et variabilité de la fréquence cardiaque (HRV)
@@ -59,7 +59,7 @@ Limites : tous ces résultats viennent de cohortes. La FCR reflète le tonus aut
 
 ## Ce qui fait varier le résultat (leviers, médicaments, compléments, conditions de prélèvement)
 - **Entraînement d'endurance** : chaque 30 minutes par semaine d'exercice aérobie baisse la FCR de 1,08 bpm (IC −1,46 à −0,71) chez des hypertendus, 23 essais [A, certitude faible] (PMID 37872373). Voir [exercice physique](../actifs/exercice-physique.md), [zone 2 et endurance](../actifs/zone-2-et-endurance.md), [HIIT et VO2max](../actifs/hiit-et-zone-5-vo2max.md). Effet sur la HRV : non recherché dans ce cycle [?].
-- **Caféine** : revue parapluie citée dans la [fiche caféine](../actifs/cafeine.md) (tension, rythme cardiaque) ; effet sur la FCR non chiffré ici [?].
+- **Caféine** : pas de méta-analyse trouvée sur la caféine seule et la FCR au repos [?] (voir [fiche caféine](../actifs/cafeine.md)). Boissons énergisantes (caféine + autres ingrédients) : méta-analyse de 17 essais randomisés chez l'adulte sain, après une prise aiguë, la FC de repos ne varie pas de façon significative (PMID 37695306) [A, effet aigu ; certitude non notée pour la FC]. Revue de 43 études prospectives : FC de repos en hausse dans 71 % des études, significative dans 38 % seulement (PMID 33631440) [B].
 - **Médicaments et maladies** : effet des médicaments sur la FC (bêtabloquants, stimulants, thyroxine…) et des maladies (thyroïde, anémie, fièvre, fibrillation atriale) non recherchés dans ce cycle [?]. Voir [thyroïde](biomarqueur-thyroide-tsh-t4-anti-tpo.md).
 - **Conditions de mesure** : l'effet de la posture, du moment de la journée, du sommeil, de l'alcool et du stress n'a pas été quantifié dans les sources lues [?]. La revue de Nunan cite comme sources de valeurs disparates le traitement des données RR (reconnaissance et édition des battements) (PMID 20663071). Comparer toujours sur la même condition (réveil, couché, même appareil).
 - **Capteur** : la FC d'un poignet est proche de l'ECG : écart moyen −1,80 bpm (Apple Watch 3) et −3,47 bpm (Fitbit Charge 2) sur 24 h, un seul sujet [B, étude à sujet unique] (PMID 30855232). La HRV d'un capteur optique est moins fidèle, y compris sur du matériel de recherche, dès que l'on bouge (PMID 39905563) [B, 40 sujets, 4 appareils].
@@ -113,7 +113,9 @@ Limites : tous ces résultats viennent de cohortes. La FCR reflète le tonus aut
 - PMID 3812275, Kleiger et al., Am J Cardiol 1987 (résumé relu).
 - PMID 31558032, Fang et al., Biol Res Nurs 2020 (résumé relu).
 - PMID 20663071, Nunan et al., Pacing Clin Electrophysiol 2010 (résumé relu).
-- PMID 8598068, Task Force ESC/NASPE, Circulation 1996 (résumé PubMed vide ; non utilisé pour un chiffre).
+- PMID 8598068, Task Force ESC/NASPE, Circulation 1996 (titre et revue vérifiés ; résumé PubMed vide, définitions non relues).
+- PMID 37695306, Gualberto et al., Nutr Rev 2024 (résumé relu ; boissons énergisantes, pas la caféine seule).
+- PMID 33631440, Lasheras et al., J Electrocardiol 2021 (résumé relu ; 43 études, p-values agrégées et non un effet agrégé).
 - PMID 37872373, Jabbarzadeh Ganjeh et al., Hypertens Res 2024 (résumé relu).
 - PMID 30855232, Nelson et al., JMIR Mhealth Uhealth 2019 (résumé relu ; étude à un seul sujet, premier auteur = participant).
 - PMID 39905563, Sinichi et al., Psychophysiology 2025 (résumé relu).
