@@ -5,7 +5,7 @@ famille: comportement
 cibles: [muscle-os]
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-07
 sources_verifiees: partielle
 ---
 # Exercices polyarticulaires (squat, soulevé de terre, développé, tractions, rowing, fentes)
@@ -13,9 +13,9 @@ sources_verifiees: partielle
 « Les polyarticulaires sont supérieurs aux isolations et aux machines » : **non démontré par comparaison directe** dans les sources trouvées. Ce qui est établi : la force progresse de façon spécifique à l'exercice pratiqué, et machines et poids libres donnent la même hypertrophie et la même force « en direct ». L'intérêt des polyarticulaires est donc surtout pratique (efficacité en temps, transfert à des gestes de la vie courante), pas démontré comme supérieur. Cadre général : [entrainement-en-resistance.md](entrainement-en-resistance.md), [adaptations-neurales-et-force-maximale.md](adaptations-neurales-et-force-maximale.md), [types-de-sports.md](types-de-sports.md), [equilibre-mobilite-et-prevention-chutes.md](equilibre-mobilite-et-prevention-chutes.md).
 
 ## TL;DR
-- **Polyarticulaire vs isolation** (hypertrophie, force, composition corporelle, os, fonction) : comparaison directe en ECR ou méta-analyse non trouvée dans la recherche PubMed menée [?].
+- **Polyarticulaire vs isolation** (hypertrophie, force, composition corporelle, os, fonction) : une seule RCT comparant directement les deux (53 femmes actives, 8 semaines) ; elle ne mesure pas l'hypertrophie ni la composition corporelle [B, ECR unique n=53]. Hypertrophie et composition : comparaison en ECR ou méta-analyse non trouvée [?].
 - **Poids libres vs machines** : 13 études, 1016 adultes de 18-60 ans ; la force sur test en poids libres progresse plus avec les poids libres (SMD -0,210 ; IC -0,391 à -0,029), mais pas de différence de force dynamique, isométrique, de saut ni d'hypertrophie en comparaison directe [A, 13 études, adultes <60 ans].
-- **Spécificité** : 43 études, 1660 participants ; la force dynamique entraînée progresse de SMD 0,98 contre 0,42 pour la force isométrique non entraînée [A]. On devient bon à ce qu'on pratique : s'entraîner à se lever d'une chaise ou à soulever du sol transfère mieux qu'une machine d'extension de jambe, mais ce transfert précis n'a pas été comparé en ECR dans cette recherche [?].
+- **Spécificité** : 43 études, 1660 participants ; la force dynamique entraînée progresse de SMD 0,98 contre 0,42 pour la force isométrique non entraînée [A]. On devient bon à ce qu'on pratique : s'entraîner à se lever d'une chaise ou à soulever du sol transfère mieux qu'une machine d'extension de jambe, une RCT (53 femmes) compare directement entraînement multi-articulaire (presse) et mono-articulaire (extension, kickback) : chacun progresse surtout sur les exercices entraînés [B, ECR unique n=53]. Le transfert au lever de chaise n'a pas été testé [?].
 - **Seniors sarcopéniques** : l'entraînement de résistance améliore la force de préhension, la vitesse de marche, l'extension du genou, le TUG et le 5 sit-to-stand (24 ECR, 951 pers.) mais les gains n'atteignent pas les seuils de différence minimale cliniquement importante [A, gain statistique ≠ gain clinique].
 - **Lombalgie chronique** : entraînement de la chaîne postérieure 12-16 semaines vs exercice général, douleur SMD -0,61 (IC -1,21 à 0,00) [A, hétérogénéité I² 74 %].
 - **Mythe « le squat abîme les genoux »** : aucune donnée trouvée montrant que le squat chargé cause l'arthrose chez le sujet sain [?] ; les charges articulaires existent et dépendent de la technique [B, biomécanique, modélisation].
@@ -53,14 +53,14 @@ Comparaison polyarticulaires vs isolations sur la masse grasse ou maigre : non t
 - Programmes incluant le soulevé de terre : 3 études seulement (1 ECR, 1 analyse secondaire, 1 cohorte) ; amélioration de la douleur et de la fonction mais pas mieux que des exercices de contrôle moteur à faible charge (DOI 10.1123/jsr.2020-0324) [B, 3 études].
 
 ### Squat et genou
-Modèle musculosquelettique (10 hommes jeunes sains) : appui de la main à 12 % du poids du corps réduit la force tibio-fémorale de 321 à 278 % du poids du corps et la force fémoro-patellaire de 427 à 356 % (DOI 10.1016/j.jbiomech.2025.112814) [B, biomécanique, n=10, modélisation]. Cela montre que les forces articulaires du squat sont élevées et modulables, pas qu'elles abîment l'articulation. Effet du squat chargé sur le développement de l'arthrose chez le sujet sain : non trouvé [?]. Genou arthrosique : chaque exercice doit être choisi avec un kiné ; pas de comparaison squat vs machine trouvée [?].
+Modèle musculosquelettique (10 hommes jeunes sains) : appui de la main à 12 % du poids du corps réduit la force tibio-fémorale de 321 à 278 % du poids du corps et la force fémoro-patellaire de 427 à 356 % (DOI 10.1016/j.jbiomech.2025.112814) [B, biomécanique, n=10, modélisation]. Cela montre que les forces articulaires du squat sont élevées et modulables, pas qu'elles abîment l'articulation. Revue de portée sur le squat profond et le genou de sujets entraînés : pas d'effet négatif dans 14 études sur 15 (DOI 10.3389/fspor.2024.1477796) [B, revue de portée, 15 études]. Ce n'est pas une mesure d'arthrose incidente : effet du squat chargé sur l'arthrose chez le sujet sain non trouvé [?]. Genou arthrosique : chaque exercice doit être choisi avec un kiné ; pas de comparaison squat vs machine trouvée [?].
 
 ## Charge et volume chez le débutant et le senior
 - Débutant : un protocole précis (séries, répétitions, pourcentage de 1RM) n'est pas établi ici pour chaque polyarticulaire [?] ; voir les facteurs de volume, fréquence et proximité de l'échec dans [entrainement-en-resistance.md](entrainement-en-resistance.md). À volume égal, la fréquence importe peu pour la force [A].
 - Senior sarcopénique : doses estimées en MET-min/semaine (voir ci-dessus) [A, hétérogène] ; encadrement initial conseillé.
 
 ## Mythes marketing démontés
-- **« Le squat abîme les genoux »** : aucune donnée trouvée qui l'établit chez le sujet sain [?]. Les forces fémoro-patellaires sont élevées (environ 4 fois le poids du corps en squat sans charge additionnelle, modèle sur 10 jeunes) [B], donc la technique et la progressivité comptent. Avec arthrose ou douleur antérieure du genou : avis kiné.
+- **« Le squat abîme les genoux »** : une revue de portée (15 études, 3 ECR, 5 cohortes, 1 cas) ne retrouve un effet négatif du squat profond sur le genou que dans 1 étude, un cas isolé ; les 14 autres n'en montrent pas chez des sujets entraînés, à technique correcte [B, revue de portée]. Les forces fémoro-patellaires sont élevées (environ 4 fois le poids du corps en squat sans charge additionnelle, modèle sur 10 jeunes) [B], donc la technique et la progressivité comptent. Avec arthrose ou douleur antérieure du genou : avis kiné.
 - **« Les machines ne servent à rien »** : en comparaison directe, force et hypertrophie sont comparables aux poids libres chez l'adulte <60 ans [A]. Les machines sont utiles en sécurité, en isolation d'un muscle déficient, chez le débutant [?] (non testé en ECR ici).
 - **« Seuls les polyarticulaires construisent du muscle »** : pas de comparaison directe trouvée [?].
 - **« Le soulevé de terre abîme le dos »** : en lombalgie chronique, les programmes de chaîne postérieure ne sont pas plus à risque d'événements indésirables que l'exercice général [A, bord de la significativité] ; absence de données sur le soulevé de terre lourd en population générale [?].
@@ -92,6 +92,8 @@ Références vérifiées contre leur résumé via PubMed (2026-10-06) :
 - Tataryn N. et al., *Sports Med Open* 2021 (chaîne postérieure, lombalgie). doi:10.1186/s40798-021-00306-w
 - Fischer S.C. et al., *J Sport Rehabil* 2021 (soulevé de terre, lombalgie). doi:10.1123/jsr.2020-0324
 - Takeshita Y. et al., *J Biomech* 2025 (squat, forces articulaires). doi:10.1016/j.jbiomech.2025.112814
+- Stien N. et al., *PLoS One* 2020 (single- vs multi-joint, femmes actives, RCT). doi:10.1371/journal.pone.0233540
+- Rojas-Jaramillo A. et al., *Front Sports Act Living* 2024 (squat profond et genou, revue de portée). doi:10.3389/fspor.2024.1477796
 - Jain C. et al., *Phys Sportsmed* 2026 (fractures d'haltérophilie pédiatriques). doi:10.1080/00913847.2026.2626767
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
