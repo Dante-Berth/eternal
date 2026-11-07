@@ -4,7 +4,7 @@ type: protocole
 cibles: [longevite]
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-10-07
+derniere_maj: 2026-11-07
 sources_verifiees: partielle
 ---
 # Auto-expérimentation : tester soi-même un complément ou un entraînement
@@ -78,7 +78,7 @@ Principe méthodologique standard (pas une étude unique ; aucune référence Pu
 |---|---|---|
 | Force : 1RM / charge x répétitions | Test-retest ICC médiane 0,97, CV médian 4,2 % [B] (PMID 32681399) | Correct pour de gros effets ; fixer exercice, tempo, repos, heure. Utiliser un test avec familiarisation. |
 | VO2max estimé par montre | Pixel Watch 3 vs calorimétrie (n=34) : biais -0,53 mL/kg/min mais limites d'agrément -12,56 à +11,50, erreur absolue moyenne 8,65 % ; les auteurs jugent l'estimation insuffisante pour un usage individuel [B, étude observationnelle n=34, un seul appareil] (PMID 42743109) | Inutilisable pour détecter un gain de quelques mL/kg/min (HIIT vs MICT : +1,4 en méta-analyse, voir [HIIT](../actifs/hiit-et-zone-5-vo2max.md)) ; autres marques : [?] |
-| Sommeil par montre ou bague | Fitbit Charge 5, Apple Watch 7, Polar Vantage M2 vs polysomnographie à domicile (n=54) : concordance « généralement faible », limites d'agrément larges ; Apple Watch -73,8 min de sommeil léger, +30,3 min de REM ; Polar +32,3 min de REM [B, observationnel n=54] (PMID 42258963) | Au mieux utile en suivi longitudinal de la durée ; les stades (sommeil profond, REM) ne sont pas fiables ; bagues : [?] |
+| Sommeil par montre ou bague | Fitbit Charge 5, Apple Watch 7, Polar Vantage M2 vs polysomnographie à domicile (n=54) : concordance « généralement faible », limites d'agrément larges ; Apple Watch -73,8 min de sommeil léger, +30,3 min de REM ; Polar +32,3 min de REM [B, observationnel n=54] (PMID 42258963) | Au mieux utile en suivi longitudinal de la durée ; les stades (sommeil profond, REM) ne sont pas fiables. Bague Happy Ring vs PSG (n=36 adultes sains, 77 nuits, auteurs liés au fabricant) : sensibilité 94 % et spécificité 70 % (algorithme généralisé), 83 % (personnalisé), évaluation veille/sommeil seulement (PMID 35767600) |
 | Variabilité de la FC (HRV) | Revue de 11 études (2 419 participants) : la HRV portable (SDNN, appareils ECG surtout) est associée à la CRP, à considérer comme biomarqueur exploratoire ; précision de la HRV par montre vs ECG : [?] (la revue lue porte sur l'inflammation, pas sur la précision) [B] (PMID 41750686) | Très sensible à l'alcool, au stress, à la position, à l'heure : mesurer toujours dans les mêmes conditions (au réveil, couché) ; ne pas interpréter une valeur isolée |
 | Tension à domicile | 11 recommandations internationales, globalement concordantes sur l'appareil, le nombre de mesures par jour et l'interprétation ; détail chiffré non relu dans le résumé [?] (PMID 33853465) | Appareil huméral validé, assis, repos préalable, plusieurs mesures par séance sur plusieurs jours (schéma exact de la recommandation HAS/ESH : non retrouvé ici [?]) ; noter la moyenne par période |
 | Bilans sanguins | Dépend du marqueur : variation intra-individuelle à connaître avant d'interpréter (PMID 40059316) ; CV intra-individuel : CRP ~41 % [A] (PMID 39485740), Lp(a) 31,7 % [B] (PMID 12964817), HbA1c 1,7 % chez le sujet sain [A] (PMID 37531355), 25-OH vitamine D 1,8 % sur 5 semaines mais 14,9 % sur 5 ans [B] (PMID 37961767, 20332255) ; lipides : [?] | Même laboratoire, même heure, jeûne identique ; pas deux prises de sang à quelques jours d'écart pour « confirmer » un chiffre : voir [bilans biologiques](../conditions/bilans-biologiques.md) |
@@ -149,6 +149,7 @@ Colonne « effet attendu » = ce que disent les fiches existantes (voir liens). 
 - PMID 39608563 — Englund M, Turkiewicz A, *Osteoarthritis Cartilage* 2024. doi:10.1016/j.joca.2024.11.006 (résumé relu).
 - PMID 34749434 — Qiu Y et al., *Appl Psychol Health Well Being* 2021. doi:10.1111/aphw.12315 (résumé relu).
 - PMID 35193914 — Keathley J et al., *BMJ Open* 2022. doi:10.1136/bmjopen-2021-054417 (résumé relu).
+- PMID 35767600 — Grandner MA et al., *Sleep* 2023. doi:10.1093/sleep/zsac152 (métadonnées et résumé vérifiés via PubMed ; sensibilité/spécificité veille-sommeil vs PSG).
 - PMID 30293909, 41000008, 32956536, 28698222, 32114706, 34612056, 12076414 : chiffres repris des fiches liées ([vitamine D](../actifs/vitamine-d.md), [magnésium](../actifs/magnesium.md), [protéines](../actifs/proteines.md), [oméga-3](../actifs/omega-3.md), [mélatonine](../actifs/melatonine.md)) ; non relus à nouveau dans cette fiche.
 - Formule du MDC (1,96 x racine(2) x SEM) : méthode standard de fiabilité, aucune référence PubMed relue ; deux recherches PubMed n'ont pas donné de source exploitable.
 - PMID 39485740 — Gough A et al., *PLoS One* 2024. doi:10.1371/journal.pone.0304961 (résumé relu).
@@ -156,6 +157,6 @@ Colonne « effet attendu » = ce que disent les fiches existantes (voir liens). 
 - PMID 37961767 — Ozkanay H et al., *Scand J Clin Lab Invest* 2023. doi:10.1080/00365513.2023.2278537 (résumé relu).
 - PMID 20332255 — Hofmann JN et al., *Cancer Epidemiol Biomarkers Prev* 2010. doi:10.1158/1055-9965.EPI-09-1121 (résumé relu).
 - PMID 29941472 — Aarsand AK et al., EuBIVAS, *Clin Chem* 2018. doi:10.1373/clinchem.2018.288415 (résumé relu, sans les valeurs chiffrées).
-- Non retrouvé / à approfondir : CV intra-individuel chiffré des lipides (EuBIVAS : texte intégral non lu) ; fiabilité de l'impédancemétrie ; précision de la HRV par montre ; recommandation précise HAS/ESH de mesure à domicile ; nocebo avec compléments ; validité clinique générale des tests DTC ; plafonds UE de sécurité.
+- Non retrouvé / à approfondir (recherches PubMed du 2026-11-07 sans résultat exploitable) : CV intra-individuel chiffré des lipides (EuBIVAS : texte intégral non lu) ; fiabilité de l'impédancemétrie ; précision de la HRV par montre vs ECG (requête « smartwatch heart rate variability validity » : 58 résultats, non relus) ; recommandation précise HAS/ESH de mesure à domicile (requête « home blood pressure monitoring guideline » : 703 résultats, non relus) ; nocebo quantifié avec compléments (requête « nocebo effect dietary supplements » : seules des revues qualitatives ou hors compléments, dont PMID 37950372, perte de poids, tendances seulement) ; validité clinique générale des tests DTC ; plafonds UE de sécurité (source réglementaire non cherchée ici).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
