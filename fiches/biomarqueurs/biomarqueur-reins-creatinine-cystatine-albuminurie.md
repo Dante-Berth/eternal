@@ -7,7 +7,7 @@ marqueurs: [egfr, rac, creatinine, cystatine-c]
 unite: ""                # plusieurs marqueurs (mL/min/1,73 m², mg/g, µmol/L, mg/L)
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-11-01
+derniere_maj: 2026-11-07
 sources_verifiees: partielle
 ---
 # Biomarqueur : fonction rénale (créatinine, cystatine C, eGFR, albuminurie)
@@ -15,7 +15,7 @@ sources_verifiees: partielle
 Fiche « examen ». Le rein est un marqueur de risque cardiovasculaire et de mortalité, pas seulement un organe à surveiller. Prévention : [maladie rénale chronique](../conditions/prevention-maladie-renale-chronique.md). Voisines : [tension artérielle](../conditions/tension-arterielle.md), [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md), [HbA1c](biomarqueur-hba1c.md), [CRP](biomarqueur-crp-hscrp.md).
 
 ## TL;DR
-- **Deux mesures indépendantes, à demander ensemble : eGFR (filtration) et albuminurie (RAC, rapport albumine/créatinine urinaire).** Dans 14 cohortes de population générale (105 872 sujets avec RAC), la mortalité est stable entre eGFR 75 et 105 puis monte : HR toutes causes 1,18 à eGFR 60, 1,57 à 45, 3,14 à 15 (réf. 95) ; la RAC est liée à la mortalité de façon log-linéaire sans seuil, et eGFR et RAC se multiplient sans interaction [A, méta-analyse de cohortes] (PMID 20483451).
+- **Deux mesures indépendantes, à demander ensemble : eGFR (filtration) et albuminurie (RAC, rapport albumine/créatinine urinaire).** Dans 14 cohortes de population générale (105 872 sujets avec RAC), la mortalité est stable entre eGFR 75 et 105 puis monte : HR toutes causes 1,18 à eGFR 60, 1,57 à 45, 3,14 à 15 (vs eGFR 95) ; la RAC est liée à la mortalité de façon log-linéaire sans seuil, et eGFR et RAC se multiplient sans interaction [A, méta-analyse de cohortes] (PMID 20483451).
 - **L'albuminurie prédit mieux le risque cardiovasculaire que l'eGFR** : ajoutée aux facteurs classiques (637 315 sujets, 24 cohortes), la RAC améliore le C-statistic de 0,0139 pour la mortalité cardiovasculaire contre 0,0065 pour l'eGFR ; 0,0196 contre 0,0109 pour l'insuffisance cardiaque [A, méta-analyse de données individuelles ; gains absolus faibles] (PMID 26028594).
 - **Créatinine seule = eGFR imprécis.** La créatinine dépend de la masse musculaire (voir pièges). Ajouter la cystatine C améliore précision et exactitude : 8,5 % des estimations s'écartent de plus de 30 % du GFR mesuré avec l'équation combinée contre 12,8 % (créatinine) et 14,1 % (cystatine C) [B, développement/validation d'équations] (PMID 22762315).
 - **Reclassement par cystatine C = meilleur pronostic.** Cystatine C vs créatinine : NRI 0,23 pour la mort toutes causes ; eGFR < 60 chez 13,7 % vs 9,7 % de la population générale [A, méta-analyse de 16 études] (PMID 24004120).
@@ -25,7 +25,7 @@ Fiche « examen ». Le rein est un marqueur de risque cardiovasculaire et de mor
 | Test | Ce qu'il reflète | Limite principale | Source |
 |---|---|---|---|
 | Créatinine sérique → eGFR | Filtration glomérulaire estimée (équation CKD-EPI 2021 sans variable « race ») | Dépend de la masse musculaire, de la viande cuite et de la créatine ingérée (voir ci-dessous) | PMID 34554658 |
-| Cystatine C → eGFR | Filtration, moins dépendante du muscle | Influencée par d'autres facteurs (inflammation, obésité, tabac, thyroïde) : non relu ici [?] | PMID 22762315 |
+| Cystatine C → eGFR | Filtration, moins dépendante du muscle | Influencée par d'autres facteurs (inflammation, obésité, tabac, thyroïde) : recherche PubMed faite le 2026-11-07, résultats non lus [?] | PMID 22762315 |
 | RAC urinaire (albumine/créatinine) | Atteinte de la barrière glomérulaire ; risque CV | Variabilité intra-individuelle, effort, infection : non relu ici [?] | PMID 20483451 |
 
 Équation 2021 : l'équation créatinine sans « race » sous-estime le GFR mesuré chez les Noirs (médiane -3,6 mL/min/1,73 m²) et le surestime chez les non-Noirs (+3,9) ; l'équation créatinine-cystatine C sans race est plus exacte et réduit l'écart entre groupes [B, développement/validation] (PMID 34554658).
@@ -49,7 +49,7 @@ Seuils diagnostiques (recommandation officielle, sans tag de preuve). La maladie
 | Créatinine sérique | µmol/L | non retrouvé [?] | Intervalle de référence par sexe : les sites grand public consultés donnent des bornes discordantes (p. ex. femme 45–90 à 60–107, homme 60–110 à 80–115) ; aucune source officielle retrouvée. Utiliser l'intervalle imprimé sur le compte rendu du laboratoire | Femme / homme | non retrouvé [?] |
 | Cystatine C | mg/L | non retrouvé [?] | Intervalle de référence : dépend du réactif et du laboratoire, non sourcé ici | Adulte | non retrouvé [?] |
 
-Seuils pronostiques issus d'études (tag + PMID) : mortalité stable entre eGFR 75 et 105, HR 1,18 à eGFR 60 (réf. 95), puis en hausse ; RAC liée à la mortalité sans seuil [A, méta-analyse de cohortes] (PMID 20483451). Fréquence de suivi par stade : KDIGO 2024, figure 13 (non détaillée ici) [?].
+Seuils pronostiques issus d'études (tag + PMID) : mortalité stable entre eGFR 75 et 105, HR 1,18 à eGFR 60 (vs eGFR 95), puis en hausse ; RAC liée à la mortalité sans seuil [A, méta-analyse de cohortes] (PMID 20483451). Fréquence de suivi par stade : KDIGO 2024, figure 13 (non détaillée ici) [?].
 
 Équation CKD-EPI 2021 (créatinine, sans variable race), créatinine Scr en mg/dL : eGFR = 142 × min(Scr/κ, 1)^α × max(Scr/κ, 1)^−1,200 × 0,9938^âge × 1,012 (si femme) ; κ = 0,7 (femme) ou 0,9 (homme) ; α = −0,241 (femme) ou −0,302 (homme). Les constantes sont tirées du tableau 2 du texte intégral (PMC8822996), relu le 2026-11-01 [B, développement/validation] (PMID 34554658). Une même créatinine donne donc un eGFR différent selon le sexe. L'équation combinée créatinine-cystatine C 2021 (intercept 135, âge 0,9961, femme 0,963) sert à affiner l'estimation ; KDIGO 2024 la recommande si la cystatine C est disponible (Recommandation 1.1.2.1, grade 1B) et quand l'eGFR créatinine est moins exact et que le GFR conditionne une décision (Recommandation 1.2.2.1, 1C). KDIGO 2024 déconseille d'utiliser la race dans le calcul (Practice Point 1.2.4.2).
 
