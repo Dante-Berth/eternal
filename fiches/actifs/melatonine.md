@@ -5,7 +5,7 @@ famille: complement
 cibles: [cerveau, sante-mentale, cheveux]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-04
+derniere_maj: 2026-11-07
 sources_verifiees: partielle
 ---
 # Mélatonine
@@ -28,7 +28,7 @@ Hormone pinéale, signal de nuit du rythme circadien ; agit sur les récepteurs 
 - **Métabolisme** : CYP1A2 est l'enzyme principale (voir « Interactions » plus bas) (PMID 11317475). Demi-vie : chez 12 volontaires sains, 10 mg per os, demi-vie d'élimination moyenne 53,7 ± 7,0 min (demi-vie d'absorption 6,0 ± 3,1 min), biodisponibilité orale absolue d'environ 3 % [B, essai croisé n=12] (PMID 26893170). Résultat cohérent avec un essai plus ancien, 80 mg per os chez 5 volontaires : demi-vie d'élimination 0,80 h (48 min) [B, essai n=5, dose non représentative d'un usage courant] (PMID 6493445).
 - **Production endogène** : pic nocturne, supprimé par la lumière (notamment bleue) ; les chiffres circulants (environ 30 µg/j, 80-120 pg/mL la nuit) viennent de Wikipédia sans source primaire lue [?]. Ordre de grandeur utile : le pic mesuré avec 0,4 mg chez le sujet âgé (405 pg/mL) dépasse déjà les taux physiologiques (PMID 22348451).
 - **Alimentation** : la mélatonine existe dans des aliments végétaux. Cerises acides : 13,46 ng/g (Montmorency) et 2,06 ng/g (Balaton), soit des taux supérieurs à ceux du sang mais des milliers de fois inférieurs à une dose de complément [D, dosage analytique, pas d'essai de supplémentation] (PMID 11600041). L'effet clinique d'un apport alimentaire n'est pas établi [?]. Noix (*Juglans regia*) : 3,5 ± 1,0 ng/g de mélatonine ; chez le rat nourri aux noix après restriction alimentaire, la mélatonine sanguine augmente par rapport au régime témoin, avec une hausse parallèle de la capacité antioxydante du sérum ; le résumé ne donne pas de facteur multiplicatif précis (pas de « triplement » chiffré trouvé) et l'étude est animale, pas humaine [C] (PMID 15979282).
-- **Agonistes** : ramelteon, tasimelteon (rythme non-24 h du non-voyant) et agomélatine (antidépresseur) agissent sur les mêmes récepteurs ; le délire postopératoire inclut les agonistes dans la méta-analyse (PMID 41690769). Leur détail n'est pas traité ici [?].
+- **Agonistes** : ramelteon, tasimelteon (rythme non-24 h du non-voyant) et agomélatine (antidépresseur) agissent sur les mêmes récepteurs ; le délire postopératoire inclut les agonistes dans la méta-analyse (PMID 41690769). Tasimelteon 20 mg chez 48 adultes sains, ECR croisé en double aveugle : pas de dégradation de la conduite simulée le lendemain, contre une hausse nette avec zopiclone 7,5 mg (PMID 34152055) [B, ECR n=48] ; essai financé et conduit par le fabricant (Vanda). Ramelteon et agomélatine : détail non relu ici [?].
 - **Chez le non-voyant** : méta-analyse de 12 ECR : la mélatonine améliore le rythme veille-sommeil, la latence en insomnie primaire et le retard de phase [A] (PMID 28648359).
 
 ## Preuves par indication
@@ -54,7 +54,9 @@ Hormone pinéale, signal de nuit du rythme circadien ; agit sur les récepteurs 
 | Prévention de la migraine | [A] | 9 ECR, 788 patients : −1,54 jour de céphalée par mois, taux de répondeurs RR 1,38 ; moins efficace que l'amitriptyline sur la durée et l'intensité des crises, mais moins de somnolence (PMID 41627537). |
 | Hypertension nocturne | [A, petits essais] | 7 essais, 221 patients : aucun effet global ; seule la forme à libération prolongée baisse la systolique nocturne (−6,1 mmHg), la forme rapide non (−0,3 mmHg) (PMID 21966222). |
 | Alopécie androgénétique (topique) | [B] | Solution cosmétique topique : détail dans la section « Cheveux (usage topique) » ci-dessous. Résumé : essais ouverts ou petits, effet inconstant, très loin du minoxidil 5 % dans la méta-analyse en réseau (PMID 42512824). |
-| Prévention du vieillissement, longévité | [?] | Aucune étude humaine trouvée. |
+| Prévention du vieillissement, longévité | [?] | Recherche PubMed « melatonin lifespan longevity randomized human trial » : aucun essai de longévité ; seul résultat, un essai sur le délire (PMID 38438279). |
+
+- **Contre-exemple, délire installé** : ECR en double aveugle, 120 patients âgés hospitalisés en médecine avec délire confirmé, mélatonine 5 mg IR 5 nuits : score MDAS amélioré de 4,9 contre 5,4 sous placebo (p = 0,42, non significatif) ; séjour plus court en analyse post hoc (médiane 9 contre 10 jours, p = 0,033) (PMID 38438279) [B, ECR unique n=120]. Ce résultat va contre le tableau ci-dessus pour le délire établi ; populations et critères différents (réanimation, postopératoire).
 
 ## Cheveux (usage topique)
 Solution appliquée sur le cuir chevelu, pas la voie orale : la dose et l'objectif n'ont rien à voir avec le sommeil.
@@ -95,7 +97,7 @@ Ce qui suit décrit des données d'étude, pas une dose à prendre. Les « doses
 - **Revue d'ECR chez l'adulte à ≥ 10 mg** : 79 études, 3 861 participants, très hétérogènes. 29 études (37 %) ne mentionnent ni présence ni absence d'effets indésirables. Dans les 4 seules études à faible risque de biais : pas d'augmentation des effets indésirables graves (RR 0,88, IC 95 % 0,52 à 1,50) ni des arrêts pour effet indésirable (0,93 ; 0,24 à 3,56), mais augmentation des effets indésirables légers (somnolence, céphalées, vertiges) : 1,40 (1,15 à 1,69). Bornes d'incertitude très larges [A, faible certitude] (PMID 34923676).
 - **Signal hépatique** : dans la revue sur la sclérose en plaques, à 300 mg/j trois participants traités sur quatre ont développé une hypertransaminasémie, résolue à l'arrêt et réapparue lors d'une réintroduction dans un cas [B, très faible certitude, effectif minime] (PMID 42856919). **Contradiction** : le RCP européen de Circadin écrit que, d'après la littérature, des doses allant jusqu'à 300 mg/j n'ont pas provoqué d'effet indésirable cliniquement significatif (RCP EMA, consulté le 2026-10-13). Signal à confirmer ; en attendant, le RCP déconseille Circadin en cas d'insuffisance hépatique, la clairance de la mélatonine étant réduite.
 - **Surdosage** : le RCP (EMA, consulté le 2026-10-13) décrit la somnolence comme événement le plus fréquent, la plupart des cas légers à modérés, clairance attendue en 12 h, aucun traitement particulier. Cas rapporté d'un homme de 66 ans ayant pris 24 mg : léthargie et désorientation, récupération sans séquelle [B, cas unique] (PMID 9114843).
-- **Somnolence et vigilance** : la forme LP 2 mg seule n'altère ni les fonctions psychomotrices, ni la mémoire, ni la conduite simulée le lendemain chez 16 volontaires de plus de 55 ans, mais elle aggrave les troubles induits par le zolpidem 10 mg [B, essai croisé n=16, dose 2 mg] (PMID 18763235). Pas de donnée trouvée sur la conduite lendemain d'une dose de 5-10 mg [?].
+- **Somnolence et vigilance** : la forme LP 2 mg seule n'altère ni les fonctions psychomotrices, ni la mémoire, ni la conduite simulée le lendemain chez 16 volontaires de plus de 55 ans, mais elle aggrave les troubles induits par le zolpidem 10 mg [B, essai croisé n=16, dose 2 mg] (PMID 18763235). Pas de donnée trouvée sur la conduite lendemain d'une dose de 5-10 mg (recherche PubMed « melatonin driving simulator next day » : seul résultat utile, le tasimelteon, PMID 34152055) [?].
 - **Effets endocriniens, reproduction, humeur** à forte dose prolongée : aucune étude humaine contrôlée trouvée [?].
 
 ### Usage prolongé chez l'adulte
@@ -155,6 +157,8 @@ Cause de l'insomnie (apnée, anxiété, dépression, médicaments, horaires), in
 Aucune fiche produit. Préférer, si un médecin l'estime utile, une forme médicamenteuse dont la dose est garantie.
 
 ## Sources
+- PMID 38438279 — Lange PW et al., *J Am Geriatr Soc* 2024. doi:10.1111/jgs.18825 (ECR, délire chez le patient âgé hospitalisé).
+- PMID 34152055 — Torres R et al., *J Sleep Res* 2021. doi:10.1111/jsr.13430 (tasimelteon ; auteurs affiliés à Vanda Pharmaceuticals).
 - PMID 28648359 — Auld F et al., *Sleep Med Rev* 2017. doi:10.1016/j.smrv.2016.06.005
 - PMID 11600041 — Burkhardt S et al., *J Agric Food Chem* 2001. doi:10.1021/jf010321+
 - PMID 27314810 — Jockers R et al., *Br J Pharmacol* 2016, IUPHAR Review 20. doi:10.1111/bph.13536
