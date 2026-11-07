@@ -4,7 +4,7 @@ type: condition
 cibles: [sens-bouche]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-08
+derniere_maj: 2026-11-07
 sources_verifiees: partielle
 ---
 # Dents et parodontite (caries, gencives)
@@ -60,7 +60,7 @@ Conflits d'intérêts : les essais de brosses électriques, de dentifrices et de
 
 ## Sucre, fréquence des prises, tabac
 - Sucres : une mise à jour de revue systématique pour l'OMS (23 études sur 2011-2020, mesures observationnelles) trouve moins de caries quand les sucres sont < 10 % de l'énergie (preuve cohortes « de qualité modérée ») et, avec moins de certitude (« faible »), < 5 % pour les sucres libres [A, certitude modérée] (PMID 35302414). Ces études sont observationnelles et classent la preuve avec des outils GRADE adaptés.
-- Fréquence des prises : cette fiche ne s'appuie sur aucune étude lue spécifiquement sur la fréquence (grignotage) vs la quantité totale de sucre [?]. Le dépistage M'T dents inclut pourtant la recherche de grignotage (service-public / sante.fr, consulté le 2026-10-08). Voir [alimentation](../actifs/alimentation.md).
+- Fréquence des prises : deux études observationnelles relient la fréquence des sucres en collation à plus de caries chez l'enfant. Cohorte Iowa (n = 393, 36-60 mois puis examen à ~5 ans) : fréquence des sucres ajoutés en collation associée aux caries cavitaires ; sodas et sucres en collation associés aux caries cavitées [B] (PMID 23134446). Cohorte japonaise (n = 31 202, examen à 1,5 et 3 ans) : boissons et snacks sucrés associés à l'incidence des caries, collations tardives incluses dans les facteurs de risque [B] (PMID 25489996). Le grignotage isolé n'est pas séparé de la quantité totale de sucre dans ces études. Le dépistage M'T dents inclut la recherche de grignotage (service-public / sante.fr, consulté le 2026-10-08). Voir [alimentation](../actifs/alimentation.md).
 - Tabac : fumer augmente le risque d'incidence et de progression de la parodontite, RR groupé ajusté 1,85 (IC 1,5-2,2), 14 études prospectives incluses dans la méta-analyse [A] (PMID 29656920). Voir [tabac et alcool](tabac-et-alcool.md).
 - Diabète : voir [glycémie et prédiabète](glycemie-et-prediabete.md).
 - Vitamine D et santé dentaire : non recherchée dans cette fiche [?]. Fiche générale : [vitamine D](../actifs/vitamine-d.md).
@@ -68,7 +68,7 @@ Conflits d'intérêts : les essais de brosses électriques, de dentifrices et de
 ## Parodontite et maladies générales : association ou causalité ?
 | Maladie | Ce qui est établi | Ce qui ne l'est pas | Preuve |
 |---|---|---|---|
-| Maladie cardiovasculaire athéromateuse | Excès de risque indépendant des facteurs classiques dans les études longitudinales ; le traitement parodontal réduit la CRP et améliore des marqueurs endothéliaux sans effet sur les lipides | Aucun essai de prévention primaire sur événements ; un seul essai de faisabilité en prévention secondaire (consensus EFP/AAP 2013, PMID 23627332) | [A, association] ; événements cliniques : [?] |
+| Maladie cardiovasculaire athéromateuse | Excès de risque indépendant des facteurs classiques dans les études longitudinales ; le traitement parodontal réduit la CRP et améliore des marqueurs endothéliaux sans effet sur les lipides | Aucun essai de prévention primaire sur événements ; un essai de faisabilité en prévention secondaire (consensus EFP/AAP 2013, PMID 23627332). Essai randomisé unique (n = 135, 2 ans) : traitement parodontal intensif vs traitement de contrôle, épaisseur intima-média carotidienne plus basse de 0,023 mm dans le groupe intensif ; critère intermédiaire, pas d'événement clinique (PMID 40827724) | [A, association] ; [B, ECR unique n=135] pour l'épaisseur carotidienne ; événements cliniques : [?] |
 | Diabète | Traitement parodontal : HbA1c −0,43 % à 3-4 mois, certitude modérée ; effets indésirables non évalués dans la plupart des essais | Effet sur les complications du diabète et durabilité > 12 mois (1 essai à 12 mois) | [A] (PMID 35420698) |
 | Démence | Méta-analyse de 46 articles : parodontite associée à un RR de démence de 1,22 (IC 1,10-1,36) et à un déclin cognitif ; pas d'association avec la dépression (RR 1,07) | Les auteurs jugent les preuves « controversées » : biais de confusion, outils non standardisés, sens de la causalité inconnu. Aucun essai de traitement parodontal sur la démence trouvé [?] | [A, association, faible certitude] (PMID 38943006) |
 | Mortalité toute cause | Moins de dents = plus d'événements et de décès : RR cumulatif de mortalité 1,76-2,27 (méta-analyse de 44 études), HR ajusté 1,02-1,30 (PMID 34026863) ; 10 dents perdues = RR 1,15 de mortalité toutes causes (dose-réponse, 18 études), sans lien net avec la mortalité cardiovasculaire (PMID 30530864) | Les auteurs parlent de « marqueur de risque » ; pas de preuve que conserver ou remplacer des dents réduit la mortalité | [A, association] |
@@ -82,7 +82,7 @@ Lecture : la perte de dents marque un cumul (tabac, pauvreté, diabète, accès 
 - Fluor et adultes en France : un dentifrice à 1450 ppm est la référence adulte de l'UFSBD (consulté le 2026-10-08, résumé de recherche).
 
 ## Mythes marketing démontés
-- Huile de coco / oil pulling : une revue de 31 études sur des pratiques traditionnelles (miswak, herbes, huile) conclut à des réductions « modérées » de la charge microbienne et à des résultats variables face à la chlorhexidine, avec « limites méthodologiques » ; elle ne mesure ni caries ni parodontite [B, études hétérogènes] (PMID 41670379). Aucune méta-analyse dédiée à l'huile de coco n'a été trouvée (recherche PubMed du 2026-10-08, 0 résultat) [?]. Ne remplace pas le brossage fluoré.
+- Huile de coco / oil pulling : une revue de 31 études sur des pratiques traditionnelles (miswak, herbes, huile) conclut à des réductions « modérées » de la charge microbienne et à des résultats variables face à la chlorhexidine, avec « limites méthodologiques » ; elle ne mesure ni caries ni parodontite [B, études hétérogènes] (PMID 41670379). Revue systématique sur l'huile de coco en tirage (4 essais randomisés, 182 participants, 7-14 jours, pas de méta-analyse, risque de biais élevé) : baisse du nombre de bactéries salivaires et de l'indice de plaque, données jugées insuffisantes pour conclure ; coloration moindre qu'avec la chlorhexidine dans un essai [B] (PMID 32923724). Ne remplace pas le brossage fluoré.
 - Charbon actif : revue de 11 études (in vitro et sur dents extraites surtout) : blanchiment inférieur à d'autres agents et « abrasivité plus élevée » ; risque jugé plus fort pour l'émail [D] (PMID 36183933, risque de biais « moyen-élevé »).
 - « Blanchiment naturel » (bicarbonate, citron, charbon) : non recherché au-delà du charbon [?].
 - Bain de bouche quotidien « antiseptique » : la chlorhexidine tache les dents et donne un effet clinique petit sur la gencive peu enflammée [A] (PMID 28362061) ; elle n'est pas faite pour un usage de fond.
@@ -135,6 +135,10 @@ Recherche limitée : les revues trouvées portent sur des détails de prothèse 
 - PMID 34026863 — Beukers NGFM et al., *Front Cardiovasc Med* 2021. doi:10.3389/fcvm.2021.621626 (résumé relu).
 - PMID 30530864 — Peng J et al., *Biosci Rep* 2019. doi:10.1042/BSR20181773 (résumé relu).
 - PMID 29656920 — Leite FRM et al., *Am J Prev Med* 2018 (résumé relu).
+- PMID 32923724 — Woolley J et al., *Heliyon* 2020. doi:10.1016/j.heliyon.2020.e04789 (résumé relu, 2026-11-07).
+- PMID 40827724 — Orlandi M et al., *Eur Heart J* 2025 (essai randomisé, NCT03072342 ; résumé relu, 2026-11-07).
+- PMID 23134446 — Chankanka O et al., *J Public Health Dent* 2012 (Iowa Fluoride Study ; résumé relu, 2026-11-07).
+- PMID 25489996 — Watanabe M et al., *Int J Environ Res Public Health* 2014. doi:10.3390/ijerph111212611 (résumé relu, 2026-11-07).
 - PMID 35302414 — Moores CJ et al., *J Dent Res* 2022. doi:10.1177/00220345221082918 (résumé relu).
 - PMID 39761023 — Taylor MP et al., *JAMA Pediatr* 2025. doi:10.1001/jamapediatrics.2024.5542 (résumé relu en partie ; conflits d'intérêts non vérifiés).
 - PMID 41393310 — Taylor MP et al., *Ann Glob Health* 2025 (titre seul, résumé non lu, non utilisé pour un chiffre).
@@ -147,6 +151,6 @@ Recherche limitée : les revues trouvées portent sur des détails de prothèse 
 - PMID 34387873 — Worthington HV et al., Cochrane, composite vs amalgame, 2021. doi:10.1002/14651858.CD005620.pub3 (résumé relu, tronqué).
 - PMID 33920968 — Gallusi G et al., *Materials (Basel)* 2021 (résumé relu).
 - ameli.fr, 100 % Santé dentaire ; sante.fr « M'T Dents » (publié le 2025-09-23) ; UFSBD, fiches patient 2025 ; HAS, évaluation du détartrage-surfaçage (2018) et fiche antibiotiques bucco-dentaires ; INCa, détection précoce des cancers de la cavité buccale ; Règlement (UE) 2024/1849 : recherches web et lectures partielles, consultées le 2026-10-08, pages officielles non toutes lues en entier.
-- Non cherché ou non trouvé : essais sur la fréquence des prises de sucre ; recommandations HAS de visite annuelle ; statuts BDPM/ANSM/DGCCRF des produits ; essais d'oil pulling spécifiques à l'huile de coco ; blanchiment « naturel » autre que le charbon ; implant vs bridge ; dépistage de masse du cancer buccal ; seuil de 3 semaines pour une lésion buccale.
+- Non cherché ou non trouvé : essai randomisé sur la fréquence des prises de sucre (seules des cohortes observationnelles trouvées) ; recommandations HAS de visite annuelle ; statuts BDPM/ANSM/DGCCRF des produits ; blanchiment « naturel » autre que le charbon ; implant vs bridge ; dépistage de masse du cancer buccal ; seuil de 3 semaines pour une lésion buccale.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
