@@ -5,7 +5,7 @@ famille: cosmetique
 cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique
-derniere_maj: 2026-10-22
+derniere_maj: 2026-11-07
 sources_verifiees: partielle
 ---
 # Vitamine C topique (acide L-ascorbique)
@@ -37,7 +37,7 @@ Lecture honnête : aucun essai de plus de 50 personnes, souvent hémivisage, ave
 ## Concentrations étudiées vs concentrations vendues
 - Étudiées : 5 % (crème), 10 % (+ 7 % dérivé lipophile), 15 % (+ vitamine E + férulique), sérum Cellex-C (non précisé).
 - Pénétration (peau de porc) : seulement à pH < 3,5 ; maximum à 20 % (au-delà, pas de gain) ; saturation tissulaire après 3 applications, demi-vie ≈ 4 jours [C] (PMID 11207686).
-- Dérivés : phosphate d'ascorbyle de magnésium et palmitate d'ascorbyle n'ont pas augmenté le taux de vitamine C cutanée [C] (PMID 11207686). Contre-exemples cliniques sur d'autres dérivés : ECR en hémivisage, 3 groupes de 23 femmes, crèmes 1, 2 ou 3 % de tétra-isopalmitoyl ascorbate contre placebo, 8 semaines : rides périorbitaires améliorées ; les deux auteurs sont d'un groupe cosmétique (Nikkol), effet fonction de la dose, chiffres absents du résumé [B] (PMID 34910367). ECR 44 sujets, tétrahexyldécyl ascorbate 5 % + acétyl zingérone 1 % vs THDA 5 % seul, 8 semaines : moins de rides (−3,72 % vs +4,48 %) et de rougeur ; pas de groupe excipient, donc l'effet de la vitamine C dérivée seule n'est pas isolé, un co-auteur est d'une société d'ingrédients (Sytheon) [B] (PMID 38525606). Glucoside d'ascorbyle, éthyl ascorbique : aucun ECR cutané trouvé par la recherche PubMed ciblée [?].
+- Dérivés : phosphate d'ascorbyle de magnésium et palmitate d'ascorbyle n'ont pas augmenté le taux de vitamine C cutanée [C] (PMID 11207686). Contre-exemples cliniques sur d'autres dérivés : ECR en hémivisage, 3 groupes de 23 femmes, crèmes 1, 2 ou 3 % de tétra-isopalmitoyl ascorbate contre placebo, 8 semaines : rides périorbitaires améliorées ; l'effet est déjà visible à 1 et 2 % (« à des concentrations plus basses » selon le résumé) ; affiliations et financement non lus dans PubMed [?] ; chiffres absents du résumé [B] (PMID 34910367). ECR 44 sujets, tétrahexyldécyl ascorbate 5 % + acétyl zingérone 1 % vs THDA 5 % seul, 8 semaines : moins de rides (−3,72 % vs +4,48 %) et de rougeur ; pas de groupe excipient, donc l'effet de la vitamine C dérivée seule n'est pas isolé, affiliation d'un co-auteur à une société d'ingrédients non vérifiée dans PubMed [?] [B] (PMID 38525606). Glucoside d'ascorbyle : un ECR de 12 semaines (n = 42, femmes 45 à 70 ans, hémivisage) compare une crème 4-hexylrésorcinol + glucoside d'ascorbyle à un placebo : rides et taches améliorées, élasticité non différente du placebo ; le glucoside seul n'est pas isolé [B] (PMID 27272084). Éthyl ascorbique : aucun ECR cutané trouvé [?].
 - Vendu : 10 à 25 % d'acide L-ascorbique dans les sérums « purs » ; de nombreux produits « vitamine C » contiennent uniquement des dérivés, parfois à concentration non déclarée [M].
 
 ## Formes disponibles et statut
@@ -66,7 +66,7 @@ Teneurs (USDA FoodData Central, base SR Legacy, cru, mg pour 100 g, consulté le
 | Orange | 53,2 | 169097 |
 | Jus de citron | 38,7 | 167747 |
 
-Conseil sans surpromesse : kiwi, poivron rouge, fraises, brocoli, cassis et agrumes couvrent largement un besoin courant en une portion ou deux ; la goyave et le cassis sont les plus concentrés mais peu accessibles. Ce classement est celui de la teneur, pas de l'effet sur la peau [?]. Pertes à la cuisson et au stockage : non vérifiées ici [?]. Besoin journalier de référence (ANSES) : non consulté [?]. Détail du poivron et des aliments colorés : [tomate, carotte, poivron](tomate-carotte-poivron-et-aliments-colores.md) ; synthèse : [vitamines, aliments et absorption](vitamines-aliments-et-absorption.md).
+Conseil sans surpromesse : kiwi, poivron rouge, fraises, brocoli, cassis et agrumes couvrent largement un besoin courant en une portion ou deux ; la goyave et le cassis sont les plus concentrés mais peu accessibles. Ce classement est celui de la teneur, pas de l'effet sur la peau [?]. Pertes à la cuisson : sur légumes, rétention de vitamine C de 0 à 91 % selon le légume et la méthode ; la cuisson à l'eau donne la perte la plus forte (Lee 2017, PMID 30263756). Pertes au stockage : non vérifiées ici [?]. Besoin journalier de référence (ANSES) : non consulté [?]. Détail du poivron et des aliments colorés : [tomate, carotte, poivron](tomate-carotte-poivron-et-aliments-colores.md) ; synthèse : [vitamines, aliments et absorption](vitamines-aliments-et-absorption.md).
 
 ## Sécurité, interactions, incompatibilités
 - Tolérance : picotements possibles à pH bas ; effets indésirables 1/16 sous vitamine C 5 % vs 11/16 sous hydroquinone [B] (PMID 15304189) ; pas d'inflammation dans l'essai hémivisage [B] (PMID 11896774).
@@ -109,5 +109,7 @@ Top 3 (critères : preuve de l'actif, concentration efficace, prix, tolérance) 
 17. Žmitek K et al., Nutrients 2024 — PMID 38931263 — [DOI](https://doi.org/10.3390/nu16121908)
 18. Boghosian T et al., J Clin Aesthet Dermatol 2026 — PMID 42761976 (résumé seul)
 19. USDA FoodData Central, SR Legacy (consulté le 2026-10-22)
+20. Roure R et al., J Drugs Dermatol 2016;15(6):750-758 — PMID 27272084 (PubMed, consulté le 2026-11-07)
+21. Lee S et al., Food Sci Biotechnol 2017 — PMID 30263756 — [DOI](https://doi.org/10.1007/s10068-017-0281-1)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
