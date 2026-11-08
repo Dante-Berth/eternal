@@ -16,6 +16,7 @@ sources_verifiees: partielle
 - Musculation chez l'homme âgé sarcopénique : un ECR (15 g/j) favorable, cosigné par un institut du collagène [B, ECR unique n=53] (PMID 26353786).
 - Arthrose : effet sur la douleur à court terme, sur des données de très faible qualité [A, faible certitude] (PMID 29018060).
 - Aucune allégation de santé autorisée dans l'UE pour le collagène.
+- Tendon : méta-analyse de 19 études (768 adultes sains), morphologie du tendon SMD 0,67 mais certitude très faible [A, très faible certitude] ; détail dans [alimentation-tendons.md](alimentation-tendons.md).
 
 ## Mécanisme
 Proposé : des di- et tripeptides absorbés (riches en hydroxyproline) stimuleraient les fibroblastes ; observé ex vivo sur explants de peau dans un travail cosigné par Rousselot [D] (PMID 26362110). Chez l'humain, non démontré indépendamment [?].

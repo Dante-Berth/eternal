@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Alimentation : synthèse transversale
 
-Quatre fiches détaillent l'alimentation par objectif : [cerveau](alimentation-cerveau.md), [peau](alimentation-peau.md), [cheveux](alimentation-cheveux.md), [récupération](alimentation-recuperation.md). Cette page ne garde que ce qui revient d'une fiche à l'autre ; les chiffres détaillés et les limites de chaque étude sont dans les fiches.
+Cinq fiches détaillent l'alimentation par objectif : [cerveau](alimentation-cerveau.md), [peau](alimentation-peau.md), [cheveux](alimentation-cheveux.md), [récupération](alimentation-recuperation.md), [tendons](alimentation-tendons.md). Cette page ne garde que ce qui revient d'une fiche à l'autre ; les chiffres détaillés et les limites de chaque étude sont dans les fiches.
 
 ## TL;DR
 - **Aucun aliment miracle** : aucune étude lue ne montre qu'un aliment précis protège les neurones, efface les rides ou traite l'alopécie androgénétique [?].

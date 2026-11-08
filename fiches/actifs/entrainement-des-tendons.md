@@ -10,7 +10,7 @@ sources_verifiees: partielle
 ---
 # Entraîner les tendons : charge progressive (excentrique, isométrique, lourd-lent)
 
-Cette fiche couvre la **rééducation d'un tendon douloureux**. L'entraînement d'un tendon sain pour le renforcer ou le « protéger » (raideur, prévention) n'a pas été recherché dans cette session [?]. Contexte : [tendinopathies.md](../conditions/tendinopathies.md), [entrainement-en-resistance.md](entrainement-en-resistance.md).
+Cette fiche couvre la **rééducation d'un tendon douloureux** et l'**adaptation d'un tendon sain** à la charge (section dédiée plus bas). Le « protéger » par l'entraînement (prévention de la blessure) n'est pas démontré dans les sources lues [?]. Alimentation et compléments : [alimentation-tendons.md](alimentation-tendons.md). Contexte : [tendinopathies.md](../conditions/tendinopathies.md), [entrainement-en-resistance.md](entrainement-en-resistance.md).
 
 ## TL;DR
 - La charge progressive est le socle du traitement de toutes les tendinopathies étudiées ; les ECR comparent peu les modalités entre elles [A, faible à très faible certitude].
@@ -23,6 +23,13 @@ Cette fiche couvre la **rééducation d'un tendon douloureux**. L'entraînement 
 
 ## Mécanisme
 Hypothèse : la charge mécanique progressive rétablit la capacité du tendon et réduit la douleur. Les revues soutiennent le rôle de l'**intensité de charge** comme moteur, car des exercices différents donnent des résultats équivalents sur l'Achille [A, interprétation des auteurs d'une méta-analyse]. Mécanismes cellulaires (synthèse de collagène, remodelage) : non lus dans cette session [?]. Effet de l'imagerie : sous charge, l'épaisseur et la vascularisation du tendon d'Achille baissent [B, ECR unique n=58].
+
+## Tendon sain : s'adapte-t-il, et à quoi ?
+- **Oui, à la charge mécanique** : méta-analyse de 61 articles (763 participants, tendons d'Achille et rotulien surtout, entraînement de résistance dans 49 études) : raideur SMD 0,74 (IC 0,62-0,86), module (qualité du matériau) SMD 0,82 (IC 0,58-1,07), section SMD 0,22 (IC 0,12-0,33). Le gain de raideur vient surtout du **module**, non de l'épaississement. L'entraînement de résistance à **forte déformation locale** donne plus de raideur (SMD 1,04) que celui à faible déformation ; adaptation plus marquée chez les adultes [A].
+- **Quelle modalité sur l'Achille ?** Réseau de 31 ECR (1388 participants, adultes sains) : sauts pliométriques de courte durée en tête pour la section (SUCRA 95,6 % ; SMD 1,33 vs contrôle) ; flexion plantaire **isométrique** de longue durée en tête pour la raideur (SUCRA 89,3 %) ; étirements classés bas ; classements fragiles (réseaux peu denses) [A, faible certitude ; SUCRA = probabilité de rang, non effet mesuré].
+- **Conséquence pour la vidéo « 5 tendons »** : l'idée « tenir une isométrie rend le tendon plus raide » a un appui pour la **flexion plantaire isométrique** (mollet et Achille), pas pour la suspension à la barre ni pour la chaise ; la raideur est un critère mécanique mesuré à l'échographie, pas une performance ni une protection contre la blessure [A, faible certitude].
+- Raideur élevée = meilleur pour le sport ou la blessure ? Non établi dans les sources lues : le lien entre raideur du tendon et risque de blessure ou performance n'a pas été recherché [?].
+- Durée : les adaptations demandent des semaines ; les durées exactes ne sont pas dans les résumés lus [?].
 
 ## Principes pratiques tirés des sources
 1. **Progressif et individualisé** : un cadre de « charge progressive du tendon » (PTLE) où les modalités sont choisies selon la capacité du patient est de plus en plus soutenu, contre une modalité unique pour tous (revue de défense 2026) [A, revue narrative d'ECR].
@@ -41,10 +48,10 @@ Transcription collée par le propriétaire du dépôt, relue affirmation par aff
 
 | Affirmation de la vidéo | Vérification | Tag |
 |---|---|---|
-| « Cinq mouvements chargent directement le tendon » ; tendon plus rigide, donc moins de force perdue | Aucune étude lue sur ces cinq exercices comme entraînement d'un tendon sain ; rigidité du tendon : non recherchée | [?] |
+| « Cinq mouvements chargent directement le tendon » ; tendon plus rigide, donc moins de force perdue | La charge élève bien la raideur d'un tendon sain (SMD 0,74) et l'isométrique de flexion plantaire arrive en tête pour l'Achille ; **aucune étude sur ces cinq exercices précis**, et « moins de force perdue » n'est pas montré | [A, faible certitude] pour l'adaptation ; [?] pour les cinq exercices |
 | Suspension à la barre : 20-40 s, 2 séries de plus | Aucune étude trouvée (voir ci-dessous) | [?] |
 | Chaise contre le mur : un angle fixe (90° vs 110°) charge le tendon différemment, la tenue lente est un signal que la répétition rapide ne donne pas | Aucune source lue ; l'isométrique en général n'est pas démontré supérieur sur 13 ECR de tendinopathie | [?] |
-| Chaise : isométrique et baisse de tension (≈ 10 points systolique, 7 diastolique), revue *Sports Medicine* 2024 | Revue non retrouvée dans la recherche du 2026-11-08, chiffres non vérifiés ; la vidéo précise elle-même que cela concerne l'isométrie en général | [?] |
+| Chaise : isométrique et baisse de tension (≈ 10 points systolique, 7 diastolique), revue *Sports Medicine* 2024 | Revue de 2024 non retrouvée, chiffres non vérifiés ; une méta-analyse en réseau de 2026 (159 ECR, 45 ans et plus) confirme que tous les types d'exercice baissent la tension, l'isométrique étant cité en dernier dans l'ordre décroissant d'effet sur la systolique (valeur non lue) ; la vidéo précise elle-même que cela concerne l'isométrie en général | [?] |
 | Descente du talon (Alfredson) = traitement le mieux prouvé du corps du tendon d'Achille | Faux tel quel : l'excentrique n'est **pas supérieur** aux autres exercices (méta-analyse 2026, 21 ECR) et le lourd-lent donne les mêmes résultats avec une meilleure observance (ECR, 58 patients) | [A, faible certitude] |
 | Protocole d'origine : 3×15, 2 fois par jour, 12 semaines, genou tendu puis plié | Programme de 12 semaines confirmé ; séries et répétitions non lues dans les résumés | [B] pour la durée, [?] pour le détail |
 | Suivi à 5 ans : 46 patients, VISA-A 49 → 84, ~40 % sans douleur, près de la moitié ont essayé d'autres traitements | **Exact** (VISA-A 49,2 → 83,6 ; 39,7 % sans douleur ; 48,3 % avec traitement alternatif) mais c'est un suivi non contrôlé de 46 patients sur 58 initiaux, donc sans comparateur : le mieux peut aussi venir de l'évolution naturelle | [B, suivi d'un ECR, sans comparateur] |
@@ -72,7 +79,7 @@ Recherche PubMed du 2026-11-08 (« dead hang », « hanging exercise shoulder re
 | Laser | [A, faible certitude] | Coiffe : 23 essais, antalgie modeste, comme adjuvant |
 | Corticoïde injecté | [A, faible certitude] | Court terme seulement ; voir [coiffe](../conditions/tendinopathie-coiffe-des-rotateurs.md) et [coude](../conditions/epicondylalgie-laterale.md) |
 | Restriction du flux sanguin (BFR) | [B] | 5 études seulement (128 participants), adjuvant « prometteur » en membre supérieur |
-| Collagène oral | non évalué ici [?] | Voir [collagene-oral.md](collagene-oral.md) |
+| Collagène oral | [A, très faible certitude] pour la morphologie du tendon | Voir [alimentation-tendons.md](alimentation-tendons.md) et [collagene-oral.md](collagene-oral.md) |
 | BPC-157, TB-500 (peptides non autorisés) | données humaines non lues ici [?] | Voir [bpc-157.md](bpc-157.md) ; pas de protocole dans ce dépôt |
 
 ## Sécurité
@@ -99,6 +106,9 @@ Recherche PubMed du 2026-11-08 (« dead hang », « hanging exercise shoulder re
 - van der Plas A. et al., *Br J Sports Med* 2012 (Alfredson, suivi à 5 ans). doi:10.1136/bjsports-2011-090035
 - Leong D.P. et al., *Lancet* 2015 (force de préhension, PURE). doi:10.1016/S0140-6736(14)62000-6
 - Kwan K.Y.C. et al., *Int J Mol Sci* 2023 (vieillissement du tendon). doi:10.3390/ijms242015183
+- Lazarczuk S.L. et al., *Sports Med* 2022 (adaptation du tendon sain). doi:10.1007/s40279-022-01695-y
+- Fu B. et al., *Front Sports Act Living* 2026 (modalités et tendon d'Achille, réseau). doi:10.3389/fspor.2026.1782503
+- Hu Z. et al., *Sports Med* 2026 (modalités d'exercice et tension, réseau). doi:10.1007/s40279-026-02521-5
 - Hetaimish B. et al., *Medicine* 2024 (blessures en salle). doi:10.1097/MD.0000000000038830
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

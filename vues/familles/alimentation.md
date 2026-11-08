@@ -1,8 +1,8 @@
 # Famille : alimentation
 
-Aliment, groupe d'aliments ou régime. 56 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Aliment, groupe d'aliments ou régime. 57 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (56)
+## Actifs (57)
 
 - [AGEs alimentaires (produits de glycation avancée) : réduire l'exposition](../../fiches/actifs/ages-glycation-alimentaire.md) [B] — coeur-metabolisme, longevite, prevention
 - [Ail et oignon (Allium)](../../fiches/actifs/ail-et-oignon.md) [A] — coeur-metabolisme, prevention
@@ -12,6 +12,7 @@ Aliment, groupe d'aliments ou régime. 56 fiches. Page générée par `python3 s
 - [Alimentation et rides : quels aliments ?](../../fiches/actifs/alimentation-peau.md) [A] — peau
 - [Alimentation et récupération](../../fiches/actifs/alimentation-recuperation.md) [A] — muscle-os
 - [Alimentation hyperprotéinée](../../fiches/actifs/regime-hyperproteine.md) [A] — muscle-os, coeur-metabolisme, longevite
+- [Alimentation, compléments et tendons](../../fiches/actifs/alimentation-tendons.md) [A] — muscle-os
 - [Aliments fermentés (yaourt, kéfir, kimchi, choucroute)](../../fiches/actifs/aliments-fermentes-kefir-yaourt-kimchi.md) [B] — coeur-metabolisme, prevention
 - [Antioxydants alimentaires : lesquels, et ce qu'on en absorbe](../../fiches/actifs/antioxydants-alimentaires-et-absorption.md) [A] — coeur-metabolisme, longevite
 - [Avoine et β-glucanes (flocons, son d'avoine)](../../fiches/actifs/avoine-et-beta-glucanes.md) [A] — coeur-metabolisme, prevention

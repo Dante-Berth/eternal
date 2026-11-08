@@ -12,7 +12,7 @@ sources_verifiees: partielle
 Fiche d'entrée. Détail par tendon : [Achille](tendinopathie-achilleenne.md), [rotulien](tendinopathie-rotulienne.md), [coiffe des rotateurs](tendinopathie-coiffe-des-rotateurs.md), [épicondyle latéral](epicondylalgie-laterale.md), [fessier](tendinopathie-gluteale.md), [fascia plantaire](fasciopathie-plantaire.md). Comment charger un tendon : [entrainement-des-tendons.md](../actifs/entrainement-des-tendons.md).
 
 ## TL;DR
-- **Quels tendons ?** Dans la littérature d'exercice, quatre sites dominent : Achille, rotulien, épicondyle latéral et coiffe des rotateurs (555 études incluses dans une synthèse NIHR) [A, revue systématique, qualité des preuves faible à très faible]. C'est une fréquence de **publication**, pas une mesure de fréquence dans la population. Classement d'incidence dans la population générale : non trouvé dans cette session [?].
+- **Quels tendons ?** Dans la littérature d'exercice, quatre sites dominent : Achille, rotulien, épicondyle latéral et coiffe des rotateurs (555 études incluses dans une synthèse NIHR) [A, revue systématique, qualité des preuves faible à très faible]. C'est une fréquence de **publication**, pas une mesure de fréquence dans la population. Prévalence à 12 mois de rupture ou tendinopathie dans une base américaine de remboursement : 1,9 % de la population générale, mais pas de classement par tendon trouvé [B, voir facteurs de risque].
 - Les tendinopathies représenteraient jusqu'à 30 % des consultations musculo-squelettiques (introduction d'une revue de 2026, non vérifiée à la source) [?].
 - La coiffe des rotateurs est présentée comme la cause la plus fréquente de douleur d'épaule et la 3e affection musculo-squelettique après le dos et le genou (introduction d'une méta-analyse de 2025, non vérifiée à la source) [?].
 - **Le traitement de première ligne est la charge progressive**, pas le repos ni l'injection : l'exercice est sûr et bénéfique, mais la qualité des preuves est faible partout [A, faible certitude].
@@ -29,6 +29,13 @@ Tendinopathie = douleur localisée et baisse de capacité de charge d'un tendon,
 | Isométrique | 13 ECR (336 participants), seulement 3 avec effet significatif sur douleur ou fonction ; qualité méthodologique mauvaise dans 10 ; antalgie à court terme possible, supériorité non démontrée | [A, qualité faible] |
 | Ondes de choc (ESWT) | 65 publications, 3921 patients : efficace sur la douleur sauf tendon rotulien (VISA-P vs placebo SMD -0,15, IC -0,42 à 0,12) | [A, faible certitude] |
 | Injection de corticoïde | Gain à court terme possible, pas supérieur à l'exercice à moyen et long terme (coiffe, coude) | [A, faible certitude] |
+
+## Facteurs de risque (association, pas causalité)
+- **Diabète** : tendinopathie plus fréquente (17 études, OR 3,67 ; IC 2,71-4,97) [A, observationnel].
+- **Obésité, âge 45-64 ans, polyarthrite** : OR 1,51 / 2,19 / 1,47 dans une base de remboursement américaine ; prévalence à 12 mois 1,9 % (population générale) et 3,4 % (maladie cardiovasculaire), étude financée par un fabricant [B, rétrospectif, conflit d'intérêts].
+- **Alcool** : facteur de risque possible (Achille, coiffe), incohérent [B].
+- Statines : contradictoire. Détail et sources : [alimentation-tendons.md](../actifs/alimentation-tendons.md).
+- Environ 25 % des adultes auraient une tendinopathie (introduction d'une revue narrative sur le vieillissement du tendon, 2023) [?].
 
 ## Sécurité : fluoroquinolones et tendon
 - Antibiotiques fluoroquinolones : risque documenté de tendinopathie et de rupture d'Achille. Méta-analyse stratifiée par molécule (12 études, 439 299 patients) : 0,17 % pour la lévofloxacine et la ciprofloxacine, 1,40 % pour l'ofloxacine [A, hétérogénéité des études non quantifiée dans le résumé].
@@ -53,13 +60,17 @@ Tendinopathie = douleur localisée et baisse de capacité de charge d'un tendon,
 Douleur brutale avec claquement ou perte de force (rupture), douleur nocturne, traitement par fluoroquinolone ou corticoïde en cours, échec de 3 mois d'exercice bien conduit (seuil à valider auprès d'un médecin du sport, non sourcé ici) [?].
 
 ## Fiches liées
-[entrainement-des-tendons.md](../actifs/entrainement-des-tendons.md) · [recuperation-musculaire.md](recuperation-musculaire.md) · [arthrose-prevention-et-prise-en-charge.md](arthrose-prevention-et-prise-en-charge.md) · [collagene-oral.md](../actifs/collagene-oral.md) · [bpc-157.md](../actifs/bpc-157.md) (peptide non autorisé, pas de données humaines dans cette fiche)
+[entrainement-des-tendons.md](../actifs/entrainement-des-tendons.md) · [recuperation-musculaire.md](recuperation-musculaire.md) · [arthrose-prevention-et-prise-en-charge.md](arthrose-prevention-et-prise-en-charge.md) · [alimentation-tendons.md](../actifs/alimentation-tendons.md) · [collagene-oral.md](../actifs/collagene-oral.md) · [bpc-157.md](../actifs/bpc-157.md) (peptide non autorisé, pas de données humaines dans cette fiche)
 
 ## Sources
 - Cooper K. et al., *Health Technol Assess* 2023 (exercice, 555 études). doi:10.3310/TFWS2748
 - Soliman E.F.F. et al., *Clin Ther* 2026 (isométrique). doi:10.1016/j.clinthera.2026.04.027
 - Judd A. et al., *BMJ Mil Health* 2026 (Achille et rotulien, conservateur). doi:10.1136/military-2024-002892
 - Guo N.-Y. et al., *Orthop Surg* 2026 (ESWT, méta-analyse en réseau). doi:10.1111/os.70408
+- Ranger T.A. et al., *Br J Sports Med* 2016 (diabète). doi:10.1136/bjsports-2015-094735
+- Gillard K.K. et al., *Cardiol Ther* 2024 (prévalence). doi:10.1007/s40119-024-00374-5
+- Kwan K.Y.C. et al., *Int J Mol Sci* 2023 (vieillissement). doi:10.3390/ijms242015183
+- Hijlkema A. et al., *J Int Soc Sports Nutr* 2022 (nutrition). doi:10.1080/15502783.2022.2104130
 - Di Filippo L. et al., *Healthcare* 2022 (terminologie coude). doi:10.3390/healthcare10061095
 - Sangiorgio A. et al., *EFORT Open Rev* 2024 (fluoroquinolones, Achille). doi:10.1530/EOR-23-0181
 - Brown J.P. et al., *Neurology* 2026 (fluoroquinolones, rupture de tendon comme contrôle). doi:10.1212/WNL.0000000000218699
