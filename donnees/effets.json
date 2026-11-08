@@ -1,14 +1,1385 @@
 {
-  "schema_version": 1,
-  "_doc": "Effets chiffrés d'un levier (fiche d'actif) sur un résultat de santé, un par ligne. Chaque ligne reprend un chiffre déjà écrit et vérifié dans la fiche ; verifier.py contrôle que la valeur et la source figurent dans cette fiche. Jamais d'agrégation entre résultats ni de note globale : le niveau de preuve reste celui de la ligne (A ou B ne se mélangent pas sans le dire). critere : clinique (ce que la personne ressent ou vit) ou intermediaire (marqueur, mesure de laboratoire ou d'imagerie). sens : nul = écart non significatif ; artefact_de_mesure = le chiffre bouge sans atteinte réelle. Un effet moyen de méta-analyse ne prédit pas l'effet chez une personne. Pilote : créatine et tendons. Une case absente veut dire non extrait, pas « sans effet ».",
-  "effets": [
-    {"id": "creatine--masse-maigre", "fiche": "creatine", "resultat": "masse-maigre", "indication": "masse maigre, créatine + musculation vs musculation seule", "mesure": "MD", "valeur": 1.37, "ic": [0.97, 1.76], "unite": "kg", "population": "adultes de 57 à 70 ans en moyenne, musculation 7 à 52 semaines (22 ECR, 721 sujets)", "sens": "favorable", "critere": "intermediaire", "preuve": "A", "sources": [{"pmid": "29138605"}]},
-    {"id": "creatine--force-developpe", "fiche": "creatine", "resultat": "force", "indication": "force au développé, créatine + musculation vs musculation seule", "mesure": "SMD", "valeur": 0.35, "ic": null, "unite": null, "population": "adultes de 57 à 70 ans en moyenne (22 ECR)", "sens": "favorable", "critere": "clinique", "preuve": "A", "sources": [{"pmid": "29138605"}]},
-    {"id": "creatine--force-presse", "fiche": "creatine", "resultat": "force", "indication": "force à la presse, créatine + musculation vs musculation seule", "mesure": "SMD", "valeur": 0.24, "ic": null, "unite": null, "population": "adultes de 57 à 70 ans en moyenne (22 ECR)", "sens": "favorable", "critere": "clinique", "preuve": "A", "sources": [{"pmid": "29138605"}]},
-    {"id": "creatine--creatinine-sanguine", "fiche": "creatine", "resultat": "creatinine-sanguine", "indication": "créatinine sanguine sous créatine : hausse sans atteinte rénale (DFG mesuré inchangé)", "mesure": "MD", "valeur": 0.14, "ic": null, "unite": "mg/dL", "population": "sujets sains et insuffisants rénaux (26 études, 1 036 sujets) ; ne vaut pas pour l'insuffisance rénale connue", "sens": "artefact_de_mesure", "critere": "intermediaire", "preuve": "A", "sources": [{"pmid": "42507286"}]},
-    {"id": "entrainement-des-tendons--raideur-tendon-sain", "fiche": "entrainement-des-tendons", "resultat": "tendon", "indication": "raideur d'un tendon sain après entraînement de résistance", "mesure": "SMD", "valeur": 0.74, "ic": [0.62, 0.86], "unite": null, "population": "tendons sains, Achille et rotulien surtout (61 articles, 763 participants) ; qu'un tendon plus raide protège de la blessure n'est pas démontré", "sens": "favorable", "critere": "intermediaire", "preuve": "A", "certitude": "faible", "sources": [{"doi": "10.1007/s40279-022-01695-y"}]},
-    {"id": "alimentation-tendons--collagene-morphologie-tendon", "fiche": "alimentation-tendons", "resultat": "tendon", "indication": "morphologie du tendon, collagène hydrolysé + entraînement", "mesure": "SMD", "valeur": 0.67, "ic": null, "unite": null, "population": "adultes sains qui s'entraînent (méta-analyse de 19 études, 768 adultes)", "sens": "favorable", "critere": "intermediaire", "preuve": "A", "certitude": "très faible", "sources": [{"doi": "10.1007/s40279-024-02079-0"}]},
-    {"id": "alimentation-tendons--complements-douleur", "fiche": "alimentation-tendons", "resultat": "douleur", "indication": "douleur, complément alimentaire ajouté à la kinésithérapie (tendinopathie)", "mesure": "SMD", "valeur": -0.74, "ic": [-1.37, -0.1], "unite": null, "population": "patients en kinésithérapie (6 ECR), compléments de natures diverses", "sens": "favorable", "critere": "clinique", "preuve": "A", "sources": [{"doi": "10.3390/jcm11061666"}]},
-    {"id": "alimentation-tendons--complements-fonction", "fiche": "alimentation-tendons", "resultat": "fonction", "indication": "fonction, complément alimentaire ajouté à la kinésithérapie (tendinopathie)", "mesure": "SMD", "valeur": 0.29, "ic": [0.0, 0.58], "unite": null, "population": "patients en kinésithérapie (6 ECR), compléments de natures diverses", "sens": "nul", "critere": "clinique", "preuve": "A", "sources": [{"doi": "10.3390/jcm11061666"}]}
-  ]
+ "schema_version": 1,
+ "_doc": "Effets chiffrés d'un levier (fiche d'actif) sur un résultat de santé, un par ligne. Chaque ligne reprend un chiffre déjà écrit et vérifié dans la fiche ; verifier.py contrôle que la valeur et la source figurent dans cette fiche. Jamais d'agrégation entre résultats ni de note globale : le niveau de preuve reste celui de la ligne (A ou B ne se mélangent pas sans le dire). critere : clinique (ce que la personne ressent ou vit) ou intermediaire (marqueur, mesure de laboratoire ou d'imagerie). sens : nul = écart non significatif ; artefact_de_mesure = le chiffre bouge sans atteinte réelle. Un effet moyen de méta-analyse ne prédit pas l'effet chez une personne. Pilote étendu le 2026-11-08 : créatine, tendons puis 23 fiches à chiffres issus de méta-analyses ou d'essais majeurs. Un essai unique est classé B même si la fiche le tague A. Une case absente veut dire non extrait, pas « sans effet ».",
+ "effets": [
+  {
+   "id": "creatine--masse-maigre",
+   "fiche": "creatine",
+   "resultat": "masse-maigre",
+   "indication": "masse maigre, créatine + musculation vs musculation seule",
+   "mesure": "MD",
+   "valeur": 1.37,
+   "ic": [
+    0.97,
+    1.76
+   ],
+   "unite": "kg",
+   "population": "adultes de 57 à 70 ans en moyenne, musculation 7 à 52 semaines (22 ECR, 721 sujets)",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "29138605"
+    }
+   ]
+  },
+  {
+   "id": "creatine--force-developpe",
+   "fiche": "creatine",
+   "resultat": "force",
+   "indication": "force au développé, créatine + musculation vs musculation seule",
+   "mesure": "SMD",
+   "valeur": 0.35,
+   "ic": null,
+   "unite": null,
+   "population": "adultes de 57 à 70 ans en moyenne (22 ECR)",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "29138605"
+    }
+   ]
+  },
+  {
+   "id": "creatine--force-presse",
+   "fiche": "creatine",
+   "resultat": "force",
+   "indication": "force à la presse, créatine + musculation vs musculation seule",
+   "mesure": "SMD",
+   "valeur": 0.24,
+   "ic": null,
+   "unite": null,
+   "population": "adultes de 57 à 70 ans en moyenne (22 ECR)",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "29138605"
+    }
+   ]
+  },
+  {
+   "id": "creatine--creatinine-sanguine",
+   "fiche": "creatine",
+   "resultat": "creatinine-sanguine",
+   "indication": "créatinine sanguine sous créatine : hausse sans atteinte rénale (DFG mesuré inchangé)",
+   "mesure": "MD",
+   "valeur": 0.14,
+   "ic": null,
+   "unite": "mg/dL",
+   "population": "sujets sains et insuffisants rénaux (26 études, 1 036 sujets) ; ne vaut pas pour l'insuffisance rénale connue",
+   "sens": "artefact_de_mesure",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "42507286"
+    }
+   ]
+  },
+  {
+   "id": "entrainement-des-tendons--raideur-tendon-sain",
+   "fiche": "entrainement-des-tendons",
+   "resultat": "tendon",
+   "indication": "raideur d'un tendon sain après entraînement de résistance",
+   "mesure": "SMD",
+   "valeur": 0.74,
+   "ic": [
+    0.62,
+    0.86
+   ],
+   "unite": null,
+   "population": "tendons sains, Achille et rotulien surtout (61 articles, 763 participants) ; qu'un tendon plus raide protège de la blessure n'est pas démontré",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "certitude": "faible",
+   "sources": [
+    {
+     "doi": "10.1007/s40279-022-01695-y"
+    }
+   ]
+  },
+  {
+   "id": "alimentation-tendons--collagene-morphologie-tendon",
+   "fiche": "alimentation-tendons",
+   "resultat": "tendon",
+   "indication": "morphologie du tendon, collagène hydrolysé + entraînement",
+   "mesure": "SMD",
+   "valeur": 0.67,
+   "ic": null,
+   "unite": null,
+   "population": "adultes sains qui s'entraînent (méta-analyse de 19 études, 768 adultes)",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "certitude": "très faible",
+   "sources": [
+    {
+     "doi": "10.1007/s40279-024-02079-0"
+    }
+   ]
+  },
+  {
+   "id": "alimentation-tendons--complements-douleur",
+   "fiche": "alimentation-tendons",
+   "resultat": "douleur",
+   "indication": "douleur, complément alimentaire ajouté à la kinésithérapie (tendinopathie)",
+   "mesure": "SMD",
+   "valeur": -0.74,
+   "ic": [
+    -1.37,
+    -0.1
+   ],
+   "unite": null,
+   "population": "patients en kinésithérapie (6 ECR), compléments de natures diverses",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "doi": "10.3390/jcm11061666"
+    }
+   ]
+  },
+  {
+   "id": "alimentation-tendons--complements-fonction",
+   "fiche": "alimentation-tendons",
+   "resultat": "fonction",
+   "indication": "fonction, complément alimentaire ajouté à la kinésithérapie (tendinopathie)",
+   "mesure": "SMD",
+   "valeur": 0.29,
+   "ic": [
+    0.0,
+    0.58
+   ],
+   "unite": null,
+   "population": "patients en kinésithérapie (6 ECR), compléments de natures diverses",
+   "sens": "nul",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "doi": "10.3390/jcm11061666"
+    }
+   ]
+  },
+  {
+   "id": "omega-3--fibrillation-atriale",
+   "fiche": "omega-3",
+   "resultat": "fibrillation-atriale",
+   "indication": "fibrillation atriale sous oméga-3 (risque relatif accru)",
+   "mesure": "pct",
+   "valeur": 25,
+   "ic": null,
+   "unite": "% de risque en plus",
+   "population": "grands essais cardiovasculaires ; +49 % au-delà de 1 g/j",
+   "sens": "defavorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "34612056"
+    }
+   ]
+  },
+  {
+   "id": "omega-3--triglycerides",
+   "fiche": "omega-3",
+   "resultat": "lipides",
+   "indication": "triglycérides sous oméga-3",
+   "mesure": "pct",
+   "valeur": -15,
+   "ic": null,
+   "unite": "%",
+   "population": "revue Cochrane de 86 ECR, 162 796 personnes",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "32114706"
+    }
+   ]
+  },
+  {
+   "id": "omega-3--masse-musculaire",
+   "fiche": "omega-3",
+   "resultat": "masse-maigre",
+   "indication": "masse musculaire, adulte sain : effet nul ou minuscule",
+   "mesure": "SMD",
+   "valeur": 0.07,
+   "ic": [
+    -0.02,
+    0.17
+   ],
+   "unite": null,
+   "population": "adultes sains",
+   "sens": "nul",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "36811583"
+    }
+   ]
+  },
+  {
+   "id": "omega-3--force",
+   "fiche": "omega-3",
+   "resultat": "force",
+   "indication": "force musculaire, adulte sain : effet minuscule, borne basse de l'IC à peine au-dessus de zéro",
+   "mesure": "SMD",
+   "valeur": 0.12,
+   "ic": [
+    0.006,
+    0.24
+   ],
+   "unite": null,
+   "population": "adultes sains",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "36811583"
+    }
+   ]
+  },
+  {
+   "id": "omega-3--cognition-mmse",
+   "fiche": "omega-3",
+   "resultat": "cognition",
+   "indication": "score MMSE : gain minime",
+   "mesure": "SMD",
+   "valeur": 0.16,
+   "ic": [
+    0.01,
+    0.32
+   ],
+   "unite": null,
+   "population": "adultes de 40 ans et plus",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "41010527"
+    }
+   ]
+  },
+  {
+   "id": "proteines--masse-maigre",
+   "fiche": "proteines",
+   "resultat": "masse-maigre",
+   "indication": "masse maigre, protéines ajoutées à l'entraînement en résistance (≥ 6 semaines)",
+   "mesure": "MD",
+   "valeur": 0.3,
+   "ic": null,
+   "unite": "kg",
+   "population": "adultes sains ; effet petit et hétérogène",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "28698222"
+    }
+   ]
+  },
+  {
+   "id": "proteines--force-1rm",
+   "fiche": "proteines",
+   "resultat": "force",
+   "indication": "force (1RM), protéines ajoutées à l'entraînement en résistance (≥ 6 semaines)",
+   "mesure": "MD",
+   "valeur": 2.5,
+   "ic": null,
+   "unite": "kg",
+   "population": "adultes sains ; effet petit et hétérogène",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "28698222"
+    }
+   ]
+  },
+  {
+   "id": "vitamine-d--fractures",
+   "fiche": "vitamine-d",
+   "resultat": "fractures",
+   "indication": "fractures, supplémentation en vitamine D",
+   "mesure": "RR",
+   "valeur": 1.0,
+   "ic": null,
+   "unite": null,
+   "population": "population générale adulte (81 ECR, 53 537 participants)",
+   "sens": "nul",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "30293909"
+    }
+   ]
+  },
+  {
+   "id": "vitamine-d--chutes",
+   "fiche": "vitamine-d",
+   "resultat": "chutes",
+   "indication": "chutes, supplémentation en vitamine D",
+   "mesure": "RR",
+   "valeur": 0.97,
+   "ic": null,
+   "unite": null,
+   "population": "population générale adulte (81 ECR, 53 537 participants)",
+   "sens": "nul",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "30293909"
+    }
+   ]
+  },
+  {
+   "id": "magnesium--tension-systolique",
+   "fiche": "magnesium",
+   "resultat": "tension-arterielle",
+   "indication": "pression systolique sous magnésium",
+   "mesure": "MD",
+   "valeur": -2.8,
+   "ic": [
+    -4.32,
+    -1.29
+   ],
+   "unite": "mmHg",
+   "population": "38 ECR, 2 709 participants, ≥ 4 semaines ; baisse plus nette chez les hypertendus sous traitement (−7,68 mmHg) et les hypomagnésiémiques, non significative chez les normotendus ; forte hétérogénéité",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "certitude": "hétérogénéité",
+   "sources": [
+    {
+     "pmid": "41000008"
+    }
+   ]
+  },
+  {
+   "id": "magnesium--tension-diastolique",
+   "fiche": "magnesium",
+   "resultat": "tension-arterielle",
+   "indication": "pression diastolique sous magnésium",
+   "mesure": "MD",
+   "valeur": -2.1,
+   "ic": [
+    -3.23,
+    -0.88
+   ],
+   "unite": "mmHg",
+   "population": "38 ECR, 2 709 participants ; mêmes réserves que pour la systolique",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "certitude": "hétérogénéité",
+   "sources": [
+    {
+     "pmid": "41000008"
+    }
+   ]
+  },
+  {
+   "id": "magnesium--crampes",
+   "fiche": "magnesium",
+   "resultat": "douleur",
+   "indication": "crampes, adulte âgé à crampes idiopathiques",
+   "mesure": "MD",
+   "valeur": -0.18,
+   "ic": [
+    -0.84,
+    0.49
+   ],
+   "unite": "crampe par semaine",
+   "population": "Cochrane, 11 ECR, 735 participants",
+   "sens": "nul",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "32956536"
+    }
+   ]
+  },
+  {
+   "id": "melatonine--delire-reanimation",
+   "fiche": "melatonine",
+   "resultat": "delire",
+   "indication": "délire en réanimation",
+   "mesure": "RR",
+   "valeur": 0.72,
+   "ic": [
+    0.58,
+    0.89
+   ],
+   "unite": null,
+   "population": "adultes en réanimation, 32 ECR, 3 895 patients, certitude faible",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "certitude": "faible",
+   "sources": [
+    {
+     "pmid": "40662882"
+    }
+   ]
+  },
+  {
+   "id": "melatonine--migraine",
+   "fiche": "melatonine",
+   "resultat": "migraine",
+   "indication": "jours de céphalée par mois, prévention de la migraine (moins efficace que l'amitriptyline)",
+   "mesure": "MD",
+   "valeur": -1.5,
+   "ic": null,
+   "unite": "jour par mois",
+   "population": "9 ECR, 788 patients, contre placebo ; moins efficace que l'amitriptyline",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "41627537"
+    }
+   ]
+  },
+  {
+   "id": "ashwagandha--sommeil",
+   "fiche": "ashwagandha",
+   "resultat": "sommeil",
+   "indication": "sommeil : petit effet, surtout en cas d'insomnie",
+   "mesure": "SMD",
+   "valeur": -0.59,
+   "ic": [
+    -0.75,
+    -0.42
+   ],
+   "unite": null,
+   "population": "adultes, 5 ECR, 400 participants contre placebo ; effet plus net en cas d'insomnie, ≥ 600 mg/j et ≥ 8 semaines ; hétérogénéité I² 62 %",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "34559859"
+    }
+   ]
+  },
+  {
+   "id": "statines--mortalite-prevention-primaire",
+   "fiche": "statines",
+   "resultat": "mortalite",
+   "indication": "mortalité toutes causes sous statine en prévention primaire",
+   "mesure": "RR",
+   "valeur": 0.92,
+   "ic": [
+    0.87,
+    0.98
+   ],
+   "unite": null,
+   "population": "revue USPSTF, 22 essais, 90 624 patients, 6 mois à 6 ans",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "35997724"
+    }
+   ]
+  },
+  {
+   "id": "statines--evenements-cv-prevention-primaire",
+   "fiche": "statines",
+   "resultat": "evenements-cardiovasculaires",
+   "indication": "événements cardiovasculaires composites sous statine en prévention primaire",
+   "mesure": "RR",
+   "valeur": 0.72,
+   "ic": [
+    0.64,
+    0.81
+   ],
+   "unite": null,
+   "population": "revue USPSTF, 22 essais, 90 624 patients",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "35997724"
+    }
+   ]
+  },
+  {
+   "id": "statines--avc-prevention-primaire",
+   "fiche": "statines",
+   "resultat": "avc",
+   "indication": "AVC sous statine en prévention primaire",
+   "mesure": "RR",
+   "valeur": 0.78,
+   "ic": [
+    0.68,
+    0.9
+   ],
+   "unite": null,
+   "population": "revue USPSTF, 22 essais, 90 624 patients",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "35997724"
+    }
+   ]
+  },
+  {
+   "id": "statines--mortalite-cv-prevention-primaire",
+   "fiche": "statines",
+   "resultat": "mortalite",
+   "indication": "mortalité cardiovasculaire sous statine en prévention primaire : non significative",
+   "mesure": "RR",
+   "valeur": 0.91,
+   "ic": [
+    0.81,
+    1.02
+   ],
+   "unite": null,
+   "population": "revue USPSTF, 22 essais, 90 624 patients",
+   "sens": "nul",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "35997724"
+    }
+   ]
+  },
+  {
+   "id": "statines--evenements-cv-apres-70-ans",
+   "fiche": "statines",
+   "resultat": "evenements-cardiovasculaires",
+   "indication": "événements cardiovasculaires majeurs après 70 ans sans maladie CV (STAREE) ; pas de gain de survie sans handicap",
+   "mesure": "HR",
+   "valeur": 0.7,
+   "ic": [
+    0.61,
+    0.82
+   ],
+   "unite": null,
+   "population": "9 971 participants, âge moyen 74,7 ans, 5,9 ans de suivi, atorvastatine",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "B",
+   "sources": [
+    {
+     "pmid": "42670961"
+    }
+   ]
+  },
+  {
+   "id": "sglt2-inhibiteurs--evenements-cv-empagliflozine",
+   "fiche": "sglt2-inhibiteurs",
+   "resultat": "evenements-cardiovasculaires",
+   "indication": "critère composite cardiovasculaire primaire, empagliflozine (EMPA-REG OUTCOME)",
+   "mesure": "HR",
+   "valeur": 0.86,
+   "ic": [
+    0.74,
+    0.99
+   ],
+   "unite": null,
+   "population": "diabétiques à haut risque cardiovasculaire, n = 7 020, 3,1 ans",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "B",
+   "sources": [
+    {
+     "pmid": "26378978"
+    }
+   ]
+  },
+  {
+   "id": "sglt2-inhibiteurs--insuffisance-cardiaque-dapagliflozine",
+   "fiche": "sglt2-inhibiteurs",
+   "resultat": "evenements-cardiovasculaires",
+   "indication": "aggravation/hospitalisation ou décès cardiovasculaire, dapagliflozine (DAPA-HF)",
+   "mesure": "HR",
+   "valeur": 0.74,
+   "ic": [
+    0.65,
+    0.85
+   ],
+   "unite": null,
+   "population": "insuffisance cardiaque à fraction d'éjection réduite, avec ou sans diabète, n = 4 744, 18,2 mois",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "B",
+   "sources": [
+    {
+     "pmid": "31535829"
+    }
+   ]
+  },
+  {
+   "id": "sglt2-inhibiteurs--insuffisance-cardiaque-meta-analyse",
+   "fiche": "sglt2-inhibiteurs",
+   "resultat": "evenements-cardiovasculaires",
+   "indication": "hospitalisation pour insuffisance cardiaque ou décès cardiovasculaire (méta-analyse)",
+   "mesure": "RR",
+   "valeur": 0.76,
+   "ic": [
+    0.73,
+    0.81
+   ],
+   "unite": null,
+   "population": "10 essais, n = 71 553, avec et sans diabète",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "33620621"
+    }
+   ]
+  },
+  {
+   "id": "semaglutide-et-glp1--evenements-cv-semaglutide",
+   "fiche": "semaglutide-et-glp1",
+   "resultat": "evenements-cardiovasculaires",
+   "indication": "événements cardiovasculaires majeurs sous sémaglutide",
+   "mesure": "HR",
+   "valeur": 0.8,
+   "ic": null,
+   "unite": null,
+   "population": "surpoids avec maladie cardiovasculaire, sans diabète, ECR unique n = 17 604",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "B",
+   "sources": [
+    {
+     "pmid": "37952131"
+    }
+   ]
+  },
+  {
+   "id": "semaglutide-et-glp1--mortalite-glp1",
+   "fiche": "semaglutide-et-glp1",
+   "resultat": "mortalite",
+   "indication": "mortalité totale sous agonistes GLP-1 (toutes molécules confondues)",
+   "mesure": "pct",
+   "valeur": -12,
+   "ic": null,
+   "unite": "%",
+   "population": "patients à haut risque, 21 ECR",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "40892610"
+    }
+   ]
+  },
+  {
+   "id": "regime-dash--tension-systolique",
+   "fiche": "regime-dash",
+   "resultat": "tension-arterielle",
+   "indication": "pression systolique, régime DASH vs régime témoin",
+   "mesure": "MD",
+   "valeur": -3.2,
+   "ic": null,
+   "unite": "mmHg",
+   "population": "30 essais, 5 545 personnes, certitude modérée",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "certitude": "modérée",
+   "sources": [
+    {
+     "pmid": "32330233"
+    }
+   ]
+  },
+  {
+   "id": "regime-dash--tension-diastolique",
+   "fiche": "regime-dash",
+   "resultat": "tension-arterielle",
+   "indication": "pression diastolique, régime DASH vs régime témoin",
+   "mesure": "MD",
+   "valeur": -2.5,
+   "ic": null,
+   "unite": "mmHg",
+   "population": "30 essais, 5 545 personnes, certitude modérée",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "certitude": "modérée",
+   "sources": [
+    {
+     "pmid": "32330233"
+    }
+   ]
+  },
+  {
+   "id": "hiit-et-zone-5-vo2max--vo2max-vs-sedentaires",
+   "fiche": "hiit-et-zone-5-vo2max",
+   "resultat": "vo2max",
+   "indication": "VO2max vs absence d'exercice",
+   "mesure": "MD",
+   "valeur": 5.98,
+   "ic": [
+    4.66,
+    7.3
+   ],
+   "unite": "mL/min/kg",
+   "population": "adultes sédentaires en bonne santé de 18 à 64 ans, 16 études, 517 participants (Cochrane), certitude modérée",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "certitude": "modérée",
+   "sources": [
+    {
+     "pmid": "41810896"
+    }
+   ]
+  },
+  {
+   "id": "hiit-et-zone-5-vo2max--vo2max-hiit-vs-mict",
+   "fiche": "hiit-et-zone-5-vo2max",
+   "resultat": "vo2max",
+   "indication": "VO2max, HIIT vs entraînement continu d'intensité modérée",
+   "mesure": "MD",
+   "valeur": 1.39,
+   "ic": [
+    0.44,
+    2.34
+   ],
+   "unite": "mL/min/kg",
+   "population": "adultes sédentaires en bonne santé de 18 à 64 ans, 37 études, 1 115 participants (Cochrane), certitude faible",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "certitude": "faible",
+   "sources": [
+    {
+     "pmid": "41810896"
+    }
+   ]
+  },
+  {
+   "id": "entrainement-en-resistance--force-specifique-senior",
+   "fiche": "entrainement-en-resistance",
+   "resultat": "force",
+   "indication": "force spécifique du muscle, entraînement en résistance chez le sénior (hétérogénéité forte, I² 83,5 %)",
+   "mesure": "SMD",
+   "valeur": 0.65,
+   "ic": [
+    0.22,
+    1.09
+   ],
+   "unite": null,
+   "population": "adultes de 60 ans et plus ; le résumé cite 41 ECR (3 141 participants) toutes interventions confondues, sans détailler la part de la résistance ; hétérogénéité I² 83,5 %",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "42570706"
+    }
+   ]
+  },
+  {
+   "id": "hypertrophie-volume-frequence-et-proximite-de-lechec--hypertrophie-par-serie",
+   "fiche": "hypertrophie-volume-frequence-et-proximite-de-lechec",
+   "resultat": "hypertrophie",
+   "indication": "gain relatif d'hypertrophie par série hebdomadaire supplémentaire",
+   "mesure": "pct",
+   "valeur": 0.37,
+   "ic": null,
+   "unite": "% par série par semaine",
+   "population": "15 études (ancienne méta-régression)",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "27433992"
+    }
+   ]
+  },
+  {
+   "id": "traitement-hormonal-menopause--bouffees-de-chaleur",
+   "fiche": "traitement-hormonal-menopause",
+   "resultat": "bouffees-de-chaleur",
+   "indication": "fréquence hebdomadaire des bouffées de chaleur vs placebo (placebo : −57,7 %)",
+   "mesure": "pct",
+   "valeur": -75,
+   "ic": [
+    64,
+    82
+   ],
+   "unite": "%",
+   "population": "femmes ménopausées, essais anciens mais cohérents",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "15495039"
+    }
+   ]
+  },
+  {
+   "id": "traitement-hormonal-menopause--mortalite-whi",
+   "fiche": "traitement-hormonal-menopause",
+   "resultat": "mortalite",
+   "indication": "mortalité toutes causes après 18 ans de suivi des essais WHI",
+   "mesure": "HR",
+   "valeur": 0.99,
+   "ic": [
+    0.94,
+    1.03
+   ],
+   "unite": null,
+   "population": "deux essais WHI",
+   "sens": "nul",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "28898378"
+    }
+   ]
+  },
+  {
+   "id": "traitement-hormonal-menopause--avc",
+   "fiche": "traitement-hormonal-menopause",
+   "resultat": "avc",
+   "indication": "AVC sous traitement hormonal",
+   "mesure": "RR",
+   "valeur": 1.23,
+   "ic": null,
+   "unite": null,
+   "population": "33 ECR, 44 639 femmes",
+   "sens": "defavorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "38263123"
+    }
+   ]
+  },
+  {
+   "id": "traitement-hormonal-menopause--thrombose-veineuse",
+   "fiche": "traitement-hormonal-menopause",
+   "resultat": "thrombose-veineuse",
+   "indication": "thrombose veineuse sous traitement hormonal",
+   "mesure": "RR",
+   "valeur": 1.86,
+   "ic": null,
+   "unite": null,
+   "population": "33 ECR, 44 639 femmes",
+   "sens": "defavorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "38263123"
+    }
+   ]
+  },
+  {
+   "id": "traitement-hormonal-menopause--cancer-du-sein-oestroprogestatif",
+   "fiche": "traitement-hormonal-menopause",
+   "resultat": "cancer-du-sein",
+   "indication": "cancer du sein sous œstrogène + progestatif (en cours de traitement, première période)",
+   "mesure": "RR",
+   "valeur": 1.6,
+   "ic": null,
+   "unite": null,
+   "population": "méta-analyse observationnelle de 108 647 cancers du sein",
+   "sens": "defavorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "31474332"
+    }
+   ]
+  },
+  {
+   "id": "probiotiques--diarrhee-antibiotiques",
+   "fiche": "probiotiques",
+   "resultat": "infections",
+   "indication": "diarrhée associée aux antibiotiques",
+   "mesure": "RR",
+   "valeur": 0.63,
+   "ic": [
+    0.54,
+    0.73
+   ],
+   "unite": null,
+   "population": "42 études, 11 305 adultes, certitude modérée ; pas d'effet si le risque de départ est bas",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "certitude": "modérée",
+   "sources": [
+    {
+     "pmid": "34385227"
+    }
+   ]
+  },
+  {
+   "id": "probiotiques--clostridioides-difficile",
+   "fiche": "probiotiques",
+   "resultat": "infections",
+   "indication": "diarrhée à Clostridioides difficile",
+   "mesure": "RR",
+   "valeur": 0.4,
+   "ic": [
+    0.3,
+    0.52
+   ],
+   "unite": null,
+   "population": "personnes sous antibiotiques ; pas de bénéfice si le risque de départ est ≤ 5 % ; 27 études sur 39 à risque de biais élevé ou incertain",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "certitude": "modérée",
+   "sources": [
+    {
+     "pmid": "29257353"
+    }
+   ]
+  },
+  {
+   "id": "probiotiques--infections-respiratoires",
+   "fiche": "probiotiques",
+   "resultat": "infections",
+   "indication": "au moins une infection respiratoire haute",
+   "mesure": "RR",
+   "valeur": 0.76,
+   "ic": [
+    0.67,
+    0.87
+   ],
+   "unite": null,
+   "population": "16 études, 4 798 sujets (Cochrane) ; souches précises",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "certitude": "faible",
+   "sources": [
+    {
+     "pmid": "36001877"
+    }
+   ]
+  },
+  {
+   "id": "probiotiques--pre-eclampsie",
+   "fiche": "probiotiques",
+   "resultat": "complications-de-grossesse",
+   "indication": "pré-éclampsie (grossesse : prudence)",
+   "mesure": "RR",
+   "valeur": 1.85,
+   "ic": [
+    1.04,
+    3.29
+   ],
+   "unite": null,
+   "population": "4 études, 955 femmes (Cochrane)",
+   "sens": "defavorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "certitude": "élevée",
+   "sources": [
+    {
+     "pmid": "33870484"
+    }
+   ]
+  },
+  {
+   "id": "vitamine-e--mortalite-fortes-doses",
+   "fiche": "vitamine-e",
+   "resultat": "mortalite",
+   "indication": "mortalité sous vitamine E ≥ 400 UI/j (différence de risque pour 10 000 personnes)",
+   "mesure": "MD",
+   "valeur": 39,
+   "ic": [
+    3,
+    74
+   ],
+   "unite": "décès pour 10 000",
+   "population": "19 essais, 135 967 participants ; essais à fortes doses souvent petits, chez des malades chroniques",
+   "sens": "defavorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "15537682"
+    }
+   ]
+  },
+  {
+   "id": "vitamine-e--mortalite-cochrane",
+   "fiche": "vitamine-e",
+   "resultat": "mortalite",
+   "indication": "mortalité toutes causes, vitamine E (Cochrane, essais à faible risque de biais)",
+   "mesure": "RR",
+   "valeur": 1.03,
+   "ic": [
+    1.0,
+    1.05
+   ],
+   "unite": null,
+   "population": "46 essais",
+   "sens": "nul",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "22419320"
+    }
+   ]
+  },
+  {
+   "id": "vitamine-e--avc-hemorragique",
+   "fiche": "vitamine-e",
+   "resultat": "avc",
+   "indication": "AVC hémorragique sous vitamine E",
+   "mesure": "RR",
+   "valeur": 1.22,
+   "ic": [
+    1.0,
+    1.48
+   ],
+   "unite": null,
+   "population": "méta-analyse d'essais",
+   "sens": "defavorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "21051774"
+    }
+   ]
+  },
+  {
+   "id": "vitamine-c-orale--rhume-population-generale",
+   "fiche": "vitamine-c-orale",
+   "resultat": "infections",
+   "indication": "rhume en prévention",
+   "mesure": "RR",
+   "valeur": 0.97,
+   "ic": [
+    0.94,
+    1.0
+   ],
+   "unite": null,
+   "population": "population générale, 10 708 participants",
+   "sens": "nul",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "23440782"
+    }
+   ]
+  },
+  {
+   "id": "vitamine-c-orale--rhume-effort-intense",
+   "fiche": "vitamine-c-orale",
+   "resultat": "infections",
+   "indication": "rhume en prévention chez des personnes en effort physique intense",
+   "mesure": "RR",
+   "valeur": 0.48,
+   "ic": null,
+   "unite": null,
+   "population": "marathoniens, skieurs, soldats en climat subarctique, 598 participants",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "23440782"
+    }
+   ]
+  },
+  {
+   "id": "vinaigre-de-cidre--glycemie-postprandiale",
+   "fiche": "vinaigre-de-cidre",
+   "resultat": "glycemie",
+   "indication": "aire sous la courbe du glucose après repas",
+   "mesure": "SMD",
+   "valeur": -0.6,
+   "ic": [
+    -1.08,
+    -0.11
+   ],
+   "unite": null,
+   "population": "méta-analyse d'essais cliniques, effets variables",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "28292654"
+    }
+   ]
+  },
+  {
+   "id": "vinaigre-de-cidre--glycemie-jeun-diabete",
+   "fiche": "vinaigre-de-cidre",
+   "resultat": "glycemie",
+   "indication": "glycémie à jeun, diabète de type 2",
+   "mesure": "MD",
+   "valeur": -21.9,
+   "ic": [
+    -29.19,
+    -14.67
+   ],
+   "unite": "mg/dL",
+   "population": "7 études, intervalle large",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "certitude": "faible",
+   "sources": [
+    {
+     "pmid": "39949546"
+    }
+   ]
+  },
+  {
+   "id": "vinaigre-de-cidre--hba1c-diabete",
+   "fiche": "vinaigre-de-cidre",
+   "resultat": "glycemie",
+   "indication": "HbA1c, diabète de type 2",
+   "mesure": "MD",
+   "valeur": -1.53,
+   "ic": [
+    -2.65,
+    -0.41
+   ],
+   "unite": "point",
+   "population": "7 études, intervalle large",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "certitude": "faible",
+   "sources": [
+    {
+     "pmid": "39949546"
+    }
+   ]
+  },
+  {
+   "id": "vinaigre-de-cidre--poids",
+   "fiche": "vinaigre-de-cidre",
+   "resultat": "poids",
+   "indication": "poids sous vinaigre de cidre",
+   "mesure": "SMD",
+   "valeur": -0.39,
+   "ic": [
+    -0.63,
+    -0.15
+   ],
+   "unite": null,
+   "population": "10 ECR, 789 personnes, surtout 30 mL/j et jusqu'à 12 semaines ; hétérogénéité 61-83 %",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "41010525"
+    }
+   ]
+  },
+  {
+   "id": "fer-et-ferritine--carence-en-fer",
+   "fiche": "fer-et-ferritine",
+   "resultat": "carence-en-fer",
+   "indication": "carence en fer sous supplémentation quotidienne",
+   "mesure": "RR",
+   "valeur": 0.62,
+   "ic": null,
+   "unite": null,
+   "population": "femmes réglées",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "27087396"
+    }
+   ]
+  },
+  {
+   "id": "fer-et-ferritine--fatigue",
+   "fiche": "fer-et-ferritine",
+   "resultat": "fatigue",
+   "indication": "fatigue déclarée sous fer, sans effet sur les mesures objectives de capacité physique (VO2max)",
+   "mesure": "SMD",
+   "valeur": -0.38,
+   "ic": null,
+   "unite": null,
+   "population": "adultes carencés sans anémie",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "29626044"
+    }
+   ]
+  },
+  {
+   "id": "equilibre-mobilite-et-prevention-chutes--taux-de-chutes",
+   "fiche": "equilibre-mobilite-et-prevention-chutes",
+   "resultat": "chutes",
+   "indication": "taux de chutes sous exercice",
+   "mesure": "RR",
+   "valeur": 0.77,
+   "ic": [
+    0.71,
+    0.83
+   ],
+   "unite": null,
+   "population": "Cochrane, 108 ECR, 23 407 personnes de 60 ans et plus à domicile, âge moyen 76 ans, certitude élevée",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "certitude": "élevée",
+   "sources": [
+    {
+     "pmid": "30703272"
+    }
+   ]
+  },
+  {
+   "id": "equilibre-mobilite-et-prevention-chutes--fractures-liees-aux-chutes",
+   "fiche": "equilibre-mobilite-et-prevention-chutes",
+   "resultat": "fractures",
+   "indication": "fractures liées aux chutes sous exercice",
+   "mesure": "RR",
+   "valeur": 0.73,
+   "ic": [
+    0.56,
+    0.95
+   ],
+   "unite": null,
+   "population": "10 études (Cochrane), certitude faible",
+   "sens": "favorable",
+   "critere": "clinique",
+   "preuve": "A",
+   "certitude": "faible",
+   "sources": [
+    {
+     "pmid": "30703272"
+    }
+   ]
+  },
+  {
+   "id": "regime-hyperproteine--masse-maigre",
+   "fiche": "regime-hyperproteine",
+   "resultat": "masse-maigre",
+   "indication": "masse maigre au-dessus de l'apport recommandé",
+   "mesure": "MD",
+   "valeur": 0.32,
+   "ic": null,
+   "unite": "kg",
+   "population": "toutes situations confondues, hétérogène",
+   "sens": "favorable",
+   "critere": "intermediaire",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "31794597"
+    }
+   ]
+  },
+  {
+   "id": "selenium--cancer",
+   "fiche": "selenium",
+   "resultat": "cancer",
+   "indication": "incidence de tout cancer sous sélénium",
+   "mesure": "RR",
+   "valeur": 1.01,
+   "ic": [
+    0.93,
+    1.1
+   ],
+   "unite": null,
+   "population": "Cochrane 2018, 10 ECR, 27 232 participants, essais à faible risque de biais, certitude élevée",
+   "sens": "nul",
+   "critere": "clinique",
+   "preuve": "A",
+   "certitude": "élevée",
+   "sources": [
+    {
+     "pmid": "29376219"
+    }
+   ]
+  },
+  {
+   "id": "selenium--mortalite",
+   "fiche": "selenium",
+   "resultat": "mortalite",
+   "indication": "mortalité toutes causes sous sélénium",
+   "mesure": "RR",
+   "valeur": 0.97,
+   "ic": [
+    0.88,
+    1.08
+   ],
+   "unite": null,
+   "population": "Cochrane 2013, 12 essais, 19 715 participants",
+   "sens": "nul",
+   "critere": "clinique",
+   "preuve": "A",
+   "sources": [
+    {
+     "pmid": "23440843"
+    }
+   ]
+  },
+  {
+   "id": "testosterone--evenements-cardiaques-traverse",
+   "fiche": "testosterone",
+   "resultat": "evenements-cardiovasculaires",
+   "indication": "événements cardiaques majeurs sous testostérone (TRAVERSE) ; plus de fibrillation, de lésion rénale aiguë et d'embolie pulmonaire",
+   "mesure": "HR",
+   "valeur": 0.96,
+   "ic": [
+    0.78,
+    1.17
+   ],
+   "unite": null,
+   "population": "5 246 hommes de 45 à 80 ans hypogonadiques, ECR unique",
+   "sens": "nul",
+   "critere": "clinique",
+   "preuve": "B",
+   "sources": [
+    {
+     "pmid": "37326322"
+    }
+   ]
+  }
+ ]
 }
