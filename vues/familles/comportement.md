@@ -1,8 +1,8 @@
 # Famille : comportement
 
-Exercice, sommeil, exposition (froid, chaleur, son…). 30 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Exercice, sommeil, exposition (froid, chaleur, son…). 31 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (30)
+## Actifs (31)
 
 - [Adaptations neurales et force maximale](../../fiches/actifs/adaptations-neurales-et-force-maximale.md) [A] — muscle-os
 - [Athlètes et cognition : que montrent les comparaisons entre sports ?](../../fiches/actifs/athletes-et-cognition-comparaison-des-sports.md) [B] — cerveau, longevite
@@ -11,6 +11,7 @@ Exercice, sommeil, exposition (froid, chaleur, son…). 30 fiches. Page génér�
 - [Entraînement de puissance et de vitesse (power training, plyométrie, sprint)](../../fiches/actifs/entrainement-de-puissance-et-vitesse.md) [A] — muscle-os
 - [Entraînement en résistance (musculation)](../../fiches/actifs/entrainement-en-resistance.md) [A] — muscle-os
 - [Entraînement moteur-cognitif, coordination et double tâche](../../fiches/actifs/entrainement-moteur-cognitif-et-coordination.md) [A] — cerveau, muscle-os
+- [Entraîner les tendons : charge progressive (excentrique, isométrique, lourd-lent)](../../fiches/actifs/entrainement-des-tendons.md) [A] — muscle-os
 - [Exercice et cognition : intensité, type, volume et autres modérateurs](../../fiches/actifs/exercice-intensite-volume-et-cognition-moderateurs.md) [A] — cerveau, longevite
 - [Exercice physique](../../fiches/actifs/exercice-physique.md) [A] — muscle-os, coeur-metabolisme, cerveau, longevite
 - [Exercices polyarticulaires (squat, soulevé de terre, développé, tractions, rowing, fentes)](../../fiches/actifs/exercices-polyarticulaires.md) [B] — muscle-os

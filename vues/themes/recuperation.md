@@ -8,10 +8,15 @@
 - [Surentraînement, inflammation de bas grade et stress hormétiques](../../fiches/conditions/surentrainement-et-inflammation-de-bas-grade.md)
 
 ## Actifs
+- [Entraîner les tendons (charge progressive)](../../fiches/actifs/entrainement-des-tendons.md)
 - [Alimentation et récupération](../../fiches/actifs/alimentation-recuperation.md)
 - [Cerise acide](../../fiches/actifs/cerise-acide.md)
 - [Immersion froide / cryothérapie](../../fiches/actifs/immersion-froide.md)
 - [Sauna (finlandais et infrarouge)](../../fiches/actifs/sauna.md)
+
+## Tendons
+- [Tendinopathies : vue d'ensemble](../../fiches/conditions/tendinopathies.md)
+- [Achille](../../fiches/conditions/tendinopathie-achilleenne.md) · [Rotulien](../../fiches/conditions/tendinopathie-rotulienne.md) · [Coiffe des rotateurs](../../fiches/conditions/tendinopathie-coiffe-des-rotateurs.md) · [Coude (épicondyle)](../../fiches/conditions/epicondylalgie-laterale.md) · [Fessier](../../fiches/conditions/tendinopathie-gluteale.md) · [Fascia plantaire](../../fiches/conditions/fasciopathie-plantaire.md)
 
 ## Protocoles
 - [Débutant](../../fiches/protocoles/protocole-debutant-recuperation.md)
