@@ -18,6 +18,7 @@
 ## Tendons
 - [Tendinopathies : vue d'ensemble](../../fiches/conditions/tendinopathies.md)
 - [Achille](../../fiches/conditions/tendinopathie-achilleenne.md) · [Rotulien](../../fiches/conditions/tendinopathie-rotulienne.md) · [Coiffe des rotateurs](../../fiches/conditions/tendinopathie-coiffe-des-rotateurs.md) · [Coude (épicondyle)](../../fiches/conditions/epicondylalgie-laterale.md) · [Fessier](../../fiches/conditions/tendinopathie-gluteale.md) · [Fascia plantaire](../../fiches/conditions/fasciopathie-plantaire.md)
+- [Épaule et sports de traction : prévenir](../../fiches/conditions/epaule-sports-de-traction-prevention.md)
 
 ## Protocoles
 - [Débutant](../../fiches/protocoles/protocole-debutant-recuperation.md)
