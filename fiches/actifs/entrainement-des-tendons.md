@@ -36,6 +36,26 @@ Séries, répétitions, charge en % de 1RM, douleur tolérée pendant l'exercice
 ## Tendons les plus sollicités (entraînement)
 Selon la littérature, quatre sites concentrent les essais d'exercice : Achille, rotulien, épicondyle latéral, coiffe des rotateurs ([tendinopathies.md](../conditions/tendinopathies.md)). Les sports et gestes qui les chargent (course et sauts pour Achille et rotulien, tractions et lancers pour la coiffe, préhension et dos de la main pour le coude) viennent d'une logique anatomique plutôt que d'une étude lue ici [?]. Une enquête de salles de sport (1012 pratiquants) rapporte plus de tendinopathies en CrossFit et des blessures de surutilisation fréquentes à l'épaule (25,2 %) et au genou (20,2 %) ; questionnaire en ligne, non spécifique aux tendons [B, enquête transversale].
 
+## Les « 5 mouvements pour les tendons » d'une vidéo (suspension, chaise, descente du talon, maintien en bas de pompe, pont fessier)
+Transcription collée par le propriétaire du dépôt, relue affirmation par affirmation (2026-11-08). Les exercices sont plausibles et sans danger particulier connu, mais **la vidéo présente comme acquis des mécanismes qu'aucune source lue ne soutient**.
+
+| Affirmation de la vidéo | Vérification | Tag |
+|---|---|---|
+| « Cinq mouvements chargent directement le tendon » ; tendon plus rigide, donc moins de force perdue | Aucune étude lue sur ces cinq exercices comme entraînement d'un tendon sain ; rigidité du tendon : non recherchée | [?] |
+| Suspension à la barre : 20-40 s, 2 séries de plus | Aucune étude trouvée (voir ci-dessous) | [?] |
+| Chaise contre le mur : un angle fixe (90° vs 110°) charge le tendon différemment, la tenue lente est un signal que la répétition rapide ne donne pas | Aucune source lue ; l'isométrique en général n'est pas démontré supérieur sur 13 ECR de tendinopathie | [?] |
+| Chaise : isométrique et baisse de tension (≈ 10 points systolique, 7 diastolique), revue *Sports Medicine* 2024 | Revue non retrouvée dans la recherche du 2026-11-08, chiffres non vérifiés ; la vidéo précise elle-même que cela concerne l'isométrie en général | [?] |
+| Descente du talon (Alfredson) = traitement le mieux prouvé du corps du tendon d'Achille | Faux tel quel : l'excentrique n'est **pas supérieur** aux autres exercices (méta-analyse 2026, 21 ECR) et le lourd-lent donne les mêmes résultats avec une meilleure observance (ECR, 58 patients) | [A, faible certitude] |
+| Protocole d'origine : 3×15, 2 fois par jour, 12 semaines, genou tendu puis plié | Programme de 12 semaines confirmé ; séries et répétitions non lues dans les résumés | [B] pour la durée, [?] pour le détail |
+| Suivi à 5 ans : 46 patients, VISA-A 49 → 84, ~40 % sans douleur, près de la moitié ont essayé d'autres traitements | **Exact** (VISA-A 49,2 → 83,6 ; 39,7 % sans douleur ; 48,3 % avec traitement alternatif) mais c'est un suivi non contrôlé de 46 patients sur 58 initiaux, donc sans comparateur : le mieux peut aussi venir de l'évolution naturelle | [B, suivi d'un ECR, sans comparateur] |
+| Dose pour tendon sain : 3×8-12 par jeu, 2-3 fois par semaine, descente de 4 s, ajouter de la charge | Aucune source lue pour un tendon sain | [?] |
+| Maintien en bas de pompe : tendons du poignet, du coude et de l'épaule en même temps ; « le tendon ne répond pas à la brûlure » ; pousser le sol activement | Aucune source lue | [?] |
+| Pont fessier : charge les tendons des fessiers et des ischio-jambiers sans solliciter les articulations | Aucune source lue sur le pont comme charge tendineuse ; pour la tendinopathie fessière, le traitement validé est éducation + exercice sur 8 semaines, dont le contenu précis n'est pas décrit dans les résumés lus | [?] |
+| Le tendon vieillit : moins de cellules souches, collagène désorganisé, plus de glycosaminoglycanes ; tendinopathie chez environ un adulte sur quatre | **Exact** pour la description (revue narrative 2023) ; « environ 25 % de la population adulte » vient de cette revue, pas d'une étude d'incidence que j'ai lue | revue narrative, niveau de preuve des études sous-jacentes non évalué [?] |
+| Force de préhension : ~140 000 adultes, 17 pays, risque de mort +16 % par 5 kg perdus, meilleur prédicteur que la tension | **Exact** : PURE, 139 691 participants, suivi médian de 4 ans, 2 % de décès, HR 1,16 (IC 1,13-1,20) par 5 kg de moins ; meilleur prédicteur que la pression systolique ; pas d'association avec chutes ni fractures ; les auteurs demandent un test d'intervention | [B, cohorte observationnelle] |
+
+À retenir : c'est un **marqueur** (la vidéo le dit bien) et non une preuve que s'entraîner à la suspension fait vivre plus longtemps ; les auteurs de PURE demandent d'abord à vérifier si améliorer la force réduit la mortalité [?].
+
 ## Dead hang (suspension passive ou active à la barre) et exercices de préhension
 Recherche PubMed du 2026-11-08 (« dead hang », « hanging exercise shoulder rehabilitation ») : **aucun essai ni revue sur la suspension à la barre** comme traitement ou prévention d'une tendinopathie (coude, coiffe, doigts, fléchisseurs). Les résultats retournés étaient hors sujet (balance suspendue, port de charge, escalade en général) [?].
 - Efficacité sur le tendon, effet sur l'épaule (décompression, coiffe) ou sur la préhension : non étayés par les sources lues [?]. Pas d'allégation à reprendre.
@@ -76,6 +96,9 @@ Recherche PubMed du 2026-11-08 (« dead hang », « hanging exercise shoulder re
 - de la Barra Ortiz H.A. et al., *J Clin Med* 2026 (électrolyse, coiffe). doi:10.3390/jcm15207983
 - Dadkhahfar S. et al., *J Lasers Med Sci* 2026 (laser, coiffe). doi:10.34172/jlms.52056
 - Christiansen M.J. et al., *Arthrosc Sports Med Rehabil* 2026 (BFR). doi:10.1002/ars2.70130
+- van der Plas A. et al., *Br J Sports Med* 2012 (Alfredson, suivi à 5 ans). doi:10.1136/bjsports-2011-090035
+- Leong D.P. et al., *Lancet* 2015 (force de préhension, PURE). doi:10.1016/S0140-6736(14)62000-6
+- Kwan K.Y.C. et al., *Int J Mol Sci* 2023 (vieillissement du tendon). doi:10.3390/ijms242015183
 - Hetaimish B. et al., *Medicine* 2024 (blessures en salle). doi:10.1097/MD.0000000000038830
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

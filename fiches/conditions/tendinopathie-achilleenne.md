@@ -14,6 +14,7 @@ Contexte : [tendinopathies.md](tendinopathies.md). Méthode de charge : [entrain
 ## TL;DR
 - **Exercice en première ligne** [A, faible certitude]. Méta-analyse de 21 ECR (994 patients) : l'excentrique réduit la douleur davantage que les modalités physiques (VAS SMD -0,54 ; NRS SMD -0,29) mais **pareil** que les autres exercices ; épaisseur antéro-postérieure du tendon SMD 0,41 et vascularisation réduite à l'échographie ; fonction VISA-A hétérogène (I² 86,1 %), donc pas de conclusion [A, hétérogénéité très forte].
 - **Excentrique = lourd-lent** : 58 patients à tendinopathie du corps du tendon >3 mois, 12 semaines, mêmes gains de VISA-A et de douleur, maintenus à 52 semaines ; observance 92 % vs 78 % (p < 0,005) en faveur du lourd-lent [B, ECR unique n=58].
+- **Suivi à 5 ans du programme d'Alfredson** (descente du talon, 12 semaines) : 46 des 58 patients revus, VISA-A de 49,2 à 83,6 ; 39,7 % sans douleur ; 48,3 % avaient reçu un autre traitement entre-temps ; sans groupe comparateur [B, suivi d'un ECR]. Détail des exercices de la vidéo « 5 tendons » : [entrainement-des-tendons.md](../actifs/entrainement-des-tendons.md).
 - **Ondes de choc** : vs placebo, douleur SMD -0,49 (IC -0,83 à -0,16) [A, faible certitude].
 - **Fluoroquinolones** : cause médicamenteuse de tendinopathie et de rupture, risque 0,17 % (cipro, lévo) à 1,40 % (ofloxacine) [A].
 - Corticoïde injecté, PRP, autres injections : non lus dans cette session [?].
@@ -47,6 +48,7 @@ Douleur brutale avec claquement, impossibilité de se mettre sur la pointe des p
 - Beyer R. et al., *Am J Sports Med* 2015. doi:10.1177/0363546515584760
 - Guo N.-Y. et al., *Orthop Surg* 2026. doi:10.1111/os.70408
 - Sangiorgio A. et al., *EFORT Open Rev* 2024. doi:10.1530/EOR-23-0181
+- van der Plas A. et al., *Br J Sports Med* 2012. doi:10.1136/bjsports-2011-090035
 - Judd A. et al., *BMJ Mil Health* 2026. doi:10.1136/military-2024-002892
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
