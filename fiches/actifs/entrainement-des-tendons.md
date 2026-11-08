@@ -36,6 +36,14 @@ Séries, répétitions, charge en % de 1RM, douleur tolérée pendant l'exercice
 ## Tendons les plus sollicités (entraînement)
 Selon la littérature, quatre sites concentrent les essais d'exercice : Achille, rotulien, épicondyle latéral, coiffe des rotateurs ([tendinopathies.md](../conditions/tendinopathies.md)). Les sports et gestes qui les chargent (course et sauts pour Achille et rotulien, tractions et lancers pour la coiffe, préhension et dos de la main pour le coude) viennent d'une logique anatomique plutôt que d'une étude lue ici [?]. Une enquête de salles de sport (1012 pratiquants) rapporte plus de tendinopathies en CrossFit et des blessures de surutilisation fréquentes à l'épaule (25,2 %) et au genou (20,2 %) ; questionnaire en ligne, non spécifique aux tendons [B, enquête transversale].
 
+## Dead hang (suspension passive ou active à la barre) et exercices de préhension
+Recherche PubMed du 2026-11-08 (« dead hang », « hanging exercise shoulder rehabilitation ») : **aucun essai ni revue sur la suspension à la barre** comme traitement ou prévention d'une tendinopathie (coude, coiffe, doigts, fléchisseurs). Les résultats retournés étaient hors sujet (balance suspendue, port de charge, escalade en général) [?].
+- Efficacité sur le tendon, effet sur l'épaule (décompression, coiffe) ou sur la préhension : non étayés par les sources lues [?]. Pas d'allégation à reprendre.
+- Ce que l'on peut dire : c'est un exercice **isométrique** de préhension et de traction. Le cadre isométrique général s'applique donc : antalgie possible à court terme, supériorité non démontrée (3 ECR sur 13) [A, qualité faible].
+- Précaution de bon sens, non sourcée : il charge la coiffe et les fléchisseurs des doigts et du coude ; chez une tendinopathie active de ces sites, tester la tolérance avec un kinésithérapeute [?].
+- Lien santé générale : la force de préhension est étudiée comme marqueur (voir [sarcopenie.md](../conditions/sarcopenie.md)), ce qui ne prouve pas que s'entraîner à la suspension améliore ce marqueur [?].
+- Autres exercices de ce type (portés lourds, rotations de la coiffe, extension de poignet) : non recherchés individuellement ; demander à ajouter un exercice précis pour une recherche dédiée.
+
 ## Adjuvants (preuve et statut)
 | Adjuvant | Preuve | Remarque |
 |---|---|---|
