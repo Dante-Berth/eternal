@@ -37,9 +37,62 @@
     "genetique": "test génétique ou épigénétique",
     "mixte": "plusieurs supports"
   },
-  "preuve_globale": ["A", "B", "C", "D", "M", "?"],
-  "sources_verifiees": ["true", "partielle", "false"],
-  "statut_fr": ["cosmetique", "complement_alimentaire", "aliment", "medicament_sans_ordonnance",
-                "medicament_ordonnance", "hors_amm", "dispositif_medical", "acte_medical",
-                "non_autorise", "non_applicable", "mixte"]
+  "preuve_globale": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "M",
+    "?"
+  ],
+  "sources_verifiees": [
+    "true",
+    "partielle",
+    "false"
+  ],
+  "statut_fr": [
+    "cosmetique",
+    "complement_alimentaire",
+    "aliment",
+    "medicament_sans_ordonnance",
+    "medicament_ordonnance",
+    "hors_amm",
+    "dispositif_medical",
+    "acte_medical",
+    "non_autorise",
+    "non_applicable",
+    "mixte"
+  ],
+  "resultats": [
+    "masse-maigre",
+    "force",
+    "endurance",
+    "cognition",
+    "mortalite",
+    "cancer",
+    "neurodegeneratif",
+    "auto-immun",
+    "douleur",
+    "fonction",
+    "tendon",
+    "creatinine-sanguine"
+  ],
+  "mesures_effet": [
+    "SMD",
+    "MD",
+    "HR",
+    "RR",
+    "OR",
+    "pct"
+  ],
+  "sens_effet": [
+    "favorable",
+    "defavorable",
+    "nul",
+    "artefact_de_mesure"
+  ],
+  "criteres_effet": [
+    "clinique",
+    "intermediaire"
+  ]
 }

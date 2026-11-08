@@ -120,7 +120,7 @@ delai_evaluation_semaines: 8           # seulement si sourcé
 | 1. Hygiène | FAIT pour les titres (171 fiches) et les collisions de noms (9 fiches renommées) ; RESTE la fusion des doublons ; harmoniser les titres de section sur les templates (script), fusionner les doublons, renommer les 2 collisions de noms | faible |
 | 2. Biomarqueurs | FAIT (24 fiches, champ `mesure`) ; type `biomarqueur`, template, reclassement des ~25 fiches | faible |
 | 3. Rangement à plat | FAIT (400 fiches, 2 187 liens conservés, champ `famille` sur 287 fiches) ; déplacement en lot vers `fiches/<type>/` (logique de `deplacer.py`), `categorie` → `famille`, index générés dans `vues/`, mise à jour de CLAUDE.md et des skills | moyen (tous les liens réécrits ; réversible par git) |
-| 4. Champs structurés | biomarqueurs d'abord (unités, plages, `influence_par`) car le suivi en dépend ; puis contre-indications et interactions ; puis `effets`, extraits automatiquement des lignes « tag + PMID » puis relus | long, incrémental |
+| 4. Champs structurés | biomarqueurs d'abord (unités, plages, `influence_par`) car le suivi en dépend ; puis contre-indications et interactions ; puis `effets` : FAIT en pilote le 2026-11-08 dans `donnees/effets.json` (et non dans le frontmatter, comme `interactions.json`), 8 effets (créatine, tendons) contrôlés par `verifier.py` (valeur et source présentes dans la fiche) ; reste l'extension aux autres fiches, relue à la main | long, incrémental |
 | 5. Compilation | `compiler.py` → SQLite + morceaux + tests | faible |
 | 6. Application | dépôt séparé, prototype personnel | hors de ce dépôt |
 

@@ -37,6 +37,7 @@ def _json_optionnel(nom):
 
 HABITUDES = _json_optionnel("habitudes.json").get("habitudes", [])
 INTERACTIONS = _json_optionnel("interactions.json")
+EFFETS = _json_optionnel("effets.json").get("effets", [])
 CIBLES = set(VOCAB["cibles"])
 ENUMS = {k: set(VOCAB[k]) for k in ("type", "famille", "mesure", "preuve_globale", "sources_verifiees", "statut_fr")}
 DOSSIER_TYPE = {"conditions": "condition", "biomarqueurs": "biomarqueur", "actifs": "actif",
@@ -232,6 +233,55 @@ def verifier_interactions(fiches_fm, tous_pmid):
     return erreurs
 
 
+def verifier_effets(fiches_fm, textes):
+    """donnees/effets.json : fiche d'actif existante, vocabulaire, valeur et source présentes dans la fiche."""
+    erreurs, vus = [], set()
+    parc = {os.path.basename(c)[:-3]: t for c, t in textes.items() if est_fiche(c)}
+    for x in EFFETS:
+        eid = x.get("id", "")
+        if eid in vus or not re.fullmatch(SLUG + "--" + SLUG, eid):
+            erreurs.append(f"effets.json : identifiant invalide ou en double '{eid}'")
+        vus.add(eid)
+        fiche = x.get("fiche")
+        if fiche not in fiches_fm:
+            erreurs.append(f"effets.json : {eid} : fiche '{fiche}' introuvable")
+            continue
+        if fiches_fm[fiche].get("type") != "actif":
+            erreurs.append(f"effets.json : {eid} : la fiche '{fiche}' n'est pas un actif")
+        for cle, permis in (("resultat", VOCAB["resultats"]), ("mesure", VOCAB["mesures_effet"]),
+                            ("sens", VOCAB["sens_effet"]), ("critere", VOCAB["criteres_effet"]),
+                            ("preuve", ["A", "B", "C", "D"])):
+            if x.get(cle) not in permis:
+                erreurs.append(f"effets.json : {eid} : {cle} = '{x.get(cle)}' hors liste")
+        if not x.get("indication") or not x.get("population"):
+            erreurs.append(f"effets.json : {eid} : 'indication' ou 'population' absente")
+        v = x.get("valeur")
+        if not isinstance(v, (int, float)) or isinstance(v, bool):
+            erreurs.append(f"effets.json : {eid} : valeur non numérique")
+        else:
+            ic = x.get("ic")
+            if ic is not None and not (isinstance(ic, list) and len(ic) == 2 and ic[0] <= ic[1]):
+                erreurs.append(f"effets.json : {eid} : ic doit être [bas, haut] ou null")
+            texte = parc.get(fiche, "")
+            fr = lambda n: str(n).replace(".", ",")
+            if fr(abs(v)) not in texte and fr(abs(v)).rstrip("0").rstrip(",") not in texte:
+                erreurs.append(f"effets.json : {eid} : la valeur {fr(abs(v))} ne figure pas dans la fiche '{fiche}'")
+        sources = x.get("sources", [])
+        if not sources:
+            erreurs.append(f"effets.json : {eid} : aucune source")
+        for s in sources:
+            texte = parc.get(fiche, "")
+            if "pmid" in s:
+                if s["pmid"] not in pmids(texte):
+                    erreurs.append(f"effets.json : {eid} : PMID {s['pmid']} absent des Sources de la fiche '{fiche}'")
+            elif "doi" in s:
+                if s["doi"] not in texte:
+                    erreurs.append(f"effets.json : {eid} : DOI {s['doi']} absent de la fiche '{fiche}'")
+            else:
+                erreurs.append(f"effets.json : {eid} : source sans pmid ni doi")
+    return erreurs
+
+
 def main():
     erreurs, avert, dette, cibles = [], [], [], defaultdict(int)
     textes = {c: open(os.path.join(RACINE, c), encoding="utf-8").read() for c in fichiers_md()}
@@ -317,6 +367,7 @@ def main():
 
     erreurs += verifier_marqueurs(fiches_fm)
     erreurs += verifier_interactions(fiches_fm, tous_pmid)
+    erreurs += verifier_effets(fiches_fm, textes)
     for e in erreurs:
         print("ERREUR", e)
     for a in avert:
