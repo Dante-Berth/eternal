@@ -71,6 +71,25 @@ Recherche PubMed du 2026-11-08 (« dead hang », « hanging exercise shoulder re
 - Lien santé générale : la force de préhension est étudiée comme marqueur (voir [sarcopenie.md](../conditions/sarcopenie.md)), ce qui ne prouve pas que s'entraîner à la suspension améliore ce marqueur [?].
 - Autres exercices de ce type (portés lourds, rotations de la coiffe, extension de poignet) : non recherchés individuellement ; demander à ajouter un exercice précis pour une recherche dédiée.
 
+## « Entraîner les tendons rend plus fort » : ce que disent les études (vidéo « Alexander Zass »)
+Résumé : plausible pour la force **explosive**, **non démontré pour la force maximale**. Vérification, affirmation par affirmation (recherche PubMed du 2026-11-08) :
+
+| Affirmation de la vidéo | Ce que montrent les sources | Preuve |
+|---|---|---|
+| Un tendon plus raide transmet mieux la force | Chez 24 jeunes adultes, la raideur du tendon rotulien explique environ 32 % de la variance de la montée en force explosive (RTD), devant l'activation musculaire (~8 %) et l'épaisseur du muscle (~12 %) ; étude transversale, lien statistique, pas un essai d'entraînement ; ne concerne pas la force maximale | [B, observationnel n=24] |
+| La pliométrie raidit le tendon et fait mieux sauter | 29 ECR : raideur du tendon d'Achille SMD 0,43 ; sauts SMD > 0,40 ; mais l'association raideur-saut est positive pour le saut avec contre-mouvement (r = 0,51) et **négative** pour le saut en contrebas (r = -0,72) : plus raide n'est pas toujours mieux ; associations jugées exploratoires par les auteurs | [A, associations exploratoires] |
+| Les isométriques longues sont les meilleures pour la raideur | Réseau de 31 ECR : isométrique de flexion plantaire long terme en tête pour la raideur (SUCRA 89,3 %, probabilité de rang et non un effet mesuré), pliométrie en tête pour la section ; l'étirement classe bas | [A, faible certitude] |
+| La musculation « classique » ne sollicite pas assez le tendon | Contredit en partie : la méta-analyse de 61 articles (49 en résistance) trouve une raideur SMD 0,74 ; l'écart de rythme entre muscle et tendon (la vidéo cite une étude de 2024) n'est pas retrouvé dans les sources lues [?] | [A, faible certitude] |
+| Le collagène/la gélatine améliorent la force | Revue de 8 ECR : surface et raideur du tendon augmentent aux doses de 15 à 30 g/jour avec vitamine C, **mais aucun effet additionnel sur la force musculaire** ; petits échantillons, 246 hommes sur 257 sujets | [A, petits ECR, protocoles hétérogènes] |
+| Le Nordic hamstring réduit les blessures de moitié | Réseau de 11 ECR (9 282 sujets) : le Nordic donne une réduction **modeste et non significative** ; c'est le programme FIFA 11+ qui ressort (IRR 0,55, IC 0,31-0,98) ; certitude faible à très faible | [A, faible à très faible certitude] |
+| Zass a plié des barreaux avec la force de ses tendons | Anecdote sans source médicale lue | [?] |
+| 35 % de l'énergie de chaque pas est recyclée par l'Achille ; hausse des ruptures de l'Achille en 2011 après le lock-out de la NFL | Non recherché | [?] |
+
+À retenir :
+- **Force maximale** : elle dépend surtout du muscle et du système nerveux ; aucune source lue ne montre qu'un entraînement « pour les tendons » augmente le maximum soulevé en plus d'une bonne musculation [?].
+- **Force explosive et sauts** : le lien raideur du tendon et montée en force est réel mais observationnel, et trop de raideur peut nuire à certains gestes (saut en contrebas).
+- **Raisonnable** : la charge lourde et progressive entraîne déjà le tendon (raideur SMD 0,74) ; la prescription « isométrique longue pour battre la musculation » n'est pas démontrée.
+
 ## Adjuvants (preuve et statut)
 | Adjuvant | Preuve | Remarque |
 |---|---|---|
@@ -104,6 +123,10 @@ Recherche PubMed du 2026-11-08 (« dead hang », « hanging exercise shoulder re
 - Dadkhahfar S. et al., *J Lasers Med Sci* 2026 (laser, coiffe). doi:10.34172/jlms.52056
 - Christiansen M.J. et al., *Arthrosc Sports Med Rehabil* 2026 (BFR). doi:10.1002/ars2.70130
 - van der Plas A. et al., *Br J Sports Med* 2012 (Alfredson, suivi à 5 ans). doi:10.1136/bjsports-2011-090035
+- Salvaggio F. et al., *Scand J Med Sci Sports* 2026 (raideur du tendon et force explosive). doi:10.1111/sms.70328
+- Xie L. et al., *Eur J Appl Physiol* 2026 (pliométrie, raideur, sauts). doi:10.1007/s00421-026-06480-7
+- Buchalski A. et al., *J Funct Morphol Kinesiol* 2026 (collagène et tendon). doi:10.3390/jfmk11010130
+- Hong B. et al., *Sports Med Open* 2026 (prévention des blessures aux ischio-jambiers, Nordic). doi:10.1186/s40798-026-01087-w
 - Leong D.P. et al., *Lancet* 2015 (force de préhension, PURE). doi:10.1016/S0140-6736(14)62000-6
 - Kwan K.Y.C. et al., *Int J Mol Sci* 2023 (vieillissement du tendon). doi:10.3390/ijms242015183
 - Lazarczuk S.L. et al., *Sports Med* 2022 (adaptation du tendon sain). doi:10.1007/s40279-022-01695-y
