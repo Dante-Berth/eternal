@@ -19,6 +19,7 @@
 - [Tendinopathies : vue d'ensemble](../../fiches/conditions/tendinopathies.md)
 - [Achille](../../fiches/conditions/tendinopathie-achilleenne.md) · [Rotulien](../../fiches/conditions/tendinopathie-rotulienne.md) · [Coiffe des rotateurs](../../fiches/conditions/tendinopathie-coiffe-des-rotateurs.md) · [Coude (épicondyle)](../../fiches/conditions/epicondylalgie-laterale.md) · [Fessier](../../fiches/conditions/tendinopathie-gluteale.md) · [Fascia plantaire](../../fiches/conditions/fasciopathie-plantaire.md)
 - [Ischio-jambiers proximaux](../../fiches/conditions/tendinopathie-proximale-ischio-jambiers.md)
+- [Retour au sport après tendinopathie](../../fiches/actifs/retour-au-sport-tendon.md)
 - [Isométrique et douleur rotulienne](../../fiches/actifs/isometrique-rotulien-analgesie.md)
 - [Diabète et tendinopathie](../../fiches/conditions/diabete-et-tendinopathie.md)
 - [Ondes de choc focalisées (coude latéral)](../../fiches/actifs/ondes-de-choc-focalisees-coude.md)

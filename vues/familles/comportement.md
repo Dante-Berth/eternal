@@ -1,8 +1,8 @@
 # Famille : comportement
 
-Exercice, sommeil, exposition (froid, chaleur, son…). 38 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Exercice, sommeil, exposition (froid, chaleur, son…). 39 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (38)
+## Actifs (39)
 
 - [Adaptations neurales et force maximale](../../fiches/actifs/adaptations-neurales-et-force-maximale.md) [A] — muscle-os
 - [Athlètes et cognition : que montrent les comparaisons entre sports ?](../../fiches/actifs/athletes-et-cognition-comparaison-des-sports.md) [B] — cerveau, longevite
@@ -32,6 +32,7 @@ Exercice, sommeil, exposition (froid, chaleur, son…). 38 fiches. Page génér�
 - [Pliométrie et raideur du tendon : ce que montrent les méta-analyses](../../fiches/actifs/pliometrie-raideur-tendon.md) [A] — muscle-os
 - [Quel type d'exercice pour la mémoire et les fonctions exécutives ? Comparaisons directes](../../fiches/actifs/comparaison-types-exercice-memoire-fonctions-executives.md) [B] — cerveau, longevite
 - [Rameur / aviron (ergomètre Concept2)](../../fiches/actifs/rameur-aviron.md) [B] — coeur-metabolisme, longevite
+- [Retour au sport après une tendinopathie : critères de reprise](../../fiches/actifs/retour-au-sport-tendon.md) [B] — muscle-os
 - [Sauna (finlandais et infrarouge)](../../fiches/actifs/sauna.md) [B] — coeur-metabolisme, longevite, prevention
 - [Sommeil](../../fiches/actifs/sommeil.md) [B] — cerveau, sante-mentale, coeur-metabolisme
 - [Sommeil et croissance musculaire](../../fiches/actifs/sommeil-recuperation-et-croissance-musculaire.md) [B] — muscle-os
