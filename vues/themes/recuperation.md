@@ -19,6 +19,7 @@
 - [Tendinopathies : vue d'ensemble](../../fiches/conditions/tendinopathies.md)
 - [Achille](../../fiches/conditions/tendinopathie-achilleenne.md) · [Rotulien](../../fiches/conditions/tendinopathie-rotulienne.md) · [Coiffe des rotateurs](../../fiches/conditions/tendinopathie-coiffe-des-rotateurs.md) · [Coude (épicondyle)](../../fiches/conditions/epicondylalgie-laterale.md) · [Fessier](../../fiches/conditions/tendinopathie-gluteale.md) · [Fascia plantaire](../../fiches/conditions/fasciopathie-plantaire.md)
 - [Ischio-jambiers proximaux](../../fiches/conditions/tendinopathie-proximale-ischio-jambiers.md)
+- [Infiltration de corticoïde dans les tendinopathies](../../fiches/actifs/corticoide-injection-tendinopathie.md)
 - [Collagène et entraînement (tendon)](../../fiches/actifs/collagene-et-entrainement-tendon.md)
 - [Tendinopathie du tibial postérieur](../../fiches/conditions/tendinopathie-tibial-posterieur.md)
 - [Exercices pour la coiffe (comparaison en réseau 2025)](../../fiches/actifs/exercices-coiffe-comparaison-reseau.md)
