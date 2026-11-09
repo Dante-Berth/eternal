@@ -17,7 +17,7 @@ Complément ciblé de [exercice-physique.md](exercice-physique.md). Les gains de
 - **Fréquence** : effet sur la force identifiable (rendements décroissants) ; sur l'hypertrophie, compatible avec un effet négligeable à volume égal [A, méta-régression] (PMID 41343037).
 - **Proximité de l'échec** : la force progresse de façon similaire sur une large plage de répétitions en réserve ; l'hypertrophie augmente quand les séries se rapprochent de l'échec [A, méta-régression exploratoire, RIR estimé a posteriori] (PMID 38970765).
 - **Charges légères** : à ≤ 60 % 1RM vs ≥ 65 % 1RM, tendance non significative en faveur des charges lourdes (force p = 0,09 ; hypertrophie p = 0,076) ; données surtout chez des sujets non entraînés, 8-9 études [A, faible puissance] (PMID 25530577).
-- **Sénior** : la résistance est l'intervention la plus efficace sur la force spécifique du muscle (SMD 0,65 ; 41 ECR ; I² 83,5 %) [A, forte hétérogénéité] (PMID 42570706).
+- **Sénior** : la résistance est l'intervention la plus efficace sur la force spécifique du muscle (SMD 0,65 ; I² 83,5 % ; le résumé cite 41 ECR toutes interventions confondues, sans isoler la part de la résistance) [A, forte hétérogénéité] (PMID 42570706).
 - **Mortalité** : activités de renforcement musculaire associées à 10-17 % de risque en moins (toutes causes, CVD, cancer total), maximum vers 30-60 min/semaine [B, méta-analyse de cohortes] (PMID 35228201).
 - Vitesse d'exécution / entraînement en puissance chez le sénior : aucune synthèse vérifiée retenue [?].
 

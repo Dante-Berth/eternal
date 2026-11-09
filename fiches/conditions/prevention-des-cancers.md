@@ -12,7 +12,7 @@ sources_verifiees: partielle
 ## TL;DR
 - Aux États-Unis en 2019, 40,0 % des cancers incidents et 44,0 % des décès par cancer (adultes ≥ 30 ans) étaient attribuables à des facteurs modifiables [B] (PMID 38990124) ; 37,7 % au Royaume-Uni en 2015 [B] (PMID 29567982). Ce sont des fractions modélisées, pas des essais.
 - Le tabac pèse le plus (19,3 % des cas, 28,5 % des décès aux États-Unis), puis l'excès de poids (7,6 %) et l'alcool (5,4 %) [B] (PMID 38990124).
-- Les antioxydants à haute dose ne préviennent pas le cancer : bêta-carotène + rétinol chez fumeurs et travailleurs de l'amiante, RR de cancer du poumon 1,28 [A, ECR unique n=18 314] (PMID 8602180).
+- Les antioxydants à haute dose ne préviennent pas le cancer : bêta-carotène + rétinol chez fumeurs et travailleurs de l'amiante, RR de cancer du poumon 1,28 [B, ECR unique n=18 314] (PMID 8602180).
 - Dépister n'est pas prévenir : voir [colorectal](depistage-cancer-colorectal.md) et [prostate](depistage-cancer-prostate-psa.md).
 
 ## Mécanismes
@@ -44,8 +44,8 @@ Facteurs modifiables, part des cancers attribuable (États-Unis 2019, adultes �
 
 ## Mythes marketing démontés
 - **« Les antioxydants protègent du cancer »** : à haute dose chez les fumeurs, l'inverse.
-  - ATBC : 29 133 fumeurs finlandais, bêta-carotène 20 mg/j : incidence du cancer du poumon +18 % (IC 95 % 3 à 36 %) ; alpha-tocophérol 50 mg/j : -2 % (IC -14 à 12 %), sans effet [A, ECR unique n=29 133] (PMID 8127329).
-  - CARET : bêta-carotène 30 mg + rétinol 25 000 UI, RR cancer du poumon 1,28 (1,04 à 1,57), mortalité toutes causes RR 1,17 ; essai arrêté 21 mois avant terme [A, ECR unique n=18 314] (PMID 8602180).
+  - ATBC : 29 133 fumeurs finlandais, bêta-carotène 20 mg/j : incidence du cancer du poumon +18 % (IC 95 % 3 à 36 %) ; alpha-tocophérol 50 mg/j : -2 % (IC -14 à 12 %), sans effet [B, ECR unique n=29 133] (PMID 8127329).
+  - CARET : bêta-carotène 30 mg + rétinol 25 000 UI, RR cancer du poumon 1,28 (1,04 à 1,57), mortalité toutes causes RR 1,17 ; essai arrêté 21 mois avant terme [B, ECR unique n=18 314] (PMID 8602180).
   - Cochrane 2012 (78 essais, 296 707 participants) : mortalité RR 1,02 (0,98 à 1,05) en modèle aléatoire ; sur les essais à faible risque de biais, RR 1,04 (1,01 à 1,07), et bêta-carotène RR 1,05 (1,01 à 1,09) [A] (PMID 22419320).
 - Les compléments « anti-cancer » vendus sur ces ingrédients : allégation [M], contredite par ces essais.
 

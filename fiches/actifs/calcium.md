@@ -22,7 +22,7 @@ Constituant minéral de l'os ; la calcémie est régulée finement (vitamine D, 
 
 ### Os et fractures
 - Méta-analyse BMJ 2026 (69 essais, 153 902 participants, 73 % sans risque élevé) : fracture totale, calcium seul RR 0,91 (IC 0,81-1,01 ; certitude modérée) ; vitamine D seule RR 1,00 ; association RR 0,91 (IC 0,84-0,99), jugé non important cliniquement par les auteurs [A] (PMID 42161415).
-- ECR WHI (36 282 femmes ménopausées, 1000 mg calcium + 400 UI D3/j, 7 ans) : densité de hanche +1,06 %, fracture de hanche HR 0,88 (IC 0,72-1,08), fractures totales HR 0,96 (IC 0,91-1,02), non significatifs [A, ECR unique n=36 282] (PMID 16481635).
+- ECR WHI (36 282 femmes ménopausées, 1000 mg calcium + 400 UI D3/j, 7 ans) : densité de hanche +1,06 %, fracture de hanche HR 0,88 (IC 0,72-1,08), fractures totales HR 0,96 (IC 0,91-1,02), non significatifs [B, ECR unique n=36 282] (PMID 16481635).
 - Revue de Bolland (2015) : un seul ECR chez des femmes âgées fragiles institutionnalisées, à apports calciques et vitamine D bas, montre une baisse des fractures ; hors de ce contexte, effet faible et inconsistant [B] (PMID 26473773, revue narrative d'un groupe qui défend la position sceptique).
 - Apports alimentaires : revue de 2013 du même groupe : peu de preuve que l'apport alimentaire soit lié au risque de fracture, donc inutile de le surveiller de près pour la majorité des gens [B] (PMID 25114781, revue narrative).
 - Populations à haut risque, patients sous traitement antiostéoporotique, carencés : données limitées dans la méta-analyse 2026 ; ne pas extrapoler [?].
@@ -34,7 +34,7 @@ Constituant minéral de l'os ; la calcémie est régulée finement (vitamine D, 
 - Biais à garder en tête : ces synthèses viennent largement du même groupe (Reid, Bolland, Grey) ; leur chiffre précis n'est pas repris ici faute de relecture du texte intégral [?].
 
 ### Calculs rénaux et calcémie
-- WHI : calculs rénaux HR 1,17 (IC 1,02-1,34) sous calcium + vitamine D [A, ECR unique n=36 282] (PMID 16481635).
+- WHI : calculs rénaux HR 1,17 (IC 1,02-1,34) sous calcium + vitamine D [B, ECR unique n=36 282] (PMID 16481635).
 - ECR d'un an chez 163 femmes âgées carencées en D avec ~1200 mg/j de calcium total : hypercalciurie 30,6 %, hypercalcémie 8,8 %, sans lien avec la dose de vitamine D (l'hypercalciurie existait aussi sous placebo) ; on ne peut pas dire si c'est le calcium, la vitamine D ou les deux [B] (PMID 24937025).
 
 ### Interaction vitamine D / K2

@@ -12,9 +12,9 @@ sources_verifiees: partielle
 
 ## TL;DR
 - Médicament sur ordonnance, indiqué en cas **d'hypogonadisme confirmé** (symptômes + dosages bas répétés), vendu et vanté en ligne comme traitement de « l'andropause », de l'énergie et du muscle. Non anodin : suppression de la fertilité, hématocrite, surveillance.
-- **Sécurité cardiovasculaire (essai TRAVERSE, 5 246 hommes de 45 à 80 ans)** : événements cardiaques majeurs 7,0 % sous testostérone contre 7,3 % sous placebo (HR 0,96 ; IC 95 % 0,78-1,17), non-infériorité atteinte ; mais plus de fibrillation auriculaire, de lésion rénale aiguë et d'embolie pulmonaire [A] (PMID 37326322).
-- **Prostate (TRAVERSE, 5 204 hommes)** : cancer de haut grade 0,19 % vs 0,12 % (HR 1,62 ; 0,39-6,77), non significatif ; PSA plus élevée sous testostérone ; population sélectionnée pour exclure les hommes à haut risque de cancer de la prostate [A] (PMID 38150256).
-- **Efficacité** : amélioration de la fonction sexuelle chez les hommes hypogonadiques à libido basse (activité sexuelle +0,49 acte/jour à 6 mois, désir, symptômes), **mais pas de la fonction érectile** dans TRAVERSE (PMID 37589949) ; la méta-analyse de données individuelles (35 études, 5 601 hommes) trouve en revanche une amélioration de l'IIEF-15 de +5,52 points (IC 3,95-7,10) (PMID 37804846) [A].
+- **Sécurité cardiovasculaire (essai TRAVERSE, 5 246 hommes de 45 à 80 ans)** : événements cardiaques majeurs 7,0 % sous testostérone contre 7,3 % sous placebo (HR 0,96 ; IC 95 % 0,78-1,17), non-infériorité atteinte ; mais plus de fibrillation auriculaire, de lésion rénale aiguë et d'embolie pulmonaire [B, ECR unique n=5246] (PMID 37326322).
+- **Prostate (TRAVERSE, 5 204 hommes)** : cancer de haut grade 0,19 % vs 0,12 % (HR 1,62 ; 0,39-6,77), non significatif ; PSA plus élevée sous testostérone ; population sélectionnée pour exclure les hommes à haut risque de cancer de la prostate [B, ECR unique n=5204] (PMID 38150256).
+- **Efficacité** : amélioration de la fonction sexuelle chez les hommes hypogonadiques à libido basse (activité sexuelle +0,49 acte/jour à 6 mois, désir, symptômes), **mais pas de la fonction érectile** dans TRAVERSE [B, ECR unique] (PMID 37589949) ; la méta-analyse de données individuelles (35 études, 5 601 hommes) trouve en revanche une amélioration de l'IIEF-15 de +5,52 points (IC 3,95-7,10) (PMID 37804846) [A].
 - Chez l'homme âgé symptomatique (T-Trials) : gain modéré sur la sexualité et l'humeur, **aucun gain de vitalité ni de distance de marche** (PMID 26886521) [A].
 - Pour un homme sans hypogonadisme confirmé (« testostérone limite », fatigue, muscle, longévité) : bénéfice non démontré dans les sources lues [?].
 
@@ -26,10 +26,10 @@ Dosage (matin, à jeun, SHBG, testostérone libre) : [biomarqueur testostérone 
 ## Preuves par indication
 | Indication | Résultat | Preuve |
 |---|---|---|
-| Événements cardiovasculaires (hypogonadisme + risque CV) | TRAVERSE : MACE HR 0,96 ; plus de FA, d'IRA, d'embolie pulmonaire | [A] (PMID 37326322) |
-| Sécurité prostatique | TRAVERSE : cancer de haut grade HR 1,62 (n.s.), PSA plus haute ; population triée | [A] (PMID 38150256) |
+| Événements cardiovasculaires (hypogonadisme + risque CV) | TRAVERSE : MACE HR 0,96 ; plus de FA, d'IRA, d'embolie pulmonaire | [B, ECR unique n=5246] (PMID 37326322) |
+| Sécurité prostatique | TRAVERSE : cancer de haut grade HR 1,62 (n.s.), PSA plus haute ; population triée | [B, ECR unique n=5204] (PMID 38150256) |
 | Revue systématique (TestES) | 35 essais, 5 601 hommes : pas de différence d'événements CV/cérébrovasculaires (OR 1,07 ; 0,81-1,42) à court-moyen terme ; qualité de vie et fonction sexuelle améliorées ; cholestérol, triglycérides, hémoglobine et hématocrite plus bas sous traitement ; données de mortalité insuffisantes | [A] (PMID 39248210) |
-| Fonction sexuelle (hypogonadisme, libido basse) | TRAVERSE : activité, désir, symptômes améliorés ; érection non améliorée | [A] (PMID 37589949) |
+| Fonction sexuelle (hypogonadisme, libido basse) | TRAVERSE : activité, désir, symptômes améliorés ; érection non améliorée | [B, ECR unique] (PMID 37589949) |
 | Fonction érectile (données individuelles) | IIEF-15 +5,52, sous-score érection +2,14 vs placebo, indépendant de l'âge, de l'obésité, du diabète | [A] (PMID 37804846) |
 | Homme âgé symptomatique | Sexualité et humeur modestement améliorées ; pas de bénéfice sur la vitalité ni la marche | [A] (PMID 26886521) |
 | Obèse hypogonadique (mode de vie + TRT) | Voir [baisse de libido et testostérone](../conditions/baisse-libido-homme-et-testosterone.md) : gain minime à confiance faible | [A, faible certitude] |
