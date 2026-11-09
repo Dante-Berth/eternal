@@ -1,8 +1,8 @@
 # Famille : medicament
 
-Molécule pharmaceutique, autorisée ou expérimentale (hors peptides). 46 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Molécule pharmaceutique, autorisée ou expérimentale (hors peptides). 47 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (34)
+## Actifs (35)
 
 - [Acarbose (usage longévité)](../../fiches/actifs/acarbose.md) [B] — coeur-metabolisme, longevite
 - [Acide azélaïque](../../fiches/actifs/acide-azelaique.md) [A] — peau
@@ -24,6 +24,7 @@ Molécule pharmaceutique, autorisée ou expérimentale (hors peptides). 46 fiche
 - [Minoxidil oral à faible dose](../../fiches/actifs/minoxidil-oral.md) [B] — cheveux
 - [Nicotinamide orale (vitamine B3) et cancers cutanés](../../fiches/actifs/nicotinamide-orale.md) [A] — peau, prevention
 - [Peroxyde de benzoyle (acné)](../../fiches/actifs/peroxyde-de-benzoyle.md) [A] — peau
+- [PRP (plasma riche en plaquettes) pour les lésions aiguës des ischio-jambiers : retour au sport](../../fiches/actifs/prp-lesion-ischio-aigue.md) [A] — muscle-os
 - [Pyrilutamide (KX-826) et clascotérone topiques](../../fiches/actifs/pyrilutamide-et-clascoterone.md) [M] — cheveux
 - [Rapamycine (sirolimus)](../../fiches/actifs/rapamycine.md) [B] — longevite
 - [Rétinoïdes topiques (trétinoïne, adapalène, tazarotène, rétinal, rétinol)](../../fiches/actifs/retinoides.md) [A] — peau
