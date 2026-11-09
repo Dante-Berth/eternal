@@ -12,7 +12,7 @@ Stress, anxiété, humeur, sommeil psychique. 32 fiches. Page générée par `py
 
 ## Actifs (18)
 
-**medicament** : [Lithium à faible dose (carbonate, orotate)](../../fiches/actifs/lithium-faible-dose.md) [B] (aussi : cerveau) · [Psilocybine](../../fiches/actifs/psilocybine.md) [A] (aussi : cerveau)
+**medicament** : [Lithium à faible dose (carbonate, orotate)](../../fiches/actifs/lithium-faible-dose.md) [B] (aussi : cerveau) · [Psilocybine](../../fiches/actifs/psilocybine.md) [A] (aussi : cerveau, longevite)
 
 **complement** : [5-HTP (5-hydroxytryptophane, Griffonia)](../../fiches/actifs/5-htp.md) [B] · [Ashwagandha (Withania somnifera)](../../fiches/actifs/ashwagandha.md) [A] · [Bacopa (Bacopa monnieri, brahmi)](../../fiches/actifs/bacopa.md) [A] (aussi : cerveau) · [Inositol (myo-inositol, D-chiro-inositol)](../../fiches/actifs/inositol.md) [A] (aussi : hormones-sexualite, coeur-metabolisme) · [L-théanine](../../fiches/actifs/l-theanine.md) [A] (aussi : cerveau) · [Magnésium](../../fiches/actifs/magnesium.md) [A] (aussi : muscle-os) · [Mélatonine](../../fiches/actifs/melatonine.md) [A] (aussi : cerveau, cheveux) · [N-acétylcystéine (NAC)](../../fiches/actifs/n-acetylcysteine.md) [A] (aussi : prevention) · [Phosphatidylsérine](../../fiches/actifs/phosphatidylserine.md) [B] (aussi : cerveau) · [Probiotiques](../../fiches/actifs/probiotiques.md) [A] (aussi : prevention) · [Rhodiola (Rhodiola rosea)](../../fiches/actifs/rhodiola.md) [A] (aussi : cerveau)
 

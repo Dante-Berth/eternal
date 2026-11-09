@@ -25,7 +25,7 @@ Molécule pharmaceutique, autorisée ou expérimentale (hors peptides). 48 fiche
 - [Nicotinamide orale (vitamine B3) et cancers cutanés](../../fiches/actifs/nicotinamide-orale.md) [A] — peau, prevention
 - [Peroxyde de benzoyle (acné)](../../fiches/actifs/peroxyde-de-benzoyle.md) [A] — peau
 - [PRP (plasma riche en plaquettes) pour les lésions aiguës des ischio-jambiers : retour au sport](../../fiches/actifs/prp-lesion-ischio-aigue.md) [A] — muscle-os
-- [Psilocybine](../../fiches/actifs/psilocybine.md) [A] — sante-mentale, cerveau
+- [Psilocybine](../../fiches/actifs/psilocybine.md) [A] — sante-mentale, cerveau, longevite
 - [Pyrilutamide (KX-826) et clascotérone topiques](../../fiches/actifs/pyrilutamide-et-clascoterone.md) [M] — cheveux
 - [Rapamycine (sirolimus)](../../fiches/actifs/rapamycine.md) [B] — longevite
 - [Rétinoïdes topiques (trétinoïne, adapalène, tazarotène, rétinal, rétinol)](../../fiches/actifs/retinoides.md) [A] — peau

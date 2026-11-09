@@ -15,7 +15,7 @@ Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pa
 - [hormones-sexualite](cibles/hormones-sexualite.md) — hormones, sexualité, fertilité (29)
 - [sens-bouche](cibles/sens-bouche.md) — vue, audition, dents (15)
 - [prevention](cibles/prevention.md) — dépistage, vaccins, cancers, risques (155)
-- [longevite](cibles/longevite.md) — vieillissement en général, molécules « anti-âge » (119)
+- [longevite](cibles/longevite.md) — vieillissement en général, molécules « anti-âge » (120)
 
 ## Par famille (actifs et produits)
 

@@ -2,7 +2,7 @@
 titre: "Psilocybine"
 type: actif
 famille: medicament
-cibles: [sante-mentale, cerveau]
+cibles: [sante-mentale, cerveau, longevite]
 preuve_globale: A
 statut_fr: non_autorise
 derniere_maj: 2026-11-10
@@ -16,6 +16,7 @@ Périmètre : psilocybine pure ou synthétique, administrée dans un cadre médi
 - **Dépression** : les méta-analyses d'essais randomisés montrent un effet face au contrôle (SMD environ −0,7), mais avec peu d'essais (6 à 9), de petits effectifs, et un aveugle presque impossible à tenir (les participants savent s'ils ont pris la substance) [A, faible à modérée certitude]. L'effet pourrait être surestimé : les groupes contrôle des essais psilocybine s'améliorent beaucoup moins que ceux des essais d'antidépresseurs ou d'eskétamine [A].
 - **Un seul grand essai** en dépression résistante (n = 233, phase 2, financé par l'industriel) : dose élevée efficace à 3 semaines, dose faible non ; pas de réponse soutenue à 12 semaines [B, ECR unique n=233].
 - **Alcool** : un ECR (n = 95) en faveur de la psilocybine contre un placebo actif [B, ECR unique n=95]. Autres indications : preuves minces.
+- **Longévité** : une seule étude de survie, chez 19 mois-souris femelles (survie 80 % vs 50 %), non aveugle, et des fibroblastes in vitro [C]. Aucune donnée humaine : pas d'essai, pas de biomarqueur du vieillissement, pas d'étude de mortalité [?]. C'est une hypothèse, pas un levier.
 - **France** : stupéfiant, aucune spécialité autorisée ; accessible seulement dans des essais cliniques. Effets indésirables fréquents mais surtout transitoires (céphalées, nausées, vertiges) ; risque psychiatrique chez les personnes à antécédents (psychose, bipolarité) mal documenté dans ces essais, car exclues.
 
 ## Mécanisme
@@ -47,7 +48,19 @@ ECR à double aveugle contre diphenhydramine (placebo actif), n = 95 : jours de 
 ### Autres usages
 - Anxiété généralisée, TOC, troubles alimentaires, SSPT, cluster headache, démence : non relus dans cette fiche. Une méta-analyse de psychédéliques tous types confondus (126 articles, Hedges g −1,49 pour la psilocybine) mélange études ouvertes et ECR et ne permet pas de conclure [B, hétérogénéité forte] (PMID 38574699, Yao 2024).
 - Micro-dosage : aucun ECR relu dans cette fiche [?]. Voir Mythes marketing.
-- Longévité, cognition du sujet sain, performance : aucune donnée relue [?].
+- Cognition du sujet sain, performance : aucune donnée relue [?].
+
+### Longévité et vieillissement
+**Chez l'humain : aucune donnée.** Aucun ECR ni étude observationnelle de mortalité ou de biomarqueur du vieillissement (âge épigénétique, longueur des télomères) relevé par la recherche PubMed du 2026-11-10 (16 résultats pour psilocybine × vieillissement/longévité/sénescence, résumés lus pour les 10 premiers) [?].
+
+Données précliniques :
+- **Souris** : des souris femelles de 19 mois (environ 60-65 ans humains selon les auteurs) traitées une fois par mois pendant 10 mois ont une survie de 80 % contre 50 % sous véhicule ; l'amélioration de la qualité du pelage n'est pas mesurée quantitativement [C, étude unique]. Limites relevées dans le texte intégral : un seul sexe, pas d'aveugle (contrainte réglementaire déclarée), effectif non indiqué dans le texte lu, étude arrêtée quand un groupe atteint 50 % de mortalité, durée de vie maximale non mesurée, cancers non évalués (PMID 40628762, Kato, NPJ Aging 2025 ; texte intégral lu).
+- **Cellules humaines** (fibroblastes pulmonaires fœtaux IMR-90 et fibroblastes cutanés adultes) : la psilocine allonge la durée de vie réplicative de 29 % (10 µM) et 57 % (100 µM), avec moins de marqueurs de sénescence (β-gal, p16, p21), plus de SIRT1, moins de stress oxydant, télomères préservés [D] (même étude). Les concentrations utilisées sont des concentrations de culture, non comparables à ce qu'atteint le sang en usage thérapeutique [?]. Les auteurs signalent eux-mêmes qu'un retard de sénescence pourrait avoir un impact sur la cancérogenèse, non testé.
+- **Fibroblastes cutanés sous stress glucose-lipides** : moins d'apoptose, de β-gal et de cytokines inflammatoires [D] (PMID 41105970, Norouzkhani 2025, résumé lu).
+- **Neurodégénérescence et démence** : revues narratives sur la plasticité, l'inflammation (« inflammaging ») et la prévention de la démence via la dépression (PMID 39050672, 38583670, 38307424, 42196212, résumés lus) ; elles postulent des mécanismes sans essai de phase 2 ou 3 en démence cité dans les résumés [?]. Sécurité et efficacité chez les personnes âgées : revue « connus et inconnus » (PMID 36184377) ; selon le texte de l'étude souris, l'essai clinique qui a servi à choisir la dose comptait seulement 3 patients de plus de 65 ans.
+- **Anecdote** : une lettre compare la mortalité de 11 personnalités du monde psychédélique à des chercheurs du cancer (n = 12) et du vieillissement (n = 5) : pas de survie supérieure ; trop petit pour conclure, mais elle contredit la rumeur médiatique, et l'auteur appelle à des études épidémiologiques (PMID 41932939, Lerer, NPJ Aging 2026) [?].
+
+Lecture : le signal le plus fort est un seul résultat de survie chez la souris. Même dans la meilleure lecture, il reste sans réplication, sans aveugle, avec une dose répétée mensuelle chez l'animal, schéma qui n'existe pas chez l'humain. Les effets sur les télomères ou la sénescence ne sont mesurés que sur des cellules en culture. À comparer avec les autres leviers du dépôt : [rapamycine](rapamycine.md), [metformine](metformine.md), [NMN et NAD](nmn-et-nad.md), [spermidine](spermidine.md) ; sur les télomères, voir [Télomères](../conditions/telomeres.md).
 
 ## Concentrations étudiées vs concentrations vendues
 Les essais utilisent de la psilocybine pure, standardisée, en une à trois séances de plusieurs heures avec préparation et intégration psychothérapeutique, encadrées par au moins deux thérapeutes. Le **rapport dose-effet** n'est démontré que dans l'essai de phase 2 (dose faible sans effet, dose élevée avec effet). Les produits du marché gris (champignons, truffes, « microdoses », chocolats, gélules) n'ont pas de teneur fiable en psilocybine, pas de contrôle des contaminants, et aucun cadre thérapeutique : les résultats des essais ne s'y appliquent pas [?]. Pas de produit relu pour la fiche (règle 7).
@@ -73,6 +86,7 @@ Les essais utilisent de la psilocybine pure, standardisée, en une à trois séa
 ## Mythes marketing démontés
 - « Plus efficace que les antidépresseurs » : l'effet face au contrôle paraît plus grand, mais le contrôle des essais psilocybine s'améliore bien moins que celui des essais ISRS ou eskétamine ; l'écart peut venir de l'aveugle rompu et de l'attente plutôt que du médicament [A] (PMID 40736734). Aucun essai direct contre un antidépresseur relu.
 - « Un seul trip guérit » : dans l'essai de phase 2, la réponse soutenue à 12 semaines n'est pas démontrée (PMID 36322843) ; les suivis à 12 mois sont des études ouvertes (PMID 35166158).
+- « La psilocybine rallonge la vie / ralentit le vieillissement » (presse après l'étude de Kato 2025) : un résultat chez la souris, non répliqué, non aveugle [C] ; rien chez l'humain [?]. L'hypothèse « télomères » est liée à la dépression, pas démontrée : aucune mesure de télomères après psilocybine chez l'humain relevée [?].
 - « Le micro-dosage booste mentalement » : aucune preuve relue [?].
 - « L'expérience mystique est nécessaire » : débattu (corrélée au bénéfice dans les essais du cancer, non corrélée chez Sloshower).
 
@@ -98,6 +112,11 @@ Aucun : la substance n'est pas autorisée en France et le dépôt ne rédige pas
 - PMID 38359838 — Rosenblat J.D. et al., Med, 2024 — doi:10.1016/j.medj.2024.01.005
 - PMID 27909165 — Griffiths R.R. et al., J Psychopharmacol, 2016 — doi:10.1177/0269881116675513
 - PMID 27909164 — Ross S. et al., J Psychopharmacol, 2016 — doi:10.1177/0269881116675512
+- PMID 40628762 — Kato J. et al., NPJ Aging, 2025 (survie de souris âgées ; texte intégral lu, PMC12238350) — doi:10.1038/s41514-025-00244-x
+- PMID 41105970 — Norouzkhani N. et al., Biochem Cell Biol, 2025 — doi:10.1139/bcb-2025-0250
+- PMID 41932939 — Lerer L., NPJ Aging, 2026 — doi:10.1038/s41514-026-00380-y
+- PMID 36184377 — Am J Geriatr Psychiatry, 2022 (revue) 
+- PMID 39050672, 38583670, 38307424, 42196212 — revues narratives sur psilocybine, démence et vieillissement (résumés lus)
 - PMID 36001306 — Bogenschutz M.P. et al., JAMA Psychiatry, 2022 — doi:10.1001/jamapsychiatry.2022.2096
 - BDPM, fichier des compositions (consulté le 2026-11-06, relevé dans la fiche Dépression)
 
