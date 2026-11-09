@@ -19,6 +19,7 @@
 - [Tendinopathies : vue d'ensemble](../../fiches/conditions/tendinopathies.md)
 - [Achille](../../fiches/conditions/tendinopathie-achilleenne.md) · [Rotulien](../../fiches/conditions/tendinopathie-rotulienne.md) · [Coiffe des rotateurs](../../fiches/conditions/tendinopathie-coiffe-des-rotateurs.md) · [Coude (épicondyle)](../../fiches/conditions/epicondylalgie-laterale.md) · [Fessier](../../fiches/conditions/tendinopathie-gluteale.md) · [Fascia plantaire](../../fiches/conditions/fasciopathie-plantaire.md)
 - [Ischio-jambiers proximaux](../../fiches/conditions/tendinopathie-proximale-ischio-jambiers.md)
+- [Ténosynovites de la main (De Quervain, doigt à ressort)](../../fiches/conditions/de-quervain-et-doigt-a-ressort.md)
 - [Rupture du tendon d'Achille](../../fiches/conditions/rupture-tendon-achille.md)
 - [Tendinite calcifiante de la coiffe](../../fiches/conditions/tendinite-calcifiante-coiffe.md)
 - [Charge lourde-lente (HSR)](../../fiches/actifs/charge-lourde-lente-tendon.md)
