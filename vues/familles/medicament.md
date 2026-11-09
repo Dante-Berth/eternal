@@ -1,8 +1,8 @@
 # Famille : medicament
 
-Molécule pharmaceutique, autorisée ou expérimentale (hors peptides). 44 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Molécule pharmaceutique, autorisée ou expérimentale (hors peptides). 45 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (32)
+## Actifs (33)
 
 - [Acarbose (usage longévité)](../../fiches/actifs/acarbose.md) [B] — coeur-metabolisme, longevite
 - [Acide azélaïque](../../fiches/actifs/acide-azelaique.md) [A] — peau
@@ -15,6 +15,7 @@ Molécule pharmaceutique, autorisée ou expérimentale (hors peptides). 44 fiche
 - [Inhibiteurs de la myostatine et de l'activine (bimagrumab, apitegromab, trévogrumab, follistatine…)](../../fiches/actifs/inhibiteurs-de-la-myostatine-et-de-lactivine.md) [A] — muscle-os, longevite
 - [Inhibiteurs de la pompe à protons (IPP)](../../fiches/actifs/inhibiteurs-pompe-protons-ipp.md) [A] — prevention, muscle-os, cerveau
 - [Inhibiteurs du SGLT2 (empagliflozine, dapagliflozine) hors indication diabète](../../fiches/actifs/sglt2-inhibiteurs.md) [A] — coeur-metabolisme, longevite
+- [Injections (corticoïde, PRP) et ondes de choc pour les tendinopathies : comparaison](../../fiches/actifs/injections-et-ondes-de-choc-tendon.md) [A] — muscle-os
 - [Kétoconazole topique](../../fiches/actifs/ketoconazole.md) [B] — cheveux
 - [Lithium à faible dose (carbonate, orotate)](../../fiches/actifs/lithium-faible-dose.md) [B] — cerveau, sante-mentale
 - [Metformine (usage longévité)](../../fiches/actifs/metformine.md) [C] — coeur-metabolisme, longevite
