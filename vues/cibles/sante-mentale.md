@@ -1,6 +1,6 @@
 # Cible : sante-mentale
 
-Stress, anxiété, humeur, sommeil psychique. 31 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Stress, anxiété, humeur, sommeil psychique. 32 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
 ## Conditions (9)
 
@@ -10,9 +10,9 @@ Stress, anxiété, humeur, sommeil psychique. 31 fiches. Page générée par `py
 
 [Biomarqueur : cortisol (sérique, salivaire, urinaire, réponse au réveil)](../../fiches/biomarqueurs/biomarqueur-cortisol.md) [A] (aussi : hormones-sexualite, coeur-metabolisme)
 
-## Actifs (17)
+## Actifs (18)
 
-**medicament** : [Lithium à faible dose (carbonate, orotate)](../../fiches/actifs/lithium-faible-dose.md) [B] (aussi : cerveau)
+**medicament** : [Lithium à faible dose (carbonate, orotate)](../../fiches/actifs/lithium-faible-dose.md) [B] (aussi : cerveau) · [Psilocybine](../../fiches/actifs/psilocybine.md) [A] (aussi : cerveau)
 
 **complement** : [5-HTP (5-hydroxytryptophane, Griffonia)](../../fiches/actifs/5-htp.md) [B] · [Ashwagandha (Withania somnifera)](../../fiches/actifs/ashwagandha.md) [A] · [Bacopa (Bacopa monnieri, brahmi)](../../fiches/actifs/bacopa.md) [A] (aussi : cerveau) · [Inositol (myo-inositol, D-chiro-inositol)](../../fiches/actifs/inositol.md) [A] (aussi : hormones-sexualite, coeur-metabolisme) · [L-théanine](../../fiches/actifs/l-theanine.md) [A] (aussi : cerveau) · [Magnésium](../../fiches/actifs/magnesium.md) [A] (aussi : muscle-os) · [Mélatonine](../../fiches/actifs/melatonine.md) [A] (aussi : cerveau, cheveux) · [N-acétylcystéine (NAC)](../../fiches/actifs/n-acetylcysteine.md) [A] (aussi : prevention) · [Phosphatidylsérine](../../fiches/actifs/phosphatidylserine.md) [B] (aussi : cerveau) · [Probiotiques](../../fiches/actifs/probiotiques.md) [A] (aussi : prevention) · [Rhodiola (Rhodiola rosea)](../../fiches/actifs/rhodiola.md) [A] (aussi : cerveau)
 

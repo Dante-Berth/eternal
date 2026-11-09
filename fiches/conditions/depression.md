@@ -14,7 +14,7 @@ Périmètre : épisode dépressif caractérisé (EDC) de l'adulte, hors dépress
 ## TL;DR
 - Tous les antidépresseurs battent le placebo (OR de réponse de 1,37 à 2,13 ; 522 essais, 116 477 patients) [A, certitude modérée à très faible] (PMID 29477251), mais l'écart moyen est petit : −1,94 point d'échelle de Hamilton pour les ISRS, sous le seuil de pertinence clinique de 3 points fixé par les auteurs, avec des essais tous à haut risque de biais [A, contesté] (PMID 28178949).
 - Psychothérapie (TCC, activation comportementale) et exercice font au moins jeu égal avec les médicaments dans les comparaisons directes, sur des essais petits ou ouverts [A, faible certitude] (PMID 27717254, 24026850, 38355154).
-- Pour les formes résistantes : eskétamine nasale (remboursée sous conditions strictes, ASMR V), stimulation magnétique transcrânienne (efficace face au placebo en méta-analyse en réseau, non remboursée en France), psilocybine (non autorisée, essais prometteurs mais courts et difficiles à aveugler).
+- Pour les formes résistantes : eskétamine nasale (remboursée sous conditions strictes, ASMR V), stimulation magnétique transcrânienne (efficace face au placebo en méta-analyse en réseau, non remboursée en France), [psilocybine](../actifs/psilocybine.md) (non autorisée, essais prometteurs mais courts et difficiles à aveugler).
 - Compléments : millepertuis efficace en essais mais interactions graves ; EPA, safran, SAMe, probiotiques et vitamine D montrent des signaux de qualité très inégale ; aucun ne remplace un traitement d'une dépression modérée à sévère.
 - Idées suicidaires : 3114 (24 h/24, gratuit), 15 ou 112 en urgence.
 

@@ -1,0 +1,104 @@
+---
+titre: "Psilocybine"
+type: actif
+famille: medicament
+cibles: [sante-mentale, cerveau]
+preuve_globale: A
+statut_fr: non_autorise
+derniere_maj: 2026-11-10
+sources_verifiees: partielle
+---
+# Psilocybine
+
+Périmètre : psilocybine pure ou synthétique, administrée dans un cadre médical d'essai clinique, avec accompagnement psychologique. Champignons « magiques », micro-dosage et marché gris : traités en sécurité et en mythes, sans protocole (règle 7 du dépôt : ni dose, ni mode d'emploi).
+
+## TL;DR
+- **Dépression** : les méta-analyses d'essais randomisés montrent un effet face au contrôle (SMD environ −0,7), mais avec peu d'essais (6 à 9), de petits effectifs, et un aveugle presque impossible à tenir (les participants savent s'ils ont pris la substance) [A, faible à modérée certitude]. L'effet pourrait être surestimé : les groupes contrôle des essais psilocybine s'améliorent beaucoup moins que ceux des essais d'antidépresseurs ou d'eskétamine [A].
+- **Un seul grand essai** en dépression résistante (n = 233, phase 2, financé par l'industriel) : dose élevée efficace à 3 semaines, dose faible non ; pas de réponse soutenue à 12 semaines [B, ECR unique n=233].
+- **Alcool** : un ECR (n = 95) en faveur de la psilocybine contre un placebo actif [B, ECR unique n=95]. Autres indications : preuves minces.
+- **France** : stupéfiant, aucune spécialité autorisée ; accessible seulement dans des essais cliniques. Effets indésirables fréquents mais surtout transitoires (céphalées, nausées, vertiges) ; risque psychiatrique chez les personnes à antécédents (psychose, bipolarité) mal documenté dans ces essais, car exclues.
+
+## Mécanisme
+Prodrogue : transformée en psilocine, agoniste des récepteurs sérotoninergiques 5-HT2A, ce qui produit l'état modifié de conscience [?] (mécanisme non relu contre une source dans cette fiche). Le lien causal entre l'intensité de l'expérience « mystique » et l'effet antidépresseur reste débattu : les ECR du cancer l'associent au bénéfice (PMID 27909164, 27909165), l'étude de Sloshower sur la dépression ne trouve pas de corrélation (PMID 36938991). Le rôle de l'attente du patient (expectancy) et de la psychothérapie associée n'est pas séparable du médicament dans la plupart des essais.
+
+## Preuves par indication (avec tags)
+
+### Dépression caractérisée et résistante
+Méta-analyses (tag commun [A], fort risque de biais d'aveugle) :
+- 6 ECR, dose standard : SMD −1,05 (−1,60 à −0,50), hétérogénéité I² = 75 % ; en retirant les contrôles « liste d'attente » (2 essais en double aveugle) : −0,70 (−1,03 à −0,36) ; réponse RR 2,34, rémission RR 3,38 à 2-3 semaines ; la dose faible n'est pas supérieure au contrôle (PMID 41876058, Kishi 2026).
+- 6 ECR (n = 427) : SMD −0,72 (−0,95 à −0,49) à 1 semaine, réponse RR 3,42, rémission RR 3,66 (PMID 39627679, Menon 2024).
+- 7 études (n = 436) : Hedges g = 0,66 (0,46 à 0,86), tous les essais à risque de biais « modéré », certitude GRADE modérée ; effet plus grand avec des échelles auto-rapportées et chez les personnes ayant déjà pris des psychédéliques, ce qui évoque un biais d'attente (PMID 38692686, Metaxa, BMJ 2024).
+- 9 études (n = 596) : SMD −0,78 (PMID 37844352, Haikazian 2023).
+
+Essais individuels :
+- Phase 2 en dépression résistante, double aveugle : variation du MADRS à 3 semaines −12,0 (25 mg), −7,9 (10 mg), −5,4 (1 mg, contrôle) ; différence 25 mg vs 1 mg −6,6 (−10,2 à −2,9), 10 mg vs 1 mg non significatif ; effets indésirables chez 77 % des participants, idées suicidaires ou auto-agression dans tous les groupes ; pas de réponse soutenue à 12 semaines [B, ECR unique n=233] (PMID 36322843, Goodwin, NEJM 2022 ; financé par COMPASS Pathfinder, plusieurs auteurs affiliés à l'industriel).
+- Johns Hopkins, contrôle liste d'attente, n = 27 : effet important à 4 semaines mais sans aveugle [B, ECR unique n=27] (PMID 33146667, Davis 2021) ; suivi ouvert à 12 mois : réponse 75 %, rémission 58 % chez 24 participants, sans groupe de comparaison à ce stade [B, étude ouverte] (PMID 35166158).
+- Essai à ordre fixe placebo puis psilocybine (n = 19 puis 15) : amélioration après placebo comme après psilocybine, sans différence significative entre les deux [B, essai exploratoire] (PMID 36938991, Sloshower 2023).
+- Dépression résistante complexe, liste d'attente, n = 30 : g = 1,07 sur le MADRS, doses répétées, pas d'événement grave [B, ECR unique n=30] (PMID 38359838, Rosenblat 2024).
+
+Biais de contrôle : sur 17 essais (4 psilocybine, 2 eskétamine, 11 ISRS), le groupe contrôle des essais psilocybine s'améliore moins (changement standardisé 0,50) que celui des essais ISRS (1,00) ou eskétamine (1,12), alors que le groupe actif s'améliore de façon comparable (1,21 contre 1,28 et 1,43) ; les auteurs concluent que l'efficacité de la psilocybine pourrait être surestimée [A] (PMID 40736734, Hieronymus, JAMA Netw Open 2025). Le taux d'abandon est bas (5 % sous psilocybine vs 11 % sous contrôle), très inférieur à celui des ISRS (environ 32-35 %) : possible effet de sélection des participants.
+
+### Détresse liée au cancer (anxiété, dépression)
+Deux ECR croisés à double aveugle : Griffiths (n = 51, dose élevée vs dose très faible) et Ross (n = 29, psilocybine vs niacine), avec effet important et maintenu à 6 mois [B, ECR n=51 et n=29, contrôles faiblement actifs] (PMID 27909165, PMID 27909164). Autres études sur le cancer : non relues.
+
+### Trouble de l'usage d'alcool
+ECR à double aveugle contre diphenhydramine (placebo actif), n = 95 : jours de forte consommation 9,7 % vs 23,6 % sur 32 semaines (différence 13,9 points, IC 3,0-24,7), pas d'événement grave sous psilocybine [B, ECR unique n=95] (PMID 36001306, Bogenschutz, JAMA Psychiatry 2022). Pas de méta-analyse relue ; autres addictions (tabac, etc.) : non recherchées [?].
+
+### Autres usages
+- Anxiété généralisée, TOC, troubles alimentaires, SSPT, cluster headache, démence : non relus dans cette fiche. Une méta-analyse de psychédéliques tous types confondus (126 articles, Hedges g −1,49 pour la psilocybine) mélange études ouvertes et ECR et ne permet pas de conclure [B, hétérogénéité forte] (PMID 38574699, Yao 2024).
+- Micro-dosage : aucun ECR relu dans cette fiche [?]. Voir Mythes marketing.
+- Longévité, cognition du sujet sain, performance : aucune donnée relue [?].
+
+## Concentrations étudiées vs concentrations vendues
+Les essais utilisent de la psilocybine pure, standardisée, en une à trois séances de plusieurs heures avec préparation et intégration psychothérapeutique, encadrées par au moins deux thérapeutes. Le **rapport dose-effet** n'est démontré que dans l'essai de phase 2 (dose faible sans effet, dose élevée avec effet). Les produits du marché gris (champignons, truffes, « microdoses », chocolats, gélules) n'ont pas de teneur fiable en psilocybine, pas de contrôle des contaminants, et aucun cadre thérapeutique : les résultats des essais ne s'y appliquent pas [?]. Pas de produit relu pour la fiche (règle 7).
+
+## Formes disponibles (topique, oral, injectable) et statut de chacune
+| Forme | Statut |
+|---|---|
+| Psilocybine synthétique orale (essais, ex. formulation propriétaire COMPASS) | non autorisée en France, hors essais |
+| Champignons ou truffes « magiques » | stupéfiants en France (classement de la psilocybine, voir ci-dessous) |
+| Micro-dosage | pas de statut distinct ; même interdit |
+| Topique, injectable | aucune forme pertinente |
+
+**Statut réglementaire (France/UE)** : la psilocybine est classée stupéfiant en France ; aucune spécialité à base de psilocybine dans la BDPM (fichier des compositions, consulté le 2026-11-06, relevé de la fiche [Dépression](../conditions/depression.md)). Utilisation dans la dépression uniquement dans des essais cliniques autorisés, selon une réponse ministérielle dont le texte n'a pas été lu en entier (voir fiche dépression). Autorisations hors UE (États-Unis, Australie, Canada, etc.), statut FDA des phases 3, statut sur la liste AMA 2026, convention de 1971 : non consultés [?].
+
+## Sécurité, interactions, incompatibilités
+- **Effets indésirables en essais** : céphalées (RR 2,06 [1,11-3,81] ; RR 1,78 [1,10-2,86] selon les méta-analyses), nausées (RR 10,2 [3,8-27,4], résolutives dans les jours suivants), vertiges (RR 6,52 [1,19-35,87], peu d'essais) [A] (PMID 41876058, PMID 39627679). Événements indésirables toutes causes RR 1,20 (1,01-1,42) (PMID 39627679).
+- **Idées suicidaires, auto-agression** : rapportées dans tous les groupes de dose de la phase 2 (PMID 36322843). Lien causal avec la psilocybine non établi par cet essai ; à surveiller.
+- **Contre-indications probables** (exclusions habituelles des essais) : antécédents de psychose, de bipolarité de type I, de tentative de suicide grave ; les critères d'exclusion de l'ECR sur l'alcool incluent troubles psychiatriques majeurs (PMID 36001306). Les essais excluent précisément ces populations : la sécurité y est inconnue [?]. L'ECR complexe (PMID 38359838) inclut des dépressions bipolaires II sans psychose.
+- **Interactions** : antidépresseurs (ISRS, lithium), antipsychotiques, tramadol : non relus dans cette fiche [?]. Plusieurs essais exigent l'arrêt des antidépresseurs avant la séance : un arrêt non médicalisé comporte ses propres risques.
+- **Cardiovasculaire, HPPD (troubles persistants de la perception), grossesse, abus, conduite** : non relus ; recherche PubMed lancée mais résultats non exploitables [?].
+- **Marché gris** : dosage inconnu, mauvaise espèce de champignon, accident toxique (confusion avec des espèces dangereuses), consommation sans encadrement dans un contexte de fragilité psychique.
+
+## Mythes marketing démontés
+- « Plus efficace que les antidépresseurs » : l'effet face au contrôle paraît plus grand, mais le contrôle des essais psilocybine s'améliore bien moins que celui des essais ISRS ou eskétamine ; l'écart peut venir de l'aveugle rompu et de l'attente plutôt que du médicament [A] (PMID 40736734). Aucun essai direct contre un antidépresseur relu.
+- « Un seul trip guérit » : dans l'essai de phase 2, la réponse soutenue à 12 semaines n'est pas démontrée (PMID 36322843) ; les suivis à 12 mois sont des études ouvertes (PMID 35166158).
+- « Le micro-dosage booste mentalement » : aucune preuve relue [?].
+- « L'expérience mystique est nécessaire » : débattu (corrélée au bénéfice dans les essais du cancer, non corrélée chez Sloshower).
+
+## Produits notables (liens vers /produits)
+Aucun : la substance n'est pas autorisée en France et le dépôt ne rédige pas de fiche produit pour une substance non autorisée.
+
+## Ce qu'un médecin pourrait évaluer, et alternatives autorisées
+- En dépression : antidépresseurs et psychothérapie (voir [Dépression](../conditions/depression.md)), eskétamine nasale en forme résistante, stimulation magnétique transcrânienne, ECT. Inclusion dans un essai clinique autorisé via un psychiatre, à vérifier sur le registre CTIS (non vérifié).
+- Dans l'alcool : voir [Tabac et alcool](../conditions/tabac-et-alcool.md).
+- Un médecin évaluerait avant tout les antécédents psychiatriques, les traitements en cours et le risque suicidaire.
+
+## Sources
+- PMID 41876058 — Kishi T. et al., J Affect Disord, 2026 (méta-analyse de 6 ECR) — doi:10.1016/j.jad.2026.121675
+- PMID 39627679 — Menon V. et al., Acta Psychiatr Scand, 2024 — doi:10.1111/acps.13778
+- PMID 38692686 — Metaxa A.-M. et al., BMJ, 2024 — doi:10.1136/bmj-2023-078084
+- PMID 37844352 — Haikazian S. et al., Psychiatry Res, 2023 — doi:10.1016/j.psychres.2023.115531
+- PMID 38574699 — Yao Y. et al., Psychiatry Res, 2024 — doi:10.1016/j.psychres.2024.115886
+- PMID 40736734 — Hieronymus F. et al., JAMA Netw Open, 2025 — doi:10.1001/jamanetworkopen.2025.24119
+- PMID 36322843 — Goodwin G.M. et al., N Engl J Med, 2022 — doi:10.1056/NEJMoa2206443
+- PMID 33146667 — Davis A.K. et al., JAMA Psychiatry, 2021 — doi:10.1001/jamapsychiatry.2020.3285
+- PMID 35166158 — Gukasyan N. et al., J Psychopharmacol, 2022 — doi:10.1177/02698811211073759
+- PMID 36938991 — Sloshower J. et al., J Psychopharmacol, 2023 — doi:10.1177/02698811231154852
+- PMID 38359838 — Rosenblat J.D. et al., Med, 2024 — doi:10.1016/j.medj.2024.01.005
+- PMID 27909165 — Griffiths R.R. et al., J Psychopharmacol, 2016 — doi:10.1177/0269881116675513
+- PMID 27909164 — Ross S. et al., J Psychopharmacol, 2016 — doi:10.1177/0269881116675512
+- PMID 36001306 — Bogenschutz M.P. et al., JAMA Psychiatry, 2022 — doi:10.1001/jamapsychiatry.2022.2096
+- BDPM, fichier des compositions (consulté le 2026-11-06, relevé dans la fiche Dépression)
+
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
