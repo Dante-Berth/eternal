@@ -1,8 +1,8 @@
 # Famille : comportement
 
-Exercice, sommeil, exposition (froid, chaleur, son…). 34 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Exercice, sommeil, exposition (froid, chaleur, son…). 35 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (34)
+## Actifs (35)
 
 - [Adaptations neurales et force maximale](../../fiches/actifs/adaptations-neurales-et-force-maximale.md) [A] — muscle-os
 - [Athlètes et cognition : que montrent les comparaisons entre sports ?](../../fiches/actifs/athletes-et-cognition-comparaison-des-sports.md) [B] — cerveau, longevite
@@ -36,5 +36,6 @@ Exercice, sommeil, exposition (froid, chaleur, son…). 34 fiches. Page génér�
 - [Système nerveux et vieillissement musculaire (unités motrices, jonction neuromusculaire)](../../fiches/actifs/systeme-nerveux-et-vieillissement-musculaire.md) [B] — muscle-os
 - [Tier list des sports pour la longévité](../../fiches/actifs/tier-list-sports-longevite.md) [B] — muscle-os, coeur-metabolisme, longevite
 - [Types de sports : comparatif](../../fiches/actifs/types-de-sports.md) [A] — muscle-os, coeur-metabolisme, longevite
+- [Volume du tendon d'Achille sous charge : ce que montre la méta-analyse de 2021](../../fiches/actifs/volume-tendon-achille-sous-charge.md) [A] — muscle-os
 - [Zone 2 et entraînement d'endurance](../../fiches/actifs/zone-2-et-endurance.md) [B] — coeur-metabolisme, longevite
 - [Équilibre, mobilité et prévention des chutes](../../fiches/actifs/equilibre-mobilite-et-prevention-chutes.md) [A] — muscle-os
