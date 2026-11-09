@@ -43,6 +43,8 @@ Pas de schéma chiffré : séries, répétitions et charge ne sont pas relus dan
 ## Quand consulter
 Douleur brutale avec claquement, impossibilité de se mettre sur la pointe des pieds, prise récente de fluoroquinolone (signaler au médecin).
 
+Voir aussi : [orthèses et attelles](../actifs/orthese-attelle-achille.md) · [volume sous charge](../actifs/volume-tendon-achille-sous-charge.md) · [rupture aiguë](rupture-tendon-achille.md) · [forme insertionnelle](tendinopathie-insertionnelle-achille.md).
+
 ## Sources
 - Yuan F. et al., *BMC Musculoskelet Disord* 2026. doi:10.1186/s12891-026-09861-3
 - Beyer R. et al., *Am J Sports Med* 2015. doi:10.1177/0363546515584760
