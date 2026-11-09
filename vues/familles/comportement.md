@@ -1,8 +1,8 @@
 # Famille : comportement
 
-Exercice, sommeil, exposition (froid, chaleur, son…). 35 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Exercice, sommeil, exposition (froid, chaleur, son…). 36 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (35)
+## Actifs (36)
 
 - [Adaptations neurales et force maximale](../../fiches/actifs/adaptations-neurales-et-force-maximale.md) [A] — muscle-os
 - [Athlètes et cognition : que montrent les comparaisons entre sports ?](../../fiches/actifs/athletes-et-cognition-comparaison-des-sports.md) [B] — cerveau, longevite
@@ -14,6 +14,7 @@ Exercice, sommeil, exposition (froid, chaleur, son…). 35 fiches. Page génér�
 - [Entraînement moteur-cognitif, coordination et double tâche](../../fiches/actifs/entrainement-moteur-cognitif-et-coordination.md) [A] — cerveau, muscle-os
 - [Entraîner les tendons : charge progressive (excentrique, isométrique, lourd-lent)](../../fiches/actifs/entrainement-des-tendons.md) [A] — muscle-os
 - [Exercice et cognition : intensité, type, volume et autres modérateurs](../../fiches/actifs/exercice-intensite-volume-et-cognition-moderateurs.md) [A] — cerveau, longevite
+- [Exercice nordique (Nordic) pour prévenir les lésions des ischio-jambiers](../../fiches/actifs/nordique-prevention-ischio-jambiers.md) [A] — muscle-os, prevention
 - [Exercice physique](../../fiches/actifs/exercice-physique.md) [A] — muscle-os, coeur-metabolisme, cerveau, longevite
 - [Exercices polyarticulaires (squat, soulevé de terre, développé, tractions, rowing, fentes)](../../fiches/actifs/exercices-polyarticulaires.md) [B] — muscle-os
 - [Exercices pour la coiffe des rotateurs : comparaison en réseau (2025)](../../fiches/actifs/exercices-coiffe-comparaison-reseau.md) [A] — muscle-os
