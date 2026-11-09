@@ -2,7 +2,7 @@
 
 Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-457 fiches dans `fiches/` : 97 conditions, 38 biomarqueurs, 244 actifs, 58 produits, 9 actes, 11 protocoles.
+458 fiches dans `fiches/` : 97 conditions, 38 biomarqueurs, 245 actifs, 58 produits, 9 actes, 11 protocoles.
 
 ## Par cible (système du corps)
 
@@ -10,7 +10,7 @@ Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pa
 - [peau](cibles/peau.md) — peau (67)
 - [cerveau](cibles/cerveau.md) — cognition, neurologie (75)
 - [sante-mentale](cibles/sante-mentale.md) — stress, anxiété, humeur, sommeil psychique (31)
-- [muscle-os](cibles/muscle-os.md) — muscle, os, articulations, récupération (115)
+- [muscle-os](cibles/muscle-os.md) — muscle, os, articulations, récupération (116)
 - [coeur-metabolisme](cibles/coeur-metabolisme.md) — cœur, vaisseaux, lipides, glycémie, poids, foie, rein (147)
 - [hormones-sexualite](cibles/hormones-sexualite.md) — hormones, sexualité, fertilité (29)
 - [sens-bouche](cibles/sens-bouche.md) — vue, audition, dents (15)
@@ -20,7 +20,7 @@ Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pa
 ## Par famille (actifs et produits)
 
 - [medicament](familles/medicament.md) — molécule pharmaceutique, autorisée ou expérimentale (hors peptides) (45)
-- [complement](familles/complement.md) — complément alimentaire ou ingrédient de complément (101)
+- [complement](familles/complement.md) — complément alimentaire ou ingrédient de complément (102)
 - [peptide](familles/peptide.md) — peptide topique ou injectable (40)
 - [cosmetique](familles/cosmetique.md) — actif ou produit cosmétique (24)
 - [alimentation](familles/alimentation.md) — aliment, groupe d'aliments ou régime (57)

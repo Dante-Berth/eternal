@@ -1,8 +1,8 @@
 # Famille : complement
 
-Complément alimentaire ou ingrédient de complément. 101 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Complément alimentaire ou ingrédient de complément. 102 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (76)
+## Actifs (77)
 
 - [5-HTP (5-hydroxytryptophane, Griffonia)](../../fiches/actifs/5-htp.md) [B] — sante-mentale
 - [Acide alpha-lipoïque (ALA)](../../fiches/actifs/acide-alpha-lipoique.md) [A] — coeur-metabolisme, longevite
@@ -25,6 +25,7 @@ Complément alimentaire ou ingrédient de complément. 101 fiches. Page génér�
 - [Citicoline (CDP-choline)](../../fiches/actifs/citicoline.md) [A] — cerveau
 - [Citrulline (L-citrulline et citrulline malate)](../../fiches/actifs/citrulline.md) [A] — muscle-os
 - [Coenzyme Q10 (ubiquinone, ubiquinol)](../../fiches/actifs/coenzyme-q10.md) [A] — coeur-metabolisme, longevite
+- [Collagène hydrolysé et vitamine C avec l'entraînement : effets sur le tendon](../../fiches/actifs/collagene-et-entrainement-tendon.md) [B] — muscle-os
 - [Collagène hydrolysé oral](../../fiches/actifs/collagene-oral.md) [A] — peau, muscle-os
 - [Créatine monohydrate](../../fiches/actifs/creatine.md) [A] — muscle-os, cerveau
 - [Curcumine (curcuma)](../../fiches/actifs/curcumine.md) [A] — muscle-os, coeur-metabolisme, cerveau
