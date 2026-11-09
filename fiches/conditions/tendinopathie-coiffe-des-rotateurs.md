@@ -46,6 +46,8 @@ Pas de schéma chiffré (non relu) [?].
 ## Quand consulter
 Perte de force brutale du bras après chute (rupture), douleur nocturne intense, absence d'amélioration après un programme de charge suivi.
 
+Voir aussi : [exercices, comparaison en réseau 2025](../actifs/exercices-coiffe-comparaison-reseau.md) · [tendinite calcifiante](tendinite-calcifiante-coiffe.md) · [corticoïde vs kinésithérapie](../actifs/corticoide-injection-tendinopathie.md) · [risque cardiovasculaire](risque-cardiovasculaire-tendinopathie.md) · [tabac](tabac-et-tendon.md).
+
 ## Sources
 - Lazzarini S.G. et al., *Br J Sports Med* 2026 (réseau, 89 ECR). doi:10.1136/bjsports-2025-110024
 - Naunton J. et al., *Clin Rehabil* 2020. doi:10.1177/0269215520934147
