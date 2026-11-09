@@ -2,7 +2,7 @@
 
 Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-453 fiches dans `fiches/` : 96 conditions, 38 biomarqueurs, 241 actifs, 58 produits, 9 actes, 11 protocoles.
+454 fiches dans `fiches/` : 96 conditions, 38 biomarqueurs, 242 actifs, 58 produits, 9 actes, 11 protocoles.
 
 ## Par cible (système du corps)
 
@@ -10,7 +10,7 @@ Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pa
 - [peau](cibles/peau.md) — peau (67)
 - [cerveau](cibles/cerveau.md) — cognition, neurologie (75)
 - [sante-mentale](cibles/sante-mentale.md) — stress, anxiété, humeur, sommeil psychique (31)
-- [muscle-os](cibles/muscle-os.md) — muscle, os, articulations, récupération (111)
+- [muscle-os](cibles/muscle-os.md) — muscle, os, articulations, récupération (112)
 - [coeur-metabolisme](cibles/coeur-metabolisme.md) — cœur, vaisseaux, lipides, glycémie, poids, foie, rein (147)
 - [hormones-sexualite](cibles/hormones-sexualite.md) — hormones, sexualité, fertilité (29)
 - [sens-bouche](cibles/sens-bouche.md) — vue, audition, dents (15)
@@ -24,7 +24,7 @@ Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pa
 - [peptide](familles/peptide.md) — peptide topique ou injectable (40)
 - [cosmetique](familles/cosmetique.md) — actif ou produit cosmétique (24)
 - [alimentation](familles/alimentation.md) — aliment, groupe d'aliments ou régime (57)
-- [comportement](familles/comportement.md) — exercice, sommeil, exposition (froid, chaleur, son…) (32)
+- [comportement](familles/comportement.md) — exercice, sommeil, exposition (froid, chaleur, son…) (33)
 - [dispositif](familles/dispositif.md) — dispositif médical (1)
 
 ## Thèmes (pages éditoriales : regroupements, Top 3, fiches transversales)

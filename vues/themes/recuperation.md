@@ -19,6 +19,7 @@
 - [Tendinopathies : vue d'ensemble](../../fiches/conditions/tendinopathies.md)
 - [Achille](../../fiches/conditions/tendinopathie-achilleenne.md) · [Rotulien](../../fiches/conditions/tendinopathie-rotulienne.md) · [Coiffe des rotateurs](../../fiches/conditions/tendinopathie-coiffe-des-rotateurs.md) · [Coude (épicondyle)](../../fiches/conditions/epicondylalgie-laterale.md) · [Fessier](../../fiches/conditions/tendinopathie-gluteale.md) · [Fascia plantaire](../../fiches/conditions/fasciopathie-plantaire.md)
 - [Ischio-jambiers proximaux](../../fiches/conditions/tendinopathie-proximale-ischio-jambiers.md)
+- [Pliométrie et raideur du tendon](../../fiches/actifs/pliometrie-raideur-tendon.md)
 - [Épaule du nageur](../../fiches/conditions/douleur-epaule-nageur.md)
 - [Tendinopathie insertionnelle d'Achille](../../fiches/conditions/tendinopathie-insertionnelle-achille.md)
 - [Douleur de l'aine (adducteurs)](../../fiches/conditions/pubalgie-adducteurs.md)
