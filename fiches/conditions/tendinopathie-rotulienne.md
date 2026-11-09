@@ -40,6 +40,8 @@ Programme chiffré non relu : [?]. L'essai de référence sur l'Achille (12 sema
 ## Quand consulter
 Douleur sous la rotule non améliorée après un programme de charge suivi, gonflement, blocage ou instabilité (autre diagnostic possible).
 
+Voir aussi : [isométrique et douleur (essais croisés)](../actifs/isometrique-rotulien-analgesie.md) · [corticoïde](../actifs/corticoide-injection-tendinopathie.md) · [charge lourde-lente](../actifs/charge-lourde-lente-tendon.md) · [collagène et entraînement](../actifs/collagene-et-entrainement-tendon.md).
+
 ## Sources
 - Bruna-Mejias A. et al., *J Funct Morphol Kinesiol* 2026. doi:10.3390/jfmk11030348
 - Guo N.-Y. et al., *Orthop Surg* 2026. doi:10.1111/os.70408
