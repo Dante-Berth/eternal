@@ -62,6 +62,8 @@ Douleur brutale avec claquement ou perte de force (rupture), douleur nocturne, t
 ## Fiches liées
 [entrainement-des-tendons.md](../actifs/entrainement-des-tendons.md) · [recuperation-musculaire.md](recuperation-musculaire.md) · [arthrose-prevention-et-prise-en-charge.md](arthrose-prevention-et-prise-en-charge.md) · [alimentation-tendons.md](../actifs/alimentation-tendons.md) · [collagene-oral.md](../actifs/collagene-oral.md) · [bpc-157.md](../actifs/bpc-157.md) (peptide non autorisé, pas de données humaines dans cette fiche)
 
+Fiches par tendon, ajoutées : [ischio-jambiers proximaux](tendinopathie-proximale-ischio-jambiers.md) · [tibial postérieur](tendinopathie-tibial-posterieur.md) · [psoas-iliaque](tendinopathie-psoas-iliaque.md) · [insertionnelle d'Achille](tendinopathie-insertionnelle-achille.md) · [tendinite calcifiante](tendinite-calcifiante-coiffe.md) · [rupture d'Achille](rupture-tendon-achille.md) · [De Quervain et doigt à ressort](de-quervain-et-doigt-a-ressort.md) · [adducteurs](pubalgie-adducteurs.md) · [épaule du nageur](douleur-epaule-nageur.md) · [sportifs au-dessus de la tête](epaule-sportifs-overhead-facteurs-risque.md). Facteurs : [tabac](tabac-et-tendon.md) · [risque cardiovasculaire](risque-cardiovasculaire-tendinopathie.md) · [diabète](diabete-et-tendinopathie.md) · [inflammation](inflammation-et-tendinopathie.md).
+
 ## Sources
 - Cooper K. et al., *Health Technol Assess* 2023 (exercice, 555 études). doi:10.3310/TFWS2748
 - Soliman E.F.F. et al., *Clin Ther* 2026 (isométrique). doi:10.1016/j.clinthera.2026.04.027
