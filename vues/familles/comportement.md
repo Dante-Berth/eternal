@@ -1,8 +1,8 @@
 # Famille : comportement
 
-Exercice, sommeil, exposition (froid, chaleur, son…). 33 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Exercice, sommeil, exposition (froid, chaleur, son…). 34 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (33)
+## Actifs (34)
 
 - [Adaptations neurales et force maximale](../../fiches/actifs/adaptations-neurales-et-force-maximale.md) [A] — muscle-os
 - [Athlètes et cognition : que montrent les comparaisons entre sports ?](../../fiches/actifs/athletes-et-cognition-comparaison-des-sports.md) [B] — cerveau, longevite
@@ -16,6 +16,7 @@ Exercice, sommeil, exposition (froid, chaleur, son…). 33 fiches. Page génér�
 - [Exercice et cognition : intensité, type, volume et autres modérateurs](../../fiches/actifs/exercice-intensite-volume-et-cognition-moderateurs.md) [A] — cerveau, longevite
 - [Exercice physique](../../fiches/actifs/exercice-physique.md) [A] — muscle-os, coeur-metabolisme, cerveau, longevite
 - [Exercices polyarticulaires (squat, soulevé de terre, développé, tractions, rowing, fentes)](../../fiches/actifs/exercices-polyarticulaires.md) [B] — muscle-os
+- [Exercices pour la coiffe des rotateurs : comparaison en réseau (2025)](../../fiches/actifs/exercices-coiffe-comparaison-reseau.md) [A] — muscle-os
 - [HIIT, sprint intervals et zone 5 (VO2max)](../../fiches/actifs/hiit-et-zone-5-vo2max.md) [A] — coeur-metabolisme, longevite
 - [Hypertrophie : volume, fréquence, proximité de l'échec, charge, tempo et repos](../../fiches/actifs/hypertrophie-volume-frequence-et-proximite-de-lechec.md) [A] — muscle-os
 - [Immersion en eau froide / cryothérapie](../../fiches/actifs/immersion-froide.md) [A] — muscle-os
