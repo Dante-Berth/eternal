@@ -19,6 +19,7 @@
 - [Tendinopathies : vue d'ensemble](../../fiches/conditions/tendinopathies.md)
 - [Achille](../../fiches/conditions/tendinopathie-achilleenne.md) · [Rotulien](../../fiches/conditions/tendinopathie-rotulienne.md) · [Coiffe des rotateurs](../../fiches/conditions/tendinopathie-coiffe-des-rotateurs.md) · [Coude (épicondyle)](../../fiches/conditions/epicondylalgie-laterale.md) · [Fessier](../../fiches/conditions/tendinopathie-gluteale.md) · [Fascia plantaire](../../fiches/conditions/fasciopathie-plantaire.md)
 - [Ischio-jambiers proximaux](../../fiches/conditions/tendinopathie-proximale-ischio-jambiers.md)
+- [Thérapie manuelle et exercice (coude latéral, Cochrane 2024)](../../fiches/actifs/therapie-manuelle-et-exercice-coude.md)
 - [Risque cardiovasculaire et coiffe](../../fiches/conditions/risque-cardiovasculaire-tendinopathie.md)
 - [Tabac et tendon](../../fiches/conditions/tabac-et-tendon.md)
 - [Épaule des sportifs au-dessus de la tête (facteurs de risque)](../../fiches/conditions/epaule-sportifs-overhead-facteurs-risque.md)

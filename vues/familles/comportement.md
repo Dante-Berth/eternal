@@ -1,8 +1,8 @@
 # Famille : comportement
 
-Exercice, sommeil, exposition (froid, chaleur, son…). 36 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Exercice, sommeil, exposition (froid, chaleur, son…). 37 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (36)
+## Actifs (37)
 
 - [Adaptations neurales et force maximale](../../fiches/actifs/adaptations-neurales-et-force-maximale.md) [A] — muscle-os
 - [Athlètes et cognition : que montrent les comparaisons entre sports ?](../../fiches/actifs/athletes-et-cognition-comparaison-des-sports.md) [B] — cerveau, longevite
@@ -35,6 +35,7 @@ Exercice, sommeil, exposition (froid, chaleur, son…). 36 fiches. Page génér�
 - [Sommeil](../../fiches/actifs/sommeil.md) [B] — cerveau, sante-mentale, coeur-metabolisme
 - [Sommeil et croissance musculaire](../../fiches/actifs/sommeil-recuperation-et-croissance-musculaire.md) [B] — muscle-os
 - [Système nerveux et vieillissement musculaire (unités motrices, jonction neuromusculaire)](../../fiches/actifs/systeme-nerveux-et-vieillissement-musculaire.md) [B] — muscle-os
+- [Thérapie manuelle et exercice pour la douleur du coude latéral (Cochrane 2024)](../../fiches/actifs/therapie-manuelle-et-exercice-coude.md) [A] — muscle-os
 - [Tier list des sports pour la longévité](../../fiches/actifs/tier-list-sports-longevite.md) [B] — muscle-os, coeur-metabolisme, longevite
 - [Types de sports : comparatif](../../fiches/actifs/types-de-sports.md) [A] — muscle-os, coeur-metabolisme, longevite
 - [Volume du tendon d'Achille sous charge : ce que montre la méta-analyse de 2021](../../fiches/actifs/volume-tendon-achille-sous-charge.md) [A] — muscle-os
