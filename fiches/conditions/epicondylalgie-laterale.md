@@ -39,6 +39,8 @@ Surcharge des extenseurs du poignet à leur insertion. Détails histologiques et
 ## Quand consulter
 Douleur de coude avec engourdissements (autre cause), échec d'un programme de charge suivi, métier exposant.
 
+Voir aussi : [thérapie manuelle et exercice (Cochrane 2024)](../actifs/therapie-manuelle-et-exercice-coude.md) · [ondes de choc focalisées, essai 2024](../actifs/ondes-de-choc-focalisees-coude.md).
+
 ## Sources
 - Karanasios S. et al., *Br J Sports Med* 2020. doi:10.1136/bjsports-2020-102525
 - Sharma S. et al., *Shoulder Elbow* 2022. doi:10.1177/17585732221132545
