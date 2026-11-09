@@ -19,6 +19,7 @@
 - [Tendinopathies : vue d'ensemble](../../fiches/conditions/tendinopathies.md)
 - [Achille](../../fiches/conditions/tendinopathie-achilleenne.md) · [Rotulien](../../fiches/conditions/tendinopathie-rotulienne.md) · [Coiffe des rotateurs](../../fiches/conditions/tendinopathie-coiffe-des-rotateurs.md) · [Coude (épicondyle)](../../fiches/conditions/epicondylalgie-laterale.md) · [Fessier](../../fiches/conditions/tendinopathie-gluteale.md) · [Fascia plantaire](../../fiches/conditions/fasciopathie-plantaire.md)
 - [Ischio-jambiers proximaux](../../fiches/conditions/tendinopathie-proximale-ischio-jambiers.md)
+- [Épaule des sportifs au-dessus de la tête (facteurs de risque)](../../fiches/conditions/epaule-sportifs-overhead-facteurs-risque.md)
 - [Orthèses et attelles (Achille)](../../fiches/actifs/orthese-attelle-achille.md)
 - [Exercice nordique (prévention ischio-jambiers)](../../fiches/actifs/nordique-prevention-ischio-jambiers.md)
 - [Volume du tendon d'Achille sous charge](../../fiches/actifs/volume-tendon-achille-sous-charge.md)
