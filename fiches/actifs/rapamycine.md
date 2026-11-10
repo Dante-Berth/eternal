@@ -5,7 +5,7 @@ famille: medicament
 cibles: [longevite]
 preuve_globale: B
 statut_fr: hors_amm
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-10
 sources_verifiees: partielle
 ---
 # Rapamycine (sirolimus)
@@ -23,13 +23,13 @@ Inhibition de mTOR (complexe mTORC1 surtout), voie de croissance/nutriments, li�
 | Indication | Niveau | Donnée |
 |---|---|---|
 | Durée de vie (souris hétérogènes) | [C] | Début à 600 jours : âge au 90e centile de mortalité +14 % (femelles), +9 % (mâles) (PMID 19587680). |
-| Fonction motrice, performance physique (souris) | [C] | Effet protecteur surtout chez la femelle (PMID 41863332) ; amélioration endurance et structure cardiaque selon début précoce ou tardif (PMID 36342748). |
-| Sécurité et marqueurs, sujet sain 48 semaines | [B, ECR unique] | Événements indésirables similaires entre groupes ; masse maigre et douleur améliorées chez les femmes du bras le plus dosé, critère principal nul. Effectif non repris du résumé (PMID 40188830). |
+| Fonction motrice, performance physique (souris) | [C] | Bénéfice plus marqué chez la femelle dans les résultats ; la conclusion de l'article dit l'effet « non spécifique au sexe » : contradiction interne du résumé (PMID 41863332) ; amélioration endurance et structure cardiaque selon début précoce ou tardif (PMID 36342748). |
+| Sécurité et marqueurs, sujet sain 48 semaines | [B, ECR unique] | Événements indésirables similaires entre groupes ; masse maigre et douleur améliorées chez les femmes du bras 10 mg ; bien-être émotionnel et santé générale améliorés dans le bras 5 mg. Ces résultats sont secondaires ou de sous-groupes, et le résumé ne dit pas s'ils sont corrigés pour les comparaisons multiples. Effectif non repris du résumé (PMID 40188830). |
 | Fonction cardiaque/endothéliale, hommes âgés | [B, pilote ouvert n=6] | Amélioration sur IRM cardiaque après 8 semaines ; pas de placebo (PMID 40971115). |
 | Longévité / maladies liées à l'âge chez l'humain | [?] | Aucun essai trouvé. |
 
 ## Concentrations étudiées vs concentrations vendues
-Les produits « longévité » sont souvent préparés en pharmacie (préparations magistrales) ; une étude observationnelle de la même société rapporte une biodisponibilité plus faible et très variable d'une personne à l'autre selon la formulation (PMID 39873920) [B]. Aucune dose n'est indiquée ici : à décider avec un médecin seulement.
+Les produits « longévité » sont souvent préparés en pharmacie (préparations magistrales) ; deux analyses de la même société (un petit essai de biodisponibilité, puis 316 utilisateurs réels) estiment qu'une forme composée donne environ 31 % de la biodisponibilité d'une forme commerciale pour la même dose, avec une grande variabilité d'une personne à l'autre (PMID 39873920) [B]. Aucune dose n'est indiquée ici : à décider avec un médecin seulement.
 
 ## Formes disponibles et statut
 - Sirolimus : médicament sur ordonnance dans le cadre de la transplantation ; autres indications à vérifier en BDPM (non consulté pour cette fiche).
@@ -55,12 +55,12 @@ Si l'objectif est la prévention : bilan cardiovasculaire et métabolique (voir 
 Aucune fiche produit.
 
 ## Sources
-- PMID 19587680 — Harrison DE et al., *Nature* 2009. doi:10.1038/nature08221
-- PMID 40188830 — Moel M et al., *Aging (Albany NY)* 2025 (PEARL). doi:10.18632/aging.206235
-- PMID 40971115 — Moody AJ et al., *GeroScience* 2025. doi:10.1007/s11357-025-01855-8
-- PMID 39873920 — Harinath G et al., *GeroScience* 2025. doi:10.1007/s11357-025-01532-w
-- PMID 41863332 — Singh R et al., *J Gerontol A* (souris UM-HET3).
-- PMID 36342748 — Herrera JJ et al., *J Gerontol A* (acarbose/rapamycine, souris).
+- PMID 19587680 — Harrison DE et al., *Nature* 2009;460:392-5. doi:10.1038/nature08221 (résumé lu : +14 % et +9 % au 90e centile de mortalité).
+- PMID 40188830 — Moel M et al., *Aging (Albany NY)* 2025;17(4):908-936 (PEARL, essai randomisé 48 semaines, auteurs affiliés à AgelessRx). doi:10.18632/aging.206235
+- PMID 40971115 — Moody AJ et al., *GeroScience* 2025;48(3):4121-4137 (pilote ouvert, n = 6). doi:10.1007/s11357-025-01855-8
+- PMID 39873920 — Harinath G et al., *GeroScience* 2025;47(4):5681-5694 (biodisponibilité ; auteurs affiliés à AgelessRx). doi:10.1007/s11357-025-01532-w
+- PMID 41863332 — Singh R et al., *J Gerontol A* 2026;81(6) (UM-HET3, rapamycine alimentaire). doi:10.1093/gerona/glag070
+- PMID 36342748 — Herrera JJ et al., *J Gerontol A* 2023;78(3):397-406 (acarbose et rapamycine, souris). doi:10.1093/gerona/glac221
 - Statut réglementaire (BDPM, ANSM, liste AMA) : non consultés.
 
 Voir aussi : [metformine](metformine.md), [spermidine](spermidine.md), [psilocybine](psilocybine.md).
