@@ -16,7 +16,7 @@ sources_verifiees: partielle
 - Os : hanche et trochanter améliorés chez la femme (SMD hanche −0,5 ; −0,95 à −0,04 selon la convention de l'analyse), **rien chez l'homme** ; les auteurs disent que des essais supplémentaires sont nécessaires [A, faible] (PMID 31237150).
 - Lipides : pas d'effet sur le cholestérol total, le LDL et les triglycérides, **baisse du HDL (−3,1 mg/dL ; −4,9 à −1,3)** [A, 23 articles] (PMID 32675010) : effet défavorable potentiel, sans événements cardiaques mesurés.
 - Cortisol : baisse (−53,6 nmol/L), sans effet sur leptine, adiponectine ni enzymes hépatiques [A, marqueurs] (PMID 34342920).
-- Cognition : revue Cochrane ancienne (4 études) : effets rares et contradictoires, aucune étude chez des personnes démentes [A, ancien, négatif] (PMID 11405958).
+- Cognition : revue Cochrane ancienne (4 études) : effets rares et contradictoires, aucune étude chez des personnes démentes [A, revue ancienne, retirée en 2007, négatif] (PMID 11405958 ; version retirée : PMID 17636627).
 
 ## Mécanisme
 - Précurseur converti en testostérone et œstradiol dans les tissus périphériques : la hausse de testostérone documentée (PMID 33045358) en est le reflet. L'hypothèse « le déclin de la DHEA cause le vieillissement » n'est pas testée par ces essais [?].
@@ -28,7 +28,7 @@ sources_verifiees: partielle
 | Densité osseuse du sujet sain âgé | Hanche et trochanter améliorés chez la femme, pas chez l'homme ; IGF-1 en hausse chez la femme | [A, faible] (PMID 31237150) |
 | Profil lipidique | CT, LDL, TG inchangés ; HDL −3,1 mg/dL (surtout chez la femme) | [A] (PMID 32675010) |
 | Cortisol, leptine, adiponectine, foie | Cortisol −53,6 nmol/L (10 bras) ; autres marqueurs inchangés | [A, marqueurs] (PMID 34342920) |
-| Cognition | 4 études, 3 chez des personnes âgées normales : résultats isolés et contradictoires (mémoire visuelle améliorée chez la femme dans une étude, altérée dans une autre après stress) | [B, ancien] (PMID 11405958) |
+| Cognition | 4 études, 3 chez des personnes âgées normales : résultats isolés et contradictoires (mémoire visuelle améliorée chez la femme dans une étude, altérée dans une autre après stress) | [B, revue ancienne, retirée en 2007] (PMID 11405958 ; version retirée : PMID 17636627) |
 | Réserve ovarienne diminuée (FIV) | Revue de 2025 : testostérone et DHEA augmentent le nombre d'ovocytes recueillis (DHEA : +0,60 ovocyte, 4 études, 418 patientes) ; testostérone associée à plus de naissances vivantes (OR 2,19) ; fertilité sous DHEA : sous avis de spécialiste | [A, faible, auteurs avec liens avec l'industrie de la fertilité] (PMID 39332623) |
 | Atrophie vulvo-vaginale (prastérone vaginale) | Intrarosa listé comme médicament en BDPM (via la fiche désir sexuel) ; indication et données non relues ici | [?] |
 | Longévité, survie, « anti-âge » | Aucun essai de survie ni de vieillissement relu | [?] |
