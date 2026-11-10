@@ -232,4 +232,6 @@ Aucune fiche produit. Préférer, si un médecin l'estime utile, une forme médi
 - Règlement (UE) n° 432/2012, version consolidée, allégations mélatonine (eur-lex.europa.eu), consulté le 2026-10-10.
 - AMA, Liste des interdictions 2026 (texte officiel, copie nsa.gov.cz), consultée le 2026-10-10.
 
+Voir aussi : [sommeil](sommeil.md).
+
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
