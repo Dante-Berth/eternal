@@ -86,4 +86,6 @@ Aucune fiche produit. Voir aussi [NMN et NAD+](nmn-et-nad.md) (même logique « 
 - Décision d'exécution (UE) 2016/1190 du 19 juillet 2016 (trans-resvératrol, nouvel aliment), consultée le 2026-10-06 via extraits de recherche (EUR-Lex, legislation.gov.uk).
 - EFSA Journal 2016;14:4368, « Safety of synthetic trans-resveratrol as a novel food », consulté le 2026-10-06 (liste de résultats).
 
+Voir aussi : [fisetine](fisetine.md).
+
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
