@@ -77,7 +77,7 @@ Indication réelle (dysfonction érectile, symptômes urinaires), antécédents 
 ## Produits notables
 Aucune fiche produit (médicament sur ordonnance).
 
-Voir aussi : [hyperplasie bénigne de la prostate](../conditions/hyperplasie-benigne-prostate.md).
+Voir aussi : [hyperplasie bénigne de la prostate](../conditions/hyperplasie-benigne-prostate.md), [dhea](dhea.md).
 
 ## Sources
 - PMID 42296271 — Salonia A et al., *J Sex Med* 2026 (méta-analyse en réseau, 83 essais, n=6029). doi:10.1093/jsxmed/qdag176
