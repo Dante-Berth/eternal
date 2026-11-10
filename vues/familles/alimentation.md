@@ -1,8 +1,8 @@
 # Famille : alimentation
 
-Aliment, groupe d'aliments ou régime. 57 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Aliment, groupe d'aliments ou régime. 58 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (57)
+## Actifs (58)
 
 - [AGEs alimentaires (produits de glycation avancée) : réduire l'exposition](../../fiches/actifs/ages-glycation-alimentaire.md) [B] — coeur-metabolisme, longevite, prevention
 - [Ail et oignon (Allium)](../../fiches/actifs/ail-et-oignon.md) [A] — coeur-metabolisme, prevention
@@ -36,6 +36,7 @@ Aliment, groupe d'aliments ou régime. 57 fiches. Page générée par `python3 s
 - [Maïs grillé ou frit salé (corn nuts) après le sport](../../fiches/actifs/mais-grille-sale-apres-le-sport.md) [B] — muscle-os, prevention
 - [Millets, sorgho, teff, fonio et maïs](../../fiches/actifs/millets-sorgho-teff-fonio-et-mais.md) [B] — coeur-metabolisme, prevention
 - [Noix et fruits à coque](../../fiches/actifs/noix-et-fruits-a-coque.md) [A] — coeur-metabolisme, cerveau, longevite
+- [Patate douce (Ipomoea batatas)](../../fiches/actifs/patate-douce.md) [B] — coeur-metabolisme, longevite
 - [Poissons gras : oméga-3 alimentaires, mercure et polluants](../../fiches/actifs/poissons-gras-omega-3-et-mercure.md) [B] — coeur-metabolisme, cerveau, prevention
 - [Pomme de terre et frites](../../fiches/actifs/pomme-de-terre-et-frites.md) [B] — coeur-metabolisme, prevention
 - [Prise de masse : surplus calorique, recomposition, protéines et déficit](../../fiches/actifs/prise-de-masse-surplus-calorique-et-recomposition.md) [B] — muscle-os

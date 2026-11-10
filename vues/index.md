@@ -2,7 +2,7 @@
 
 Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-474 fiches dans `fiches/` : 103 conditions, 38 biomarqueurs, 255 actifs, 58 produits, 9 actes, 11 protocoles.
+475 fiches dans `fiches/` : 103 conditions, 38 biomarqueurs, 256 actifs, 58 produits, 9 actes, 11 protocoles.
 
 ## Par cible (système du corps)
 
@@ -11,11 +11,11 @@ Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pa
 - [cerveau](cibles/cerveau.md) — cognition, neurologie (76)
 - [sante-mentale](cibles/sante-mentale.md) — stress, anxiété, humeur, sommeil psychique (32)
 - [muscle-os](cibles/muscle-os.md) — muscle, os, articulations, récupération (131)
-- [coeur-metabolisme](cibles/coeur-metabolisme.md) — cœur, vaisseaux, lipides, glycémie, poids, foie, rein (149)
+- [coeur-metabolisme](cibles/coeur-metabolisme.md) — cœur, vaisseaux, lipides, glycémie, poids, foie, rein (150)
 - [hormones-sexualite](cibles/hormones-sexualite.md) — hormones, sexualité, fertilité (29)
 - [sens-bouche](cibles/sens-bouche.md) — vue, audition, dents (15)
 - [prevention](cibles/prevention.md) — dépistage, vaccins, cancers, risques (155)
-- [longevite](cibles/longevite.md) — vieillissement en général, molécules « anti-âge » (120)
+- [longevite](cibles/longevite.md) — vieillissement en général, molécules « anti-âge » (121)
 
 ## Par famille (actifs et produits)
 
@@ -23,7 +23,7 @@ Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pa
 - [complement](familles/complement.md) — complément alimentaire ou ingrédient de complément (102)
 - [peptide](familles/peptide.md) — peptide topique ou injectable (40)
 - [cosmetique](familles/cosmetique.md) — actif ou produit cosmétique (24)
-- [alimentation](familles/alimentation.md) — aliment, groupe d'aliments ou régime (57)
+- [alimentation](familles/alimentation.md) — aliment, groupe d'aliments ou régime (58)
 - [comportement](familles/comportement.md) — exercice, sommeil, exposition (froid, chaleur, son…) (39)
 - [dispositif](familles/dispositif.md) — dispositif médical (3)
 
