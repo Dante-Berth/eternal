@@ -63,4 +63,6 @@ Aucune fiche produit.
 - PMID 36342748 — Herrera JJ et al., *J Gerontol A* (acarbose/rapamycine, souris).
 - Statut réglementaire (BDPM, ANSM, liste AMA) : non consultés.
 
+Voir aussi : [metformine](metformine.md), [spermidine](spermidine.md), [psilocybine](psilocybine.md).
+
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
