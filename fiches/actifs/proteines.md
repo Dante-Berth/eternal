@@ -81,7 +81,7 @@ Repères d'apport avancés par une revue narrative : 1,0-1,2 g/kg/j chez l'âgé
 - Autres produits récupération : voir /recuperation/produits.
 - Fiches voisines : [vitamine D](vitamine-d.md), [magnésium](magnesium.md), [créatine](creatine.md).
 
-Voir aussi : [sarcopénie](../conditions/sarcopenie.md).
+Voir aussi : [sarcopénie](../conditions/sarcopenie.md), [inhibiteurs-de-la-myostatine-et-de-lactivine](inhibiteurs-de-la-myostatine-et-de-lactivine.md).
 
 ## Sources
 - PMID 28698222 — Morton RW et al., *Br J Sports Med* 2018. doi:10.1136/bjsports-2017-097608
