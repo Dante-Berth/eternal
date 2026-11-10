@@ -75,7 +75,7 @@ Faits réglementaires (consultés le 2026-10-06 ; le catalogue Novel Food en lig
 ## Produits notables
 Aucune fiche produit dans ce repo à ce jour. Voir [mode de vie : exercice physique](exercice-physique.md), seul levier à effet clinique robuste sur la fonction musculaire et mitochondriale. Autres fiches : [urolithine A](urolithine-a.md), [spermidine](spermidine.md), [metformine](metformine.md).
 
-Voir aussi : [mitochondries et vieillissement](../conditions/mitochondries.md).
+Voir aussi : [mitochondries et vieillissement](../conditions/mitochondries.md), [resveratrol](resveratrol.md), [fisetine](fisetine.md).
 
 ## Sources
 - PMID 29599478, Martens CR et al., NR chronique chez adultes d'âge moyen et âgés, 2018 (résumé relu ; pas de chiffre repris).
