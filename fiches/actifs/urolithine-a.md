@@ -65,7 +65,7 @@ Aucune fiche produit dans ce repo à ce jour.
 
 Voir aussi : [mitochondries et vieillissement](../conditions/mitochondries.md).
 
-Voir aussi : [grenade](grenade.md) (source d'ellagitanins, production d'urolithines variable selon le microbiote).
+Voir aussi : [grenade](grenade.md) (source d'ellagitanins, production d'urolithines variable selon le microbiote), [nmn-et-nad](nmn-et-nad.md).
 
 ## Sources
 - PMID 32694802, Andreux PA et al., « The mitophagy activator urolithin A is safe and induces a molecular signature of improved mitochondrial and cellular health in humans », 2019 (résumé relu).
