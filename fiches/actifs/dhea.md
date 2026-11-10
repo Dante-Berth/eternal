@@ -56,7 +56,7 @@ Les méta-analyses regroupent des doses variées, avec un effet hormonal plus fo
 ## Produits notables
 Aucun (statut incertain en France, dopage possible).
 
-Voir aussi : [bilans biologiques](../conditions/bilans-biologiques.md), [ostéoporose et densité osseuse](../conditions/osteoporose-et-densite-osseuse.md), [stress chronique et cortisol](../conditions/stress-chronique-et-cortisol.md).
+Voir aussi : [bilans biologiques](../conditions/bilans-biologiques.md), [ostéoporose et densité osseuse](../conditions/osteoporose-et-densite-osseuse.md), [stress chronique et cortisol](../conditions/stress-chronique-et-cortisol.md), [traitement-hormonal-menopause](traitement-hormonal-menopause.md), [tadalafil](tadalafil.md).
 
 Fiches « examen » liées : [dosage du DHEA-S](../biomarqueurs/biomarqueur-igf1-dhea-s.md)
 
