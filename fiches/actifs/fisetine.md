@@ -71,4 +71,6 @@ Aucune fiche produit dans ce dépôt. Voir [quercétine (sénolytique avec dasat
 - PMID 42633989, Tavenier et al., protocole d'un essai à faible dose, Basic Clin Pharmacol Toxicol 2026 (résumé relu ; protocole, sans résultats).
 - Réglementaire : arrêté du 26 septembre 2016 ; règlement (UE) 2017/2470 consolidé 2026-08-10 ; Liste AMA 2026 ; consultés le 2026-10-14.
 
+Voir aussi : [resveratrol](resveratrol.md), [nmn-et-nad](nmn-et-nad.md), [psilocybine](psilocybine.md).
+
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
