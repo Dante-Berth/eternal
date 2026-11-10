@@ -93,4 +93,6 @@ Aucune fiche produit dans ce repo. Voir aussi [urolithine A](urolithine-a.md), [
 - Règlement d'exécution (UE) 2020/443 (spécifications de l'extrait de germe de blé riche en spermidine), copie legislation.gov.uk du texte adopté, consulté le 2026-10-06.
 - NutraIngredients, « Longevity ingredients under the EU regulatory spotlight », 2026-02-02, consulté le 2026-10-06 (source secondaire, plafond de 6 mg/j).
 
+Voir aussi : [rapamycine](rapamycine.md).
+
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
