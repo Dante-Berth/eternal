@@ -74,4 +74,6 @@ Aucune fiche produit (médicament sur ordonnance).
 - PMID 31794067 — Madsen KS et al., « Metformin for prevention or delay of type 2 diabetes mellitus », Cochrane Database Syst Rev 2019 (comparaison metformine vs acarbose). doi:10.1002/14651858.CD008558.pub2
 - Statut réglementaire (BDPM, ANSM, liste AMA) : non consultés, à vérifier.
 
+Voir aussi : [metformine](metformine.md), [semaglutide-et-glp1](semaglutide-et-glp1.md).
+
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
