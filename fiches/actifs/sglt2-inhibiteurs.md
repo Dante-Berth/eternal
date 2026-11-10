@@ -73,4 +73,6 @@ Aucune fiche produit (médicaments sur ordonnance).
 - PMID 39556629 — revue, « Diabetic Ketoacidosis: Evaluation and Treatment », Am Fam Physician 2024.
 - Statut réglementaire (BDPM par molécule, ANSM, liste AMA) : non consultés, à vérifier.
 
+Voir aussi : [metformine](metformine.md), [semaglutide-et-glp1](semaglutide-et-glp1.md).
+
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
