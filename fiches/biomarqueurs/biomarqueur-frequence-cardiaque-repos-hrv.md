@@ -15,7 +15,7 @@ sources_verifiees: partielle
 Fiche « mesure ». Elle porte sur deux chiffres que les montres affichent en continu. La fréquence de repos a des associations pronostiques solides en population ; la HRV n'a, dans les sources lues, aucune plage de référence ni aucun seuil pour l'adulte sain. Le seuil de risque trouvé concerne les patients après infarctus.
 
 ## TL;DR
-- Chaque tranche de 10 battements/min de fréquence de repos en plus est associée à +17 % de mortalité toutes causes (RR 1,17, IC 1,14–1,19) et +15 % de maladie cardiovasculaire (RR 1,15) [B, méta-analyse de 87 études de cohortes, forte hétérogénéité] (PMID 28552551). Association, pas essai : aucune étude retrouvée ne montre qu'abaisser sa fréquence de repos réduit les événements chez le sujet sain [?].
+- Chaque tranche de 10 battements/min de fréquence de repos en plus est associée à +17 % de mortalité toutes causes (RR 1,17, IC 1,14–1,19) et +15 % de maladie cardiovasculaire (RR 1,15) [B, méta-analyse de 87 études de cohortes, forte hétérogénéité] (PMID 28552551). Association, pas essai. Chez le coronarien stable, une revue narrative conclut que l'effet d'une baisse pharmacologique de la fréquence (bêtabloquant hors insuffisance cardiaque ou post-infarctus, ivabradine) sur la survie est « faible au mieux », bien qu'une fréquence physiologiquement basse soit associée à une meilleure survie (PMID 30676481) [B, revue narrative, patients coronariens]. Chez le sujet sain, aucun essai de ce type n'est cité (je n'en cite aucun).
 - Par catégories : au-dessus de 80 battements/min, maladie coronaire RR 1,30 et maladies non cardiovasculaires RR 1,57, contre moins de 60 [B, méta-analyse de 45 cohortes] (PMID 27551034).
 - HRV : pas de valeur de référence adulte sain fiable dans les sources lues. La revue de 44 études (21 438 sujets) trouve de grandes variations entre individus et des méthodes disparates, et appelle à de nouvelles données de population [B, revue systématique] (PMID 20663071).
 - Le seul seuil pronostique retrouvé vient de patients : après infarctus, un SDNN de 24 h < 50 ms contre > 100 ms multiplie par 5,3 le risque de décès [B, cohorte n=808] (PMID 3812275). Ne s'applique pas à une montre ni à un sujet sain.
@@ -72,11 +72,11 @@ Limites : tous ces résultats viennent de cohortes. La FCR reflète le tonus aut
 
 ## Qui, quand, comment (fréquence, remboursement)
 - FCR : pouls ou tensiomètre (la HAS demande de relever la FC pendant la mesure de la tension, fiche mémo 2016, voir [biomarqueur tension artérielle](biomarqueur-tension-arterielle.md)).
-- HRV médicale : analyse d'un Holter ou d'un ECG de longue durée par un cardiologue. Remboursement et indications en France : sites officiels (ameli, CCAM) non consultés ; la recherche du 2026-11-11 n'a donné que des sites tiers (comparateurs de mutuelles) pour la cotation Holter, non retenus comme source [?].
+- HRV médicale : analyse d'un Holter ou d'un ECG de longue durée par un cardiologue. Le Holter ECG est l'acte CCAM DEQP005, tarif conventionnel 77,01 € (annexe 24 de la convention médicale, évolution 2024-2026, ameli.fr, PDF lu, consulté le 2026-11-11) ; conditions de remboursement et indications : non relevées dans cette annexe [?].
 - Pour un suivi personnel : même heure, même posture, même appareil, plusieurs jours de suite ; la tendance sur quelques semaines compte plus qu'une valeur.
 
 ## Statut réglementaire (France/UE)
-- Mesure par ECG ou Holter : acte médical, cotation non consultée [?].
+- Mesure par ECG ou Holter : acte médical, inscrit à la CCAM (Holter ECG : DEQP005, 77,01 €, ameli.fr, annexe 24 de la convention médicale 2024-2026, consulté le 2026-11-11).
 - Montres, bagues, ceintures : produits grand public, bien-être ou dispositif médical selon la revendication ; certaines fonctions (ECG, détection de fibrillation) peuvent être des dispositifs médicaux. Statut des marques non consulté [?].
 - Aucune recommandation officielle (HAS, ESC) sur la HRV d'une montre retrouvée [?].
 
@@ -105,6 +105,8 @@ Limites : tous ces résultats viennent de cohortes. La FCR reflète le tonus aut
 - Montre signalant un rythme irrégulier : voir [fibrillation atriale et montres](../conditions/depistage-fibrillation-atriale-montres-connectees.md).
 
 ## Sources
+- PMID 30676481, Tanna, Messerli, Bangalore, J Hypertens 2019, doi:10.1097/HJH.0000000000002041 (résumé relu).
+- Ameli, annexe 24 de la convention médicale, tarifs CCAM 2024-2026 (PDF lu, ligne DEQP005, consulté le 2026-11-11).
 - PMID 28552551, Aune et al., Nutr Metab Cardiovasc Dis 2017, doi:10.1016/j.numecd.2017.04.004 (résumé relu).
 - PMID 27551034, Zhang et al., CMAJ 2016, doi:10.1503/cmaj.160050 (résumé relu).
 - PMID 26629022, Li et al., Int J Clin Exp Med 2015 (résumé relu).
