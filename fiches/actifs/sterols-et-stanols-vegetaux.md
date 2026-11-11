@@ -36,8 +36,8 @@ Sur le LDL-C, l'effet est comparable à celui de l'[avoine](avoine-et-beta-gluca
 ## Concentrations étudiées vs concentrations vendues
 - Effet ≥ 0,2 mmol/L dès 0,5-1 g/j de stérols/stanols (PMID 42275989). Dose moyenne dans la méta-analyse sur les caroténoïdes : 2,5 g/j (PMID 27591863).
 - Revue de 2009 (en hongrois, résumé relu) : 2 à 3 g/j baissent le LDL-C d'environ 7-11 % ; au-delà de 3 g/j, pas de baisse supplémentaire ; l'auteur note qu'aucun effet délétère n'est décrit jusqu'à 8,6 g/j (PMID 19258244) [A, revue narrative ancienne]. Une revue de 2005 donne environ 10 % de baisse à 2 g/j (PMID 16596801).
-- Allégation européenne (EFSA 2012 : ~3 g/j, ~11 %, plateau en 2-3 semaines) : opinion EFSA inaccessible (HTTP 403 le 2026-11-11), chiffres connus seulement par des résumés secondaires ; texte du règlement UE de l'allégation non obtenu (EUR-Lex vide le 2026-11-11) [?]. Teneurs des produits français : non recherchées [?].
-- Teneur des produits vendus en France et prix : non recherchés [?].
+- Allégation européenne (EFSA 2012 : ~3 g/j, ~11 %, plateau en 2-3 semaines) : opinion EFSA inaccessible (HTTP 403 le 2026-11-11), chiffres connus seulement par des résumés secondaires ; texte du règlement UE de l'allégation non obtenu (EUR-Lex vide le 2026-11-11) [?]. Teneurs et prix des produits vendus en France : recherche web du 2026-11-11, seuls des détaillants allemands et néerlandais ressortent (marge de la gamme Becel pro.activ), aucun prix français exploitable : non retenu [?].
+- Teneur des produits vendus en France et prix : voir la note ci-dessus, non retrouvés pour la France [?].
 
 ## Formes disponibles et statut
 - Aliments enrichis (margarines, produits laitiers frais, sauces) : environ 4 % de parts de marché dans chacun de ces trois secteurs, consommés par environ 3 % des adultes (INCA 2, 2006-2007) (ANSES, publié le 2014-06-25, consulté le 2026-11-11).
@@ -58,7 +58,7 @@ Sur le LDL-C, l'effet est comparable à celui de l'[avoine](avoine-et-beta-gluca
 - « Sans inconvénient » : baisse des caroténoïdes sanguins et hausse des phytostérols plasmatiques, conséquences à long terme non mesurées.
 
 ## Produits notables
-Aucun produit analysé dans le dépôt : non recherché [?].
+Aucun produit analysé dans le dépôt : recherche web du 2026-11-11 sans prix français exploitable [?].
 
 Voir aussi : [LDL-C, cholestérol total et HDL-C](../biomarqueurs/biomarqueur-ldl-cholesterol-total-hdl.md) · [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md) · [graisses saturées et remplacement](graisses-saturees-et-remplacement.md) · [avoine](avoine-et-beta-glucanes.md) · [psyllium](psyllium-et-fibres-solubles.md) · [noix](noix-et-fruits-a-coque.md) · [régime méditerranéen](regime-mediterraneen.md).
 
