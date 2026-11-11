@@ -5,7 +5,7 @@ famille: comportement
 cibles: [muscle-os]
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-11-07
+derniere_maj: 2026-11-11
 sources_verifiees: partielle
 ---
 # Exercices polyarticulaires (squat, soulevé de terre, développé, tractions, rowing, fentes)
@@ -13,7 +13,7 @@ sources_verifiees: partielle
 « Les polyarticulaires sont supérieurs aux isolations et aux machines » : **non démontré par comparaison directe** dans les sources trouvées. Ce qui est établi : la force progresse de façon spécifique à l'exercice pratiqué, et machines et poids libres donnent la même hypertrophie et la même force « en direct ». L'intérêt des polyarticulaires est donc surtout pratique (efficacité en temps, transfert à des gestes de la vie courante), pas démontré comme supérieur. Cadre général : [entrainement-en-resistance.md](entrainement-en-resistance.md), [adaptations-neurales-et-force-maximale.md](adaptations-neurales-et-force-maximale.md), [types-de-sports.md](types-de-sports.md), [equilibre-mobilite-et-prevention-chutes.md](equilibre-mobilite-et-prevention-chutes.md).
 
 ## TL;DR
-- **Polyarticulaire vs isolation** (hypertrophie, force, composition corporelle, os, fonction) : une seule RCT comparant directement les deux (53 femmes actives, 8 semaines) ; elle ne mesure pas l'hypertrophie ni la composition corporelle [B, ECR unique n=53]. Hypertrophie et composition : comparaison en ECR ou méta-analyse non trouvée [?].
+- **Polyarticulaire vs isolation** (hypertrophie, force, composition corporelle, os, fonction) : une seule RCT comparant directement les deux (53 femmes actives, 8 semaines) ; elle ne mesure pas l'hypertrophie ni la composition corporelle [B, ECR unique n=53]. Hypertrophie : revue de 23 études (Gentil 2017) et petits ECR (n=20 à 30) : ajouter de l'isolation à du polyarticulaire n'apporte pas de gain d'hypertrophie des membres supérieurs ; chez la femme entraînée, l'isolation seule fait moins gagner en épaisseur du fessier, du quadriceps et du pectoral que le polyarticulaire [B, petits ECR, revue]. Méta-analyse en ECR sur la composition corporelle : non trouvée [?].
 - **Poids libres vs machines** : 13 études, 1016 adultes de 18-60 ans ; la force sur test en poids libres progresse plus avec les poids libres (SMD -0,210 ; IC -0,391 à -0,029), mais pas de différence de force dynamique, isométrique, de saut ni d'hypertrophie en comparaison directe [A, 13 études, adultes <60 ans].
 - **Spécificité** : 43 études, 1660 participants ; la force dynamique entraînée progresse de SMD 0,98 contre 0,42 pour la force isométrique non entraînée [A]. On devient bon à ce qu'on pratique : s'entraîner à se lever d'une chaise ou à soulever du sol transfère mieux qu'une machine d'extension de jambe, une RCT (53 femmes) compare directement entraînement multi-articulaire (presse) et mono-articulaire (extension, kickback) : chacun progresse surtout sur les exercices entraînés [B, ECR unique n=53]. Le transfert au lever de chaise n'a pas été testé [?].
 - **Seniors sarcopéniques** : l'entraînement de résistance améliore la force de préhension, la vitesse de marche, l'extension du genou, le TUG et le 5 sit-to-stand (24 ECR, 951 pers.) mais les gains n'atteignent pas les seuils de différence minimale cliniquement importante [A, gain statistique ≠ gain clinique].
@@ -21,7 +21,7 @@ sources_verifiees: partielle
 - **Mythe « le squat abîme les genoux »** : aucune donnée trouvée montrant que le squat chargé cause l'arthrose chez le sujet sain [?] ; les charges articulaires existent et dépendent de la technique [B, biomécanique, modélisation].
 
 ## Mécanisme
-Un polyarticulaire sollicite plusieurs articulations et groupes musculaires dans le même mouvement (squat : hanche, genou, cheville ; soulevé de terre : chaîne postérieure ; développé : pectoraux, deltoïdes, triceps ; tractions et rowing : dos, biceps ; fentes : fessiers, quadriceps, équilibre). Le bénéfice plausible : plus de masse musculaire par série, coordination et transfert vers des gestes de la vie courante. Cette plausibilité n'a pas été confirmée par des ECR comparatifs trouvés [?]. La spécificité de la force aux mouvements entraînés est elle documentée [A].
+Un polyarticulaire sollicite plusieurs articulations et groupes musculaires dans le même mouvement (squat : hanche, genou, cheville ; soulevé de terre : chaîne postérieure ; développé : pectoraux, deltoïdes, triceps ; tractions et rowing : dos, biceps ; fentes : fessiers, quadriceps, équilibre). Le bénéfice plausible : plus de masse musculaire par série, coordination et transfert vers des gestes de la vie courante. Cette plausibilité n'est pas confirmée pour l'hypertrophie : voir « Hypertrophie : polyarticulaire vs isolation » [B]. La spécificité de la force aux mouvements entraînés est elle documentée [A].
 
 ## Preuves par indication
 
@@ -45,6 +45,9 @@ Cohorte SHARE, 16 149 adultes diabétiques ≥50 ans, 28 pays : par rapport à l
 ### Os
 Méta-analyse de 8 ECR (n=379 femmes) : l'entraînement à haute intensité, avec impact ou en force a un effet petit mais significatif au col du fémur (0,47) et au rachis lombaire (0,36) chez les femmes ménopausées, pas avant la ménopause ; effets petits, limites méthodologiques ; mélange de types d'entraînement (DOI 10.1097/GME.0000000000002839) [A, 8 ECR, petits effets]. Le squat ou le soulevé de terre isolés comme déterminant : non isolé [?].
 
+### Hypertrophie : polyarticulaire vs isolation
+Recherche PubMed du 2026-11-11 (« single-joint multi-joint hypertrophy »). Revue de 23 études (Gentil 2017) : à long terme, pas de différence de taille ou de force des membres supérieurs entre isolation et polyarticulaire, et pas de bénéfice supplémentaire à ajouter de l'isolation [B, revue narrative]. ECR n=20, hommes entraînés, 8 semaines : mêmes gains de 1RM et de circonférence avec ou sans isolation (circonférence du bras +1,72 % vs +1,45 %) [B, ECR n=20]. ECR n=20, hommes non entraînés, 8 semaines : gains de 10RM comparables, circonférence du bras un peu plus élevée avec isolation (+5,2 % vs +4,0 %) [B, ECR n=20]. ECR n=30, femmes entraînées, 6 mois : le polyarticulaire (seul ou combiné) augmente plus l'épaisseur du fessier, du quadriceps et du grand pectoral que l'isolation seule ; l'isolation sert pour la flexion du genou [B, ECR n=30]. Conclusion : polyarticulaire suffisant pour l'essentiel, isolation utile pour un muscle précis ; échantillons petits, durées courtes.
+
 ### Composition corporelle
 Comparaison polyarticulaires vs isolations sur la masse grasse ou maigre : non trouvée [?]. Chez les hommes sous privation androgénique, la résistance préserve la masse maigre (+3,22 kg, IC 0,69-5,75) (DOI 10.1002/jcsm.70290) [A, population spécifique, hétérogène].
 
@@ -62,7 +65,7 @@ Modèle musculosquelettique (10 hommes jeunes sains) : appui de la main à 12 % 
 ## Mythes marketing démontés
 - **« Le squat abîme les genoux »** : une revue de portée (15 études, 3 ECR, 5 cohortes, 1 cas) ne retrouve un effet négatif du squat profond sur le genou que dans 1 étude, un cas isolé ; les 14 autres n'en montrent pas chez des sujets entraînés, à technique correcte [B, revue de portée]. Les forces fémoro-patellaires sont élevées (environ 4 fois le poids du corps en squat sans charge additionnelle, modèle sur 10 jeunes) [B], donc la technique et la progressivité comptent. Avec arthrose ou douleur antérieure du genou : avis kiné.
 - **« Les machines ne servent à rien »** : en comparaison directe, force et hypertrophie sont comparables aux poids libres chez l'adulte <60 ans [A]. Les machines sont utiles en sécurité, en isolation d'un muscle déficient, chez le débutant [?] (non testé en ECR ici).
-- **« Seuls les polyarticulaires construisent du muscle »** : pas de comparaison directe trouvée [?].
+- **« Seuls les polyarticulaires construisent du muscle »** : faux : l'isolation seule augmente aussi l'épaisseur musculaire, mais moins pour fessier, quadriceps et pectoral que le polyarticulaire chez 30 femmes entraînées en 6 mois [B, ECR n=30].
 - **« Le soulevé de terre abîme le dos »** : en lombalgie chronique, les programmes de chaîne postérieure ne sont pas plus à risque d'événements indésirables que l'exercice général [A, bord de la significativité] ; absence de données sur le soulevé de terre lourd en population générale [?].
 - **« Les surfaces instables rendent plus fonctionnel »** : pas de gain de force ni de lever de chaise vs stable chez le senior [A].
 - **« Tractions = indispensables »** : aucune donnée comparative trouvée sur les tractions [?].
@@ -72,7 +75,7 @@ Modèle musculosquelettique (10 hommes jeunes sains) : appui de la main à 12 % 
 - **Lombaire** : douleur aiguë, sciatique, hernie symptomatique : avis médical avant soulevé de terre ou squat chargé.
 - **Genou** : douleur fémoro-patellaire, instabilité, post-chirurgie : kiné.
 - **Épaule** : douleur lors du développé ou des tractions : ne pas forcer ; consultation si persistante [?].
-- **Cardiovasculaire** : manœuvre de Valsalva et pics tensionnels sur séries lourdes ; hypertension non contrôlée, anévrisme, cardiopathie : avis médical [?, non sourcé dans cette recherche].
+- **Cardiovasculaire** : manœuvre de Valsalva et pics tensionnels sur séries lourdes ; hypertension non contrôlée, anévrisme, cardiopathie : avis médical [?, non sourcé dans cette recherche]. Pressions mesurées sous Valsalva (revue de 16 études) : pression intra-abdominale la plus haute au squat (> 200 mmHg), puis soulevé de terre, rowing assis et presse (161-176 mmHg), la plus basse au développé couché (79 ± 44 mmHg) ; les auteurs déconseillent squat et soulevé de terre lourds sans adaptation progressive [B, revue de mesures physiologiques ; ces pressions ne sont pas des événements cliniques].
 - **Ostéoporose** : flexions de rachis chargées à éviter sans avis (voir [types-de-sports.md](types-de-sports.md)).
 - **Grossesse, chirurgie récente, anticoagulants** : avis médical.
 
@@ -80,7 +83,7 @@ Modèle musculosquelettique (10 hommes jeunes sains) : appui de la main à 12 % 
 Douleur thoracique, syncope, essoufflement anormal ; douleur lombaire irradiante, faiblesse ou engourdissement d'une jambe ; douleur de genou ou d'épaule persistante plus de quelques semaines ; plus de 40-50 ans avec facteurs de risque cardiovasculaire avant des séries lourdes ; ostéoporose connue.
 
 ## Sources
-Références vérifiées contre leur résumé via PubMed (2026-10-06) :
+Références vérifiées contre leur résumé via PubMed (2026-10-06 et 2026-11-11) :
 - Haugen M.E. et al., *BMC Sports Sci Med Rehabil* 2023 (poids libres vs machines). doi:10.1186/s13102-023-00713-4
 - Saeterbakken A.H. et al., *Sports Med* 2025 (spécificité de l'entraînement). doi:10.1007/s40279-025-02225-2
 - Ralston G.W. et al., *Sports Med Open* 2018 (fréquence). doi:10.1186/s40798-018-0149-9
@@ -94,6 +97,11 @@ Références vérifiées contre leur résumé via PubMed (2026-10-06) :
 - Takeshita Y. et al., *J Biomech* 2025 (squat, forces articulaires). doi:10.1016/j.jbiomech.2025.112814
 - Stien N. et al., *PLoS One* 2020 (single- vs multi-joint, femmes actives, RCT). doi:10.1371/journal.pone.0233540
 - Rojas-Jaramillo A. et al., *Front Sports Act Living* 2024 (squat profond et genou, revue de portée). doi:10.3389/fspor.2024.1477796
+- Gentil P. et al., *Sports Med* 2017 (isolation vs polyarticulaire, revue). doi:10.1007/s40279-016-0627-5
+- de França H.S. et al., *Appl Physiol Nutr Metab* 2015 (hommes entraînés). doi:10.1139/apnm-2015-0109
+- Barbalho M. et al., *Eur J Transl Myol* 2018 (hommes non entraînés). doi:10.4081/ejtm.2018.7827
+- Barbalho M. et al., *Int J Sports Med* 2021 (femmes entraînées). doi:10.1055/a-1121-7736
+- Blazek D. et al., *Biol Sport* 2019 (Valsalva, pressions). doi:10.5114/biolsport.2019.88759
 - Jain C. et al., *Phys Sportsmed* 2026 (fractures d'haltérophilie pédiatriques). doi:10.1080/00913847.2026.2626767
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
