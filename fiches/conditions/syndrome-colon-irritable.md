@@ -4,7 +4,7 @@ type: condition
 cibles: [prevention, sante-mentale]
 preuve_globale: A
 statut_fr: non_applicable
-derniere_maj: 2026-11-06
+derniere_maj: 2026-11-11
 sources_verifiees: partielle
 ---
 # Syndrome du côlon irritable (SII)
@@ -19,7 +19,7 @@ sources_verifiees: partielle
 - Aucun de ces leviers n'a une certitude élevée : la plupart des essais ne sont pas à faible risque de biais et la publication sélective est suspectée (PMID 41077057, PMID 42362221).
 
 ## Mécanismes
-Interaction intestin-cerveau perturbée (sensibilité viscérale, motricité, microbiote, facteurs psychologiques) : cadre posé par les recommandations britanniques (PMID 33903147). Poids relatif de chaque mécanisme : [?] non détaillé ici.
+Interaction intestin-cerveau perturbée (sensibilité viscérale, motricité, microbiote, facteurs psychologiques) : cadre posé par les recommandations britanniques (PMID 33903147). Revue de 2026 : pas de biomarqueur définitif ; mécanismes périphériques (infection digestive, microbiote, hypersensibilité viscérale, perméabilité, inflammation muqueuse de bas grade, motricité, sérotonine, acides biliaires) et centraux (santé psychique, traitement central de la douleur) agissant de façon intégrée ; seuls certains sont mesurables (acides biliaires, transit colique accéléré, comorbidité psychologique) (PMID 42462748). Poids relatif de chaque mécanisme non chiffré par la revue.
 
 ## Traitements classés par niveau de preuve
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
@@ -49,7 +49,7 @@ Pas de protocole de dosage détaillé ici ; ordre logique d'après l'état des p
 ## Mythes marketing démontés
 - « Probiotique qui guérit le côlon irritable » : amélioration possible pour certaines souches, jamais guérison ; certitude faible à très faible (PMID 37541528) [A, faible certitude].
 - « Les nutriments naturels soulagent le SII » : la revue parapluie de 58 méta-analyses (175 essais) conclut que les effets des interventions nutritionnelles sont surtout petits, de certitude faible à très faible, hors probiotiques et régime pauvre en FODMAP (PMID 39110917).
-- « Test d'intolérance alimentaire par IgG pour guider le régime » : [?] non recherché dans cette fiche.
+- « Test d'intolérance alimentaire par IgG pour guider le régime » : seule étude trouvée (PubMed, 2026-11-11), série chinoise de 35 patients SII-D sans groupe témoin : amélioration des symptômes après 12 semaines d'exclusion des aliments à IgG positifs, mais IgG positifs chez 15 % des témoins sains et aucun essai contrôlé ; l'étude ne peut pas distinguer l'effet de l'exclusion d'un effet placebo ou d'un simple régime restreint [B, série de cas non contrôlée] (PMID 22429360). Pas de recommandation retrouvée en faveur de ce test.
 - Association de menthe poivrée et carvi (Menthacarin) : les essais poolés concernent la dyspepsie fonctionnelle, pas le SII ; l'étude est du fabricant (affiliations Schwabe) (PMID 36502789).
 
 ## Ce que peu de gens savent (sourcé uniquement)
@@ -59,21 +59,25 @@ Pas de protocole de dosage détaillé ici ; ordre logique d'après l'état des p
 
 ## Statut réglementaire
 - Antidépresseurs, antispasmodiques sur ordonnance : médicaments ; indication SII exacte et remboursement [?] non consultés (BDPM non interrogée pour cette fiche).
-- Huile de menthe poivrée : l'EMA a une monographie de plante médicinale (indication : spasmes digestifs mineurs, flatulences et douleurs abdominales, notamment dans le SII ; formes gastro-résistantes, cures de 3 mois maximum) ; doses et âge minimal varient selon les versions lues (EMA, 2026-11-06 via recherche). Grossesse et enfant : non trouvés [?].
-- Huile de menthe poivrée en gélules et probiotiques : vendus en France comme compléments alimentaires ou médicaments à base de plantes selon le produit ; statut précis [?] non consulté (BDPM/DGCCRF).
+- Huile de menthe poivrée : en France, Colpermin 187 mg gélule gastro-résistante est un médicament à base de plantes sans ordonnance, non remboursé, prix libre, indiqué dans le soulagement des spasmes, flatulences et douleurs abdominales « notamment dans le SII », dès 8 ans (BDPM, consulté le 2026-11-11). L'EMA a une monographie de plante médicinale (indication : spasmes digestifs mineurs, flatulences et douleurs abdominales, notamment dans le SII ; formes gastro-résistantes, cures de 3 mois maximum) ; doses et âge minimal varient selon les versions lues (EMA, 2026-11-06 via recherche). Enfant : ECR néerlandais (228 enfants 8-18 ans, SII ou douleur abdominale fonctionnelle) : huile de menthe poivrée 44,0 % de succès vs placebo 37,3 % (OR 1,33 ; IC 97,5 % 0,58-3,09), non supérieure au placebo, événements indésirables bénins [B, ECR unique n=228] (PMID 41610933). Grossesse : déconseillée pour le médicament Colpermin (BDPM, consulté le 2026-11-11).
+- Huile de menthe poivrée en gélules et probiotiques : vendus en France comme compléments alimentaires ou médicaments à base de plantes selon le produit ; statut précis selon le produit : non consulté pour les compléments (DGCCRF) ; pour le médicament Colpermin 187 mg, voir ci-dessus.
 - Psyllium : voir [psyllium-et-fibres-solubles](../actifs/psyllium-et-fibres-solubles.md) (laxatif de lest, BDPM consultée le 2026-10-14 dans cette fiche).
 
 ## Sécurité, populations à risque
-- Menthe poivrée : événements indésirables plus fréquents que le placebo (RR 1,57 ; 1,04-2,37) ; le critère « reflux gastro-œsophagien » figure parmi ceux analysés, détails non lus dans le résumé (PMID 35942669). Interactions, grossesse, enfants : [?] non trouvés dans la monographie EMA lue via recherche (2026-11-06).
-- Probiotiques : pas de sur-risque d'événements indésirables dans 55 essais, mais populations immunodéprimées non étudiées ici [?] (PMID 37541528).
+- Menthe poivrée : événements indésirables plus fréquents que le placebo (RR 1,57 ; 1,04-2,37) ; le critère « reflux gastro-œsophagien » figure parmi ceux analysés, détails non lus dans le résumé (PMID 35942669). Colpermin 187 mg (BDPM, consulté le 2026-11-11) : contre-indiqué en cas d'allergie à l'arachide ou au soja (huile d'arachide), de maladie du foie, cholangite, calculs biliaires ou achlorhydrie, et avant 8 ans ; grossesse déconseillée, allaitement exclu ; aucune étude d'interaction, mais à prendre à au moins 2 h d'un antiacide, anti-H2 ou IPP (l'enrobage gastro-résistant se dissout trop tôt). Pour l'enfant, voir l'ECR ci-dessus.
+- Probiotiques : pas de sur-risque d'événements indésirables dans 55 essais (plus de 7 000 patients) ; la méta-analyse recrute des adultes avec SII et ne traite pas les personnes immunodéprimées, pour lesquelles la sécurité n'est pas établie ici (PMID 37541528).
 - Psyllium : eau suffisante, contre-indications du RCP (occlusion, sténose, MICI) : voir sa fiche.
-- Régime pauvre en FODMAP : à éviter sans avis chez les personnes à risque de trouble du comportement alimentaire [?] non sourcé ici ; voir sa fiche.
+- Régime pauvre en FODMAP : à discuter avec un diététicien chez les personnes à risque de trouble du comportement alimentaire : coupe transversale de 74 patients éduqués au low-FODMAP il y a 7,1 ans en moyenne : comportements alimentaires à risque chez 38 % (ARFID 24 %, orthorexie 21 %), prédits par la détresse psychique et la sévérité des symptômes, pas par le régime ni par le temps écoulé ; aucun trouble alimentaire nouveau ni aggravé [B, coupe transversale, sans témoin] (PMID 42712718) ; voir sa fiche.
 
 ## Quand consulter
 - Avant tout autodiagnostic : le diagnostic de SII suppose l'élimination d'autres causes. Signes d'alarme qui excluent le diagnostic de SII posé seul et justifient une exploration : saignement rectal, perte de poids inexpliquée et involontaire, anémie, masse abdominale ou rectale, antécédent familial de cancer colorectal ou d'ovaire, marqueurs inflammatoires élevés, début tardif (NICE CG61, lu via recherche le 2026-11-06 : seuil d'âge de 60 ans, et changement persistant du transit chez les plus de 60 ans ; le seuil de 50 ans précédemment écrit ici n'a pas été retrouvé). Diarrhée nocturne et antécédent de MICI : non retrouvés dans cette source [?]. L'âge de début du dépistage organisé relève de la fiche dédiée : voir [depistage-cancer-colorectal](depistage-cancer-colorectal.md).
 - Douleur persistante malgré les mesures de base : médecin ou gastro-entérologue.
 
 ## Sources
+- PMID 42462748 — Nasser Y et al., *Lancet Gastroenterol Hepatol* 2026. Pathophysiology of IBS. doi:10.1016/S2468-1253(26)00148-2 (résumé relu).
+- PMID 22429360 — Guo H et al., *J Int Med Res* 2012. IgG alimentaires et SII-D. doi:10.1177/147323001204000121 (résumé relu).
+- PMID 42712718 — Silva H et al., *JGH Open* 2026. Comportements alimentaires après éducation low-FODMAP. doi:10.1002/jgh3.70467 (résumé relu).
+- PMID 41610933 — Vermeijden NK et al., *Clin Gastroenterol Hepatol* 2026. Menthe poivrée et SII pédiatrique. doi:10.1016/j.cgh.2026.01.014 (résumé relu).
 - PMID 34376515 — Black C.J. et al., *Gut* 2022. Efficacy of a low FODMAP diet in irritable bowel syndrome: systematic review and network meta-analysis. doi:10.1136/gutjnl-2021-325214 (déjà citée dans regime-low-fodmap, titre et auteur revérifiés par eutils ; chiffres repris de cette fiche)
 - PMID 39110917 — Zeraattalab-Motlagh S. et al., *Nutr Rev* 2025. Nutritional interventions in adult patients with IBS: umbrella review. doi:10.1093/nutrit/nuae107
 - PMID 35942669 — Ingrosso M.R. et al., *Aliment Pharmacol Ther* 2022. Peppermint oil in IBS: systematic review and meta-analysis. doi:10.1111/apt.17179
