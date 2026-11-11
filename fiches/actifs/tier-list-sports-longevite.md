@@ -5,17 +5,17 @@ famille: comportement
 cibles: [muscle-os, coeur-metabolisme, longevite]
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-11
 sources_verifiees: partielle
 ---
 # Tier list des sports pour la longévité
 
-**Tier list multi-métriques : un tier par métrique, puis une synthèse par sport qui est éditoriale (pondérations choisies et justifiées plus bas), pas un résultat mesuré.** Aucun essai ne compare des sports sur la survie. Les cohortes de mortalité par sport sont au mieux [B] (association, pas causalité) ; seuls les ECR et méta-analyses d'ECR portent [A], et ils portent sur des *modalités* (résistance, aérobie, HIIT, tai-chi…), pas sur des sports. Chiffres repris des fiches liées ([types-de-sports.md](types-de-sports.md), [entrainement-en-resistance.md](entrainement-en-resistance.md), [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md), [natation.md](natation.md), [rameur-aviron.md](rameur-aviron.md), [equilibre-mobilite-et-prevention-chutes.md](equilibre-mobilite-et-prevention-chutes.md), [pas-quotidiens-et-neat.md](pas-quotidiens-et-neat.md)) ou relus contre leur résumé PubMed dans cette passe. Case sans donnée trouvée : [?]. Cette tier list éclaire le choix du sport pour les leviers cardio-respiratoire, marche et chutes classés dans [maximiser l'espérance de vie](../protocoles/maximiser-esperance-de-vie.md).
+**Tier list multi-métriques : un tier par métrique, puis une synthèse par sport qui est éditoriale (pondérations choisies et justifiées plus bas), pas un résultat mesuré.** Aucun essai ne compare des sports sur la survie. Les cohortes de mortalité par sport sont au mieux [B] (association, pas causalité) ; seuls les ECR et méta-analyses d'ECR portent [A], et ils portent sur des *modalités* (résistance, aérobie, HIIT, tai-chi…), pas sur des sports. Chiffres repris des fiches liées ([types-de-sports.md](types-de-sports.md), [entrainement-en-resistance.md](entrainement-en-resistance.md), [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md), [natation.md](natation.md), [rameur-aviron.md](rameur-aviron.md), [equilibre-mobilite-et-prevention-chutes.md](equilibre-mobilite-et-prevention-chutes.md), [pas-quotidiens-et-neat.md](pas-quotidiens-et-neat.md)) ou relus contre leur résumé PubMed dans cette passe. Case sans donnée trouvée : [?] (recherches PubMed complémentaires du 2026-11-11 sur raquette, escalade, sports de combat, aviron, force par la danse et le yoga : aucune méta-analyse ou cohorte exploitable). Cette tier list éclaire le choix du sport pour les leviers cardio-respiratoire, marche et chutes classés dans [maximiser l'espérance de vie](../protocoles/maximiser-esperance-de-vie.md).
 
 ## TL;DR
 - **Musculation** : seul sport en tête sur la synthèse (score 59/100) ; S sur la force (SMD 0,65 ; 41 ECR) [A, forte hétérogénéité] (PMID 42570706), A sur l'os et la cognition en MCI, mais mortalité seulement [B] (PMID 35228201).
-- **Course et natation** (A), puis HIIT, vélo, marche rapide, tai-chi, golf (B) : les écarts de score (40-49) ne sont pas interprétables comme une hiérarchie.
-- **Raquette** : meilleure mortalité en cohortes (HR 0,84 et 0,53) [B] mais presque aucune autre métrique documentée ; **escalade, sports de combat, rameur, yoga** : données insuffisantes [?].
+- **Natation, course, tai-chi** (A), puis HIIT, danse, vélo, marche rapide, golf (B) : les écarts de score (39-49) ne sont pas interprétables comme une hiérarchie ; tai-chi (46) et danse (43) ont gagné des points en relecture grâce à deux sources indirectes (VO2max en réadaptation coronarienne ; mortalité cardiovasculaire seule).
+- **Raquette** : meilleure mortalité en cohortes (HR 0,84 et 0,53) [B] mais presque aucune autre métrique documentée ; **escalade, sports de combat, rameur** : données insuffisantes [?] ; **yoga** : tier C (23/100) avec un équilibre B, une DMO sans effet et un signal de mortalité exploratoire.
 - Aucun tier S sur la mortalité : il n'existe aucun ECR de mortalité par sport.
 - Selon les pondérations, le classement change (voir sensibilité) : en « survie seule », course et HIIT passent devant ; en « fonction > survie », tai-chi remonte.
 - Le gros gain est sédentaire vers un peu actif ; le sport tenu des années domine tout classement (adhérence : presque entièrement [?]).
@@ -42,12 +42,12 @@ Colonnes : Mort. = mortalité toutes causes ; VO2 = cardio-respiratoire ; Force 
 | HIIT | B | S | C | ? | ? | ? | A | B | ? | 41 | 70 % | **B** |
 | Vélo | A | B | C | C | ? | B | B | ? | ? | 40 | 80 % | **B** |
 | Marche rapide | A | ? | C | ? | B | B | B | A | ? | 39 | 70 % | **B** |
-| Tai-chi | C | ? | C | A | S | A | A | ? | ? | 39 | 75 % | **B** |
+| Tai-chi | C | B | C | A | S | A | A | ? | ? | 46 | 90 % | **A** |
 | Golf | B | C | B | B | B | ? | B | ? | ? | 39 | 85 % | **B** |
 | Football | C | A | ? | B | ? | ? | A | B | ? | 33 | 65 % | **C** |
-| Danse | ? | B | ? | B | A | B | B | ? | B | 30 | 55 % | **C** |
+| Danse | B | B | ? | B | A | B | B | ? | B | 43 | 80 % | **B** |
 | Raquette | A | ? | ? | ? | ? | ? | ? | ? | ? | 19 | 25 % | **?** |
-| Yoga | B | ? | ? | ? | ? | ? | C | ? | ? | 15 | 35 % | **?** |
+| Yoga | B | ? | ? | C | B | ? | C | ? | ? | 23 | 55 % | **C** |
 | Rameur | ? | B | ? | ? | ? | B | ? | B | ? | 13 | 25 % | **?** |
 | Sports de combat | ? | ? | C | ? | C | C | ? | C | ? | 9 | 35 % | **?** |
 | Escalade | ? | ? | ? | ? | ? | ? | ? | C | ? | 1 | 5 % | **?** |
@@ -72,10 +72,10 @@ Le détail (effet, tag, PMID) de chaque cellule est dans les sections ci-dessous
 Principe : **survie (mortalité + VO2max = 40) ≥ fonction (force + os + équilibre = 35)**, car mourir ou non l'emporte sur la fonction à preuve égale ; l'écart est volontairement faible parce que la survie ne repose que sur des cohortes [B] alors que la fonction repose sur des ECR [A]. Le reste (25) pour les critères intermédiaires et la praticabilité.
 
 **Sensibilité** (6 premiers, score /100) :
-- Poids égaux (1/9 chacun) : musculation 56, tai-chi 42, natation 39, course 39, marche 36, danse 36.
-- Fonction > survie (mortalité 10, VO2 10, force 20, os 15, équilibre 20) : musculation 61, tai-chi 50, natation 44, golf 40, danse 38, course 36.
-- Survie seule (mortalité 60, VO2 40) : course 75, HIIT 70, vélo 65, natation 65, raquette 45, musculation 45.
-Seule constante : la musculation est en tête dès que la fonction compte ; elle n'est que 5e-6e sur la survie seule. Sur la survie seule, la course et le HIIT dominent, mais le HIIT par un seul critère (VO2max).
+- Poids égaux (1/9 chacun) : musculation 56, tai-chi 47, danse 42, natation 39, course 39, marche 36.
+- Fonction > survie (mortalité 10, VO2 10, force 20, os 15, équilibre 20) : musculation 61, tai-chi 55, natation 44, danse 42, golf 40, course 36.
+- Survie seule (mortalité 60, VO2 40) : course 75, HIIT 70, vélo 65, natation 65, danse 50, raquette 45.
+Seule constante : la musculation est en tête dès que la fonction compte ; elle n'est que 6e-7e sur la survie seule (45, à égalité avec la raquette). Sur la survie seule, la course et le HIIT dominent, mais le HIIT par un seul critère (VO2max).
 
 ## Détail par métrique
 
@@ -94,7 +94,7 @@ Seule constante : la musculation est en tête dès que la fonction compte ; elle
 | Football | non significatif dans la cohorte britannique (PMID 27895075) | [B] | C |
 | Tai-chi | HR 0,89 (0,72-1,09), non significatif après ajustement (cohorte de Singapour) (PMID 35380607) | [B] | C |
 | Rameur | olympiens français SMR 0,58 : élite sélectionnée, non transférable (PMID 25402483) | [B, biais massif] | ? |
-| Danse | pas de cohorte isolant la danse ; la catégorie « aérobic » (HR 0,93 et 0,73) n'est pas la danse (PMID 36001316, PMID 27895075) | [?] | ? |
+| Danse | 11 cohortes britanniques poolées (48 390 adultes ≥ 40 ans, 1 714 décès cardiovasculaires) : danse d'intensité modérée HR 0,54 (0,34-0,87) pour la mortalité cardiovasculaire, danse légère sans association ; critère cardiovasculaire, non toutes causes, d'où tier plafonné à B ; la catégorie « aérobic » des cohortes NIH-AARP et britannique (HR 0,93 et 0,73) n'est pas la danse (PMID 26944521, PMID 36001316, PMID 27895075) | [B, mortalité cardiovasculaire seule] | B |
 | Escalade, sports de combat | aucune cohorte de mortalité trouvée | [?] | ? |
 
 ### 2. Cardio-respiratoire (VO2max)
@@ -106,7 +106,8 @@ Seule constante : la musculation est en tête dès que la fonction compte ; elle
 | Vélo, natation, rameur | endurance continue, mitochondries +23 % et gain de VO2max similaires à HIIT/SIT à fréquence égale (PMID 39390310) : modalité générique, non spécifique du sport | [A, transposé] | B |
 | Danse | danse « plaza » : capacité vitale SMD 0,76 chez femmes ≥ 45 ans ; VO2max non mesuré dans le résumé (PMID 40988663) | [B] | B |
 | Golf | effets cardiovasculaires « mixtes » (PMID 35932428) | [B] | C |
-| Musculation, marche rapide, raquette, tai-chi, yoga, escalade, combat | pas d'essai ou de méta-analyse de VO2max chez le sujet sain trouvé dans cette passe (résistance : seule une méta-analyse en cardiologie, hors population cible) | [?] | ? |
+| Tai-chi | maladie coronarienne : méta-analyse de 5 études (2 ECR, 3 non randomisées, 291 patients), VO2max +4,71 (3,58-5,84) mL/kg/min vs exercice d'intensité faible à modérée, non significativement différent de l'exercice intense (−1,10 ; −2,46 à 0,26) ; GRADE bas, biais de sélection et de détection élevés ; population de patients, non transposable à un sujet sain (PMID 29354065) | [B, indirect, faible certitude] | B |
+| Musculation, marche rapide, raquette, yoga, escalade, combat | pas d'essai ou de méta-analyse de VO2max chez le sujet sain trouvé dans cette passe (résistance : seule une méta-analyse en cardiologie, hors population cible) | [?] | ? |
 
 ### 3. Force et masse musculaire
 | Sport | Effet | Preuve | Tier |
@@ -131,7 +132,8 @@ Seule constante : la musculation est en tête dès que la fonction compte ; elle
 | Golf | caddies : DMO améliorée ; golfeurs : peu clair (PMID 35932428) | [B] | B |
 | Vélo | 9 études sur 10 sur le cyclisme professionnel : DMO basse (PMID 27476628) ; vélo de loisir non transposable | [B] | C |
 | Natation | 18 études : pas d'effet positif sur la masse osseuse (PMID 27476628) | [B] | C |
-| Marche rapide, rameur, raquette, HIIT, yoga, escalade, combat | DMO non trouvée pour ces sports (rameur : charge osseuse directe faible par raisonnement, non testé) | [?] | ? |
+| Yoga | Pilates et yoga ensemble, femmes de 45 à 78 ans (11 études, 591 participantes) : effet sur la DMO non significatif, 0,07 (−0,05 à 0,19) vs contrôle ; mélange avec Pilates, études non toutes randomisées (PMID 33961670) ; revue de 18 ECR : effets sur la DMO inconclusifs, seulement 3 ECR (PMID 39607489) | [A, non significatif] | C |
+| Marche rapide, rameur, raquette, HIIT, escalade, combat | DMO non trouvée pour ces sports (rameur : charge osseuse directe faible par raisonnement, non testé) | [?] | ? |
 
 ### 5. Équilibre et chutes
 | Sport | Effet | Preuve | Tier |
@@ -143,7 +145,8 @@ Seule constante : la musculation est en tête dès que la fonction compte ; elle
 | Natation | exercice aquatique ≥ 60 ans : équilibre ES 1,16, I² > 90 % (PMID 42603704) ; entraînement aquatique, non démontré supérieur | [A, transposé] | B |
 | Golf | golfeurs : équilibre amélioré (PMID 35932428) | [B] | B |
 | Arts martiaux (≥ 60 ans) | témoins physiquement actifs meilleurs sur l'équilibre ; certitude faible (PMID 41253097) | [A, faible certitude] | C |
-| Course, vélo, rameur, raquette, football, HIIT, yoga, escalade | équilibre/chutes non trouvés par sport | [?] | ? |
+| Yoga | ≥ 60 ans, 6 ECR (307 participants) : équilibre Hedges g = 0,40 (0,15-0,65), mobilité g = 0,50 (0,06-0,95, 3 essais) ; effet sur les chutes non établi (PMID 26707903) ; une revue de 18 ECR (1 408 participants, sujets sains) conclut aussi à une amélioration de l'équilibre (PMID 39607489) | [A, petit effet, peu d'essais] | B |
+| Course, vélo, rameur, raquette, football, HIIT, escalade | équilibre/chutes non trouvés par sport | [?] | ? |
 
 ### 6. Cognition
 | Sport | Effet | Preuve | Tier |
@@ -193,7 +196,8 @@ Seule constante : la musculation est en tête dès que la fonction compte ; elle
 - **Musculation en S** : seule à cumuler plusieurs tiers élevés directs (force S, os A, cognition A) ; sa limite est qu'elle n'a ni ECR de mortalité ni VO2max documenté. Le test de se relever du sol et la préhension ne remplacent pas ces données (voir [exercices-polyarticulaires.md](exercices-polyarticulaires.md)).
 - **Natation devant la course** : artefact probable. La natation obtient des B « transposés » (aquatique, aérobie générique) sur plusieurs colonnes ; le score n'a pas de pouvoir de discrimination à 1 point près (49 vs 48).
 - **HIIT en B malgré le VO2max en S** : le HIIT n'a de preuve forte que sur une métrique et reste [B] non significatif sur la mortalité (ECR unique).
-- **Tai-chi remonte** si la fonction pèse davantage : S équilibre, A os, cognition, cardio-méta.
+- **Tai-chi en A** : S équilibre, A os, cognition, cardio-méta, et B sur le VO2max (réadaptation coronarienne seulement, faible certitude) ; il monte encore si la fonction pèse davantage (55 en « fonction > survie ») mais reste C sur la mortalité (non significatif) et ? sur l'adhérence.
+- **Danse en B** : le seul signal de mortalité est cardiovasculaire (11 cohortes britanniques, danse modérée HR 0,54) ; ses autres cases sont B à A, sans donnée de force.
 - **Raquette en « ? »** : la meilleure mortalité en cohortes (HR 0,53-0,84) ne suffit pas quand toutes les autres colonnes sont vides ; le lien social est confondu avec l'effet du sport.
 - **Rameur** : le tier B sur VO2max et cognition est transposé d'une modalité générique ; aucune donnée spécifique chez le pratiquant ordinaire (voir [rameur-aviron.md](rameur-aviron.md)).
 
@@ -237,6 +241,8 @@ Voir les fiches liées et le tableau de blessures ci-dessus. Avis médical avant
 - PMID 38804050 et PMID 42596793 : rameur (voir [rameur-aviron.md](rameur-aviron.md)) ; PMID 25402483 : rameurs olympiques français.
 - PMID 42571063 : triade de l'athlète en danse (voir [types-de-sports.md](types-de-sports.md)).
 - PMID 37465973 : exercices de groupe (danse thaïlandaise), Australas J Ageing 2023.
+- PMID 26707903 : Youkhana S et al., yoga et équilibre ≥ 60 ans, Age Ageing 2016, [DOI](https://doi.org/10.1093/ageing/afv175) ; PMID 33961670 : Fernández-Rodríguez R et al., Pilates, yoga et DMO, PLoS One 2021, [DOI](https://doi.org/10.1371/journal.pone.0251391) ; PMID 39607489 : Bajaj P et al., yoga, équilibre, chutes et os, Osteoporos Int 2025, [DOI](https://doi.org/10.1007/s00198-024-07307-x).
+- PMID 26944521 : Merom D et al., danse et mortalité cardiovasculaire, 11 cohortes britanniques, Am J Prev Med 2016, [DOI](https://doi.org/10.1016/j.amepre.2016.01.004) ; PMID 29354065 : Yang YL et al., tai-chi et capacité cardio-respiratoire en réadaptation coronarienne, Front Physiol 2017, [DOI](https://doi.org/10.3389/fphys.2017.01091).
 
 Voir aussi : [athletes-et-cognition-comparaison-des-sports.md](athletes-et-cognition-comparaison-des-sports.md), [myokines.md](myokines.md), [entrainement-concurrent-et-periodisation.md](entrainement-concurrent-et-periodisation.md), [entrainement-de-puissance-et-vitesse.md](entrainement-de-puissance-et-vitesse.md).
 
