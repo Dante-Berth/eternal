@@ -87,7 +87,7 @@ Aucune fiche produit dans ce repo. Voir aussi [urolithine A](urolithine-a.md), [
 - PMID 27841876, Eisenberg T et al., « Cardioprotection and lifespan extension by the natural polyamine spermidine », Nat Med, 2016 (résumé relu).
 - PMID 19801973, Eisenberg T et al., « Induction of autophagy by spermidine promotes longevity », Nat Cell Biol, 2009 (résumé relu).
 - PMID 42858321, Schwarz C et al., analyse IRM exploratoire de SmartAge, Aging Dis, 2026 (résumé relu).
-- AMA, Liste des interdictions 2026 (PDF, consulté le 2026-11-11).
+- AMA, Liste des interdictions 2026 (PDF, consulté le 2026-11-11 ; texte lu dans une copie PDF hébergée par un site tiers (le site wada-ama.org était inaccessible aux outils automatisés), non officielle : statut à confirmer sur wada-ama.org).
 - PMID 39594533, Félix J et al., « Human Supplementation with AM3, Spermidine, and Hesperidin Enhances Immune Function, Decreases Biological Age... », Antioxidants, 2024 (résumé relu ; mélange, dose de spermidine 0,6 mg/j, non retenu comme preuve pour la spermidine seule, voir Mythes marketing).
 - PMID 41720867, Grant AD et al., « A novel fasting mimetic (Mimio)... », Scientific Reports, 2026, et PMID 39549554, Rhodes CH et al., Nutrition Research, 2024 (mélange spermidine + nicotinamide + PEA + OEA, résumés relus, non retenus comme preuve pour la spermidine seule).
 - Recherche élargie sans résultat humain retenu : microbiote intestinal (requêtes PubMed 2024-2026 « spermidine gut microbiome/microbiota » : uniquement revues mécanistiques, PMID 42495772 et 38300741 consultés, aucun essai d'intervention humaine identifié).

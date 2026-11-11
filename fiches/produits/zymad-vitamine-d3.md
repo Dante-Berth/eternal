@@ -26,7 +26,7 @@ Vitamine D3 remboursable (2,91 € le flacon de 10 ml, soit environ 0,8 €/mois
 Composition : BDPM (fiche 63902334) et recherche web sur la même base, consultées le 2026-10-06. Détail de la vitamine D : [vitamine D](../actifs/vitamine-d.md).
 
 ## Statut réglementaire
-Médicament, titulaire Viatris Medical, AMM du 24 mars 2000, remboursé à 65 %, prix 2,91 € honoraire inclus (1,89 € + 1,02 €) ; RCP mis à jour le 28 novembre 2024 ; indication : traitement et/ou prévention de la carence en vitamine D (BDPM, consulté le 2026-10-06). La liste (I/II/ordonnance) n'apparaît pas dans l'extrait lu : la spécialité sœur à 50 000 UI en ampoule est en liste II [?] ; statut d'ordonnance de ce flacon non confirmé. Statut AMA non vérifié [?].
+Médicament, titulaire Viatris Medical, AMM du 24 mars 2000, remboursé à 65 %, prix 2,91 € honoraire inclus (1,89 € + 1,02 €) ; RCP mis à jour le 28 novembre 2024 ; indication : traitement et/ou prévention de la carence en vitamine D (BDPM, consulté le 2026-10-06). Revérifié le 2026-11-11 dans les fichiers ouverts BDPM : aucune condition de prescription ou de délivrance n'est inscrite pour ce CIS (fichier CIS_CPD), ce qui rejoint le RCP « non soumis à prescription » ; la présentation (flacon de 10 ml) reste remboursable à 65 %, prix 2,91 € dont 1,89 € de prix et 1,02 € d'honoraire (fichier CIS_CIP) : les deux faits ne se contredisent pas. Pour mémoire, l'extrait lu auparavant ne montrait pas la liste : la spécialité sœur à 50 000 UI en ampoule est en liste II [?] ; statut d'ordonnance de ce flacon non confirmé. Statut AMA non vérifié [?].
 
 ## Ce que dit la marque vs ce que disent les études
 | Posologie / usage courant | Les études |

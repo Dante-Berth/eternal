@@ -105,7 +105,7 @@ Fatigue intense avec perte de poids, antécédent d'atteinte hypophysaire ou de 
 - PMID 25356808 — Katznelson L et al., Acromegaly: an Endocrine Society clinical practice guideline. *J Clin Endocrinol Metab* 2014 (résumé relu)
 - PMID 29522147 — Martin KA et al., Hirsutism in premenopausal women: Endocrine Society guideline. *J Clin Endocrinol Metab* 2018 (résumé relu)
 - PMID 38977173 — Frederiksen H et al., Sex- and age-specific reference intervals of 16 steroid metabolites by LC-MS/MS. *Clin Chim Acta* 2024 (résumé relu)
-- Liste des interdictions AMA 2026 (PDF, consulté le 2026-11-11)
+- Liste des interdictions AMA 2026 (PDF, consulté le 2026-11-11 ; texte lu dans une copie PDF hébergée par un site tiers (le site wada-ama.org était inaccessible aux outils automatisés), non officielle : statut à confirmer sur wada-ama.org)
 - PMID 37938144 — Kunz S et al., Steroid hormone reference intervals by LC-MS/MS kit (KORA). *Endocr Connect* 2024. doi:10.1530/EC-23-0225 (texte intégral relu)
 - PMID 28479316 — Eisenhofer G et al., Reference intervals for plasma adrenal steroids by LC-MS/MS. *Clin Chim Acta* 2017 (résumé et texte intégral, tableau 3, relus)
 - PMID 41090700 — Adamantou et al., Hormonal status, sarcopenia, frailty in decompensated cirrhosis. *Liver Int* 2025 (résumé relu)

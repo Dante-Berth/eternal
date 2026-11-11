@@ -141,6 +141,6 @@ Aucun : la substance n'est pas autorisée en France et le dépôt ne rédige pas
 - PMID 42794483 — Zhang X. et al., Int J Mol Sci, 2026 (revue systématique, mécanismes) — doi:10.3390/ijms27188052
 - PMID 36001306 — Bogenschutz M.P. et al., JAMA Psychiatry, 2022 — doi:10.1001/jamapsychiatry.2022.2096
 - BDPM, fichier des compositions (consulté le 2026-11-06, relevé dans la fiche Dépression)
-- AMA, Liste des interdictions 2026 (PDF, consulté le 2026-11-11)
+- AMA, Liste des interdictions 2026 (PDF, consulté le 2026-11-11 ; texte lu dans une copie PDF hébergée par un site tiers (le site wada-ama.org était inaccessible aux outils automatisés), non officielle : statut à confirmer sur wada-ama.org)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

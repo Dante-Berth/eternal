@@ -102,6 +102,6 @@ Aucune fiche produit « booster de testostérone » dans le dépôt. Fiches déd
 - PMID 39288153 — Lee-Ødegård S et al., *PLoS One* 2024. doi:10.1371/journal.pone.0310170 (résumé relu)
 - PMID 37762302 — Kim J et al., *Int J Mol Sci* 2023. doi:10.3390/ijms241813999 (résumé relu)
 - PMID 11310527 — Lambert JP, Cormier J, *Pharmacotherapy* 2001. doi:10.1592/phco.21.5.509.34492 (résumé relu)
-- Liste des interdictions AMA 2026 (PDF, consulté le 2026-11-11)
+- Liste des interdictions AMA 2026 (PDF, consulté le 2026-11-11 ; texte lu dans une copie PDF hébergée par un site tiers (le site wada-ama.org était inaccessible aux outils automatisés), non officielle : statut à confirmer sur wada-ama.org)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
