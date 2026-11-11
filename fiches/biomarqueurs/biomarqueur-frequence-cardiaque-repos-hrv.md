@@ -7,7 +7,7 @@ marqueurs: [fc-repos, sdnn, rmssd]
 unite: ""
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-11-07
+derniere_maj: 2026-11-11
 sources_verifiees: partielle
 ---
 # Biomarqueur : fréquence cardiaque de repos et variabilité de la fréquence cardiaque (HRV)
@@ -58,8 +58,8 @@ Conversion : FC (bpm) = 60 000 / RR (ms) ; 1 s = 1 000 ms. Aucune référence de
 Limites : tous ces résultats viennent de cohortes. La FCR reflète le tonus autonome, la condition physique, la forme physique (voir [VO2max](vo2max-et-aptitude-cardio-respiratoire.md)), l'état inflammatoire et la maladie sous-jacente : le sens de la causalité n'est pas établi.
 
 ## Ce qui fait varier le résultat (leviers, médicaments, compléments, conditions de prélèvement)
-- **Entraînement d'endurance** : chaque 30 minutes par semaine d'exercice aérobie baisse la FCR de 1,08 bpm (IC −1,46 à −0,71) chez des hypertendus, 23 essais [A, certitude faible] (PMID 37872373). Voir [exercice physique](../actifs/exercice-physique.md), [zone 2 et endurance](../actifs/zone-2-et-endurance.md), [HIIT et VO2max](../actifs/hiit-et-zone-5-vo2max.md). Effet sur la HRV : non recherché dans ce cycle [?].
-- **Caféine** : pas de méta-analyse trouvée sur la caféine seule et la FCR au repos [?] (voir [fiche caféine](../actifs/cafeine.md)). Boissons énergisantes (caféine + autres ingrédients) : méta-analyse de 17 essais randomisés chez l'adulte sain, après une prise aiguë, la FC de repos ne varie pas de façon significative (PMID 37695306) [A, effet aigu ; certitude non notée pour la FC]. Revue de 43 études prospectives : FC de repos en hausse dans 71 % des études, significative dans 38 % seulement (PMID 33631440) [B].
+- **Entraînement d'endurance** : chaque 30 minutes par semaine d'exercice aérobie baisse la FCR de 1,08 bpm (IC −1,46 à −0,71) chez des hypertendus, 23 essais [A, certitude faible] (PMID 37872373). Voir [exercice physique](../actifs/exercice-physique.md), [zone 2 et endurance](../actifs/zone-2-et-endurance.md), [HIIT et VO2max](../actifs/hiit-et-zone-5-vo2max.md). Effet sur la HRV : méta-analyse de 16 essais randomisés (623 adultes sains), l'entraînement augmente le SDNN (SMD 0,58 ; IC 0,16–1,00), le RMSSD (SMD 0,84 ; 0,36–1,31) et la puissance HF (SMD 0,89 ; 0,27–1,51) vs témoins, avec peu d'essais et un effet modulé par le sexe, l'âge et le type d'exercice [A, peu d'essais] (PMID 39015867). Chez l'enfant prépubère, 2 essais seulement, sans effet démontré (PMID 24722980) [A, 2 essais, n=57].
+- **Caféine** : pas de méta-analyse trouvée sur la caféine seule et la FCR au repos [?] (recherche PubMed du 2026-11-11, « caffeine resting heart rate meta-analysis randomized » : seule la méta-analyse sur boissons énergisantes est sortie ; voir [fiche caféine](../actifs/cafeine.md)). Boissons énergisantes (caféine + autres ingrédients) : méta-analyse de 17 essais randomisés chez l'adulte sain, après une prise aiguë, la FC de repos ne varie pas de façon significative (PMID 37695306) [A, effet aigu ; certitude non notée pour la FC]. Revue de 43 études prospectives : FC de repos en hausse dans 71 % des études, significative dans 38 % seulement (PMID 33631440) [B].
 - **Médicaments et maladies** : effet des médicaments sur la FC (bêtabloquants, stimulants, thyroxine…) et des maladies (thyroïde, anémie, fièvre, fibrillation atriale) non recherchés dans ce cycle [?]. Voir [thyroïde](biomarqueur-thyroide-tsh-t4-anti-tpo.md).
 - **Conditions de mesure** : l'effet de la posture, du moment de la journée, du sommeil, de l'alcool et du stress n'a pas été quantifié dans les sources lues [?]. La revue de Nunan cite comme sources de valeurs disparates le traitement des données RR (reconnaissance et édition des battements) (PMID 20663071). Comparer toujours sur la même condition (réveil, couché, même appareil).
 - **Capteur** : la FC d'un poignet est proche de l'ECG : écart moyen −1,80 bpm (Apple Watch 3) et −3,47 bpm (Fitbit Charge 2) sur 24 h, un seul sujet [B, étude à sujet unique] (PMID 30855232). La HRV d'un capteur optique est moins fidèle, y compris sur du matériel de recherche, dès que l'on bouge (PMID 39905563) [B, 40 sujets, 4 appareils].
@@ -72,7 +72,7 @@ Limites : tous ces résultats viennent de cohortes. La FCR reflète le tonus aut
 
 ## Qui, quand, comment (fréquence, remboursement)
 - FCR : pouls ou tensiomètre (la HAS demande de relever la FC pendant la mesure de la tension, fiche mémo 2016, voir [biomarqueur tension artérielle](biomarqueur-tension-arterielle.md)).
-- HRV médicale : analyse d'un Holter ou d'un ECG de longue durée par un cardiologue. Remboursement et indications en France : non consultés [?].
+- HRV médicale : analyse d'un Holter ou d'un ECG de longue durée par un cardiologue. Remboursement et indications en France : sites officiels (ameli, CCAM) non consultés ; la recherche du 2026-11-11 n'a donné que des sites tiers (comparateurs de mutuelles) pour la cotation Holter, non retenus comme source [?].
 - Pour un suivi personnel : même heure, même posture, même appareil, plusieurs jours de suite ; la tendance sur quelques semaines compte plus qu'une valeur.
 
 ## Statut réglementaire (France/UE)
@@ -88,7 +88,7 @@ Limites : tous ces résultats viennent de cohortes. La FCR reflète le tonus aut
 - Se comparer à des « moyennes par âge » sans source : les valeurs de référence de la HRV adulte sont mal établies [?].
 
 ## Mythes marketing démontés
-- « Votre score de récupération (HRV) dit si vous êtes prêt à vous entraîner » : aucun essai sur la performance ou les blessures n'a été recherché ici [?] ; la valeur du capteur dépend de l'appareil et du mouvement (PMID 39905563).
+- « Votre score de récupération (HRV) dit si vous êtes prêt à vous entraîner » : piloter l'entraînement d'endurance sur la HRV, comparé à un plan fixe, améliore les indices vagaux de la HRV (SMD 0,50 ; IC 0,09–0,91) mais pas la FC de repos (SMD 0,04), et seulement d'une marge petite et non significative la VO2max (SMD 0,20 ; −0,07 à 0,47) et la performance (SMD 0,20 ; −0,09 à 0,48) [A, petits essais, effet faible ou nul] (PMID 34639599) ; 8 études (198 sujets) : effet moyen sur des paramètres sous-maximaux (g 0,296 ; IC 0,031–0,562), non significatif sur la performance et la VO2peak [A, 8 études] (PMID 34489178). Aucun essai sur les blessures retrouvé [?] ; la valeur du capteur dépend de l'appareil et du mouvement (PMID 39905563).
 - « Une HRV haute est toujours saine » : après infarctus, un SDNN bas est un facteur de risque, mais cela ne se transpose pas à une HRV haute mesurée par montre ; aucune preuve retrouvée chez le sujet sain [?].
 - « La fréquence de repos de 50 bpm, c'est la meilleure » : les catégories de risque comparent à < 60 bpm ; un seuil de bénéfice n'est pas défini [?].
 - « La montre vous donne une HRV comme un ECG » : voir plus haut (PMID 39905563).
@@ -118,6 +118,10 @@ Limites : tous ces résultats viennent de cohortes. La FCR reflète le tonus aut
 - PMID 33631440, Lasheras et al., J Electrocardiol 2021 (résumé relu ; 43 études, p-values agrégées et non un effet agrégé).
 - PMID 37872373, Jabbarzadeh Ganjeh et al., Hypertens Res 2024 (résumé relu).
 - PMID 30855232, Nelson et al., JMIR Mhealth Uhealth 2019 (résumé relu ; étude à un seul sujet, premier auteur = participant).
+- PMID 39015867, Amekran et al., Cureus 2024 (résumé relu ; 16 essais, 623 adultes sains).
+- PMID 24722980, da Silva et al., Pediatr Exerc Sci 2014 (résumé relu ; 2 essais seulement).
+- PMID 34639599, Manresa-Rocamora et al., Int J Environ Res Public Health 2021, doi:10.3390/ijerph181910299 (résumé relu).
+- PMID 34489178, Düking et al., J Sci Med Sport 2021, doi:10.1016/j.jsams.2021.04.012 (résumé relu).
 - PMID 39905563, Sinichi et al., Psychophysiology 2025 (résumé relu).
 - Fiches liées : [Tension artérielle (marqueur)](biomarqueur-tension-arterielle.md), [VO2max](vo2max-et-aptitude-cardio-respiratoire.md), [Exercice physique](../actifs/exercice-physique.md), [Caféine](../actifs/cafeine.md).
 
