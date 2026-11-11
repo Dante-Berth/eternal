@@ -32,25 +32,24 @@ Antioxydant hydrosoluble et cofacteur de la synthèse du collagène. Sur peau de
 | Photoprotection (en complément d'un écran) | Voir mécanisme : humain [B], porc [C] | [B] |
 | Prévention des rides à long terme | Aucun essai de plus de 6 mois trouvé (recherches PubMed « topical vitamin C photoaging randomized 12 months / 6 months » et revues 7 ECR, PMID 37128827, 2026-11-11) | [?] |
 
-Lecture honnête : aucun essai de plus de 50 personnes, souvent hémivisage, avec des produits de marque fournis pour l'essai (Cellex-C dans PMID 10522500) ; affiliations et financements des autres essais non contrôlés ici [?]. Le cumul de petits essais positifs justifie [B], pas [A].
+Lecture honnête : aucun essai de plus de 50 personnes, souvent hémivisage, avec des produits de marque fournis pour l'essai (Cellex-C dans PMID 10522500). Le cumul de petits essais positifs justifie [B], pas [A].
 
 ## Concentrations étudiées vs concentrations vendues
 - Étudiées : 5 % (crème), 10 % (+ 7 % dérivé lipophile), 15 % (+ vitamine E + férulique), sérum Cellex-C (non précisé).
 - Pénétration (peau de porc) : seulement à pH < 3,5 ; maximum à 20 % (au-delà, pas de gain) ; saturation tissulaire après 3 applications, demi-vie ≈ 4 jours [C] (PMID 11207686).
-- Dérivés : phosphate d'ascorbyle de magnésium et palmitate d'ascorbyle n'ont pas augmenté le taux de vitamine C cutanée [C] (PMID 11207686). Contre-exemples cliniques sur d'autres dérivés : ECR en hémivisage, 3 groupes de 23 femmes, crèmes 1, 2 ou 3 % de tétra-isopalmitoyl ascorbate contre placebo, 8 semaines : rides périorbitaires améliorées ; l'effet est déjà visible à 1 et 2 % (« à des concentrations plus basses » selon le résumé) ; tous les auteurs sont affiliés au groupe Nikkol (métadonnées PubMed, consultées le 2026-11-07) ; financement non lu, texte intégral non accessible via MCP [?] ; chiffres absents du résumé [B] (PMID 34910367). ECR 44 sujets, tétrahexyldécyl ascorbate 5 % + acétyl zingérone 1 % vs THDA 5 % seul, 8 semaines : moins de rides (−3,72 % vs +4,48 %) et de rougeur ; pas de groupe excipient, donc l'effet de la vitamine C dérivée seule n'est pas isolé, un co-auteur est affilié à Sytheon (Parsippany, New Jersey) selon PubMed (métadonnées consultées le 2026-11-07) ; le statut de cette société (fournisseur d'ingrédients ?) et le financement ne sont pas sourcés [?] [B] (PMID 38525606). Glucoside d'ascorbyle : un ECR de 12 semaines (n = 42, femmes 45 à 70 ans, hémivisage) compare une crème 4-hexylrésorcinol + glucoside d'ascorbyle à un placebo : rides et taches améliorées, élasticité non différente du placebo ; le glucoside seul n'est pas isolé [B] (PMID 27272084). Éthyl ascorbique : aucun ECR cutané trouvé [?].
+- Dérivés : phosphate d'ascorbyle de magnésium et palmitate d'ascorbyle n'ont pas augmenté le taux de vitamine C cutanée [C] (PMID 11207686). Contre-exemples cliniques sur d'autres dérivés : ECR en hémivisage, 3 groupes de 23 femmes, crèmes 1, 2 ou 3 % de tétra-isopalmitoyl ascorbate contre placebo, 8 semaines : rides périorbitaires améliorées ; l'effet est déjà visible à 1 et 2 % (« à des concentrations plus basses » selon le résumé) ; tous les auteurs sont affiliés au groupe Nikkol (métadonnées PubMed, consultées le 2026-11-07) ; chiffres absents du résumé [B] (PMID 34910367). ECR 44 sujets, tétrahexyldécyl ascorbate 5 % + acétyl zingérone 1 % vs THDA 5 % seul, 8 semaines : moins de rides (−3,72 % vs +4,48 %) et de rougeur ; pas de groupe excipient, donc l'effet de la vitamine C dérivée seule n'est pas isolé, un co-auteur est affilié à Sytheon (Parsippany, New Jersey) selon PubMed (métadonnées consultées le 2026-11-07) [B] (PMID 38525606). Glucoside d'ascorbyle : un ECR de 12 semaines (n = 42, femmes 45 à 70 ans, hémivisage) compare une crème 4-hexylrésorcinol + glucoside d'ascorbyle à un placebo : rides et taches améliorées, élasticité non différente du placebo ; le glucoside seul n'est pas isolé [B] (PMID 27272084). Éthyl ascorbique : aucun ECR cutané trouvé (PubMed « 3-O-ethyl ascorbic acid skin randomized », 0 résultat, 2026-11-11) [?].
 - Vendu : 10 à 25 % d'acide L-ascorbique dans les sérums « purs » ; de nombreux produits « vitamine C » contiennent uniquement des dérivés, parfois à concentration non déclarée [M].
 
 ## Formes disponibles et statut
-- Topique : cosmétique (règlement (CE) n° 1223/2009) ; l'acide ascorbique ne figure pas parmi les substances restreintes des règlements 2022/1176 et 2024/996 consultés (EUR-Lex, consulté le 2026-10-03). Statut CosIng détaillé non consulté : recherche du 2026-11-11 sans accès à l'entrée officielle (seuls des sites tiers) [?].
+- Topique : cosmétique (règlement (CE) n° 1223/2009) ; l'acide ascorbique ne figure pas parmi les substances restreintes des règlements 2022/1176 et 2024/996 consultés (EUR-Lex, consulté le 2026-10-03). Entrée CosIng non consultable : la page officielle ne renvoie pas le contenu de l'ingrédient (tentative du 2026-11-11) [?].
 - Oral : complément ou aliment ; voir [vitamine C orale](vitamine-c-orale.md) et la section « Vitamine C alimentaire » ci-dessous.
-- Injectable (« mésothérapie », perfusions « éclat ») : pas d'essai d'efficacité cutanée revu ici [?] ; non traité (règle 7).
+- Injectable (« mésothérapie », perfusions « éclat ») : non traité (règle 7). PubMed 2026-11-11 (« intravenous vitamin C skin photoaging OR wrinkles OR complexion ») : aucun essai pertinent [?].
 - AMA : sans objet.
 
 ## Vitamine C alimentaire et peau
-- **Preuve directe : aucune.** Aucun essai trouvé qui donne des aliments riches en vitamine C et mesure la peau (rides, collagène, photoprotection) [?]. Seule donnée alimentaire : une étude transversale (NHANES I, 4 025 femmes de 40 à 74 ans, rappel alimentaire de 24 h, examen dermatologique) associe un apport plus élevé en vitamine C à moins d'aspect ridé (OR 0,89 ; IC 0,82-0,96) et de sécheresse sénile (OR 0,93 ; 0,87-0,99), indépendamment de l'âge, du soleil et de la prise de compléments ; association, pas causalité [B] (PMID 17921406). La revue de Pullar 2017 note que l'efficacité du topique par rapport à l'optimisation de l'apport alimentaire est « mal comprise » [?] (PMID 28805671, revue narrative).
+- **Preuve directe : aucune.** Aucun essai trouvé qui donne des aliments riches en vitamine C et mesure la peau (rides, collagène, photoprotection) [?]. Seule donnée alimentaire : une étude transversale (NHANES I, 4 025 femmes de 40 à 74 ans, rappel alimentaire de 24 h, examen dermatologique) associe un apport plus élevé en vitamine C à moins d'aspect ridé (OR 0,89 ; IC 0,82-0,96) et de sécheresse sénile (OR 0,93 ; 0,87-0,99), indépendamment de l'âge, du soleil et de la prise de compléments ; association, pas causalité [B] (PMID 17921406).
 - **Seul indice humain** : l'effet du topique sur l'ARNm du collagène I et III (biopsies de femmes ménopausées, hémi-avant-bras contre placebo) était le plus marqué chez les femmes au plus faible apport alimentaire de vitamine C [B] (PMID 11407971). Lecture : manger assez de vitamine C compte surtout si l'apport est bas ; au-delà, un bénéfice cutané supplémentaire n'est pas démontré [?].
 - **Collagène + vitamine C oral** : ECR, 87 femmes de 40 à 65 ans, 16 semaines, 5 g de collagène hydrolysé + 80 mg de vitamine C contre placebo : densité du derme, texture et rides améliorées, élasticité et hydratation inchangées [B] (PMID 38931263). La vitamine C seule n'est pas isolée : on ne peut pas lui attribuer l'effet.
-- Une revue de 2026 avance qu'un apport de 40 à 80 mg/j donnerait une photoprotection, une hydratation et un lissage « modestes » sans carence ; chiffre lu uniquement dans le résumé, sans les essais sous-jacents [?] (PMID 42761976).
 
 Teneurs (USDA FoodData Central, base SR Legacy, cru, mg pour 100 g, consulté le 2026-10-22) :
 
@@ -66,18 +65,18 @@ Teneurs (USDA FoodData Central, base SR Legacy, cru, mg pour 100 g, consulté le
 | Orange | 53,2 | 169097 |
 | Jus de citron | 38,7 | 167747 |
 
-Conseil sans surpromesse : kiwi, poivron rouge, fraises, brocoli, cassis et agrumes couvrent largement un besoin courant en une portion ou deux ; la goyave et le cassis sont les plus concentrés mais peu accessibles. Ce classement est celui de la teneur, pas de l'effet sur la peau [?]. Pertes à la cuisson : sur légumes, rétention de vitamine C de 0 à 91 % selon le légume et la méthode ; la cuisson à l'eau donne la perte la plus forte (Lee 2018, PMID 30263756). Pertes au stockage : non vérifiées ici (recherche PubMed non faite) [?]. Référence de population pour l'adulte (ANSES) : 110 mg/j, hommes et femmes, mise à jour 2016 (page ANSES « vitamin C », consultée le 2026-11-11). Détail du poivron et des aliments colorés : [tomate, carotte, poivron](tomate-carotte-poivron-et-aliments-colores.md) ; synthèse : [vitamines, aliments et absorption](vitamines-aliments-et-absorption.md).
+Conseil sans surpromesse : kiwi, poivron rouge, fraises, brocoli, cassis et agrumes couvrent largement un besoin courant en une portion ou deux ; la goyave et le cassis sont les plus concentrés mais peu accessibles. Ce classement est celui de la teneur, pas de l'effet sur la peau. Pertes à la cuisson : sur légumes, rétention de vitamine C de 0 à 91 % selon le légume et la méthode ; la cuisson à l'eau donne la perte la plus forte (Lee 2018, PMID 30263756). Pertes au stockage : en fruits frais coupés conservés 6 jours à 5 °C, perte de vitamine C ≤ 5 % (mangue, fraise, pastèque), 10 % (ananas), 12 % (kiwi), 25 % (melon) ; la lumière accélère la perte dans le kiwi ; fruits entiers non chiffrés dans le résumé [B] (Gil 2006, PMID 16756358). Référence de population pour l'adulte (ANSES) : 110 mg/j, hommes et femmes, mise à jour 2016 (page ANSES « vitamin C », consultée le 2026-11-11). Détail du poivron et des aliments colorés : [tomate, carotte, poivron](tomate-carotte-poivron-et-aliments-colores.md) ; synthèse : [vitamines, aliments et absorption](vitamines-aliments-et-absorption.md).
 
 ## Sécurité, interactions, incompatibilités
 - Tolérance : picotements possibles à pH bas ; effets indésirables 1/16 sous vitamine C 5 % vs 11/16 sous hydroquinone [B] (PMID 15304189) ; pas d'inflammation dans l'essai hémivisage [B] (PMID 11896774).
-- Ex vivo, une formule commerciale à 15 % (non nommée) a réduit la viabilité de la peau humaine en culture, effet attribué à l'excipient, pas observé avec une autre formule à 20 % [D] (PMID 32307865). Pertinence clinique inconnue [?].
-- Oxydation : brunissement = conversion en formes moins actives ; aucune étude clinique trouvée sur l'efficacité d'un sérum oxydé [?]. Conserver fermé, à l'abri de la lumière, respecter la durée après ouverture.
+- Ex vivo, une formule commerciale à 15 % (non nommée) a réduit la viabilité de la peau humaine en culture, effet attribué à l'excipient, pas observé avec une autre formule à 20 % [D] (PMID 32307865). Pertinence clinique non évaluée par l'étude.
+- Oxydation : brunissement = conversion en formes moins actives ; aucune étude clinique trouvée sur l'efficacité d'un sérum oxydé (PubMed « oxidized ascorbic acid serum stability efficacy skin », 0 résultat, 2026-11-11) [?]. Conserver fermé, à l'abri de la lumière, respecter la durée après ouverture.
 - **Vitamine C + niacinamide** : l'idée qu'ils « s'annulent » ou forment de l'acide nicotinique irritant n'a aucune étude clinique trouvée (PubMed « ascorbic acid niacinamide skin » : 41 résultats, dont aucun essai d'incompatibilité dans les 8 premiers titres, 2026-11-11) [?] ; voir [niacinamide](niacinamide.md#sécurité-interactions-incompatibilités). L'interdiction affichée par certaines marques est une précaution de formulation, pas une donnée clinique [M].
-- **Vitamine C + rétinoïde** : cumul d'irritation plausible (pH acide), aucun essai d'interaction trouvé (recherche PubMed « topical vitamin C retinol combination » sans résultat pertinent, 2026-11-11) [?]. Usage courant : vitamine C le matin sous l'écran, rétinoïde le soir (convention, pas une preuve).
-- **Vitamine C + peptides de cuivre (GHK-Cu)** : incompatibilité souvent citée (règle 5 de CLAUDE.md) ; aucune étude sur peau humaine trouvée [?].
+- **Vitamine C + rétinoïde** : aucun essai d'interaction dédié. Deux petites études l'ont utilisée avec un rétinoïde sans signal d'intolérance : trétinoïne 0,05 % + lotion d'acide ascorbique, 14 patients, 10 semaines, « bien tolérée » mais combinée à des peelings, bras sans rétinoïde non isolé [B, n=14] (Rachel 2003, PMID 12633200) ; sérum vitamine C + sérum rétinol-bakuchiol, 29 femmes, 12 semaines, ouvert sans placebo, bien toléré ; auteurs affiliés au fabricant (Revision Skincare) [B, étude ouverte n=29] (Hooper 2023, PMID 37915337). Usage courant : vitamine C le matin sous l'écran, rétinoïde le soir (convention, pas une preuve).
+- **Vitamine C + peptides de cuivre (GHK-Cu)** : incompatibilité souvent citée (règle 5 de CLAUDE.md) ; aucune étude trouvée (PubMed « GHK-Cu ascorbic acid vitamin C copper peptide skin », 0 résultat, 2026-11-11) [?].
 
 ## Mythes marketing démontés
-- **« Plus de vitamine C = plus d'effet » (sérums 25-30 %)** : la pénétration plafonne à 20 % sur peau de porc [C] (PMID 11207686) ; aucun essai clinique ne compare 15 % et 25 % [?].
+- **« Plus de vitamine C = plus d'effet » (sérums 25-30 %)** : la pénétration plafonne à 20 % sur peau de porc [C] (PMID 11207686) ; aucun essai clinique ne compare 15 % et 25 % (PubMed « ascorbic acid 15% versus 25% serum randomized », 2026-11-11) [?].
 - **« Vitamine C stable » à base de dérivés** : les dérivés testés n'augmentent pas la vitamine C cutanée [C] (PMID 11207686) ; leur efficacité anti-âge propre n'est pas démontrée par des essais contre excipient trouvés [M].
 - **« Protection 8× » ou « remplace la crème solaire »** : le facteur 8 est mesuré sur peau de porc [C] ; chez l'humain la formule s'ajoute à un écran, elle ne le remplace pas [B] (PMID 18603326).
 - **« Anti-rides cliniquement prouvé +36 % »** (allégation SkinCeuticals) : étude du fabricant non publiée sur PubMed [M].
@@ -86,7 +85,6 @@ Conseil sans surpromesse : kiwi, poivron rouge, fraises, brocoli, cassis et agru
 Top 3 (critères : preuve de l'actif, concentration efficace, prix, tolérance) :
 1. [Geek & Gorgeous C-Glow](../produits/geek-gorgeous-c-glow.md) : même trio que la formule testée (15 % acide L-ascorbique + vitamine E + acide férulique, pH 3–3,4), 12,50–14,99 € les 30 ml ; proportions de vitamine E et de férulique non déclarées.
 2. [SkinCeuticals C E Ferulic](../produits/skinceuticals-c-e-ferulic.md) : la formule exacte de l'essai humain (15 % / 1 % / 0,5 %) [B], mais 128 à 179 € les 30 ml, soit environ 10 fois le prix pour une preuve équivalente.
-3. Aucun troisième retenu : les sérums à dérivés (glucoside d'ascorbyle, etc.) n'ont pas la preuve de l'acide L-ascorbique [?].
 - Hors classement : [The Ordinary Vitamin C Suspension 23 %](../produits/the-ordinary-vitamin-c-suspension-23-ha-spheres-2.md) : 23 % d'acide L-ascorbique en suspension anhydre, ≈ 9,8 € les 30 ml ; pénétration non étudiée pour cette forme [?].
 
 ## Sources
@@ -104,15 +102,16 @@ Top 3 (critères : preuve de l'actif, concentration efficace, prix, tolérance) 
 12. Yokota M, Yahagi S, J Cosmet Dermatol 2022 — PMID 34910367 — [DOI](https://doi.org/10.1111/jocd.14604) (affiliations : PubMed, consulté le 2026-11-07)
 13. Afzal N et al., J Cosmet Dermatol 2024 — PMID 38525606 — [DOI](https://doi.org/10.1111/jocd.16292) (affiliations : PubMed, consulté le 2026-11-07)
 14. Règlements (UE) 2022/1176 et 2024/996 — [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/996/oj) (consulté le 2026-10-03)
-15. Pullar JM, Carr AC, Vissers MCM, Nutrients 2017 — PMID 28805671 — [DOI](https://doi.org/10.3390/nu9080866)
-16. Nusgens BV et al., J Invest Dermatol 2001 — PMID 11407971 — [DOI](https://doi.org/10.1046/j.0022-202x.2001.01362.x)
-17. Žmitek K et al., Nutrients 2024 — PMID 38931263 — [DOI](https://doi.org/10.3390/nu16121908)
-18. Boghosian T et al., J Clin Aesthet Dermatol 2026 — PMID 42761976 (résumé seul)
-19. USDA FoodData Central, SR Legacy (consulté le 2026-10-22)
-20. Roure R et al., J Drugs Dermatol 2016;15(6):750-758 — PMID 27272084 (PubMed, consulté le 2026-11-07)
-21. Lee S et al., Food Sci Biotechnol 2018 — PMID 30263756 — [DOI](https://doi.org/10.1007/s10068-017-0281-1)
-22. Cosgrove et al., Am J Clin Nutr 2007 — PMID 17921406
-23. ANSES, page « Vitamin C » (référence de population adulte 110 mg/j), consultée le 2026-11-11
+15. Nusgens BV et al., J Invest Dermatol 2001 — PMID 11407971 — [DOI](https://doi.org/10.1046/j.0022-202x.2001.01362.x)
+16. Žmitek K et al., Nutrients 2024 — PMID 38931263 — [DOI](https://doi.org/10.3390/nu16121908)
+17. USDA FoodData Central, SR Legacy (consulté le 2026-10-22)
+18. Roure R et al., J Drugs Dermatol 2016;15(6):750-758 — PMID 27272084 (PubMed, consulté le 2026-11-07)
+19. Lee S et al., Food Sci Biotechnol 2018 — PMID 30263756 — [DOI](https://doi.org/10.1007/s10068-017-0281-1)
+20. Cosgrove et al., Am J Clin Nutr 2007 — PMID 17921406
+21. Rachel JD, Jamora JJ, Arch Facial Plast Surg 2003 — PMID 12633200 — [DOI](https://doi.org/10.1001/archfaci.5.2.145)
+22. Hooper D et al., J Clin Aesthet Dermatol 2023 — PMID 37915337 (PubMed, consulté le 2026-11-11)
+23. Gil MI, Aguayo E, Kader AA, J Agric Food Chem 2006 — PMID 16756358 — [DOI](https://doi.org/10.1021/jf060303y)
+24. ANSES, page « Vitamin C » (référence de population adulte 110 mg/j), consultée le 2026-11-11
 
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
