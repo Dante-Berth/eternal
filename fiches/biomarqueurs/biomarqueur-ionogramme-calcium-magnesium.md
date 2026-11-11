@@ -7,7 +7,7 @@ marqueurs: [sodium, potassium, chlore, bicarbonates, calcium, magnesium]
 unite: ""
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-11-01
+derniere_maj: 2026-11-11
 sources_verifiees: partielle
 ---
 # Biomarqueur : ionogramme sanguin (sodium, potassium, chlore, bicarbonates), calcémie et magnésémie
@@ -20,7 +20,7 @@ Fiche « examen » qui regroupe les électrolytes du bilan standard : sodium, po
 - **Hyponatrémie = sodium < 135 mmol/L** (recommandation européenne ESICM/ESE/ERBP 2014) ; fréquente, associée à une mortalité, une morbidité et un séjour hospitalier plus élevés (PMID 24569496). Chez l'adulte sans pathologie connue, une valeur isolée appelle un avis médical, pas une correction par soi-même.
 - **Potassium : courbe en U**. Dans un consortium de 27 cohortes (1 217 986 personnes), risque minimal à 4–4,5 mmol/L ; HR de mortalité 1,22 à 5,5 et 1,49 à 3,0 mmol/L (référence 4,2) [A, méta-analyse de données individuelles d'observationnelles] (PMID 29554312). Dans l'insuffisance cardiaque, optimum 4,2–5,0 mmol/L (PMID 42206478).
 - **Calcémie : ne pas se fier à la formule « corrigée par l'albumine »** : elle classe mal par rapport au calcium ionisé, notamment aux extrêmes (PMID 37076097). Hypocalcémie sous-estimée en réanimation (PMID 41980716).
-- **Magnésémie : une valeur sérique normale ne dit pas que les réserves sont pleines** [?] ; chez des insuffisants cardiaques âgés, c'est la **magnésémie haute** (≥ 1,05 mmol/L) qui est associée à plus de mortalité, pas la basse (PMID 27977579).
+- **Magnésémie : une valeur sérique normale ne dit pas que les réserves sont pleines** : dans une revue narrative, les taux sont souvent dans la normale (quartile bas) malgré un déficit chronique [B, revue narrative] (PMID 29036357) ; chez des insuffisants cardiaques âgés, c'est la **magnésémie haute** (≥ 1,05 mmol/L) qui est associée à plus de mortalité, pas la basse (PMID 27977579).
 - **Bicarbonates bas** (acidose métabolique) : fréquents dans la maladie rénale chronique, associés à la progression rénale et à la mortalité, avec une association en U (acidose et alcalose) selon une revue (PMID 25549843).
 - Aucune de ces valeurs ne se « optimise » chez une personne en bonne santé : ce sont des marqueurs de sécurité, surtout rénaux et médicamenteux.
 
@@ -36,14 +36,14 @@ Seuils officiels et de recommandation (aucun tag) :
 | Marqueur | Unité | Borne | Signification | Population | Source |
 |---|---|---|---|---|---|
 | Sodium | mmol/L | < 135 | hyponatrémie (définition) | adulte | ESICM/ESE/ERBP, Clinical practice guideline on diagnosis and treatment of hyponatraemia, 2014, PMID 24569496 (résumé relu le 2026-11-01) |
-| Sodium | mmol/L | > 145 (valeur usuelle) | hypernatrémie | adulte | non retrouvé dans une source officielle lue [?] |
+| Sodium | mmol/L | > 145 (valeur usuelle) | hypernatrémie | adulte | non retrouvé dans une source officielle lue [?] (PubMed 2026-11-11, « hypernatraemia guideline diagnosis treatment » et « hypernatremia adults review… » : aucune recommandation d'adulte sortie, seulement des cas et des revues de réanimation) |
 | Potassium | mmol/L | 3,5–5,0 | plage de référence utilisée comme « normokaliémie » dans une méta-analyse | patients hospitalisés | Logan Ellis 2023, PMID 37620271 (convention de l'étude, pas une recommandation) |
 | Potassium | mmol/L | < 3,5 | hypokaliémie (seuil utilisé pour les analyses) | insuffisance cardiaque | PMID 42206478 (convention de l'étude) |
 | Potassium | mmol/L | > 5,5 | hyperkaliémie (seuil utilisé pour les analyses) | tout DFG, CKD-PC | PMID 29554312 (convention de l'étude) |
 | Chlore | mmol/L | — | plage de référence | adulte | non retrouvé [?] |
-| Bicarbonates | mmol/L | — | acidose métabolique (seuil) | adulte, maladie rénale | non retrouvé [?] (la revue PMID 25549843 ne donne pas de chiffre dans son résumé) |
+| Bicarbonates | mmol/L | < 22 | seuil d'acidose métabolique utilisé pour inclure les patients (convention des essais, pas une recommandation lue) | MRC stades 3–5 | PMID 31196951 (critère d'inclusion : < 22 mEq/L, soit < 22 mmol/L) ; borne officielle non retrouvée [?] |
 | Calcium total | mmol/L | — | plage de référence ; seuils d'hypo/hypercalcémie | adulte | non retrouvé [?] |
-| Magnésium | mmol/L | — | plage de référence ; seuil d'hypomagnésémie | adulte | non retrouvé [?] |
+| Magnésium | mmol/L | — | plage de référence ; seuil d'hypomagnésémie | adulte | non retrouvé [?] (PubMed 2026-11-11, « hypomagnesemia review diagnosis serum magnesium reference » : revues sans intervalle de référence relu dans le résumé ; PMID 29036357 dit seulement que le taux est souvent dans la plage normale malgré un déficit) |
 
 Seuils pronostiques issus d'études (tag + PMID) :
 
@@ -67,7 +67,7 @@ Calcium corrigé par l'albumine : la formule de laboratoire dépend de la métho
 | Calcium corrigé vs ionisé | L'albumine corrigée donne des erreurs de classement (zone B : calcium bas par formule, ionisé normal : 44 % avec la formule non ajustée, 12 % avec la formule révisée) | [B, étude rétrospective d'un laboratoire, 468 tests] (PMID 37076097) |
 | Calcium en réanimation | Calcium total, corrigé et calculé sous-estiment l'hypocalcémie vs ionisé (145 patients) ; le calcium ionisé ne prédit pas mortalité ni durée de séjour (AUC 0,54 et 0,51) | [B, étude transversale] (PMID 41980716) |
 | Magnésium sérique et mortalité en IC | La magnésémie haute, pas la basse, est associée à plus de mortalité | [A, méta-analyse de 7 études observationnelles] (PMID 27977579) |
-| Bicarbonates et reins | Acidose associée à progression et mortalité en MRC ; les alcalinisants pourraient ralentir le déclin du DFG selon des ECR cités par la revue | [B, revue narrative] (PMID 25549843, résumé relu ; chiffres non extraits) |
+| Bicarbonates et reins | Acidose associée à progression et mortalité en MRC (revue narrative, PMID 25549843). Traiter l'acidose (alcalin oral ou moins d'acides alimentaires) : bicarbonatémie +3,33 mEq/L (IC 2,37–4,29), déclin du DFG ralenti de 3,28 mL/min/1,73 m² (IC 2,14–4,42 ; certitude modérée), progression vers l'IRT RR 0,32 (0,18–0,56 ; certitude faible), mais risque d'aggravation de l'HTA (14 essais, 1 394 pat.) | [A, méta-analyse d'ECR, certitude modérée à très faible] (PMID 31196951). Méta-analyse de 14 ECR (2 037 pat.) : DFG SMD 0,33 (0,03–0,63), hospitalisation OR 0,37 (0,25–0,55), pression systolique SMD 0,10 (0,01–0,20), mortalité sans différence ; essais ouverts, risque de biais [A, risque de biais] (PMID 38980732) |
 
 Ces associations sont observationnelles : elles montrent qu'un taux anormal signale un malade, pas qu'ajuster le chiffre améliore le pronostic. Un test de causalité n'existe, dans les sources lues, que pour la hyponatrémie (Cochrane ci-dessus, peu concluant sur les critères importants).
 
@@ -76,7 +76,7 @@ Ces associations sont observationnelles : elles montrent qu'un taux anormal sign
 - **Médicaments** : la fiche [spironolactone](../actifs/spironolactone.md) est le cas typique d'actif qui expose à l'hyperkaliémie ; les diurétiques thiazidiques et les inhibiteurs du système rénine-angiotensine modifient sodium et potassium : effets bien connus en pratique mais non relus dans un résumé ici [?]. Dans le consortium CKD-PC, les courbes de risque restent semblables chez les utilisateurs d'inhibiteurs RAA (PMID 29554312).
 - **Compléments** : [magnésium](../actifs/magnesium.md) (la magnésémie sérique reflète mal le statut en magnésium [?]) ; [vitamine D](../actifs/vitamine-d.md) et calcium en excès peuvent élever la calcémie (non relu ici [?]) ; compléments « potassium » et substituts de sel : risque en cas de DFG bas (non relu ici [?]).
 - **Alimentation** : apports en potassium des régimes riches en végétaux ([DASH](../actifs/regime-dash.md)) ; le texte KDIGO (PMID 31706619) discute un virage de la restriction diététique vers des profils alimentaires végétaux associés à de meilleurs résultats, tout en notant le peu de données sur l'effet d'une modification alimentaire sur un potassium anormal.
-- **Prélèvement** : un tube hémolysé élève faussement le potassium ; poing serré, garrot prolongé, délai avant centrifugation : sources non relues [?]. Un potassium isolé inattendu se répète avant d'agir.
+- **Prélèvement** : un tube hémolysé élève faussement le potassium ; L'hémolyse in vitro est la première cause de fausse hyperkaliémie : dans un service d'urgences (2 440 patients avec K ≥ 5,0 mmol/L et un dosage répété le jour même), 35 % des hyperkaliémies étaient factices et 69 % de celles-ci avaient une hémolyse initiale [B, étude rétrospective monocentrique] (PMID 39918159) ; sur des hémolysats de 14 volontaires, la hausse du potassium suit celle de l'indice d'hémolyse (r = 0,97) [D, in vitro, 14 volontaires] (PMID 40776419). Poing serré, garrot prolongé, délai avant centrifugation : sources non relues [?]. Un potassium isolé inattendu se répète avant d'agir.
 - **Albumine basse** : fausse la calcémie totale (d'où la correction, imparfaite).
 
 ## Que faire d'un résultat anormal
@@ -87,7 +87,7 @@ Ces associations sont observationnelles : elles montrent qu'un taux anormal sign
 
 ## Qui, quand, comment (fréquence, remboursement)
 - Ionogramme, calcémie et magnésémie sont des examens de biologie courants, prescrits en cas de symptômes, de maladie rénale, cardiaque ou digestive, de traitement diurétique/IEC/ARA2/antialdostérone. Chez une personne sans symptôme ni traitement, aucune fréquence de dépistage n'est fondée dans les sources lues [?].
-- Remboursement et prix : non consultés (NABM) [?].
+- Remboursement et prix : recherche web du 2026-11-11 limitée à des résultats de recherche (ameli, Légifrance) sans page de cotation lue ; cotation NABM de chaque dosage non vérifiée [?].
 
 ## Statut réglementaire (France/UE)
 Examens de biologie médicale. Dosage du calcium ionisé et de la magnésémie : disponibilité, prix et remboursement non recherchés [?]. Aucun test « électrolytes à domicile » évalué.
@@ -101,7 +101,7 @@ Examens de biologie médicale. Dosage du calcium ionisé et de la magnésémie :
 
 ## Mythes marketing démontés
 - **« Détox / minéralisation : tester ses électrolytes pour optimiser »** [M] : aucune étude lue ne montre qu'un électrolyte « optimisé » dans la plage normale améliore la santé d'une personne en bonne santé ; les associations de risque concernent les extrêmes, surtout chez des malades.
-- **« Boire de l'eau alcaline / compléter en bicarbonate pour la longévité »** [M] : les ECR cités concernent la maladie rénale chronique avec acidose (PMID 25549843), pas la personne saine ; l'association en U signale aussi un risque à l'alcalose.
+- **« Boire de l'eau alcaline / compléter en bicarbonate pour la longévité »** [M] : les ECR concernent la maladie rénale chronique avec acidose (PMID 31196951, 38980732), pas la personne saine, et le bicarbonate peut aggraver la pression artérielle ; l'association en U signale aussi un risque à l'alcalose.
 - **« Plus de magnésium est toujours mieux »** : chez l'insuffisant cardiaque âgé, la magnésémie ≥ 1,05 mmol/L est associée à la mortalité (PMID 27977579) ; association, non causalité.
 
 ## Ce que peu de gens savent (sourcé uniquement)
@@ -123,6 +123,11 @@ Faiblesse musculaire marquée, crampes ou palpitations avec un potassium anormal
 - PMID 37076097 — Albert SG, Isbell TS, Reconsideration of "Albumin corrected total calcium" determinations. *Clin Chim Acta* 2023. doi:10.1016/j.cca.2023.117353
 - PMID 41980716 — Das M, Baruah A, Total versus ionized calcium in critically ill patients. *Arch Pathol Lab Med* 2026. doi:10.5858/arpa.2025-0488-OA
 - PMID 27977579 — Angkananard T et al., Serum magnesium and mortality outcomes in heart failure patients. *Medicine (Baltimore)* 2016. doi:10.1097/MD.0000000000005406
+- PMID 29036357 — Ismail AAA., Chronic magnesium deficiency and human disease; time for reappraisal? *QJM* 2018 (résumé relu ; revue narrative).
+- PMID 31196951 — Navaneethan SD et al., Effects of Treatment of Metabolic Acidosis in CKD: A Systematic Review and Meta-Analysis. *CJASN* 2019 (résumé relu).
+- PMID 38980732 — Yang TY et al., Sodium Bicarbonate Treatment and Clinical Outcomes in CKD with Metabolic Acidosis: A Meta-Analysis. *CJASN* 2024 (résumé relu).
+- PMID 39918159 — Stephan FP et al., Hyperkalemia or Not? A Diagnostic Pitfall in the Emergency Department. *West J Emerg Med* 2025 (résumé relu).
+- PMID 40776419 — Lefèvre CR et al., Hemokalc project. *Clin Chem Lab Med* 2025 (résumé relu).
 - PMID 25549843 — Gaggl M et al., Effect of oral alkali supplementation on progression of chronic kidney disease. *Curr Hypertens Rev* 2014. doi:10.2174/1573402111666141231123314 (revue narrative).
 - PMID 40455923 — Severe symptomatic hyponatremia in Europe: insights into current clinical practice. *Eur J Endocrinol* 2025 (résumé relu partiellement ; cité seulement pour la mention du risque de démyélinisation osmotique).
 
