@@ -1,8 +1,8 @@
 # Famille : alimentation
 
-Aliment, groupe d'aliments ou régime. 58 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Aliment, groupe d'aliments ou régime. 60 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (58)
+## Actifs (60)
 
 - [AGEs alimentaires (produits de glycation avancée) : réduire l'exposition](../../fiches/actifs/ages-glycation-alimentaire.md) [B] — coeur-metabolisme, longevite, prevention
 - [Ail et oignon (Allium)](../../fiches/actifs/ail-et-oignon.md) [A] — coeur-metabolisme, prevention
@@ -26,6 +26,7 @@ Aliment, groupe d'aliments ou régime. 58 fiches. Page générée par `python3 s
 - [Crucifères (brocoli, chou) et sulforaphane](../../fiches/actifs/cruciferes-brocoli-et-sulforaphane.md) [B] — prevention, coeur-metabolisme, longevite
 - [Céréales : comparatif et top 3](../../fiches/actifs/cereales-comparatif-et-top-3.md) [A] — coeur-metabolisme, prevention
 - [Céréales complètes vs raffinées (pain, riz, pâtes, céréales du petit-déjeuner)](../../fiches/actifs/cereales-completes-et-raffinees.md) [B] — coeur-metabolisme, prevention, longevite
+- [Graisses saturées : réduire et par quoi remplacer](../../fiches/actifs/graisses-saturees-et-remplacement.md) [A] — coeur-metabolisme, prevention, longevite
 - [Grenade (jus, fruit, extraits)](../../fiches/actifs/grenade.md) [A] — coeur-metabolisme, prevention, longevite
 - [Huile d'olive vierge extra](../../fiches/actifs/huile-olive-vierge-extra.md) [B] — coeur-metabolisme, longevite, cerveau
 - [Jeûne intermittent et restriction calorique](../../fiches/actifs/jeune-intermittent-et-restriction-calorique.md) [A] — coeur-metabolisme, longevite
@@ -59,6 +60,7 @@ Aliment, groupe d'aliments ou régime. 58 fiches. Page générée par `python3 s
 - [Sarrasin, quinoa et pseudo-céréales](../../fiches/actifs/sarrasin-quinoa-et-pseudo-cereales.md) [B] — coeur-metabolisme, prevention
 - [Seigle et orge](../../fiches/actifs/seigle-et-orge.md) [A] — coeur-metabolisme, prevention
 - [Sodium et potassium (sel, substituts de sel)](../../fiches/actifs/sodium-et-potassium.md) [A] — coeur-metabolisme, prevention
+- [Stérols et stanols végétaux (phytostérols)](../../fiches/actifs/sterols-et-stanols-vegetaux.md) [A] — coeur-metabolisme, prevention, longevite
 - [Tomate, carotte, poivron rouge et aliments colorés (caroténoïdes, vitamine C)](../../fiches/actifs/tomate-carotte-poivron-et-aliments-colores.md) [B] — coeur-metabolisme, prevention
 - [Vitamines : sources alimentaires et absorption](../../fiches/actifs/vitamines-aliments-et-absorption.md) [A] — coeur-metabolisme, longevite
 - [Œufs](../../fiches/actifs/oeufs.md) [A] — coeur-metabolisme, prevention

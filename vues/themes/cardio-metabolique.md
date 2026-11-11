@@ -34,6 +34,8 @@ Périmètre : ce qui pèse le plus sur la mortalité et la durée de vie en bonn
 
 ## Actifs
 - [Statines](../../fiches/actifs/statines.md)
+- [Stérols et stanols végétaux (margarines, produits enrichis)](../../fiches/actifs/sterols-et-stanols-vegetaux.md)
+- [Graisses saturées : réduire et par quoi remplacer](../../fiches/actifs/graisses-saturees-et-remplacement.md)
 - [AGEs alimentaires : réduire l'exposition](../../fiches/actifs/ages-glycation-alimentaire.md)
 - [Acarbose (usage longévité)](../../fiches/actifs/acarbose.md)
 - [Inhibiteurs du SGLT2 (empagliflozine, dapagliflozine) hors indication diabète](../../fiches/actifs/sglt2-inhibiteurs.md)

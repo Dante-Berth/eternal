@@ -58,7 +58,7 @@ Fiche d'aliment générique, aucun produit fiché.
 - **« Capsules d'huile d'olive = même effet »** : doses des études inatteignables avec les capsules du commerce [B, revue] (PMID 37788953).
 - **« PREDIMED prouve que l'huile d'olive réduit les infarctus »** : l'essai compare des régimes complets, avec une première publication retirée ; l'huile seule n'a pas été isolée [B] (PMID 29897866).
 
-Voir aussi : [noix et fruits à coque](noix-et-fruits-a-coque.md) (l'autre bras de PREDIMED) · [alimentation : synthèse](alimentation.md) · [lipides et ApoB](../conditions/apob-lipides-et-statines.md) · [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md) · [alimentation et cerveau](alimentation-cerveau.md).
+Voir aussi : [graisses saturées et remplacement](graisses-saturees-et-remplacement.md) · [stérols et stanols](sterols-et-stanols-vegetaux.md) · [noix et fruits à coque](noix-et-fruits-a-coque.md) (l'autre bras de PREDIMED) · [alimentation : synthèse](alimentation.md) · [lipides et ApoB](../conditions/apob-lipides-et-statines.md) · [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md) · [alimentation et cerveau](alimentation-cerveau.md).
 
 ## Sources
 - PMID 29897866 — Estruch et al., *N Engl J Med* 2018 (PREDIMED, publication corrigée). doi:10.1056/NEJMoa1800389
