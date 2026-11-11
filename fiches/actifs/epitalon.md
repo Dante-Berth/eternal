@@ -83,7 +83,7 @@ Voir aussi : [télomères](../conditions/telomeres.md), [rétatrutide](retatruti
 4. Khavinson V. *Neuro Endocrinol Lett* 2002 (Peptides and Ageing) — PMID 12374906
 5. Khavinson VKh, Bondarev IE, Butyugov AA. *Bull Exp Biol Med* 2003 — PMID 12937682 — [DOI](https://doi.org/10.1023/a:1025493705728)
 6. Khavinson VKh et al. *Bull Exp Biol Med* 2004 — PMID 15455129 — [DOI](https://doi.org/10.1023/b:bebm.0000038164.49947.8c)
-7. Al-Dulaimi S et al. *Biogerontology* 2025 — PMID 40908429 — [DOI](https://doi.org/10.1007/s10522-025-10315-x)
+7. Al-Dulaimi S et al. *Biogerontology* 2025 — PMID 40908429 — [DOI](https://doi.org/10.1007/s10522-025-10315-x) ; un erratum de cet article existe (PMID 41240216, *Biogerontology* 2026, titre « Correction: Epitalon increases telomere length in human cell lines… ») : son contenu n'a pas été lu, les chiffres de l'article sont donc à considérer comme provisoires
 8. Khavinson V et al. *Molecules* 2020 — PMID 32019204 — [DOI](https://doi.org/10.3390/molecules25030609)
 9. Yue X et al. *Aging* 2022 — PMID 35413689 — [DOI](https://doi.org/10.18632/aging.204007)
 10. Korkushko OV et al. *Bull Exp Biol Med* 2006 — PMID 17426848 — [DOI](https://doi.org/10.1007/s10517-006-0365-z)
