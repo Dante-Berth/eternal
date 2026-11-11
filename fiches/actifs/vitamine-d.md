@@ -5,22 +5,22 @@ famille: complement
 cibles: [muscle-os, prevention]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-07
+derniere_maj: 2026-11-11
 sources_verifiees: partielle
 ---
 # Vitamine D
 
 ## TL;DR
 - Chez l'adulte de la population générale, la supplémentation n'évite ni fractures, ni chutes, ni perte de densité osseuse cliniquement utile : 81 ECR, 53 537 participants, RR fractures 1,00, chutes 0,97 [A] (PMID 30293909). Pas de différence entre fortes et faibles doses.
-- Pas de réduction du cancer ni des événements cardiovasculaires à 2000 UI/j pendant 5,3 ans (VITAL, n=25 871) [B, ECR unique n=25871] (PMID 30415629). Pas d'excès d'hypercalcémie dans cet essai.
+- Pas de réduction du cancer ni des événements cardiovasculaires à 2000 UI/j pendant 5,3 ans (VITAL, n=25 871) [B, ECR unique n=25871] (PMID 30415629). Pas d'excès d'hypercalcémie dans cet essai, mais les méta-analyses d'ECR trouvent un petit excès d'hypercalcémie (voir Sécurité).
 - **Infections respiratoires aiguës** : léger effet protecteur dans les méta-analyses (OR 0,92 ; 37 essais) ; le bénéfice est surtout net chez les très carencés (25-OH-D < 25 nmol/L) et en prise quotidienne, pas en dose bolus [A, effet faible] (PMID 33798465, PMID 30675873).
-- Ces essais portent surtout sur des sujets non carencés. Ils ne disent rien sur la correction d'une carence documentée (dosage sanguin et avis médical) [?].
+- Ces essais portent surtout sur des sujets non carencés. Ils ne disent rien sur la correction d'une carence documentée (dosage sanguin et avis médical) [?]. La recommandation 2024 de l'Endocrine Society exclut explicitement ces personnes ; elle suggère de ne pas supplémenter au-delà des apports de référence les adultes en bonne santé de moins de 75 ans, et suggère une supplémentation empirique chez les 1-18 ans, les 75 ans et plus, les femmes enceintes et le prédiabète à haut risque (PMID 38828931).
 - Les effets « extra-osseux » vantés viennent surtout de cohortes observationnelles : causalité non démontrée [?].
 
 Dosage sanguin, méthodes et indications : [biomarqueur vitamine D (25-OH-D)](../biomarqueurs/biomarqueur-vitamine-d-25-oh.md).
 
 ## Mécanisme
-Hormone stéroïde dérivée du cholestérol ; son rôle dans l'absorption du calcium est établi, mais les résultats des ECR ci-dessous montrent que la supplémentation systématique ne se traduit pas par un bénéfice clinique chez le sujet non carencé. Détail du mécanisme non revérifié dans cette fiche [?].
+Hormone stéroïde dérivée du cholestérol ; son rôle dans l'absorption du calcium est établi, mais les résultats des ECR ci-dessous montrent que la supplémentation systématique ne se traduit pas par un bénéfice clinique chez le sujet non carencé. Détail du mécanisme non revérifié dans cette fiche : recherche d'une revue sur le métabolisme de la vitamine D et l'absorption intestinale du calcium non aboutie le 2026-11-11 (limite de débit PubMed) [?].
 
 ## Preuves par indication
 | Indication | Preuve |
@@ -35,7 +35,8 @@ Hormone stéroïde dérivée du cholestérol ; son rôle dans l'absorption du ca
 | Forme de la vitamine : cholécalciférol vs calcifédiol | méta-analyse de 17 études (1 575 sujets, essais randomisés et non randomisés mélangés) : calcifédiol élève plus le 25-OH-D que le cholécalciférol ; mesure du taux sanguin, pas un critère clinique [B] (PMID 39385006) |
 | Force musculaire, sarcopénie | Revue systématique en réseau 2026, adultes âgés avec sarcopénie (PMID 42712362) : la combinaison whey/acides aminés + vitamine D avec exercice fonctionnel n'est associée qu'à une amélioration possible du TUG ; l'effet de la vitamine D seule n'est pas isolé [?] |
 | Prévention de maladies via un taux sanguin > 30 ng/mL | [?] revue narrative fondée sur des cohortes, qui reconnaît que les ECR « montrent rarement des bénéfices » (PMID 39861407) ; association, pas preuve causale |
-| Correction d'une carence | non couverte par les sources lues ; avis médical [?] |
+| Prévention chez des sujets sans indication établie (recommandation) | Endocrine Society 2024 : contre une supplémentation empirique au-delà des apports de référence chez l'adulte sain < 75 ans ; en faveur chez 1-18 ans (rachitisme, infections respiratoires), ≥ 75 ans (mortalité), grossesse, prédiabète à haut risque ; doses optimales non définies, pas de dépistage systématique du 25-OH-D ; recommandations conditionnelles (« suggère »), ne s'appliquent pas aux indications établies de traitement (PMID 38828931) |
+| Correction d'une carence | le traitement d'une carence figure comme indication d'AMM du calcifédiol (RCP, voir Formes) ; aucun essai ni méta-analyse de ce type retrouvé dans cette fiche (la recommandation 2024 exclut ces patients) ; avis médical [?] |
 
 Lecture : l'effet respiratoire est réel mais petit. L'analyse en données individuelles le concentre chez les très carencés ; la mise à jour en données agrégées ne retrouve pas de différence significative selon le taux de base. Il ne justifie pas à lui seul une supplémentation chez le sujet non carencé.
 
@@ -43,21 +44,22 @@ Limite : VITAL a testé 2000 UI/j sur 5,3 ans chez des adultes âgés ; la méta
 
 ## Concentrations étudiées vs concentrations vendues
 - Étudiée : 2000 UI/j (VITAL), soit 50 µg (1 µg = 40 UI, conversion standard).
-- Repères réglementaires : valeur nutritionnelle de référence de l'étiquetage 5 µg (200 UI) (règlement (UE) n° 1169/2011, annexe XIII, relevé via recherche web, texte officiel non rouvert [?]) ; limite supérieure de sécurité 100 µg/j (4000 UI) chez l'adulte ; dose journalière maximale proposée dans les compléments en France : 50 µg/j (adulte), 25 µg/j (≤ 10 ans) (ANSES, avis saisine n° 2023-SA-0165 du 2024-07-31, projet d'arrêté, consulté le 2026-10-06 ; non confirmé que l'arrêté du 9 mai 2006 ait été modifié [?]).
-- Vendues : ampoules et compléments de 1000 à plusieurs milliers d'UI : gamme de marché non relevée dans cette fiche [?].
+- Repères réglementaires : valeur nutritionnelle de référence de l'étiquetage 5 µg (200 UI) (règlement (UE) n° 1169/2011, annexe XIII, partie A, vitamine D = 5 µg, relevé le 2026-11-11 sur la copie legislation.gov.uk du règlement, pas sur EUR-Lex) ; limite supérieure de sécurité 100 µg/j (4000 UI) chez l'adulte ; dose journalière maximale proposée dans les compléments en France : 50 µg/j (adulte), 25 µg/j (≤ 10 ans) (ANSES, avis saisine n° 2023-SA-0165 du 2024-07-31, projet d'arrêté, consulté le 2026-10-06 ; aucun arrêté publié confirmant ce plafond retrouvé le 2026-11-11 (recherche web : projet de refonte de l'arrêté du 9 mai 2006 évoqué, harmonisation européenne annoncée pour 2026) [?]).
+- Vendues : ampoules et compléments de 1000 à plusieurs milliers d'UI (fiches produits liées : 1 000 UI/goutte, 300 UI/goutte, ampoule 100 000 UI) ; gamme complète du marché non relevée [?].
 
 ## Formes disponibles et statut
 - **Complément alimentaire** (gouttes, capsules, sprays) : cholécalciférol (D3) ou ergocalciférol (D2) ; statut : voir ci-dessus.
-- **Médicament** : des spécialités à base de vitamine D existent (ampoules, flacons), sur prescription ou non selon la présentation ; liste, statut et remboursement non vérifiés sur la BDPM [?].
-- Comparaison D2 vs D3, formes en spray : non étudiée ici [?]. Calcifédiol vs D3 : voir tableau (PMID 39385006) ; statut du calcifédiol en France non vérifié [?].
+- **Médicament** : Uvedose 100 000 UI (colécalciférol, ampoule) : Liste II ; contre-indiqué en cas d'hypercalcémie, hypercalciurie, lithiase calcique ; arrêt si calcémie > 2,65 mmol/l (RCP ANSM mis à jour le 2023-12-21, consulté le 2026-11-11). Zymad 10 000 UI/ml (300 UI/goutte) : non soumis à prescription médicale selon le RCP ANSM (mis à jour le 2023-06-13, consulté le 2026-11-11). Remboursement : non revérifié dans cette fiche (voir fiches produits) [?].
+- Comparaison D2 vs D3, formes en spray : non étudiée ici [?]. Calcifédiol vs D3 : voir tableau (PMID 39385006) ; calcifédiol : Dedrogyl 15 mg/100 ml (5 µg/goutte) est un médicament en Liste II, indiqué notamment dans le traitement de la carence en vitamine D de l'adulte et l'ostéomalacie (copie ANSM du RCP de 2008, consultée le 2026-11-11 ; la BDPM annonce un RCP plus récent, non relu) ; un générique existe (Calcifédiol Desma).
 - Topique, injectable : sans objet dans cette fiche.
-- Dopage : statut AMA non vérifié (wada-ama.org inaccessible, 2026-10-06) [?].
+- Dopage : statut AMA non vérifié (liste 2026 inaccessible le 2026-10-06 et le 2026-11-11 : PDF et site wada-ama.org renvoient une réponse vide) [?].
 
 ## Sécurité, interactions, incompatibilités
-- **Surdosage** : toxicité définie dans des recommandations pédiatriques indiennes (avis de comité, 2021) par une 25(OH)D > 100 ng/mL avec hypercalcémie et/ou hypercalciurie (PMID 34969941, population pédiatrique). VITAL (2000 UI/j, 5,3 ans) : aucun excès d'hypercalcémie ni d'autres événements indésirables [B, ECR unique n=25871] (PMID 30415629). Au-dessus de la limite de 100 µg/j : pas de bénéfice démontré, risque non quantifié ici [?].
-- **Interactions médicamenteuses** (diurétiques thiazidiques, digitaliques, corticoïdes, anticonvulsivants, orlistat, etc.) : non retrouvées dans des sources vérifiées pour cette fiche [?] ; à vérifier dans le RCP (BDPM) ou avec un pharmacien.
-- **Populations à risque** : sarcoïdose, hyperparathyroïdie, hypercalcémie, lithiase calcique, insuffisance rénale : non documentées ici [?] ; avis médical avant toute dose supérieure à l'apport usuel.
-- **Association calcium** : les compléments de calcium n'ont pas été étudiés ici [?].
+- **Surdosage** : toxicité définie dans des recommandations pédiatriques indiennes (avis de comité, révision 2021) par une 25(OH)D > 100 ng/mL avec hypercalcémie et/ou hypercalciurie (PMID 34969941, population pédiatrique). VITAL (2000 UI/j, 5,3 ans) : aucun excès d'hypercalcémie ni d'autres événements indésirables [B, ECR unique n=25871] (PMID 30415629) ; les méta-analyses d'ECR en trouvent un petit excès (ci-dessous). Au-dessus de la limite de 100 µg/j : pas de bénéfice démontré, risque non quantifié ici [?].
+- **Hypercalcémie en essais** : méta-analyse de 22 ECR (12 952 sujets) à 3200-4000 UI/j pendant ≥ 6 mois : hypercalcémie RR 2,21 (1,26-3,87), soit environ 4 cas pour 1000 ; chutes RR 1,25 (1,01-1,55 ; 4 études) et hospitalisations RR 1,16 (1,01-1,33 ; 7 études) ; calciurie, lithiases et mortalité sans différence ; déclaration des événements indésirables jugée incomplète [A, effet faible] (PMID 36853379). Méta-analyse de 48 ECR (19 833 sujets, ≥ 24 semaines, doses variées) : hypercalcémie RR 1,54 (1,09-2,18), hypercalciurie RR 1,64 (1,06-2,53), lithiases RR 0,66 (0,41-1,09, non significatif) ; non modulé par la dose ni le taux de base [A] (PMID 27604776).
+- **Interactions médicamenteuses** (RCP Zymad, ANSM, mis à jour le 2023-06-13, consulté le 2026-11-11) : diurétiques thiazidiques (risque accru d'hypercalcémie, moindre excrétion urinaire du calcium) ; digoxine (surveillance accrue, risque d'arythmie) ; anticonvulsivants inducteurs enzymatiques, glucocorticoïdes, rifampicine (baisse des concentrations ou de l'effet de la vitamine D : dosage et supplémentation si besoin) ; résines chélatrices (espacer d'au moins 2 h) ; orlistat (moindre absorption). Le RCP d'Uvedose 100 000 UI ne cite que l'orlistat (RCP 2023-12-21) : les listes diffèrent selon la spécialité, lire le RCP du produit utilisé.
+- **Populations à risque** : contre-indications du RCP Zymad : hypercalcémie, hypercalciurie, lithiase calcique, hypervitaminose D, néphrocalcinose ; sarcoïdose (rapport bénéfice/risque et surveillance étroite) ; insuffisance rénale (prudence, risque de calcification des tissus mous) ; arrêt si calcémie > 2,65 mmol/l ou calciurie > 300 mg/24 h chez l'adulte (ANSM, consulté le 2026-11-11). Hyperparathyroïdie non documentée ici [?]. Avis médical avant toute dose supérieure à l'apport usuel.
+- **Association calcium** : les RCP demandent de tenir compte de l'apport total en vitamine D et surveillent calcémie et calciurie à doses fortes et répétées (ANSM, consulté le 2026-11-11) ; effet clinique de l'association calcium + vitamine D non étudié ici [?].
 - Grossesse, enfants, nourrissons : recommandations spécifiques (prescrites) non couvertes ici ; ne pas extrapoler les doses adultes.
 
 ## Mythes marketing démontés
@@ -79,15 +81,19 @@ Voir aussi : [ostéoporose et densité osseuse](../conditions/osteoporose-et-den
 - PMID 24768505 — Bolland MJ et al., *Lancet Diabetes Endocrinol* 2014. doi:10.1016/S2213-8587(14)70068-3
 - PMID 30415629 — Manson JE et al., *N Engl J Med* 2019 (VITAL). doi:10.1056/NEJMoa1809944
 - PMID 39861407 — Grant WB et al., *Nutrients* 2025 (revue narrative). doi:10.3390/nu17020277
-- PMID 34969941 — Gupta P et al., *Indian Pediatr* 2021 (recommandations pédiatriques, seuil de toxicité). Pas de DOI dans PubMed.
+- PMID 34969941 — Gupta P et al., *Indian Pediatr* 2022 (recommandations pédiatriques révisées 2021, seuil de toxicité). Pas de DOI dans PubMed.
 - PMID 32749491 — Okereke OI et al., *JAMA* 2020 (VITAL-DEP). doi:10.1001/jama.2020.10224
 - PMID 30675873 — Martineau et al., *Health Technol Assess* 2019 (données individuelles). doi:10.3310/hta23020
 - PMID 33798465 — Jolliffe et al., *Lancet Diabetes Endocrinol* 2021. doi:10.1016/S2213-8587(21)00051-6
 - PMID 35082139 — Hahn et al., *BMJ* 2022 (VITAL, auto-immunité). doi:10.1136/bmj-2021-066452
 - PMID 38272846 — Costenbader et al., *Arthritis Rheumatol* 2024. doi:10.1002/art.42811
 - PMID 39385006 — Bouden et al., *Eur J Clin Nutr* 2024. doi:10.1038/s41430-024-01520-x
+- PMID 38828931 — Demay MB et al., *J Clin Endocrinol Metab* 2024 (recommandation Endocrine Society). doi:10.1210/clinem/dgae290
+- PMID 36853379 — Zittermann A et al., *Eur J Nutr* 2023. doi:10.1007/s00394-023-03124-w
+- PMID 27604776 — Malihi Z et al., *Am J Clin Nutr* 2016. doi:10.3945/ajcn.116.134981
 - PMID 42712362 — Yang B et al., *Front Nutr* 2026. doi:10.3389/fnut.2026.1892302. Revue systématique en réseau sur supplémentation protéique et exercice (sarcopénie) ; la vitamine D n'y est qu'une co-intervention.
 - ANSES, avis saisine n° 2023-SA-0165, 2024-07-31 (doses journalières maximales proposées, LSS), consulté le 2026-10-06.
-- Règlement (UE) n° 1169/2011, annexe XIII (VNR), relevé indirectement, consulté le 2026-10-06.
+- Règlement (UE) n° 1169/2011, annexe XIII (VNR), copie legislation.gov.uk, consulté le 2026-11-11.
+- RCP ANSM Uvedose 100 000 UI (mis à jour 2023-12-21), Zymad 10 000 UI/ml (2023-06-13), Dedrogyl (copie 2008), consultés le 2026-11-11.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
