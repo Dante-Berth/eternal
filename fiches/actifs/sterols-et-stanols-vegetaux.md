@@ -19,7 +19,7 @@ sources_verifiees: partielle
 - **À éviter** : enfants, femmes enceintes ou allaitantes (ANSES).
 
 ## Mécanisme
-Les stérols et stanols interfèrent avec l'absorption intestinale du cholestérol (énoncé du résumé de PMID 27591863). Détail moléculaire : non lu [?].
+Les stérols et stanols réduisent l'absorption intestinale du cholestérol par solubilisation compétitive dans les micelles mixtes, via le transporteur NPC1L1 ; l'absorption des phytostérols eux-mêmes est faible, ils sont réexcrétés par les transporteurs ABCG5/G8 (PMID 21437027, revue narrative) [C].
 
 ## Preuves par indication
 | Question | Résultat | Preuve |
@@ -35,7 +35,8 @@ Sur le LDL-C, l'effet est comparable à celui de l'[avoine](avoine-et-beta-gluca
 
 ## Concentrations étudiées vs concentrations vendues
 - Effet ≥ 0,2 mmol/L dès 0,5-1 g/j de stérols/stanols (PMID 42275989). Dose moyenne dans la méta-analyse sur les caroténoïdes : 2,5 g/j (PMID 27591863).
-- Allégation européenne autorisée, d'après l'EFSA (2012) : environ 3 g/j de stérols ou stanols, baisse de LDL-C d'environ 11 %, plateau atteint en 2 à 3 semaines ; chiffres lus dans des résumés secondaires, opinion non lue [?]. Texte du règlement et teneurs des produits français : non consultés [?].
+- Revue de 2009 (en hongrois, résumé relu) : 2 à 3 g/j baissent le LDL-C d'environ 7-11 % ; au-delà de 3 g/j, pas de baisse supplémentaire ; l'auteur note qu'aucun effet délétère n'est décrit jusqu'à 8,6 g/j (PMID 19258244) [A, revue narrative ancienne]. Une revue de 2005 donne environ 10 % de baisse à 2 g/j (PMID 16596801).
+- Allégation européenne (EFSA 2012 : ~3 g/j, ~11 %, plateau en 2-3 semaines) : opinion EFSA inaccessible (HTTP 403 le 2026-11-11), chiffres connus seulement par des résumés secondaires ; texte du règlement UE de l'allégation non obtenu (EUR-Lex vide le 2026-11-11) [?]. Teneurs des produits français : non recherchées [?].
 - Teneur des produits vendus en France et prix : non recherchés [?].
 
 ## Formes disponibles et statut
@@ -46,8 +47,9 @@ Sur le LDL-C, l'effet est comparable à celui de l'[avoine](avoine-et-beta-gluca
 ## Sécurité, interactions, incompatibilités
 - **Caroténoïdes** : 41 ECR, 3 306 sujets, ~2,5 g/j : bêta-carotène −16,3 %, alpha-carotène −14,4 %, lycopène −12,3 % (valeurs non standardisées) ; vitamines A et D non modifiées ; valeurs restées dans les normes. Publication avec co-auteurs de Unilever R&D (fabricant de produits enrichis) [A, conflit d'intérêts] (PMID 27591863). L'ANSES recommande d'atteindre au moins les repères de fruits et légumes du PNNS pour compenser.
 - **Phytostérols plasmatiques en hausse, conséquence cardiovasculaire inconnue** (ANSES 2014).
-- **Contre-indications à discuter avec un médecin** : sitosterolémie (maladie rare d'absorption des stérols végétaux) : non sourcé dans cette fiche [?]. Hypercholestérolémie familiale : ne remplace pas le traitement (voir [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md)).
-- Interaction avec les statines : effet additif sur le LDL-C, pas d'événement indésirable relevé dans le résumé (PMID 27539156), sécurité à long terme non documentée [?].
+- **Sitostérolémie** (mutations rares des transporteurs ABCG5/G8 : xanthomes, athérosclérose précoce ; l'ézétimibe réduit les stérols végétaux et fait régresser les xanthomes) (PMID 21437027) : les personnes atteintes sont vivement invitées à éviter les aliments enrichis (PMID 19258244). Hypercholestérolémie familiale : ne remplace pas le traitement (voir [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md)).
+- Interaction avec les statines : effet additif sur le LDL-C, pas d'événement indésirable relevé dans le résumé (PMID 27539156). Les phytostérols plasmatiques montent aussi sous statine ; la controverse sur la sécurité de l'association est signalée (PMID 21437027).
+- **Avis d'experts allemands (2023)** : sur la base de l'effet LDL-C et de l'absence de signal de sécurité, les phytostérols sont une option diététique ; leurs bénéfices cliniques ne sont pas établis par des essais d'événements à long terme ; plusieurs auteurs déclarent des liens avec Unilever, BASF, Upfield ou Raisio (PMID 36839186) [B, avis d'experts avec conflits d'intérêts].
 - Régime pauvre en graisses : les produits enrichis sont gras (margarines) ; leur place dans un régime dépend du reste de l'alimentation, non traité ici [?].
 
 ## Mythes marketing démontés
@@ -65,6 +67,10 @@ Voir aussi : [LDL-C, cholestérol total et HDL-C](../biomarqueurs/biomarqueur-ld
 - PMID 37225641 — Fontané L. et al., *Nutr Metab Cardiovasc Dis* 2023 (aliments enrichis, LDL-C). doi:10.1016/j.numecd.2023.04.014
 - PMID 27539156 — Han S. et al., *Sci Rep* 2016 (stérols/stanols chez les patients sous statine). doi:10.1038/srep31337
 - PMID 27591863 — Baumgartner S. et al., *Eur J Nutr* 2017 (vitamines liposolubles et caroténoïdes ; co-auteurs Unilever). doi:10.1007/s00394-016-1289-7
+- PMID 36839186 — Windler E. et al., *Nutrients* 2023 (avis d'un panel d'experts allemands ; liens industriels déclarés). doi:10.3390/nu15040828
+- PMID 21437027 — Izar M.C. et al., *Genes Nutr* 2011 (phytostérols et phytostérolémie). doi:10.1007/s12263-010-0182-x
+- PMID 19258244 — Lugasi A., *Orv Hetil* 2009 (en hongrois ; résumé relu). doi:10.1556/OH.2009.28572
+- PMID 16596801 — Tikkanen M.J., *Handb Exp Pharmacol* 2005 (revue narrative). doi:10.1007/3-540-27661-0_7
 - PMID 33762150 — Schoeneck M. et al., *Nutr Metab Cardiovasc Dis* 2021 (aliments et LDL-C, revue de revues). doi:10.1016/j.numecd.2020.12.032
 - ANSES, « Aliments enrichis en phytostérols : un bénéfice global sur la prévention des maladies cardiovasculaires non démontré » (page publiée le 2014-06-25, consultée le 2026-11-11) : https://www.anses.fr/fr/content/aliments-enrichis-en-phytosterols-un-benefice-global-sur-la-prevention-des-maladies
 - EFSA 2012, opinions sur les stérols/stanols et le LDL-C (doi:10.2903/j.efsa.2012.2693) : chiffres lus dans des résumés secondaires, texte non lu.
