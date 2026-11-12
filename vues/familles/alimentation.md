@@ -1,8 +1,8 @@
 # Famille : alimentation
 
-Aliment, groupe d'aliments ou régime. 60 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Aliment, groupe d'aliments ou régime. 59 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (60)
+## Actifs (59)
 
 - [AGEs alimentaires (produits de glycation avancée) : réduire l'exposition](../../fiches/actifs/ages-glycation-alimentaire.md) [B] — coeur-metabolisme, longevite, prevention
 - [Ail et oignon (Allium)](../../fiches/actifs/ail-et-oignon.md) [A] — coeur-metabolisme, prevention
@@ -34,7 +34,6 @@ Aliment, groupe d'aliments ou régime. 60 fiches. Page générée par `python3 s
 - [Légumes : tier list et comparatif](../../fiches/actifs/legumes-comparatif-et-tier-list.md) [B] — coeur-metabolisme, prevention, longevite
 - [Légumes verts à feuilles (épinards, chou kale, salades)](../../fiches/actifs/legumes-verts-a-feuilles.md) [B] — coeur-metabolisme, cerveau, prevention
 - [Légumineuses (lentilles, pois chiches, haricots)](../../fiches/actifs/legumineuses.md) [A] — coeur-metabolisme, prevention, longevite
-- [Maïs grillé ou frit salé (corn nuts) après le sport](../../fiches/actifs/mais-grille-sale-apres-le-sport.md) [B] — muscle-os, prevention
 - [Millets, sorgho, teff, fonio et maïs](../../fiches/actifs/millets-sorgho-teff-fonio-et-mais.md) [B] — coeur-metabolisme, prevention
 - [Noix et fruits à coque](../../fiches/actifs/noix-et-fruits-a-coque.md) [A] — coeur-metabolisme, cerveau, longevite
 - [Patate douce (Ipomoea batatas)](../../fiches/actifs/patate-douce.md) [B] — coeur-metabolisme, longevite

@@ -56,7 +56,6 @@ Café et thé : voir [caféine](../../fiches/actifs/cafeine.md) et [thé et sant
 - [Seigle et orge](../../fiches/actifs/seigle-et-orge.md)
 - [Kamut (blé khorasan), boulgour et blés anciens](../../fiches/actifs/kamut-boulgour-et-bles-anciens.md)
 - [Millets, sorgho, teff, fonio et maïs](../../fiches/actifs/millets-sorgho-teff-fonio-et-mais.md)
-- [Maïs grillé ou frit salé (corn nuts) après le sport](../../fiches/actifs/mais-grille-sale-apres-le-sport.md)
 - [Céréales : comparatif et top 3](../../fiches/actifs/cereales-comparatif-et-top-3.md)
 - [Aliments fermentés (yaourt, kéfir, kimchi, choucroute)](../../fiches/actifs/aliments-fermentes-kefir-yaourt-kimchi.md)
 - [Cacao et chocolat noir](../../fiches/actifs/cacao-et-chocolat-noir.md)
