@@ -5,7 +5,7 @@ famille: complement
 cibles: [peau, sens-bouche]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-12
 sources_verifiees: partielle
 ---
 # Astaxanthine
@@ -15,13 +15,13 @@ sources_verifiees: partielle
 - **Lipides/glycémie** : baisse modeste du LDL, des triglycérides, de la glycémie à jeun et de l'HbA1c, surtout chez diabétiques/prédiabétiques [A, petits essais hétérogènes] (PMID 42100673, 39064656).
 - **Peau** : hydratation et élasticité un peu mieux que placebo ; rides non significatives [A, contradictoire] (PMID 34578794, 40761858).
 - **Performance sportive** : aucun gain de VO2max, de contre-la-montre ni de puissance ; baisse de la CK après effort [A] (PMID 42197030).
-- **Cognition, fertilité masculine** : non démontré chez l'humain [A] (PMID 38243785, 41714744). **Longévité humaine** : aucune donnée trouvée [?].
+- **Cognition, fertilité masculine** : non démontré chez l'humain [A] (PMID 38243785, 41714744). **Longévité humaine** : aucune donnée trouvée (voir la section Longévité).
 - **UE** : complément alimentaire, nouvel aliment (« Novel Food ») autorisé jusqu'à **8 mg d'astaxanthine/jour** (adultes et plus de 14 ans) (règlement d'exécution (UE) 2023/1581, consulté le 2026-10-06). Les produits américains à 12 mg dépassent ce plafond.
 - Presque tous les essais positifs sur la peau et les yeux sont financés ou co-signés par des fabricants d'astaxanthine (voir plus bas).
 
 ## Mécanisme
 - Pigment lipophile qui s'insère dans la membrane cellulaire sur toute son épaisseur ; piège les radicaux libres et l'oxygène singulet, freine la peroxydation lipidique. Décrit ainsi par une revue d'un auteur de la Société internationale des caroténoïdes (revue narrative, sans données d'essai originales) (PMID 33783748) [D].
-- Voies Nrf2, NF-kB, apoptose : démontrées en cellules et chez l'animal (PMID 42177227, rats vieillis à la D-galactose) [C]. Aucune preuve que ces voies soient modifiées aux doses orales chez l'humain [?].
+- Voies Nrf2, NF-kB, apoptose : démontrées en cellules et chez l'animal (PMID 42177227, rats vieillis à la D-galactose) [C]. Chez l'humain, un seul ECR trouvé (femmes avec SOPK, 8 mg/j pendant 40 jours) : expression de Nrf2, HO-1 et NQ-1 augmentée dans les cellules de la granulosa (tissu ovarien), TAC et catalase sériques plus élevées, MDA et SOD sériques inchangés [B, ECR unique] (PMID 35237893) ; un essai pilote (12 mg/j, 6 semaines, 44 femmes analysées) rapporte une activation de l'autophagie dans ces mêmes cellules [B, ECR pilote n=44] (PMID 42720188). Population et tissu très spécifiques : aucune preuve de ces effets chez l'adulte sain ou dans d'autres organes.
 - Biodisponibilité : lipophile, mieux absorbée avec un repas gras (affirmation de la marque du produit étudié ; non vérifiée par un essai lu ici [M]).
 
 ## Preuves par indication
@@ -47,32 +47,32 @@ Lecture : le « effet photoprotecteur » repose sur un petit essai industriel ; 
 - 12 ECR (n=380) : MDA en baisse (SMD -0,95, IC -1,67 à -0,23) ; IL-6 en baisse chez les diabétiques de type 2 (-0,70 pg/mL) [A] (PMID 35091276).
 - 7 ECR à l'effort (n=188) : seul AOPP baisse (SMD -1,06) ; MDA, SOD, CK, IL-6 non significatifs [A] (PMID 41710469).
 - CRP : dans une méta-analyse de 26 essais de caroténoïdes, l'astaxanthine fait baisser la CRP de 0,30 mg/L (IC -0,51 à -0,09) [A] (PMID 33998846). Écart cliniquement minime.
-- Un marqueur sanguin qui baisse ne prouve pas un bénéfice sur la maladie [?].
 
 ### Lipides et glycémie
 - 9 ECR, 403 patients prédiabétiques/diabétiques : glycémie à jeun -16,1 mg/dL, HbA1c -0,34 point, LDL -9,4 mg/dL, triglycérides -20,9 mg/dL, HDL +3,0 mg/dL ; HOMA-IR, poids et IMC inchangés [A] (PMID 42100673).
 - Méta-analyse de lipides antioxydants (astaxanthine) : LDL -0,11 mmol/L, cholestérol total -0,22 mmol/L, triglycérides -0,46 mmol/L, HDL +0,13 mmol/L [A] (PMID 39064656).
 - Sujets à risque de syndrome métabolique (7 ECR, n=321) : effets « marginaux » sur le cholestérol total et la tension, effet significatif sur le LDL [A] (PMID 35631193).
-- Aucun critère dur (infarctus, mortalité) [?].
+- Aucun essai sur critère dur (infarctus, mortalité) trouvé (PubMed, 2026-11-12) ; une revue de 2012 notait déjà qu'aucune étude clinique cardiovasculaire n'avait été rapportée (PMID 22349894) [?].
 
 ### Yeux et fatigue visuelle
 - Enfants 10-14 ans, 4 mg/j pendant 84 jours (n=64) : score CVS-Q -4,00 vs -1,72 sous placebo ; auteurs affiliés à AstaReal (fabricant) [B, ECR unique n=64] (PMID 40014233).
 - Mélange anthocyane + astaxanthine + lutéine, 6 semaines, n=44 : réponse pupillaire et accommodation meilleures ; produit multi-actifs, auteurs liés à DHC [B] (PMID 34376917).
 - Revue systématique de 9 ECR sur la myopie : bénéfices « modestes » (MPOD, fatigue visuelle) pour les caroténoïdes, pas de réduction cohérente de la progression de la myopie [B] (PMID 41515122).
-- Aucune donnée spécifique à l'astaxanthine seule chez l'adulte lue ici [?].
+- Adultes sains, 60 participants, 9 mg/j d'astaxanthine (dans un aliment) pendant 6 semaines : acuité visuelle corrigée de l'œil dominant mieux protégée après travail sur écran chez les ≥ 40 ans seulement ; aucune différence chez les < 40 ans, ni sur l'acuité fonctionnelle ni sur le réflexe pupillaire [B, ECR unique n=60] (PMID 36777084). Affiliations des auteurs non relues.
 
 ### Cognition
 - 11 ECR, 346 sujets sains : exactitude cognitive SMD 0,12 (IC -0,02 à 0,26), temps de réaction non significatif [A] (PMID 38243785).
 - Revue de 2 ECR d'astaxanthine : un seul rapporte un gain de mémoire épisodique verbale ; conclusion « difficile » (PMID 32120794) [B].
 - Un ECR à 4 composants (bacopa, lycopène, astaxanthine, B12, n=80, 60 ans et plus) : TMT-B -21 s ; impossible d'attribuer l'effet à l'astaxanthine, financement/auteurs Menarini [B] (PMID 33375429).
-- Prévention du déclin cognitif ou de la démence chez l'humain : [?].
+- Un pilote de 12 semaines chez 21 personnes avec trouble cognitif léger (astaxanthine + sésamine) : vitesse psychomotrice et de traitement meilleures que sous placebo au test CNSVS ; effet non attribuable à l'astaxanthine seule [B, ECR pilote n=21] (PMID 29614679).
+- Prévention du déclin cognitif ou de la démence chez l'humain : aucun essai trouvé (PubMed, 2026-11-12) [?].
 
 ### Fertilité masculine
 - Méta-analyse (3 essais humains, 7 études animales) : aucune amélioration significative des paramètres du sperme chez l'humain ; amélioration nette chez l'animal [A, très faible certitude] (PMID 41714744).
 - Congélation du sperme (astaxanthine ajoutée au milieu, pas par voie orale) : sans lien avec une prise orale (PMID 41714661).
 
 ### Longévité
-- Recherche PubMed sur « astaxanthin lifespan longevity » : aucun essai humain sur la mortalité, la durée de vie ou des biomarqueurs de vieillissement trouvé [?].
+- Recherche PubMed sur « astaxanthin lifespan longevity » : aucun essai humain sur la mortalité, la durée de vie ou des biomarqueurs de vieillissement trouvé (recherches « astaxanthin lifespan longevity » et « astaxanthin aging biomarkers telomere humans », PubMed, 2026-11-12) [?].
 - Chez le rat vieilli par D-galactose, effet protecteur sur foie et cerveau [C] (PMID 42177227). Modèle de vieillissement accéléré, non transposable à l'humain.
 
 ## Concentrations étudiées vs concentrations vendues
@@ -84,16 +84,15 @@ Lecture : le « effet photoprotecteur » repose sur un petit essai industriel ; 
 ## Formes disponibles et statut
 - **Complément alimentaire (UE)** : l'oléorésine riche en astaxanthine de *Haematococcus pluvialis* est un nouvel aliment inscrit à la liste de l'Union (règlement d'exécution (UE) 2017/2470). Conditions d'usage : compléments alimentaires, 40 à 80 mg d'oléorésine/jour, soit au plus 8 mg d'astaxanthine/jour, adultes et plus de 14 ans ; 2,3 mg/j pour 3 à moins de 10 ans, 5,6 mg/j pour 10 à moins de 14 ans (règlement d'exécution (UE) 2023/1581 du 1er août 2023 modifiant 2017/2470 ; considérants 4, 5 et 6, texte lu sur EUR-Lex, consulté le 2026-10-06). Le règlement 2023/1581 prévoit un étiquetage contre la prise simultanée de plusieurs compléments à l'astaxanthine (considérant 9).
 - **EFSA** : avis 2020, astaxanthine en compléments à 8 mg/j au maximum, plus l'alimentation (poissons, crustacés) : sûr pour l'adulte ; la dose journalière admissible (DJA) est de 0,2 mg/kg de poids corporel (PMID 32874213). Avis 2025 : l'exposition adulte totale, avec la dose supplémentaire autorisée, est « au niveau de la DJA » (PMID 41346945, 41346946).
-- Un complément à 12 mg/j dépasse donc le plafond de 8 mg du règlement lu. Position de la DGCCRF sur ce point : non consultée [?].
-- **Médicament** : aucun médicament à l'astaxanthine en France (BDPM non interrogée pour cette fiche) [?].
-- **AMA/antidopage** : l'astaxanthine n'est pas citée dans les recherches faites ; la liste 2026 de l'AMA n'a pas pu être lue ici : statut à vérifier sur la liste en vigueur (wada-ama.org, non consultée) [?].
+- Un complément à 12 mg/j dépasse donc le plafond de 8 mg du règlement lu. Position de la DGCCRF sur ce point : aucune source trouvée (recherche web, 2026-11-12) [?].
+- **Médicament** : aucun médicament à l'astaxanthine en France (BDPM : recherche par script non exploitable le 2026-11-12, résultat non confirmé) [?].
+- **AMA/antidopage** : l'astaxanthine n'est pas citée dans les recherches faites ; la liste 2026 de l'AMA n'a pas pu être lue (wada-ama.org renvoie un contrôle anti-robot, tentative 2026-11-12 ; les copies PDF de tiers ne sont pas la source officielle et n'ont pas été utilisées) : statut à vérifier sur la liste en vigueur [?].
 - **Cosmétique topique** : statut CosIng non vérifié ; preuves topiques limitées à 2 études ouvertes dans la méta-analyse (PMID 34578794) [B].
 
 ## Sécurité, interactions, incompatibilités
-- Pas d'événement indésirable grave dans la revue systématique de 11 études sur la peau (PMID 32202443) [B]. Les études durent surtout de 4 à 12 semaines : tolérance à long terme à doses élevées non documentée [?].
-- **Coloration cutanée orange** (caroténodermie) à forte dose : couramment rapportée mais aucune source lue ici ; marquée [?].
-- **Anticoagulants, antihypertenseurs, immunosuppresseurs** : mises en garde fréquentes sur les pages de marques ; aucune interaction documentée dans les sources PubMed lues [?]. Prudence logique avec les antihypertenseurs, vu l'effet marginal sur la tension (PMID 35631193), et par défaut avec les anticoagulants. Avis médical.
-- **Grossesse, allaitement, enfants** : aucune étude lue sur la grossesse [?]. En UE, les produits à 8 mg sont réservés aux plus de 14 ans ; EFSA 2025 : consommation simultanée de compléments et d'aliments enrichis déconseillée pour enfants et adolescents (PMID 41346945).
+- Pas d'événement indésirable grave dans la revue systématique de 11 études sur la peau (PMID 32202443) [B]. Les études durent surtout de 4 à 12 semaines. EFSA 2020 : 8 mg/j en complément plus l'alimentation est sûr pour l'adulte (PMID 32874213) ; tolérance à long terme à doses supérieures (12 mg et plus) : aucune donnée trouvée (PubMed, 2026-11-12) [?].
+- **Anticoagulants** : un cas publié (femme de 69 ans sous warfarine stable) : ecchymoses un jour après l'ajout d'astaxanthine, INR passé de 1,4 à 10,38, lien causal jugé « probable » par les auteurs [cas clinique unique] (PMID 31073352) ; une revue narrative signale un risque de saignement avec plusieurs antioxydants dont l'astaxanthine (PMID 41155474). Pas d'étude contrôlée : avis médical avant association. Antihypertenseurs : prudence théorique vu l'effet marginal sur la tension (PMID 35631193). Immunosuppresseurs : aucune donnée trouvée.
+- **Grossesse, allaitement, enfants** : aucune étude humaine sur la grossesse ou l'allaitement trouvée, seulement des modèles animaux (PubMed, 2026-11-12) [?]. En UE, les produits à 8 mg sont réservés aux plus de 14 ans ; EFSA 2025 : consommation simultanée de compléments et d'aliments enrichis déconseillée pour enfants et adolescents (PMID 41346945).
 - **Plafond** : un adulte de 70 kg a une DJA de 14 mg/j (0,2 mg/kg × 70 kg, calcul à partir de PMID 32874213), apport alimentaire inclus ; 12 mg en complément laisse peu de marge.
 - **Conflits d'intérêt** : essai MED, auteurs FUJIFILM (PMID 29941810) ; essai oculaire pédiatrique, auteurs AstaReal (PMID 40014233) ; essai Menarini (PMID 33375429), essai Pharmanex (PMID 38892705) ; la revue sur la peau signale elle-même que « many of the studies were funded by commercial entities » (PMID 32202443). Les méta-analyses sportives (PMID 42197030) et métaboliques (PMID 42100673) viennent d'équipes universitaires sans lien déclaré dans les affiliations lues.
 
@@ -131,6 +130,13 @@ Voir aussi : [Vue : DMLA et cataracte](../conditions/vue-dmla-et-cataracte.md).
 - PMID 32120794 — Nouchi R et al., *Nutrients* 2020 (cognition). doi:10.3390/nu12030617
 - PMID 33375429 — Crosta F et al., *Nutrients* 2020 (BLAtwelve). doi:10.3390/nu13010056
 - PMID 38892705 — Lopresti AL et al., *Nutrients* 2024 (mélange vitamine E, astaxanthine, raisin). doi:10.3390/nu16111770
+- PMID 35237893 — Gharaei R et al., *J Assist Reprod Genet* 2022 (SOPK, Nrf2).
+- PMID 42720188 — Maleki-Hajiagha A et al., *Hum Fertil* 2026 (pilote, autophagie).
+- PMID 36777084 — Sekikawa T et al., *J Clin Biochem Nutr* 2023 (fonction visuelle).
+- PMID 29614679 — Ito N et al., *J Alzheimers Dis* 2018 (astaxanthine + sésamine, MCI).
+- PMID 31073352 — Santiyanon N, Yeephu S, *J Cardiol Cases* 2019 (cas warfarine).
+- PMID 41155474 — Dobre MZ et al., *Int J Mol Sci* 2025 (revue narrative, saignement).
+- PMID 22349894 — Fassett RG, Coombes JS, *Molecules* 2012 (revue).
 - PMID 41714744 — Dehpahni MF et al., *Sci Rep* 2026 (fertilité masculine). doi:10.1038/s41598-026-39963-w
 - PMID 41714661 — Babaei Hoolari B et al., *Sci Rep* 2026 (sperme, congélation). doi:10.1038/s41598-026-38070-0
 - PMID 42177227 — Zhang et al., *Sci Rep* 2026 (rats vieillis). doi:10.1038/s41598-026-52939-0
