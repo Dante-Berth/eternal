@@ -5,7 +5,7 @@ famille: peptide
 cibles: [peau]
 preuve_globale: B
 statut_fr: mixte
-derniere_maj: 2026-10-10
+derniere_maj: 2026-11-12
 sources_verifiees: partielle
 ---
 # GHK-Cu (glycyl-histidyl-lysine cuivre, INCI : Copper Tripeptide-1)
@@ -13,9 +13,9 @@ sources_verifiees: partielle
 ## TL;DR
 - Beaucoup d'effets en culture cellulaire et chez l'animal [D] [C], presque rien chez l'humain : une revue de 2024 relève une « absence surprenante d'études cliniques » sur le GHK-Cu en anti-rides (PMID 39963574).
 - Seul essai randomisé identifié par ma recherche (une revue systématique de 2026 évoque « la plupart des essais randomisés, petits », sans que je les aie identifiés ; PMID 42787770) : 13 patients après laser CO2, **aucune différence objective** sur rides, rougeur ou qualité de peau ; seule la satisfaction déclarée était meilleure [B, ECR unique n=13] (PMID 16847171).
-- Cheveux : aucun essai humain du GHK-Cu seul trouvé [?] ; données ex vivo sur un analogue (AHK-Cu) [D].
+- Cheveux : aucun essai du GHK-Cu seul sur le cuir chevelu trouvé (tableau ci-dessous) ; données ex vivo sur un analogue (AHK-Cu) [D].
 - Pénétration : à travers une peau humaine intacte, presque aucun peptide ni cuivre ne passe in vitro [D] (PMID 25690343).
-- Incompatibilité « vitamine C / acides » : **hypothèse chimique et consigne de marque, aucune étude** sur peau ou formule [?]. Détail plus bas.
+- Incompatibilité « vitamine C / acides » : **hypothèse chimique et consigne de marque, aucune étude** sur peau ou formule (détail plus bas ; une revue 2026 souligne d'ailleurs que la spéciation et la stabilité du complexe dépendent de la formulation, PMID 42797253 [B, revue]).
 - Le GHK-Cu **injectable** vendu en ligne est visé nommément par la mise en garde de l'ANSM (2026) ; le cosmétique ne l'est pas.
 
 ## Mécanisme
@@ -27,43 +27,42 @@ sources_verifiees: partielle
 ## Preuves par indication
 | Indication | Résultat | Preuve |
 |---|---|---|
-| Rides, qualité de peau (topique seul) | Aucun essai contrôlé publié trouvé ; la revue 2024 conclut à l'absence d'études cliniques | [?] (PMID 39963574) |
+| Rides, qualité de peau (topique seul) | Aucun essai contrôlé publié trouvé ; la revue 2024 conclut à l'absence d'études cliniques | revue 2024 [B, revue narrative] (PMID 39963574) ; un second ECR rapporté par une revue 2026 est traité sous le tableau |
 | Soins après laser CO2 péri-buccal | 13 patients : pas de différence d'érythème, de rides ni de qualité de peau (évaluateurs en aveugle, analyse informatique) ; satisfaction déclarée meilleure (p = 0,04) | [B, ECR unique n=13] (PMID 16847171) |
 | Cicatrisation (animal) | Plaies ischémiques chez le rat (n=24) : surface réduite de 64,5 % à J13 vs 45,6 % (excipient) et 28,2 % (témoin), gel Iamin 2 % du fabricant ProCyte | [C] (PMID 14648529) |
 | Synthèse de collagène, élastase | Effets en culture ; inhibition de l'élastase de 49 % in vitro (liposomes) | [D] (PMID 37896245) |
-| Chute de cheveux (GHK-Cu seul) | Aucun essai humain trouvé (nouvelle recherche PubMed 2026-10-06 : seule une revue systématique 2026 réclame des essais en alopécie androgénétique, PMID 42787770) | [?] |
+| Chute de cheveux (GHK-Cu seul) | Aucun essai du GHK-Cu seul sur le cuir chevelu trouvé (PubMed, 2026-10-06 puis 2026-11-12 ; la revue systématique 2026, PMID 42787770, réclame des essais en alopécie androgénétique). Un essai ouvert (dandruff, 15 jours, scrub à acides + sérum à GHK-Cu parmi cinq actifs) rapporte +12,5 % de densité capillaire mais ne peut rien attribuer au cuivre (PMID 39449909) ; une revue 2026 cite une étude split-face de 18 personnes sur les sourcils, positive mais sans caractérisation du GHK-Cu, que je n'ai pas retrouvée dans PubMed (PMID 42797253) | [?] |
 | Analogue AHK-Cu sur follicules humains | Allongement des follicules ex vivo, prolifération des cellules de la papille | [D] (PMID 17703734) |
 | Complexe 5-ALA + GHK (sans cuivre), alopécie masculine | ECR n=45, 6 mois : nombre de cheveux augmenté vs placebo, pas de différence de longueur ni d'épaisseur | [B, ECR unique n=45] (PMID 27489425) |
 
-Revue systématique 2026 (20 études, dont 18 précliniques et 2 ECR) : au niveau clinique, satisfaction meilleure après laser et « réduction significative du volume et de la profondeur des rides par rapport aux témoins » ; limites reconnues par les auteurs : variabilité méthodologique, très peu d'essais bien conçus (PMID 42619529) [B, revue]. Le second ECR n'est pas nommé dans le résumé et je ne l'ai pas retrouvé dans PubMed (recherches du 2026-10-10) : cette phrase reste invérifiée [?].
+Revue systématique 2026 (20 études, dont 18 précliniques et 2 ECR) : au niveau clinique, satisfaction meilleure après laser et « réduction significative du volume et de la profondeur des rides par rapport aux témoins » ; limites reconnues par les auteurs : variabilité méthodologique, très peu d'essais bien conçus (PMID 42619529) [B, revue]. Le second ECR n'est pas nommé dans le résumé ; il n'a pas été retrouvé dans PubMed (recherches du 2026-10-10 et du 2026-11-12, plusieurs combinaisons GHK-Cu / copper tripeptide × rides, yeux, split-face) : la phrase sur les rides reste invérifiée [?]. Une autre revue (PMID 42797253) décrit les rapports cosmétiques historiques comme « petits ou incomplètement caractérisés » et l'essai post-laser de 13 patients comme négatif sur les critères objectifs [B, revue].
 
 La série japonaise de 18 918 hommes (finastéride + minoxidil + injections d'un cocktail contenant notamment du « copper tripeptide ») ne permet aucune conclusion sur le cuivre : association de traitements, pas de groupe témoin [B] (PMID 30057663).
 
 ## Concentrations étudiées vs concentrations vendues
-- Essais humains : concentrations non données dans le résumé de l'unique ECR (PMID 16847171) [?].
+- Essais humains : concentrations non données dans le résumé de l'unique ECR (PMID 16847171) ; texte intégral non consulté, concentration non établie [?].
 - Ex vivo : effet de l'AHK-Cu entre 10⁻¹² et 10⁻⁹ M (PMID 17703734) [D] ; aucune correspondance établie avec un % cosmétique.
-- Vendu : « 1 % de peptides de cuivre » (The Ordinary, sans préciser s'il s'agit du peptide pur ou d'une solution commerciale), « 2 % de peptide de cuivre » dans un complexe à 9 % de peptides (Nooance, consulté le 2026-10-06). Aucune étude ne relie ces % à un résultat clinique [?].
+- Vendu : « 1 % de peptides de cuivre » (The Ordinary, sans préciser s'il s'agit du peptide pur ou d'une solution commerciale), « 2 % de peptide de cuivre » dans un complexe à 9 % de peptides (Nooance, consulté le 2026-10-06). Aucune étude ne relie ces % à un résultat clinique ; une revue 2026 note que charge réelle, occupation molaire en cuivre et forme libre sont rarement caractérisées dans les études de formulation, donc un « % de peptide de cuivre » d'étiquette ne dit pas quelle espèce chimique est appliquée (PMID 42797253) [B, revue].
 
 ## Formes disponibles et statut
-- **Topique cosmétique** : ingrédient INCI « Copper Tripeptide-1 » utilisé dans des cosmétiques vendus en France (étiquettes des produits ci-dessous). La fiche CosIng (base UE) reste inaccessible depuis cette session (page en JavaScript, API refusée, nouvel essai le 2026-10-06) : fonctions et éventuelles restrictions à vérifier à la main [?].
+- **Topique cosmétique** : ingrédient INCI « Copper Tripeptide-1 » utilisé dans des cosmétiques vendus en France (étiquettes des produits ci-dessous). La fiche CosIng officielle (base UE) reste inaccessible (page en JavaScript, API refusée, essais du 2026-10-06 et 2026-11-12) [?]. Des miroirs tiers, non officiels, indiquent la fonction « skin conditioning » (CosIng ID 55687) et aucune annexe de restriction (cosingchecker.com, cosmileeurope.eu, consultés via recherche le 2026-11-12) ; à confirmer sur le site officiel.
 - **Injectable** : l'ANSM cite le « GHK-Cu » parmi les « produits proposés sans autorisation des autorités sanitaires » ; « Ces produits n'ont pas été évalués par les autorités de santé et ne sont pas autorisés » (ANSM, actualité du 2026-07-02 mise à jour le 2026-08-31, consultée le 2026-10-03). Règle 7 : pas de détail sur cet usage.
-- **AMA** : GHK et peptides de cuivre ne sont pas nommés dans la Liste des interdictions 2026 (décret n° 2025-1226 du 15 décembre 2025, Légifrance, consulté le 2026-10-03). Un usage injecté pourrait relever de la clause générale S0 (substances sans autorisation thérapeutique) : à faire confirmer par l'AFLD.
+- **AMA** : GHK et peptides de cuivre ne sont pas nommés dans la Liste des interdictions 2026 telle que publiée par le décret n° 2025-1226 du 15 décembre 2025 (Légifrance, consulté le 2026-10-03) ; ce n'est pas la liste officielle wada-ama.org, dont l'accès est bloqué par une vérification anti-robot (2026-11-12) : à confirmer sur wada-ama.org. Un usage injecté pourrait relever de la clause générale S0 (substances sans autorisation thérapeutique) : à faire confirmer par l'AFLD.
 
 ## Sécurité, interactions, incompatibilités
 - Irritation : sur kératinocytes, le GHK-Cu n'est pas cytotoxique et n'induit pas les marqueurs d'irritation, contrairement au chlorure et à l'acétate de cuivre [D] (PMID 27892491). Aucun effet indésirable notable rapporté dans l'ECR post-laser [B].
-- Grossesse : aucune donnée [?] ; une marque (Nooance) le déconseille pendant la grossesse sur son site [M].
+- Grossesse : aucune donnée trouvée (PubMed, 2026-11-12) [?] ; une marque (Nooance) le déconseille pendant la grossesse sur son site [M].
 - **Vitamine C pure (acide ascorbique)** :
   - Fait chimique : les métaux de transition comme le cuivre catalysent l'oxydation de l'ascorbate, et l'ascorbate réduit le cuivre, ce qui augmente sa chimie pro-oxydante (réaction de Fenton) [D, chimie générale] (PMID 8619018).
   - Le Cu(II)GHK est réductible par un autre réducteur biologique, le glutathion [D] (PMID 34781677) : il n'est donc pas chimiquement inerte.
-  - Mais **aucune étude n'a testé GHK-Cu + vitamine C dans une formule, sur la peau ou en usage alterné** (matin/soir) [?]. L'incompatibilité est plausible pour un mélange dans le même flacon, non démontrée pour deux produits appliqués à des moments différents.
+  - Mais **aucune étude n'a testé GHK-Cu + vitamine C dans une formule, sur la peau ou en usage alterné** (matin/soir) (recherches PubMed 2026-10 et 2026-11-12) [?]. L'incompatibilité est plausible pour un mélange dans le même flacon, non démontrée pour deux produits appliqués à des moments différents.
   - The Ordinary déconseille d'associer son sérum avec « vitamine C directe, acides directs, rétinoïdes » [M].
-- **Acides AHA/BHA** : aucune étude trouvée sur la stabilité du GHK-Cu en milieu acide cosmétique ni sur l'association clinique [?]. L'idée que le pH acide décroche le cuivre du peptide est une hypothèse de chimie de coordination, non vérifiée ici.
-- **Bilan sur l'exemple de CLAUDE.md** : « GHK-Cu incompatible avec la vitamine C pure ou les acides » = hypothèse chimique [D] + consigne fabricant [M], sans preuve clinique [?]. Précaution raisonnable : ne pas mélanger dans le même geste ; alterner (matin/soir) n'a jamais été montré nocif.
+- **Acides AHA/BHA** : aucune étude dédiée à la stabilité du GHK-Cu en milieu acide ni à l'association clinique trouvée (PubMed, 2026-11-12) [?] ; le seul essai ouvert rencontré combine un scrub à acides hydroxylés puis un sérum à GHK-Cu sans évaluer l'interaction (PMID 39449909). L'idée que le pH acide décroche le cuivre du peptide est une hypothèse de chimie de coordination, non vérifiée ici.
+- **Bilan sur l'exemple de CLAUDE.md** : « GHK-Cu incompatible avec la vitamine C pure ou les acides » = hypothèse chimique [D] + consigne fabricant [M], sans preuve clinique (voir les deux points ci-dessus). Précaution raisonnable : ne pas mélanger dans le même geste ; alterner (matin/soir) n'a jamais été montré nocif.
 
 ## Retours d'utilisateurs (Reddit, avis produits) et « répondeurs »
 - Règle du dépôt : un avis est un indicateur secondaire (tolérance, texture), jamais une preuve d'efficacité. Raisons concrètes ici : biais de sélection (les satisfaits postent, les déçus abandonnent), pas de groupe témoin (la peau s'améliore aussi avec un hydratant, du soleil en moins, un rétinoïde pris en parallèle), effet placebo fort sur des critères subjectifs, et conflits d'intérêts (codes affiliés, marques). Dans l'unique ECR, la satisfaction déclarée était meilleure alors que les mesures objectives étaient identiques (PMID 16847171) : c'est exactement l'écart que les avis ne peuvent pas démêler.
-- L'hypothèse « la majorité ne répond pas, une minorité répond très bien » est plausible mais se teste par des analyses de sous-groupes dans des essais contrôlés, pas par des témoignages. Aucune analyse de répondeurs trouvée pour le GHK-Cu [?].
-- Les posts Reddit ne sont pas ici une source d'efficacité ; ils ne sont pas non plus analysés [?] (non recherché).
+- L'hypothèse « la majorité ne répond pas, une minorité répond très bien » est plausible mais se teste par des analyses de sous-groupes dans des essais contrôlés, pas par des témoignages. Aucune analyse de répondeurs trouvée pour le GHK-Cu (PubMed, 2026-11-12) [?].
 
 ## Mythes marketing démontés
 - **« Les peptides de cuivre régénèrent la peau / effacent les rides »** [M] : le seul ECR trouvé ne montre aucune différence objective (PMID 16847171) ; la revue 2024 constate l'absence d'études cliniques (PMID 39963574).
@@ -93,6 +92,8 @@ Top selon CLAUDE.md (1. preuve de l'actif principal, 2. concentration efficace, 
 14. ANSM, « “Peptides” vendus en ligne : ne les utilisez pas, ils peuvent être dangereux », 2026-07-02, mis à jour 2026-08-31 — https://ansm.sante.fr/actualites/peptides-vendus-en-ligne-ne-les-utilisez-pas-ils-peuvent-etre-dangereux (consulté le 2026-10-03)
 15. Décret n° 2025-1226 du 15 décembre 2025 (Liste des interdictions 2026) — https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053036083 (consulté le 2026-10-03)
 16. Najafi N et al. *Arch Intern Med Res* 2026 — PMID 42787770 — [DOI](https://doi.org/10.26502/aimr.0255)
-17. Mokhtar J et al. *Aesthet Surg J* 2026 — PMID 42619529 (résumé lu, 2026-10-10)
+17. Mokhtar J et al. *Aesthet Surg J* 2026 — PMID 42619529 — [DOI](https://doi.org/10.1093/asj/sjag169) (résumé lu, 2026-10-10)
+18. Mateescu D-M et al. *Pharmaceutics* 2026 — PMID 42797253 — [DOI](https://doi.org/10.3390/pharmaceutics18091077) (résumé lu, 2026-11-12)
+19. Patel MN et al. *Cureus* 2024 — PMID 39449909 — [DOI](https://doi.org/10.7759/cureus.70108) (résumé lu, 2026-11-12)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
