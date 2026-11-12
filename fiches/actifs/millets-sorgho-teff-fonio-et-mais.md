@@ -6,7 +6,7 @@ cibles: [coeur-metabolisme, prevention]
 preuve_globale: B
 statut_fr: aliment
 derniere_maj: 2026-11-11
-sources_verifiees: true
+sources_verifiees: partielle
 ---
 # Millets, sorgho, teff, fonio et maïs
 
