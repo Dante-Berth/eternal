@@ -15,7 +15,7 @@ sources_verifiees: partielle
 - **Référence : la polysomnographie (PSG) en centre du sommeil.** Elle classe chaque époque de 30 s en stades (éveil, N1, N2, N3, paradoxal) ; le N3 est le sommeil profond. C'est la seule mesure qui permet de dire quelle part du sommeil est du N3.
 - **Montres, bagues et bandeaux : estimation utile pour une tendance, pas pour une valeur précise.** Méta-analyse de 10 études sur des trackers grand public : durée totale surestimée, éveils nocturnes sous-estimés, grande variabilité d'un appareil à l'autre [A, hétérogène] (PMID 42175611).
 - **Sur le N3 en particulier : sensibilité modérée.** Fitbit Charge 3 (39 adolescents) : sensibilité 59 % pour le sommeil profond, et sous-estimation du N3 chez ceux qui en ont beaucoup [B] (PMID 33792456). WHOOP (12 adultes) : accord sur les 4 stades 64 %, sensibilité 68 % pour le N3, kappa 0,47 [B] (PMID 32713257).
-- **Bandeaux EEG grand public (wEEG) : le N3 est le stade le mieux détecté**, mais les résultats varient selon le modèle [A, hétérogène] (PMID 42032002).
+- **Bandeaux EEG grand public (wEEG) : le N3 est le stade le mieux détecté.** Dans 43 études, le biais moyen de durée est faible (+1,9 min, soit +0,4 point de %), mais les limites d'accord vont de −21 à +26 min pour la durée de N3 : une même nuit peut donc être sous- ou surestimée de plusieurs dizaines de minutes [A, hétérogène] (PMID 42032002).
 - **Valeurs normatives** : dans une cohorte de 100 adultes sains explorés avec les critères AASM, le N3 est de 20,7 % du sommeil avant 30 ans et de 14,9 % après 60 ans [B, n = 100] (PMID 25515109). Pas de seuil « normal » établi pour le N3 chez un individu [?].
 
 ## Ce que mesure l'examen
