@@ -99,6 +99,8 @@ Voir aussi : [ashwagandha](ashwagandha.md).
 
 Voir aussi : [Glycémie et prédiabète](../conditions/glycemie-et-prediabete.md) · [Tabac et alcool](../conditions/tabac-et-alcool.md).
 
+Voir aussi : [Sommeil profond (N3) : leviers et preuves](sommeil-profond.md) · [Mesure du sommeil profond](../biomarqueurs/biomarqueur-sommeil-profond-polysomnographie-et-trackers.md).
+
 À voir aussi : [Stress chronique et cortisol](../conditions/stress-chronique-et-cortisol.md) · [Anxiété](../conditions/anxiete.md) · [Dépression](../conditions/depression.md).
 
 ## Sources

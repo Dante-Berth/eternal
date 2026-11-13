@@ -52,5 +52,5 @@
 - [Débutant](../../fiches/protocoles/protocole-debutant-recuperation.md)
 
 ## Fiches transversales
-- [Sommeil](../../fiches/actifs/sommeil.md) · [Protéines](../../fiches/actifs/proteines.md) · [Créatine](../../fiches/actifs/creatine.md) · [Oméga-3](../../fiches/actifs/omega-3.md)
+- [Sommeil](../../fiches/actifs/sommeil.md) · [Sommeil profond](../../fiches/actifs/sommeil-profond.md) · [Protéines](../../fiches/actifs/proteines.md) · [Créatine](../../fiches/actifs/creatine.md) · [Oméga-3](../../fiches/actifs/omega-3.md)
 - [BPC-157 (peptide injectable non autorisé)](../../fiches/actifs/bpc-157.md)

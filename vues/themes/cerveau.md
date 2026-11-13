@@ -25,5 +25,5 @@
 - [Débutant](../../fiches/protocoles/protocole-debutant-cerveau.md)
 
 ## Fiches transversales
-- [Exercice physique](../../fiches/actifs/exercice-physique.md) · [Sommeil](../../fiches/actifs/sommeil.md) · [Alimentation : synthèse](../../fiches/actifs/alimentation.md)
+- [Exercice physique](../../fiches/actifs/exercice-physique.md) · [Sommeil](../../fiches/actifs/sommeil.md) · [Sommeil profond](../../fiches/actifs/sommeil-profond.md) · [Alimentation : synthèse](../../fiches/actifs/alimentation.md)
 - [Créatine](../../fiches/actifs/creatine.md) · [Oméga-3 (EPA/DHA)](../../fiches/actifs/omega-3.md)

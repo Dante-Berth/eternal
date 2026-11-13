@@ -1,0 +1,87 @@
+---
+titre: "Sommeil profond (ondes lentes, stade N3) : leviers et preuves"
+type: actif
+famille: comportement
+cibles: [cerveau, sante-mentale, longevite]
+preuve_globale: A
+statut_fr: non_applicable
+derniere_maj: 2026-11-13
+sources_verifiees: partielle
+---
+# Sommeil profond (ondes lentes, stade N3) : leviers et preuves
+
+Le sommeil profond est le stade N3 (ondes lentes) de la polysomnographie. Il diminue avec l'âge, il est lié à la consolidation de la mémoire, et les leviers qui le modifient sont petits. Cette fiche ne reprend pas la durée, la régularité ou l'insomnie, traitées dans [sommeil](sommeil.md) et [insomnie chronique](../conditions/insomnie.md). Elle se concentre sur ce qui agit spécifiquement sur le N3. Mesure : voir [biomarqueur sommeil profond](../biomarqueurs/biomarqueur-sommeil-profond-polysomnographie-et-trackers.md).
+
+## TL;DR
+- **Effet de l'exercice : petit, réel.** Méta-analyse en réseau de 18 essais (1 214 personnes avec troubles du sommeil) : +2,19 min de N3 (IC 95 % 0,35 à 4,03) ; 4 séances ou plus par semaine font davantage, surtout en cas d'apnée [A, effet petit] (PMID 40675043). Chez des adultes sains, exercice le soir : +1,3 point de pourcentage de N3, et pas d'effet délétère démontré ; un effort intense qui finit moins d'une heure avant le coucher peut dégrader l'endormissement et l'efficacité [A] (PMID 30374942).
+- **Alcool : il augmente le delta mais pas un sommeil profond utile.** Après 0,084 % d'alcoolémie au coucher, la puissance delta NREM augmente dans les premiers cycles, mais l'alpha frontal aussi, signe d'éveil partiel (24 sujets, croisé) [B] (PMID 25597245). Méta-analyse de 27 études : même une faible dose réduit le sommeil paradoxal ; le N3 n'est raccourci en latence qu'à forte dose (≥ 0,85 g/kg, environ 5 verres) [A, hétérogène] (PMID 39631226).
+- **Caféine : effet réel, variable selon les personnes.** 400 mg à 0, 3 ou 6 h du coucher perturbent le sommeil par rapport au placebo, et les auteurs jugent l'effet sur la durée de sommeil le plus important à 6 h [B] (PMID 24235903). À 80 mg, 4 h avant (adolescents, n = 18), pas de baisse nette du N3 au niveau du groupe, mais une forte variabilité individuelle : ceux qui avaient le plus de N3 sous placebo en perdent le plus (analyse exploratoire) [B, croisé] (PMID 33069664). Voir [caféine](cafeine.md).
+- **Bain ou douche chaude 1 à 2 h avant le coucher : endormissement plus rapide, qualité subjective meilleure.** Méta-analyse de 13 études (40-42,5 °C) : endormissement significativement raccourci, un bain de 10 min suffisant selon les auteurs ; amplitude de l'effet non extraite [A, faible certitude] (PMID 31102877). Effet sur le N3 mentionné par les auteurs, chiffre non extrait [?].
+- **Température de la chambre : indice, pas de preuve directe sur le N3.** Une chambre plus chaude réduit l'efficacité du sommeil de 3,4 % dans le quintile le plus chaud (n = 62, actigraphie, observationnel) [B] (PMID 37076419). Dans une autre étude (n = 104), une sensation légèrement chaude avant le coucher est corrélée positivement avec le pourcentage de sommeil profond [B, contradictoire] (PMID 33620120). Aucune étude ne mesure le N3 en comparant des températures de chambre [?].
+- **Âge : le N3 diminue, c'est normal.** Méta-analyse de 65 études (3 577 sujets, 5 à 102 ans) : le pourcentage de sommeil lent diminue chez l'adulte avec l'âge [A, études observationnelles] (PMID 15586779). Normes en polysomnographie AASM (100 sujets) : N3 de 20,7 % (≤ 30 ans) contre 14,9 % (> 60 ans) [B] (PMID 25515109).
+- **Apnée : la PPC préserve le N3.** Chez 33 patients traités, retirer la PPC pendant le sommeil lent réduit le pourcentage de N3 et la longueur des épisodes [B, croisé] (PMID 39989096). Traiter l'apnée protège donc la structure du sommeil ; la PPC n'a pas démontré de baisse des événements cardiovasculaires, voir [apnée du sommeil](../conditions/apnee-du-sommeil.md).
+- **Mémoire : le lien est une association.** Le N3 soutient la consolidation de la mémoire déclarative, et son déclin avec l'âge est associé à une consolidation moindre [A, revue de méta-analyses, association] (PMID 39288097). Aucun essai n'a montré qu'augmenter le N3 améliore la mémoire.
+- **Mélatonine, magnésium, glycine : pas de donnée spécifique au N3 trouvée ici.** Voir [mélatonine](melatonine.md), [magnésium](magnesium.md), [glycine](glycine.md) ; le N3 n'est pas le critère principal de ces essais dans les résultats consultés [?].
+
+## Mécanisme
+- Le N3 est une activité lente de grande amplitude en EEG. Le cadre théorique habituel relie son intensité à la « pression de sommeil » accumulée pendant la veille ; ce cadre n'est pas sourcé ici [?].
+- Chaleur et sommeil : un bain chaud dilate les vaisseaux de la peau, la chaleur est évacuée, la température centrale baisse. Les auteurs de la méta-analyse proposent ce mécanisme pour l'endormissement ; il n'est pas démontré pour le N3 (PMID 31102877).
+- Alcool : il augmente la puissance delta mais aussi l'activité alpha, ce qui fragmente le sommeil (PMID 25597245).
+
+## Preuves par levier
+| Levier | Effet sur le N3 | Preuve |
+|---|---|---|
+| Exercice régulier (≥ 4 séances/semaine) | +2,2 min (IC 0,4 à 4,0) chez les troubles du sommeil | [A, effet petit] (PMID 40675043) |
+| Exercice le soir chez l'adulte sain | +1,3 point de % de N3 ; pas de nuisance démontrée | [A] (PMID 30374942) |
+| Alcool au coucher | Delta NREM augmenté, éveils partiels ; réduction de la latence au N3 seulement à forte dose | [B] (PMID 25597245) ; [A, hétérogène] (PMID 39631226) |
+| Caféine 400 mg, 0 à 6 h avant | Perturbation significative vs placebo, plus marquée à 6 h | [B] (PMID 24235903) |
+| Caféine 80 mg, 4 h avant (adolescents) | Pas de baisse nette du groupe ; baisse forte chez ceux qui ont beaucoup de N3 | [B, croisé n = 18] (PMID 33069664) |
+| Bain chaud 1 à 2 h avant | Endormissement significativement plus rapide ; N3 non chiffré | [A, faible certitude] (PMID 31102877) |
+| Chambre plus chaude | Efficacité du sommeil plus basse ; N3 non mesuré | [B, observationnel] (PMID 37076419) |
+| PPC (apnée traitée) | Retirer la PPC en N3 réduit le N3 | [B, croisé n = 33] (PMID 39989096) |
+| Mélatonine, magnésium, glycine | Non spécifique au N3 dans les données trouvées | [?] |
+
+## Concentrations ou doses étudiées
+- Exercice : 8 à 12 semaines à 3 fois par semaine, 45 à 60 min, pour l'efficacité du sommeil ; 4 fois par semaine ou plus pour le N3 (PMID 40675043). Un effort intense finissant moins d'une heure avant le coucher est déconseillé (PMID 30374942).
+- Alcool : faible dose ≤ 0,5 g/kg (environ 2 verres) ; forte dose ≥ 0,85 g/kg (environ 5 verres) (PMID 39631226).
+- Caféine : 400 mg ou 80 mg, selon l'étude ci-dessus.
+- Bain : 40 à 42,5 °C, 1 à 2 h avant le coucher, 10 min suffisent pour un effet sur l'endormissement (PMID 31102877).
+
+## Formes disponibles et statut
+Aucune de ces interventions n'est un médicament. Ce sont des comportements ou des usages courants : statut non applicable. Mélatonine et magnésium ont un statut propre, voir leurs fiches.
+
+## Sécurité, interactions, populations à risque
+- **Alcool** : le N3 n'est pas amélioré à doses courantes ; à forte dose il s'ajoute à la sédation. Il interagit avec les hypnotiques et les benzodiazépines (sédation, dépression respiratoire) ; voir [tabac et alcool](../conditions/tabac-et-alcool.md).
+- **Caféine** : les données de délai d'arrêt sont dans [caféine](cafeine.md) ; l'étude à 6 h ci-dessus suffit à justifier un arrêt en début d'après-midi.
+- **Bain chaud** : les essais utilisent 40 à 42,5 °C. Une eau plus chaude augmente le risque de brûlure et de malaise ; les personnes sous antihypertenseurs ou avec une insuffisance cardiaque doivent demander un avis médical avant. Ces précautions ne sont pas issues des études citées [?].
+- **Apnée non traitée** : fragmente le sommeil et réduit le N3 ; ronflements avec pauses respiratoires ou somnolence diurne : consulter avant toute autre mesure.
+- **Âge** : une baisse du N3 avec l'âge est normale ; une baisse rapide ou une somnolence diurne nécessitent un avis médical.
+
+## Mythes marketing démontés
+- **« Booster le sommeil profond » par complément ou produit** : aucune étude de N3 robuste sur un complément précis n'a été trouvée ici [?]. Voir la section mélatonine et magnésium dans leurs fiches.
+- **« Chambre froide = plus de N3 »** : hypothèse plausible, mais les données trouvées ne mesurent pas le N3 et sont contradictoires [B, contradictoire].
+- **Bruit rose pour le sommeil profond** : effet négatif sur le sommeil paradoxal en laboratoire, pas d'effet démontré sur le N3 (voir [bruit rose](bruit-rose-et-sons-pour-dormir.md)).
+
+## Voir aussi
+- [Sommeil](sommeil.md) (régularité, durée, mortalité)
+- [Insomnie chronique](../conditions/insomnie.md) (TCC-I)
+- [Caféine](cafeine.md) · [Mélatonine](melatonine.md) · [Magnésium](magnesium.md) · [Glycine](glycine.md)
+- [Exercice physique](exercice-physique.md) · [Apnée du sommeil](../conditions/apnee-du-sommeil.md) · [Tabac et alcool](../conditions/tabac-et-alcool.md)
+- [Biomarqueur sommeil profond : polysomnographie et trackers](../biomarqueurs/biomarqueur-sommeil-profond-polysomnographie-et-trackers.md)
+
+## Sources
+- PMID 40675043 : Wang P. et al., *Sleep Med* 2025 (exercice et architecture du sommeil, méta-analyse en réseau). doi:10.1016/j.sleep.2025.106680
+- PMID 30374942 : Stutz J. et al., *Sports Med* 2019 (exercice du soir et sommeil, méta-analyse). doi:10.1007/s40279-018-1015-0
+- PMID 25597245 : Chan J.K.M. et al., *Alcohol Clin Exp Res* 2015 (alcool et spectre EEG du sommeil). doi:10.1111/acer.12621
+- PMID 39631226 : Gardiner C. et al., *Sleep Med Rev* 2024 (alcool et sommeil, méta-analyse). doi:10.1016/j.smrv.2024.102030
+- PMID 24235903 : Drake C. et al., *J Clin Sleep Med* 2013 (caféine à 0, 3 et 6 h du coucher). doi:10.5664/jcsm.3170
+- PMID 33069664 : Reichert C.F. et al., *Biochem Pharmacol* 2020 (caféine et sommeil profond, adolescents). doi:10.1016/j.bcp.2020.114283
+- PMID 31102877 : Haghayegh S. et al., *Sleep Med Rev* 2019 (bain et douche chauds avant le coucher, méta-analyse). doi:10.1016/j.smrv.2019.04.008
+- PMID 37076419 : Basner M. et al., *Sleep Health* 2023 (environnement de la chambre et sommeil, actigraphie). doi:10.1016/j.sleh.2023.02.010
+- PMID 33620120 : Zhang X. et al., *Indoor Air* 2021 (température de chambre et sommeil profond, Fitbit). doi:10.1111/ina.12809
+- PMID 15586779 : Ohayon M.M. et al., *Sleep* 2004 (paramètres du sommeil selon l'âge, méta-analyse). doi:10.1093/sleep/27.7.1255
+- PMID 25515109 : Mitterling T. et al., *Sleep* 2015 (valeurs normatives polysomnographiques, 100 sujets). doi:10.5665/sleep.4730
+- PMID 39989096 : Mullins A.E. et al., *Sleep* 2025 (retrait de la PPC pendant le sommeil lent). doi:10.1093/sleep/zsaf046
+- PMID 39288097 : Weighall A., Kellar I., *Emerg Top Life Sci* 2023 (sommeil et consolidation de la mémoire, revue de méta-analyses). doi:10.1042/ETLS20230110
+
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

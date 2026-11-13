@@ -1,16 +1,16 @@
 # Cible : sante-mentale
 
-Stress, anxiété, humeur, sommeil psychique. 32 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Stress, anxiété, humeur, sommeil psychique. 34 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
 ## Conditions (9)
 
 [Acné](../../fiches/conditions/acne.md) [A] (aussi : peau, hormones-sexualite) · [Anxiété et troubles anxieux (anxiété généralisée)](../../fiches/conditions/anxiete.md) [A] · [Dépression caractérisée de l'adulte](../../fiches/conditions/depression.md) [A] · [Fibromyalgie](../../fiches/conditions/fibromyalgie.md) [A] (aussi : muscle-os, cerveau) · [Insomnie chronique](../../fiches/conditions/insomnie.md) [A] (aussi : cerveau) · [Récupération au quotidien (sommeil, fatigue, outils d'appoint)](../../fiches/conditions/recuperation-quotidien.md) [B] (aussi : muscle-os) · [SOPK (syndrome des ovaires polykystiques)](../../fiches/conditions/sopk-syndrome-ovaires-polykystiques.md) [A] (aussi : hormones-sexualite, coeur-metabolisme, peau, cheveux) · [Stress chronique et cortisol : comment le réduire](../../fiches/conditions/stress-chronique-et-cortisol.md) [A] · [Syndrome du côlon irritable (intestin irritable) : ce qui soulage vraiment](../../fiches/conditions/syndrome-colon-irritable.md) [A] (aussi : prevention)
 
-## Biomarqueurs (1)
+## Biomarqueurs (2)
 
-[Biomarqueur : cortisol (sérique, salivaire, urinaire, réponse au réveil)](../../fiches/biomarqueurs/biomarqueur-cortisol.md) [A] (aussi : hormones-sexualite, coeur-metabolisme)
+[Biomarqueur : cortisol (sérique, salivaire, urinaire, réponse au réveil)](../../fiches/biomarqueurs/biomarqueur-cortisol.md) [A] (aussi : hormones-sexualite, coeur-metabolisme) · [Sommeil profond : polysomnographie et trackers (mesure du N3)](../../fiches/biomarqueurs/biomarqueur-sommeil-profond-polysomnographie-et-trackers.md) [A] (aussi : cerveau, longevite)
 
-## Actifs (18)
+## Actifs (19)
 
 **medicament** : [Lithium à faible dose (carbonate, orotate)](../../fiches/actifs/lithium-faible-dose.md) [B] (aussi : cerveau) · [Psilocybine](../../fiches/actifs/psilocybine.md) [A] (aussi : cerveau, longevite)
 
@@ -18,7 +18,7 @@ Stress, anxiété, humeur, sommeil psychique. 32 fiches. Page générée par `py
 
 **peptide** : [Ocytocine intranasale (« hormone de l'amour »)](../../fiches/actifs/ocytocine-intranasale.md) [A] (aussi : hormones-sexualite) · [Selank et Semax (peptides « nootropiques » russes)](../../fiches/actifs/selank-et-semax.md) [B] (aussi : cerveau)
 
-**comportement** : [Bruit rose et sons pour dormir (bruit blanc, stimulation acoustique)](../../fiches/actifs/bruit-rose-et-sons-pour-dormir.md) [B] (aussi : cerveau) · [Musique accordée à 432 Hz](../../fiches/actifs/musique-432-hz.md) [B] (aussi : cerveau) · [Sommeil](../../fiches/actifs/sommeil.md) [B] (aussi : cerveau, coeur-metabolisme)
+**comportement** : [Bruit rose et sons pour dormir (bruit blanc, stimulation acoustique)](../../fiches/actifs/bruit-rose-et-sons-pour-dormir.md) [B] (aussi : cerveau) · [Musique accordée à 432 Hz](../../fiches/actifs/musique-432-hz.md) [B] (aussi : cerveau) · [Sommeil](../../fiches/actifs/sommeil.md) [B] (aussi : cerveau, coeur-metabolisme) · [Sommeil profond (ondes lentes, stade N3) : leviers et preuves](../../fiches/actifs/sommeil-profond.md) [A] (aussi : cerveau, longevite)
 
 ## Produits (4)
 
