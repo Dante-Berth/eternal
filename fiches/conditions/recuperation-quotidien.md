@@ -14,7 +14,7 @@ sources_verifiees: partielle
 - Seul résultat de certitude modérée : les vêtements de compression n'améliorent pas la performance (SMD 0,04) [A].
 - Sommeil : acides aminés, mélatonine et vitamine D améliorent le sommeil subjectif dans une méta-analyse de 31 RCT, avec forte hétérogénéité pour mélatonine et vitamine D [A, faible qualité].
 - Le magnésium oral pour l'insomnie des personnes âgées : latence d'endormissement −17 min (3 RCT, 151 personnes, risque de biais modéré à élevé, preuve très faible à faible) [A, faible qualité].
-- Le sommeil lui-même (durée, siestes) n'a pas été revu ici : [?]. À approfondir en priorité, car aucun produit ne compense un manque de sommeil documenté.
+- Le sommeil lui-même (durée, régularité) reste traité dans [sommeil](../actifs/sommeil.md). Pour la récupération, deux points vérifiés : une sieste nocturne de 30 min déplace le sommeil lent vers la journée sans changer le total sur 24 h (essai croisé, n = 31) [B] (PMID 26616017) ; un bain froid après un effort du soir ne modifie pas les stades du sommeil (n = 11) [B] (PMID 23377833). Aucun produit ne compense un manque de sommeil documenté.
 
 ## Mécanismes
 La DOMS est multifactorielle (inflammation, sensibilisation nerveuse, proprioception), donc aucune astuce unique ne l'explique [A, revue systématique narrative].
@@ -52,5 +52,7 @@ Fatigue persistante inexpliquée, insomnie > 3 mois, ronflements/apnées, baisse
 - PMID 42824430 — neurophysiologie de la DOMS, SR, *Front Sports Act Living* 2026. doi:10.3389/fspor.2026.1709704
 - PMID 33865376 — magnésium et insomnie du sujet âgé, *BMC Complement Med Ther* 2021. doi:10.1186/s12906-021-03297-z
 - PMID 33441476 — compléments et qualité du sommeil, *Postgrad Med J* 2021. doi:10.1136/postgradmedj-2020-139319
+- PMID 26616017 — Centofanti S.A. et al., *Accid Anal Prev* 2015 (siestes nocturnes, conduite et sommeil de récupération). doi:10.1016/j.aap.2015.11.009
+- PMID 23377833 — Robey E. et al., *Med Sci Sports Exerc* 2013 (bain froid après un effort du soir et sommeil, croisé). doi:10.1249/MSS.0b013e318287f321
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
