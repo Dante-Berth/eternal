@@ -27,7 +27,8 @@ Stress thermique → vasodilatation, ↑ fréquence cardiaque (+18 bpm en moyenn
 | Mortalité toutes causes avec CRP haute | Sauna fréquent : HR 1,06 (0,81–1,40) vs 1,28 chez sauna rare | [B] (PMID 36255556) |
 | Tension et fonction vasculaire | Systolique ≈ −5 mmHg à 2–4 sem | [A, hétérogène] (PMID 32814462) |
 | Insuffisance cardiaque | BNP ↓, FEVG ↑ (infrarouge 60 °C) | [A, faible qualité] (PMID 30239008) |
-| Démence, dépression, sommeil | Cités par les revues ; non relus en détail | [?] |
+| Démence, dépression | Cités par les revues ; non relus en détail | [?] |
+| Sommeil lent profond (N3) | Chaleur modérée (bain, sauna) la veille : hausse du N3 la nuit suivante chez des personnes en climat tempéré ; chaleur aiguë : sommeil lent et total réduits. Revue narrative, pas d'essai chiffré | [B, revue narrative] (PMID 17706676) |
 | Gain musculaire ou récupération après musculation | Non recherché | [?] |
 
 ## Concentrations/protocoles étudiés vs vendus
@@ -51,5 +52,6 @@ Aucun traité.
 - PMID 38577299 — Laukkanen JA, Kunutsor SK, revue sur la chaleur passive. *Temperature* 2024. doi:10.1080/23328940.2023.2300623
 - PMID 30077204 — Laukkanen JA et al., revue des bénéfices du sauna. *Mayo Clin Proc* 2018. doi:10.1016/j.mayocp.2018.04.008
 - PMID 37270272 — Kunutsor SK, Laukkanen JA, sauna et autres facteurs de mode de vie. *Mayo Clin Proc* 2023. doi:10.1016/j.mayocp.2023.01.008
+- PMID 17706676 — Buguet A., sommeil sous environnements extrêmes (chaleur, froid, altitude), revue. *J Neurol Sci* 2007. doi:10.1016/j.jns.2007.06.040
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
