@@ -65,6 +65,10 @@ Pourquoi la « courbe en J » apparaissait : dans les études où l'âge moyen e
 - UK Biobank, 313 958 buveurs actuels : courbe en J classique (minimum à 12,2 unités/semaine) mais MR non linéaire non significative (p=0,45) et MR linéaire en faveur d'une hausse du risque (HR 2,22, 1,06-4,66 individuel ; 1,89, 1,53-2,32 en données résumées) [B, MR] (PMID 39290634).
 - Limites de la MR : les instruments génétiques supposent l'absence de pléiotropie ; les intervalles sont larges (borne basse proche de 1). Les deux études sont concordantes mais ne sont pas des essais.
 
+### Alcool et sommeil
+- Méta-analyse de 27 études (adultes sains) : même une faible dose (≤ 0,5 g/kg, environ 2 verres) réduit le sommeil paradoxal ; la latence au sommeil lent profond n'est raccourcie qu'à forte dose (≥ 0,85 g/kg, environ 5 verres). L'effet sur la durée totale, l'efficacité et les éveils ne peut pas être déterminé avec certitude [A, hétérogène] (PMID 39631226).
+- Essai croisé, 24 jeunes buveurs sociaux : après une alcoolémie de 0,084 % au coucher, la puissance delta NREM augmente dans les premiers cycles, mais l'alpha frontal aussi, signe d'éveil partiel [B] (PMID 25597245). Voir [sommeil profond](../actifs/sommeil-profond.md).
+
 ### Alcool : sevrage et maintien de l'abstinence
 - Médicaments du trouble de l'usage (ambulatoire) : acamprosate NNT 12 (8-26) pour éviter le retour à toute consommation ; naltrexone orale 50 mg/j NNT 20 pour retour à toute consommation et NNT 12 pour retour à une forte consommation ; pas de différence acamprosate vs naltrexone [A] (PMID 24825644). Nalméfène et topiramate : amélioration de certains critères de consommation, preuve modérée, usage hors AMM pour le topiramate selon la méta-analyse (PMID 24825644). Statut FR : acamprosate (Aotal et génériques) présent dans la BDPM (consulté le 2026-10-08) ; remboursement, naltrexone et nalméfène non vérifiés. Je ne donne aucune posologie.
 - Sevrage médicalisé : la Cochrane rappelle que les benzodiazépines constituent le traitement de première ligne du syndrome de sevrage alcoolique ; les anticonvulsants ne montrent pas de supériorité significative sur le placebo, et la carbamazépine n'a un avantage que sur le score CIWA-Ar vs benzodiazépines dans 3 études (262 participants), preuve limitée [A] (PMID 20238337). Un sevrage brutal chez un buveur dépendant est dangereux (convulsions, delirium tremens) : voir Quand consulter ; cette rubrique ne remplace pas un avis médical. Recommandations HAS/SFA sur le sevrage : [?] non consultées.
@@ -110,6 +114,8 @@ Voir aussi : [Anxiété](anxiete.md) · [Dépression](depression.md) · [Vue : D
 - PMID 37696529 — Lindson et al., Cochrane Database Syst Rev 2023 (NMA par composantes, 319 ECR, 157 179 participants ; 118 études financées par l'industrie).
 - PMID 42642048 — Lindson et al., Cochrane Database Syst Rev 2026, e-cigarettes (80 ECR, 29 861 participants ; Cancer Research UK, NIH/FDA CTP).
 - PMID 23728690 — Cahill et al., Cochrane Database Syst Rev 2013 (vue d'ensemble et NMA).
+- PMID 39631226 — Gardiner C. et al., *Sleep Med Rev* 2024 (alcool et sommeil, méta-analyse). doi:10.1016/j.smrv.2024.102030
+- PMID 25597245 — Chan J.K.M. et al., *Alcohol Clin Exp Res* 2015 (alcool et spectre EEG du sommeil). doi:10.1111/acer.12621
 - PMID 24831822 — Leaviss et al., Health Technol Assess 2014 (cytisine vs varénicline, comparaison indirecte).
 - PMID 23343063 — Jha et al., N Engl J Med 2013 (cohorte US).
 - PMID 37000449 — Zhao et al., JAMA Netw Open 2023 (107 cohortes).
