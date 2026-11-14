@@ -57,7 +57,7 @@ Cofacteur d'enzymes impliquées dans l'énergie, la contraction musculaire et l'
 
 ## Mythes marketing démontés
 - **« Contre les crampes »** : [A] aucun effet net chez l'adulte âgé (PMID 32956536) ; seul résultat positif possible en grossesse, contradictoire.
-- **« Pour mieux dormir »** : [A, très faible certitude] petit signal chez l'âgé insomniaque (PMID 33865376) ; revue de 15 études plus larges : 5 études de sommeil sur 8 améliorées, conclusion limitée par l'hétérogénéité [B] (PMID 38817505).
+- **« Pour mieux dormir »** : [A, très faible certitude] petit signal chez l'âgé insomniaque (PMID 33865376) ; revue de 15 études plus larges : 5 études de sommeil sur 8 améliorées, conclusion limitée par l'hétérogénéité [B] (PMID 38817505). En polysomnographie objective à domicile (cohorte suisse, 1 561 à 3 887 personnes, utilisateurs contre non-utilisateurs), aucune différence significative des paramètres de sommeil, pourcentage de sommeil lent profond compris, n'a été trouvée [B, observationnel] (PMID 41697399). Les utilisateurs ont plus souvent des crampes nocturnes ou un syndrome des jambes sans repos [B] (même étude).
 - **« Meilleure absorption de la forme X »** : seul l'oxyde ressort comme peu biodisponible face au citrate et au chlorure [B] (PMID 40931546) ; aucun résumé lu ne démontre la supériorité du bisglycinate ou du thréonate.
 - **Spécialité « contre les crampes »** : l'étiquetage BDPM de MAG 2 cite les crampes parmi les symptômes visés, alors que la Cochrane ne trouve aucun bénéfice utile chez l'adulte âgé (PMID 32956536).
 
@@ -79,6 +79,7 @@ Fiches « examen » liées : [magnésémie et ionogramme](../biomarqueurs/biomar
 - PMID 38213402 — Moabedi M et al., *Front Psychiatry* 2023 (magnésium et dépression). doi:10.3389/fpsyt.2023.1333261
 - PMID 38817505 — Rawji A et al., *Cureus* 2024 (magnésium, anxiété et sommeil). doi:10.7759/cureus.59317
 - PMID 41221788 — Attinger MC et al., *Clin Transl Sci* 2025 (lévothyroxine et magnésium). doi:10.1111/cts.70409
+- PMID 41697399 — Stadie N. et al., *Eur J Nutr* 2026 (magnésium, sommeil et crampes, cohorte CoLaus). doi:10.1007/s00394-026-03910-2
 - PMID 24696187 — Makrides M et al., *Cochrane Database Syst Rev* 2014 (grossesse). doi:10.1002/14651858.CD000937.pub2
 - PMID 40351982 — Torigoe K et al., *Cureus* 2025 (hypermagnésémie, dialyse péritonéale). doi:10.7759/cureus.81923
 - PMID 32389435 — Walker P et al., *J Emerg Med* 2020 (sels d'Epsom). doi:10.1016/j.jemermed.2020.04.023
