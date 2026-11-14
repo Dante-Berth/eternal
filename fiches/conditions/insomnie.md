@@ -36,6 +36,7 @@ Insomnie chronique = difficultés d'endormissement ou de maintien du sommeil ave
 - **Version numérique** : 96 essais, 18 419 participants, ISI −4,24 points (certitude modérée), latence d'endormissement −12,6 min et efficacité du sommeil +7,3 % (certitude faible) ; qualité des essais médiocre (2 à faible risque, 15 à risque élevé) [A] (PMID 42806363).
 - **Senior** : 14 ECR de TCC-I en présentiel, efficacité du sommeil +8,4 % et éveils nocturnes −23 min, hétérogénéité forte (I² 85 %) [A, faible certitude] (PMID 42813493).
 - **Aide au sevrage des hypnotiques** : 13 ECR ; l'arrêt complet précoce n'est pas démontré (RR 1,35, IC 0,87 à 2,11), ISI plus bas avec TCC-I (−4,73, 3 petits essais) ; pas de preuve de certitude élevée [A, faible certitude] (PMID 42751933).
+- **Sommeil lent profond** : chez 104 adultes âgés insomniaques d'un essai de TCC-I, le pourcentage d'ondes lentes n'a pas changé en moyenne à 6 mois ; les hausses individuelles étaient associées à une meilleure mémoire d'apprentissage. Analyse secondaire, non causale [B] (PMID 42303834). Voir [sommeil profond](../actifs/sommeil-profond.md).
 
 ## Hypnotiques
 - **Benzodiazépines et Z-drugs** : 154 ECR, 44 089 participants. En aigu, benzodiazépines, eszopiclone, zolpidem et zopiclone font mieux que le placebo (SMD 0,36 à 0,83) et mieux que mélatonine, ramélteon et zaleplon (SMD 0,27 à 0,71). Zolpidem et zopiclone : plus d'abandons pour effets indésirables que le placebo (OR 1,79 et 2,00) [A] (PMID 35843245).
@@ -96,6 +97,7 @@ Insomnie depuis 3 mois ou plus avec retentissement ; ronflements forts, pauses r
 ## Sources
 - PMID 38231522 — Furukawa Y et al., *JAMA Psychiatry* 2024 (composantes de la TCC-I).
 - PMID 42806363 — Tong et al., *BMC Med* 2026 (thérapies numériques). doi:10.1186/s12916-026-05129-8
+- PMID 42303834 — Ahmadi M. et al., *J Clin Sleep Med* 2026 (TCC-I, ondes lentes et mémoire chez les âgés, analyse secondaire d'ECR). doi:10.1007/s44470-026-00087-7
 - PMID 42813493 — Shalihin et al., *Med J Malaysia* 2026 (insomnie gériatrique).
 - PMID 42751933 — Zhang et al., *J Int Med Res* 2026 (TCC-I et sevrage). doi:10.1177/03000605261487272
 - PMID 35843245 — De Crescenzo F et al., *Lancet* 2022. doi:10.1016/S0140-6736(22)00878-9
