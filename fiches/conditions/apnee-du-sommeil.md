@@ -16,6 +16,7 @@ Le syndrome d'apnées-hypopnées obstructives du sommeil (SAOS) est fréquent, s
 - **Dépistage de masse non recommandé** : preuves insuffisantes chez l'adulte asymptomatique (USPSTF 2022, recommandation I) [B, recommandations] (PMID 36378202). Dépister en cas de symptômes ou de contexte cardiovasculaire (hypertension résistante, fibrillation auriculaire récidivante, insuffisance cardiaque…) [B, avis d'experts] (PMID 34148375).
 - **PPC : efficace sur ronflement, somnolence, qualité de vie et humeur, pas sur les événements cardiovasculaires.** SAVE (n=2 717) : HR 1,10 (0,91-1,32), observance 3,3 h/nuit [B, ECR unique n=2717] (PMID 27571048) ; méta-analyse individuelle de 3 essais (n=4 186) : HR 1,01 (0,87-1,17) [A] (PMID 37787793).
 - **Observance ≥ 4 h/nuit** : HR 0,69 (0,52-0,92) en analyse « sous traitement », donc non randomisée, sensible au biais du patient observant [A, analyse non randomisée] (PMID 37787793).
+- **Sommeil lent profond (N3)** : chez 33 patients traités, retirer la PPC pendant le sommeil lent réduit le pourcentage de N3 et la longueur des épisodes (essai croisé) [B] (PMID 39989096). Chez 501 patients évalués en titration, un rebond du N3 sous PPC est prédit par un N3 bas au départ et un âge jeune, mais l'étude est rétrospective et en laboratoire [B] (PMID 33828160). Voir [sommeil profond](../actifs/sommeil-profond.md).
 - **Perte de poids : tirzepatide -20,0 événements/h d'IAH vs placebo à 52 semaines** chez les obèses, essai 1 [B, 2 ECR phase 3] (PMID 38912654) ; statut français de cette indication non vérifié [?].
 
 ## Mécanismes
@@ -70,6 +71,8 @@ Obstructions répétées des voies aériennes supérieures pendant le sommeil, a
 ## Sources
 - PMID 27571048 — McEvoy RD et al., *N Engl J Med* 2016, SAVE (résumé relu).
 - PMID 37787793 — Sánchez-de-la-Torre M et al., *JAMA* 2023 (résumé relu).
+- PMID 39989096 — Mullins A.E. et al., *Sleep* 2025 (retrait de la PPC pendant le sommeil lent). doi:10.1093/sleep/zsaf046
+- PMID 33828160 — Cheng J.-X. et al., *Sci Rep* 2021 (rebond du REM et du N3 sous PAP, rétrospectif). doi:10.1038/s41598-021-87149-3
 - PMID 39401854 — Pengo MF et al., *Eur Respir J* 2025 (résumé relu).
 - PMID 36378202 — USPSTF, *JAMA* 2022 (résumé relu).
 - PMID 34148375 — Yeghiazarians Y et al., *Circulation* 2021, AHA (résumé relu).
