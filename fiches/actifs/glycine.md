@@ -12,7 +12,7 @@ sources_verifiees: partielle
 
 ## TL;DR
 - Acide aminé non essentiel, abondant dans le collagène. Le « sommeil » et la « longévité » sont les deux arguments de vente ; aucun des deux n'est étayé par de grands essais.
-- Sommeil : la revue systématique 2024 (18 études chez des sujets sains, jusqu'à 14 jours) note une amélioration du sommeil avec une glycine administrée plus longtemps, mais sur de **petits échantillons à haut risque de biais** [B, petits essais] (PMID 37851316). Une étude sur 3 nuits de sommeil restreint (3 g avant le coucher) : fatigue réduite et vigilance psychomotrice améliorée [B, petit essai] (PMID 22529837).
+- Sommeil : la revue systématique 2024 (18 études chez des sujets sains, jusqu'à 14 jours) note une amélioration du sommeil avec une glycine administrée plus longtemps, mais sur de **petits échantillons à haut risque de biais** [B, petits essais] (PMID 37851316). Une étude sur 3 nuits de sommeil restreint (3 g avant le coucher) : fatigue réduite et vigilance psychomotrice améliorée [B, petit essai] (PMID 22529837). Sur le sommeil lent profond (N3) mesuré en polysomnographie : aucun essai humain trouvé dans PubMed (recherche du 2026-11-14) [?] ; les données chez l'animal (rat, PMID 22293292) ne se transposent pas directement.
 - Longévité : la glycine allonge la vie de souris et de rats [C] (PMID 37004845) ; chez l'humain, aucun essai de survie. GlyNAC chez 24 sujets âgés : amélioration de marqueurs d'oxydation, de la force, de la vitesse de marche, mais n=12 par bras, par l'équipe qui a proposé l'hypothèse [B, ECR unique n=24] (PMID 35975308).
 - Pas d'effet démontré sur le collagène cutané ou articulaire pris comme complément isolé : non recherché ici [?].
 
