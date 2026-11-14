@@ -70,7 +70,7 @@ Deux facteurs distincts, souvent confondus : le **moment** du sommeil (ex. 00 h-
 
 **Mécanisme proposé** : désalignement circadien (décalage entre l'horloge interne réglée par la lumière/cortisol/mélatonine et l'horaire de sommeil choisi). Non revérifié en détail pour cette section [?] : voir mécanisme général plus haut, non affirmé.
 
-**Sommeil profond selon l'heure de coucher** : non trouvé d'étude isolant l'effet du moment de l'endormissement sur la proportion de sommeil lent profond chez l'adulte sain [?] (recherche PubMed sans résultat concluant hors littérature sur les parasomnies, hors sujet ici).
+**Sommeil profond selon l'heure de coucher** : non trouvé d'étude isolant l'effet du moment de l'endormissement sur la proportion de sommeil lent profond chez l'adulte sain [?] (recherche PubMed sans résultat concluant hors littérature sur les parasomnies, hors sujet ici). Les leviers sourcés qui agissent sur le N3 (caféine, alcool, exercice, sieste, bain chaud, PPC) sont résumés dans [sommeil profond](sommeil-profond.md) : aucun n'est une question d'heure de coucher seule.
 
 ### Durée du sommeil et mortalité (population générale)
 | Source | Résultat | Preuve |
