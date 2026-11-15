@@ -65,6 +65,7 @@ Café et thé : voir [caféine](../../fiches/actifs/cafeine.md) et [thé et sant
 - [Betterave et nitrates alimentaires](../../fiches/actifs/betterave-et-nitrates.md)
 - [Café et santé](../../fiches/actifs/cafe-et-sante.md)
 - [Aliments ultra-transformés (NOVA 4)](../../fiches/actifs/aliments-ultra-transformes.md)
+- [Viande rouge et viande transformée](../../fiches/actifs/viande-rouge-et-transformee.md)
 
 ## Sport : choisir
 - [Types de sports : comparatif](../../fiches/actifs/types-de-sports.md)
