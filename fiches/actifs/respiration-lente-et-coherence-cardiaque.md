@@ -1,0 +1,47 @@
+---
+titre: "Respiration lente et cohérence cardiaque"
+type: actif
+famille: comportement
+cibles: [sante-mentale, coeur-metabolisme]
+preuve_globale: B
+statut_fr: non_applicable
+derniere_maj: 2026-11-15
+sources_verifiees: partielle
+---
+# Respiration lente et cohérence cardiaque
+
+## TL;DR
+- Respirer lentement de façon volontaire augmente la variabilité de la fréquence cardiaque d'origine vagale (vmHRV), pendant la séance, juste après et après un programme (223 études) [A, mais critère de substitution].
+- C'est un effet sur un marqueur physiologique, pas sur un résultat clinique : anxiété, tension, sommeil ne sont pas démontrés par la source lue [?].
+- Un entraînement des muscles inspiratoires diminue la tension (méta-analyse), avec les meilleurs résultats combinés à la respiration lente [B].
+
+## Mécanisme
+- Activation parasympathique (vagale) ; HRV : voir [fréquence cardiaque de repos et HRV](../biomarqueurs/biomarqueur-frequence-cardiaque-repos-hrv.md).
+
+## Preuves par indication
+| Indication | Résultat | Preuve |
+|---|---|---|
+| HRV vagale (223 études) | Hausse de la vmHRV pendant la respiration lente, juste après une séance et après un programme multi-séances ; effets indésirables « peu attendus » | [A, critère de substitution] (PMID 35623448) |
+| Tension artérielle, entraînement des muscles inspiratoires | Baisse de la pression systolique et diastolique, conclusive en analyse séquentielle ; meilleur effet en résistance forte ou faible combinée à la respiration lente, 8 semaines | [B, hétérogène sur la HRV] (PMID 37803506) |
+| Anxiété, sommeil, douleur | Non recherchés | [?] |
+
+## Concentrations étudiées vs vendues
+- Rythme respiratoire, durée et fréquence : non relevés dans les résumés lus. Applications et capteurs : non recherchés.
+
+## Formes disponibles et statut
+- Comportement, applications de biofeedback (statut de dispositif médical non vérifié).
+
+## Sécurité, interactions, incompatibilités
+- Peu d'effets indésirables attendus (PMID 35623448) ; asthme, BPCO : non traités.
+
+## Mythes marketing démontés
+- « Cohérence cardiaque 365 » (3-6-5) : la méthode est une marque ; la source lue ne la teste pas.
+
+## Produits notables
+Aucun. Voir [stress chronique et cortisol](../conditions/stress-chronique-et-cortisol.md), [anxiété](../conditions/anxiete.md), [tension artérielle](../biomarqueurs/biomarqueur-tension-arterielle.md), [méditation](meditation-et-pleine-conscience.md).
+
+## Sources
+1. Laborde et al. *Neurosci Biobehav Rev* 2022 — PMID 35623448 — [DOI](https://doi.org/10.1016/j.neubiorev.2022.104711)
+2. Li et al. *J Clin Hypertens* 2023 — PMID 37803506 — [DOI](https://doi.org/10.1111/jch.14655)
+
+Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
