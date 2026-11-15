@@ -14,6 +14,7 @@
 - [Cerise acide](../../fiches/actifs/cerise-acide.md)
 - [Immersion froide / cryothérapie](../../fiches/actifs/immersion-froide.md)
 - [Sauna (finlandais et infrarouge)](../../fiches/actifs/sauna.md)
+- [Sieste](../../fiches/actifs/sieste.md)
 
 ## Tendons
 - [Tendinopathies : vue d'ensemble](../../fiches/conditions/tendinopathies.md)
