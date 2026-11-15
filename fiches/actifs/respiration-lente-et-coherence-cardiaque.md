@@ -12,7 +12,7 @@ sources_verifiees: partielle
 
 ## TL;DR
 - Respirer lentement de façon volontaire augmente la variabilité de la fréquence cardiaque d'origine vagale (vmHRV), pendant la séance, juste après et après un programme (223 études) [A, mais critère de substitution].
-- C'est un effet sur un marqueur physiologique, pas sur un résultat clinique : anxiété, tension, sommeil ne sont pas démontrés par la source lue [?].
+- C'est un effet sur un marqueur physiologique, pas sur un résultat clinique : l'anxiété et la tension reposent sur une revue narrative de qualité faible (PMID 33076360) ; sommeil non retrouvé [?].
 - Un entraînement des muscles inspiratoires diminue la tension (méta-analyse), avec les meilleurs résultats combinés à la respiration lente [B].
 
 ## Mécanisme
@@ -23,7 +23,8 @@ sources_verifiees: partielle
 |---|---|---|
 | HRV vagale (223 études) | Hausse de la vmHRV pendant la respiration lente, juste après une séance et après un programme multi-séances ; effets indésirables « peu attendus » | [A, critère de substitution] (PMID 35623448) |
 | Tension artérielle, entraînement des muscles inspiratoires | Baisse de la pression systolique et diastolique, conclusive en analyse séquentielle ; meilleur effet en résistance forte ou faible combinée à la respiration lente, 8 semaines | [B, hétérogène sur la HRV] (PMID 37803506) |
-| Anxiété, sommeil, douleur | Non recherchés | [?] |
+| Respiration diaphragmatique, anxiété, stress, hypertension, migraine (revue narrative) | Utilité clinique exacte incertaine en raison de la mauvaise qualité des études ; pourrait aider (stress, anxiété, hypertension, qualité de vie) | [B, revue narrative] (PMID 33076360) |
+| Sommeil, douleur | Non retrouvé | [?] |
 
 ## Concentrations étudiées vs vendues
 - Rythme respiratoire, durée et fréquence : non relevés dans les résumés lus. Applications et capteurs : non recherchés.
@@ -43,5 +44,6 @@ Aucun. Voir [stress chronique et cortisol](../conditions/stress-chronique-et-cor
 ## Sources
 1. Laborde et al. *Neurosci Biobehav Rev* 2022 — PMID 35623448 — [DOI](https://doi.org/10.1016/j.neubiorev.2022.104711)
 2. Li et al. *J Clin Hypertens* 2023 — PMID 37803506 — [DOI](https://doi.org/10.1111/jch.14655)
+3. Hamasaki. *Medicines (Basel)* 2020 — PMID 33076360 — [DOI](https://doi.org/10.3390/medicines7100065)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

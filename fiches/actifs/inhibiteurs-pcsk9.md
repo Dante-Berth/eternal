@@ -33,7 +33,7 @@ sources_verifiees: partielle
 - Injectable autorisé : dosage et administration relèvent de la prescription ; pas de protocole ici.
 
 ## Sécurité, interactions, incompatibilités
-- Événements indésirables graves non plus fréquents que sous placebo (PMID 30926528) [A]. Données de très long terme et effets du LDL-C très bas : non recherchés [?].
+- Événements indésirables graves non plus fréquents que sous placebo (PMID 30926528) [A]. Cognition : avec un LDL-C médian de 35 mg/dL (évolocumab + statine), pas de changement de la fonction exécutive en extension ouverte (PMID 39718423) [B, ECR avec extension ouverte]. Autres effets du LDL-C très bas : non recherchés [?].
 
 ## Mythes marketing démontés
 - « LDL le plus bas possible pour tous » : les bénéfices absolus se concentrent chez les patients à haut risque (PMID 35508321).
@@ -46,5 +46,6 @@ Aucun. Voir [ézétimibe et acide bempédoïque](ezetimibe-et-acide-bempedoique.
 2. Khan et al. *BMJ* 2022 — PMID 35508321 — [DOI](https://doi.org/10.1136/bmj-2021-069116)
 3. Burger et al. *Atherosclerosis* 2024 — PMID 39126771 — [DOI](https://doi.org/10.1016/j.atherosclerosis.2024.118540)
 4. BDPM, CIS_bdpm et CIS_CPD_bdpm — https://base-donnees-publique.medicaments.gouv.fr — consulté le 2026-11-15.
+5. Zimerman et al. *NEJM Evid* 2025 — PMID 39718423 — [DOI](https://doi.org/10.1056/EVIDoa2400112)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

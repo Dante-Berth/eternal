@@ -16,7 +16,7 @@ sources_verifiees: partielle
 - Observationnel seulement : aucun ECR de mortalité n'a été cité ; différences entre viande transformée et non transformée à garder en tête.
 
 ## Mécanisme
-- Non traité dans les résumés lus (fer héminique, nitrites, graisses saturées sont proposés dans la littérature) [?]. Voir [graisses saturées](graisses-saturees-et-remplacement.md).
+- Revue mécanistique (CIRC 2015, mise à jour) : formation de composés N-nitrosés et de produits de peroxydation lipidique dans le tube digestif, adduits à l'ADN, hypothèse du N-glycolylneuraminic acid (acide sialique de la viande rouge) ; mécanismes proposés, non testés par des essais chez l'humain dans cette fiche (PMID 30376922). Voir [graisses saturées](graisses-saturees-et-remplacement.md).
 
 ## Preuves par indication
 | Indication | Résultat | Preuve |
@@ -44,5 +44,6 @@ Aucun. Voir [régimes comparatif](regimes-comparatif.md), [prévention colorecta
 ## Sources
 1. Wang et al. *Public Health Nutr* 2016 — PMID 26143683 — [DOI](https://doi.org/10.1017/S1368980015002062)
 2. de Medeiros et al. *Crit Rev Food Sci Nutr* 2023 — PMID 35491892 — [DOI](https://doi.org/10.1080/10408398.2022.2058461)
+3. Turesky. *Chimia (Aarau)* 2018 — PMID 30376922 — [DOI](https://doi.org/10.2533/chimia.2018.718)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

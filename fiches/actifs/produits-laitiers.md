@@ -13,7 +13,7 @@ sources_verifiees: partielle
 ## TL;DR
 - Pour la mortalité et le risque cardiovasculaire, les méta-analyses de cohortes concluent à une association neutre avec les produits laitiers dans leur ensemble [B].
 - Signaux plutôt favorables mais faibles : yaourt et diabète de type 2 (RR 0,86 à 80 g/j), produits laitiers fermentés totaux (RR 0,98 par 20 g/j) ; très hétérogène [B].
-- Aucun ECR cité ici ; l'effet sur l'os et le risque de fracture, l'acné et le cancer de la prostate n'ont pas été recherchés [?].
+- Aucun ECR cité ici ; pas d'association avec la fracture de hanche dans les cohortes (PMID 30909722), mais le lait est associé à l'acné (PMID 29778512) [B] ; cancer de la prostate non recherché [?].
 
 ## Mécanisme
 - Non traité [?].
@@ -24,7 +24,9 @@ sources_verifiees: partielle
 | Mortalité et maladie CV (29 cohortes) | Produits laitiers totaux : association neutre ; fermentés (par 20 g/j) : RR 0,98 (0,97-0,99) pour mortalité et CV, atténué sans une grande étude suédoise ; fromage RR 0,98 (0,95-1,00) par 10 g/j ; yaourt non | [B] (PMID 28374228) |
 | Lait, CV et mortalité | Lait : CV RR 0,94 (0,89-0,99) par 200 mL/j ; coronaropathie 1,00 ; AVC 0,87 (0,72-1,05) ; mortalité 0,99 (0,95-1,03) | [B] (PMID 21068345) |
 | Diabète de type 2 | Produits laitiers totaux RR 0,97 (0,95-1,00) par 200 g/j ; yaourt 0,86 (0,83-0,90) à 80 g/j ; autres types sans association ; hétérogénéité | [B] (PMID 26912494) |
-| Os, acné, cancer | Non recherchés | [?] |
+| Ostéoporose, fracture de hanche | Associations inverses dans les études transversales et cas-témoins ; dans les cohortes, pas d'association ; +200 g/j de lait = +9 % de fracture de hanche en méta-régression | [B] (PMID 30909722) |
+| Acné | Lait total OR 1,48 (1,31-1,66), lait écrémé 1,82 (1,34-2,47), lait demi-écrémé 1,25 (1,10-1,43) ; yaourt et fromage non associés | [B, observationnel] (PMID 29778512) |
+| Cancer (prostate…) | Non recherché | [?] |
 
 ## Concentrations étudiées vs vendues
 - Unités : g/j ou mL/j selon l'étude ; sans lien direct avec des produits vendus.
@@ -45,5 +47,7 @@ Aucun. Voir [aliments fermentés](aliments-fermentes-kefir-yaourt-kimchi.md), [c
 1. Guo et al. *Eur J Epidemiol* 2017 — PMID 28374228 — [DOI](https://doi.org/10.1007/s10654-017-0243-1)
 2. Soedamah-Muthu et al. *Am J Clin Nutr* 2011 — PMID 21068345 — [DOI](https://doi.org/10.3945/ajcn.2010.29866)
 3. Gijsbers et al. *Am J Clin Nutr* 2016 — PMID 26912494 — [DOI](https://doi.org/10.3945/ajcn.115.123216)
+4. Malmir et al. *Crit Rev Food Sci Nutr* 2020 — PMID 30909722 — [DOI](https://doi.org/10.1080/10408398.2019.1590800)
+5. Aghasi et al. *Clin Nutr* 2019 — PMID 29778512 — [DOI](https://doi.org/10.1016/j.clnu.2018.04.015)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

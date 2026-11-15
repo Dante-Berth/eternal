@@ -17,7 +17,7 @@ sources_verifiees: partielle
 - Pour la caféine seule (performance, sommeil, dose) : voir [caféine](cafeine.md).
 
 ## Mécanisme
-- Non traité : la revue lue ne tranche pas le mécanisme ; effets des diterpènes du café non filtré sur le cholestérol non recherchés [?].
+- Non traité : la revue lue ne tranche pas le mécanisme ; café bouilli ou non filtré : diterpènes à effet sur la lipoprotéine(a), voir la ligne dédiée ci-dessous.
 
 ## Preuves par indication
 | Indication | Résultat | Preuve |
@@ -25,7 +25,8 @@ sources_verifiees: partielle
 | Revue parapluie, nombreux critères de santé | Résumés indiquant la plus grande réduction de risque à 3-4 tasses/j ; « plus susceptible de bénéficier que de nuire » ; ECR nécessaires pour la causalité | [B, revue parapluie d'observationnel] (PMID 29167102) |
 | Grossesse | Faible poids de naissance OR 1,31 (1,03-1,67) ; naissance prématurée 1er trimestre OR 1,22 (1,00-1,49) ; fausse couche OR 1,46 (1,06-1,99) | [B] (PMID 29167102) |
 | Fracture, femmes | Association avec un risque accru chez la femme, pas chez l'homme | [B] (PMID 29167102) |
-| Café filtré vs non filtré, cholestérol | Aucun essai récupéré dans cette recherche | [?] |
+| Café / diterpènes et Lp(a) (revue systématique) | Café ou diterpènes : baisse de Lp(a) ≤ 11 mg/dL (6 essais, 275 participants) ou pas d'effet (2 essais, 56) ; étude transversale (309 participants) : Lp(a) médiane 13,0 mg/dL chez les buveurs de café bouilli vs 7,9 chez les buveurs de café filtré ; effet complexe, dépend de la préparation | [B] (PMID 28084806) |
+| Café filtré vs non filtré, LDL-C | Aucun essai ou méta-analyse retrouvé (recherche PubMed du 2026-11-15) | [?] |
 
 ## Concentrations étudiées vs vendues
 - 3-4 tasses/j correspondent au creux de risque dans les méta-analyses résumées ; taille de la tasse et type de café non précisés dans l'extrait lu [?].
@@ -44,5 +45,6 @@ Aucun. Voir aussi [thé et santé](the-et-sante.md), [cacao](cacao-et-chocolat-n
 
 ## Sources
 1. Poole et al. *BMJ* 2017 — PMID 29167102 — [DOI](https://doi.org/10.1136/bmj.j5024)
+2. Penson et al. *Crit Rev Food Sci Nutr* 2018 — PMID 28084806 — [DOI](https://doi.org/10.1080/10408398.2016.1272045)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

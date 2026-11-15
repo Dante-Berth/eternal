@@ -33,7 +33,7 @@ sources_verifiees: partielle
 - Épice et compléments alimentaires ; statut Novel Food et plantes autorisées : non consultés.
 
 ## Sécurité, interactions, incompatibilités
-- Moins d'événements indésirables que les ISRS (PMID 38913392). Grossesse, interactions avec antidépresseurs : non recherchées [?].
+- Moins d'événements indésirables que les ISRS (PMID 38913392). Grossesse, interactions avec antidépresseurs : aucune donnée retrouvée dans PubMed le 2026-11-15 [?].
 
 ## Mythes marketing démontés
 - « Aussi efficace que Prozac » : conclusion tirée de petits essais, souvent peu puissants pour détecter une différence ; la méta-analyse parle d'alternative potentielle.

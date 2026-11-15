@@ -13,7 +13,7 @@ sources_verifiees: partielle
 ## TL;DR
 - Les coureurs ont un risque de mortalité plus bas que les non-coureurs : toutes causes HR 0,73 (0,68-0,79), cardiovasculaire 0,70 (0,49-0,98), cancer 0,77 (0,68-0,87) [B, cohortes].
 - Pas de relation dose-effet significative avec la fréquence, la durée, l'allure ou le volume : « n'importe quelle quantité, même une fois par semaine, vaut mieux que rien » ; plus n'est pas nécessairement mieux [B].
-- Études observationnelles : les coureurs sont aussi en meilleure santé de départ ; risques de blessure non traités dans la source lue [?].
+- Études observationnelles : les coureurs sont aussi en meilleure santé de départ ; les blessures sont fréquentes (voir tableau ; PMID 33862272).
 
 ## Mécanisme
 - Non traité ; voir [zone 2 et endurance](zone-2-et-endurance.md) et [VO2max](../biomarqueurs/vo2max-et-aptitude-cardio-respiratoire.md).
@@ -22,7 +22,7 @@ sources_verifiees: partielle
 | Indication | Résultat | Preuve |
 |---|---|---|
 | Mortalité, coureurs vs non-coureurs | Toutes causes HR 0,73 (0,68-0,79) ; CV 0,70 (0,49-0,98) ; cancer 0,77 (0,68-0,87) ; pas de tendance dose-effet significative (fréquence, durée, allure, volume) | [B, méta-analyse de cohortes] (PMID 31685526) |
-| Blessures, genou, tendons | Non recherchés | [?] |
+| Blessures liées à la course (revue systématique) | Plus fortes proportions d'incidence : tendinopathie du tibial antérieur 19,4 %, syndrome fémoro-patellaire 15,8 %, tendinopathie d'Achille 13,7 % ; limites méthodologiques importantes des données épidémiologiques | [B, revue de cohortes] (PMID 33862272) |
 
 ## Concentrations étudiées vs vendues
 - Sans objet. Doses : voir ci-dessus (pas de relation dose-effet significative).
@@ -41,5 +41,6 @@ Aucun. Voir [exercice physique](exercice-physique.md), [HIIT et zone 5](hiit-et-
 
 ## Sources
 1. Pedisic et al. *Br J Sports Med* 2020 — PMID 31685526 — [DOI](https://doi.org/10.1136/bjsports-2018-100493)
+2. Kakouris et al. *J Sport Health Sci* 2021 — PMID 33862272 — [DOI](https://doi.org/10.1016/j.jshs.2021.04.001)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

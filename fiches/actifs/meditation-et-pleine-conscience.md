@@ -24,7 +24,8 @@ sources_verifiees: partielle
 | Stress, anxiété, dépression (adultes, divers) | Réduction petite à modérée des dimensions négatives du stress ; pas supérieure aux traitements actifs ; sommeil, attention, poids : preuve faible ou insuffisante | [A] (PMID 24395196) |
 | Patients atteints de cancer | Dépression g = 0,43, anxiété g = 0,55, fatigue g = 0,43 ; vs témoins : anxiété 0,56, dépression 0,43, fatigue 0,42 ; maintenu ≥ 3 mois sauf dépression | [A, 16 ECR n=893] (PMID 35834503) |
 | Aidants de personnes démentes | MBI figure parmi les interventions possiblement efficaces sur la dépression | [A, méta-analyse en réseau] (PMID 35247788) |
-| Prévention de la rechute dépressive, cognition | Non recherchés dans cette fiche | [?] |
+| Prévention de la rechute dépressive (MBCT, méta-analyse sur données individuelles d'ECR) | Efficace dans la dépression récurrente, surtout avec symptômes résiduels marqués | [A] (PMID 27119968) |
+| Cognition | Non recherché | [?] |
 
 ## Concentrations étudiées vs vendues
 - Programmes de 8 semaines (MBSR/MBCT) : durée non lue dans les résumés [?]. Applications grand public : non recherchées.
@@ -45,5 +46,6 @@ Aucun. Voir [anxiété](../conditions/anxiete.md), [dépression](../conditions/d
 1. Goyal et al. *JAMA Intern Med* 2014 — PMID 24395196 — [DOI](https://doi.org/10.1001/jamainternmed.2013.13018)
 2. Chayadi et al. *PLoS One* 2022 — PMID 35834503 — [DOI](https://doi.org/10.1371/journal.pone.0269519)
 3. Sun et al. *Int J Nurs Stud* 2022 — PMID 35247788 — [DOI](https://doi.org/10.1016/j.ijnurstu.2022.104204)
+4. Kuyken et al. *JAMA Psychiatry* 2016 — PMID 27119968 — [DOI](https://doi.org/10.1001/jamapsychiatry.2016.0076)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

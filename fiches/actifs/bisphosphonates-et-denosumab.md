@@ -13,7 +13,7 @@ sources_verifiees: partielle
 ## TL;DR
 - Les traitements antirésorptifs de référence de l'ostéoporose postménopausique : ils réduisent les fractures cliniques et vertébrales [A].
 - Les traitements anabolisants (tériparatide, abaloparatide, roménosozumab) font mieux que les bisphosphonates chez les femmes à très haut risque [A] ; les bisphosphonates restent le premier choix large.
-- Rares effets graves (fracture atypique du fémur, ostéonécrose de la mâchoire) liés à la durée [A, événements rares]. Dénosumab : l'arrêt demande un relais, point non détaillé ici [?].
+- Rares effets graves (fracture atypique du fémur, ostéonécrose de la mâchoire) liés à la durée [A, événements rares]. Dénosumab : l'arrêt provoque un rebond du remodelage osseux ; passer à un bisphosphonate marche bien après un traitement court, moins après plus de 3 ans (PMID 40057981) [B, revue narrative].
 
 ## Mécanisme
 - Bisphosphonates : fixés à l'os, inhibent les ostéoclastes ; dénosumab : anticorps anti-RANKL ; non détaillé dans les résumés lus [?].
@@ -48,5 +48,6 @@ Aucun. Voir aussi [prévention des chutes et fractures](../conditions/prevention
 3. Moshi et al. *Calcif Tissue Int* 2023 — PMID 37016189 — [DOI](https://doi.org/10.1007/s00223-023-01078-z)
 4. Jin et al. *BMC Musculoskelet Disord* 2019 — PMID 31472671 — [DOI](https://doi.org/10.1186/s12891-019-2769-8)
 5. BDPM, CIS_bdpm et CIS_CPD_bdpm — https://base-donnees-publique.medicaments.gouv.fr — consulté le 2026-11-15.
+6. Kumar et al. *J Bone Miner Res* 2025 — PMID 40057981 — [DOI](https://doi.org/10.1093/jbmr/zjaf037)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

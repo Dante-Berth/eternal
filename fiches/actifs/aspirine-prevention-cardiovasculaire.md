@@ -25,7 +25,7 @@ sources_verifiees: partielle
 | Prévention primaire, ≥ 70 ans (ASPREE) | Maladie CV : HR 0,95 (0,83-1,08) ; hémorragie majeure : HR 1,38 (1,18-1,62) | [A, ECR unique n=19 114] (PMID 30221597) |
 | ASPREE, suivi prolongé | MACE sur toute la période : HR 1,04 (0,94-1,15) ; après l'essai : HR 1,17 (1,01-1,36) ; hémorragie majeure : HR 1,24 (1,10-1,39) | [B, extension observationnelle d'ECR] (PMID 40796244) |
 | Recommandation américaine (USPSTF 2022) | 40-59 ans à risque ≥ 10 % : bénéfice net faible, décision individuelle (C) ; ≥ 60 ans : ne pas débuter (D) | recommandation (PMID 35471505) |
-| Cancer colorectal, mortalité totale | Non lus dans cette fiche | [?] |
+| Revue pour l'USPSTF (ECR) | Réductions petites des événements CV majeurs ; pas de baisse significative de la mortalité CV ni totale ; saignements majeurs totaux OR 1,44 (1,32-1,57), 10 ECR, n=133 194 ; cancer colorectal : résultats très variables, significatifs seulement avec le suivi observationnel long | [A] (PMID 35471507) |
 
 ## Concentrations étudiées vs vendues
 - Les doses des essais n'ont pas été relevées dans les résumés lus [?]. Produit vendu : Aspirine Protect 100 mg, comprimé gastro-résistant (BDPM, consulté le 2026-11-15).
@@ -49,5 +49,6 @@ Aucun. Voir [prévention AVC et infarctus](../conditions/prevention-avc-et-infar
 3. Wolfe et al. *Eur Heart J* 2025 — PMID 40796244 — [DOI](https://doi.org/10.1093/eurheartj/ehaf514)
 4. Davidson et al. *JAMA* 2022 (USPSTF) — PMID 35471505 — [DOI](https://doi.org/10.1001/jama.2022.4983)
 5. BDPM, CIS_bdpm et CIS_CPD_bdpm — https://base-donnees-publique.medicaments.gouv.fr — consulté le 2026-11-15.
+6. Guirguis-Blake et al. *JAMA* 2022 (rapport pour l'USPSTF) — PMID 35471507 — [DOI](https://doi.org/10.1001/jama.2022.3337)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

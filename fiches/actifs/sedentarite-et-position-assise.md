@@ -23,7 +23,7 @@ sources_verifiees: partielle
 |---|---|---|
 | Mortalité, mesure par accéléromètre (4 cohortes, harmonisées) | Temps sédentaire, quarts de la population : HR 1,28 (1,09-1,51), 1,71 (1,36-2,15), 2,63 (1,94-3,56) ; activité légère HR 0,60, 0,44, 0,38 ; activité modérée-vigoureuse 0,64, 0,55, 0,52 ; relation non linéaire | [B] (PMID 31434697) |
 | Mortalité toutes causes, CV, cancer, diabète de type 2 (cohortes) | Seuil 6-8 h/j assis et 3-4 h/j de télévision ; TV : mortalité toutes causes 1,06 (1,05-1,08) au-delà de 3,5 h/j ; diabète linéaire 1,09 par h/j de TV | [B] (PMID 29589226) |
-| Interrompre la position assise (ECR) | Non recherché | [?] |
+| Interrompre la position assise par de l'activité légère (analyse poolée d'ECR) | La réponse postprandiale du glucose et de l'insuline est modulée par le sexe, l'IMC et l'origine ethnique ; critère de substitution aigu, pas d'événement clinique | [B] (PMID 31895295) |
 
 ## Concentrations étudiées vs vendues
 - Sans objet. Tables ou bureaux « debout » : non recherchés.
@@ -43,5 +43,6 @@ Aucun. Voir [pas quotidiens et NEAT](pas-quotidiens-et-neat.md), [exercice physi
 ## Sources
 1. Ekelund et al. *BMJ* 2019 — PMID 31434697 — [DOI](https://doi.org/10.1136/bmj.l4570)
 2. Patterson et al. *Eur J Epidemiol* 2018 — PMID 29589226 — [DOI](https://doi.org/10.1007/s10654-018-0380-1)
+3. Henson et al. *Med Sci Sports Exerc* 2020 — PMID 31895295 — [DOI](https://doi.org/10.1249/MSS.0000000000002249)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
