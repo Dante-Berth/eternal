@@ -43,6 +43,7 @@ Périmètre : ce qui pèse le plus sur la mortalité et la durée de vie en bonn
 - [Aspirine faible dose (prévention cardiovasculaire)](../../fiches/actifs/aspirine-prevention-cardiovasculaire.md)
 - [Colchicine à faible dose (prévention cardiovasculaire secondaire)](../../fiches/actifs/colchicine-prevention-cardiovasculaire.md)
 - [Ézétimibe et acide bempédoïque](../../fiches/actifs/ezetimibe-et-acide-bempedoique.md)
+- [Inhibiteurs de PCSK9 (évolocumab, alirocumab)](../../fiches/actifs/inhibiteurs-pcsk9.md)
 
 ## À écrire (non commencé)
 Ézétimibe et inhibiteurs de PCSK9, obésité et perte de poids, MASLD (foie gras), apnée du sommeil, sel et potassium, score de risque cardiovasculaire.
