@@ -42,6 +42,7 @@ Périmètre : ce qui pèse le plus sur la mortalité et la durée de vie en bonn
 - [Sodium et potassium : sel, substituts de sel et hyperkaliémie](../../fiches/actifs/sodium-et-potassium.md)
 - [Aspirine faible dose (prévention cardiovasculaire)](../../fiches/actifs/aspirine-prevention-cardiovasculaire.md)
 - [Colchicine à faible dose (prévention cardiovasculaire secondaire)](../../fiches/actifs/colchicine-prevention-cardiovasculaire.md)
+- [Ézétimibe et acide bempédoïque](../../fiches/actifs/ezetimibe-et-acide-bempedoique.md)
 
 ## À écrire (non commencé)
 Ézétimibe et inhibiteurs de PCSK9, obésité et perte de poids, MASLD (foie gras), apnée du sommeil, sel et potassium, score de risque cardiovasculaire.
