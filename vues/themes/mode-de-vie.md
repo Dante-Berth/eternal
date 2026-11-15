@@ -63,6 +63,7 @@ Café et thé : voir [caféine](../../fiches/actifs/cafeine.md) et [thé et sant
 - [Ail et oignon](../../fiches/actifs/ail-et-oignon.md)
 - [Grenade](../../fiches/actifs/grenade.md)
 - [Betterave et nitrates alimentaires](../../fiches/actifs/betterave-et-nitrates.md)
+- [Café et santé](../../fiches/actifs/cafe-et-sante.md)
 
 ## Sport : choisir
 - [Types de sports : comparatif](../../fiches/actifs/types-de-sports.md)

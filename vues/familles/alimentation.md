@@ -1,8 +1,8 @@
 # Famille : alimentation
 
-Aliment, groupe d'aliments ou régime. 59 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Aliment, groupe d'aliments ou régime. 64 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (59)
+## Actifs (64)
 
 - [AGEs alimentaires (produits de glycation avancée) : réduire l'exposition](../../fiches/actifs/ages-glycation-alimentaire.md) [B] — coeur-metabolisme, longevite, prevention
 - [Ail et oignon (Allium)](../../fiches/actifs/ail-et-oignon.md) [A] — coeur-metabolisme, prevention
@@ -14,12 +14,15 @@ Aliment, groupe d'aliments ou régime. 59 fiches. Page générée par `python3 s
 - [Alimentation hyperprotéinée](../../fiches/actifs/regime-hyperproteine.md) [A] — muscle-os, coeur-metabolisme, longevite
 - [Alimentation, compléments et tendons](../../fiches/actifs/alimentation-tendons.md) [A] — muscle-os
 - [Aliments fermentés (yaourt, kéfir, kimchi, choucroute)](../../fiches/actifs/aliments-fermentes-kefir-yaourt-kimchi.md) [B] — coeur-metabolisme, prevention
+- [Aliments ultra-transformés (NOVA 4)](../../fiches/actifs/aliments-ultra-transformes.md) [B] — coeur-metabolisme, prevention, sante-mentale
 - [Antioxydants alimentaires : lesquels, et ce qu'on en absorbe](../../fiches/actifs/antioxydants-alimentaires-et-absorption.md) [A] — coeur-metabolisme, longevite
 - [Avoine et β-glucanes (flocons, son d'avoine)](../../fiches/actifs/avoine-et-beta-glucanes.md) [A] — coeur-metabolisme, prevention
 - [Baies, myrtilles et anthocyanes](../../fiches/actifs/baies-myrtilles-et-anthocyanes.md) [B] — coeur-metabolisme, cerveau, longevite
 - [Betterave et nitrates alimentaires](../../fiches/actifs/betterave-et-nitrates.md) [A] — coeur-metabolisme, muscle-os, prevention
 - [Blé, gluten, épeautre et céréales anciennes](../../fiches/actifs/ble-gluten-epeautre-et-cereales-anciennes.md) [B] — prevention, coeur-metabolisme
+- [Boissons sucrées et édulcorants](../../fiches/actifs/boissons-sucrees-et-edulcorants.md) [A] — coeur-metabolisme, prevention
 - [Cacao et chocolat noir](../../fiches/actifs/cacao-et-chocolat-noir.md) [A] — coeur-metabolisme, cerveau
+- [Café et santé](../../fiches/actifs/cafe-et-sante.md) [B] — coeur-metabolisme, prevention, longevite
 - [Caféine](../../fiches/actifs/cafeine.md) [A] — cerveau
 - [Cerise acide (jus / extrait)](../../fiches/actifs/cerise-acide.md) [A] — muscle-os
 - [Champignons comestibles et ergothionéine](../../fiches/actifs/champignons-et-ergothioneine.md) [B] — longevite, cerveau, prevention
@@ -40,6 +43,7 @@ Aliment, groupe d'aliments ou régime. 59 fiches. Page générée par `python3 s
 - [Poissons gras : oméga-3 alimentaires, mercure et polluants](../../fiches/actifs/poissons-gras-omega-3-et-mercure.md) [B] — coeur-metabolisme, cerveau, prevention
 - [Pomme de terre et frites](../../fiches/actifs/pomme-de-terre-et-frites.md) [B] — coeur-metabolisme, prevention
 - [Prise de masse : surplus calorique, recomposition, protéines et déficit](../../fiches/actifs/prise-de-masse-surplus-calorique-et-recomposition.md) [B] — muscle-os
+- [Produits laitiers](../../fiches/actifs/produits-laitiers.md) [B] — coeur-metabolisme, muscle-os, prevention
 - [Riz (blanc, complet) et arsenic](../../fiches/actifs/riz-blanc-complet-et-arsenic.md) [B] — coeur-metabolisme, prevention
 - [Régime anti-inflammatoire et indice inflammatoire alimentaire (DII)](../../fiches/actifs/regime-anti-inflammatoire.md) [B] — coeur-metabolisme, prevention, longevite
 - [Régime carnivore](../../fiches/actifs/regime-carnivore.md) [B] — coeur-metabolisme
@@ -61,5 +65,6 @@ Aliment, groupe d'aliments ou régime. 59 fiches. Page générée par `python3 s
 - [Sodium et potassium (sel, substituts de sel)](../../fiches/actifs/sodium-et-potassium.md) [A] — coeur-metabolisme, prevention
 - [Stérols et stanols végétaux (phytostérols)](../../fiches/actifs/sterols-et-stanols-vegetaux.md) [A] — coeur-metabolisme, prevention, longevite
 - [Tomate, carotte, poivron rouge et aliments colorés (caroténoïdes, vitamine C)](../../fiches/actifs/tomate-carotte-poivron-et-aliments-colores.md) [B] — coeur-metabolisme, prevention
+- [Viande rouge et viande transformée](../../fiches/actifs/viande-rouge-et-transformee.md) [B] — coeur-metabolisme, prevention
 - [Vitamines : sources alimentaires et absorption](../../fiches/actifs/vitamines-aliments-et-absorption.md) [A] — coeur-metabolisme, longevite
 - [Œufs](../../fiches/actifs/oeufs.md) [A] — coeur-metabolisme, prevention

@@ -1,6 +1,6 @@
 # Cible : sante-mentale
 
-Stress, anxiété, humeur, sommeil psychique. 34 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Stress, anxiété, humeur, sommeil psychique. 35 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
 ## Conditions (9)
 
@@ -10,13 +10,15 @@ Stress, anxiété, humeur, sommeil psychique. 34 fiches. Page générée par `py
 
 [Biomarqueur : cortisol (sérique, salivaire, urinaire, réponse au réveil)](../../fiches/biomarqueurs/biomarqueur-cortisol.md) [A] (aussi : hormones-sexualite, coeur-metabolisme) · [Sommeil profond : polysomnographie et trackers (mesure du N3)](../../fiches/biomarqueurs/biomarqueur-sommeil-profond-polysomnographie-et-trackers.md) [A] (aussi : cerveau, longevite)
 
-## Actifs (19)
+## Actifs (20)
 
 **medicament** : [Lithium à faible dose (carbonate, orotate)](../../fiches/actifs/lithium-faible-dose.md) [B] (aussi : cerveau) · [Psilocybine](../../fiches/actifs/psilocybine.md) [A] (aussi : cerveau, longevite)
 
 **complement** : [5-HTP (5-hydroxytryptophane, Griffonia)](../../fiches/actifs/5-htp.md) [B] · [Ashwagandha (Withania somnifera)](../../fiches/actifs/ashwagandha.md) [A] · [Bacopa (Bacopa monnieri, brahmi)](../../fiches/actifs/bacopa.md) [A] (aussi : cerveau) · [Inositol (myo-inositol, D-chiro-inositol)](../../fiches/actifs/inositol.md) [A] (aussi : hormones-sexualite, coeur-metabolisme) · [L-théanine](../../fiches/actifs/l-theanine.md) [A] (aussi : cerveau) · [Magnésium](../../fiches/actifs/magnesium.md) [A] (aussi : muscle-os) · [Mélatonine](../../fiches/actifs/melatonine.md) [A] (aussi : cerveau, cheveux) · [N-acétylcystéine (NAC)](../../fiches/actifs/n-acetylcysteine.md) [A] (aussi : prevention) · [Phosphatidylsérine](../../fiches/actifs/phosphatidylserine.md) [B] (aussi : cerveau) · [Probiotiques](../../fiches/actifs/probiotiques.md) [A] (aussi : prevention) · [Rhodiola (Rhodiola rosea)](../../fiches/actifs/rhodiola.md) [A] (aussi : cerveau)
 
 **peptide** : [Ocytocine intranasale (« hormone de l'amour »)](../../fiches/actifs/ocytocine-intranasale.md) [A] (aussi : hormones-sexualite) · [Selank et Semax (peptides « nootropiques » russes)](../../fiches/actifs/selank-et-semax.md) [B] (aussi : cerveau)
+
+**alimentation** : [Aliments ultra-transformés (NOVA 4)](../../fiches/actifs/aliments-ultra-transformes.md) [B] (aussi : coeur-metabolisme, prevention)
 
 **comportement** : [Bruit rose et sons pour dormir (bruit blanc, stimulation acoustique)](../../fiches/actifs/bruit-rose-et-sons-pour-dormir.md) [B] (aussi : cerveau) · [Musique accordée à 432 Hz](../../fiches/actifs/musique-432-hz.md) [B] (aussi : cerveau) · [Sommeil](../../fiches/actifs/sommeil.md) [B] (aussi : cerveau, coeur-metabolisme) · [Sommeil profond (ondes lentes, stade N3) : leviers et preuves](../../fiches/actifs/sommeil-profond.md) [A] (aussi : cerveau, longevite)
 
