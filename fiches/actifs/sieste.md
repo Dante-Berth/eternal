@@ -23,7 +23,7 @@ sources_verifiees: partielle
 |---|---|---|
 | Performance cognitive après une courte sieste | Amélioration jusqu'à 120 min ; résultats contradictoires pendant l'inertie du sommeil ; effet meilleur avant 13 h (0,24, −0,07 à 0,34) ; durée de sieste non déterminante ; presque uniquement des études de laboratoire | [B, méta-analyse d'ECR de laboratoire] (PMID 34639511) |
 | Sieste habituelle et santé (cohortes) | Risque accru de mortalité, maladie CV, métabolique et cancer ; moindre risque de déclin cognitif et de sarcopénie ; ≥ 30 min plus à risque, < 30 min sans risque significatif | [B] (PMID 39153335) |
-| Sieste et insomnie | Non recherché ici | [?] |
+| Sieste et insomnie | Aucune étude exploitable retrouvée (recherche PubMed du 2026-11-15) | [?] |
 
 ## Concentrations étudiées vs vendues
 - Durée : < 30 min dans les cohortes sans excès de risque ; durée optimale en essai non établie (PMID 34639511).

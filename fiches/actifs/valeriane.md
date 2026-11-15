@@ -31,7 +31,7 @@ sources_verifiees: partielle
 - France : statut AMM ou complément non consulté pour cette fiche. AMA : non concerné (non vérifié).
 
 ## Sécurité, interactions, incompatibilités
-- Sans effet secondaire apparent dans les essais lus (PMID 17145239) mais qualité faible ; interactions avec sédatifs et alcool, foie, grossesse : non recherchées [?].
+- Sans effet secondaire apparent dans les essais lus (PMID 17145239) mais qualité faible ; interactions avec sédatifs et alcool, foie, grossesse : aucune revue retrouvée (recherche PubMed du 2026-11-15) [?].
 
 ## Mythes marketing démontés
 - « Somnifère naturel » : revue parapluie 2024 ; « aucun support empirique » pour l'insomnie (PMID 38359657).

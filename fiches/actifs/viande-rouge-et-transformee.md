@@ -24,7 +24,7 @@ sources_verifiees: partielle
 | Mortalité, +1 portion/j de viande transformée | Toutes causes RR 1,15 (1,11-1,19) ; CV 1,15 (1,07-1,24) ; cancer 1,08 (1,06-1,11) ; association non linéaire | [B, méta-analyse de cohortes] (PMID 26143683) |
 | Viande rouge non transformée, mortalité | Association aux États-Unis, pas en Europe ni en Asie | [B] (PMID 26143683) |
 | Viande rouge / transformée et maladie CV | AVC total avec viande transformée RR 1,17 (1,08-1,26) ; pas d'association avec la mortalité CV | [B, méta-analyse de cohortes] (PMID 35491892) |
-| Essais randomisés de substitution | Non recherchés | [?] |
+| Essais randomisés de substitution | Aucune méta-analyse retrouvée (recherche PubMed du 2026-11-15) | [?] |
 
 ## Concentrations étudiées vs vendues
 - Unité : portion par jour ; la définition de la portion varie selon les études (non précisée dans les extraits).

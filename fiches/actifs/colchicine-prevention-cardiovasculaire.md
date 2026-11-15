@@ -24,7 +24,7 @@ sources_verifiees: partielle
 | Prévention secondaire vasculaire, 6 ECR, 21 800 patients, 12-34 mois | MACE : HR poolé 0,75 (0,56-0,93) ; baisse des IDM, AVC ischémiques, revascularisations urgentes ; pas de différence sur la mortalité non CV (RR 1,08, 0,76-1,54) | [A] (PMID 40314333) |
 | Idem, 6 ECR, 21 774 patients, ≥ 12 mois | MACE : RR 0,74 (0,60-0,92) ; IDM RR 0,85 ; AVC RR 0,79 ; pas d'effet sur la mort cardiaque ni la revascularisation | [A] (PMID 41236500) |
 | Maladie coronaire chronique, LoDoCo2 (5 522 patients, 28,6 mois) | Critère principal 6,8 % vs 9,6 % (HR 0,69 ; 0,57-0,83) ; mort non CV 0,7 vs 0,5 pour 100 personnes-années (HR 1,51 ; 0,99-2,31, non significatif) | [B, ECR unique n=5 522] (PMID 32865380) |
-| Prévention primaire, personnes sans maladie | Aucune méta-analyse retrouvée dans les deux revues lues, qui portent sur la prévention secondaire | [?] |
+| Prévention primaire, personnes sans maladie | Aucune méta-analyse retrouvée ; une revue de 2024 cite le rôle en prévention primaire comme question de recherche future (PMID 38511324) | [?] |
 
 ## Concentrations étudiées vs vendues
 - Essai LoDoCo2 : 0,5 mg une fois par jour (PMID 32865380). Spécialités BDPM : Colchicine Opocalcium 1 mg, Colchimax (consulté le 2026-11-15).
@@ -34,6 +34,7 @@ sources_verifiees: partielle
 - AMA : non consulté.
 
 ## Sécurité, interactions, incompatibilités
+- Revue de 2024 : surveiller les interactions médicamenteuses, la fonction rénale et hépatique, et prévenir des troubles digestifs [B, revue narrative] (PMID 38511324).
 - Pas de différence sur les critères de sécurité groupés dans la méta-analyse de Samuel (PMID 40314333) [A]. Excès non significatif de mortalité non cardiovasculaire dans LoDoCo2 (HR 1,51 ; 0,99-2,31) (PMID 32865380) [B]. Les inhibiteurs du CYP3A4 et de la P-gp accélèrent l'accumulation et la toxicité de la colchicine ; un cas de neuromyopathie aiguë sous clarithromycine chez un patient insuffisant rénal conduit à éviter l'association avec les macrolides (PMID 18490798) [B, cas unique]. Statines, atteinte hépatique : non recherchées [?].
 
 ## Mythes marketing démontés
@@ -48,5 +49,6 @@ Aucun. Voir [prévention AVC et infarctus](../conditions/prevention-avc-et-infar
 3. BDPM, CIS_bdpm et CIS_CPD_bdpm — https://base-donnees-publique.medicaments.gouv.fr — consulté le 2026-11-15.
 4. Nidorf et al. *N Engl J Med* 2020 (LoDoCo2) — PMID 32865380 — [DOI](https://doi.org/10.1056/NEJMoa2021372)
 5. van der Velden et al. *Neth J Med* 2008 — PMID 18490798
+6. Buckley et al. *Arterioscler Thromb Vasc Biol* 2024 — PMID 38511324 — [DOI](https://doi.org/10.1161/ATVBAHA.124.319851)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

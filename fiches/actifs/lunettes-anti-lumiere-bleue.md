@@ -23,7 +23,7 @@ sources_verifiees: partielle
 |---|---|---|
 | Performance visuelle, sommeil, macula (adultes) | Peu ou pas d'effet sur l'acuité ; sommeil indéterminé ; aucune donnée sur macula, mélatonine, éblouissement | [A, certitude limitée] (PMID 37593770) |
 | Écoliers, lunettes le soir, 2 semaines | Coucher et endormissement avancés (22 h 03 vs 22 h 13 ; 22 h 26 vs 22 h 36), moins d'irritabilité ; mélatonine salivaire inchangée | [B, ECR croisé, enfants] (PMID 41166315) |
-| Fatigue oculaire numérique | Non extrait ici | [?] |
+| Fatigue oculaire à l'écran (Cochrane, court terme) | Les verres filtrant la lumière bleue ne semblent pas atténuer les symptômes de fatigue oculaire par rapport aux verres sans filtre ; pas de différence cliniquement significative sur la fréquence de fusion critique | [A, certitude limitée] (PMID 37593770) |
 
 ## Concentrations étudiées vs vendues
 - Part de lumière bleue filtrée : non relevée dans les résumés lus [?].
@@ -32,7 +32,7 @@ sources_verifiees: partielle
 - Verres et lunettes en vente libre ; statut de dispositif médical : non vérifié. Prix : non recherchés.
 
 ## Sécurité, interactions, incompatibilités
-- Non documentées dans les sources lues [?].
+- Effets indésirables rapportés dans les essais : gêne au port des lunettes (et une « hyperthymie » occasionnelle selon l'abstract) (PMID 37593770).
 
 ## Mythes marketing démontés
 - « Protège la rétine des écrans » : aucune donnée d'essai sur la macula (PMID 37593770).

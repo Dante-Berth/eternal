@@ -28,7 +28,8 @@ sources_verifiees: partielle
 | Fonction rénale | Déclin : OR 1,25 (1,18-1,33), preuve convaincante (classe I) | [B] (PMID 38688162) |
 | Dépression, obésité, surpoids, diabète | Preuve fortement suggestive (classe II) | [B] (PMID 38688162) |
 | Bénéfice de la consommation d'UPF | Aucune étude rapportant une association bénéfique | [B] (PMID 38688162) |
-| Essais randomisés de réduction des UPF | Non recherchés dans cette fiche | [?] |
+| Régime ultra-transformé vs non transformé, hospitalisés (ECR croisé) | Apport +508 ± 106 kcal/j (p = 0,0001) ; poids +0,9 ± 0,3 kg vs −0,9 ± 0,3 kg | [B, ECR croisé hospitalisé] (PMID 31105044) |
+| Régime UPF vs non-UPF, ECR croisé ouvert n=9 | +813,5 kcal/j (342-1285) ; +1,1 kg (0,2-2,0) ; moins de mastications par calorie | [B, ECR croisé n=9] (PMID 39267249) |
 
 ## Concentrations étudiées vs vendues
 - Sans objet (aliment). Définition NOVA ; la classification elle-même est discutée (PMID 38363072).
@@ -48,5 +49,7 @@ Aucun. Voir [régime anti-inflammatoire](regime-anti-inflammatoire.md), [régime
 ## Sources
 1. Barbaresko et al. *Crit Rev Food Sci Nutr* 2025 — PMID 38363072 — [DOI](https://doi.org/10.1080/10408398.2024.2317877)
 2. Dai et al. *Clin Nutr* 2024 — PMID 38688162 — [DOI](https://doi.org/10.1016/j.clnu.2024.04.016)
+3. Hall et al. *Cell Metab* 2019 — PMID 31105044 — [DOI](https://doi.org/10.1016/j.cmet.2019.05.008)
+4. Hamano et al. *Diabetes Obes Metab* 2024 — PMID 39267249 — [DOI](https://doi.org/10.1111/dom.15922)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
