@@ -40,6 +40,7 @@ Périmètre : ce qui pèse le plus sur la mortalité et la durée de vie en bonn
 - [Acarbose (usage longévité)](../../fiches/actifs/acarbose.md)
 - [Inhibiteurs du SGLT2 (empagliflozine, dapagliflozine) hors indication diabète](../../fiches/actifs/sglt2-inhibiteurs.md)
 - [Sodium et potassium : sel, substituts de sel et hyperkaliémie](../../fiches/actifs/sodium-et-potassium.md)
+- [Aspirine faible dose (prévention cardiovasculaire)](../../fiches/actifs/aspirine-prevention-cardiovasculaire.md)
 
 ## À écrire (non commencé)
 Ézétimibe et inhibiteurs de PCSK9, obésité et perte de poids, MASLD (foie gras), apnée du sommeil, sel et potassium, score de risque cardiovasculaire.

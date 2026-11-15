@@ -1,12 +1,15 @@
 # Famille : medicament
 
-Molécule pharmaceutique, autorisée ou expérimentale (hors peptides). 48 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Molécule pharmaceutique, autorisée ou expérimentale (hors peptides). 53 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (36)
+## Actifs (41)
 
 - [Acarbose (usage longévité)](../../fiches/actifs/acarbose.md) [B] — coeur-metabolisme, longevite
 - [Acide azélaïque](../../fiches/actifs/acide-azelaique.md) [A] — peau
 - [Acide tranexamique (mélasma)](../../fiches/actifs/acide-tranexamique.md) [A] — peau
+- [Aspirine faible dose (prévention cardiovasculaire)](../../fiches/actifs/aspirine-prevention-cardiovasculaire.md) [A] — coeur-metabolisme, prevention
+- [Bisphosphonates et dénosumab (ostéoporose)](../../fiches/actifs/bisphosphonates-et-denosumab.md) [A] — muscle-os, prevention
+- [Colchicine à faible dose (prévention cardiovasculaire secondaire)](../../fiches/actifs/colchicine-prevention-cardiovasculaire.md) [A] — coeur-metabolisme, prevention
 - [DHEA (déhydroépiandrostérone, prastérone)](../../fiches/actifs/dhea.md) [B] — longevite, hormones-sexualite
 - [Dutastéride](../../fiches/actifs/dutasteride.md) [A] — cheveux
 - [Finastéride](../../fiches/actifs/finasteride.md) [A] — cheveux
@@ -15,6 +18,7 @@ Molécule pharmaceutique, autorisée ou expérimentale (hors peptides). 48 fiche
 - [Infiltration de corticoïde dans les tendinopathies : bénéfice court terme, rechute à long terme](../../fiches/actifs/corticoide-injection-tendinopathie.md) [A] — muscle-os
 - [Inhibiteurs de la myostatine et de l'activine (bimagrumab, apitegromab, trévogrumab, follistatine…)](../../fiches/actifs/inhibiteurs-de-la-myostatine-et-de-lactivine.md) [A] — muscle-os, longevite
 - [Inhibiteurs de la pompe à protons (IPP)](../../fiches/actifs/inhibiteurs-pompe-protons-ipp.md) [A] — prevention, muscle-os, cerveau
+- [Inhibiteurs de PCSK9 (évolocumab, alirocumab)](../../fiches/actifs/inhibiteurs-pcsk9.md) [A] — coeur-metabolisme, prevention
 - [Inhibiteurs du SGLT2 (empagliflozine, dapagliflozine) hors indication diabète](../../fiches/actifs/sglt2-inhibiteurs.md) [A] — coeur-metabolisme, longevite
 - [Injections (corticoïde, PRP) et ondes de choc pour les tendinopathies : comparaison](../../fiches/actifs/injections-et-ondes-de-choc-tendon.md) [A] — muscle-os
 - [Kétoconazole topique](../../fiches/actifs/ketoconazole.md) [B] — cheveux
@@ -40,6 +44,7 @@ Molécule pharmaceutique, autorisée ou expérimentale (hors peptides). 48 fiche
 - [Vaccin pneumococcique de l'adulte](../../fiches/actifs/vaccin-pneumocoque.md) [A] — prevention
 - [Vaccins de l'adulte : tétanos-diphtérie-coqueluche et HPV](../../fiches/actifs/vaccins-dtcap-et-hpv-adulte.md) [B] — prevention
 - [Vaccins respiratoires de l'adulte : grippe, covid, VRS](../../fiches/actifs/vaccins-respiratoires-grippe-covid-vrs.md) [A] — prevention
+- [Ézétimibe et acide bempédoïque](../../fiches/actifs/ezetimibe-et-acide-bempedoique.md) [A] — coeur-metabolisme, prevention
 
 ## Produits (12)
 
