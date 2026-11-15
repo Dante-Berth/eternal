@@ -23,6 +23,7 @@ Périmètre : stress chronique et cortisol, anxiété, dépression, et ce qui es
 - [Lunettes anti-lumière bleue](../../fiches/actifs/lunettes-anti-lumiere-bleue.md)
 - [Millepertuis (interactions médicamenteuses majeures)](../../fiches/actifs/millepertuis.md)
 - [Safran](../../fiches/actifs/safran.md)
+- [Valériane](../../fiches/actifs/valeriane.md)
 
 ## À écrire (non commencé)
 Psychothérapies (TCC, pleine conscience) en fiche acte, antidépresseurs et anxiolytiques (benzodiazépines : dépendance), burn-out, solitude et lien social, millepertuis, oméga-3 et dépression, autres psychédéliques (LSD, MDMA, kétamine), TDAH.
