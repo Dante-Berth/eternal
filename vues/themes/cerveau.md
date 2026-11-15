@@ -20,6 +20,7 @@
 - [Huperzine A](../../fiches/actifs/huperzine-a.md)
 - [Ginkgo biloba](../../fiches/actifs/ginkgo.md)
 - [Lithium à faible dose (carbonate, orotate)](../../fiches/actifs/lithium-faible-dose.md)
+- [Hericium erinaceus (crinière de lion)](../../fiches/actifs/lions-mane-hericium.md)
 
 ## Protocoles
 - [Débutant](../../fiches/protocoles/protocole-debutant-cerveau.md)
