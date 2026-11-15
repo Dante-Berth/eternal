@@ -15,6 +15,7 @@ Périmètre : stress chronique et cortisol, anxiété, dépression, et ce qui es
 - [Bruit rose et sons pour dormir (bruit blanc, stimulation acoustique)](../../fiches/actifs/bruit-rose-et-sons-pour-dormir.md)
 - [Musique accordée à 432 Hz](../../fiches/actifs/musique-432-hz.md)
 - [Psilocybine (non autorisée : preuves en dépression, alcool, cancer)](../../fiches/actifs/psilocybine.md)
+- [Méditation et pleine conscience](../../fiches/actifs/meditation-et-pleine-conscience.md)
 
 ## À écrire (non commencé)
 Psychothérapies (TCC, pleine conscience) en fiche acte, antidépresseurs et anxiolytiques (benzodiazépines : dépendance), burn-out, solitude et lien social, millepertuis, oméga-3 et dépression, autres psychédéliques (LSD, MDMA, kétamine), TDAH.

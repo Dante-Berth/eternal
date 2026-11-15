@@ -1,6 +1,6 @@
 # Cible : sante-mentale
 
-Stress, anxiété, humeur, sommeil psychique. 35 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Stress, anxiété, humeur, sommeil psychique. 39 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
 ## Conditions (9)
 
@@ -10,7 +10,7 @@ Stress, anxiété, humeur, sommeil psychique. 35 fiches. Page générée par `py
 
 [Biomarqueur : cortisol (sérique, salivaire, urinaire, réponse au réveil)](../../fiches/biomarqueurs/biomarqueur-cortisol.md) [A] (aussi : hormones-sexualite, coeur-metabolisme) · [Sommeil profond : polysomnographie et trackers (mesure du N3)](../../fiches/biomarqueurs/biomarqueur-sommeil-profond-polysomnographie-et-trackers.md) [A] (aussi : cerveau, longevite)
 
-## Actifs (20)
+## Actifs (24)
 
 **medicament** : [Lithium à faible dose (carbonate, orotate)](../../fiches/actifs/lithium-faible-dose.md) [B] (aussi : cerveau) · [Psilocybine](../../fiches/actifs/psilocybine.md) [A] (aussi : cerveau, longevite)
 
@@ -20,7 +20,7 @@ Stress, anxiété, humeur, sommeil psychique. 35 fiches. Page générée par `py
 
 **alimentation** : [Aliments ultra-transformés (NOVA 4)](../../fiches/actifs/aliments-ultra-transformes.md) [B] (aussi : coeur-metabolisme, prevention)
 
-**comportement** : [Bruit rose et sons pour dormir (bruit blanc, stimulation acoustique)](../../fiches/actifs/bruit-rose-et-sons-pour-dormir.md) [B] (aussi : cerveau) · [Musique accordée à 432 Hz](../../fiches/actifs/musique-432-hz.md) [B] (aussi : cerveau) · [Sommeil](../../fiches/actifs/sommeil.md) [B] (aussi : cerveau, coeur-metabolisme) · [Sommeil profond (ondes lentes, stade N3) : leviers et preuves](../../fiches/actifs/sommeil-profond.md) [A] (aussi : cerveau, longevite)
+**comportement** : [Bruit rose et sons pour dormir (bruit blanc, stimulation acoustique)](../../fiches/actifs/bruit-rose-et-sons-pour-dormir.md) [B] (aussi : cerveau) · [Musique accordée à 432 Hz](../../fiches/actifs/musique-432-hz.md) [B] (aussi : cerveau) · [Méditation et pleine conscience](../../fiches/actifs/meditation-et-pleine-conscience.md) [A] (aussi : cerveau) · [Respiration lente et cohérence cardiaque](../../fiches/actifs/respiration-lente-et-coherence-cardiaque.md) [B] (aussi : coeur-metabolisme) · [Sommeil](../../fiches/actifs/sommeil.md) [B] (aussi : cerveau, coeur-metabolisme) · [Sommeil profond (ondes lentes, stade N3) : leviers et preuves](../../fiches/actifs/sommeil-profond.md) [A] (aussi : cerveau, longevite) · [Thérapie cognitive et comportementale de l'insomnie (TCC-I)](../../fiches/actifs/therapie-cognitive-comportementale-insomnie.md) [A] (aussi : cerveau) · [Yoga](../../fiches/actifs/yoga.md) [A] (aussi : muscle-os, coeur-metabolisme)
 
 ## Produits (4)
 
