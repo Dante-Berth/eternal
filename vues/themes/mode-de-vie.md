@@ -75,6 +75,7 @@ Café et thé : voir [caféine](../../fiches/actifs/cafeine.md) et [thé et sant
 - [Rameur et aviron](../../fiches/actifs/rameur-aviron.md)
 - [Natation](../../fiches/actifs/natation.md)
 - [Tai-chi](../../fiches/actifs/tai-chi.md)
+- [Étirements et mobilité](../../fiches/actifs/etirements-et-mobilite.md)
 
 ## Sport : méthodes d'entraînement
 - [Entraînement en résistance](../../fiches/actifs/entrainement-en-resistance.md)
