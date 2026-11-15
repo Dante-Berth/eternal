@@ -18,6 +18,7 @@ Périmètre : stress chronique et cortisol, anxiété, dépression, et ce qui es
 - [Méditation et pleine conscience](../../fiches/actifs/meditation-et-pleine-conscience.md)
 - [Respiration lente et cohérence cardiaque](../../fiches/actifs/respiration-lente-et-coherence-cardiaque.md)
 - [Thérapie cognitive et comportementale de l'insomnie (TCC-I)](../../fiches/actifs/therapie-cognitive-comportementale-insomnie.md)
+- [Yoga](../../fiches/actifs/yoga.md)
 
 ## À écrire (non commencé)
 Psychothérapies (TCC, pleine conscience) en fiche acte, antidépresseurs et anxiolytiques (benzodiazépines : dépendance), burn-out, solitude et lien social, millepertuis, oméga-3 et dépression, autres psychédéliques (LSD, MDMA, kétamine), TDAH.
