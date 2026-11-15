@@ -1,8 +1,8 @@
 # Famille : complement
 
-Complément alimentaire ou ingrédient de complément. 102 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Complément alimentaire ou ingrédient de complément. 106 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (77)
+## Actifs (81)
 
 - [5-HTP (5-hydroxytryptophane, Griffonia)](../../fiches/actifs/5-htp.md) [B] — sante-mentale
 - [Acide alpha-lipoïque (ALA)](../../fiches/actifs/acide-alpha-lipoique.md) [A] — coeur-metabolisme, longevite
@@ -40,6 +40,7 @@ Complément alimentaire ou ingrédient de complément. 102 fiches. Page génér�
 - [Ginseng (Panax ginseng)](../../fiches/actifs/ginseng.md) [A] — cerveau, hormones-sexualite
 - [Glucosamine et chondroïtine](../../fiches/actifs/glucosamine-et-chondroitine.md) [A] — muscle-os
 - [Glycine (et GlyNAC)](../../fiches/actifs/glycine.md) [B] — cerveau, longevite
+- [Hericium erinaceus (crinière de lion)](../../fiches/actifs/lions-mane-hericium.md) [B] — cerveau
 - [HMB (β-hydroxy-β-méthylbutyrate)](../../fiches/actifs/hmb.md) [A] — muscle-os
 - [Huperzine A](../../fiches/actifs/huperzine-a.md) [A] — cerveau
 - [Inositol (myo-inositol, D-chiro-inositol)](../../fiches/actifs/inositol.md) [A] — hormones-sexualite, coeur-metabolisme, sante-mentale
@@ -50,6 +51,7 @@ Complément alimentaire ou ingrédient de complément. 102 fiches. Page génér�
 - [Leucine, acides aminés essentiels (EAA) et BCAA](../../fiches/actifs/leucine-eaa-et-bcaa.md) [B] — muscle-os
 - [Lutéine et zéaxanthine](../../fiches/actifs/luteine-et-zeaxanthine.md) [B] — sens-bouche, prevention
 - [Magnésium](../../fiches/actifs/magnesium.md) [A] — sante-mentale, muscle-os
+- [Millepertuis (Hypericum perforatum)](../../fiches/actifs/millepertuis.md) [A] — sante-mentale
 - [MSM (méthylsulfonylméthane)](../../fiches/actifs/msm.md) [B] — muscle-os
 - [Mélatonine](../../fiches/actifs/melatonine.md) [A] — cerveau, sante-mentale, cheveux
 - [Méthionine (toxicité, restriction et longévité)](../../fiches/actifs/methionine.md) [B] — longevite, coeur-metabolisme
@@ -65,6 +67,7 @@ Complément alimentaire ou ingrédient de complément. 102 fiches. Page génér�
 - [Quercétine (et dasatinib + quercétine, « sénolytiques »)](../../fiches/actifs/quercetine.md) [A] — longevite, coeur-metabolisme
 - [Resvératrol](../../fiches/actifs/resveratrol.md) [A] — longevite
 - [Rhodiola (Rhodiola rosea)](../../fiches/actifs/rhodiola.md) [A] — sante-mentale, cerveau
+- [Safran (Crocus sativus)](../../fiches/actifs/safran.md) [A] — sante-mentale
 - [Serenoa (palmier de Floride) et graines de courge](../../fiches/actifs/serenoa-et-graines-de-courge.md) [B] — cheveux, hormones-sexualite
 - [Spermidine](../../fiches/actifs/spermidine.md) [B] — longevite
 - [Spiruline et chlorelle](../../fiches/actifs/spiruline-et-chlorelle.md) [A] — coeur-metabolisme, prevention
@@ -73,6 +76,7 @@ Complément alimentaire ou ingrédient de complément. 102 fiches. Page génér�
 - [Thé et santé (vert, noir, oolong, matcha, pu-erh)](../../fiches/actifs/the-et-sante.md) [B] — coeur-metabolisme, cerveau
 - [Tongkat ali (Eurycoma longifolia)](../../fiches/actifs/tongkat-ali.md) [A] — hormones-sexualite, muscle-os
 - [Urolithine A](../../fiches/actifs/urolithine-a.md) [B] — longevite
+- [Valériane](../../fiches/actifs/valeriane.md) [B] — sante-mentale, cerveau
 - [Vinaigre de cidre](../../fiches/actifs/vinaigre-de-cidre.md) [A] — coeur-metabolisme
 - [Vitamine A (rétinol) et bêta-carotène](../../fiches/actifs/vitamine-a-et-beta-carotene.md) [A] — prevention, muscle-os, sens-bouche
 - [Vitamine B12 et folates (B9)](../../fiches/actifs/vitamine-b12-et-folates.md) [A] — prevention, cerveau

@@ -2,30 +2,30 @@
 
 Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-496 fiches dans `fiches/` : 103 conditions, 39 biomarqueurs, 276 actifs, 58 produits, 9 actes, 11 protocoles.
+503 fiches dans `fiches/` : 103 conditions, 39 biomarqueurs, 283 actifs, 58 produits, 9 actes, 11 protocoles.
 
 ## Par cible (système du corps)
 
 - [cheveux](cibles/cheveux.md) — cheveux et cuir chevelu (44)
 - [peau](cibles/peau.md) — peau (67)
-- [cerveau](cibles/cerveau.md) — cognition, neurologie (81)
-- [sante-mentale](cibles/sante-mentale.md) — stress, anxiété, humeur, sommeil psychique (39)
-- [muscle-os](cibles/muscle-os.md) — muscle, os, articulations, récupération (135)
-- [coeur-metabolisme](cibles/coeur-metabolisme.md) — cœur, vaisseaux, lipides, glycémie, poids, foie, rein (165)
+- [cerveau](cibles/cerveau.md) — cognition, neurologie (83)
+- [sante-mentale](cibles/sante-mentale.md) — stress, anxiété, humeur, sommeil psychique (44)
+- [muscle-os](cibles/muscle-os.md) — muscle, os, articulations, récupération (136)
+- [coeur-metabolisme](cibles/coeur-metabolisme.md) — cœur, vaisseaux, lipides, glycémie, poids, foie, rein (166)
 - [hormones-sexualite](cibles/hormones-sexualite.md) — hormones, sexualité, fertilité (29)
-- [sens-bouche](cibles/sens-bouche.md) — vue, audition, dents (15)
+- [sens-bouche](cibles/sens-bouche.md) — vue, audition, dents (16)
 - [prevention](cibles/prevention.md) — dépistage, vaccins, cancers, risques (168)
-- [longevite](cibles/longevite.md) — vieillissement en général, molécules « anti-âge » (127)
+- [longevite](cibles/longevite.md) — vieillissement en général, molécules « anti-âge » (128)
 
 ## Par famille (actifs et produits)
 
 - [medicament](familles/medicament.md) — molécule pharmaceutique, autorisée ou expérimentale (hors peptides) (53)
-- [complement](familles/complement.md) — complément alimentaire ou ingrédient de complément (102)
+- [complement](familles/complement.md) — complément alimentaire ou ingrédient de complément (106)
 - [peptide](familles/peptide.md) — peptide topique ou injectable (40)
 - [cosmetique](familles/cosmetique.md) — actif ou produit cosmétique (24)
 - [alimentation](familles/alimentation.md) — aliment, groupe d'aliments ou régime (64)
-- [comportement](familles/comportement.md) — exercice, sommeil, exposition (froid, chaleur, son…) (48)
-- [dispositif](familles/dispositif.md) — dispositif médical (3)
+- [comportement](familles/comportement.md) — exercice, sommeil, exposition (froid, chaleur, son…) (49)
+- [dispositif](familles/dispositif.md) — dispositif médical (5)
 
 ## Thèmes (pages éditoriales : regroupements, Top 3, fiches transversales)
 
