@@ -38,6 +38,7 @@ Périmètre : ce qui est proposé pour « ralentir le vieillissement ». Règle 
 - [Fisétine](../../fiches/actifs/fisetine.md)
 - [Lactate et longévité (effort, sénescence, lactate exogène)](../../fiches/actifs/lactate-et-longevite.md)
 - [Patate douce (cohorte HR 0,82, animaux seulement pour la longévité)](../../fiches/actifs/patate-douce.md)
+- [Bisphosphonates et dénosumab (ostéoporose)](../../fiches/actifs/bisphosphonates-et-denosumab.md)
 
 ## Protocoles
 - [Auto-expérimentation (N-of-1)](../../fiches/protocoles/auto-experimentation.md)
