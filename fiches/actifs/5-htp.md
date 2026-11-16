@@ -5,7 +5,7 @@ famille: complement
 cibles: [sante-mentale]
 preuve_globale: B
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-14
+derniere_maj: 2026-11-16
 sources_verifiees: partielle
 ---
 # 5-HTP (5-hydroxytryptophane, extrait de graines de Griffonia)
@@ -31,7 +31,7 @@ Le 5-HTP est converti en sérotonine par une décarboxylase puis en mélatonine 
 | Sommeil, sujets âgés | 30 sujets (66 ± 3 ans), 100 mg/j vs aucun supplément, 12 semaines, **simple aveugle** : score global de sommeil subjectif amélioré chez les « poor sleepers » (ΔSL −2,80 ± 1,10 min, p=0,005, unité telle que rapportée dans le résumé) ; sérotonine sanguine ↑ ; pas d'amélioration chez les bons dormeurs (PMID 38309227) | [B, ECR n=30 sans placebo] |
 | Cognition et humeur, sujets âgés | Même design, 30 sujets : MoCA 26,6 → 27,6 (p < 0,05) dans le groupe 5-HTP ; GDS 1,2 → 0,7 à la semaine 8 ; pas d'effet sur l'anxiété (GAI) ; auteurs : à interpréter prudemment (PMID 40944161) | [B, ECR n=30 sans placebo] |
 | Myoclonus post-anoxique (médicament) | Indication de l'AMM française de Levotonine (1981) ; aucun essai contrôlé dans les sources lues (PubMed « oxitriptan / 5-HTP myoclonus » ne renvoie que des articles anciens (1967–1998), sans essai contrôlé exploitable) | [?] |
-| Anxiété, fibromyalgie, migraine, obésité | [?] non recherchés au-delà d'une revue générale (PMID 33375373) | [?] |
+| Anxiété, fibromyalgie, migraine, obésité | Recherches PubMed du 2026-11-16 (5-HTP + chaque indication) : aucun essai ni méta-analyse retrouvé ; seule une revue narrative de 1998 affirme un effet dans la fibromyalgie, l'hyperphagie liée à l'obésité et les céphalées chroniques, sans chiffre dans le résumé (PMID 9727088) ; revue de 2020 sans donnée clinique chiffrée (PMID 33375373) | [?] |
 
 Les deux publications portent sur 30 sujets âgés de 66 ± 3 ans, 100 mg/j, 12 semaines, même design sans placebo : probablement le même essai (non précisé), donc pas deux confirmations indépendantes (PMID 38309227, 40944161).
 
@@ -78,5 +78,6 @@ Aucune fiche produit.
 - BDPM, LEVOTONINE 100 mg gélule (oxitriptan), RCP 4.1-4.5 (mis à jour par l'ANSM le 22/06/2026 ; rubrique 10 datée de 2016), base-donnees-publique.medicaments.gouv.fr/medicament/62469022/extrait, consulté le 2026-10-14.
 - Registre de l'UE des allégations nutritionnelles et de santé, édition générée le 14/02/2013 (fichier du 2026-10-13, relu le 2026-10-14) : entrées Art. 13(1) 5-hydroxytryptophane (EFSA 2009;7(9):1273), statut « Non-authorised ».
 - Liste des interdictions AMA 2026, recherche par nom, fichier du 2026-10-13.
+- PMID 9727088 — Birdsall TC, *Altern Med Rev* 1998 (revue narrative, résumé relu ; pas de DOI).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

@@ -5,7 +5,7 @@ famille: cosmetique
 cibles: [peau]
 preuve_globale: B
 statut_fr: cosmetique
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-16
 sources_verifiees: partielle
 ---
 # Niacinamide topique (nicotinamide, vitamine B3)
@@ -32,7 +32,7 @@ Mécanisme exact non établi chez l'humain. L'inhibition du transfert des mélan
 | Acné, sébum | Un ECR de 41 participants cité par une revue systématique de 2024 : baisse de la production de sébum (revue de qualité modeste, essai primaire non relu) (Althwanay 2024, PMID 38725769) | [B] |
 | Acné, nicotinamide 4 % + clindamycine 1 % | 80 patients : pas d'avantage de l'association sur la clindamycine seule ; résumé sans détails de méthode (Dos 2007, PMID 17642812) | [B] |
 | Pores, teint, « barrière », anti-pollution | Allégations de marque sans essai dédié retrouvé | [M] |
-| Association avec rétinoïdes | Conseillée par les marques pour la tolérance ; ECR spécifique niacinamide + rétinoïde non retrouvé (le seul essai lu associe un mélange de vitamines) | [?] |
+| Association avec rétinoïdes | Conseillée par les marques pour la tolérance. Seul essai retrouvé (PubMed, 2026-11-16) : hydratant céramides + niacinamide vs crème hydrophile, face partagée, 40 patients acnéiques sous peroxyde de benzoyle 5 % + adapalène 0,1 %, 8 semaines : moins de lésions acnéiques à S8 avec l'hydratant ; hydratation, TEWL et sébum sans différence significative ; produit mixte, effet de la niacinamide seule non isolable | [B, ECR unique n=40] (PMID 38299457) |
 
 Limite générale : les deux essais majeurs durent 12 semaines, sans suivi après arrêt ; l'un est signé par des employés du fabricant (Procter & Gamble). On ignore combien de temps l'effet persiste à l'arrêt [?].
 
@@ -81,5 +81,6 @@ Limite générale : les deux essais majeurs durent 12 semaines, sans suivi aprè
 - Bjerring P et al., *J Cosmet Dermatol* 2026 — PMID 42087526 — [DOI](https://doi.org/10.1111/jocd.70880)
 - CIR Expert Panel, *Int J Toxicol* 2005 — PMID 16596767 — [DOI](https://doi.org/10.1080/10915810500434183)
 - Prix Typology : [Typology](https://www.typology.com/collections/soins-a-la-niacinamide) (consulté le 2026-10-06 ; fait de prix uniquement).
+- Tempark et al., *J Cosmet Dermatol* 2024 — PMID 38299457 — [DOI](https://doi.org/10.1111/jocd.16212)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
