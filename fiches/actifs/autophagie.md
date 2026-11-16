@@ -43,13 +43,16 @@ Les protocoles diffèrent par la durée, la fréquence, la perte de poids associ
 | Jeûne à l'eau seule 72 h | Étude avant/après : hausse des gènes et protéines d'autophagie dans les leucocytes (PMID 34705313) ; effectif non précisé dans le résumé, une autre cohorte pilote de 5 adultes décrit des changements hormonaux et métaboliques sans mesure d'autophagie (PMID 42286908) | [B, essai ouvert] |
 | Jeûne à l'eau 3 jours ± exercice | ECR croisé n=24 prévu, flux dans le sang : protocole seul publié, résultats non retrouvés (PMID 39770918) | [?] |
 | Jeûne un jour sur deux (ADF) | Aucune mesure d'autophagie chez l'humain retrouvée. Chez la souris sous doxorubicine, l'ADF prolongé augmente la mortalité et l'atteinte cardiaque, via TFEB (régulateur d'autophagie) (PMID 36868222) | [C] |
+| Régime mimant le jeûne (FMD), 8 jours | ECR pilote n=30 en bonne santé (deux formules dont ProLon, vs témoin) : flux LC3B-II/LC3B-I dans les cellules du sang (avec chloroquine ex vivo) différent entre groupes entre le début et le jour 6, mais pas à tous les moments ; essai **financé par L-Nutra** (fabricant de ProLon) ; les auteurs demandent des échantillons plus grands (PMID 41372565) | [B, ECR pilote n=30, financé par le fabricant] |
+| Régime mimant le jeûne, 7 jours, 850 kcal/j, pauvre en protéines vs riche en protéines | ECR n=46 en bonne santé : les deux versions réduisent poids, masse grasse, glycémie (~10 %) et IGF-1 (~35 %) vs témoin ; « induction d'autophagie au niveau moléculaire » rapportée pour les deux, sans précision du marqueur dans le résumé ; la version riche en protéines améliore seule triglycérides, variabilité du rythme cardiaque et microbiote (PMID 40816210) | [B, ECR n=46] |
 
 Lecture :
 - **Plus long n'est pas démontré meilleur** : le seul essai avec flux mesuré montre un signal pour l'iTRE à 6 mois, pas pour la restriction calorique continue, et rien à 2 mois. La hausse n'est pas significative dans le groupe lui-même.
 - **Tissu et perte de poids brouillent la lecture** : dans le muscle, les marqueurs baissent plutôt, et les auteurs invoquent la perte de poids (PMID 35660501). Un marqueur d'expression génique (ARNm) n'est pas un flux.
 - **Cadre théorique, pas recommandation** : la revue de 2023 sur la réponse autophagique à la restriction calorique indique qu'une restriction prolongée avec réponse autophagique excessive peut devenir délétère (mort cellulaire de type II) (PMID 37527766, revue) [C].
 - Pour les effets du jeûne sur le poids, la glycémie et la mortalité (hors autophagie), voir [jeûne intermittent et restriction calorique](jeune-intermittent-et-restriction-calorique.md) : aucun type de jeûne n'y bat le simple déficit énergétique.
-- Les jeûnes dits « mimant le jeûne » (régime pauvre en calories sur quelques jours) n'ont pas été recherchés ici pour l'autophagie : non recherché.
+- **Régime mimant le jeûne (FMD)** : cure de 5 à 8 jours à ~850 kcal/j, alternative au jeûne à l'eau. Deux petits ECR sur des adultes sains signalent une hausse d'autophagie, un seul avec un flux mesuré (n=30, financé par le fabricant) ; la composition (protéines) ne semble pas décisive pour l'induction d'autophagie, mais change les autres bénéfices. Pas de réplication indépendante retrouvée, pas de donnée de santé à long terme liée à l'autophagie [B].
+- Résultats cliniques de la FMD (hors autophagie) : 3 cycles mensuels de 5 jours réduisent poids, masse grasse, pression artérielle et IGF-1, sans effet indésirable grave chez 100 participants randomisés (PMID 28202779) [B, ECR n=100] ; analyse exploratoire : baisse de 2,5 ans de l'âge biologique estimé, indépendante de la perte de poids (PMID 38378685) [B, analyse secondaire exploratoire]. Âge biologique = estimation par algorithme, pas un critère de survie ; conflits d'intérêts de ces deux essais non relus.
 
 ### Restriction calorique et jeûne : l'origine du lien
 - Le jeûne et la restriction calorique sont décrits comme les stimulateurs non génétiques les plus puissants de l'autophagie, « dans une grande variété de tissus et d'organes » ; la revue (Bagherniya 2018) repose surtout sur des données animales (PMID 30172870) [C].
@@ -97,7 +100,7 @@ Rien de spécifique à « l'autophagie » : pas de test ni de traitement validé
 ## À approfondir
 - Résultats de l'ECR de jeûne de 3 jours (PMID 39770918), de POLYCAD (voir [spermidine](spermidine.md)) et réplication de l'essai iTRE à flux mesuré (PMID 40345145).
 - Preuves humaines de génétique : variants de gènes ATG et longévité, maladies humaines par défaut d'autophagie : recherche non aboutie [?].
-- Régime mimant le jeûne et autophagie chez l'humain : non recherché.
+- Réplication indépendante (hors L-Nutra) de l'effet du régime mimant le jeûne sur le flux autophagique ; effet sur la santé à long terme.
 - Essais cliniques récents d'inhibiteurs d'autophagie en oncologie.
 
 ## Sources
@@ -121,5 +124,9 @@ Rien de spécifique à « l'autophagie » : pas de test ni de traitement validé
 - PMID 36868222, Ozcan M et al., « Sustained alternate-day fasting potentiates doxorubicin cardiotoxicity », Cell Metab 2023 (résumé relu).
 - PMID 37527766, Shabkhizan R et al., « The Beneficial and Adverse Effects of Autophagic Response to Caloric Restriction and Fasting », Adv Nutr 2023 (résumé relu partiellement, revue).
 - PMID 39969689, Goenka et al., HCQ + chimiothérapie, cancer de l'ovaire, Discover Oncology 2025 ; PMID 40893054, Surana et al., JCO Precis Oncol 2025 ; PMID 35022320, Mehnert et al., Clin Cancer Res 2022 ; PMID 40897974, DeMichele et al., Nat Med 2025 (résumés relus, résultats d'efficacité non relus).
+- PMID 41372565, Espinoza et al., « Effect of fasting-mimicking diet on markers of autophagy and metabolic health in human subjects », GeroScience 2026 (résumé relu ; financement L-Nutra).
+- PMID 40816210, Burns et al., « Effects of fasting-mimicking diets with low and high protein content on cardiometabolic health and autophagy », Clin Nutr 2025 (résumé relu).
+- PMID 28202779, Wei M et al., « Fasting-mimicking diet and markers/risk factors for aging, diabetes, cancer, and cardiovascular disease », Sci Transl Med 2017 (résumé relu).
+- PMID 38378685, Brandhorst S et al., « Fasting-mimicking diet causes hepatic and blood markers changes indicating reduced biological age and disease risk », Nat Commun 2024 (résumé relu).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

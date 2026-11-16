@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [cerveau]
 preuve_globale: A
 statut_fr: aliment
-derniere_maj: 2026-11-11
+derniere_maj: 2026-11-16
 sources_verifiees: partielle
 ---
 # Caféine
@@ -90,7 +90,7 @@ Revue narrative : adaptation (baisse des récepteurs de l'adénosine), toléranc
 - **Sujet âgé** : demi-vie prolongée, sensibilité accrue [B] (doi:10.3390/ijerph22081171).
 - **Interactions** : la revue de pharmacocinétique analyse l'effet du tabac et des contraceptifs oraux sur la clairance de la caféine (doi:10.3389/fphar.2021.752826) ; sens et ampleur par médicament non extraits [?].
   - **Fluvoxamine** (ISRS, inhibiteur puissant du CYP1A2) : une dose unique de 100 mg deux fois/j réduit la clairance orale de la caféine d'un facteur ~10 et multiplie par ~11 sa demi-vie (4,9 h vs 56 h), sans effet détectable sur la performance psychomotrice dans cet essai, mais accumulation possible en prise quotidienne [B, ECR croisé n=7] (doi:10.1111/j.1365-2125.2005.02467.x). Même à dose non thérapeutique (10 mg x2/j), l'AUC de la caféine double ; à 25 mg x2/j elle est multipliée par 5 [B, ECR n=10] (doi:10.1067/mcp.2002.121788).
-  - **Ciprofloxacine** (fluoroquinolone, inhibiteur CYP1A2) : modifie significativement l'AUC et la clairance de la caféine chez des volontaires sains, avec un effet plus marqué chez les femmes [B, ECR croisé n=24] (doi:10.2165/00003088-200342110-00004). Parmi les fluoroquinolones, l'énoxacine est la plus inhibitrice, suivie de la ciprofloxacine ; fleroxacine, ofloxacine et sparfloxacine n'ont pas d'effet notable [B, revue] (PMID 8383921, *Am J Med* 1993, pas de DOI indexé).
+  - **Ciprofloxacine** (fluoroquinolone, inhibiteur CYP1A2) : modifie significativement l'AUC et la clairance de la caféine chez des volontaires sains, avec un effet plus marqué chez les femmes [B, ECR croisé n=24] (PMID 12908854). Parmi les fluoroquinolones, l'énoxacine est la plus inhibitrice, suivie de la ciprofloxacine ; fleroxacine, ofloxacine et sparfloxacine n'ont pas d'effet notable [B, revue] (PMID 8383921, *Am J Med* 1993).
   - **Lithium** : la caféine à forte dose augmente le tremblement associé au lithium [B, revue] (doi:10.2165/00023210-200923050-00004) ; une revue sur les boissons au cola rapporte une baisse de la concentration sérique de lithium et de son efficacité en cas de coconsommation [B, revue narrative] (doi:10.1016/j.clnu.2019.01.029).
 - **Restless legs, démence frontotemporale** : effet délétère possible [B, revue narrative] (doi:10.3390/ijerph22081171).
 
@@ -137,8 +137,8 @@ Voir aussi : [Anxiété](../conditions/anxiete.md).
 - doi:10.1186/s12871-021-01320-x — Bright M et al., *BMC Anesthesiol* 2021. PubMed 33789583.
 - doi:10.1111/j.1365-2125.2005.02467.x — Culm-Merdek KE et al., *Br J Clin Pharmacol* 2005. PubMed 16236038.
 - doi:10.1067/mcp.2002.121788 — Christensen M et al., *Clin Pharmacol Ther* 2002. PubMed 11907488.
-- doi:10.2165/00003088-200342110-00004 — Kim MK et al., *Clin Pharmacokinet* 2003. PubMed 12908854.
-- PMID 8383921 — Sörgel F, Kinzig M., *Am J Med* 1993 (pas de DOI indexé).
+- PMID 12908854 — Kim MK et al., *Clin Pharmacokinet* 2003. doi:10.2165/00003088-200342110-00004
+- PMID 8383921 — Sörgel F, Kinzig M., *Am J Med* 1993. doi:10.1016/s0002-9343(20)31140-2
 - doi:10.2165/00023210-200923050-00004 — Grandjean EM, Aubry JM., *CNS Drugs* 2009. PubMed 19453201.
 - doi:10.1016/j.clnu.2019.01.029 — Nomani H et al., *Clin Nutr* 2019. PubMed 30782418.
 - doi:10.1017/S1368980015002463 — Chen LW et al., *Public Health Nutr* 2016 (dose-réponse perte de grossesse, +7 %/100 mg/j). PubMed 26329421.
