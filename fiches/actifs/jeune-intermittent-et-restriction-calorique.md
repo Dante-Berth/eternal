@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: non_applicable
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-16
 sources_verifiees: partielle
 ---
 # Jeûne intermittent et restriction calorique
@@ -13,6 +13,7 @@ sources_verifiees: partielle
 ## TL;DR
 - **Perte de poids** : le jeûne intermittent (JI) ne fait pas mieux qu'un conseil diététique classique ; contre « aucune intervention », il fait perdre environ 3,4 % du poids initial [A, Cochrane, certitude faible à modérée] (PMID 41692034).
 - **Ce qui compte, c'est le déficit énergétique**, pas l'horaire des repas [A, méta-analyse en réseau] (PMID 40367516).
+- **Régime mimant le jeûne (cures de 5 jours)** : petits bénéfices cardiométaboliques et signaux cliniques (diabète de type 2, Crohn) dans des ECR souvent financés par le fabricant ; aucune donnée de survie, supériorité sur une restriction énergétique simple non démontrée [B].
 - **Longévité humaine** : aucune donnée de mortalité ou de durée de vie ; seuls des marqueurs de « vitesse de vieillissement » ont bougé, modestement, sous 25 % de restriction pendant 2 ans [B, ECR unique, analyse post hoc] (PMID 37118425). L'allongement de durée de vie est démontré chez l'animal, pas chez l'humain [C].
 
 ## Mécanisme
@@ -36,8 +37,19 @@ Non revérifié ici [?]. Les revues citées décrivent le JI comme une restricti
 - Fer, anémie : 2 ans de RC sans malnutrition n'altèrent pas le statut en fer (prévalence d'anémie > 5 % dans les deux groupes) [B] (PMID 41825741).
 - Effets sur la masse musculaire et osseuse du senior : non extraits [?]. À mettre en regard de la sarcopénie : voir [exercice physique](exercice-physique.md).
 
+### Régime mimant le jeûne (FMD) : cures de 5 jours
+Cure de quelques jours très hypocalorique (~850 kcal/j, pauvre en protéines ; produit commercial type ProLon) répétée chaque mois. Plusieurs essais sont financés ou co-financés par le fabricant (L-Nutra) : lire les résultats avec cette réserve.
+- **Adultes en bonne santé** (n=100, 3 cycles mensuels de 5 jours) : baisse du poids, de la masse grasse, de la pression artérielle et de l'IGF-1, sans effet indésirable grave ; analyse post hoc de meilleurs effets chez les personnes à risque [B, ECR n=100] (PMID 28202779). Analyse exploratoire : âge biologique estimé −2,5 ans, indépendant de la perte de poids, calculé par algorithme, pas un critère de survie [B] (PMID 38378685).
+- **Diabète de type 2** (n=100, metformine seule ou régime, cure de 5 jours mensuelle pendant 12 mois, soins habituels pour le groupe témoin) : HbA1c −0,3 % (IC 95 −0,6 à −0,0 ; p=0,04), poids −3,6 kg, moins de médicaments ; « prise en charge glycémique » améliorée chez 53 % vs 8 % ; 8 sorties d'essai côté FMD, 10 côté témoin ; co-financé par L-Nutra [B, ECR n=100] (PMID 38546821). Effet sur HbA1c à la limite de la significativité ; le gain de poids moyen explique probablement une partie du résultat.
+- **Maladie de Crohn légère à modérée** (essai ouvert, 3 cures de 5 jours) : réponse clinique 69,2 % vs 43,8 % (P=0,03), rémission 64,6 % vs 37,5 % (P=0,02), calprotectine fécale −22 % vs +8 % [B, ECR ouvert] (PMID 41530382). Essai non aveugle, critère clinique partiellement subjectif.
+- **Cancer du sein sous chimiothérapie néoadjuvante** (n=131, FMD 3 jours avant et pendant la chimiothérapie) : pas de différence de toxicité ; réponse radiologique plus fréquente (OR 3,17 ; P=0,039) ; réponse pathologique 90-100 % plus fréquente en analyse per protocole (OR 4,11 ; P=0,016) [B, phase II] (PMID 32576828). Phase II, analyse per protocole : à confirmer ; à ne jamais faire hors suivi oncologique.
+- **Muscle** : chez 24 hommes jeunes actifs, 3 cycles n'altèrent ni la force ni le volume musculaire ; perte de poids de 2,6 kg après le 1er cycle [B, ECR n=24] (PMID 35034194). Pas de donnée chez le sujet âgé ou sarcopénique (les auteurs la jugent nécessaire).
+- **Autophagie** : deux petits ECR signalent une hausse ; détails dans [autophagie](autophagie.md).
+- **Aucune donnée de mortalité, d'événements cardiovasculaires ou de durée de vie** [?]. La comparaison à déficit énergétique égal avec un simple régime hypocalorique n'a pas été trouvée dans les essais lus : la FMD n'est donc pas démontrée supérieure à la restriction énergétique seule [?].
+
 ## Mythes marketing démontés
 - « Le jeûne 16:8 est plus efficace que manger moins » : non, à déficit égal l'effet est comparable [A] (PMID 40367516).
+- « Le régime mimant le jeûne fait rajeunir de 2,5 ans » : estimation par algorithme sur une analyse exploratoire, sans critère de santé ni de survie ; essais financés par le fabricant [B] (PMID 38378685).
 - « Le jeûne ralentit le vieillissement chez l'humain » : seulement des marqueurs de substitution, modestes, sous une restriction de 25 % difficile à tenir [B] (PMID 37118425).
 
 ## Sécurité, populations à risque
@@ -48,6 +60,12 @@ Voir aussi : [sémaglutide et GLP-1](semaglutide-et-glp1.md).
 Voir aussi : [Glycémie et prédiabète](../conditions/glycemie-et-prediabete.md).
 
 ## Sources
+- PMID 28202779 — Wei M. et al., *Sci Transl Med* 2017 (FMD, marqueurs de vieillissement, n=100).
+- PMID 38378685 — Brandhorst S. et al., *Nat Commun* 2024 (FMD, âge biologique).
+- PMID 38546821 — van den Burg E.L. et al., *Diabetologia* 2024 (FMD, diabète de type 2, 12 mois).
+- PMID 41530382 — Kulkarni et al., *Nat Med* 2026 (FMD, Crohn).
+- PMID 32576828 — de Groot S. et al., *Nat Commun* 2020 (FMD, DIRECT, cancer du sein).
+- PMID 35034194 — Nardon M. et al., *Eur J Appl Physiol* 2022 (FMD, force musculaire).
 - PMID 41692034 — Garegnani L.I. et al., *Cochrane Database Syst Rev* 2026. doi:10.1002/14651858.CD015610.pub2
 - PMID 40367516 — Wu X. et al., *Nutr Rev* 2026. doi:10.1093/nutrit/nuaf056
 - PMID 42746281 — Manzoor et al., *Food Sci Nutr* 2026. doi:10.1002/fsn3.72264
