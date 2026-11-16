@@ -29,6 +29,7 @@ Périmètre : ce qui est proposé pour « ralentir le vieillissement ». Règle 
 - [NMN, nicotinamide riboside et NAD+](../../fiches/actifs/nmn-et-nad.md)
 - [Urolithine A](../../fiches/actifs/urolithine-a.md)
 - [Spermidine](../../fiches/actifs/spermidine.md)
+- [Autophagie (preuve animale solide, aucune preuve humaine de longévité)](../../fiches/actifs/autophagie.md)
 - [Psilocybine (hypothèse longévité : survie de souris, aucune donnée humaine)](../../fiches/actifs/psilocybine.md)
 - [Resvératrol](../../fiches/actifs/resveratrol.md)
 - [Sémaglutide, tirzépatide et GLP-1](../../fiches/actifs/semaglutide-et-glp1.md)

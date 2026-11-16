@@ -1,11 +1,12 @@
 # Famille : comportement
 
-Exercice, sommeil, exposition (froid, chaleur, son…). 49 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Exercice, sommeil, exposition (froid, chaleur, son…). 50 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (49)
+## Actifs (50)
 
 - [Adaptations neurales et force maximale](../../fiches/actifs/adaptations-neurales-et-force-maximale.md) [A] — muscle-os
 - [Athlètes et cognition : que montrent les comparaisons entre sports ?](../../fiches/actifs/athletes-et-cognition-comparaison-des-sports.md) [B] — cerveau, longevite
+- [Autophagie (bénéfices et lien avec la longévité)](../../fiches/actifs/autophagie.md) [C] — longevite, prevention, cerveau, muscle-os
 - [Bruit rose et sons pour dormir (bruit blanc, stimulation acoustique)](../../fiches/actifs/bruit-rose-et-sons-pour-dormir.md) [B] — cerveau, sante-mentale
 - [Charge lourde-lente (HSR) pour les tendons : ce que disent les essais](../../fiches/actifs/charge-lourde-lente-tendon.md) [A] — muscle-os
 - [Contraction isométrique et douleur du tendon rotulien : effet immédiat, deux essais croisés](../../fiches/actifs/isometrique-rotulien-analgesie.md) [B] — muscle-os
