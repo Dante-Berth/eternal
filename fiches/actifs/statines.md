@@ -5,7 +5,7 @@ famille: medicament
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-10-12
+derniere_maj: 2026-11-16
 sources_verifiees: partielle
 ---
 # Statines (atorvastatine, rosuvastatine, simvastatine…)
@@ -20,6 +20,16 @@ sources_verifiees: partielle
 
 ## Mécanisme
 - Inhibition de la synthèse hépatique de cholestérol (HMG-CoA réductase) ; voir [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md).
+- Le foie fabrique moins de cholestérol et capte davantage de LDL circulant via ses récepteurs, d'où la baisse du LDL sanguin (détail des récepteurs : connaissance générale, non sourcé dans cette fiche [?]).
+- Effet clinique : le bénéfice suit la baisse absolue de LDL-C, RR 0,78 par mmol/L pour les événements vasculaires majeurs, mortalité totale RR 0,90 ; la baisse de 2 à 3 mmol/L réduirait le risque de 40 à 50 % selon les auteurs, extrapolation sur la base d'essais d'environ 5 ans [A] (PMID 21067804).
+
+## Personne en bonne santé et à faible risque
+- **Relatif ≠ absolu** : −22 % par mmol/L s'applique au risque de départ. En prévention primaire à risque accru, cela donne −1,28 point d'événements composites sur quelques années (PMID 35997724) [A] ; à faible risque le gain absolu est plus petit encore.
+- Les essais de prévention primaire recrutent des adultes à risque accru ; aucun essai de survie ne porte sur la population jeune, sans facteur de risque [?]. La réduction proportionnelle par mmol/L est similaire à faible risque (PMID 25579834) [A], mais les effets indésirables ne baissent pas avec le risque.
+- Avant 40 ans, SCORE2 ne s'applique pas (40-89 ans, ESC 2025, voir la fiche lipides). Une statine se discute surtout en cas de LDL très élevé (suspicion d'hypercholestérolémie familiale), d'antécédent familial d'événement CV précoce ou de Lp(a) élevée ; seuils chiffrés non relus dans les recommandations [?].
+- **Femme en âge d'avoir des enfants** : statines déconseillées pendant la grossesse et l'allaitement d'après ma connaissance générale, non relu dans les RCP ni la BDPM [?] ; à discuter avec un médecin avant de commencer.
+- **Avant de conclure à un LDL élevé** : chercher une cause secondaire (hypothyroïdie, syndrome néphrotique, grossesse, corticoïdes, certains autres médicaments), connaissance générale non sourcée [?].
+- Comparaison avec la VO2max : les deux prédisent le risque, mais l'association VO2max-mortalité vient de cohortes (confusion possible), alors que le LDL a une causalité soutenue par les essais randomisés et la randomisation mendélienne (PMID 28444290, voir la fiche lipides) [A]. Aucune fiche VO2max dans le dépôt à ce jour.
 
 ## Preuves par indication
 | Indication | Résultat | Preuve |
@@ -48,6 +58,7 @@ Sans objet pour cette fiche : le choix de la molécule et de la dose se fait ave
 - « Les statines ne servent à rien en prévention primaire » : mortalité et événements CV réduits dans les revues d'essais, avec des chiffres absolus petits (PMID 35997724, PMID 23440795).
 - « Les statines détruisent les muscles » : dans les essais en double aveugle, le surrisque de plaintes musculaires est petit (OR 1,06) et les troubles musculaires confirmés ne sont pas augmentés (PMID 34261627).
 - « Une statine naturelle (berbérine, levure de riz rouge) fait pareil » : voir [berbérine](berberine.md) ; la levure de riz rouge apporte de la lovastatine sans essais d'événements (fiche lipides).
+- « −22 % de risque, c'est énorme, donc tout le monde devrait en prendre » : c'est une réduction relative ; le gain absolu dépend du risque de départ et reste petit chez une personne à faible risque (PMID 35997724).
 - « Tout le monde au-dessus de 70 ans en a besoin » : STAREE ne montre pas de gain de survie sans handicap (PMID 42670961).
 
 ## Produits notables
@@ -64,6 +75,7 @@ Fiches « examen » liées : [LDL-C, cholestérol total, HDL-C](../biomarqueurs/
 4. Bytyçi I et al. *Eur Heart J* 2022 — PMID 35169843 — [DOI](https://doi.org/10.1093/eurheartj/ehac015)
 5. Zoungas S et al. *N Engl J Med* 2026 — PMID 42670961 — [DOI](https://doi.org/10.1056/NEJMoa2607314) (essai STAREE ; résumé relu, texte complet non lu)
 6. Cholesterol Treatment Trialists' Collaboration. *Lancet* 2015 — PMID 25579834 — [DOI](https://doi.org/10.1016/S0140-6736(14)61368-4)
-7. PMID 20167359 et PMID 36049498 : repris de la fiche [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md).
+7. PMID 21067804 et PMID 28444290 : repris de la fiche [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md) (résumés relus dans cette fiche).
+8. PMID 20167359 et PMID 36049498 : repris de la fiche [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
