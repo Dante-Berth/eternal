@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os, coeur-metabolisme]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-11-11
+derniere_maj: 2026-11-16
 sources_verifiees: partielle
 ---
 # L-carnitine (tartrate, acétyl-L-carnitine, propionyl)
@@ -54,7 +54,7 @@ Lecture honnête : un effet de l'ordre de 1 kg est cliniquement mince ; l'hété
 
 ### Cognition
 - Acétyl-L-carnitine dans la démence d'Alzheimer (Cochrane, 11 essais, recherche arrêtée en 2003) : bénéfice sur l'impression clinique globale à 12 et 24 semaines (OR 2,33 ; 3,91), **aucun bénéfice** sur la cognition, la sévérité ou l'autonomie ; les auteurs jugent le résultat possiblement dû au hasard (comparaisons multiples) [A, négatif] (PMID 12804452). Revue ancienne.
-- Adulte sain : aucun essai ou méta-analyse trouvé [?].
+- Adulte sain : aucune méta-analyse retrouvée (PubMed, 2026-11-16). Un ECR croisé (n=30, 30 ± 8 ans, 2 g/j de LCLT, 3 semaines) : dilatation flux-dépendante postprandiale (après repas gras) 7,7 % sous carnitine vs 5,8 % sous placebo (p = 0,043) ; FMD à jeun inchangée (6,6 %) ; lipémie et IL-6 postprandiales sans effet de la supplémentation [B, ECR croisé n=30] (PMID 18993165). Critère de substitution, effet clinique inconnu.
 - Dépression chronique (dysthymie) : une méta-analyse en réseau classe l'acétyl-L-carnitine plus efficace que le placebo (OR 5,67), mais le résumé ne détaille pas le nombre ni la taille des essais ; je le traite comme hypothèse, pas comme preuve [A, preuves limitées] (PMID 24448972). Une méta-analyse plus récente (14 ECR et 1 étude ouverte, 809 participants ; 10 études poolées) conclut à une baisse des symptômes dépressifs vs placebo, mais le résumé ne donne ni l'effet chiffré ni le risque de biais, et l'affirmation « comparable aux antidépresseurs » n'est pas vérifiée : à lire en texte intégral [A, non relu en détail] (PMID 42261369).
 
 ### Diabète, résistance à l'insuline
@@ -140,5 +140,6 @@ Recherche via PubMed (MCP), résumés lus ; 2026-10-06, 2026-11-06 et 2026-11-11
 - PMID 23597877 — DiNicolantonio J.J. et al., *Mayo Clin Proc* 2013 (infarctus, méta-analyse). doi:10.1016/j.mayocp.2013.02.007
 - PMID 27432821 — An J.H. et al., *Endocr J* 2016 (hypothyroïdie, fatigue). doi:10.1507/endocrj.EJ16-0109
 - PMID 40864195 — Chen J et al., *Pediatr Nephrol* 2025 (dialyse pédiatrique). doi:10.1007/s00467-025-06929-5
+- PMID 18993165 — Volek JS et al., *Am J Cardiol* 2008. doi:10.1016/j.amjcard.2008.07.022
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

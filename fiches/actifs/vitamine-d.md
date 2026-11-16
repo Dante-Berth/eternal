@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os, prevention]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-11
+derniere_maj: 2026-11-16
 sources_verifiees: partielle
 ---
 # Vitamine D
@@ -36,7 +36,7 @@ Hormone stéroïde dérivée du cholestérol ; son rôle dans l'absorption du ca
 | Force musculaire, sarcopénie | Revue systématique en réseau 2026, adultes âgés avec sarcopénie (PMID 42712362) : la combinaison whey/acides aminés + vitamine D avec exercice fonctionnel n'est associée qu'à une amélioration possible du TUG ; l'effet de la vitamine D seule n'est pas isolé [?] |
 | Prévention de maladies via un taux sanguin > 30 ng/mL | [?] revue narrative fondée sur des cohortes, qui reconnaît que les ECR « montrent rarement des bénéfices » (PMID 39861407) ; association, pas preuve causale |
 | Prévention chez des sujets sans indication établie (recommandation) | Endocrine Society 2024 : contre une supplémentation empirique au-delà des apports de référence chez l'adulte sain < 75 ans ; en faveur chez 1-18 ans (rachitisme, infections respiratoires), ≥ 75 ans (mortalité), grossesse, prédiabète à haut risque ; doses optimales non définies, pas de dépistage systématique du 25-OH-D ; recommandations conditionnelles (« suggère »), ne s'appliquent pas aux indications établies de traitement (PMID 38828931) |
-| Correction d'une carence | le traitement d'une carence figure comme indication d'AMM du calcifédiol (RCP, voir Formes) ; aucun essai ni méta-analyse de ce type retrouvé dans cette fiche (la recommandation 2024 exclut ces patients) ; avis médical [?] |
+| Correction d'une carence | Le traitement d'une carence figure comme indication d'AMM du calcifédiol (RCP, voir Formes). Une revue de 2022 rapporte un consensus pour corriger une carence sévère (25OHD < 30 nmol/l), cure du rachitisme nutritionnel chez l'enfant, et des bénéfices extra-osseux seulement suggérés par analyses post hoc chez les carencés [B, revue narrative] (PMID 34815552) ; aucun essai de correction retrouvé (PubMed, 2026-11-16) ; avis médical |
 
 Lecture : l'effet respiratoire est réel mais petit. L'analyse en données individuelles le concentre chez les très carencés ; la mise à jour en données agrégées ne retrouve pas de différence significative selon le taux de base. Il ne justifie pas à lui seul une supplémentation chez le sujet non carencé.
 
@@ -95,5 +95,6 @@ Voir aussi : [ostéoporose et densité osseuse](../conditions/osteoporose-et-den
 - ANSES, avis saisine n° 2023-SA-0165, 2024-07-31 (doses journalières maximales proposées, LSS), consulté le 2026-10-06.
 - Règlement (UE) n° 1169/2011, annexe XIII (VNR), copie legislation.gov.uk, consulté le 2026-11-11.
 - RCP ANSM Uvedose 100 000 UI (mis à jour 2023-12-21), Zymad 10 000 UI/ml (2023-06-13), Dedrogyl (copie 2008), consultés le 2026-11-11.
+- PMID 34815552 — Bouillon R et al., *Nat Rev Endocrinol* 2022. doi:10.1038/s41574-021-00593-z
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

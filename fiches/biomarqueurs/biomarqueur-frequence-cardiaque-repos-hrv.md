@@ -7,7 +7,7 @@ marqueurs: [fc-repos, sdnn, rmssd]
 unite: ""
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-11-11
+derniere_maj: 2026-11-16
 sources_verifiees: partielle
 ---
 # Biomarqueur : fréquence cardiaque de repos et variabilité de la fréquence cardiaque (HRV)
@@ -61,7 +61,7 @@ Limites : tous ces résultats viennent de cohortes. La FCR reflète le tonus aut
 - **Entraînement d'endurance** : chaque 30 minutes par semaine d'exercice aérobie baisse la FCR de 1,08 bpm (IC −1,46 à −0,71) chez des hypertendus, 23 essais [A, certitude faible] (PMID 37872373). Voir [exercice physique](../actifs/exercice-physique.md), [zone 2 et endurance](../actifs/zone-2-et-endurance.md), [HIIT et VO2max](../actifs/hiit-et-zone-5-vo2max.md). Effet sur la HRV : méta-analyse de 16 essais randomisés (623 adultes sains), l'entraînement augmente le SDNN (SMD 0,58 ; IC 0,16–1,00), le RMSSD (SMD 0,84 ; 0,36–1,31) et la puissance HF (SMD 0,89 ; 0,27–1,51) vs témoins, avec peu d'essais et un effet modulé par le sexe, l'âge et le type d'exercice [A, peu d'essais] (PMID 39015867). Chez l'enfant prépubère, 2 essais seulement, sans effet démontré (PMID 24722980) [A, 2 essais, n=57].
 - **Caféine** : pas de méta-analyse trouvée sur la caféine seule et la FCR au repos [?] (recherche PubMed du 2026-11-11, « caffeine resting heart rate meta-analysis randomized » : seule la méta-analyse sur boissons énergisantes est sortie ; voir [fiche caféine](../actifs/cafeine.md)). Boissons énergisantes (caféine + autres ingrédients) : méta-analyse de 17 essais randomisés chez l'adulte sain, après une prise aiguë, la FC de repos ne varie pas de façon significative (PMID 37695306) [A, effet aigu ; certitude non notée pour la FC]. Revue de 43 études prospectives : FC de repos en hausse dans 71 % des études, significative dans 38 % seulement (PMID 33631440) [B].
 - **Médicaments et maladies** : effet des médicaments sur la FC (bêtabloquants, stimulants, thyroxine…) et des maladies (thyroïde, anémie, fièvre, fibrillation atriale) non recherchés dans ce cycle [?]. Voir [thyroïde](biomarqueur-thyroide-tsh-t4-anti-tpo.md).
-- **Conditions de mesure** : l'effet de la posture, du moment de la journée, du sommeil, de l'alcool et du stress n'a pas été quantifié dans les sources lues [?]. La revue de Nunan cite comme sources de valeurs disparates le traitement des données RR (reconnaissance et édition des battements) (PMID 20663071). Comparer toujours sur la même condition (réveil, couché, même appareil).
+- **Conditions de mesure** : l'effet de la posture, du moment de la journée, du sommeil et du stress n'a pas été quantifié dans les sources lues [?]. Alcool : une revue de 2011 note que la HRV est plus sensible que la FC de repos à une consommation aiguë, sans mécanisme ni ampleur établis [B, revue narrative] (PMID 21332532). La revue de Nunan cite comme sources de valeurs disparates le traitement des données RR (reconnaissance et édition des battements) (PMID 20663071). Comparer toujours sur la même condition (réveil, couché, même appareil).
 - **Capteur** : la FC d'un poignet est proche de l'ECG : écart moyen −1,80 bpm (Apple Watch 3) et −3,47 bpm (Fitbit Charge 2) sur 24 h, un seul sujet [B, étude à sujet unique] (PMID 30855232). La HRV d'un capteur optique est moins fidèle, y compris sur du matériel de recherche, dès que l'on bouge (PMID 39905563) [B, 40 sujets, 4 appareils].
 
 ## Que faire d'un résultat anormal
@@ -126,5 +126,6 @@ Limites : tous ces résultats viennent de cohortes. La FCR reflète le tonus aut
 - PMID 34489178, Düking et al., J Sci Med Sport 2021, doi:10.1016/j.jsams.2021.04.012 (résumé relu).
 - PMID 39905563, Sinichi et al., Psychophysiology 2025 (résumé relu).
 - Fiches liées : [Tension artérielle (marqueur)](biomarqueur-tension-arterielle.md), [VO2max](vo2max-et-aptitude-cardio-respiratoire.md), [Exercice physique](../actifs/exercice-physique.md), [Caféine](../actifs/cafeine.md).
+- PMID 21332532, Romanowicz et al., Alcohol Clin Exp Res 2011, doi:10.1111/j.1530-0277.2011.01442.x
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
