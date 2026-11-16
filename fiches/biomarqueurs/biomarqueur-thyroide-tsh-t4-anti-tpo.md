@@ -7,7 +7,7 @@ marqueurs: [tsh, t4-libre]
 unite: ""                # plusieurs marqueurs (TSH mUI/L, T4 libre pmol/L, anti-TPO UI/mL)
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-11-01
+derniere_maj: 2026-11-16
 sources_verifiees: partielle
 ---
 # Biomarqueur : thyroïde (TSH, T4 libre, anti-TPO)
@@ -15,7 +15,7 @@ sources_verifiees: partielle
 Fiche « examen ». Bilan général : [bilans biologiques](../conditions/bilans-biologiques.md). La TSH est dosée en première intention ; la T4 libre confirme et classe la situation. Les anticorps anti-TPO ne sont pas traités en détail ici [?].
 
 ## TL;DR
-- **Hypothyroïdie fruste (TSH élevée, T4 libre normale) chez la personne âgée : pas de bénéfice démontré de la lévothyroxine.** Revue systématique 2026 (8 études, 4 892 sujets ≥ 60 ans, TSH 4,5–10 mUI/L) : aucun gain de qualité de vie ni baisse des événements cardiovasculaires (RR 0,88–0,94 dans les 2 ECR, intervalles incluant 1) [B, revue systématique, 2 ECR + 6 cohortes] (PMID 41922998).
+- **Hypothyroïdie fruste (TSH élevée, T4 libre normale) chez la personne âgée : pas de bénéfice démontré de la lévothyroxine.** ECR TRUST (737 sujets ≥ 65 ans, TSH 4,6–19,9) : aucune différence à 1 an sur les symptômes (écart 0,0 ; IC −2,0 à 2,1) ni la fatigue (0,4 ; −2,1 à 2,9) [B, ECR unique n=737] (PMID 28402245). La revue systématique 2026 qui allait dans le même sens (PMID 41922998) a été rétractée et n'est plus utilisée.
 - Une revue narrative allemande 2026 estime que la cible de TSH chez la personne âgée est **4–10 mUI/L** ; le **surtraitement** par la lévothyroxine augmente le risque cardiovasculaire, cognitif et osseux (HR 1,37–2,02) ; l'hyperthyroïdie fruste (le plus souvent due à un traitement mal dosé) expose à la fibrillation atriale et aux fractures [B, revue narrative] (PMID 42768899).
 - Revue 2026 sur le risque cardio-métabolique : l'hypothyroïdie fruste est associée à des anomalies lipidiques/vasculaires, mais les plus gros essais contrôlés chez l'âgé trouvent **aucune amélioration** des symptômes, de l'athérosclérose carotidienne ou de la fonction cardiaque malgré la baisse de TSH [B, revue systématique narrative] (PMID 42732446).
 - Prix et remboursement de la TSH en France : non établis [?].
@@ -46,7 +46,7 @@ Les recommandations ATA 2026 sur la grossesse (PMID 42219800, résumé lu) rempl
 ## Ce que dit la preuve
 | Question | Résultat | Preuve |
 |---|---|---|
-| Lévothyroxine, hypothyroïdie fruste de l'âgé, qualité de vie / événements CV | Aucun bénéfice ; RR événements CV 0,88–0,94 (IC incluant 1) dans 2 ECR | [B] (PMID 41922998) |
+| Lévothyroxine, hypothyroïdie fruste de l'âgé, symptômes / fatigue | Aucun bénéfice (écart 0,0 ; 0,4) | [B, ECR unique n=737] (PMID 28402245) |
 | Biomarqueurs cardio-métaboliques sous traitement (post hoc, 286 sujets ≥ 65 ans, TSH médiane 6,44) | Aucun effet sur l'ApoB (−0,03 g/L ; −0,07 à 0,00) | [B, analyse post hoc de 2 ECR] (PMID 41965091) |
 | Cible de TSH de l'âgé | 4–10 mUI/L | [B, revue narrative] (PMID 42768899) |
 | Surdosage de lévothyroxine | Risque CV, cognitif, osseux accru (HR 1,37–2,02) | [B, revue narrative] (PMID 42768899) |
@@ -58,7 +58,7 @@ Les recommandations ATA 2026 sur la grossesse (PMID 42219800, résumé lu) rempl
 - **Biotine** : une directive de l'European Thyroid Association 2026 classe la biotine parmi les causes d'interférence avec les immunodosages thyroïdiens (PMID 42466561). Avec des réactifs anciens, > 500 ng/mL de biotine faussent la T4 libre à la hausse ; les réactifs récents tolèrent 1 000 à 3 000 ng/mL selon le test, et la tolérance varie selon la marque (PMID 40417451). Le délai d'arrêt avant la prise de sang n'est pas donné dans les résumés lus : demander au laboratoire [?] (voir [biotine](../actifs/biotine.md)).
 
 ## Que faire d'un résultat anormal
-- **TSH élevée et T4 libre normale** : en âge avancé, la surveillance active est une option raisonnable (PMID 41922998, 42768899). Décision par le médecin.
+- **TSH élevée et T4 libre normale** : en âge avancé, la surveillance active est une option raisonnable (PMID 28402245, 31088853, 42768899). Décision par le médecin.
 - Chez une personne déjà traitée, une TSH trop basse peut signifier un surdosage : à réévaluer par le médecin (PMID 42768899).
 - Aucun complément « soutien thyroïdien » n'est démontré ici ; un cas de thyrotoxicose sous ashwagandha est signalé dans [ashwagandha](../actifs/ashwagandha.md).
 
@@ -66,13 +66,13 @@ Les recommandations ATA 2026 sur la grossesse (PMID 42219800, résumé lu) rempl
 Examen de biologie médicale prescrit. Les conditions d'inscription à la NABM ont été revues après l'avis HAS 2022 et sont décrites comme applicables depuis le 2024-09-10 (lettres de laboratoires, source secondaire ; texte officiel non ouvert). Cotation actuelle et prix : non retrouvés (les chiffres trouvés — code 1208, 28 B en 2017 — sont anciens) [?]. Lévothyroxine : médicament sur ordonnance (BDPM non consultée) [?].
 
 ## Erreurs fréquentes
-- Traiter un chiffre de TSH légèrement élevé chez une personne âgée sans symptômes ni T4 libre basse (aucun bénéfice démontré, PMID 41922998).
+- Traiter un chiffre de TSH légèrement élevé chez une personne âgée sans symptômes ni T4 libre basse (aucun bénéfice démontré, PMID 28402245).
 - Poursuivre indéfiniment la lévothyroxine sans réévaluer l'indication et la dose (PMID 42768899).
 - Doser sous forte dose de biotine sans prévenir le laboratoire.
 
 ## Mythes marketing démontés
 - **« Une TSH au-dessus de 2,5 doit être corrigée pour la longévité »** : aucune donnée retrouvée (recherche PubMed 2026-10-17). Les recommandations relayées ne mentionnent pas ce seuil : l'hypothyroïdie fruste y est définie par une TSH supérieure à l'intervalle de référence du laboratoire, sur deux prélèvements, avec une limite haute qui monte avec l'âge après 60 ans (HAS 2022, via La Revue du Praticien).
-- **« La lévothyroxine redonne de l'énergie dans l'hypothyroïdie fruste »** : les ECR n'ont pas montré d'amélioration des symptômes ni de la qualité de vie (PMID 41922998, 42768899).
+- **« La lévothyroxine redonne de l'énergie dans l'hypothyroïdie fruste »** : les ECR n'ont pas montré d'amélioration des symptômes ni de la qualité de vie (PMID 28402245, 42768899).
 
 ## Ce que peu de gens savent (sourcé uniquement)
 Dans une enquête britannique citée par la revue allemande, environ 10 % des personnes de plus de 70 ans suivent un traitement pour hypothyroïdie ; la revue souligne que, chez certaines, l'arrêt progressif peut être envisagé en l'absence d'indication (PMID 42768899).
@@ -87,7 +87,9 @@ Fatigue inexpliquée avec frilosité, prise de poids, constipation, peau sèche 
 - HAS, Prise en charge des hypothyroïdies chez l'adulte, déc. 2022, consulté le 2026-11-01 (has-sante.fr, PDF recommandation_prise_en_charge_des_hypothyroidies_chez_ladulte_mel.pdf, 37 p.).
 - PMID 25114871 — Lazarus J et al., 2014 European Thyroid Association guidelines for the management of subclinical hypothyroidism in pregnancy and in children. *Eur Thyroid J* 2014 (recommandations 1-2 et 12-13 lues dans PMC4109520).
 - PMID 42219800 — American Thyroid Association 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum. *Thyroid* 2026 (résumé lu).
-- PMID 41922998 — Tuesta-Nole JR et al., Levothyroxine for subclinical hypothyroidism in older adults. *BMC Geriatr* 2026. doi:10.1186/s12877-026-07369-y
+- PMID 28402245 — Stott DJ et al., TRUST. *N Engl J Med* 2017. doi:10.1056/NEJMoa1603825
+- PMID 31088853 — Bekkering GE et al., *BMJ* 2019. doi:10.1136/bmj.l2006
+- PMID 41922998 — Tuesta-Nole JR et al., *BMC Geriatr* 2026 — **RÉTRACTÉE**, non utilisée.
 - PMID 42768899 — Bojunga J, Indications for Dose Adjustment of Thyroid Hormones in Older Patients. *Dtsch Arztebl Int* 2026. doi:10.3238/arztebl.m2026.0161
 - PMID 42732446 — Hag Elagib MA et al., Cardiometabolic Outcomes and Levothyroxine Treatment Effects in Subclinical Hypothyroidism. *Cureus* 2026. doi:10.7759/cureus.114468
 - PMID 41965091 — Levothyroxine treatment response of cardiometabolic biomarkers in older adults with subclinical hypothyroidism. *J Clin Endocrinol Metab* 2026 (résumé relu).

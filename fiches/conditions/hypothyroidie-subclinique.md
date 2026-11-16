@@ -4,7 +4,7 @@ type: condition
 cibles: [hormones-sexualite, prevention, longevite]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-06
+derniere_maj: 2026-11-16
 sources_verifiees: true
 ---
 # Hypothyroïdie subclinique (fruste)
@@ -33,7 +33,7 @@ La TSH monte pour compenser une production hormonale légèrement insuffisante. 
 
 ## Quand traiter, quand surveiller
 - **Traiter (consensus)** : TSH > 10 mUI/L, désir de grossesse ou grossesse avec TSH > 4, selon la HAS 2022 (seuils et sources dans [la fiche biomarqueur](../biomarqueurs/biomarqueur-thyroide-tsh-t4-anti-tpo.md)). La recommandation BMJ exclut explicitement ces cas de son « non » (PMID 31088853).
-- **Surveiller** : TSH 4–10 mUI/L sans symptômes, surtout après 65 ans : les ECR ne montrent aucun gain (PMID 28402245, 31088853) et la revue systématique 2026 sur ≥ 60 ans va dans le même sens [B, revue systématique, 2 ECR + 6 cohortes] (PMID 41922998).
+- **Surveiller** : TSH 4–10 mUI/L sans symptômes, surtout après 65 ans : les ECR ne montrent aucun gain (PMID 28402245, 31088853) (la revue systématique 2026 sur ≥ 60 ans, PMID 41922998, a été rétractée et n'est pas utilisée).
 - **Zone grise** : TSH 4–10 avec anti-TPO positifs, goitre, symptômes ou risque cardiovasculaire : la HAS laisse la décision partagée ; le panel BMJ est plus tranché (non) pour presque tous les adultes. Désaccord réel entre sources, pas une erreur.
 - **Surtraitement** : voir risques dans la fiche biomarqueur (PMID 42768899).
 
@@ -78,7 +78,7 @@ Grossesse ou désir de grossesse ; TSH > 10 ; goitre ou nodule ; fatigue avec fr
 - PMID 31088853 — Bekkering GE et al., Thyroid hormones treatment for subclinical hypothyroidism: a clinical practice guideline. *BMJ* 2019. doi:10.1136/bmj.l2006
 - PMID 28402245 — Stott DJ et al., Thyroid Hormone Therapy for Older Adults with Subclinical Hypothyroidism (TRUST). *N Engl J Med* 2017. doi:10.1056/NEJMoa1603825
 - PMID 30891786 — Farebrother J et al., Excess iodine intake: sources, assessment, and effects on thyroid function. *Ann N Y Acad Sci* 2019. doi:10.1111/nyas.14041
-- PMID 41922998 — Tuesta-Nole JR et al., Levothyroxine for subclinical hypothyroidism in older adults. *BMC Geriatr* 2026. doi:10.1186/s12877-026-07369-y
+- PMID 41922998 — Tuesta-Nole JR et al., *BMC Geriatr* 2026 — **RÉTRACTÉE**, non utilisée.
 - PMID 38243784 — Huwiler VV et al., Selenium supplementation in Hashimoto thyroiditis, meta-analysis. *Thyroid* 2024. doi:10.1089/thy.2023.0556
 - PMID 27683225 — Winther KH et al., Insufficient documentation for clinical efficacy of selenium supplementation in chronic autoimmune thyroiditis. *Endocrine* 2016. doi:10.1007/s12020-016-1098-z
 - PMID 38206745 — Tang J et al., Vitamin D supplementation in Hashimoto's thyroiditis, meta-analysis. *Medicine (Baltimore)* 2023. doi:10.1097/MD.0000000000036759
