@@ -27,8 +27,8 @@ sources_verifiees: partielle
 - **Relatif ≠ absolu** : −22 % par mmol/L s'applique au risque de départ. En prévention primaire à risque accru, cela donne −1,28 point d'événements composites sur quelques années (PMID 35997724) [A] ; à faible risque le gain absolu est plus petit encore.
 - Les essais de prévention primaire recrutent des adultes à risque accru ; aucun essai de survie ne porte sur la population jeune, sans facteur de risque [?]. La réduction proportionnelle par mmol/L est similaire à faible risque (PMID 25579834) [A], mais les effets indésirables ne baissent pas avec le risque.
 - Avant 40 ans, SCORE2 ne s'applique pas (40-89 ans, ESC 2025, voir la fiche lipides). Une statine se discute surtout en cas de LDL très élevé (suspicion d'hypercholestérolémie familiale), d'antécédent familial d'événement CV précoce ou de Lp(a) élevée ; seuils chiffrés non relus dans les recommandations [?].
-- **Femme en âge d'avoir des enfants** : statines déconseillées pendant la grossesse et l'allaitement d'après ma connaissance générale, non relu dans les RCP ni la BDPM [?] ; à discuter avec un médecin avant de commencer.
-- **Avant de conclure à un LDL élevé** : chercher une cause secondaire (hypothyroïdie, syndrome néphrotique, grossesse, corticoïdes, certains autres médicaments), connaissance générale non sourcée [?].
+- **Femme en âge d'avoir des enfants** : **contre-indiquées** pendant la grossesse et l'allaitement, et chez la femme en âge de procréer sans contraception fiable (RCP BDPM de CRESTOR, rosuvastatine, et d'ATORVASTATINE ALMUS PHARMA, rubriques 4.3 et 4.6, mises à jour le 03/11/2026, consultés le 2026-11-16). Motif du RCP : le cholestérol est essentiel au développement du fœtus ; en cas de grossesse découverte sous traitement, arrêt immédiat. Simvastatine, pravastatine, fluvastatine : RCP non relus [?].
+- **Avant de conclure à un LDL élevé** : chercher une cause secondaire (hypothyroïdie, syndrome néphrotique, grossesse, corticoïdes, certains autres médicaments), connaissance générale non sourcée : la BDPM ne l'établit pas [?]. L'hypothyroïdie est citée par le RCP de CRESTOR comme facteur de risque musculaire, pas comme cause de LDL élevé.
 - Comparaison avec la VO2max : les deux prédisent le risque, mais l'association VO2max-mortalité vient de cohortes (confusion possible), alors que le LDL a une causalité soutenue par les essais randomisés et la randomisation mendélienne (PMID 28444290, voir la fiche lipides) [A]. Aucune fiche VO2max dans le dépôt à ce jour.
 
 ## Preuves par indication
@@ -45,13 +45,13 @@ sources_verifiees: partielle
 Sans objet pour cette fiche : le choix de la molécule et de la dose se fait avec le médecin ; l'analyse de dose-réponse de la méta-analyse de tolérance conclut que les preuves pour adapter le type ou la dose à la sécurité avant de commencer sont limitées (PMID 34261627).
 
 ## Formes disponibles et statut
-- Médicaments oraux sur ordonnance en France ; génériques ; rosuvastatine remboursée à 65 %, prix cité dans la fiche lipides d'après une copie non officielle de la BDPM (2026-10-08). Statut BDPM actuel de chaque molécule, restrictions (grossesse, interactions) : non revérifiés pour cette fiche [?].
+- Médicaments oraux sur ordonnance en France (CRESTOR : liste I ; autorisation active et commercialisé pour 5, 10 et 20 mg) ; génériques d'atorvastatine commercialisés ; rosuvastatine (CRESTOR 10 mg) remboursée à 65 % (fiche BDPM, consultée le 2026-11-16). Le fichier téléchargeable de la BDPM était incomplet (liste interrompue à la lettre K) : statut des génériques de rosuvastatine, de la simvastatine et de la pravastatine non contrôlé [?].
 - AMA : non concernées à ma connaissance, non revérifié [?].
 
 ## Sécurité, interactions, incompatibilités
 - Effets signalés dans les essais : symptômes musculaires (OR 1,06), anomalies hépatiques (OR 1,33), insuffisance rénale (OR 1,14) ; les troubles musculaires confirmés (myopathie) et le diabète n'étaient pas augmentés dans l'analyse BMJ (PMID 34261627). Le diabète est en revanche augmenté dans d'autres analyses citées dans la fiche lipides (PMID 20167359).
 - Intolérance : 9,1 % en pratique avec les définitions internationales (PMID 35169843). Une grande part des plaintes musculaires ne vient pas de la statine selon la fiche lipides (PMID 36049498).
-- Interactions (pamplemousse, macrolides, fibrates, ciclosporine…), grossesse, insuffisance hépatique : non relues dans les RCP pour cette fiche [?].
+- Contre-indications du RCP (BDPM, consulté le 2026-11-16) : affection hépatique évolutive ou transaminases > 3 fois la limite supérieure de la normale (rosuvastatine et atorvastatine), insuffisance rénale sévère, myopathie et ciclosporine (rosuvastatine), grossesse et allaitement (les deux), glécaprévir/pibrentasvir (atorvastatine). Gemfibrozil : exposition à la rosuvastatine ×1,9 (RCP CRESTOR). Facteurs de risque musculaire cités pour la dose de 40 mg de rosuvastatine : insuffisance rénale modérée, hypothyroïdie, antécédents musculaires. Pamplemousse, macrolides et autres interactions : non relus [?].
 - Chez la personne âgée : bénéfice CV sans gain de survie sans handicap dans STAREE (PMID 42670961) ; décision individuelle.
 
 ## Mythes marketing démontés
@@ -76,6 +76,7 @@ Fiches « examen » liées : [LDL-C, cholestérol total, HDL-C](../biomarqueurs/
 5. Zoungas S et al. *N Engl J Med* 2026 — PMID 42670961 — [DOI](https://doi.org/10.1056/NEJMoa2607314) (essai STAREE ; résumé relu, texte complet non lu)
 6. Cholesterol Treatment Trialists' Collaboration. *Lancet* 2015 — PMID 25579834 — [DOI](https://doi.org/10.1016/S0140-6736(14)61368-4)
 7. PMID 21067804 et PMID 28444290 : repris de la fiche [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md) (résumés relus dans cette fiche).
-8. PMID 20167359 et PMID 36049498 : repris de la fiche [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md).
+8. BDPM, RCP de CRESTOR 10 mg (CIS 68479386) et d'ATORVASTATINE ALMUS PHARMA 10 mg (CIS 60519117), base-donnees-publique.medicaments.gouv.fr, consultés le 2026-11-16 (mises à jour du 03/11/2026).
+9. PMID 20167359 et PMID 36049498 : repris de la fiche [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
