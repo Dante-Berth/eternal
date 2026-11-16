@@ -5,7 +5,7 @@ famille: medicament
 cibles: [prevention]
 preuve_globale: B
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-10-15
+derniere_maj: 2026-11-16
 sources_verifiees: partielle
 ---
 # Vaccins de l'adulte : tétanos-diphtérie-coqueluche (dTcaP) et HPV
@@ -27,7 +27,7 @@ sources_verifiees: partielle
 - Coqueluche : cas en hausse en France et en Europe depuis 2024 ; efficacité de 85 % à presque 100 % chez le nourrisson selon SPF (donnée de la page, sans étude citée) ; le principal enjeu est la protection du nourrisson (vaccination de la femme enceinte dès la 20e semaine, cocooning).
 
 ### HPV adulte
-- Muñoz et al., 24-45 ans : essai randomisé en double aveugle du qHPV (PMID 19493565, résumé non relu pour les chiffres) ; analyse de fin d'étude : 88,7 % per protocole ; 66,9 % si exposée ; aucune réaction grave liée au vaccin [B, ECR unique n=3 819] (PMID 21629249). Financement de l'essai : non vérifié dans le résumé.
+- Muñoz et al., 24-45 ans : essai randomisé en double aveugle du qHPV (PMID 19493565, résumé non relu pour les chiffres) ; analyse de fin d'étude (Castellsagué et al.) : 88,7 % per protocole ; 66,9 % si exposée ; aucune réaction grave liée au vaccin [B, ECR unique n=3 819] (PMID 21629249). Financement de l'essai : non vérifié dans le résumé.
 - Cochrane 2018 : 26 essais (73 428 participants) ; moins de 26 ans, naïves : CIN2+ HPV16/18 de 164 à 2 pour 10 000 ; 24 ans et plus (HPV16/18 négatives) : de 45 à 14 pour 10 000 [A] (PMID 29740819). Cancer du col : non évalué faute de durée.
 - Hommes adultes : non recherché [?].
 
@@ -50,7 +50,7 @@ sources_verifiees: partielle
 - PMID 31008974 — Xu Y et al., *Medicine (Baltimore)* 2019
 - PMID 30269918 — Ferlito et al., *Vaccine* 2018 (résumé non relu pour les chiffres)
 - PMID 19493565 — Muñoz N et al., *Lancet* 2009 (résumé non relu pour les chiffres)
-- PMID 21629249 — Castellsagué X et al., *Br J Cancer* 2011. doi:10.1038/bjc.2011.201
+- PMID 21629249 — Castellsagué X et al., *Br J Cancer* 2011. doi:10.1038/bjc.2011.185
 - PMID 29740819 — Arbyn M et al., *Cochrane Database Syst Rev* 2018
 - Web, consulté le 2026-10-15 : vaccination-info-service.fr (Santé publique France), pages Coqueluche, HPV, Adultes 27-64 ans (mise à jour du 2026-04-20).
 
