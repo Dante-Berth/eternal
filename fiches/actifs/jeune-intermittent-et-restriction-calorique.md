@@ -45,9 +45,17 @@ Cure de quelques jours très hypocalorique (~850 kcal/j, pauvre en protéines ; 
 - **Cancer du sein sous chimiothérapie néoadjuvante** (n=131, FMD 3 jours avant et pendant la chimiothérapie) : pas de différence de toxicité ; réponse radiologique plus fréquente (OR 3,17 ; P=0,039) ; réponse pathologique 90-100 % plus fréquente en analyse per protocole (OR 4,11 ; P=0,016) [B, phase II] (PMID 32576828). Phase II, analyse per protocole : à confirmer ; à ne jamais faire hors suivi oncologique.
 - **Muscle** : chez 24 hommes jeunes actifs, 3 cycles n'altèrent ni la force ni le volume musculaire ; perte de poids de 2,6 kg après le 1er cycle [B, ECR n=24] (PMID 35034194). Pas de donnée chez le sujet âgé ou sarcopénique (les auteurs la jugent nécessaire).
 - **Autophagie** : deux petits ECR signalent une hausse ; détails dans [autophagie](autophagie.md).
-- **Aucune donnée de mortalité, d'événements cardiovasculaires ou de durée de vie** [?]. La comparaison à déficit énergétique égal avec un simple régime hypocalorique n'a pas été trouvée dans les essais lus : la FMD n'est donc pas démontrée supérieure à la restriction énergétique seule [?].
+- **Aucune donnée de mortalité, d'événements cardiovasculaires ou de durée de vie** [?].
+- **La FMD bat-elle une restriction calorique simple ? Non démontré.** Les essais cliniques ci-dessus comparent presque tous à l'alimentation habituelle, pas à un déficit énergétique égal. Les comparaisons directes retrouvées :
+  - FMD de 5 jours vs restriction continue (−500 kcal/j), 60 femmes obèses, 2 mois : perte de poids sans différence significative (−1,13 kg FMD vs −2,29 kg restriction continue ; p=0,06, tendance en faveur de la restriction continue) ; la FMD préserve mieux la masse maigre et le métabolisme de base et module les hormones de l'appétit (ghréline, NPY), mais la résistance à l'insuline n'est pas significative après ajustement [B, ECR n=60] (PMID 33420673).
+  - FMD vs régime méditerranéen, diabète de type 2 avec néphropathie (n=40, 6 mois) : albuminurie sans différence entre groupes (P=0,45) ; HOMA-IR plus bas sous FMD, effet non maintenu au suivi sauf HOMA-IR [B, ECR n=40] (PMID 35661214).
+  - Rectocolite hémorragique, 2 cures de 5 jours d'un régime hypocalorique végétal (1090 puis 725 kcal/j) vs régime témoin, avec traitement de fond : critère principal non atteint (réponse clinique 57 % vs 35 %, P=0,11), amélioration de l'indice continu (P=0,039) ; essai arrêté tôt, 32 patients inclus [B, ECR pilote] (PMID 40378983).
+  - Méta-analyse en réseau dans le diabète de type 2 (13 études, 867 patients) : aucune différence significative entre les régimes de jeûne intermittent, FMD comprise ; le classement SUCRA (probabilité de rang, pas un effet) place le jeûne 2 jours/semaine en tête [A, réseau] (PMID 38332802).
+  - Méta-analyse de 11 ECR sur la FMD : HbA1c −8,6 mmol/mol, IGF-1 −19 ng/ml, tension systolique −4,1 mmHg et diastolique −2,3 mmHg ; autres facteurs de risque non modifiés ; le résumé ne précise ni le type de comparateur ni l'hétérogénéité [A, certitude non précisée] (PMID 40287774).
+  - Conclusion : à poids perdu égal, aucun essai lu ne montre un avantage net de la FMD sur une restriction énergétique simple ; son intérêt éventuel (observance, masse maigre, appétit) repose sur un seul petit essai.
 
 ## Mythes marketing démontés
+- « La FMD fait mieux que manger moins » : non démontré ; un ECR direct (n=60) ne montre pas de meilleure perte de poids que la restriction continue [B] (PMID 33420673).
 - « Le jeûne 16:8 est plus efficace que manger moins » : non, à déficit égal l'effet est comparable [A] (PMID 40367516).
 - « Le régime mimant le jeûne fait rajeunir de 2,5 ans » : estimation par algorithme sur une analyse exploratoire, sans critère de santé ni de survie ; essais financés par le fabricant [B] (PMID 38378685).
 - « Le jeûne ralentit le vieillissement chez l'humain » : seulement des marqueurs de substitution, modestes, sous une restriction de 25 % difficile à tenir [B] (PMID 37118425).
@@ -60,6 +68,11 @@ Voir aussi : [sémaglutide et GLP-1](semaglutide-et-glp1.md).
 Voir aussi : [Glycémie et prédiabète](../conditions/glycemie-et-prediabete.md).
 
 ## Sources
+- PMID 33420673 — Obes Surg 2021 (FMD vs restriction énergétique continue, n=60).
+- PMID 35661214 — Sulaj A. et al., *J Clin Endocrinol Metab* 2022 (FMD vs régime méditerranéen, diabète et néphropathie).
+- PMID 40378983 — Clin Gastroenterol Hepatol 2025 (régime hypocalorique végétal, rectocolite hémorragique).
+- PMID 38332802 — Front Nutr 2024 (méta-analyse en réseau, jeûne intermittent et diabète de type 2).
+- PMID 40287774 — Diabetol Metab Syndr 2025 (méta-analyse FMD et facteurs de risque cardiovasculaire).
 - PMID 28202779 — Wei M. et al., *Sci Transl Med* 2017 (FMD, marqueurs de vieillissement, n=100).
 - PMID 38378685 — Brandhorst S. et al., *Nat Commun* 2024 (FMD, âge biologique).
 - PMID 38546821 — van den Burg E.L. et al., *Diabetologia* 2024 (FMD, diabète de type 2, 12 mois).
