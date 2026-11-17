@@ -5,7 +5,7 @@ famille: medicament
 cibles: [coeur-metabolisme, prevention]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-11-15
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Ézétimibe et acide bempédoïque
@@ -31,7 +31,7 @@ sources_verifiees: partielle
 
 ## Formes disponibles et statut
 - France : ézétimibe 10 mg et Nilemdo 180 mg en liste I (CIS_CPD_bdpm, consulté le 2026-11-15). Remboursement : non consulté.
-- AMA : non concerné (non vérifié).
+- AMA : ni l'ézétimibe ni l'acide bempédoïque ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Acide bempédoïque : hausse de goutte, calculs biliaires, créatinine, acide urique et enzymes hépatiques (PMID 36876740, 37354546) [B]. Ézétimibe : risque d'événements indésirables comparable à la statine seule dans la méta-analyse (PMID 40126455) [A]. Interactions et grossesse : non recherchées.

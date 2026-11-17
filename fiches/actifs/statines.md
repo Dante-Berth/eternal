@@ -5,7 +5,7 @@ famille: medicament
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-11-16
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Statines (atorvastatine, rosuvastatine, simvastatine…)
@@ -26,7 +26,7 @@ sources_verifiees: partielle
 ## Personne en bonne santé et à faible risque
 - **Relatif ≠ absolu** : −22 % par mmol/L s'applique au risque de départ. En prévention primaire à risque accru, cela donne −1,28 point d'événements composites sur quelques années (PMID 35997724) [A] ; à faible risque le gain absolu est plus petit encore.
 - Les essais de prévention primaire recrutent des adultes à risque accru ; aucun essai de survie ne porte sur la population jeune, sans facteur de risque [?]. La réduction proportionnelle par mmol/L est similaire à faible risque (PMID 25579834) [A], mais les effets indésirables ne baissent pas avec le risque.
-- Avant 40 ans, SCORE2 ne s'applique pas (40-89 ans, ESC 2025, voir la fiche lipides). Une statine se discute surtout en cas de LDL très élevé (suspicion d'hypercholestérolémie familiale), d'antécédent familial d'événement CV précoce ou de Lp(a) élevée ; seuils chiffrés non relus dans les recommandations [?].
+- Avant 40 ans, SCORE2 ne s'applique pas (40-89 ans, ESC 2025, voir la fiche lipides). Une statine se discute surtout en cas de LDL très élevé (suspicion d'hypercholestérolémie familiale), d'antécédent familial d'événement CV précoce ou de Lp(a) élevée. Dans l'hypercholestérolémie familiale, le LDL-C est élevé dès la naissance et le risque d'événement CV précoce est élevé ; le risque à 10 ans estimé est pourtant faible chez le jeune parce que l'âge domine les scores, d'où le concept d'exposition cumulée (« cholestérol-années ») [B, revue narrative] (PMID 38430340). Seuils chiffrés : le texte de la mise à jour ESC/EAS 2025 (PMID 40878289) n'a pas de résumé dans PubMed, non lus [?].
 - **Femme en âge d'avoir des enfants** : **contre-indiquées** pendant la grossesse et l'allaitement, et chez la femme en âge de procréer sans contraception fiable (RCP BDPM de CRESTOR, rosuvastatine, et d'ATORVASTATINE ALMUS PHARMA, rubriques 4.3 et 4.6, mises à jour le 03/11/2026, consultés le 2026-11-16). Motif du RCP : le cholestérol est essentiel au développement du fœtus ; en cas de grossesse découverte sous traitement, arrêt immédiat. Simvastatine, pravastatine, fluvastatine : RCP non relus [?].
 - **Avant de conclure à un LDL élevé** : chercher une cause secondaire (hypothyroïdie, syndrome néphrotique, grossesse, corticoïdes, certains autres médicaments), connaissance générale non sourcée : la BDPM ne l'établit pas [?]. L'hypothyroïdie est citée par le RCP de CRESTOR comme facteur de risque musculaire, pas comme cause de LDL élevé.
 - Comparaison avec la VO2max : les deux prédisent le risque, mais l'association VO2max-mortalité vient de cohortes (confusion possible), alors que le LDL a une causalité soutenue par les essais randomisés et la randomisation mendélienne (PMID 28444290, voir la fiche lipides) [A]. Aucune fiche VO2max dans le dépôt à ce jour.
@@ -45,8 +45,8 @@ sources_verifiees: partielle
 Sans objet pour cette fiche : le choix de la molécule et de la dose se fait avec le médecin ; l'analyse de dose-réponse de la méta-analyse de tolérance conclut que les preuves pour adapter le type ou la dose à la sécurité avant de commencer sont limitées (PMID 34261627).
 
 ## Formes disponibles et statut
-- Médicaments oraux sur ordonnance en France (CRESTOR : liste I ; autorisation active et commercialisé pour 5, 10 et 20 mg) ; génériques d'atorvastatine commercialisés ; rosuvastatine (CRESTOR 10 mg) remboursée à 65 % (fiche BDPM, consultée le 2026-11-16). Le fichier téléchargeable de la BDPM était incomplet (liste interrompue à la lettre K) : statut des génériques de rosuvastatine, de la simvastatine et de la pravastatine non contrôlé [?].
-- AMA : non concernées à ma connaissance, non revérifié [?].
+- Médicaments oraux sur ordonnance en France (CRESTOR : liste I ; autorisation active et commercialisé pour 5, 10 et 20 mg) ; génériques d'atorvastatine commercialisés ; rosuvastatine (CRESTOR 10 mg) remboursée à 65 % (fiche BDPM, consultée le 2026-11-16). Fichiers BDPM complets (CIS, CIS_COMPO, CIS_CPD, CIS_CIP, téléchargés le 2026-11-17) : rosuvastatine, atorvastatine, simvastatine, pravastatine, fluvastatine et pitavastatine (LIPPIZA) ont toutes des spécialités commercialisées, toutes en liste I (nombre de spécialités commercialisées contenant la molécule, associations comprises : rosuvastatine 69, atorvastatine 115, simvastatine 62, pravastatine 34, fluvastatine 10, pitavastatine 6). Remboursement à 65 % pour atorvastatine ALMUS 10 mg (30 comprimés, 3,18 €) et pravastatine ACCORD 10 mg (28 comprimés, 3,19 €) ; CRESTOR 10 mg, 30 comprimés : 6,34 €. Statut AMM précis par génériques : non détaillé.
+- AMA : aucune statine ne figure dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Effets signalés dans les essais : symptômes musculaires (OR 1,06), anomalies hépatiques (OR 1,33), insuffisance rénale (OR 1,14) ; les troubles musculaires confirmés (myopathie) et le diabète n'étaient pas augmentés dans l'analyse BMJ (PMID 34261627). Le diabète est en revanche augmenté dans d'autres analyses citées dans la fiche lipides (PMID 20167359).
@@ -78,5 +78,6 @@ Fiches « examen » liées : [LDL-C, cholestérol total, HDL-C](../biomarqueurs/
 7. PMID 21067804 et PMID 28444290 : repris de la fiche [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md) (résumés relus dans cette fiche).
 8. BDPM, RCP de CRESTOR 10 mg (CIS 68479386) et d'ATORVASTATINE ALMUS PHARMA 10 mg (CIS 60519117), base-donnees-publique.medicaments.gouv.fr, consultés le 2026-11-16 (mises à jour du 03/11/2026).
 9. PMID 20167359 et PMID 36049498 : repris de la fiche [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.md).
+10. Pirillo A et al. *Curr Atheroscler Rep* 2024 — PMID 38430340 — [DOI](https://doi.org/10.1007/s11883-024-01194-7) (revue, résumé relu) ; Mach F et al. *Eur Heart J* 2025 — PMID 40878289 — [DOI](https://doi.org/10.1093/eurheartj/ehaf190) (référence seulement, sans résumé).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
