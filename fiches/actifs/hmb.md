@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-13
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # HMB (β-hydroxy-β-méthylbutyrate)
@@ -45,7 +45,7 @@ Une revue systématique sur les « boosters de testostérone » classe le HMB pa
 
 ## Formes disponibles et statut
 - **France/UE** : vendu comme complément alimentaire. Statut précis de la substance (liste des substances à but nutritionnel ou physiologique, arrêté du 26 septembre 2016) et allégations de santé autorisées : non vérifiés ; EUR-Lex et Légifrance inaccessibles depuis cet environnement (tentatives du 2026-10-13) [?]. Existence d'une allégation de santé UE autorisée pour le HMB : à confirmer dans le registre UE des allégations [?].
-- **AMA/antidopage** : le HMB n'est pas listé comme substance interdite à notre connaissance ; liste 2026 non consultée (wada-ama.org inaccessible, 2026-10-13) [?]. Le risque principal reste la contamination des produits non certifiés : voir [boosters de testostérone](boosters-de-testosterone.md), section contamination.
+- **AMA/antidopage** : le HMB ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17). Le risque principal reste la contamination des produits non certifiés : voir [boosters de testostérone](boosters-de-testosterone.md), section contamination.
 
 ## Sécurité, interactions, incompatibilités
 - ISSN : la consommation chronique de HMB-Ca et HMB-FA semble sûre jusqu'à au moins un an chez l'humain, sans effet négatif sur la tolérance au glucose ni sur l'insulinosensibilité (PMID 39699070) [B, position de société savante, essais non relus]. Une revue de 2016 notait qu'aucune étude de toxicité chez l'humain n'avait testé le HMB (PMID 27934654) : la position ISSN de 2025 cite des données plus récentes, non relues ici.

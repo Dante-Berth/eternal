@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os, cerveau]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-08
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Créatine monohydrate
@@ -79,7 +79,7 @@ Hétérogénéité I² > 75 %. Voir [récupération musculaire](../conditions/re
   - « La créatine améliore les capacités physiques en cas de séries successives d'exercices très intenses de courte durée » : 3 g/j, adultes pratiquant un exercice très intense (règlement (UE) n° 432/2012 ; EUR-Lex et registre UE des allégations, consultés le 2026-10-03).
   - « La consommation quotidienne de créatine peut renforcer l'effet de la pratique de la musculation sur la force musculaire chez les adultes âgés de plus de 55 ans » : 3 g/j avec musculation au moins 3 fois par semaine à 65–75 % du 1RM (règlement d'exécution (UE) 2017/672 ; EUR-Lex, consulté le 2026-10-03).
   - Refusées : endurance, « performance mentale » (registre UE des allégations, consulté le 2026-10-03), cognition (EFSA 2024, PMID 39564533).
-- **AMA/antidopage** : la créatine ne figure pas sur la liste des interdictions ; la liste 2026 n'a pas pu être chargée (wada-ama.org : page protégée et PDF inaccessible, tentatives les 2026-10-03 et 2026-10-08), statut à confirmer sur la liste en vigueur. Le risque réel pour un sportif contrôlé est la **contamination** du produit par des substances interdites : préférer un produit conforme à la norme NF V94-001, remplacée par NF EN 17444 (AFNOR, consulté le 2026-10-03).
+- **AMA/antidopage** : la créatine ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17). Le risque réel pour un sportif contrôlé est la **contamination** du produit par des substances interdites : préférer un produit conforme à la norme NF V94-001, remplacée par NF EN 17444 (AFNOR, consulté le 2026-10-03).
 
 ## Sécurité, interactions, incompatibilités
 - **Reins (sujet sain)** :

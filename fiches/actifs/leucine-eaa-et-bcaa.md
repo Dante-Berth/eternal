@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os]
 preuve_globale: B
 statut_fr: complement_alimentaire
-derniere_maj: 2026-11-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Leucine, acides aminés essentiels (EAA) et BCAA
@@ -45,7 +45,7 @@ Dans un essai de 9 mois (63 adultes non entraînés), la masse maigre augmente d
 
 ## Formes disponibles et statut
 - **France/UE** : compléments alimentaires (poudres, gélules, mélanges « pré/intra-workout »). Statut des acides aminés (liste des substances à but nutritionnel, arrêté du 26 septembre 2016) et existence d'allégations de santé UE autorisées : L'arrêté du 26 septembre 2016 établit la liste des substances à but nutritionnel ou physiologique autorisées dans les compléments alimentaires (Bercy, economie.gouv.fr, résultat de recherche 2026-11-12) ; savoir si leucine, isoleucine et valine relèvent de ce texte ou de celui de 2006 sur les nutriments : non vérifié, EUR-Lex et Légifrance illisibles (2026-11-12) [?]. Allégations de santé UE : aucun texte officiel lu ; un site d'information (Vidal, source secondaire) rapporte que l'EFSA a refusé en 2012 les allégations « croissance et maintien de la masse musculaire » et « récupération plus rapide » pour les BCAA, et aucune opinion EFSA correspondante n'est indexée dans PubMed (recherche 2026-11-12) [?].
-- **AMA** : les acides aminés ne sont pas des substances interdites en tant que tels à notre connaissance ; liste 2026 non consultée (wada-ama.org renvoie un contrôle anti-robot, tentative du 2026-11-12 ; les copies de tiers ne sont pas officielles et n'ont pas été utilisées) [?]. Risque de contamination des produits non certifiés : voir [boosters de testostérone](boosters-de-testosterone.md).
+- **AMA** : ni la leucine, ni les BCAA, ni les acides aminés essentiels ne figurent dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17). Risque de contamination des produits non certifiés : voir [boosters de testostérone](boosters-de-testosterone.md).
 
 ## Sécurité, interactions, incompatibilités
 - Leucine : en l'état des données, des apports jusqu'à 1 250 mg/kg/j n'ont pas eu d'autre conséquence qu'une élévation transitoire de l'ammoniémie (revue 2016) ; très peu d'études cherchent un seuil de sécurité (PMID 27934654) [B, revue].
