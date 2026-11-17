@@ -5,7 +5,7 @@ famille: complement
 cibles: [coeur-metabolisme, cerveau]
 preuve_globale: B
 statut_fr: aliment
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Thé et santé (vert, noir, oolong, matcha, pu-erh)
@@ -85,7 +85,7 @@ Lecture : association modeste, cohérente entre méta-analyses, mais le thé ver
 - **Thés** (vert, noir, oolong, blanc, pu-erh, matcha, briques) : denrées alimentaires, pas de limite réglementaire propre. Statut `aliment`.
 - **Thé glacé en bouteille / boisson sucrée** : le sucre ajouté est le facteur à considérer : UK Biobank (167 142 sujets), thé sans sucre : risque cardiovasculaire plus bas à tous les niveaux ; thé sucré > 5 unités/j : HR 1,13 (1,01–1,26) [B] (PMID 42371142). La teneur en sucre des bouteilles du commerce n'a pas été relevée ici [?].
 - **Extraits en capsules** : autre statut et risque hépatique : voir [EGCG et extraits](egcg-et-extraits-de-the-vert.md).
-- AMA : le thé ne figure pas sur la liste ; non vérifié sur la liste en vigueur [?].
+- AMA : le thé (ni ses catéchines) ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - **Température, cancer de l'œsophage** :

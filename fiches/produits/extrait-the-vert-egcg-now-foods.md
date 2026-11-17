@@ -5,7 +5,7 @@ famille: complement
 cibles: [coeur-metabolisme, cerveau]
 preuve_globale: B
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 actif_principal: "Extrait de thé vert standardisé (EGCG)"
 concentration: "400 mg d'extrait par capsule dont 200 mg d'EGCG (50 %), catéchines totales ≥ 80 %, caféine jusqu'à 4 mg"
@@ -33,7 +33,7 @@ Efficacité :
 - Perte de poids chez le sujet sain avec cet extrait seul : [?] non trouvée dans la recherche courte effectuée.
 
 ## Statut réglementaire
-Complément alimentaire. Règlement (UE) 2022/2340 : extraits de thé vert contenant de l'EGCG ; consommation journalière à ne pas porter à 800 mg d'EGCG ou plus ; mentions obligatoires : avertissement contre une consommation ≥ 800 mg/j, teneur en EGCG par portion, ne pas consommer avec d'autres produits à base de thé vert le même jour, déconseillé femmes enceintes ou allaitantes et moins de 18 ans, ne pas prendre à jeun (EUR-Lex, consulté le 2026-10-06 ; texte lu via résumé automatique, à recontrôler [?]). Applicable depuis le 21 décembre 2022, transition jusqu'au 21 juin 2023. Avis scientifique EFSA 2018 (doi 10.2903/j.efsa.2018.5239) : page éditeur en 403, contenu non lu, aucune valeur citée [?]. AMA : non concerné, non revérifié [?].
+Complément alimentaire. Règlement (UE) 2022/2340 : extraits de thé vert contenant de l'EGCG ; consommation journalière à ne pas porter à 800 mg d'EGCG ou plus ; mentions obligatoires : avertissement contre une consommation ≥ 800 mg/j, teneur en EGCG par portion, ne pas consommer avec d'autres produits à base de thé vert le même jour, déconseillé femmes enceintes ou allaitantes et moins de 18 ans, ne pas prendre à jeun (EUR-Lex, consulté le 2026-10-06 ; texte lu via résumé automatique, à recontrôler [?]). Applicable depuis le 21 décembre 2022, transition jusqu'au 21 juin 2023. Avis scientifique EFSA 2018 (doi 10.2903/j.efsa.2018.5239) : page éditeur en 403, contenu non lu, aucune valeur citée [?]. AMA : l'EGCG ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Ce que dit la marque vs ce que disent les études
 | La marque dit | Les études |

@@ -5,7 +5,7 @@ famille: complement
 cibles: [coeur-metabolisme, cerveau]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-11-11
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # EGCG et extraits de thé vert (catéchines)
@@ -88,7 +88,7 @@ Faits réglementaires consultés le 2026-10-06.
 - **EFSA, avis du 14 mars 2018** (cité dans le règlement) : conclusion « sûr selon la présomption d'innocuité » pour les infusions préparées de manière traditionnelle et les boissons reconstituées équivalentes ; ≥ 800 mg d'EGCG/jour en complément : augmentation significative des transaminases (PMID 32625874). Condition de prise : l'EFSA constate que, par rapport à une prise avec des aliments et en doses fractionnées, la prise **à jeun et en bolus** augmente nettement l'exposition à l'EGCG (considérant 15 du règlement).
 - **USP** : mention d'avertissement obligatoire dans sa monographie de poudre d'extrait de thé vert décaféiné (PMID 32140423) ; la monographie américaine n'a pas valeur de droit français.
 - **ANSES** : avis du 7 août 2012 sur la poudre de thé vert (saisine 2011-SA-0130) : dossier industriel jugé insuffisant pour statuer sur la sécurité de la poudre de thé vert ; le comité d'experts rappelle la DJA de 0,5 mg/kg/j (soit 30 mg/j) établie par l'EFSA-ESCO. Cette valeur est antérieure à l'avis EFSA 2018 et au règlement 2022 ; consultée sur le PDF ANSES ce jour.
-- **AMA** : l'extrait de thé vert / l'EGCG n'est pas connu comme substance interdite ; la liste officielle en vigueur n'a pas pu être chargée (wada-ama.org renvoie une page vide aux tentatives du 2026-10-06 et du 2026-11-11 ; aucune copie tierce retenue) : [?] à confirmer. Risque de contamination des produits : voir sécurité.
+- **AMA** : l'EGCG (ni les catéchines ni l'extrait de thé vert) ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17). Risque de contamination des produits : voir sécurité.
 
 ## Sécurité, interactions, incompatibilités
 
