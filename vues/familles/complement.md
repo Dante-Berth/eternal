@@ -1,6 +1,6 @@
 # Famille : complement
 
-Complément alimentaire ou ingrédient de complément. 106 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Complément alimentaire ou ingrédient de complément. 107 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
 ## Actifs (81)
 
@@ -86,7 +86,7 @@ Complément alimentaire ou ingrédient de complément. 106 fiches. Page génér�
 - [Vitamine K2 (ménaquinones : MK-4, MK-7)](../../fiches/actifs/vitamine-k2.md) [A] — muscle-os, coeur-metabolisme
 - [Zinc](../../fiches/actifs/zinc.md) [A] — prevention, peau, cheveux
 
-## Produits (25)
+## Produits (26)
 
 - [Amoseeds Ashwagandha KSM-66 Bio 5 % withanolides](../../fiches/produits/amoseeds-ashwagandha-ksm-66-bio.md) [A] — sante-mentale
 - [Bêta-Alanine Carnosyn® en poudre — Nutrimuscle](../../fiches/produits/beta-alanine-carnosyn-nutrimuscle-poudre.md) [A] — muscle-os
@@ -104,6 +104,7 @@ Complément alimentaire ou ingrédient de complément. 106 fiches. Page génér�
 - [Omacor 1000 mg (oméga-3 esters éthyliques)](../../fiches/produits/omacor-1000-mg.md) [A] — coeur-metabolisme, cerveau
 - [Oméga 3 EPAX — Nutri&Co](../../fiches/produits/nutri-and-co-omega-3-epax.md) [A] — coeur-metabolisme, cerveau
 - [Oméga 3 Epax — Nutrimuscle](../../fiches/produits/omega-3-epax-nutrimuscle.md) [A] — coeur-metabolisme, cerveau
+- [Poudres et sachets d'électrolytes pour l'hydratation (sport, chaleur)](../../fiches/produits/poudres-electrolytes-hydratation.md) [B] — muscle-os, prevention
 - [Solgar Biotine 1000 µg, gélules végétales (complément alimentaire)](../../fiches/produits/solgar-biotine-1000-ug-gelule.md) [?] — cheveux
 - [Sports Research Astaxanthin Triple Strength 12 mg (60 softgels)](../../fiches/produits/sports-research-astaxanthin-triple-strength-12-mg.md) [B] — peau, sens-bouche
 - [Tardyferon 80 mg (sulfate ferreux)](../../fiches/produits/tardyferon-80-mg.md) [A] — prevention

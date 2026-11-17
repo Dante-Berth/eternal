@@ -12,6 +12,7 @@
 - [Alimentation et récupération](../../fiches/actifs/alimentation-recuperation.md)
 - [Hydratation : boissons, aliments, solutés de réhydratation](../../fiches/actifs/hydratation.md)
 - [Solutés de réhydratation orale en sachets (France)](../../fiches/produits/solutes-de-rehydratation-orale-sachets.md)
+- [Poudres et sachets d'électrolytes (sport, chaleur)](../../fiches/produits/poudres-electrolytes-hydratation.md)
 - [Alimentation, compléments et tendons](../../fiches/actifs/alimentation-tendons.md)
 - [Cerise acide](../../fiches/actifs/cerise-acide.md)
 - [Immersion froide / cryothérapie](../../fiches/actifs/immersion-froide.md)

@@ -61,7 +61,8 @@ La rétention d'eau après ingestion dépend du volume, de la densité énergét
 - **« Eau alcaline, hydrogénée, structurée, « super-hydratante » »** : aucune étude cherchée ni trouvée dans cette fiche. [M]
 
 ## Produits notables
-- [Solutés de réhydratation orale en sachets : Adiaril, Fanolyte, Hydranova, Picolite, Physiosalt, Viatol, LB SRO, Alhydrate, Hydrigoz](../produits/solutes-de-rehydratation-orale-sachets.md) : composition, statut et prix relevés le 2026-11-17. Alhydrate et Hydrigoz : seule la composition de 2002 est connue. Poudres d'électrolytes : non relevées.
+- [Solutés de réhydratation orale en sachets : Adiaril, Fanolyte, Hydranova, Picolite, Physiosalt, Viatol, LB SRO, Alhydrate, Hydrigoz](../produits/solutes-de-rehydratation-orale-sachets.md) : composition, statut et prix relevés le 2026-11-17. Alhydrate et Hydrigoz : seule la composition de 2002 est connue.
+- [Poudres et sachets d'électrolytes (sport, chaleur)](../produits/poudres-electrolytes-hydratation.md) : Apurna, Bulk, SALTE, Optimum Nutrition, Hydratis ; composition et prix relevés le 2026-11-18.
 
 ## Sources
 1. Maughan et al. *Am J Clin Nutr* 2016 — PMID 26702122 — [DOI](https://doi.org/10.3945/ajcn.115.114769)
