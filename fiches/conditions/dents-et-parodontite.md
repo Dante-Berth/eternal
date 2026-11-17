@@ -4,7 +4,7 @@ type: condition
 cibles: [sens-bouche]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-11
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Dents et parodontite (caries, gencives)
@@ -104,7 +104,7 @@ Recherche limitée : les revues trouvées portent sur des détails de prothèse 
 - 100 % Santé dentaire : couronnes (céramo-métalliques et céramiques monolithiques sur dents visibles, métalliques partout), bridges métalliques (tous), bridges céramo-métalliques sur une incisive, prothèses amovibles en résine, sans reste à charge si le dentiste est conventionné et la complémentaire « responsable » (95 % des contrats selon ameli) ; depuis le 2026-01-01, bridge zircone intégré au panier sans reste à charge ; les couronnes sur implant relèvent du panier libre (ameli, résumé de recherche, pages non lues en entier, consulté le 2026-10-08).
 - Antibiotiques en parodontite : non recommandés systématiquement ; réservés à certains cas de stade III/IV (HAS, fiche de synthèse, résumé de recherche, consulté le 2026-10-08).
 - Statut des produits : dentifrices et bains de bouche cosmétiques courants relèvent de la réglementation cosmétique (DGCCRF) ; dentifrice à 5000 ppm de fluor (Duraphat) : médicament sans ordonnance (BDPM, consulté le 2026-11-11) ; spécialités à base de chlorhexidine : BDPM non consultée [?] ; brosses électriques et hydropulseurs : ANSM non consultée [?]. À compléter avant d'utiliser cette fiche comme référence réglementaire.
-- Pas de dopage : les produits d'hygiène bucco-dentaire cités ne sont pas visés (liste AMA non consultée, non pertinente).
+- Pas de dopage : les produits d'hygiène bucco-dentaire cités ne sont pas visés (le fluor et la chlorhexidine ne figurent pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17)).
 
 ## Erreurs fréquentes
 - Se rincer la bouche à l'eau après le brossage (diminue le contact avec le fluor) : recommandation UFSBD/Académie dentaire (résumé de recherche). Essai croisé de 18 enfants de 6 ans, dentifrice à 1500 ppm : sans rinçage, apport de fluor plus élevé (0,216 vs 0,176 mg) et concentration salivaire plus haute surtout à 1 min ; dès 5 min les concentrations sont comparables et restent protectrices jusqu'à 90 min ; critère de substitution (fluor salivaire), aucun critère carie [B, ECR croisé n=18] (PMID 42104582).

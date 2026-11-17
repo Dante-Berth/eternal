@@ -4,7 +4,7 @@ type: condition
 cibles: [hormones-sexualite, prevention]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Hyperplasie bénigne de la prostate (HBP) et troubles urinaires
@@ -67,7 +67,7 @@ Pas de protocole de dosage ici : la prescription et la posologie relèvent du m�
 - Tadalafil : indication HBP dans l'AMM européenne de Cialis (EMA, EPAR Cialis, consulté le 2026-10-08, cité dans [tadalafil](../actifs/tadalafil.md)).
 - Dutastéride : remboursé à 30 % dans l'HBP (BDPM, consulté le 2026-10-03, cité dans [dutastéride](../actifs/dutasteride.md)).
 - Permixon 160 mg : AMM nationale 1992, remboursé 30 %, durée maximale 6 mois selon l'avis HAS 2015 (BDPM, consulté le 2026-10-14, cité dans [serenoa](../actifs/serenoa-et-graines-de-courge.md)).
-- AMA : statut à confirmer sur la liste de l'année ; voir les fiches [finastéride](../actifs/finasteride.md) et [dutastéride](../actifs/dutasteride.md) (absent des communications 2026 consultées).
+- AMA : ni le finastéride ni le dutastéride ne figurent dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17) ; voir les fiches [finastéride](../actifs/finasteride.md) et [dutastéride](../actifs/dutasteride.md).
 - Recommandations AFU/EAU/HAS : texte intégral non consulté ; les conclusions de cette fiche reposent sur les méta-analyses citées, non sur les recommandations.
 
 ## Sécurité

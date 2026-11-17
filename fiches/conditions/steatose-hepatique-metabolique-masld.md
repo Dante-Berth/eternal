@@ -4,7 +4,7 @@ type: condition
 cibles: [coeur-metabolisme, prevention]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-15
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Stéatose hépatique métabolique (MASLD / MASH)
@@ -49,7 +49,7 @@ Les « cures détox hépatiques » : aucun ECR retrouvé [?]. Les méta-analyses
 Bilan hépatique anormal, diabète de type 2 ou obésité abdominale, plaquettes basses, fibrose estimée par FIB-4 élevé, toute cirrhose.
 
 ## Statut réglementaire (France/UE)
-Statut BDPM/AMM du sémaglutide, tirzépatide, résmétirom dans la MASH : non consulté [?]. Pas de statut AMA applicable à ces molécules dans ce travail (non vérifié).
+Statut BDPM/AMM du sémaglutide, tirzépatide, résmétirom dans la MASH : non consulté [?]. Statut AMA : ni la metformine, ni les agonistes du GLP-1, ni les gliflozines ne figurent dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Voir aussi
 [Cardio-métabolique](../../vues/themes/cardio-metabolique.md), [métformine](../actifs/metformine.md), [prévention du diabète de type 2](prevention-diabete-type-2.md), [cancer du foie](cancer-foie-carcinome-hepatocellulaire.md).
