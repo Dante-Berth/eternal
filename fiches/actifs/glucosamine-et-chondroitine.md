@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-14
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Glucosamine et chondroïtine
@@ -40,7 +40,7 @@ sources_verifiees: partielle
 - Médicaments avec AMM active et commercialisés en France (BDPM, consulté le 2026-10-14) : Structoflex 625 mg et Flexea 625 mg (glucosamine chlorhydrate), Osaflexan 1 178 mg (glucosamine sulfate), Structum 500 mg et Chondrosulf 400/800 mg (chondroïtine sulfate), Cartifit (association). Aucun taux de remboursement dans le fichier BDPM (CIS_CIP, consulté le 2026-10-14). Pour Structum, la Commission de la transparence rend un SMR « insuffisant » (avis du 25/05/2011) ; pour Structoflex, SMR « faible » (avis du 30/06/2010 puis 21/09/2011) devenu « insuffisant » (avis du 20/11/2013), ASMR V (avis du 30/06/2010), prix libre, médicament non remboursable, sans ordonnance, titulaire Pierre Fabre Médicament (pages BDPM relues le 2026-10-14). Date et texte du déremboursement : la glucosamine est rapportée radiée au 1er mars 2015 par Vidal (arrêté du 16 janvier 2015, JO du 21 janvier 2015, d'après Vidal ; texte du JO non lu) ; le déremboursement de Structum est rapporté par la presse professionnelle comme contesté par le fabricant, sans date officielle confirmée : non vérifié sur Légifrance [?].
 - Compléments alimentaires : la liste de l'Union des nouveaux aliments (règlement d'exécution (UE) 2017/2470, version consolidée du 2026-08-10, texte intégral lu) autorise en compléments (directive 2002/46/CE) le chlorhydrate de glucosamine et le sulfate de glucosamine (KCl, NaCl) issus d'*Aspergillus niger* et d'*E. coli* K-12 modifié, « selon l'usage alimentaire normal de la glucosamine issue de crustacés », ainsi que le sulfate de chondroïtine issu de fermentation microbienne puis sulfatation chimique (*E. coli* O5:K4:H4) : adultes hors femmes enceintes ou allaitantes, 1 200 mg/j maximum. La glucosamine et la chondroïtine d'origine animale (crustacés, cartilage) ne figurent pas à cette liste ; leur statut au catalogue Novel Food n'a pas pu être consulté (site inaccessible) [?]. Aucune entrée à l'annexe III du règlement (CE) n° 1925/2006 (version 2025-11-26) ; aucune allégation glucosamine ou chondroïtine dans le règlement (UE) n° 432/2012 (version 2025-08-20).
 - Allégations santé : l'EFSA a conclu en 2012 qu'aucun lien de cause à effet n'était établi entre glucosamine et maintien du cartilage articulaire normal chez les personnes sans arthrose (PMID 42112176), et en 2011 pour « maintien des articulations » (demande Béres : étude sur lésion aiguë du genou et étude sur biomarqueurs non contrôlée) (PMID 42016009).
-- AMA : liste 2026 non consultée (PDF inaccessible le 2026-10-14) [?].
+- AMA : ni la glucosamine ni la chondroïtine ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Effets indésirables des essais : « légers, peu fréquents, répartis également » dans GAIT (PMID 16495392). Une revue de pharmacovigilance rapporte surtout des réactions allergiques et des troubles digestifs avec des produits « de qualité non pharmaceutique » (PMID 40095377) [B, revue de séries de cas et cohortes].

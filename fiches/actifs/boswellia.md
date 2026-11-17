@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-14
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Boswellia (encens indien, acides boswelliques)
@@ -43,7 +43,7 @@ sources_verifiees: partielle
 - Arrêté du 24 juin 2014 (plantes autorisées en compléments), annexe I : *Boswellia serrata* Roxb. ex Colebr. (Burseraceae), partie utilisée « gomme-résine », substance à surveiller « acides boswelliques », sans restriction inscrite (texte lu en intégralité, version consolidée au 15 janvier 2016 hébergée par FAOLEX ; modifications postérieures non vérifiées).
 - Novel Food : aucune occurrence de « Boswellia » dans la liste de l'Union (règlement d'exécution (UE) 2017/2470, version consolidée du 2026-08-10, texte intégral lu via publications.europa.eu) ; le catalogue Novel Food n'a pas pu être interrogé (site inaccessible), statut au catalogue non confirmé [?]. Aucune entrée Boswellia à l'annexe III du règlement (CE) n° 1925/2006 (version du 2025-11-26) ni allégation de santé dans le règlement (UE) n° 432/2012 (version du 2025-08-20).
 - EMA/HMPC : aucune monographie communautaire retrouvée (recherche web du 2026-10-14, site EMA inaccessible : 401) ; ANSES : aucune publication retrouvée (recherche web et recherche du site, 2026-10-14) [?].
-- AMA : liste 2026 non consultée (PDF inaccessible le 2026-10-14) [?].
+- AMA : le boswellia ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Dans les méta-analyses, pas de différence d'effets indésirables vs placebo (PMID 29622343, 41082950) [A, petits essais, suivi court].
