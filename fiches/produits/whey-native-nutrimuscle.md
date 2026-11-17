@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 actif_principal: "Concentré de protéines sériques natives du lait (WPC), Ingredia"
 concentration: "80 % de protéines (≈ 24 g par portion de 30 g), déclaré par la marque"
@@ -29,7 +29,7 @@ Une whey concentrée correcte, au prix du marché français, dont l'intérêt es
 Source (composition, format, prix) : nutrimuscle.com, consulté le 2026-10-06. Le tableau nutritionnel complet et la teneur en leucine ne figurent pas dans le texte de la page lue [?] (un document « Analyse Nutri Whey Native » est annoncé par la marque). Allergène : lait ; fabriqué dans un atelier traitant œufs, céréales, soja, poisson, crustacés (nutrimuscle.com, consulté le 2026-10-06). Marque : certification « Sport Protect » et mention « conforme AMA », déclarations de la marque non vérifiées de façon indépendante.
 
 ## Statut réglementaire
-Complément alimentaire (déclaré comme tel ; aucun texte officiel DGCCRF relu pour cette fiche [?]). Protéine non interdite par l'AMA en tant que telle ; liste 2026 non relue ici [?].
+Complément alimentaire (déclaré comme tel ; aucun texte officiel DGCCRF relu pour cette fiche [?]). Protéine : aucune protéine ne figure dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Ce que dit la marque vs ce que disent les études
 | La marque dit | Les études |

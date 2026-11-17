@@ -4,7 +4,7 @@ type: protocole
 cibles: [longevite, muscle-os, coeur-metabolisme]
 preuve_globale: B
 statut_fr: mixte
-derniere_maj: 2026-11-07
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Nutrition pour la longévité et le muscle : aliments d'abord, compléments ciblés
@@ -66,7 +66,7 @@ Jeûne intermittent et restriction calorique : le déficit énergétique compte,
 - **Oméga-3** : fibrillation atriale, surtout au-delà de 1 g/j [A] (PMID 34612056).
 - **Calcium en capsule** : calculs rénaux [A] (PMID 16481635) ; signal cardiovasculaire contesté [A, controversé] (PMID 25491763).
 - **Vitamine K2 et antivitamine K** (warfarine, fluindione) : jamais sans avis médical.
-- **Marché gris** : contamination des compléments non certifiés (stimulants ajoutés) ; un contrôle tiers est un indice, pas une garantie. Statut AMA des protéines et de la créatine : créatine hors liste antidopage ; liste 2026 non relue pour les protéines [?].
+- **Marché gris** : contamination des compléments non certifiés (stimulants ajoutés) ; un contrôle tiers est un indice, pas une garantie. Statut AMA des protéines et de la créatine : ni la créatine ni les protéines ne figurent dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 - **Statut FR** : aliments et compléments alimentaires, hors médicament ; textes DGCCRF non relus ici [?].
 
 ## Erreurs fréquentes

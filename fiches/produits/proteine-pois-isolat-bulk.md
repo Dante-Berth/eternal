@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os]
 preuve_globale: B
 statut_fr: aliment
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 actif_principal: "Isolat de protéine de pois jaune (100 % pois cassés jaunes)"
 concentration: "80 g de protéines/100 g ; 24 g par portion de 30 g"
@@ -25,7 +25,7 @@ Une protéine végétale très bon marché (≈ 12,5 € par kg de protéines co
 Composition lue sur le site de la marque (bulk.com/fr, consulté le 2026-10-06) ; 5 arômes et une version naturelle existent. La page Myprotein équivalente est en 404 ; sa fiche Open Food Facts indique 80 g/100 g, 5,5 g de lipides, 1,9 g de sel (donnée communautaire, consultée le 2026-10-06).
 
 ## Statut réglementaire
-Denrée alimentaire de nutrition sportive : classement « aliment » retenu, texte officiel non relu [?] (le dépôt classe la whey en complément alimentaire ; incohérence à trancher avec la DGCCRF). Allégation protéines de l'UE : [?] non vérifiée. Poudre de protéines non interdite en soi par l'AMA ; liste 2026 non relue [?]. Allergènes : pois ; traces possibles d'œuf, gluten, lait, soja signalées pour le produit Myprotein (Open Food Facts), pas pour Bulk [?].
+Denrée alimentaire de nutrition sportive : classement « aliment » retenu, texte officiel non relu [?] (le dépôt classe la whey en complément alimentaire ; incohérence à trancher avec la DGCCRF). Allégation protéines de l'UE : [?] non vérifiée. Poudre de protéines : aucune protéine ne figure dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17). Allergènes : pois ; traces possibles d'œuf, gluten, lait, soja signalées pour le produit Myprotein (Open Food Facts), pas pour Bulk [?].
 
 ## Ce que dit la marque vs ce que disent les études
 | La marque dit | Les études |

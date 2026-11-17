@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-11-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Protéines péri-effort
@@ -59,7 +59,7 @@ Repères d'apport du groupe PROT-AGE (consensus d'experts, pas un résultat d'EC
 
 ## Formes disponibles et statut
 - En France : aliment (laitier) ou complément alimentaire ; pas de médicament. L'avis de l'ANSES du 13 mai 2026 (saisine 2025-VIG-0110, consulté le 2026-11-12) désigne ainsi des poudres « Mass gainer » et « Pure whey » (lactosérum). Aucun texte DGCCRF ou BDPM propre aux protéines retrouvé (recherche web 2026-11-12). L'ANSES déconseille (avis 2016, page du 20/12/2016, consultée le 2026-11-12) les compléments visant la masse musculaire en cas d'insuffisance rénale ou hépatique, et signale que l'achat en ligne expose aux produits frelatés.
-- AMA : les protéines ne sont pas des substances interdites en tant que telles ; liste 2026 inaccessible (wada-ama.org renvoie un contrôle anti-robot, tentative 2026-11-12 ; les copies PDF de tiers trouvées par recherche web ne sont pas la source officielle et n'ont pas été utilisées) [?]. Contamination : sur 66 compléments sportifs « à risque » (hormones, masse musculaire, perte de graisse, énergie) achetés sur 17 boutiques néerlandaises, 25 (38 %) contenaient des substances dopantes non déclarées (stimulants, stéroïdes anabolisants, bêta-2 agoniste) (PMID 34211326) ; l'échantillon ciblait ces catégories, pas les poudres de protéines simples, donc le taux ne s'extrapole pas à la whey. Un contrôle tiers (type Informed Sport) est un indice, pas une garantie.
+- AMA : les protéines alimentaires ne figurent pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17). Contamination : sur 66 compléments sportifs « à risque » (hormones, masse musculaire, perte de graisse, énergie) achetés sur 17 boutiques néerlandaises, 25 (38 %) contenaient des substances dopantes non déclarées (stimulants, stéroïdes anabolisants, bêta-2 agoniste) (PMID 34211326) ; l'échantillon ciblait ces catégories, pas les poudres de protéines simples, donc le taux ne s'extrapole pas à la whey. Un contrôle tiers (type Informed Sport) est un indice, pas une garantie.
 
 ## Sécurité, interactions
 - **Rein sain, adulte jeune et d'âge moyen** : revue systématique de 26 études (13 ECR sur le DFG) : le DFG est souvent un peu plus élevé sous apport élevé, dans la norme ; pas d'effet sur les marqueurs sanguins ; toutes les études sont à risque de biais modéré à élevé et la plupart durent < 6 mois [A, faible certitude] (PMID 30032227). Un auteur est affilié à la National Cattlemen's Beef Association (financement filière viande). Une méta-analyse plus récente de 22 ECR (apport ≥ 2,0 g/kg/j ou 25-35 % de l'énergie, sans IRC) confirme ce même profil : DFG estimé un peu plus élevé (SMD 0,39), créatinine inchangée (SMD 0,08), pas de preuve biochimique d'atteinte ; là encore essais courts (GRADE prudent) [A, faible certitude] (PMID 42289790). **Limite haute de sécurité** : aucune des deux méta-analyses ne fixe de seuil maximal testé sans risque au long cours ; l'absence de signal à court terme sous apport élevé (jusqu'à ~3,2 g/kg/j dans les essais inclus) n'équivaut pas à une garantie de sécurité au-delà de plusieurs mois.
