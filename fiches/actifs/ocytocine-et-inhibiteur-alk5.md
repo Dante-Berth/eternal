@@ -5,7 +5,7 @@ famille: peptide
 cibles: [longevite, muscle-os]
 preuve_globale: C
 statut_fr: non_autorise
-derniere_maj: 2026-10-21
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Ocytocine + inhibiteur d'ALK5 (OT+A5i) : « rajeunissement » chez la souris âgée
@@ -40,7 +40,7 @@ Sans objet (règle 7 : pas de posologie, pas de voie d'administration). Aucun pr
 - **Ocytocine injectable** : médicament obstétrical hospitalier. Utilisation pour le vieillissement : hors cadre, sans donnée.
 - **Spray nasal d'ocytocine** : sans AMM en France ; voir [ocytocine intranasale](ocytocine-intranasale.md). Rien ne montre qu'une voie nasale atteindrait les concentrations systémiques des expériences murines [?].
 - **Vactosertib (inhibiteur oral d'ALK5, MedPacto)** : substance expérimentale, **en essais de cancérologie uniquement** : phase Ib/IIa avec pembrolizumab dans le cancer colorectal ou gastrique non MSI-high (120 patients en analyse de sécurité, effets indésirables liés au traitement chez 70,8 %, surtout prurit et éruption cutanée) (PMID 42481476) ; phase Ib avec pomalidomide dans le myélome (PMID 39191755) ; phase Ib/II avec imatinib dans les tumeurs desmoïdes (27 patients évalués ; neutropénie 22,2 % et anémie 18,5 % de grade 3-4) (PMID 38363333). Ce sont des patients atteints de cancer sous traitements lourds : on ne peut pas en déduire la sécurité chez un adulte sain âgé.
-- Statut réglementaire du vactosertib en France/UE, statut AMA : non recherchés [?].
+- Statut réglementaire du vactosertib en France/UE : non recherché [?]. AMA : ni l'ocytocine ni le vactosertib ne sont nommés dans la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17) ; le vactosertib, expérimental, relèverait de S0 par définition (déduction).
 
 ## Sécurité, interactions, incompatibilités
 - **TGF-β** : voie qui freine aussi la prolifération cellulaire ; la bloquer au long cours chez un sujet sain est un pari. Les effets sur le long terme (cardiaques, cutanés, cicatrisation, cancer) chez l'humain sain : aucune donnée trouvée [?].

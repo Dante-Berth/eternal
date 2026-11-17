@@ -5,7 +5,7 @@ famille: peptide
 cibles: [peau, hormones-sexualite]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-11
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Mélanotan I/II, afamélanotide et brémélanotide (PT-141)
@@ -38,7 +38,7 @@ Sans objet (règle 7 : pas de posologie). Le contenu réel d'un flacon de mélan
 - **Afamélanotide (Scenesse), implant** : autorisé dans l'UE depuis le 22 décembre 2014, « circonstances exceptionnelles », pour la prévention de la phototoxicité de l'EPP chez l'adulte ; demande d'extension aux adolescents retirée le 24 avril 2024 (EMA, page EPAR et actualités, consultées le 2026-10-11).
 - **Brémélanotide (Vyleesi)** : approuvé par la FDA en 2019 (source secondaire MDedge ; FDA non consultée). UE : aucune AMM trouvée ; base EMA non consultée directement [?].
 - **Mélanotan I et II vendus en ligne** : produits non autorisés. La page de l'ANSM sur les « peptides » vendus en ligne (publiée le 2026-07-02, mise à jour le 2026-08-31, consultée le 2026-10-11) **ne cite pas** ces molécules nommément (elle cite rétatrutide, BP180, TB500, GH, GHK-Cu, BPC-157, NAD+) ; la logique « produits proposés sans autorisation » s'applique sans doute, mais l'ANSM ne l'écrit pas à propos du mélanotan dans la page lue.
-- **AMA** : non recherché pour ces molécules [?].
+- **AMA** : mélanotan, brémélanotide, afamélanotide et « melanocortin » ne sont pas nommés dans la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17). Le mélanotan II, sans autorisation, relèverait de S0 par définition (déduction) ; le brémélanotide est autorisé aux États-Unis (non revérifié ici), donc pas S0 par ce critère [?].
 
 ## Sécurité, interactions, incompatibilités
 - Pigmentation : un cas de mélanome in situ (PMID 22724573), un mélanome chez une femme de 20 ans après un cycle de mélanotan II associé aux UV artificiels (PMID 24355990), un mélanome signalé en 2011 (PMID 21564053), une mélanonychie transversale (PMID 22182016), une éruption de nævus et lentigines chez un homme de 25 ans ayant fait plus de 150 injections (PMID 21453640). Revue de 2017 : quatre mélanomes apparus sur des grains de beauté pendant ou après l'usage, preuve de lien causal absente (PMID 28266027). Revue des nævus éruptifs : 41 % des cas ont pour cause suspectée un immunosuppresseur, une chimiothérapie ou le mélanotan ; la nature des données empêche d'évaluer le risque de transformation maligne (PMID 31119650) [B, séries de cas].

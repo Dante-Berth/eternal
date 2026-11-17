@@ -5,7 +5,7 @@ famille: peptide
 cibles: [cerveau]
 preuve_globale: C
 statut_fr: non_autorise
-derniere_maj: 2026-10-29
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Dihexa, vendu comme « 10 millions de fois plus puissant que le BDNF »
@@ -33,7 +33,7 @@ Liaison à l'hormone de croissance des hépatocytes (HGF), potentialisation de c
 
 ## Formes disponibles et statut
 - **France/UE** : aucune occurrence de « dihexa » dans le fichier CIS_COMPO_bdpm de la base publique des médicaments (téléchargé le 2026-10-29). Non autorisé ; substance non approuvée (règle 7).
-- **AMA** : pas de recherche nominative dans la liste 2026 pour cette fiche ; une substance non approuvée relève de la classe S0 par définition (non vérifié ici pour le dihexa) [?].
+- **AMA** : dihexa non nommé dans la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17). La classe S0 interdit en permanence toute substance non traitée ailleurs dans la liste et sans approbation actuelle d'une autorité de régulation pour l'usage thérapeutique humain (médicaments en développement inclus) ; le dihexa, expérimental, relèverait de S0 par sa définition (déduction, pas une mention explicite).
 
 ## Sécurité, interactions, incompatibilités
 - Aucune donnée de sécurité humaine [?].

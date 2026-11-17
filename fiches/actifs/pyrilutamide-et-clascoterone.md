@@ -5,7 +5,7 @@ famille: medicament
 cibles: [cheveux]
 preuve_globale: M
 statut_fr: non_autorise
-derniere_maj: 2026-10-11
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Pyrilutamide (KX-826) et clascotérone : antiandrogènes topiques contre la chute
@@ -40,7 +40,7 @@ Les revues citées placent ces molécules dans le « pipeline » (PMID 42290527,
 - **Clascotérone crème 1 % (Winlevi)** : FDA 2020 (acné) (PMID 33030710). Statut dans l'UE et en France : non consulté [?].
 - **Clascotérone solution (Breezula)** : en développement ; selon des sources de presse, dépôt de demande aux États-Unis prévu début 2027 (dates divergentes selon les sources, non confirmées par le fabricant) [?].
 - **Pyrilutamide** : en Chine, dépôt de demande d'autorisation annoncé par l'entreprise ; aucune autorisation en France ou dans l'UE trouvée ; BDPM et EMA non consultées [?].
-- AMA : non recherché [?].
+- AMA : ni le pyrilutamide ni le clascotérone ne sont nommés dans la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17) ; le pyrilutamide, expérimental, relèverait de S0 par définition (déduction).
 
 ## Sécurité, interactions, incompatibilités
 - Clascotérone : comme antiandrogène, un passage systémique est théoriquement possible ; seule la solution l'expose de façon mesurable (PMID 33942574). Effets indésirables des essais d'alopécie : « comparables au véhicule » selon le fabricant [M] ; incidence exacte non vérifiée.
