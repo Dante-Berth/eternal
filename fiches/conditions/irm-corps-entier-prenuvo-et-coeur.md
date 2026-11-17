@@ -4,7 +4,7 @@ type: condition
 cibles: [prevention, coeur-metabolisme, longevite]
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # IRM corps entier (Prenuvo) et maladie coronarienne
@@ -30,12 +30,12 @@ sources_verifiees: partielle
 | Dépistage commercial IRM + bilan cardiologique | 3 603 sujets : 11,2 % avec anomalie à explorer, 19 cancers parmi les anomalies IRM confirmées ; 40,9 % des recommandations de consultation non suivies pendant l'étude | [B, cohorte prospective, sans groupe témoin] (PMID 33216779) |
 | Retentissement psychologique | Cohorte populationnelle (855 sujets) : pas de différence à 4 ans entre participants avec et sans découverte fortuite ; les participants avaient déjà moins de charge psychosociale (biais de sélection) | [B, cohorte] (PMID 36292045) |
 | Réduction de la mortalité ou des événements coronariens par IRM corps entier | Aucune donnée | [?] |
-| Imagerie des coronaires par IRM en dépistage de l'asymptomatique | Non recherché de façon exhaustive : une recherche PubMed ciblée n'a trouvé qu'une étude de prévalence d'athérosclérose par IRM corps entier + angio-IRM (PMID 22836780), non lue | [?] |
+| Imagerie des coronaires par IRM en dépistage de l'asymptomatique | Non recherché de façon exhaustive : une recherche PubMed ciblée n'a trouvé qu'une étude de prévalence, sans critère d'événements : 138 personnes asymptomatiques (âge moyen 54 ans), IRM corps entier avec angio-IRM **avec produit de contraste** ; environ un quart avaient une anomalie vasculaire, un rétrécissement significatif chez 12,3 %, des troubles de la cinétique cardiaque chez 4,3 % [B, cohorte transversale n=138] (PMID 22836780) | [?] |
 
 ## Protocoles : débutant / intermédiaire / avancé
 - **Débutant** : calculer le risque cardiovasculaire (SCORE2) avec tension, LDL/ApoB, tabac, diabète ; voir [prévention AVC et infarctus](prevention-avc-et-infarctus.md).
 - **Intermédiaire** : discuter avec un médecin de modificateurs de risque, dont le score calcique, si le risque est intermédiaire ou si la décision de traiter est incertaine (recommandations ESC/EAS 2025 : voir [ApoB, lipides et statines](apob-lipides-et-statines.md)).
-- **Avancé** : pour une IRM corps entier hors indication (syndromes génétiques comme Li-Fraumeni, surveillance oncologique, myélome), une indication médicale existe ; une méta-analyse du dépistage par IRM corps entier chez les porteurs de mutations TP53 existe (PMID 38592011, résumé non lu). Pour l'asymptomatique sans facteur de risque héréditaire, la valeur d'un examen payant à titre privé n'est pas démontrée.
+- **Avancé** : pour une IRM corps entier hors indication (syndromes génétiques comme Li-Fraumeni, surveillance oncologique, myélome), une indication médicale existe ; une méta-analyse du dépistage par IRM corps entier chez les porteurs de mutations TP53 existe (PMID 38592011 : 8 études, 506 porteurs ; 7 % de cancers détectés à l'IRM, IC 95 % 5-10 [B, revue systématique d'études observationnelles, protocoles à standardiser]). Pour l'asymptomatique sans facteur de risque héréditaire, la valeur d'un examen payant à titre privé n'est pas démontrée.
 
 ## Erreurs fréquentes
 - Croire qu'un « scan corps entier » normal exclut une maladie coronarienne : il n'évalue pas les artères, selon Prenuvo lui-même.
@@ -59,7 +59,7 @@ sources_verifiees: partielle
 ## Non recherché / à approfondir
 - Prix et disponibilité en France : Prenuvo ne liste que l'Amérique du Nord, l'Australie et le Royaume-Uni (site, consulté le 2026-10-16). Prix : « à partir de 1 199 $ » sur la page d'accueil ; prix de l'option cœur non fiable (1 page indique 8 888 $ sans contexte), à vérifier [?].
 - Statut réglementaire français de l'IRM de dépistage sans indication (HAS, ANSM) : non consulté [?].
-- Précision diagnostique de l'IRM de perfusion sous stress pour la maladie coronarienne symptomatique (PMID 29196090, PMID 37914512) : références trouvées, non lues.
+- Précision diagnostique de l'IRM de perfusion sous stress pour la maladie coronarienne symptomatique (PMID 29196090, PMID 37914512) : méta-analyse de 67 études (7 113 patients), avec la FFR comme référence, sensibilité 0,90 (IC 0,85-0,93) et spécificité 0,85 (IC 0,80-0,89) [A, examen dédié avec produit de contraste et stress pharmacologique] ; essai de phase 3 GadaCAD2, supériorité de l'IRM de perfusion sur la SPECT pour la spécificité (P = 0,002), sensibilité non inférieure [B, financé par Bayer]. Ce n'est pas l'examen corps entier.
 - Recommandations ESC 2025 sur le calcium coronaire : seulement relayées par la fiche [ApoB, lipides et statines](apob-lipides-et-statines.md).
 
 ## Sources
@@ -70,11 +70,11 @@ sources_verifiees: partielle
 5. Bell KJL et al. *JAMA Intern Med* 2022 — PMID 35467692
 6. Lee J et al. *Clin Imaging* 2026 — PMID 42497490
 7. Lee M et al. *Clin Imaging* 2026 — PMID 42107454
-8. Laible M et al. *Insights Imaging* 2012 — PMID 22836780 (titre vérifié, résumé non lu)
-9. Kiaos A et al. *Int J Cardiol* 2018 — PMID 29196090 (titre vérifié, résumé non lu)
-10. Arai AE et al. *J Am Coll Cardiol* 2023 — PMID 37914512 (titre vérifié, résumé non lu)
+8. Laible M et al. *Insights Imaging* 2012 — PMID 22836780 (résumé relu)
+9. Kiaos A et al. *Int J Cardiol* 2018 — PMID 29196090 (résumé relu)
+10. Arai AE et al. *J Am Coll Cardiol* 2023 — PMID 37914512 (résumé relu)
 11. Raji CA et al. *J Alzheimers Dis* 2024 — PMID 38073389 (affiliation Prenuvo : titre vérifié par la recherche, affiliation non relue)
-12. Temperley HC et al. *J Clin Med* 2024 — PMID 38592011 (titre vérifié, résumé non lu)
+12. Temperley HC et al. *J Clin Med* 2024 — PMID 38592011 (résumé relu)
 13. Prenuvo, pages d'accueil, tarifs et « heart health scan » (consultées le 2026-10-16) ; AuntMinnie, intégration du logiciel MyoStrain (consulté le 2026-10-16).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
