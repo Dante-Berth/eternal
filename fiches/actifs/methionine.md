@@ -5,7 +5,7 @@ famille: complement
 cibles: [longevite, coeur-metabolisme]
 preuve_globale: B
 statut_fr: mixte
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Méthionine : est-elle « toxique » ?
@@ -49,7 +49,7 @@ Limites : toutes les études de restriction humaines durent de 4 à 16 semaines 
 
 ## Formes disponibles et statut
 - L-méthionine en gélules, DL-méthionine (additif alimentaire pour l'élevage), S-adénosylméthionine (SAMe, autre molécule : non traitée ici).
-- Statut réglementaire France/UE de la méthionine en complément alimentaire, éventuel usage médicamenteux, statut AMA : non consultés [?].
+- Statut réglementaire France/UE de la méthionine en complément alimentaire, éventuel usage médicamenteux, statut réglementaire hors AMA : non consultés [?]. AMA : la méthionine ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Élève l'homocystéine à dose supplémentée (PMID 15870821) ; vitamines B6, B12, C et folates atténuent cet effet (PMID 16702346).
