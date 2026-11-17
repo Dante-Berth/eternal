@@ -4,7 +4,7 @@ type: condition
 cibles: [sens-bouche]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-11
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Audition, perte auditive et acouphènes
@@ -126,10 +126,10 @@ sources_verifiees: partielle
 | Assistants d'écoute | hors monopole selon la DGCCRF, non recommandés au-delà de 30 dB de perte ; DM si finalité médicale revendiquée (ANSM, via recherche, non vérifié à la source) | sante.fr (fiche DGCCRF), consulté le 2026-10-13 |
 | TCC pour acouphènes | recommandée par la HAS selon le niveau de gêne (THI) ; psychologue : séances remboursées seulement via « Mon soutien psy » (12 par an, 50 €, 60 %) | HAS (PDF lu) et ameli, consultés le 2026-10-13 |
 | Ginkgo (Tanakan 40 mg) | médicament à base de plantes ; indication RCP : troubles cognitifs du sujet âgé, pas les acouphènes ; contre-indiqué pendant la grossesse | RCP ANSM/BDPM, consulté le 2026-10-13 |
-| NAC, magnésium, ginkgo en complément alimentaire | texte de l'arrêté du 24 juin 2014 (plantes) non lu (Légifrance inaccessible à l'outil) ; statut de la NAC non retrouvé (recherches web du 2026-11-11) | [?] |
+| NAC, magnésium, ginkgo en complément alimentaire | Ginkgo : *Ginkgo biloba* L. (feuille, graine grillée) à l'annexe I de l'arrêté du 24 juin 2014, avec avertissement obligatoire (« Consultez votre médecin en cas de prise simultanée d'anticoagulants »), version consolidée au 15 janvier 2016 lue sur FAOLEX, version en vigueur non relue. NAC (acétylcystéine) : 27 spécialités commercialisées dans la BDPM, des médicaments (non classés en liste I ou II dans CIS_CPD), pas des compléments. Magnésium : non recherché | BDPM (fichiers CIS, CIS_COMPO, CIS_CPD) et FAOLEX, consultés le 2026-11-17 |
 | Corticoïdes (Solupred 20 mg) | médicament sur ordonnance (liste I), remboursé à 65 % ; surdité brusque absente des indications listées de cette spécialité (usage hors AMM) | BDPM, consulté le 2026-10-13 ; autres spécialités non consultées [?] |
 | ANSM | aucun point d'information trouvé sur cette thématique | recherche web du 2026-10-08 (non renouvelée) |
-| AMA / WADA | non pertinent (aucune substance de cette fiche n'a été recherchée dans la liste AMA) | non recherché |
+| AMA / WADA | non pertinent pour la plupart des substances de la fiche ; magnésium, NAC et ginkgo ne figurent pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17) | non relevé |
 
 ## Sécurité, interactions, contre-indications
 - Appareils auditifs : douleur ou inconfort rapportés chez 2 participants sur 6 études contrôlant les effets indésirables, certitude très faible ; aucun cas de perte auditive induite par l'appareil rapporté (PMID 42644645).
