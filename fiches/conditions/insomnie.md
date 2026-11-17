@@ -4,7 +4,7 @@ type: condition
 cibles: [cerveau, sante-mentale]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-10
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Insomnie chronique
@@ -85,7 +85,7 @@ Insomnie chronique = difficultés d'endormissement ou de maintien du sommeil ave
 - **Daridorexant (Quviviq)** : avis favorable au remboursement, SMR modéré, ASMR IV, avis de la Commission de la transparence du 24 mai 2023, remboursement 30 % (HAS, consulté le 2026-10-10) ; BDPM consulté le 2026-10-10 (fiche mise à jour le 2026-09-29).
 - **Mélatonine** : voir [mélatonine](../actifs/melatonine.md) (Circadin sur ordonnance, compléments < 2 mg/j).
 - **Doxépine à faible dose dans l'insomnie** : pas d'AMM trouvée en France [?].
-- **Statut AMA** : non recherché [?].
+- **Statut AMA** : la mélatonine, la valériane et la théanine ne figurent pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Ce que peu de gens savent (sourcé uniquement)
 - Dans la méta-analyse en réseau du *Lancet*, mélatonine et ramélteon ne montrent pas de bénéfice global net, alors que des benzodiazépines et Z-drugs, plus efficaces, ont un risque connu (PMID 35843245).

@@ -5,7 +5,7 @@ famille: complement
 cibles: [cerveau, sante-mentale]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-10-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 actif_principal: "Mélatonine"
 concentration: "2 mg par comprimé à libération prolongée"
@@ -26,7 +26,7 @@ Seule mélatonine à dose garantie (2 mg, médicament sur ordonnance, indiqué �
 Composition : Vidal, consulté le 2026-10-12. Essais propres à la forme Circadin (population ≥ 55 ans) : non recherchés dans PubMed pour cette fiche [?]. Détail de la mélatonine, dose et horaire : voir [mélatonine](../actifs/melatonine.md).
 
 ## Statut réglementaire
-Médicament sur ordonnance, liste II, non remboursé par l'Assurance maladie ; AMM européenne EU/1/07/392/003 ; indication : monothérapie à court terme de l'insomnie primaire « caractérisée par un sommeil de mauvaise qualité » chez les patients de 55 ans et plus (Vidal, mise à jour du 24 septembre 2026, consulté le 2026-10-12 ; RCP européen 2015). Vidal indique SMR « faible » et ASMR V (date « 04/03/2026 » sur la page, non confirmée sur le site de la HAS [?]). BDPM non consultée directement [?]. AMA : non recherché [?].
+Médicament sur ordonnance, liste II, non remboursé par l'Assurance maladie ; AMM européenne EU/1/07/392/003 ; indication : monothérapie à court terme de l'insomnie primaire « caractérisée par un sommeil de mauvaise qualité » chez les patients de 55 ans et plus (Vidal, mise à jour du 24 septembre 2026, consulté le 2026-10-12 ; RCP européen 2015). Vidal indique SMR « faible » et ASMR V (date « 04/03/2026 » sur la page, non confirmée sur le site de la HAS [?]). BDPM non consultée directement [?]. AMA : la mélatonine ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Ce que dit la marque vs ce que disent les études
 | La marque / l'AMM dit | Les études |

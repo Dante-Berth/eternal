@@ -4,7 +4,7 @@ type: condition
 cibles: [sante-mentale]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Anxiété et troubles anxieux (anxiété généralisée)
@@ -69,7 +69,7 @@ Réseau de 2025 (100 essais, 28 637 participants, 1980-2020) : la plupart des an
 - **Lavande orale (silexan, Lasea)** : médicament à base de plantes en Allemagne, Autriche, Suisse, Espagne ; aucune spécialité à base de lavande orale dans la BDPM (fichier des compositions, recherche « lavande » et « lavandula » : seules une spécialité d'inhalation par vapeur et une préparation homéopathique, consultée le 2026-11-06).
 - **Compléments (ashwagandha, théanine, magnésium)** : compléments alimentaires selon leurs fiches du dépôt. **Passiflore et valériane** : la BDPM contient 6 spécialités commercialisées avec passiflore (par exemple Euphytose, Sédatif Tiber) et 5 avec valériane (par exemple Sedinax, Spasmine, Dormicalm), enregistrées comme médicaments à base de plantes, sans taux de remboursement affiché (consultée le 2026-11-06) ; indications non lues.
 - **Psychologue** : le dispositif Mon soutien psy (ex-Mon parcours psy) prend en charge jusqu'à 12 séances par an (1 entretien d'évaluation + 11 séances) chez un psychologue conventionné pour une détresse légère à modérée, 50 € la séance, 60 % remboursés par l'Assurance Maladie, sans prescription d'après les sources secondaires (info.gouv.fr et sites d'information, consultés le 2026-10-08). Sources officielles non lues : monsoutienpsy.ameli.fr et sante.gouv.fr exigent JavaScript (2026-11-06), ameli.fr renvoie 404 [?].
-- **AMA** : liste 2026 non consultée ; sans objet pour les molécules traitées ici (les bêtabloquants, hors périmètre, ne sont pas traités).
+- **AMA** : escitalopram, sertraline, venlafaxine, buspirone, hydroxyzine, alprazolam, prégabaline et agomélatine ne figurent pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17). Les bêtabloquants (P1) sont interdits dans certains sports seulement ; ils ne sont pas traités ici.
 
 ## Protocoles : débutant / intermédiaire / avancé
 Pas de dose : ce qu'un médecin évalue et dans quel ordre.
@@ -109,7 +109,7 @@ Pas de dose : ce qu'un médecin évalue et dans quel ordre.
 ## Points non traités ou restés [?]
 - CBD (une revue systématique de 11 ECR de 2024 : résultats contradictoires, possible baisse de l'anxiété sous CBD vs placebo avec peu d'effets indésirables, doses et troubles très variables [B] (PMID 39598172), non approfondie), cannabis, propranolol (recherche PubMed du 2026-11-06 : aucun ECR pertinent dans l'anxiété de performance), neurostimulation, EMDR : non traités. Thérapie d'acceptation et d'engagement : voir la méta-analyse du tableau (PMID 34650179).
 - Mécanismes détaillés des médicaments, interactions des ISRS/IRSN, effets indésirables hors troubles sexuels : non traités.
-- Indications AMM par molécule (RCP) : non lues.
+- Indications AMM, rubrique 4.1 des RCP (BDPM, une spécialité par molécule, consultées le 2026-11-17) : escitalopram, paroxétine et venlafaxine LP incluent l'anxiété généralisée, le trouble panique et l'anxiété sociale (paroxétine : aussi l'état de stress post-traumatique ; escitalopram : aussi les TOC) ; sertraline : trouble panique, anxiété sociale, TOC et état de stress post-traumatique, **sans anxiété généralisée** ; buspirone : anxiété réactionnelle et anxiété généralisée ; hydroxyzine : manifestations mineures de l'anxiété chez l'adulte ; étifoxine : manifestations psychosomatiques de l'anxiété ; alprazolam : traitement symptomatique de courte durée, uniquement si les symptômes sont sévères, handicapants ou exposent à une détresse extrême ; agomélatine : épisodes dépressifs majeurs seulement, pas l'anxiété. Prégabaline : page RCP non exploitable, non relue [?].
 - Textes officiels ANSM/EMA sur l'hydroxyzine : non ouverts ; texte en vigueur du kava à confirmer sur Légifrance.
 
 Voir aussi : [Stress chronique et cortisol](stress-chronique-et-cortisol.md) · [Dépression](depression.md).
