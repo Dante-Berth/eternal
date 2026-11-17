@@ -5,7 +5,7 @@ famille: complement
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Coenzyme Q10 (ubiquinone, ubiquinol)
@@ -40,7 +40,7 @@ sources_verifiees: partielle
 - Ubiquinol vs ubiquinone : la supériorité d'absorption alléguée n'a pas été vérifiée ici [?].
 
 ## Formes disponibles et statut
-- Gélules d'ubiquinone ou d'ubiquinol (complément alimentaire). Statut réglementaire en France, plafonds éventuels, allégations autorisées : non consultés [?]. AMA : non recherché [?].
+- Gélules d'ubiquinone ou d'ubiquinol (complément alimentaire). Statut réglementaire en France, plafonds éventuels, allégations autorisées : non consultés [?]. AMA : la coenzyme Q10 (ubiquinone, ubiquinol) ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Méta-analyse fatigue : un seul événement digestif chez 602 participants traités (PMID 36091835) [A] ; durée des essais généralement courte, donc pas de données de sécurité à long terme [?].
