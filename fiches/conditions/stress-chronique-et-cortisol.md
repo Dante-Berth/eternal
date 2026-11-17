@@ -4,7 +4,7 @@ type: condition
 cibles: [sante-mentale]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Stress chronique et cortisol : comment le réduire
@@ -86,6 +86,8 @@ Ce sont des pistes à discuter, pas des prescriptions.
 - Confondre cortisol qui baisse et vie qui va mieux : les deux ne vont pas toujours ensemble (PMID 41987765, 40746175).
 - Associer plusieurs « adaptogènes » avec un sédatif ou un antihypertenseur sans avis médical.
 - Chercher un seuil « normal » unique : le cortisol varie au long de la journée (pic au réveil, creux nocturne), et aucun seuil grand public n'est validé pour la santé ; le cortisol salivaire baisse au fil de la journée et dépend de l'âge, du sexe et de la saison ; des plages de référence existent (18 698 personnes, 104 623 échantillons, 15 études de terrain) mais l'essentiel de la variance est entre personnes et entre études [B, méta-jeu de données observationnel] (PMID 27448524).
+
+**Statut AMA (liste 2026, copie du PDF lue le 2026-11-17, wada-ama.org inaccessible à l'outil)** : les glucocorticoïdes (dont l'hydrocortisone) sont en S9, interdits en compétition par voie injectable, orale (y compris sublinguale) ou rectale. Rhodiola, ashwagandha et phosphatidylsérine ne figurent pas dans le texte de la liste ; cela ne garantit pas le contenu réel d'un complément.
 
 ## Mythes marketing démontés
 - **« Cortisol élevé = ventre qui grossit, visage gonflé (cortisol face) »** : les signes du syndrome de Cushing (visage lunaire, graisse du tronc, vergetures violacées, faiblesse musculaire, tension, diabète) sont rares et s'évaluent par des tests précis (PMID 18334580, 32133504). Le stress ordinaire n'est pas démontré comme cause du tour de taille : la corrélation cortisol de cheveu et maladies est transversale, sans causalité [A, transversal] (PMID 37926862).

@@ -5,7 +5,7 @@ famille: complement
 cibles: [sante-mentale]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 actif_principal: "Ashwagandha (extrait de racine KSM-66)"
 concentration: "5 % de withanolides ; mg d'extrait par gélule non indiqués"
@@ -26,7 +26,7 @@ Extrait standardisé connu (KSM-66) à 17,99 € les 60 gélules, mais la fiche 
 Composition et prix : Redcare Pharmacie (redcare-pharmacie.fr), consulté le 2026-10-12. Excipients : non listés sur la page [?]. Analyse indépendante : aucune trouvée [?]. Les essais utilisent des extraits de différentes origines, pas tous le KSM-66 : le lien entre ce produit précis et les résultats cités n'est pas établi [?].
 
 ## Statut réglementaire
-Complément alimentaire. Évaluation de l'ANSES, avril 2024 (saisine 2021-SA-0077), reprise dans la [fiche ashwagandha](../actifs/ashwagandha.md) : abstention recommandée en cas de maladie de la thyroïde, du foie ou du cœur, d'hyperandrogénie, de grossesse, d'allaitement, avant 18 ans et sous sédatif ; dose sans risque non déterminable. Page ANSES et arrêté sur les plantes : non rouverts pour cette fiche [?]. AMA : non recherché [?].
+Complément alimentaire. Évaluation de l'ANSES, avril 2024 (saisine 2021-SA-0077), reprise dans la [fiche ashwagandha](../actifs/ashwagandha.md) : abstention recommandée en cas de maladie de la thyroïde, du foie ou du cœur, d'hyperandrogénie, de grossesse, d'allaitement, avant 18 ans et sous sédatif ; dose sans risque non déterminable. Page ANSES et arrêté sur les plantes : non rouverts pour cette fiche [?]. AMA : l'ashwagandha ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Ce que dit la marque vs ce que disent les études
 | La marque / le vendeur dit | Les études |

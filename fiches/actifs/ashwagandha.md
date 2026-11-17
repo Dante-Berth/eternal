@@ -5,7 +5,7 @@ famille: complement
 cibles: [sante-mentale]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-07
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Ashwagandha (Withania somnifera)
@@ -44,7 +44,7 @@ Financement : de nombreux ECR testent des extraits de marque (KSM-66, Sensoril, 
 - **Recommandation de l'ANSES** : « compte tenu des suspicions d'effets indésirables sur la thyroïde, le foie, le cœur, le système nerveux central, la fertilité et le développement fœtal, l'Anses recommande aux personnes présentant des pathologies thyroïdiennes, hépatiques, cardiaques, une hyperandrogénie ainsi que les femmes enceintes et les personnes sous traitement sédatif ou ayant une action dépressive sur le système nerveux central, de s'abstenir de consommer des compléments alimentaires contenant Withania somnifera ». Par précaution, la recommandation s'étend aux femmes allaitantes et aux moins de 18 ans (même avis).
 - **Autres pays** : l'ANSES rejoint les rapports de l'Allemagne (2012), du Danemark (2020) et des Pays-Bas (2024) (même avis). Mesures d'interdiction éventuelles dans ces pays : non vérifiées ici [?].
 - **Nutrivigilance** : 8 signalements d'effets indésirables reçus par l'ANSES de 2009 à septembre 2023, dont 6 analysés (même avis).
-- **AMA** : non concernée à notre connaissance ; liste 2026 non consultée [?].
+- **AMA** : l'ashwagandha (Withania) ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - **Foie** : revue de 2026, 13 publications, 25 patients : atteinte surtout cholestatique (jaunisse, démangeaisons) après quelques semaines d'usage ; guérison en quelques semaines à mois le plus souvent ; une greffe de foie et 3 décès chez des patients déjà cirrhotiques [B, séries de cas] (PMID 42367407). Série indienne : 8 cas avec un produit à ingrédient unique, sans contaminant retrouvé à l'analyse (PMID 37756041) ; série islandaise et américaine : 5 cas, analyses chimiques sans autre toxique (PMID 31991029) [B]. Ce n'est donc pas qu'un problème de produit frelaté.
