@@ -5,7 +5,7 @@ famille: medicament
 cibles: [muscle-os, prevention]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-11-15
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Bisphosphonates et dénosumab (ostéoporose)
@@ -31,7 +31,7 @@ sources_verifiees: partielle
 
 ## Formes disponibles et statut
 - France : alendronate, rizédronate et Aclasta en liste I ; Aclasta avec surveillance particulière (CIS_CPD_bdpm, consulté le 2026-11-15). Prolia : non relevé. Remboursement : non consulté.
-- AMA : non concerné (non vérifié).
+- AMA : aucun bisphosphonate ni le dénosumab ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Fracture atypique du fémur et ostéonécrose de la mâchoire, rares et liées à la durée (PMID 36592455) [A]. Soins dentaires, calcium, vitamine D, fonction rénale : voir [vitamine D](vitamine-d.md), [calcium](calcium.md) ; modalités non traitées ici.
