@@ -5,7 +5,7 @@ famille: medicament
 cibles: [prevention, muscle-os, cerveau]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Inhibiteurs de la pompe à protons (IPP)
@@ -56,7 +56,7 @@ Dose de l'ECR de sécurité : pantoprazole 40 mg/jour (PMID 31152740). Doses d'A
 
 ## Formes disponibles et statut
 - France/UE : médicaments. Selon l'ANSM (page « bon usage des IPP », publiée le 21/09/2026, mise à jour le 29/09/2026, consultée le 2026-11-06) : certains IPP (oméprazole, ésoméprazole) sont disponibles sans ordonnance, réservés à l'adulte, 14 jours maximum ; sur ordonnance, 4 semaines en traitement initial ; indications citées : brûlures d'estomac, RGO, ulcères, Zollinger-Ellison. Statut par molécule dans la BDPM (pantoprazole, lansoprazole, rabéprazole) : non consulté [?].
-- Statut AMA : recherche du 2026-11-06 sans mention des IPP dans la liste 2026 ; liste PDF non lue en entier [?].
+- Statut AMA : aucun inhibiteur de la pompe à protons (oméprazole, ésoméprazole…) ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Effets rapportés : voir tableau de risques ci-dessus ; infections entériques et C. difficile en premier lieu.
