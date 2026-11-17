@@ -5,7 +5,7 @@ famille: medicament
 cibles: [coeur-metabolisme, prevention]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-11-15
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Colchicine à faible dose (prévention cardiovasculaire secondaire)
@@ -31,7 +31,7 @@ sources_verifiees: partielle
 
 ## Formes disponibles et statut
 - France : Colchicine Opocalcium 1 mg et Colchimax sont inscrits en liste I (CIS_CPD_bdpm, consulté le 2026-11-15). L'indication AMM cardiovasculaire n'a pas été lue : usage cardiovasculaire à considérer comme non vérifié.
-- AMA : non consulté.
+- AMA : la colchicine ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Revue de 2024 : surveiller les interactions médicamenteuses, la fonction rénale et hépatique, et prévenir des troubles digestifs [B, revue narrative] (PMID 38511324).

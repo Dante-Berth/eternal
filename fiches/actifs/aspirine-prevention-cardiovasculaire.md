@@ -5,7 +5,7 @@ famille: medicament
 cibles: [coeur-metabolisme, prevention]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-15
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Aspirine faible dose (prévention cardiovasculaire)
@@ -32,7 +32,7 @@ sources_verifiees: partielle
 
 ## Formes disponibles et statut
 - France : Aspirine Protect 100 mg figure à la BDPM sans mention de liste dans CIS_CPD_bdpm (consulté le 2026-11-15) ; autres présentations (ex. Kardégic) : statut non relevé.
-- AMA : non consulté.
+- AMA : l'aspirine (acide acétylsalicylique) ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Saignements majeurs (digestifs, intracrâniens) augmentés : HR 1,43 [A] (PMID 30667501), 1,38 en ASPREE (PMID 30221597). Facteurs de risque hémorragique, interactions (AINS, anticoagulants, ISRS), grossesse : non recherchés ici.
