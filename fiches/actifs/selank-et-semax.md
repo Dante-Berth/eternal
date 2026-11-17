@@ -5,7 +5,7 @@ famille: peptide
 cibles: [cerveau, sante-mentale]
 preuve_globale: B
 statut_fr: non_autorise
-derniere_maj: 2026-10-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Selank et Semax (peptides « nootropiques » russes)
@@ -35,7 +35,7 @@ Sans objet (règle 7 : pas de posologie). Formes vendues en ligne, teneur réell
 
 ## Formes disponibles et statut
 - Autorisation en Russie sous forme de gouttes nasales ou d'injection : annoncée dans la littérature russe, non vérifiée par une source officielle [?]. Aucune autorisation en France ou dans l'UE trouvée ; ANSM, BDPM, EMA : non consultées pour ces molécules [?]. La page ANSM sur les « peptides » vendus en ligne (2026-08-31, consultée le 2026-10-11) ne cite pas Selank ni Semax.
-- AMA : non recherché [?].
+- AMA : ni Selank ni Semax ne figurent dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Effets indésirables des essais russes : non extraits des résumés lus ; seul l'essai combiné rapporte moins d'effets de la benzodiazépine avec le Selank (PMID 26356395). Sécurité à long terme, interactions, grossesse : aucune donnée trouvée [?].

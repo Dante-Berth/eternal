@@ -5,7 +5,7 @@ famille: peptide
 cibles: [prevention, longevite]
 preuve_globale: A
 statut_fr: non_autorise
-derniere_maj: 2026-10-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Thymosine alpha-1 (thymalfasine, Zadaxin)
@@ -36,7 +36,7 @@ Sans objet (règle 7 : pas de posologie). Contenu réel des flacons du marché g
 ## Formes disponibles et statut
 - Médicament Zadaxin (thymalfasine) : autorisé dans plusieurs pays hors UE selon des sources secondaires (hépatite B, surtout Asie et Amérique latine) ; aucune autorisation centralisée de l'EMA ni de la FDA trouvée dans les sources lues (pages commerciales et d'information, non officielles) [?]. Base ANSM / BDPM / EMA : non consultée directement [?].
 - La page ANSM sur les « peptides » vendus en ligne (mise à jour le 2026-08-31, consultée le 2026-10-11, voir [mélanotan](melanotan-et-bremelanotide.md)) ne cite pas la thymosine alpha-1 nommément.
-- AMA : non recherché [?].
+- AMA : la thymosine alpha-1 n'est pas nommée dans la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17) ; seule la thymosine-β4 et ses dérivés (TB-500) le sont, en S2, interdits en permanence. Ne pas confondre les deux peptides.
 
 ## Sécurité, interactions, incompatibilités
 - Dans le TESTS, aucun critère de sécurité ne diffère entre Tα1 et placebo (PMID 39814420). Dans la revue Cochrane en cancérologie, la tolérance est jugée bonne (PMID 21328265). Ces données concernent des patients hospitalisés ou en traitement sous surveillance, non l'usage auto-administré.

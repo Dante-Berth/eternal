@@ -5,7 +5,7 @@ famille: peptide
 cibles: [prevention]
 preuve_globale: B
 statut_fr: non_autorise
-derniere_maj: 2026-10-29
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Cibinetide (ARA-290), « réparateur de nerfs » sans effet sur les globules rouges
@@ -34,7 +34,7 @@ Agoniste du récepteur hétéromérique EPOR/CD131, voie anti-inflammatoire et c
 
 ## Formes disponibles et statut
 - **France/UE** : aucune occurrence « cibinetide » dans CIS_COMPO_bdpm (téléchargé le 2026-10-29). Molécule expérimentale, non autorisée.
-- **AMA** : non vérifiée pour cette fiche [?]. Dérivé de l'EPO : se renseigner avant toute compétition.
+- **AMA** : ni le cibinétide ni l'ARA-290 ne sont nommés dans la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17) ; les agonistes du récepteur de l'érythropoïétine sont interdits en S2.1.1, mais l'appartenance d'un peptide non érythropoïétique à cette classe n'est pas tranchée [?]. Dérivé de l'EPO : se renseigner avant toute compétition.
 
 ## Sécurité, interactions, incompatibilités
 Sécurité humaine : non extraite du résumé de l'essai [?]. Aucune donnée sur l'usage chronique ou hors indication.
