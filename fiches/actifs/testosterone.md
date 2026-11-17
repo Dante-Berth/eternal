@@ -5,7 +5,7 @@ famille: medicament
 cibles: [hormones-sexualite, muscle-os, longevite]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-10-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Testostérone (traitement substitutif, « TRT »)
@@ -41,7 +41,7 @@ Sans objet pour une fiche non posologique : prescription individuelle, adaptée 
 
 ## Formes disponibles et statut
 - Médicaments sur ordonnance (liste I) : gels, injectables, undecanoate ; prescription initiale réservée à certaines spécialités (endocrinologie, urologie, diabétologie, gynécologie, nutrition, andrologie) ; injectables Besins et Desma remboursés à 65 %, gels et Nebido sans taux renseigné (BDPM, consulté le 2026-10-08, repris de [baisse de libido et testostérone](../conditions/baisse-libido-homme-et-testosterone.md)).
-- **AMA** : statut dopage de la testostérone mentionné dans la fiche condition ; liste 2026 non revérifiée pour cette fiche [?].
+- **AMA** : la testostérone et ses dérivés sont nommés en S1 (agents anabolisants, « when administered exogenously »), interdits en permanence (liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17)). Un traitement de substitution prescrit ne dispense pas d'une autorisation d'usage à des fins thérapeutiques pour un sportif contrôlé (non détaillé ici).
 - Usage détourné (musculation, « anti-âge ») sans indication : hors AMM ; risques ci-dessous. Pas de conseil de dose.
 
 ## Sécurité, interactions, incompatibilités

@@ -5,7 +5,7 @@ famille: medicament
 cibles: [longevite, hormones-sexualite]
 preuve_globale: B
 statut_fr: mixte
-derniere_maj: 2026-10-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # DHEA (déhydroépiandrostérone, prastérone)
@@ -39,7 +39,7 @@ Les méta-analyses regroupent des doses variées, avec un effet hormonal plus fo
 ## Formes disponibles et statut
 - **DHEA orale en complément** : selon des réponses ministérielles anciennes, la DHEA répond à la définition du médicament et exigerait une AMM, aucune n'ayant été accordée ni demandée à l'époque ; état actuel de cette qualification en France non vérifié sur Légifrance/ANSM (sources de plus de vingt ans) [?]. Le complément vendu librement aux États-Unis n'est pas le même cadre.
 - **Prastérone vaginale** (Intrarosa) : médicament sur liste I selon la BDPM citée dans la fiche [désir sexuel hypoactif de la femme](../conditions/desir-sexuel-hypoactif-femme.md), indication non vérifiée ici [?].
-- **AMA** : la DHEA est un stéroïde anabolisant androgène sur la liste des substances interdites en permanence, d'après une source secondaire non officielle ; liste 2026 non consultée [?].
+- **AMA** : la prastérone (DHEA) est nommée en S1 (agents anabolisants), interdite en permanence (liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17)), de même que les 7-hydroxy-DHEA et 7-céto-DHEA.
 
 ## Sécurité, interactions, incompatibilités
 - Perturbation hormonale : une hausse de testostérone et d'autres androgènes est documentée (PMID 33045358) ; acné, séborrhée, pilosité chez la femme, effets sur l'axe prostatique ou mammaire : non relevés dans les résumés lus [?]. Cancers hormonodépendants (sein, prostate) : contre-indication de principe, à confirmer avec un médecin [?].
