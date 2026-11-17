@@ -5,7 +5,7 @@ famille: medicament
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-11-04
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Inhibiteurs du SGLT2 (empagliflozine, dapagliflozine) hors indication diabète
@@ -38,7 +38,7 @@ Empagliflozine 10 ou 25 mg/j (EMPA-REG OUTCOME) ; dapagliflozine 10 mg/j (DAPA-H
 ## Formes disponibles et statut
 - Comprimés sur ordonnance : indications en France précisées par la BDPM selon la molécule (diabète de type 2, insuffisance cardiaque à fraction d'éjection réduite ou préservée, maladie rénale chronique selon l'AMM de chaque spécialité) — détail par molécule non consulté pour cette fiche [?].
 - Usage hors de ces indications établies (prévention primaire chez le sujet sain, « longévité ») : hors AMM, aucune recommandation officielle trouvée [?].
-- AMA/WADA : non recherché pour cette fiche [?].
+- AMA/WADA : aucun inhibiteur du SGLT2 (gliflozines) ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 - Vente en ligne hors ordonnance : circuit illégitime, risque de produit non conforme.
 
 ## Sécurité, interactions, incompatibilités
@@ -71,7 +71,7 @@ Aucune fiche produit (médicaments sur ordonnance).
 - PMID 31081590 — Fitchett D, « A safety update on sodium glucose co-transporter 2 inhibitors », Diabetes Obes Metab 2019. doi:10.1111/dom.13611
 - PMID 28003053 — revue clinique canadienne, « SGLT2 Inhibitor-associated Diabetic Ketoacidosis », Clin Ther 2016. doi:10.1016/j.clinthera.2016.11.002
 - PMID 39556629 — revue, « Diabetic Ketoacidosis: Evaluation and Treatment », Am Fam Physician 2024.
-- Statut réglementaire (BDPM par molécule, ANSM, liste AMA) : non consultés, à vérifier.
+- Statut réglementaire : dapagliflozine (FORXIGA, XIGDUO), empagliflozine (JARDIANCE, SYNJARDY) et canagliflozine (INVOKANA) commercialisées, en liste I, remboursées à 65 % ; aucune spécialité commercialisée d'ertugliflozine trouvée (BDPM, fichiers CIS, CIS_COMPO, CIS_CPD et CIS_CIP, téléchargés le 2026-11-17) ; ANSM non consultée.
 
 Voir aussi : [metformine](metformine.md), [semaglutide-et-glp1](semaglutide-et-glp1.md).
 
