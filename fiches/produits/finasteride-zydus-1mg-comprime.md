@@ -5,7 +5,7 @@ famille: medicament
 cibles: [cheveux]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 actif_principal: "finastéride"
 concentration: "1 mg par comprimé"
@@ -28,7 +28,7 @@ Voir [finastéride](../actifs/finasteride.md).
 ## Statut réglementaire
 Liste I, sur ordonnance, non remboursable, prix libre ; homme de 18 à 41 ans, alopécie androgénétique débutante ; AMM du 18/07/2023 (BDPM, Finastéride Zydus France 1 mg, consultée le 2026-10-06). Contre-indiqué chez la femme (risque pour un fœtus masculin). Chez la femme, le finastéride 1 mg ne bat pas le placebo [A, faible certitude] (PMID 27225981).
 ANSM : depuis le 16/04/2026, une attestation d'information partagée, cosignée par le médecin et le patient, conditionne toute nouvelle dispensation ; elle est exigée pour les renouvellements depuis le 16/06/2026 ; carte patient dans la boîte (ANSM, consultée le 2026-10-06). Elle couvre troubles psychiatriques (humeur dépressive, dépression, idées suicidaires), troubles sexuels (érection, éjaculation), possible persistance après arrêt, suivi médical.
-AMA : statut à confirmer sur la liste de l'année en cours ; non vérifié ici [?].
+AMA : le finastéride ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Ce que dit la marque vs ce que disent les études
 - Pharmanity et le RCP : résultats en 3 à 6 mois, rechute possible 9 à 12 mois après l'arrêt. Cohérent avec l'effet suspensif décrit dans la fiche actif.

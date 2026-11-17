@@ -5,7 +5,7 @@ famille: medicament
 cibles: [cheveux]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-10-03
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Finastéride
@@ -44,7 +44,7 @@ Inhibiteur de la 5α-réductase de type II : bloque la conversion de la testost�
 | Finastéride 5 mg | Prostate uniquement ; ne pas associer au 1 mg |
 | Cosmétiques | Non autorisé : un « shampooing au finastéride » cosmétique est anormal |
 
-AMA : le finastéride n'apparaît pas dans les communications 2026 consultées (AFLD) ; le texte intégral de la liste 2026 n'a pas pu être ouvert depuis mes outils : statut à confirmer sur la liste 2026 ou medicaments.afld.fr.
+AMA : le finastéride ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 Prix indicatif : génériques 1 mg vendus environ 8 à 27 € la boîte de 28 comprimés selon les pharmacies (pharmanity.com et pages de pharmacies, relevés le 2026-10-03, prix libre), soit environ 9 à 30 €/mois.
 

@@ -4,7 +4,7 @@ type: condition
 cibles: [cheveux]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-03
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Alopécie androgénétique (AGA)
@@ -23,11 +23,11 @@ sources_verifiees: partielle
 ## Traitements classés par niveau de preuve
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
-| [Minoxidil topique 5 %](../actifs/minoxidil.md) | Vasodilatateur/prolongation anagène (mécanisme exact incertain) | [A] classé 1er des monothérapies comparées chez l'homme (densité à 6 mois, 23 études ; PMID 42512824) | Dépend de la formulation (non vérifié) | à vérifier |
-| Minoxidil + finastéride | Association | [A] meilleure association dans le sous-groupe hommes d'une NMA (SUCRA 80 % ; PMID 41041440) | Médicaments | à vérifier |
+| [Minoxidil topique 5 %](../actifs/minoxidil.md) | Vasodilatateur/prolongation anagène (mécanisme exact incertain) | [A] classé 1er des monothérapies comparées chez l'homme (densité à 6 mois, 23 études ; PMID 42512824) | Médicament sans ordonnance : spécialités à 2 % et à 5 % (ALOPEXY, ALOSTIL…) sans liste I ou II, sans remboursement relevé (BDPM, consultée le 2026-11-17) | prix non relevé |
+| Minoxidil + finastéride | Association | [A] meilleure association dans le sous-groupe hommes d'une NMA (SUCRA 80 % ; PMID 41041440) | Minoxidil sans ordonnance, finastéride sur ordonnance (voir lignes voisines) | prix non relevé |
 | Minoxidil + spironolactone / flutamide | Antiandrogènes systémiques | [A, peu d'études] classés en tête pour l'efficacité globale, mais **aucune différence significative de densité** entre les traitements du réseau (PMID 42168420) | Hors AMM | — |
-| [Finastéride](../actifs/finasteride.md) oral 1 mg | Inhibiteur 5α-réductase II | [A] efficacité confirmée en NMA (PMID 41051009) | Sur ordonnance | à vérifier |
-| [Dutastéride](../actifs/dutasteride.md) oral | Inhibiteur 5α-réductase I+II | [A] efficacité confirmée en NMA (PMID 41051009) ; en nombre de cheveux, classé derrière PRP + facteurs de croissance ± minoxidil (PMID 42168420) | Hors AMM pour l'AGA (non vérifié) | — |
+| [Finastéride](../actifs/finasteride.md) oral 1 mg | Inhibiteur 5α-réductase II | [A] efficacité confirmée en NMA (PMID 41051009) | Liste I, plusieurs génériques de finastéride 1 mg commercialisés, sans taux de remboursement ni prix dans la BDPM (consultée le 2026-11-17) | prix non relevé |
+| [Dutastéride](../actifs/dutasteride.md) oral | Inhibiteur 5α-réductase I+II | [A] efficacité confirmée en NMA (PMID 41051009) ; en nombre de cheveux, classé derrière PRP + facteurs de croissance ± minoxidil (PMID 42168420) | Liste I ; spécialités commercialisées (AVODART 0,5 mg, remboursé à 30 %) ; l'indication alopécie n'est pas relue dans le RCP, donc hors AMM pour l'AGA non confirmé (BDPM, 2026-11-17) | — |
 | Dutastéride intralésionnel | Local | [B] revue systématique : densité et épaisseur améliorées, mais études hétérogènes, sans grand essai de qualité (PMID 41367323) | Non autorisé (non vérifié) | — |
 | Minoxidil oral faible dose | Systémique | [A] efficacité confirmée en NMA chez l'homme (PMID 41051009) ; recommandé par le consensus canadien (PMID 40986632) | Hors AMM | — |
 | [LLLT (laser basse intensité)](../actifs/laser-basse-intensite.md) | Photobiomodulation | [A] +18,56 poils/cm² et +10,62 µm vs appareil factice (PMID 42339398) ; ajouté au minoxidil : +6,62 (7 ECR, PMID 40826200) à +11,75 poils/cm² (PMID 42339398) vs minoxidil seul | Dispositif médical/cosmétique | variable |
@@ -38,7 +38,7 @@ sources_verifiees: partielle
 | Compléments alimentaires (réseau) | Variés | [A, essais petits et hétérogènes] NMA de 19 ECR (1658 patients), 16 compléments : Nutrafol, extrait de pomme, tocotriénols, huile de pépins de courge et MK-R7 améliorent la densité vs placebo ; certitude GRADE non donnée dans le résumé ; « essais de qualité nécessaires » (PMID 41561175) | Compléments | — |
 | [Mélatonine](../actifs/melatonine.md), DAP 1 %, procyanidine 1 %, palmier nain, cétirizine 1 % (topiques) | Divers | [B] « bénéfice clinique potentiel » selon une NMA chez l'homme, à confirmer par des essais comparatifs (PMID 42512824) | Cosmétiques / non autorisés | — |
 
-Prix et statuts non vérifiés : à compléter via sources officielles (ANSM, base publique des médicaments).
+Statuts vérifiés dans la BDPM le 2026-11-17 (liste, remboursement) pour minoxidil, finastéride 1 mg et dutastéride ; indications des RCP et prix de vente en pharmacie non relevés.
 
 ## Protocoles
 Pas de protocole détaillé de dosage ici. Orientation :

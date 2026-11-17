@@ -5,7 +5,7 @@ famille: medicament
 cibles: [cheveux]
 preuve_globale: A
 statut_fr: hors_amm
-derniere_maj: 2026-10-03
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Dutastéride
@@ -47,7 +47,7 @@ Inhibiteur sélectif et compétitif des deux isoenzymes (types 1 et 2) de la 5α
 
 ANSM : mesures « idées suicidaires » de septembre 2025 étendues au dutastéride ; pour lui, « l'insuffisance des preuves ne permet pas d'établir une relation directe » avec les idées suicidaires, mais la classe impose de consulter en cas de changement d'humeur (ANSM, information de sécurité du 25/09/2025, consultée le 2026-10-03).
 
-AMA : non cité dans les communications 2026 consultées (AFLD) ; texte intégral de la liste 2026 non ouvert depuis mes outils : à confirmer sur la liste 2026 ou medicaments.afld.fr.
+AMA : le dutastéride ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Sexuels : dysfonction érectile, baisse de libido, troubles de l'éjaculation, gynécomastie, qui « peuvent persister » après l'arrêt (RCP Avodart). En ECR dans l'AGA, effets sexuels 4,1 à 12,0 % sous 0,5 mg vs 4,0 à 5,0 % sous placebo [A] (PMID 42396141) ; pas de différence vs finastéride [A] (PMID 30863034).
