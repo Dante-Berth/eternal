@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os, prevention]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-16
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Vitamine D
@@ -52,7 +52,7 @@ Limite : VITAL a testé 2000 UI/j sur 5,3 ans chez des adultes âgés ; la méta
 - **Médicament** : Uvedose 100 000 UI (colécalciférol, ampoule) : Liste II ; contre-indiqué en cas d'hypercalcémie, hypercalciurie, lithiase calcique ; arrêt si calcémie > 2,65 mmol/l (RCP ANSM mis à jour le 2023-12-21, consulté le 2026-11-11). Zymad 10 000 UI/ml (300 UI/goutte) : non soumis à prescription médicale selon le RCP ANSM (mis à jour le 2023-06-13, consulté le 2026-11-11). Remboursement : non revérifié dans cette fiche (voir fiches produits) [?].
 - Comparaison D2 vs D3, formes en spray : non étudiée ici [?]. Calcifédiol vs D3 : voir tableau (PMID 39385006) ; calcifédiol : Dedrogyl 15 mg/100 ml (5 µg/goutte) est un médicament en Liste II, indiqué notamment dans le traitement de la carence en vitamine D de l'adulte et l'ostéomalacie (copie ANSM du RCP de 2008, consultée le 2026-11-11 ; la BDPM annonce un RCP plus récent, non relu) ; un générique existe (Calcifédiol Desma).
 - Topique, injectable : sans objet dans cette fiche.
-- Dopage : statut AMA non vérifié (liste 2026 inaccessible le 2026-10-06 et le 2026-11-11 : PDF et site wada-ama.org renvoient une réponse vide) [?].
+- Dopage : la vitamine D ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - **Surdosage** : toxicité définie dans des recommandations pédiatriques indiennes (avis de comité, révision 2021) par une 25(OH)D > 100 ng/mL avec hypercalcémie et/ou hypercalciurie (PMID 34969941, population pédiatrique). VITAL (2000 UI/j, 5,3 ans) : aucun excès d'hypercalcémie ni d'autres événements indésirables [B, ECR unique n=25871] (PMID 30415629) ; les méta-analyses d'ECR en trouvent un petit excès (ci-dessous). Au-dessus de la limite de 100 µg/j : pas de bénéfice démontré, risque non quantifié ici [?].

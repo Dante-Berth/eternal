@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os, prevention]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 actif_principal: "Cholécalciférol (vitamine D3) issu de lanoline, dans huile vierge de colza"
 concentration: "1 000 UI (25 µg) par goutte ; environ 335 gouttes par flacon de 15 mL"
@@ -29,7 +29,7 @@ Composition lue sur le site de la marque (nutriandco.com, consulté le 2026-10-0
 ## Statut réglementaire
 - Complément alimentaire : tout complément doit être déclaré à la DGCCRF (décret n° 2006-352, art. 15 ; DGCCRF, bilan des déclarations, résultat de recherche web, document non rouvert, consulté le 2026-10-06). Pas d'AMM.
 - Doses : ANSES, avis saisine n° 2023-SA-0165 du 2024-07-31 : dose journalière maximale proposée en complément pour l'adulte 50 µg (= 2 000 UI) ; limite supérieure de sécurité 100 µg/j (voir [vitamine D](../actifs/vitamine-d.md#concentrations-étudiées-vs-concentrations-vendues), consulté le 2026-10-06 ; arrêté non confirmé modifié [?]). 2 gouttes = 50 µg ; 3 gouttes = 75 µg, au-dessus de la dose proposée.
-- Antidopage : vitamine D non concernée a priori ; liste AMA 2026 non relue [?].
+- Antidopage (AMA) : la vitamine D ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Ce que dit la marque vs ce que disent les études
 | La marque dit | Les études |

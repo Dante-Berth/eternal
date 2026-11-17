@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os, prevention]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 actif_principal: "Cholécalciférol (vitamine D3), 2,5 mg = 100 000 UI par ampoule de 2 mL"
 concentration: "100 000 UI par ampoule (dose unique intermittente)"
@@ -28,7 +28,7 @@ Composition et posologie : BDPM (base-donnees-publique.medicaments.gouv.fr, fich
 - Médicament, **liste II (sur ordonnance)**, remboursable à 65 %, AMM du 22 août 1989, laboratoire Crinex (BDPM, consulté le 2026-10-06).
 - Indication : traitement et prévention de la carence en vitamine D (BDPM, consulté le 2026-10-06).
 - Prix relevé : 1,33 € hors honoraires, 2,35 € honoraires inclus (BDPM via recherche web et fiche, consultés le 2026-10-06). Non vérifié sur le Journal officiel [?].
-- Antidopage : statut AMA non vérifié [?].
+- Antidopage : la vitamine D ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Ce que dit la marque vs ce que disent les études
 | L'étiquette / l'usage courant | Les études |
