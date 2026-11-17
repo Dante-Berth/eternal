@@ -5,7 +5,7 @@ famille: complement
 cibles: [prevention, sante-mentale]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # N-acétylcystéine (NAC)
@@ -40,7 +40,7 @@ Intoxication au paracétamol : antidote médical hospitalier, hors périmètre d
 - Teneurs des compléments du commerce : non relevées [?].
 
 ## Formes disponibles et statut
-- Sachets/comprimés effervescents mucolytiques (médicament), gélules de complément, forme injectable hospitalière. Statut en France par forme (BDPM, plafonds du complément) : non consulté [?]. AMA : non recherché [?].
+- Sachets/comprimés effervescents mucolytiques (médicament), gélules de complément, forme injectable hospitalière. Statut en France par forme (BDPM, plafonds du complément) : non consulté [?]. AMA : la N-acétylcystéine ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Revue de 41 articles sur la NAC à 600-3 000 mg/jour, surtout orale : profil de sécurité similaire aux doses élevées et standard ; symptômes digestifs pas plus fréquents que chez les témoins. **Revue financée par un fabricant, auteurs en conflit d'intérêts déclaré** (PMID 33326056) [B].
