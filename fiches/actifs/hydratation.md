@@ -61,7 +61,7 @@ La rétention d'eau après ingestion dépend du volume, de la densité énergét
 - **« Eau alcaline, hydrogénée, structurée, « super-hydratante » »** : aucune étude cherchée ni trouvée dans cette fiche. [M]
 
 ## Produits notables
-Aucune fiche produit rédigée : prix, composition et statut des solutés et poudres d'électrolytes non relevés.
+- [Solutés de réhydratation orale en sachets : Adiaril et Fanolyte](../produits/solutes-de-rehydratation-orale-adiaril-fanolyte.md) : composition, statut et prix relevés le 2026-11-17. Autres solutés et poudres d'électrolytes : non relevés.
 
 ## Sources
 1. Maughan et al. *Am J Clin Nutr* 2016 — PMID 26702122 — [DOI](https://doi.org/10.3945/ajcn.115.114769)

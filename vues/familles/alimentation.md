@@ -1,6 +1,6 @@
 # Famille : alimentation
 
-Aliment, groupe d'aliments ou régime. 64 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Aliment, groupe d'aliments ou régime. 65 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
 ## Actifs (64)
 
@@ -68,3 +68,7 @@ Aliment, groupe d'aliments ou régime. 64 fiches. Page générée par `python3 s
 - [Viande rouge et viande transformée](../../fiches/actifs/viande-rouge-et-transformee.md) [B] — coeur-metabolisme, prevention
 - [Vitamines : sources alimentaires et absorption](../../fiches/actifs/vitamines-aliments-et-absorption.md) [A] — coeur-metabolisme, longevite
 - [Œufs](../../fiches/actifs/oeufs.md) [A] — coeur-metabolisme, prevention
+
+## Produits (1)
+
+- [Solutés de réhydratation orale en sachets : Adiaril et Fanolyte](../../fiches/produits/solutes-de-rehydratation-orale-adiaril-fanolyte.md) [A] — prevention

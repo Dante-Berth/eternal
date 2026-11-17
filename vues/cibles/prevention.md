@@ -1,6 +1,6 @@
 # Cible : prevention
 
-Dépistage, vaccins, cancers, risques. 170 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Dépistage, vaccins, cancers, risques. 171 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
 ## Conditions (52)
 
@@ -22,9 +22,11 @@ Dépistage, vaccins, cancers, risques. 170 fiches. Page générée par `python3 
 
 **comportement** : [Autophagie (bénéfices et lien avec la longévité)](../../fiches/actifs/autophagie.md) [C] (aussi : longevite, cerveau, muscle-os) · [Exercice nordique (Nordic) pour prévenir les lésions des ischio-jambiers](../../fiches/actifs/nordique-prevention-ischio-jambiers.md) [A] (aussi : muscle-os) · [Hydratation : boissons, aliments, solutés de réhydratation](../../fiches/actifs/hydratation.md) [A] (aussi : cerveau, muscle-os) · [Sauna (finlandais et infrarouge)](../../fiches/actifs/sauna.md) [B] (aussi : coeur-metabolisme, longevite) · [Sédentarité et position assise](../../fiches/actifs/sedentarite-et-position-assise.md) [B] (aussi : coeur-metabolisme, longevite) · [Tai-chi](../../fiches/actifs/tai-chi.md) [A] (aussi : muscle-os)
 
-## Produits (4)
+## Produits (5)
 
 **complement** : [Tardyferon 80 mg (sulfate ferreux)](../../fiches/produits/tardyferon-80-mg.md) [A] · [Uvedose 100 000 UI (vitamine D3, médicament)](../../fiches/produits/uvedose-100000-ui.md) [A] (aussi : muscle-os) · [Vitamine D3 lanoline en gouttes — Nutri&Co](../../fiches/produits/vitamine-d3-nutri-and-co-lanoline.md) [A] (aussi : muscle-os) · [Zymad 10 000 UI/ml, gouttes (vitamine D3, médicament)](../../fiches/produits/zymad-vitamine-d3.md) [A] (aussi : muscle-os)
+
+**alimentation** : [Solutés de réhydratation orale en sachets : Adiaril et Fanolyte](../../fiches/produits/solutes-de-rehydratation-orale-adiaril-fanolyte.md) [A]
 
 ## Protocoles (2)
 
