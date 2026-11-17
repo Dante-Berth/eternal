@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os, coeur-metabolisme]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-11-16
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # L-carnitine (tartrate, acétyl-L-carnitine, propionyl)
@@ -82,7 +82,7 @@ Lecture honnête : effet réel mais petit ; la carnitine ne remplace pas un trai
 | Propionyl-L-carnitine / glycine-propionyl | performance (revue) | peu d'essais isolés |
 
 - **France/UE** : la carnitine est vendue comme complément alimentaire ; le statut exact (liste des substances à but nutritionnel ou physiologique : l'arrêté du 24 juin 2014 ne concerne que les plantes ; la liste relèverait de l'arrêté du 9 mai 2006, d'après une recherche web du 2026-11-11 non confirmée sur Légifrance) n'a pas été consulté (Légifrance en erreur 403 le 2026-11-06) [?]. Médicament : la BDPM (fichiers ouverts CIS, CPD, CIP, consultés le 2026-11-06) liste deux spécialités Alfasigma, Levocarnil 1 g/5 ml injectable (AMM 1988) et Levocarnil 100 mg/ml solution buvable (AMM 1986), toutes deux liste I, prescription hospitalière, remboursées à 65 % (indications non relues).
-- **AMA** : statut non vérifié (PDF de la liste 2026 renvoyé vide par l'outil de lecture le 2026-11-11 ; recherche web sans mention de la carnitine) ; ne pas présumer. Le risque pour un sportif contrôlé reste la contamination du produit : préférer un produit certifié antidopage [?].
+- **AMA** : la carnitine ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17). Le risque pour un sportif contrôlé reste la contamination du produit : préférer un produit certifié antidopage [?].
 
 ## Sécurité, interactions, incompatibilités
 - **TMAO** : la carnitine alimentaire est transformée par le microbiote en TMA, puis en TMAO par le foie, via le γ-butyrobétaïne (PMID 34949826). Dans l'ECR n=27 de femmes ménopausées sous LCLT 1 g/j, le TMAO plasmatique était plus élevé que sous placebo (p<0,001), sans variation de la densité osseuse [B, ECR n=27] (PMID 37533033). Chez des patients PKU, l'excrétion urinaire de TMAO était plus élevée avec la carnitine dans l'alimentation médicale [B] (PMID 29490096).

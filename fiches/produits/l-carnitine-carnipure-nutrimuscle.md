@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os, coeur-metabolisme]
 preuve_globale: B
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 actif_principal: "L-carnitine L-tartrate (Carnipure®)"
 concentration: "2 900 mg de tartrate (1 636 mg de L-carnitine) pour 4 gélules"
@@ -26,7 +26,7 @@ Forme de marque (Carnipure® de Lonza) correctement dosée à 1,6 g de carnitine
 Composition et prix : eu.nutrimuscle.com, consulté le 2026-10-12. Certificats annoncés (analyse, « Sport Protect », conformité AMA des matières premières, halal) : non consultés ; Informed Sport non mentionné [?]. Allergènes : site traitant lait, œuf, céréales, soja, poisson, mollusques, crustacés. Analyse indépendante : aucune trouvée [?].
 
 ## Statut réglementaire
-Complément alimentaire. Statut BDPM/ANSES de la L-carnitine en complément : non vérifié ([l-carnitine](../actifs/l-carnitine.md)). La marque annonce des matières premières conformes à l'AMA (source de marque) ; le statut AMA de la carnitine n'a pas été vérifié sur la liste 2026 [?].
+Complément alimentaire. Statut BDPM/ANSES de la L-carnitine en complément : non vérifié ([l-carnitine](../actifs/l-carnitine.md)). La marque annonce des matières premières conformes à l'AMA (source de marque) ; la carnitine ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Ce que dit la marque vs ce que disent les études
 | La marque dit | Les études |
