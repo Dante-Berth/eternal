@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [coeur-metabolisme, cerveau, longevite]
 preuve_globale: B
 statut_fr: aliment
-derniere_maj: 2026-10-14
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Baies, myrtilles et anthocyanes
@@ -38,7 +38,7 @@ Les polyphénols sont en grande partie transformés par le microbiote ; les mét
 - **Gélules « myrtille »** : teneur en anthocyanes variable ; non vérifiée sur les produits français [?].
 
 ## Formes disponibles et statut
-Aliment (baies fraîches, surgelées, jus, poudres lyophilisées). Extraits de myrtille : compléments alimentaires ; statut et allégations autorisées non consultés [?]. Statut AMA : non concerné (non vérifié).
+Aliment (baies fraîches, surgelées, jus, poudres lyophilisées). Extraits de myrtille : compléments alimentaires ; statut et allégations autorisées non consultés [?]. Statut AMA : les anthocyanes et la myrtille ne figurent pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Pas de signal de sécurité dans les essais lus ; interactions avec les anticoagulants : recherche PubMed ciblée (myrtille/anthocyanes et warfarine ou INR), aucune donnée trouvée [?]. Une revue de 46 ECR sur les jus de fruits autres que le pamplemousse n'a pas relevé d'interaction sévère, hors cas isolés ; jus de myrtille et étanercept classé combinaison favorable (PMID 29703387).

@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [cerveau]
 preuve_globale: B
 statut_fr: aliment
-derniere_maj: 2026-10-03
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Alimentation et cerveau
@@ -48,7 +48,7 @@ Pas de liste « top aliments » : aucun essai ne prouve qu'un aliment précis pr
 Quantités de portions, jeûne, régime cétogène, baies, curcuma, etc. : non étudiés ici [?].
 
 ## Formes disponibles et statut
-Aliments libres. Multivitamines : compléments alimentaires. Statut AMA : non concerné pour ces aliments (non vérifié pour tous les compléments) [?].
+Aliments libres. Multivitamines : compléments alimentaires. AMA : aucun des aliments cités ne figure dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions
 - Alcool : l'association « protectrice » à faible dose est observationnelle, sujette à causalité inversée (anciens buveurs, santé de base) ; aucune base ici pour **commencer** à boire. Dommages hors cerveau non couverts.
