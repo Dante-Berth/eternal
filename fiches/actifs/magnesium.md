@@ -5,7 +5,7 @@ famille: complement
 cibles: [sante-mentale, muscle-os]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-11-11
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Magnésium
@@ -44,7 +44,7 @@ Cofacteur d'enzymes impliquées dans l'énergie, la contraction musculaire et l'
 ## Formes disponibles et statut
 - **Complément alimentaire** oral : statut ci-dessus ; les formes de magnésium autorisées en France relèvent de l'annexe II de l'arrêté du 9 mai 2006, dont le texte n'a pas pu être lu (Légifrance, 2026-11-11) [?].
 - **Médicament** : MAG 2 100 mg, comprimé (carbonate de magnésium, 100 mg de magnésium élément) : médicament **non soumis à prescription**, non remboursable, indiqué pour des symptômes pouvant évoquer un déficit en magnésium (nervosité, anxiété légère, fatigue, troubles mineurs du sommeil, crampes, fourmillements) ; contre-indiqué en cas d'insuffisance rénale sévère (clairance < 30 mL/min) (BDPM, consulté le 2026-11-11). Seule cette spécialité a été relue ; les autres (par ex. associations magnésium-B6) ne l'ont pas été.
-- AMA : statut non vérifié (wada-ama.org renvoie une page vide, tentatives du 2026-10-06 et du 2026-11-11) [?].
+- AMA : le magnésium ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - **Effets digestifs** : diarrhée chez 11 % (10 % sous placebo) à 37 % (14 % sous placebo) selon les essais ; plus d'effets mineurs sous magnésium (RR 1,51, IC 0,98-2,33, faible certitude) (PMID 32956536). Effets majeurs non différents du placebo.

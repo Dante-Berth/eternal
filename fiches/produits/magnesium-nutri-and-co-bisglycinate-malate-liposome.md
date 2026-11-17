@@ -5,7 +5,7 @@ famille: complement
 cibles: [sante-mentale, muscle-os]
 preuve_globale: B
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 actif_principal: "Magnésium (microcapsules Magshape, malate, bisglycinate TRAACS) + vitamine B6"
 concentration: "300 mg de magnésium élémentaire pour 3 gélules (200 mg pour 2) ; B6 2 mg pour 3 gélules"
@@ -29,7 +29,7 @@ Un mélange de trois formes de magnésium vendu pour l'absorption, dont la seule
 Composition et dose : site de la marque (nutriandco.com) et Parapharmacie Lafayette, consultés le 2026-10-06. Les mg de chaque forme ne s'additionnent pas pour donner 300 mg élémentaires ; teneur exacte en Mg de chaque forme non communiquée [?].
 
 ## Statut réglementaire
-Complément alimentaire (déclaration DGCCRF, décret n° 2006-352 ; consulté le 2026-10-06 via recherche web). ANSES (avis saisine n° 2023-SA-0165, 2024-07-31, consulté le 2026-10-06) : limite supérieure de sécurité 250 mg/j de magnésium issu de compléments ; dose maximale proposée en complément pour l'adulte 360 mg. 3 gélules = 300 mg : au-dessus de la limite, sous la dose proposée. AMA : non vérifié [?].
+Complément alimentaire (déclaration DGCCRF, décret n° 2006-352 ; consulté le 2026-10-06 via recherche web). ANSES (avis saisine n° 2023-SA-0165, 2024-07-31, consulté le 2026-10-06) : limite supérieure de sécurité 250 mg/j de magnésium issu de compléments ; dose maximale proposée en complément pour l'adulte 360 mg. 3 gélules = 300 mg : au-dessus de la limite, sous la dose proposée. AMA : le magnésium ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Ce que dit la marque vs ce que disent les études
 | La marque dit | Les études |

@@ -5,7 +5,7 @@ famille: complement
 cibles: [coeur-metabolisme, muscle-os]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 actif_principal: "Taurine"
 concentration: "5 600 mg par portion de 8 gélules (≈ 700 mg/gélule, non déclaré par gélule)"
@@ -26,7 +26,7 @@ Taurine pure, un seul ingrédient, à environ 0,12 € le gramme (9,95 € les 1
 Composition et prix : eu.nutrimuscle.com, consulté le 2026-10-12. Taurine de synthèse ou de fermentation : non précisé [?]. Certificats annoncés (analyse, OGM, pullulan conforme AMA, halal, site « Sport Protect ») : documents non consultés ; test indépendant de type Informed Sport non mentionné [?]. Allergènes : produit dans un site traitant lait, œuf, céréales, soja, poisson, mollusques, crustacés.
 
 ## Statut réglementaire
-Complément alimentaire ; l'acide aminé n'est pas un médicament. Évaluation EFSA 2009 sur les boissons énergisantes (NOAEL 1 000 mg/kg/j) et statut Novel Food non vérifié : voir [taurine](../actifs/taurine.md). La marque annonce des matières premières « conformes AMA » (source de marque, non vérifiée) ; la taurine n'est pas à ma connaissance sur la liste AMA, non revérifié pour 2026 [?].
+Complément alimentaire ; l'acide aminé n'est pas un médicament. Évaluation EFSA 2009 sur les boissons énergisantes (NOAEL 1 000 mg/kg/j, EFSA Journal 2009;935, doi 10.2903/j.efsa.2009.935, relayée par des résumés ; texte intégral non lu) ; statut Novel Food non vérifié : voir [taurine](../actifs/taurine.md). La marque annonce des matières premières « conformes AMA » (source de marque, non vérifiée) ; la taurine ne figure pas dans le texte de la liste AMA 2026 (aucune occurrence du mot, copie du PDF lue le 2026-11-17), ce qui ne garantit pas le contenu réel d'un complément.
 
 ## Ce que dit la marque vs ce que disent les études
 | La marque dit | Les études |
