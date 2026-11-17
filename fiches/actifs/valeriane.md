@@ -5,7 +5,7 @@ famille: complement
 cibles: [sante-mentale, cerveau]
 preuve_globale: B
 statut_fr: mixte
-derniere_maj: 2026-11-15
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Valériane
@@ -28,7 +28,7 @@ sources_verifiees: partielle
 - Doses et extraits : très variables (PMID 17145239) ; non précisés ici.
 
 ## Formes disponibles et statut
-- France : statut AMM ou complément non consulté pour cette fiche. AMA : non concerné (non vérifié).
+- France : statut AMM ou complément non consulté pour cette fiche. AMA : la valériane ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Sans effet secondaire apparent dans les essais lus (PMID 17145239) mais qualité faible ; interactions avec sédatifs et alcool, foie, grossesse : aucune revue retrouvée (recherche PubMed du 2026-11-15) [?].

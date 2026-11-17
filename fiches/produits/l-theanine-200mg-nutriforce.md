@@ -5,7 +5,7 @@ famille: complement
 cibles: [cerveau, sante-mentale]
 preuve_globale: B
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 actif_principal: "L-théanine"
 concentration: "200 mg par gélule (60 gélules)"
@@ -26,7 +26,7 @@ Dose de 200 mg par gélule identique à celle testée en essai (bénéfice modes
 Composition et prix : nutriforce.fr, consulté le 2026-10-06. Forme (L-théanine de synthèse ou fermentation, marque type Suntheanine) non indiquée [?]. Analyse indépendante : aucune trouvée [?].
 
 ## Statut réglementaire
-Complément alimentaire (déclaration DGCCRF, décret n° 2006-352 ; consulté le 2026-10-06 via recherche web, source primaire non rouverte [?]). Non concerné par l'AMA à ma connaissance de la liste 2026, non revérifié [?]. Pas d'allégation de santé UE autorisée pour la L-théanine : les allégations de la marque sont du marketing [M].
+Complément alimentaire (déclaration DGCCRF, décret n° 2006-352 ; consulté le 2026-10-06 via recherche web, source primaire non rouverte [?]). AMA : la théanine ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17). Pas d'allégation de santé UE autorisée pour la L-théanine : les allégations de la marque sont du marketing [M].
 
 ## Ce que dit la marque vs ce que disent les études
 | La marque dit | Les études |

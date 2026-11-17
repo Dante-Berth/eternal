@@ -5,7 +5,7 @@ famille: complement
 cibles: [cerveau, sante-mentale]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-11-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # L-théanine
@@ -58,7 +58,7 @@ Force, endurance : aucun ECR de théanine seule trouvé (PubMed, 2026-11-11). Se
 - Gélules, comprimés, poudre, boissons « focus » associées à la caféine.
 - **France/UE** : l'arrêté du 26 septembre 2016, annexe I (Légifrance, consulté le 2026-10-06) ne cite pas la théanine dans le tableau des substances restreintes (caféine, carnitine, créatine, lycopène) ; les autres substances à but nutritionnel ou physiologique sont admises si elles ne relèvent pas des nouveaux aliments (règlement de 1997) et déclarées à la DGCCRF. Statut exact de la théanine (substance admise, ou nouvel aliment) : [?] la table SBNP de la DGCCRF est inaccessible (403) et le PDF ANSES NUT2023-SA-0216 n'est pas lisible ; recherche du 2026-11-11.
 - Allégations de santé UE : l'avis EFSA 2011 (EFSA Journal 9(6):2238, doi:10.2903/j.efsa.2011.2238) a jugé la cognition non démontrée (les trois études humaines exploitables ne montrent pas d'effet) et le stress non étayé (aucune référence fournie) ; un avis EFSA 2018 sur le thé noir conclut que l'effet sur l'attention s'explique par la caféine. Conclusions sur le sommeil et la douleur menstruelle de l'avis 2011 non lues, et registre UE des allégations non consulté : [?].
-- **AMA** : la théanine n'est pas une substance dopante connue ; liste 2026 non vérifiée [?] : wada-ama.org renvoie une page de vérification anti-robot (recherche du 2026-11-11) ; les copies tierces du PDF ne sont pas officielles et n'ont pas été utilisées.
+- **AMA** : la théanine ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Bonne tolérance dans les essais cités ; les revues parlent de produit « fiable » même à fortes doses alimentaires, sans preuve clinique de long terme [B] (doi:10.1080/10408398.2015.1016141).
