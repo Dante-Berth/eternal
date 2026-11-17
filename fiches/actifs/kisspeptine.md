@@ -5,7 +5,7 @@ famille: peptide
 cibles: [hormones-sexualite]
 preuve_globale: B
 statut_fr: non_autorise
-derniere_maj: 2026-10-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Kisspeptine (kisspeptine-10)
@@ -33,7 +33,7 @@ Sans objet (règle 7 : pas de posologie). Contenu réel des flacons vendus en li
 
 ## Formes disponibles et statut
 - Aucun médicament à base de kisspeptine autorisé en France trouvé ; ANSM, BDPM, EMA : non consultées [?].
-- **AMA** : kisspeptine-10 sur la liste des substances interdites depuis 2024 d'après la publication de Gand (Colpaert et al., 2024) ; liste 2026 non revérifiée [?].
+- **AMA** : la kisspeptine et ses analogues agonistes sont nommés dans la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17) en S2.2.1 « peptides stimulant la testostérone chez l'homme » (interdits en permanence, à ce titre pour les hommes).
 - La page ANSM sur les « peptides » vendus en ligne (2026-08-31, consultée le 2026-10-11) ne cite pas la kisspeptine nommément.
 
 ## Sécurité, interactions, incompatibilités

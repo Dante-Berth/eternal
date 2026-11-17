@@ -5,7 +5,7 @@ famille: peptide
 cibles: [longevite, muscle-os]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # MOTS-c et SS-31 (élamipretide) : peptides « mitochondriaux »
@@ -36,7 +36,7 @@ Sans objet (règle 7 : pas de posologie). Le contenu réel des flacons « SS-31 
 ## Formes disponibles et statut
 - **Élamipretide (Forzinity)** : médicament à autorisation accélérée aux États-Unis depuis septembre 2025 pour le syndrome de Barth (PMID 41335372). Statut dans l'UE et en France : non consulté (EMA, ANSM, BDPM) [?].
 - **MOTS-c, et SS-31 vendu en ligne** : non autorisés comme produits de santé pour l'usage « anti-âge » ou « performance ». La page ANSM sur les « peptides » vendus en ligne (2026-08-31, consultée le 2026-10-11) ne les cite pas nommément.
-- AMA : classification 2026 non vérifiée ; la revue de médecine du sport (PMID 41966639) discute le statut réglementaire de ces peptides, non relu en détail [?].
+- AMA : **MOTS-c est nommé** parmi les activateurs de l'AMPK en S4.4.1 (modulateurs métaboliques), interdit en permanence ; le SS-31 (élamipretide) n'est pas nommé dans la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17) (S0 selon son statut d'approbation, non vérifié [?]).
 
 ## Sécurité, interactions, incompatibilités
 - Élamipretide : bien toléré dans MMPOWER-3 (effets surtout légers à modérés) et en extension de Barth, où les réactions au point d'injection sont les plus fréquentes (PMID 37268435 [A] ; PMID 38602181 [B]) ; données chez le sujet sain : aucune.

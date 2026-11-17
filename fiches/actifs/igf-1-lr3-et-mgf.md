@@ -5,7 +5,7 @@ famille: peptide
 cibles: [muscle-os]
 preuve_globale: C
 statut_fr: non_autorise
-derniere_maj: 2026-10-29
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # IGF-1 LR3 et MGF / PEG-MGF, vendus pour « gagner du muscle sans hormone de croissance »
@@ -33,7 +33,7 @@ IGF-1 : active PI3K/Akt/mTOR, donc la synthèse protéique et la prolifération 
 
 ## Formes disponibles et statut
 - **IGF-1 recombinant (mécasermine)** : présent dans CIS_COMPO_bdpm (1 occurrence, téléchargé le 2026-10-29), indication de déficit primaire sévère en IGF-1 ; usage hors de ce cadre = détournement. Détail RCP non relu [?].
-- **IGF-1 LR3, MGF, PEG-MGF** : aucune occurrence dans CIS_COMPO_bdpm (2026-10-29) ; substances non autorisées (règle 7). Statut AMA non vérifié ici ; les facteurs de croissance et leurs analogues sont visés par la classe S2 de la liste AMA, à confirmer sur la liste de l'année [?].
+- **IGF-1 LR3, MGF, PEG-MGF** : aucune occurrence dans CIS_COMPO_bdpm (2026-10-29) ; substances non autorisées (règle 7). Statut AMA : l'IGF-1 (mécasermine) et ses analogues sont nommés en S2, et le MGF (« mechano growth factor ») figure dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17) : interdits en permanence.
 
 ## Sécurité, interactions, incompatibilités
 Aucune donnée de sécurité humaine pour ces produits [?]. Marché gris : sous-dosage, mauvaise molécule, contamination, endotoxines (voir [KPV](kpv.md) pour la source ANSM).
