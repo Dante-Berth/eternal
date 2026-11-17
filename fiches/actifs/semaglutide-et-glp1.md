@@ -5,7 +5,7 @@ famille: medicament
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-10-07
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Sémaglutide, tirzépatide et agonistes du GLP-1
@@ -49,7 +49,7 @@ Les deux essais d'obésité et l'essai SELECT sont financés par les fabricants 
 - **Ozempic (sémaglutide)** : indiqué dans le diabète de type 2 ; l'ANSM rappelle qu'il est « à utiliser uniquement dans le traitement du diabète de type 2 » (ANSM, actualité « Ozempic (sémaglutide) : un médicament à utiliser uniquement dans le traitement du diabète de type 2 », date non relevée, consultée le 2026-10-07).
 - **Vente en ligne** : illégale en France pour un médicament sur prescription. L'ANSM a signalé une dizaine de sites, saisi le procureur et analyse des produits vendus en ligne (patchs notamment) ; elle rappelle que ces médicaments « ne doivent pas être utilisés à des fins esthétiques pour perdre du poids en dehors des situations d'obésité » (ANSM, « Lutte contre la vente et la publicité illégale de médicaments aGLP-1 », 2025-09-11, mise à jour 2025-11-18, consultée le 2026-10-07).
 - **Faux stylos** : l'EMA a signalé des stylos Ozempic 1 mg falsifiés chez des grossistes de l'UE et du Royaume-Uni (ANSM, information de sécurité « L'EMA alerte sur la circulation de stylos Ozempic falsifiés », date non relevée, consultée le 2026-10-07).
-- **AMA** : les agonistes du GLP-1 ne figurent pas sur la liste des interdictions à notre connaissance ; liste 2026 non consultée pour cette fiche [?].
+- **AMA** : aucun agoniste du GLP-1 (sémaglutide, GLP-1) ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - **Digestif** : nausées et diarrhées fréquentes, surtout pendant l'augmentation des doses (PMID 33567185, 35658024) [B]. Dans 21 ECR : troubles gastro-intestinaux +63 %, **troubles de la vésicule biliaire +26 %** ; pas de différence pour la pancréatite ni les cancers (PMID 40892610) [A].

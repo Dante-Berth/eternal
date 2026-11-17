@@ -5,7 +5,7 @@ famille: peptide
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: non_autorise
-derniere_maj: 2026-10-07
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Rétatrutide (LY3437943), vendu hors autorisation
@@ -39,7 +39,7 @@ Sans objet (règle 7 : pas de posologie, de reconstitution ni d'injection). Les 
 - **France, ANSM** : « Parmi les produits proposés sans autorisation des autorités sanitaires, on trouve par exemple le rétatrutide » ; l'ANSM « a reçu récemment plusieurs signalements après l'utilisation de peptides frauduleux, notamment le rétatrutide. Certaines personnes ont présenté de graves problèmes de santé et ont dû être hospitalisées ». Effets listés : troubles digestifs, déshydratation, malaise, atteinte du foie visible au bilan sanguin, sensations anormales au toucher, infection au point d'injection, allergie grave (ANSM, « “Peptides” vendus en ligne : ne les utilisez pas, ils peuvent être dangereux », 2026-07-02, mise à jour 2026-08-31, consultée le 2026-10-07).
 - **France, vente en ligne de médicaments sur prescription** : illégale (ANSM, « Lutte contre la vente et la publicité illégale de médicaments aGLP-1 », 2025-09-11, mise à jour 2025-11-18, consultée le 2026-10-07).
 - **UE** : aucune autorisation de mise sur le marché connue ; base EMA non consultée pour cette fiche [?].
-- **AMA** : non vérifié sur la liste 2026 [?]. Une substance sans autorisation pour usage humain relève en principe de la section S0 (substances non approuvées) : à confirmer sur la liste de l'année avant toute compétition.
+- **AMA** : retatrutide non nommé dans la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17). La classe S0 interdit en permanence toute substance non traitée ailleurs dans la liste et sans approbation actuelle d'une autorité de régulation pour l'usage thérapeutique humain (médicaments en développement inclus) ; le retatrutide, sans autorisation de mise sur le marché d'après cette fiche, relèverait de S0 par sa définition (déduction, pas une mention explicite).
 
 ## Sécurité, interactions, incompatibilités
 Dans les essais (produit pharmaceutique contrôlé, surveillance médicale) :
