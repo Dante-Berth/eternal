@@ -5,7 +5,7 @@ famille: medicament
 cibles: [cheveux]
 preuve_globale: B
 statut_fr: hors_amm
-derniere_maj: 2026-10-13
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Spironolactone (alopécie androgénétique féminine)
@@ -49,7 +49,7 @@ Lecture : la spironolactone est un traitement plausible et très utilisé, mais 
 | Compléments ou cosmétiques « spironolactone » | Non applicable : substance médicamenteuse, pas un ingrédient de complément |
 
 - Remboursement : 65 % dans les indications listées par la BDPM (cardiovasculaires) ; l'alopécie n'y figure pas. Aldactone 25 mg, boîte de 30 : 3,63 € hors honoraire, 4,65 € honoraire compris (BDPM, consultée le 2026-10-13) ; prix de la boîte, pas du traitement mensuel, qui dépend de la dose prescrite.
-- AMA : la classe S5 (diurétiques et agents masquants) de la liste AMA interdit les diurétiques, spironolactone nommément citée, d'après la page DSHS Köln fondée sur la liste du 1er janvier 2024 (consultée le 2026-10-13). Le texte de la liste 2026 n'a pas pu être ouvert et la page ne précise pas si l'interdiction vaut hors compétition : statut 2026 à confirmer sur la liste AMA / medicaments.afld.fr [?].
+- AMA : la spironolactone est nommée en S5 (diurétiques et agents masquants) dans la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17) ; la classe S5 est interdite en et hors compétition.
 
 ## Sécurité, interactions, incompatibilités
 - **Hyperkaliémie** : contre-indication si hyperkaliémie existante, insuffisance rénale sévère ou aiguë, maladie d'Addison ; risque potentiellement mortel majoré par l'âge, le diabète, l'insuffisance rénale et les médicaments hyperkaliémiants (IEC, ARA II, AINS, héparines, triméthoprime, sels de potassium, autres épargneurs de potassium) (RCP Aldactone, BDPM). Chez 974 femmes jeunes en bonne santé traitées pour acné : 0,72 % d'anomalies de la kaliémie, équivalent au taux de base de 0,76 % ; surveillance systématique jugée peu utile dans ce groupe [B, rétrospectif] (PMID 25796182). Chez les femmes ≥ 45 ans traitées en dermatologie : hyperkaliémie chez 10,1 % (40/398), 22,4 % après 65 ans vs 7,9 % à 45-64 ans, 6,3 % chez les femmes de 45-64 ans en bonne santé ; presque toujours légère (97,5 %) et asymptomatique (85 %) [B, rétrospectif, sans groupe comparateur] (PMID 41655839).

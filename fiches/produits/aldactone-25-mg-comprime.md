@@ -5,7 +5,7 @@ famille: medicament
 cibles: [cheveux]
 preuve_globale: B
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-10-13
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 actif_principal: "spironolactone"
 concentration: "25 mg par comprimé"
@@ -30,7 +30,7 @@ Voir [spironolactone](../actifs/spironolactone.md) pour les doses étudiées, le
 - Indications AMM : hyperaldostéronisme, hypertension artérielle essentielle, états œdémateux, adjuvant de la myasthénie, et chez l'adulte insuffisance cardiaque stade III-IV et hirsutisme. **L'alopécie n'est pas une indication : usage hors AMM** (BDPM, consultée le 2026-10-13).
 - Remboursement : 65 % dans les indications de l'AMM ; la BDPM ne mentionne pas l'alopécie. Prise en charge hors AMM : non précisée par la BDPM [?].
 - Des génériques existent (Biogaran, Arrow, EG…, d'après la fiche actif) ; le choix relève du prescripteur et du pharmacien (voir la fiche actif).
-- AMA : la spironolactone relève des diurétiques (S5) ; statut 2026 et applicabilité hors compétition à confirmer sur la liste AMA [?] (voir la fiche actif).
+- AMA : la spironolactone est nommée en S5 (diurétiques et agents masquants), interdite en et hors compétition (liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17)).
 
 ## Ce que dit la marque vs ce que disent les études
 Pas d'allégation capillaire : c'est un médicament, et le laboratoire ne revendique pas cet usage. Le discours « traitement de référence de la chute de cheveux féminine » n'est pas appuyé par un ECR contre placebo ; le mécanisme antiandrogène est établi pour l'hirsutisme (RCP), pas démontré comme cause de la repousse [B] (PMID 15787815). Voir « Mythes marketing démontés » dans la [fiche actif](../actifs/spironolactone.md).
