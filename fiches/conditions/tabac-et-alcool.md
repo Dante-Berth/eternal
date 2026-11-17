@@ -4,7 +4,7 @@ type: condition
 cibles: [prevention, cerveau, coeur-metabolisme]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-08
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Tabac et alcool
@@ -29,7 +29,7 @@ Non extraits dans cette session [?] (cancérogenèse du tabac et de l'acétaldé
 | Cytisine | agoniste partiel nicotinique | [A] OR 2,21 (1,66-2,97), 7 ECR, certitude élevée (PMID 37696529) | aucune présentation dans la BDPM (recherche « cytisine » dans les fichiers de composition, consulté le 2026-10-08) | non applicable |
 | Substituts nicotiniques combinés (patch + forme orale) | substitution | [A] OR 1,93 (1,61-2,34), effet additif calculé, certitude non évaluée (PMID 37696529) | médicament, remboursé 65 % sur prescription (ameli, 2025-12-04) | non relevé |
 | Patch seul / forme orale seule | substitution | [A] OR 1,37 / 1,41 vs contrôle, certitude élevée, 2 et 3 arrêts de plus pour 100 (PMID 37696529) | idem ; certains sprays et inhalateurs non remboursés (ameli) | non relevé |
-| Bupropion | antidépresseur | [A] OR 1,43 (1,26-1,62) ; peut augmenter légèrement les événements indésirables graves (+1 pour 100, certitude modérée) (PMID 37696529) | médicament sur ordonnance ; statut précis non vérifié | non relevé |
+| Bupropion | antidépresseur | [A] OR 1,43 (1,26-1,62) ; peut augmenter légèrement les événements indésirables graves (+1 pour 100, certitude modérée) (PMID 37696529) | médicament sur ordonnance : ZYBAN LP 150 mg, liste I, seule spécialité commercialisée contenant du bupropion, sans taux de remboursement dans la BDPM (consultée le 2026-11-17) | non relevé |
 | Accompagnement comportemental seul ou associé | conseil, soutien | [?] aucune méta-analyse Cochrane dédiée retrouvée dans PubMed avec un chiffre lisible dans le résumé (recherche « behavioural counselling / combined pharmacotherapy and behavioural interventions »). Le résumé de la Cochrane (PMID 37696529) précise seulement que les études avec co-intervention équilibrée étaient éligibles. | Tabac Info Service : non consulté | 0 € |
 
 Limites : la méta-analyse en réseau agrège 319 ECR dont 51 à faible risque de biais, 104 à risque élevé ; 118 études rapportent un financement par l'industrie pharmaceutique ou de l'e-cigarette/du tabac ; exclure les ECR à risque élevé ne change pas les conclusions (PMID 37696529). Le résultat n'est donc pas un artefact de financement, mais il vient de la même équipe d'Oxford que la revue Cochrane sur l'e-cigarette (PMID 42642048), financée par Cancer Research UK et, pour de nouveaux critères, par le NIH et le centre FDA des produits du tabac.
@@ -70,7 +70,7 @@ Pourquoi la « courbe en J » apparaissait : dans les études où l'âge moyen e
 - Essai croisé, 24 jeunes buveurs sociaux : après une alcoolémie de 0,084 % au coucher, la puissance delta NREM augmente dans les premiers cycles, mais l'alpha frontal aussi, signe d'éveil partiel [B] (PMID 25597245). Voir [sommeil profond](../actifs/sommeil-profond.md).
 
 ### Alcool : sevrage et maintien de l'abstinence
-- Médicaments du trouble de l'usage (ambulatoire) : acamprosate NNT 12 (8-26) pour éviter le retour à toute consommation ; naltrexone orale 50 mg/j NNT 20 pour retour à toute consommation et NNT 12 pour retour à une forte consommation ; pas de différence acamprosate vs naltrexone [A] (PMID 24825644). Nalméfène et topiramate : amélioration de certains critères de consommation, preuve modérée, usage hors AMM pour le topiramate selon la méta-analyse (PMID 24825644). Statut FR : acamprosate (Aotal et génériques) présent dans la BDPM (consulté le 2026-10-08) ; remboursement, naltrexone et nalméfène non vérifiés. Je ne donne aucune posologie.
+- Médicaments du trouble de l'usage (ambulatoire) : acamprosate NNT 12 (8-26) pour éviter le retour à toute consommation ; naltrexone orale 50 mg/j NNT 20 pour retour à toute consommation et NNT 12 pour retour à une forte consommation ; pas de différence acamprosate vs naltrexone [A] (PMID 24825644). Nalméfène et topiramate : amélioration de certains critères de consommation, preuve modérée, usage hors AMM pour le topiramate selon la méta-analyse (PMID 24825644). Statut FR : acamprosate (Aotal et génériques) présent dans la BDPM (consulté le 2026-10-08) ; BDPM, consultée le 2026-11-17 : acamprosate en liste II, remboursé à 65 % ; naltrexone 50 mg en liste I, remboursée à 65 % ; nalméfène (SELINCRO) en liste I, remboursé à 30 %. Je ne donne aucune posologie.
 - Sevrage médicalisé : la Cochrane rappelle que les benzodiazépines constituent le traitement de première ligne du syndrome de sevrage alcoolique ; les anticonvulsants ne montrent pas de supériorité significative sur le placebo, et la carbamazépine n'a un avantage que sur le score CIWA-Ar vs benzodiazépines dans 3 études (262 participants), preuve limitée [A] (PMID 20238337). Un sevrage brutal chez un buveur dépendant est dangereux (convulsions, delirium tremens) : voir Quand consulter ; cette rubrique ne remplace pas un avis médical. Recommandations HAS/SFA sur le sevrage : [?] non consultées.
 
 ## Protocoles : débutant / intermédiaire / avancé
@@ -103,7 +103,7 @@ Non rédigés : les médicaments d'aide à l'arrêt et au sevrage (varénicline,
 - Varénicline : liste I, remboursée à 65 % (BDPM, consulté le 2026-10-08), en 2e intention après échec des substituts pour les fortes dépendances (Fagerström ≥ 7), contre-indiquée pendant la grossesse (ameli, 2025-12-04).
 - E-cigarette : pas un produit de santé ; le HCSP juge les preuves insuffisantes pour en faire une aide à l'arrêt (ameli, 2025-12-04). Position HAS actuelle : la page HAS a répondu 403 ; recommandation 2014 et note de cadrage 2023 d'actualisation vues uniquement via résultats de recherche (non relues).
 - Alcool : repères de Santé publique France du 26 mars 2019 : maximum 10 verres par semaine, maximum 2 verres par jour, jours sans consommation ; « les risques pour la santé d'une consommation d'alcool existent dès le premier verre quotidien » (Santé publique France, consulté le 2026-10-08).
-- AMA/WADA : [?] non recherché.
+- AMA/WADA : la nicotine et la caféine figurent dans le Programme de suivi 2026 (« not considered Prohibited Substances »), le bupropion aussi ; la varénicline, la naltrexone et l'acamprosate ne figurent pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Liens utiles
 - [Déclin cognitif et neurodégénérescence](declin-cognitif-et-neurodegenerescence.md) ; [sommeil](../actifs/sommeil.md) ; [alimentation](../actifs/alimentation.md) ; [mode de vie et peau](mode-de-vie-et-peau.md).
@@ -130,6 +130,6 @@ Voir aussi : [Anxiété](anxiete.md) · [Dépression](depression.md) · [Vue : D
 - Santé publique France, repères de consommation (2019-03-26) : https://www.santepubliquefrance.fr/presse/alcool-et-sante-ameliorer-les-connaissances-et-reduire-les-risques — consulté le 2026-10-08.
 - Assurance maladie, prise en charge du sevrage tabagique (page du 2025-12-04) : https://www.ameli.fr/medecin/exercice-liberal/regles-de-prescription-et-formalites/medicaments-et-dispositifs/prise-en-charge-sevrage-tabagique — consulté le 2026-10-08.
 - BDPM (fichiers CIS, CIS_COMPO, CIS_CIP, CIS_CPD), https://base-donnees-publique.medicaments.gouv.fr/ — consulté le 2026-10-08 : Champix et génériques actifs, liste I, 65 % ; cytisine absente.
-- Non vérifiés : recommandations HAS (403), ANSM, Tabac Info Service, statut AMA, tarifs.
+- Non vérifiés : recommandations HAS (403), ANSM, Tabac Info Service, statut AMA, tarifs. Statuts BDPM revérifiés le 2026-11-17 (voir tableaux).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
