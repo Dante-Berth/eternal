@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [prevention, coeur-metabolisme, longevite]
 preuve_globale: B
 statut_fr: aliment
-derniere_maj: 2026-10-14
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Crucifères (brocoli, chou, pousses) et sulforaphane
@@ -36,7 +36,7 @@ Les crucifères contiennent des glucosinolates (dont la glucoraphanine) ; l'enzy
 - **Extraits de pousses** : jusqu'à 150 µmol/j d'extrait (750 µmol de sulforaphane) dans l'ECR rénal (PMID 42641715). Compléments « sulforaphane » vendus : teneur en glucoraphanine, présence de myrosinase active et prix non vérifiés [?].
 
 ## Formes disponibles et statut
-Aliment (légumes frais, surgelés) ; extraits et poudres de pousses : compléments alimentaires ; statut exact et allégations non consultés [?]. Statut AMA : non concerné (non vérifié).
+Aliment (légumes frais, surgelés) ; extraits et poudres de pousses : compléments alimentaires ; statut exact et allégations non consultés [?]. Statut AMA : le sulforaphane ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - **Antivitamine K (warfarine, acénocoumarol, fluindione)** : dans un essai croisé randomisé de 12 patients stables, une alimentation enrichie en vitamine K a fait baisser l'INR (3,1 → 2,8) et une alimentation appauvrie l'a fait monter (2,6 → 3,3) ; plus généralement, l'apport en vitamine K est un facteur indépendant d'instabilité de l'anticoagulation [B, ECR croisé n=12 et observationnel n=39] (PMID 15121490). Un cas publié décrit une interaction avec des pousses (PMID 20630973, titre « Sprouting a warfarin interaction », résumé indisponible). **Conduite : garder une consommation régulière, pas la supprimer ; en parler au médecin ou à l'équipe d'anticoagulation avant un changement important** (ordre de grandeur du contenu en vitamine K par légume : non relevé [?]).

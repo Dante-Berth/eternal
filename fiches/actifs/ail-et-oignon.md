@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [coeur-metabolisme, prevention]
 preuve_globale: A
 statut_fr: aliment
-derniere_maj: 2026-10-14
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Ail et oignon (Allium)
@@ -39,7 +39,7 @@ Non extrait des résumés lus comme explication démontrée [?]. L'ail contient 
 - **Ail cuisiné** : l'effet d'une gousse crue par jour vs ail cuit n'est pas testé dans les méta-analyses lues [?].
 
 ## Formes disponibles et statut
-Aliment (ail, oignon, échalote, poireau). Gélules et extraits : compléments alimentaires ; statut exact et allégations autorisées non consultés [?]. Statut AMA : non concerné (non vérifié).
+Aliment (ail, oignon, échalote, poireau). Gélules et extraits : compléments alimentaires ; statut exact et allégations autorisées non consultés [?]. AMA : l'ail (ni l'allicine) ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - **Anticoagulants et saignements** : une revue des effets indésirables décrit, à partir de cas, une possible altération de la fonction plaquettaire et de la coagulation (risque hémorragique) et un renforcement possible de warfarine et fluindione ; elle rapporte aussi une baisse d'efficacité du saquinavir (antiviral) [B, revue de cas] (PMID 17918162). **La preuve d'une interaction avec la warfarine est faible** : revue des preuves de 2000, interaction « non démontrée » avec l'ail ; trois cas d'hémorragie sous ail chez des patients qui ne prenaient pas de warfarine (PMID 11144706). Prudence avec les compléments en cas d'antivitamine K, d'antiagrégants ou avant une chirurgie ; avis médical (conduite de précaution).

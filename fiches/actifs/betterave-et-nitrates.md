@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [coeur-metabolisme, muscle-os, prevention]
 preuve_globale: A
 statut_fr: aliment
-derniere_maj: 2026-10-14
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Betterave et nitrates alimentaires
@@ -37,7 +37,7 @@ Les nitrates des légumes sont réduits en nitrite par les bactéries de la bouc
 - **Légumes riches en nitrate** (feuilles vertes, roquette, épinards, betterave) : les cohortes ci-dessus portent sur le nitrate des légumes (PMID 28566306).
 
 ## Formes disponibles et statut
-Aliment (betterave cuite ou crue, jus). Compléments à base de betterave ou de nitrate : statut et allégations non consultés [?]. Statut AMA : non concerné pour l'aliment (liste en vigueur non consultée) [?]. Le règlement (UE) 2023/915 fixe des teneurs maximales en nitrates pour les épinards, laitues et roquette et les aliments pour bébés (EUR-Lex, consulté le 2026-10-14) ; la betterave n'y figure pas pour les nitrates (cadmium : 0,060 mg/kg pour les betteraves).
+Aliment (betterave cuite ou crue, jus). Compléments à base de betterave ou de nitrate : statut et allégations non consultés [?]. AMA : la betterave (ni les nitrates) ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17). Le règlement (UE) 2023/915 fixe des teneurs maximales en nitrates pour les épinards, laitues et roquette et les aliments pour bébés (EUR-Lex, consulté le 2026-10-14) ; la betterave n'y figure pas pour les nitrates (cadmium : 0,060 mg/kg pour les betteraves).
 
 ## Sécurité, interactions, incompatibilités
 - **Antihypertenseurs, dérivés nitrés, médicaments de l'érection (inhibiteurs de la PDE5)** : interaction possible avec le même mécanisme (oxyde nitrique) ; recherche PubMed ciblée (betterave/nitrate alimentaire et sildenafil ou inhibiteur de PDE5, pression artérielle) : aucun essai d'interaction trouvé [?]. En cas de traitement, demander l'avis du médecin avant une cure régulière.

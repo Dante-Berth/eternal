@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [coeur-metabolisme, prevention, longevite]
 preuve_globale: A
 statut_fr: aliment
-derniere_maj: 2026-10-14
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Grenade (jus, fruit, extraits)
@@ -35,7 +35,7 @@ Fruit riche en ellagitanins (punicalagine), transformés par le microbiote intes
 - **Vendus** : jus de grenade (souvent mélangé à d'autres jus ou sucré), gélules d'extrait standardisées en punicalagine ou en acide ellagique, « poudre » : teneur et sucre non vérifiés sur les produits français [?].
 
 ## Formes disponibles et statut
-Aliment (fruit, jus). Le sirop de grenadine n'a pas été évalué [?]. Extraits : compléments alimentaires ; statut et allégations non consultés [?]. Statut AMA : non concerné (non vérifié).
+Aliment (fruit, jus). Le sirop de grenadine n'a pas été évalué [?]. Extraits : compléments alimentaires ; statut et allégations non consultés [?]. Statut AMA : la grenade ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - **Interaction par inhibition du CYP3A4 et du CYP2C9** : inhibition intestinale constante en laboratoire ; les études chez l'humain n'ont pas montré d'élévation de l'exposition aux substrats du CYP2C9 ou 3A4 testés ; les auteurs jugent les données de laboratoire insuffisantes pour des décisions cliniques (PMID 24813412). Une revue plus récente note que des études observationnelles rapportent une prolongation des effets de la warfarine et du sildénafil avec le jus, et que les essais cliniques se limitent à une dose unique de jus [B, revue] (PMID 36903363). Conduite prudente en cas de warfarine, médicaments à marge thérapeutique étroite ou immunosuppresseurs : en parler au médecin ou au pharmacien (déduction de ces revues, pas un résultat d'essai).
