@@ -5,7 +5,7 @@ famille: complement
 cibles: [sante-mentale]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-15
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Millepertuis (*Hypericum perforatum*)
@@ -29,7 +29,7 @@ sources_verifiees: partielle
 
 ## Formes disponibles et statut
 - France : Arkogélules Millepertuis, gélule, autorisation active à la BDPM, sans condition de prescription dans CIS_CPD_bdpm (consulté le 2026-11-15) ; autres formes (compléments, tisanes) : statut non consulté.
-- AMA : non concerné (non vérifié).
+- AMA : le millepertuis (Hypericum) ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Interactions pharmacocinétiques cliniquement importantes avec de nombreux médicaments, dont les contraceptifs oraux (PMID 31742659) ; une revue systématique des interactions plantes-médicaments juge que celles du millepertuis peuvent avoir des conséquences cliniques graves (PMID 19719333) [A, revues]. Association avec les ISRS (syndrome sérotoninergique), photosensibilisation, grossesse : non recherchés [?]. Ne jamais associer sans avis médical.

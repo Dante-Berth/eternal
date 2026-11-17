@@ -5,7 +5,7 @@ famille: complement
 cibles: [prevention, coeur-metabolisme]
 preuve_globale: B
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-14
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Butyrate et tributyrine
@@ -42,7 +42,7 @@ sources_verifiees: partielle
 ## Formes disponibles et statut
 - Butyrate de sodium ou de calcium en gélules, tributyrine en capsules, mélanges avec probiotiques et fibres : compléments alimentaires. Réglementaire : le butyrate de sodium ou de calcium ne figure pas dans la liste de l'Union des nouveaux aliments (règlement d'exécution (UE) 2017/2470, version consolidée du 2026-08-10, texte intégral lu : aucune occurrence de « butyrate ») ; la tributyrine n'y apparaît qu'une fois, comme réactif dans la définition d'une matière grasse obtenue par inter-estérification. Ni l'annexe III du règlement (CE) n° 1925/2006 (version 2025-11-26) ni le règlement (UE) n° 432/2012 (version 2025-08-20) ne mentionnent le butyrate. Le statut au catalogue Novel Food (nouvel aliment ou non) n'a pas pu être consulté (site inaccessible), et les plafonds ou allégations applicables en France n'ont pas été retrouvés (recherches web du 2026-10-14) [?].
 - Aucun médicament français à base de butyrate simple dans la BDPM (le fichier de composition ne contient que du phénylbutyrate de sodium, du phénylbutyrate de glycérol et du butyrate d'hydrocortisone, molécules différentes ; consulté le 2026-10-14).
-- AMA : liste 2026 non consultée (PDF inaccessible le 2026-10-14) [?].
+- AMA : le butyrate (ni la tributyrine) ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Tolérance annoncée « bonne » dans les essais cités, sans suivi long. L'acide butyrique a une odeur et un goût désagréables, d'où l'usage de sels (PMID 41974937). Effets indésirables chiffrés, interactions médicamenteuses, grossesse, allaitement : aucune donnée de sécurité retrouvée dans PubMed (recherches du 2026-10-14, seules des études animales en gestation) [?].
