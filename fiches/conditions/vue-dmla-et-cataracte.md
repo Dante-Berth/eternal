@@ -4,7 +4,7 @@ type: condition
 cibles: [sens-bouche]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Vue : DMLA, cataracte et vieillissement de l'œil
@@ -58,7 +58,7 @@ Conflits d'intérêts et réserves :
 - Compléments AREDS : la BDPM (fichier de composition, 2026-11-06) ne contient aucune lutéine ni zéaxanthine, ce qui est cohérent avec un statut de complément alimentaire sans le prouver ; la HAS (fiche mémo 2022) précise que la supplémentation vitaminique est « vendue en pharmacie, non prise en charge ». Allégations : le règlement (UE) n° 432/2012 (version adoptée, lue le 2026-11-12 ; modifications ultérieures non lues) autorise « contribue au maintien d'une vision normale » pour le DHA, la riboflavine, la vitamine A et le zinc, et ne contient aucune entrée pour la lutéine ou la zéaxanthine. Prix relevés le 2026-11-12 sur des comparateurs et pharmacies en ligne sans date de relevé : Nutrof Total 60 capsules ≈ 29 à 30 € (posologie de 2 capsules par jour), PreserVision 3 60 capsules ≈ 25 à 39 € ; composition des produits non comparée à AREDS/AREDS2.
 - Lunettes (ameli, page mise à jour le 2026-01-13, lue le 2026-11-12) : verres de classe A (100 % Santé) sans reste à charge, verres de classe B à prix libres ; montures 100 % Santé sans reste à charge jusqu'à 30 € ; renouvellement tous les 2 ans à partir de 16 ans, anticipé possible sur prescription d'un ophtalmologue en cas de glaucome, DMLA ou cataracte évolutive. Montant et taux de base du régime général : non lus sur la page.
 - Chirurgie de la cataracte : acte médical ; remboursement et tarif : aucune page ameli ou CCAM lisible (page ameli en 404, recherche web 2026-11-12 ne renvoyant que des forums et sites d'assurance) [?].
-- AMA : non pertinent pour cette fiche ; non consulté.
+- AMA : la lutéine, la zéaxanthine et le ranibizumab ne figurent pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Cataracte : chirurgie, prévention
 - Chirurgie : traitement de référence quand la gêne fonctionnelle le justifie. Aucun essai chirurgie contre absence de chirurgie n'a été trouvé (PubMed 2026-11-12) ; avant/après, méta-analyse de 122 études (47 cohortes prospectives, 9 ECR, 38 séries de cas) : gain de qualité de vie visuelle NEI-VFQ-25 de +19,3 points (IC 17,0-21,6 ; I² = 99,4 % ; suspicion de biais de petites études, +18,2 après correction) [B, majoritairement cohortes, hétérogénéité très élevée] (PMID 42686107). Entre techniques : revue parapluie de 4 revues (phacoémulsification vs petite incision manuelle) : acuité corrigée sans différence constante à aucun moment, complications globalement similaires ; avantage précoce de l'acuité non corrigée pour la phaco (OR 1,40 ; RR 0,90) non maintenu plus tard [A, revue parapluie] (PMID 41393572). Chirurgie assistée par laser femtoseconde vs phaco standard, Cochrane de 42 ECR (5 831 adultes) : probablement peu ou pas de différence de complications, d'acuité et de qualité de vie ; déchirure capsulaire postérieure Peto OR 0,50 (0,25-1,00), certitude faible ; 16 études avec liens financiers avec le fabricant [A, certitude faible à modérée] (PMID 37369549).

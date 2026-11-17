@@ -4,7 +4,7 @@ type: condition
 cibles: [cerveau, prevention]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Migraine : prévention de fond
@@ -75,7 +75,7 @@ Lecture : l'écart d'efficacité des anti-CGRP contre placebo est d'environ 2 jo
 - Atogépant (Aquipta 60 mg) : BDPM (2026-11-06), liste I, prix libre, non remboursable ; avis HAS du 06/12/2023 : SMR important dans le même périmètre restreint, ASMR V.
 - Eptinézumab (perfusion) : remboursé uniquement en dispensation hospitalière selon la Revue du Praticien (avril 2026, source secondaire) ; BDPM (2026-11-06) : Vyepti 100 mg réservé à l'usage hospitalier, prescription réservée aux neurologues, liste I ; rimégépant (Vydura) non remboursé (BDPM, Revue du Praticien).
 - Compléments (riboflavine, CoQ10, magnésium, mélatonine) : voir les fiches actifs respectives pour le statut français.
-- Liste AMA : non consultée pour l'année en cours ; un sportif de compétition doit contrôler le propranolol et les autres bêtabloquants.
+- Liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17) : le propranolol et les autres bêtabloquants sont nommés en P1, interdits en compétition dans certains sports seulement (tir, tir à l'arc, billard, golf…) et hors compétition pour quelques-uns ; voir [tension artérielle](tension-arterielle.md).
 
 ## Quand consulter
 - Première migraine, céphalée inhabituelle, brutale ou différente de d'habitude, déficit neurologique, fièvre : consultation urgente (signes d'alerte, non sourcés ici, à valider par un médecin).
