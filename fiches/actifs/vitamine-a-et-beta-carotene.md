@@ -5,7 +5,7 @@ famille: complement
 cibles: [prevention, muscle-os, sens-bouche]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-11-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Vitamine A (rétinol) et bêta-carotène
@@ -52,7 +52,7 @@ sources_verifiees: partielle
 
 ## Formes disponibles et statut
 - Compléments : rétinol / rétinyl palmitate ou acétate, bêta-carotène, multivitamines ; aliments : foie, huile de foie de morue (rétinol), carotte, patate douce, épinards (bêta-carotène) [voir [vitamines, aliments et absorption](vitamines-aliments-et-absorption.md)].
-- Statut FR/UE : complément alimentaire. Valeurs de référence nutritionnelle et limite de sécurité de l'ANSES / EFSA : pages ANSES testées le 2026-11-06 introuvables (404), non consultées ; BDPM (spécialités médicamenteuses à base de vitamine A) non consultée [?]. Pas de statut AMA applicable à ma connaissance (non vérifié).
+- Statut FR/UE : complément alimentaire. Valeurs de référence nutritionnelle et limite de sécurité de l'ANSES / EFSA : pages ANSES testées le 2026-11-06 introuvables (404), non consultées ; BDPM (spécialités médicamenteuses à base de vitamine A) non consultée [?]. AMA : ni la vitamine A, ni le rétinol, ni le bêta-carotène ne figurent dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 - Les rétinoïdes oraux (isotrétinoïne, acitrétine) sont des médicaments sur ordonnance, tératogènes : voir [rétinoïdes](retinoides.md).
 
 ## Sécurité, interactions, incompatibilités

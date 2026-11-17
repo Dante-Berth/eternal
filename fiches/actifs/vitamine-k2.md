@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os, coeur-metabolisme]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Vitamine K2 (ménaquinones : MK-4, MK-7)
@@ -40,7 +40,7 @@ Voir [ostéoporose et densité osseuse](../conditions/osteoporose-et-densite-oss
 - Teneurs des produits français : non relevées [?].
 
 ## Formes disponibles et statut
-- MK-4 (forme médicament au Japon), MK-7 (extrait de natto, forme la plus vendue en complément en Europe), K1 (phylloquinone, alimentaire). Statut réglementaire en France (plafonds, allégations), statut du MK-4 : non consultés [?]. AMA : non recherché [?].
+- MK-4 (forme médicament au Japon), MK-7 (extrait de natto, forme la plus vendue en complément en Europe), K1 (phylloquinone, alimentaire). Statut réglementaire en France (plafonds, allégations), statut du MK-4 : non consultés [?]. AMA : la vitamine K (ni la ménaquinone) ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - **Antivitamines K (warfarine, fluindione, acénocoumarol)** : la vitamine K s'oppose à leur mécanisme ; un supplément de vitamine K, ou son arrêt, peut modifier l'INR (cas publié : INR élevé à l'arrêt d'un supplément, PMID 21205949, titre vérifié, résumé non relu). Une revue systématique conclut que, pour la vitamine K *alimentaire* (hors suppléments), la restriction n'améliore pas l'anticoagulation ; l'essentiel est de garder des apports stables (PMID 26962786). Ces données ne couvrent pas les suppléments : **ne pas commencer ni arrêter un supplément sans avis du prescripteur.** Anticoagulants oraux directs : non recherchés [?].
