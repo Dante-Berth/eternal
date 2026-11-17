@@ -11,7 +11,7 @@
 - [Entraîner les tendons (charge progressive)](../../fiches/actifs/entrainement-des-tendons.md)
 - [Alimentation et récupération](../../fiches/actifs/alimentation-recuperation.md)
 - [Hydratation : boissons, aliments, solutés de réhydratation](../../fiches/actifs/hydratation.md)
-- [Solutés de réhydratation orale : Adiaril et Fanolyte](../../fiches/produits/solutes-de-rehydratation-orale-adiaril-fanolyte.md)
+- [Solutés de réhydratation orale en sachets (France)](../../fiches/produits/solutes-de-rehydratation-orale-sachets.md)
 - [Alimentation, compléments et tendons](../../fiches/actifs/alimentation-tendons.md)
 - [Cerise acide](../../fiches/actifs/cerise-acide.md)
 - [Immersion froide / cryothérapie](../../fiches/actifs/immersion-froide.md)

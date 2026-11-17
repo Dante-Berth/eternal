@@ -71,4 +71,4 @@ Aliment, groupe d'aliments ou régime. 65 fiches. Page générée par `python3 s
 
 ## Produits (1)
 
-- [Solutés de réhydratation orale en sachets : Adiaril et Fanolyte](../../fiches/produits/solutes-de-rehydratation-orale-adiaril-fanolyte.md) [A] — prevention
+- [Solutés de réhydratation orale en sachets (France) : Adiaril, Fanolyte, Hydranova, Picolite, Physiosalt, Viatol, LB SRO](../../fiches/produits/solutes-de-rehydratation-orale-sachets.md) [A] — prevention
