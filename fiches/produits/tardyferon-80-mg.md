@@ -5,7 +5,7 @@ famille: complement
 cibles: [prevention]
 preuve_globale: A
 statut_fr: medicament_sans_ordonnance
-derniere_maj: 2026-10-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 actif_principal: "Fer (sulfate ferreux desséché)"
 concentration: "80 mg de fer élément par comprimé (247,25 mg de sulfate ferreux)"
@@ -26,7 +26,7 @@ Fer de référence en France, médicament remboursé à 65 % pour 3,73 € la bo
 Composition : BDPM (base-donnees-publique.medicaments.gouv.fr, page mise à jour le 2026-09-29, consultée le 2026-10-12) et lasante.net (excipients, consulté le 2026-10-12).
 
 ## Statut réglementaire
-Médicament non soumis à prescription médicale, remboursable à 65 % sur ordonnance. Prix BDPM (hors honoraires de dispensation 1,02 €) : boîte de 30 : 2,71 €, soit 3,73 € au total ; boîte de 90 : 7,11 €, soit 8,13 € au total ; boîte de 100 : prix libre, non remboursable. SMR important (avis Commission de la Transparence du 2021-03-24), ASMR V. Indications : traitement curatif de l'anémie par carence martiale ; prévention de la carence chez la femme enceinte à risque. Texte (RCP/notice) mis à jour le 2024-09-12 (BDPM, consulté le 2026-10-12). AMA : le fer n'est pas, à ma connaissance, une substance interdite, non revérifié [?].
+Médicament non soumis à prescription médicale, remboursable à 65 % sur ordonnance. Prix BDPM (hors honoraires de dispensation 1,02 €) : boîte de 30 : 2,71 €, soit 3,73 € au total ; boîte de 90 : 7,11 €, soit 8,13 € au total ; boîte de 100 : prix libre, non remboursable. SMR important (avis Commission de la Transparence du 2021-03-24), ASMR V. Indications : traitement curatif de l'anémie par carence martiale ; prévention de la carence chez la femme enceinte à risque. Texte (RCP/notice) mis à jour le 2024-09-12 (BDPM, consulté le 2026-10-12). AMA : le fer ne figure pas comme substance dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Ce que dit la marque vs ce que disent les études
 | L'AMM / la notice dit | Les études |

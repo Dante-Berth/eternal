@@ -5,7 +5,7 @@ famille: complement
 cibles: [peau, sens-bouche]
 preuve_globale: B
 statut_fr: mixte
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 actif_principal: "Astaxanthine (Haematococcus pluvialis)"
 concentration: "12 mg par softgel (1 par jour), selon la page Target"
@@ -34,7 +34,7 @@ Allergènes déclarés : noix (coco) ; sans soja ni gluten. Mentions : non-OGM, 
 ## Statut réglementaire
 - **Statut FR/UE** : produit américain (complément alimentaire aux États-Unis). Dans l'UE, l'astaxanthine d'*H. pluvialis* en complément est un nouvel aliment limité à **8 mg d'astaxanthine/jour** pour les plus de 14 ans (règlement d'exécution (UE) 2023/1581 modifiant 2017/2470, EUR-Lex, consulté le 2026-10-06). **12 mg/jour dépasse ce plafond** ; l'EFSA n'a évalué la sécurité des compléments que jusqu'à 8 mg/j (PMID 32874213).
 - **Importation** : pas de distributeur français trouvé ; le produit s'achète sur des sites américains avec expédition internationale. Conformité à l'étiquetage français (langue, mentions UE) : non vérifiée [?]. Un complément à 12 mg commercialisé en France serait un produit non conforme ; la position d'importation individuelle (usage personnel) n'a pas été vérifiée auprès de la DGCCRF [?].
-- **AMA** : astaxanthine non vérifiée sur la liste 2026 ; risque de contamination des compléments non certifiés [?].
+- **AMA** : l'astaxanthine ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17) ; risque de contamination des compléments non certifiés.
 
 ## Ce que dit la marque vs ce que disent les études
 | La marque dit (page Target, lue le 2026-10-06) | Les études |
