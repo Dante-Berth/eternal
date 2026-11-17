@@ -5,7 +5,7 @@ famille: medicament
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: B
 statut_fr: hors_amm
-derniere_maj: 2026-11-04
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Acarbose (usage longévité)
@@ -41,7 +41,7 @@ STOP-NIDDM : 100 mg trois fois par jour, titré progressivement, chez des patien
 ## Formes disponibles et statut
 - Comprimés : médicament sur ordonnance (diabète de type 2). Statut et indications précises à confirmer en BDPM (non consulté pour cette fiche).
 - Usage longévité ou prévention primaire chez le sujet sans diabète ni prédiabète : hors AMM, aucune recommandation officielle trouvée [?].
-- AMA/WADA : non recherché pour cette fiche [?].
+- AMA/WADA : l'acarbose ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 - Vente en ligne hors ordonnance : circuit illégitime, risque de produit non conforme.
 
 ## Sécurité, interactions, incompatibilités
@@ -72,7 +72,7 @@ Aucune fiche produit (médicament sur ordonnance).
 - PMID 33006707 — Smith DL et al., « Diabetes medications as potential calorie restriction mimetics—a focus on the alpha-glucosidase inhibitor acarbose », GeroScience 2020. doi:10.1007/s11357-020-00278-x
 - PMID 31235676 — Bartke A et al., « Anti-aging interventions affect lifespan variability in sex, strain, diet and drug dependent fashion », Aging (Albany NY) 2019. doi:10.18632/aging.102037
 - PMID 31794067 — Madsen KS et al., « Metformin for prevention or delay of type 2 diabetes mellitus », Cochrane Database Syst Rev 2019 (comparaison metformine vs acarbose). doi:10.1002/14651858.CD008558.pub2
-- Statut réglementaire (BDPM, ANSM, liste AMA) : non consultés, à vérifier.
+- Statut réglementaire : 12 spécialités commercialisées contenant de l'acarbose (génériques d'acarbose ARROW, BIOGARAN…), liste I, remboursées à 65 % (BDPM, fichiers CIS, CIS_COMPO, CIS_CPD et CIS_CIP, téléchargés le 2026-11-17) ; ANSM non consultée.
 
 Voir aussi : [metformine](metformine.md), [semaglutide-et-glp1](semaglutide-et-glp1.md).
 

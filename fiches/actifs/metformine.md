@@ -5,7 +5,7 @@ famille: medicament
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: C
 statut_fr: hors_amm
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Metformine (usage longévité)
@@ -37,7 +37,7 @@ Dans MASTERS, la dose était celle d'un traitement antidiabétique, sous surveil
 ## Formes disponibles et statut
 - Comprimés : médicament sur ordonnance (diabète de type 2). Statut et indications à confirmer en BDPM (non consulté pour cette fiche).
 - Prescription pour la longévité : hors AMM, à la discrétion d'un médecin ; aucune recommandation officielle de l'utiliser pour le vieillissement [?].
-- AMA/WADA  : liste 2026 inaccessible (wada-ama.org, page et PDF, tentatives 2026-10-06) ; statut non vérifié, à contrôler avant toute compétition [?].
+- AMA/WADA : la metformine ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 - Vente en ligne « sans ordonnance » : circuit illégitime, risque de qualité et de contrefaçon.
 
 ## Sécurité, interactions, incompatibilités
@@ -65,6 +65,6 @@ Voir aussi : [Glycémie et prédiabète](../conditions/glycemie-et-prediabete.md
 - PMID 42051241 — Etayo-Urtasun P et al., *EClinicalMedicine* 2026. doi:10.1016/j.eclinm.2026.103915
 - PMID 36281624 — Parish AJ, Swindell WR, *Aging Cell* 2022. doi:10.1111/acel.13733
 - PMID 42579881 — Manneh J et al., *Aging (Albany NY)*, revue narrative.
-- Statut réglementaire (BDPM, ANSM, liste AMA 2026) : non consultés, à vérifier.
+- Statut réglementaire : 71 spécialités commercialisées contenant de la metformine dans la BDPM, en liste I (GLUCOPHAGE 1000 mg remboursé à 65 %) ; ANSM non consultée ; AMA : voir plus haut (BDPM, fichiers CIS, CIS_COMPO, CIS_CPD et CIS_CIP, téléchargés le 2026-11-17).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
