@@ -4,7 +4,7 @@ type: condition
 cibles: [peau]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Rosacée
@@ -76,7 +76,7 @@ Non prescription : ce que la littérature appuie, à valider avec un médecin.
 - Rozex 0,75 % (gel, crème, émulsion) : autorisation active, remboursement 30 %, 7,93 EUR (BDPM, consulté le 2026-11-06).
 - Doxycycline 40 mg à libération modifiée : absente de la BDPM à la recherche du 2026-11-06 (seules des spécialités à 100 mg trouvées) ; ne pas déduire de la situation américaine.
 - Conditions de prescription (fichier CIS_CPD_bdpm) : Finacea, Mirvaso et Rozex en liste I ; Soolantra en liste II. Remboursement : seul Rozex (30 %) ; Finacea, Mirvaso, Soolantra non remboursables d'après CIS_CIP_bdpm. ANSM : non consultée.
-- Statut AMA : non pertinent pour ces topiques, non recherché.
+- Statut AMA (liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17)) : l'ivermectine, le métronidazole et l'acide azélaïque ne figurent pas dans le texte ; la brimonidine topique appartient aux dérivés de l'imidazoline à usage dermatologique, listés en exceptions (non interdits).
 
 ## Sources
 Références relues contre leur résumé PubMed (consulté le 2026-11-06), sauf mention :
