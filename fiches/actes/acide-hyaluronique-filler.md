@@ -4,7 +4,7 @@ type: acte
 cibles: [peau]
 preuve_globale: A
 statut_fr: dispositif_medical
-derniere_maj: 2026-10-03
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 cout_eur: "250-500"        # par seringue d'environ 1 ml
 prix_date: 2026-10-03
@@ -37,7 +37,7 @@ Seule option avec méta-analyses d'essais randomisés pour combler le sillon nas
 - **Qui injecte** : les injections à visée esthétique ne sont autorisées qu'aux médecins (et aux chirurgiens-dentistes dans leur cadre thérapeutique) ; leur réalisation par d'autres est illégale ; un projet de décret visant à restreindre l'accès aux produits injectables aux seuls professionnels autorisés était en consultation (réponse ministérielle à la question écrite AN n° 7585, JO du 23 mai 2023, p. 4712, consulté le 2026-10-03). Je n'ai pas vérifié si ce décret a été publié depuis [?].
 - **Stylos sans aiguille** : par décision du 9 février 2021, l'ANSM a suspendu l'importation, la mise sur le marché, la distribution, la publicité et l'utilisation des stylos injecteurs sans aiguille Hyaluropen (fabriqués par Guangzhou Linuo Beauty Elect), faute de certificat de conformité (ANSM, décision du 9 février 2021, consultée via la base de recherche ANSM le 2026-10-03). Risque mis en avant : pas de contrôle de la profondeur, du plan ni de la quantité injectée.
 - **Marché illégal** : signalements d'injections illégales (acide hyaluronique et toxine) au Conseil national de l'Ordre des médecins : 16 en 2020, 55 en 2022, 104 en 2023, chiffres cités dans la question écrite AN n° 16805 (JO du 2 avril 2024, restée sans réponse ministérielle, consultée le 2026-10-03).
-- AMA : non concerné (dispositif médical, pas une substance dopante) [?] (liste AMA non consultée).
+- AMA : l'acide hyaluronique ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17) (dispositif médical).
 
 ## Coût et durabilité
 - 250 à 350 € la seringue d'environ 1 ml (AFME, tarifs moyens mis à jour le 20 novembre 2022, consulté le 2026-10-03) ; à partir de 450 € (Dr Mayeux, Paris 16, consulté le 2026-10-03) ; à partir de 400 € la seringue (Dr Dlimi, Lyon, consulté le 2026-10-03). Fourchette retenue : 250-500 € par seringue. Sources de praticiens : fait de prix uniquement.

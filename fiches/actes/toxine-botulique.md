@@ -4,7 +4,7 @@ type: acte
 cibles: [peau]
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-10-03
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 cout_eur: "200-450"        # par séance selon les zones
 prix_date: 2026-10-03
@@ -35,7 +35,7 @@ L'acte esthétique le mieux prouvé pour les rides d'expression du tiers supéri
 - Injections à visée esthétique par des non-médecins : illégales, exercice illégal de la médecine (réponse ministérielle, question écrite AN n° 7585, JO du 23 mai 2023, consulté le 2026-10-03).
 - L'ANSM rappelle que les produits injectables esthétiques sont réservés aux professionnels, que la toxine botulique est soumise à prescription, et met en garde contre les produits falsifiés (prix très attractifs, achat hors fournisseurs officiels) (ANSM, actualité du 19 mars 2021, mise à jour le 16 avril 2021, consultée le 2026-10-03).
 - Signalements d'injections illégales de toxine et d'acide hyaluronique à l'Ordre des médecins : 16 (2020), 55 (2022), 104 (2023), chiffres cités dans la question écrite AN n° 16805 (JO du 2 avril 2024, sans réponse ministérielle, consultée le 2026-10-03).
-- AMA : la toxine botulique ne figure pas parmi les substances interdites [?] (liste AMA non consultée dans cette session).
+- AMA : la toxine botulique ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Coût et durabilité
 - 200 à 450 € selon les zones (AFME, tarifs moyens mis à jour le 20 novembre 2022, consulté le 2026-10-03) ; ≈ 350 € pattes d'oie + front (Dr Mayeux, Paris 16, consulté le 2026-10-03) ; à partir de 450 € (Dr Dlimi, Lyon, consulté le 2026-10-03). Sources de praticiens : fait de prix uniquement.
