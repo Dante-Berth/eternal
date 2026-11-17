@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os, coeur-metabolisme, prevention]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-11-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Calcium (alimentation vs compléments)
@@ -49,7 +49,7 @@ Constituant minéral de l'os ; la calcémie est régulée finement (vitamine D, 
 ## Formes disponibles et statut
 - Alimentation : produits laitiers, eaux minérales calciques, légumes verts, sardines avec arêtes ; non évalué ici par source primaire [?].
 - Compléments : carbonate, citrate et autres sels ; différences d'absorption ou de risque entre sels non recherchées [?].
-- Statut France/UE : complément alimentaire (DGCCRF) ; certaines spécialités calcium + vitamine D sont des médicaments, statut BDPM non consulté ce jour [?]. Statut AMA/WADA : recherche du 2026-11-06 sans mention du calcium dans la liste 2026 (entrée en vigueur le 1er janvier 2026) ; liste PDF non lue en entier [?].
+- Statut France/UE : complément alimentaire (DGCCRF) ; certaines spécialités calcium + vitamine D sont des médicaments, statut BDPM non consulté ce jour [?]. Statut AMA/WADA : le calcium ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Calculs rénaux, hypercalciurie, hypercalcémie [A, B] (voir ci-dessus). Antécédent de lithiase calcique : avis médical.
