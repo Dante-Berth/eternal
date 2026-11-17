@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os, coeur-metabolisme, cerveau]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-12
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Curcumine (curcuma)
@@ -39,7 +39,7 @@ sources_verifiees: partielle
 - Teneur en curcuminoïdes des produits vendus et additifs (pipérine) : non relevées [?].
 
 ## Formes disponibles et statut
-- Poudre de curcuma (aliment/épice), extraits standardisés, formules à biodisponibilité améliorée (complément alimentaire). Statut en France, plafonds, signalements ANSES/nutrivigilance : non consultés [?]. AMA : non recherché [?].
+- Poudre de curcuma (aliment/épice), extraits standardisés, formules à biodisponibilité améliorée (complément alimentaire). Statut en France, plafonds, signalements ANSES/nutrivigilance : non consultés [?]. AMA : la curcumine ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - **Hépatotoxicité** : 7 cas d'hépatite aiguë en Toscane, tous avec des formulations à forte biodisponibilité et doses élevées de curcuminoïdes, avec amélioration à l'arrêt chez la plupart ; 23 cas supplémentaires dans la littérature (revue systématique), la majorité avec d'autres médicaments concomitants (PMID 32656820) [B, séries de cas].

@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os]
 preuve_globale: B
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-14
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # MSM (méthylsulfonylméthane)
@@ -40,7 +40,7 @@ sources_verifiees: partielle
 - Poudre, gélules, comprimés ; plusieurs essais utilisent une matière première de marque (ex. OptiMSM®, Bergstrom Nutrition, fournisseur de l'essai de course et de l'essai de sécurité) : le fabricant a un intérêt dans les résultats (PMID 28736511, 31331587).
 - Statut en France : complément alimentaire ; aucun médicament à base de MSM dans la BDPM (fichier de composition, consulté le 2026-10-14). Nouvel aliment : le MSM (méthylsulfonylméthane, diméthylsulfone) ne figure pas dans la liste de l'Union des nouveaux aliments (règlement d'exécution (UE) 2017/2470, version consolidée du 2026-08-10, texte intégral lu : aucune occurrence de « methylsulfonylmethane » ni de « sulfone »). L'absence de cette liste ne dit pas s'il est considéré comme non nouveau ; le catalogue Novel Food n'a pas pu être interrogé (site inaccessible) [?]. La mention « Novel Food approuvé » d'un fabricant (matière première de marque) n'est retrouvée dans aucun document officiel.
 - Allégations : aucune allégation MSM dans le règlement (UE) n° 432/2012 (version du 2025-08-20) ; aucun avis EFSA sur le MSM retrouvé (Europe PMC, revue *EFSA J*, 2026-10-14) : la « évaluation EFSA d'allégations articulaires » citée par un site d'agrégation n'est pas confirmée et est écartée. Aucune entrée à l'annexe III du règlement (CE) n° 1925/2006 (version 2025-11-26).
-- AMA : liste 2026 non consultée (PDF inaccessible le 2026-10-14) [?].
+- AMA : le MSM (méthylsulfonylméthane) ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - 16 semaines à 6 g/j : pas de différence vs placebo sur NFS, plaquettes, bilirubine, ASAT/ALAT, créatinine, poids ni tension [B, sous-analyse d'un ECR en lombalgie] (PMID 31331587).
