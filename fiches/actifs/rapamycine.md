@@ -5,7 +5,7 @@ famille: medicament
 cibles: [longevite]
 preuve_globale: B
 statut_fr: hors_amm
-derniere_maj: 2026-11-10
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Rapamycine (sirolimus)
@@ -34,7 +34,7 @@ Les produits « longévité » sont souvent préparés en pharmacie (préparatio
 ## Formes disponibles et statut
 - Sirolimus : médicament sur ordonnance dans le cadre de la transplantation ; autres indications à vérifier en BDPM (non consulté pour cette fiche).
 - Usage longévité : hors AMM ; pas de recommandation officielle [?].
-- AMA/WADA  : liste 2026 inaccessible (wada-ama.org, page et PDF, tentatives 2026-10-06) ; statut non vérifié, à contrôler avant toute compétition [?].
+- AMA/WADA : la rapamycine (sirolimus) ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 - Circuits de vente en ligne ou « peptides » : risque de produit non conforme.
 
 ## Sécurité, interactions, incompatibilités
@@ -61,7 +61,7 @@ Aucune fiche produit.
 - PMID 39873920 — Harinath G et al., *GeroScience* 2025;47(4):5681-5694 (biodisponibilité ; auteurs affiliés à AgelessRx). doi:10.1007/s11357-025-01532-w
 - PMID 41863332 — Singh R et al., *J Gerontol A* 2026;81(6) (UM-HET3, rapamycine alimentaire). doi:10.1093/gerona/glag070
 - PMID 36342748 — Herrera JJ et al., *J Gerontol A* 2023;78(3):397-406 (acarbose et rapamycine, souris). doi:10.1093/gerona/glac221
-- Statut réglementaire (BDPM, ANSM, liste AMA) : non consultés.
+- Statut réglementaire : sirolimus en spécialités RAPAMUNE (comprimés 0,5 et 1 mg, solution buvable), liste I, prescription initiale hospitalière semestrielle, remboursées à 100 % (BDPM, fichiers CIS, CIS_COMPO, CIS_CPD et CIS_CIP, téléchargés le 2026-11-17) ; indication RCP non relue ; ANSM non consultée.
 
 Voir aussi : [metformine](metformine.md), [spermidine](spermidine.md), [psilocybine](psilocybine.md).
 

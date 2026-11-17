@@ -5,7 +5,7 @@ famille: complement
 cibles: [longevite]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Resvératrol
@@ -47,7 +47,7 @@ sources_verifiees: partielle
 ## Formes disponibles et statut
 Faits réglementaires (consultés le 2026-10-06) :
 - **Trans-resvératrol de synthèse** : nouvel aliment autorisé par la décision d'exécution (UE) 2016/1190 du 19 juillet 2016 (règlement (CE) n° 258/97) : compléments en gélules/comprimés, adultes, 150 mg/j maximum ; avis EFSA du 11 décembre 2015 (EFSA Journal 2016;14:4368) (décision relue sur EUR-Lex le 2026-10-06 : capsules ou comprimés uniquement, adultes, 150 mg/j, étiquetage « les personnes qui prennent des médicaments ne doivent consommer le produit que sous surveillance médicale » ; dates confirmées : demande 2012-11-08, avis EFSA 2015-12-11, décision 2016-07-19 ; **confirmé**).
-- Statut en France : DGCCRF, ANSES non consultées ; liste AMA 2026 inaccessible (wada-ama.org, 2026-10-06) [?].
+- Statut en France : DGCCRF, ANSES non consultées ; AMA : le resvératrol ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 - Médicament : aucun usage autorisé du resvératrol.
 
 ## Sécurité, interactions, incompatibilités

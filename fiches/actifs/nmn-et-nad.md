@@ -5,7 +5,7 @@ famille: complement
 cibles: [longevite]
 preuve_globale: B
 statut_fr: mixte
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # NMN, nicotinamide riboside (NR) et NAD+
@@ -55,7 +55,7 @@ Biomarqueur de substitution = **S**. Critère clinique ou fonctionnel = **C**.
 Faits réglementaires (consultés le 2026-10-06 ; le catalogue Novel Food en ligne n'a pas pu être interrogé directement, d'où `sources_verifiees: partielle`) :
 - **Chlorure de nicotinamide riboside (NR)** : autorisé comme nouvel aliment (complément alimentaire), règlement d'exécution (UE) 2020/16 du 10 janvier 2020 ; 300 mg/j adultes, 230 mg/j femmes enceintes ou allaitantes ; extension d'usage évaluée par l'EFSA en 2021 (EFSA Journal 2021;19:6843) (texte FR du règlement 2020/16 lu directement sur EUR-Lex le 2026-10-06 : 300 mg/j population adulte hors femmes enceintes ou allaitantes, 230 mg/j femmes enceintes ou allaitantes, étiquetage « Chlorure de nicotinamide riboside », compléments au sens de la directive 2002/46/CE ; **confirmé**).
 - **β-NMN** : **non autorisé en UE** à ma connaissance. Avis scientifique du panel NDA de l'EFSA adopté le 2026-03-04, publié le 2026-05-11 (EFSA Journal, DOI 10.2903/j.efsa.2026.10007) : concerne le NMN de synthèse, comme source de niacine, jusqu'à 300 mg/j chez l'adulte hors femmes enceintes et allaitantes (page éditeur inaccessible depuis cet environnement ; contenu issu du résumé d'un moteur de recherche). Un règlement d'exécution d'autorisation n'a pas été retrouvé : tant qu'il n'est pas publié, le NMN ne peut pas être mis légalement sur le marché de l'UE comme aliment ou complément. Au 2025-12-24, six demandes de nouvel aliment NMN avaient été déposées d'après un cabinet de conformité (CIRS, source secondaire).
-- Vente en ligne de NMN depuis l'étranger ou en France : zone grise ; DGCCRF non consultée ; liste AMA 2026 (wada-ama.org) : pages et PDF inaccessibles depuis cet environnement le 2026-10-06, statut AMA non vérifié [?]. Catalogue Novel Food et liste de l'Union (EUR-Lex 2017/2470, texte consolidé) : non lisibles (blocage du serveur), donc absence d'autorisation du NMN non confirmée par la liste elle-même.
+- Vente en ligne de NMN depuis l'étranger ou en France : zone grise ; DGCCRF non consultée ; AMA : le NMN (nicotinamide mononucléotide) ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17). Catalogue Novel Food et liste de l'Union (EUR-Lex 2017/2470, texte consolidé) : non lisibles (blocage du serveur), donc absence d'autorisation du NMN non confirmée par la liste elle-même.
 - **Perfusions et injections de NAD+** : proposées dans des cliniques « anti-âge » ; aucun ECR retenu ici, statut non étudié [?]. Pas de protocole dans cette fiche.
 
 ## Sécurité, interactions, incompatibilités
