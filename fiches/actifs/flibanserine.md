@@ -5,7 +5,7 @@ famille: medicament
 cibles: [hormones-sexualite]
 preuve_globale: A
 statut_fr: non_autorise
-derniere_maj: 2026-10-08
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Flibansérine
@@ -27,7 +27,7 @@ Non extrait [?].
 100 mg dans la méta-analyse. Produits vendus en ligne : contenu non vérifié [?].
 
 ## Formes disponibles et statut
-Voie orale. Aucune spécialité dans la BDPM (recherche sur la composition de toutes les spécialités, consulté le 2026-10-08) : non commercialisée légalement en France. Seul document EMA trouvé : décision de dérogation pédiatrique P/20/2008 du 28 avril 2008 (Boehringer Ingelheim, trouble du désir hypoactif chez la femme), qui n'est pas une autorisation de mise sur le marché (EMA, consulté le 2026-10-08). Statut AMA/WADA : non vérifié (liste 2026 inaccessible). Tout achat en ligne relève du marché gris (sous-dosage, contrefaçon).
+Voie orale. Aucune spécialité dans la BDPM (recherche sur la composition de toutes les spécialités, consulté le 2026-10-08) : non commercialisée légalement en France. Seul document EMA trouvé : décision de dérogation pédiatrique P/20/2008 du 28 avril 2008 (Boehringer Ingelheim, trouble du désir hypoactif chez la femme), qui n'est pas une autorisation de mise sur le marché (EMA, consulté le 2026-10-08). Statut AMA/WADA : la flibansérine ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17). Tout achat en ligne relève du marché gris (sous-dosage, contrefaçon).
 
 ## Sécurité, interactions, incompatibilités
 Vertiges, fatigue, nausées, somnolence, insomnie [A]. Interactions (alcool, inhibiteurs du CYP3A4) et contre-indications : non vérifiées, aucun RCP européen ni français n'existant pour cette molécule [?] ; la revue de 2016 cite surtout vertiges et somnolence et juge la sécurité à long terme mal définie.

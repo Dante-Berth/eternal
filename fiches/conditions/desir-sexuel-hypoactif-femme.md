@@ -4,7 +4,7 @@ type: condition
 cibles: [hormones-sexualite]
 preuve_globale: A
 statut_fr: non_autorise
-derniere_maj: 2026-10-08
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Trouble du désir sexuel hypoactif chez la femme
@@ -22,8 +22,8 @@ Non extraits [?]. Un désir bas est souvent multifactoriel (relation, santé men
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
 | [Flibansérine](../actifs/flibanserine.md) | non extrait | [A] effet modeste | absente de la BDPM et de l'EPAR EMA | non applicable |
-| Testostérone chez la femme, tibolone, DHEA | — | [?] non recherché | tibolone : Livial, liste I (BDPM) ; prastérone (DHEA) vaginale : Intrarosa, liste I (BDPM, indication non vérifiée) ; testostérone : spécialités BDPM à indication masculine, aucune spécialité féminine trouvée ; Intrinsa (testostérone, EMA) cité dans le rapport EMA comme médicament centralisé, statut non lu | — |
-| Brémélanotide (PT-141, injectable) | agoniste mélanocortine | [?] non recherché ; fiche à écrire sans protocole | absent de la BDPM et du rapport EMA (consulté le 2026-10-08) ; AMA non vérifié | — |
+| Testostérone chez la femme, tibolone, DHEA | — | [?] non recherché | tibolone : Livial, liste I (BDPM), indication au RCP : traitement hormonal substitutif des symptômes de déficit en estrogènes chez les femmes ménopausées depuis plus d'un an, donc pas le désir sexuel ; la tibolone et la prastérone (DHEA) sont en S1 (agents anabolisants) de la liste AMA 2026, interdites en permanence ; prastérone (DHEA) vaginale : Intrarosa, liste I (BDPM ; le RCP n'a pas pu être lu, indication non vérifiée) ; testostérone : spécialités BDPM à indication masculine, aucune spécialité féminine trouvée ; Intrinsa (testostérone, EMA) cité dans le rapport EMA comme médicament centralisé, statut non lu | — |
+| Brémélanotide (PT-141, injectable) | agoniste mélanocortine | [?] non recherché ; fiche à écrire sans protocole | absent de la BDPM et du rapport EMA (consulté le 2026-10-08) ; AMA 2026 : absent du texte de la liste (lu le 2026-11-17, copie du PDF) | — |
 | TCC / sexothérapie | — | [?] non recherché | acte libre | — |
 
 ## Protocoles : débutant / intermédiaire / avancé
@@ -47,6 +47,6 @@ Baisse de désir gênante, douleurs aux rapports, ménopause, ou changement apr�
 - BDPM (fichiers de téléchargement), https://base-donnees-publique.medicaments.gouv.fr/telechargement — consulté le 2026-10-08 : aucune spécialité flibansérine ni brémélanotide ; Livial, Intrarosa présents.
 - EMA, rapport des médicaments : https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx — consulté le 2026-10-08.
 - EMA, décision pédiatrique P/20/2008 : https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/flibanserin — consulté le 2026-10-08.
-- Non vérifiés : liste AMA 2026, indications de Livial/Intrarosa, statut de l'Intrinsa.
+- Non vérifiés : indication d'Intrarosa (RCP illisible), statut de l'Intrinsa. Liste AMA 2026 lue le 2026-11-17 dans une copie du PDF hébergée par une fédération sportive (tibolone et prastérone en S1) ; flibansérine et brémélanotide ne figurent pas dans le texte de la liste.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

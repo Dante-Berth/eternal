@@ -4,7 +4,7 @@ type: condition
 cibles: [hormones-sexualite]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-11-01
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Baisse de désir chez l'homme et testostérone
@@ -24,8 +24,8 @@ sources_verifiees: partielle
 ## Traitements classés par niveau de preuve
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
-| Testostérone (substitution) | apport exogène | [A, faible certitude] fonction érectile, obèses ; libido meilleure que clomifène | médicament sur ordonnance (liste I) : AndroGel, Testavan, Nebido, Testostérone Besins/Desma ; prescription initiale réservée à certains spécialistes (endocrinologie, urologie, diabétologie, gynécologie, nutrition, andrologie) ; injectables Besins et Desma remboursés 65 %, gels et Nebido sans taux renseigné (BDPM, consulté le 2026-10-08) ; dopage : liste AMA 2026 non ouverte à la source, non vérifié | non relevé |
-| Clomifène | SERM, stimule la production endogène | [A, faible certitude] ; hors AMM pour cet usage | Clomid 50 mg : liste I, remboursé 65 % ; l'avis HAS 2019 cite des indications d'induction de l'ovulation, de stérilité par anovulation et d'aménorrhée, aucune indication masculine (BDPM, HAS, consulté le 2026-10-08) ; AMA non vérifié | non relevé |
+| Testostérone (substitution) | apport exogène | [A, faible certitude] fonction érectile, obèses ; libido meilleure que clomifène | médicament sur ordonnance (liste I) : AndroGel, Testavan, Nebido, Testostérone Besins/Desma ; prescription initiale réservée à certains spécialistes (endocrinologie, urologie, diabétologie, gynécologie, nutrition, andrologie) ; injectables Besins et Desma remboursés 65 %, gels et Nebido sans taux renseigné (BDPM, consulté le 2026-10-08) ; dopage : la testostérone est nommée en S1 (agents anabolisants), interdite en permanence (liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17)) | non relevé |
+| Clomifène | SERM, stimule la production endogène | [A, faible certitude] ; hors AMM pour cet usage | Clomid 50 mg : liste I, remboursé 65 % ; l'avis HAS 2019 cite des indications d'induction de l'ovulation, de stérilité par anovulation et d'aménorrhée, aucune indication masculine (BDPM, HAS, consulté le 2026-10-08) ; AMA : le clomifène est nommé en S4.2 (anti-œstrogènes), interdit en permanence (liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17)) | non relevé |
 | Mode de vie structuré (poids, exercice) | — | [A, faible certitude] dans la NMA, seul ou combiné | libre | 0 € |
 | Agonistes GLP-1 | perte de poids | inclus dans la NMA, résultat sexuel non extrait [?] | voir [GLP-1](../actifs/semaglutide-et-glp1.md) | — |
 
