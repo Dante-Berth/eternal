@@ -26,7 +26,7 @@ Dépistage, vaccins, cancers, risques. 171 fiches. Page générée par `python3 
 
 **complement** : [Tardyferon 80 mg (sulfate ferreux)](../../fiches/produits/tardyferon-80-mg.md) [A] · [Uvedose 100 000 UI (vitamine D3, médicament)](../../fiches/produits/uvedose-100000-ui.md) [A] (aussi : muscle-os) · [Vitamine D3 lanoline en gouttes — Nutri&Co](../../fiches/produits/vitamine-d3-nutri-and-co-lanoline.md) [A] (aussi : muscle-os) · [Zymad 10 000 UI/ml, gouttes (vitamine D3, médicament)](../../fiches/produits/zymad-vitamine-d3.md) [A] (aussi : muscle-os)
 
-**alimentation** : [Solutés de réhydratation orale en sachets (France) : Adiaril, Fanolyte, Hydranova, Picolite, Physiosalt, Viatol, LB SRO](../../fiches/produits/solutes-de-rehydratation-orale-sachets.md) [A]
+**alimentation** : [Solutés de réhydratation orale en sachets (France)](../../fiches/produits/solutes-de-rehydratation-orale-sachets.md) [A]
 
 ## Protocoles (2)
 
