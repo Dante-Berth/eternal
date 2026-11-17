@@ -19,6 +19,7 @@ Leviers transversaux, qui servent toutes les catégories. Trois fiches de synth�
 - [Régime méditerranéen](../../fiches/actifs/regime-mediterraneen.md)
 - [Régime DASH](../../fiches/actifs/regime-dash.md)
 - [Sodium et potassium : sel et substituts de sel](../../fiches/actifs/sodium-et-potassium.md)
+- [Hydratation : boissons, aliments, solutés de réhydratation](../../fiches/actifs/hydratation.md)
 - [Régime MIND](../../fiches/actifs/regime-mind.md)
 - [Régimes végétarien et végétalien](../../fiches/actifs/regime-vegetarien-vegetalien.md)
 - [Régime cétogène et pauvre en glucides](../../fiches/actifs/regime-cetogene-et-pauvre-en-glucides.md)

@@ -43,6 +43,8 @@ sources_verifiees: partielle
 ## Produits notables
 Aucun. Voir aussi [thé et santé](the-et-sante.md), [cacao](cacao-et-chocolat-noir.md), [prévention des cancers](../conditions/prevention-des-cancers.md).
 
+Voir aussi : [Hydratation](hydratation.md) (café et rétention d'eau, sodium en effort).
+
 ## Sources
 1. Poole et al. *BMJ* 2017 — PMID 29167102 — [DOI](https://doi.org/10.1136/bmj.j5024)
 2. Penson et al. *Crit Rev Food Sci Nutr* 2018 — PMID 28084806 — [DOI](https://doi.org/10.1080/10408398.2016.1272045)

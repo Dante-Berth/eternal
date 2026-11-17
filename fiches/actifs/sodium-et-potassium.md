@@ -65,6 +65,8 @@ Limites : population rurale chinoise, forte consommation de sel de cuisine ; tra
 ## Produits notables
 Aucune fiche produit (sels de régime vendus en France non relevés) [?].
 
+Voir aussi : [Hydratation](hydratation.md) (café et rétention d'eau, sodium en effort).
+
 ## Sources
 - PMID 33586450 — Filippini T et al., *Circulation* 2021. doi:10.1161/CIRCULATIONAHA.120.050371 (résumé relu)
 - PMID 34459569 — Neal B et al., SSaSS, *N Engl J Med* 2021. doi:10.1056/NEJMoa2105675 (résumé relu)

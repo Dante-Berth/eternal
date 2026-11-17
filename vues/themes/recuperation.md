@@ -10,6 +10,7 @@
 ## Actifs
 - [Entraîner les tendons (charge progressive)](../../fiches/actifs/entrainement-des-tendons.md)
 - [Alimentation et récupération](../../fiches/actifs/alimentation-recuperation.md)
+- [Hydratation : boissons, aliments, solutés de réhydratation](../../fiches/actifs/hydratation.md)
 - [Alimentation, compléments et tendons](../../fiches/actifs/alimentation-tendons.md)
 - [Cerise acide](../../fiches/actifs/cerise-acide.md)
 - [Immersion froide / cryothérapie](../../fiches/actifs/immersion-froide.md)
