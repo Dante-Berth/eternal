@@ -5,7 +5,7 @@ famille: medicament
 cibles: [cheveux]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-08
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Minoxidil
@@ -59,7 +59,7 @@ sources_verifiees: partielle
 | Oral faible dose | Aucune spécialité orale autorisée pour la chute de cheveux : usage hors AMM, sur décision médicale |
 | Cosmétiques | Le minoxidil n'est pas un ingrédient cosmétique : un shampooing « au minoxidil » vendu comme cosmétique est anormal |
 
-AMA : le texte de la liste des interdictions 2026 n'a pas pu être consulté directement (PDF du site wada-ama.org inaccessible depuis mes outils) ; les communications officielles 2026 consultées (AFLD, consulté le 2026-10-03) ne citent pas le minoxidil. Statut AMA à confirmer sur la liste 2026 ou via medicaments.afld.fr.
+AMA : le minoxidil ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Irritation, prurit, desquamation : plus fréquents avec le 5 % qu'avec le 2 % [B] (PMID 12196747, 15034503).

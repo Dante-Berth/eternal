@@ -5,7 +5,7 @@ famille: medicament
 cibles: [cheveux]
 preuve_globale: B
 statut_fr: hors_amm
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Minoxidil oral à faible dose (LDOM)
@@ -38,7 +38,7 @@ sources_verifiees: partielle
 ## Formes disponibles et statut
 - Oral : hors AMM pour la chute de cheveux ; aucune spécialité orale autorisée pour cette indication (BDPM, consultée le 2026-10-03, rapportée dans la fiche [minoxidil](minoxidil.md)). Je n'ai pas reconsulté la BDPM ni l'ANSM le 2026-10-06.
 - Sublingual : un ECR sublingual existe (PMID 39774750) ; statut réglementaire non vérifié [?].
-- AMA : sans objet pour cette fiche ; non vérifié.
+- AMA : le minoxidil ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - **Hypertrichose** : effet le plus fréquent, jusqu'à 49 % à 5 mg (PMID 38598226) et 15,1 % dans une cohorte de 1 404 patients (PMID 33639244, citée dans [minoxidil](minoxidil.md)) [B].

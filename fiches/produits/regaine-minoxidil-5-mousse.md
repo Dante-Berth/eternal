@@ -5,7 +5,7 @@ famille: medicament
 cibles: [cheveux]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 actif_principal: "minoxidil"
 concentration: "5 % (50 mg/g)"
@@ -29,7 +29,7 @@ Composition selon la notice suisse (Compendium.ch, titulaire JNTL Consumer Healt
 - France : aucune fiche « Regaine mousse » trouvée dans la BDPM ; la mousse 5 % enregistrée est **Alostil 5 % mousse** (Kenvue France, prix libre, non remboursable) (BDPM, fiche 69250554, consulté le 2026-10-06). Un « Regaine » en France relève donc d'un produit autorisé dans un autre pays, revendu par des intermédiaires [?] : statut d'importation non vérifié.
 - Le « Regaine 5 % solution » figure dans le même groupe générique que l'Alostil 5 % solution (BDPM, consulté le 2026-10-06).
 - Suisse : indiqué dans l'alopécie androgénétique masculine, contre-indiqué chez la femme et avant 18 ans ; alerte de décembre 2025 sur l'hypertrichose chez l'enfant après exposition accidentelle (Compendium.ch, consulté le 2026-10-06).
-- AMA : sans objet pour le minoxidil topique, non vérifié sur la liste de l'année [?].
+- AMA : le minoxidil ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Ce que dit la marque vs ce que disent les études
 - « Résultats visibles dès 12 semaines, cliniquement prouvés » (page revendeur) : l'essai de la mousse mesure l'effet à 16 semaines [B, ECR unique n=352] (PMID 17761356) ; sur 5 % solution, supériorité sur 2 % à 48 semaines [B, ECR unique n=393] (PMID 12196747). Le résultat à 12 semaines n'est pas retrouvé dans les résumés lus [M].
