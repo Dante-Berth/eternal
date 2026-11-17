@@ -4,7 +4,7 @@ type: condition
 cibles: [hormones-sexualite, coeur-metabolisme, peau, cheveux, sante-mentale]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # SOPK (syndrome des ovaires polykystiques)
@@ -56,7 +56,7 @@ sources_verifiees: partielle
 - Létrozole : 4 anomalies congénitales majeures vs 1 sous clomifène (différence non significative, P=0,65) ; clomifène associé à davantage de grossesses gémellaires (7,4 % vs 3,4 %) (PMID 25006718).
 - Metformine : effets digestifs et contre-indications rénales à confirmer (RCP non consulté) [?] ; voir [metformine](../actifs/metformine.md).
 - Pilule combinée : contre-indications et risque thromboembolique : non recherchés [?].
-- Statut AMA : spironolactone interdite (S5) en compétition selon la fiche dédiée ; statut 2026 à confirmer.
+- Statut AMA : la spironolactone est nommée en S5 (diurétiques et agents masquants), interdite en et hors compétition (liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17)). La metformine ne figure pas dans le texte.
 
 ## Quand consulter
 - Cycles irréguliers persistants, hirsutisme, acné ou chute de cheveux féminine ([alopécie androgénétique féminine](alopecie-androgenetique-femme.md), [acné](acne.md)), difficulté à concevoir, projet de grossesse, ou symptômes de diabète ou d'apnée du sommeil.
