@@ -5,7 +5,7 @@ famille: cosmetique
 cibles: [cheveux]
 preuve_globale: B
 statut_fr: cosmetique
-derniere_maj: 2026-10-03
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Caféine topique (shampooings, lotions)
@@ -40,7 +40,7 @@ sources_verifiees: partielle
 ## Formes disponibles et statut
 - Shampooings, lotions et sérums vendus comme cosmétiques en France (supermarchés, pharmacies). Statut d'ingrédient dans CosIng non consulté [?].
 - Pas de médicament topique à base de caféine pour la chute de cheveux sur la BDPM [?] (non recherché en détail).
-- AMA : sans objet pour un shampooing ; la place de la caféine dans le programme de surveillance AMA 2026 n'a pas été relue [?].
+- AMA : sans objet pour un shampooing ; la caféine n'est pas interdite, elle figure dans le Programme de suivi 2026 (« not considered Prohibited Substances »), liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Effets indésirables minimes dans les études topiques [B] (PMID 41187241). Pas d'interaction documentée avec le minoxidil.

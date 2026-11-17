@@ -5,7 +5,7 @@ famille: complement
 cibles: [coeur-metabolisme, cerveau]
 preuve_globale: B
 statut_fr: aliment
-derniere_maj: 2026-10-06
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 actif_principal: "Poudre de thé vert matcha (EGCG, L-théanine, caféine)"
 concentration: "100 % matcha ; teneurs en actifs non déclarées par la marque. Essai de référence : 2,7 g = 301 mg catéchines, 50 mg théanine, 72 mg caféine (matcha de l'étude, pas ce produit)"
@@ -28,7 +28,7 @@ Matcha bio d'Uji à prix correct (19,90 € les 30 g, ≈ 663 €/kg), mais l'é
 Composition, origine (Uji, Japon ; famille Nagata ; cultivars Yabukita, Saemidori, Okumidori ; récolte de printemps) : aromandise.com, consulté le 2026-10-06. Aucune analyse indépendante de ce lot (métaux lourds, caféine) trouvée [?].
 
 ## Statut réglementaire
-Aliment (thé), non complément alimentaire. Label AB (certification déclarée par la marque ; non vérifiée sur l'annuaire de l'Agence Bio) [?]. Pas d'allégation de santé autorisée UE pour le matcha ; formulations de la marque (« stimulant, aide à résister à la fatigue physique et mentale ») à lire comme marketing [M]. Non concerné par l'AMA (caféine hors liste d'interdiction, surveillance seulement) : non revérifié sur la liste 2026 [?].
+Aliment (thé), non complément alimentaire. Label AB (certification déclarée par la marque ; non vérifiée sur l'annuaire de l'Agence Bio) [?]. Pas d'allégation de santé autorisée UE pour le matcha ; formulations de la marque (« stimulant, aide à résister à la fatigue physique et mentale ») à lire comme marketing [M]. Non concerné par l'AMA : la caféine est au Programme de suivi 2026 (« not considered Prohibited Substances »), liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Ce que dit la marque vs ce que disent les études
 | La marque dit | Les études |

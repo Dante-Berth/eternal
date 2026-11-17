@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [coeur-metabolisme, prevention, longevite]
 preuve_globale: B
 statut_fr: aliment
-derniere_maj: 2026-11-15
+derniere_maj: 2026-11-17
 sources_verifiees: partielle
 ---
 # Café et santé
@@ -32,7 +32,7 @@ sources_verifiees: partielle
 - 3-4 tasses/j correspondent au creux de risque dans les méta-analyses résumées ; taille de la tasse et type de café non précisés dans l'extrait lu [?].
 
 ## Formes disponibles et statut
-- Aliment. Statut réglementaire (ANSES, apports) : non consulté. AMA : la caféine n'est plus interdite (non vérifié cette année).
+- Aliment. Statut réglementaire (ANSES, apports) : non consulté. AMA : la caféine n'est pas une substance interdite : elle figure dans le Programme de suivi 2026 (« not considered Prohibited Substances »), liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Grossesse et fracture ci-dessus. Anxiété, insomnie, hypertension, interactions médicamenteuses : non recherchées dans cette fiche (voir [caféine](cafeine.md), [insomnie](../conditions/insomnie.md)).
