@@ -5,7 +5,7 @@ famille: comportement
 cibles: [prevention, cerveau, muscle-os]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-18
 sources_verifiees: partielle
 ---
 # Hydratation : boissons, aliments, solutés de réhydratation
@@ -38,7 +38,10 @@ La rétention d'eau après ingestion dépend du volume, de la densité énergét
 ### Aliments riches en eau (concombre, laitue, pastèque, fraise, melon, orange, soupes)
 - Part de l'eau alimentaire dans l'apport total : enquête nationale australienne 2011-2012 (deux rappels de 24 h). L'humidité des aliments représente 25 % de l'eau totale chez l'adulte (37 % eau de boisson, 37 % autres boissons) et 29 % chez l'enfant et l'adolescent. [B, enquête transversale, population australienne] Ce chiffre décrit ce qu'on consomme, pas l'efficacité d'un aliment ; il n'est pas forcément transposable à la France.
 - Chez l'adulte de cette enquête, un apport total en eau plus élevé va avec plus de fruits, de légumes et de fibres, et moins de sodium et de sucres libres. Association, pas causalité. [B, enquête transversale]
-- Recherches PubMed du 2026-11-17 (eau + aliments, pastèque, « food hydration », rétention d'eau) : aucun essai trouvé qui compare l'hydratation d'un aliment solide à celle de l'eau ou du lait. [?] La teneur en eau par aliment (concombre, pastèque, etc.) vient de tables nutritionnelles non consultées (non lu).
+- Teneur en eau (g pour 100 g d'aliment cru, USDA FoodData Central, base SR Legacy, consultée le 2026-11-18 via l'API) : céleri 95,4 ; radis 95,3 ; courgette (avec peau) 94,8 ; concombre (avec peau) 95,2 (pelé 96,7) ; laitue verte 95,0 et romaine 94,6 ; tomate orange 94,8 (verte 93,0) ; pastèque 91,4 ; fraise 91,0 ; melon cantaloup 90,2 ; orange 87,1. Ce sont des données de composition, sans tag : elles disent combien d'eau un aliment contient, pas combien l'organisme en retient. Le tableau CIQUAL (ANSES), référence française, n'a pas été consulté. Aliments cuits, produits laitiers, pain : non relevés (limite de débit de l'API).
+- Soupes et bouillons : dans l'essai de Ray 1998 (n=30), bouillon et soupe ont mieux restauré le volume plasmatique après déshydratation qu'une boisson peu salée (détails dans [Poudres et sachets d'électrolytes](../produits/poudres-electrolytes-hydratation.md)). [B, ECR unique n=30] Le sodium du plat joue sans doute un rôle ; l'essai ne le sépare pas de l'eau.
+- Ordre de grandeur (calcul à partir du tableau) : 150 g de concombre ≈ 143 g d'eau, un bol de 250 g de pastèque ≈ 229 g. Ces quantités ne remplacent pas un verre d'eau pour qui a soif : il faut manger beaucoup pour égaler un litre.
+- Recherches PubMed du 2026-11-17 (eau + aliments, pastèque, « food hydration », rétention d'eau) : aucun essai trouvé qui compare l'hydratation d'un aliment solide à celle de l'eau ou du lait. [?] 
 
 ## Concentrations étudiées vs concentrations vendues
 - Soluté de réhydratation : composition de la formule à osmolarité réduite non relevée dans le résumé consulté (non lu). 
@@ -74,5 +77,7 @@ La rétention d'eau après ingestion dépend du volume, de la densité énergét
 6. Sui et al. *Nutrients* 2016 (enquête australienne eau et boissons) — PMID 27792184 — [DOI](https://doi.org/10.3390/nu8110678)
 7. EFSA NDA Panel, avis scientifique sur les valeurs de référence pour l'eau, *EFSA Journal* 2010;8(3):1459 — [DOI](https://doi.org/10.2903/j.efsa.2010.1459) — chiffres relevés via résumé secondaire, page inaccessible le 2026-11-17
 8. BDPM, fichier CIS_bdpm (consulté le 2026-11-17)
+9. USDA FoodData Central, SR Legacy (teneur en eau : cucumber 169225/168409, watermelon 167765, lettuce 169249/169247, strawberries 167762, cantaloupe 169092, oranges 169918, tomatoes 170502/170456, celery 169988, zucchini 169291, radishes 169276) — consulté le 2026-11-18
+10. Ray et al. *J Appl Physiol* 1998 — PMID 9760324 — [DOI](https://doi.org/10.1152/jappl.1998.85.4.1329)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
