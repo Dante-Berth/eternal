@@ -14,7 +14,8 @@ sources_verifiees: partielle
 - Aucune spécialité à base de flibansérine dans la BDPM ni dans le rapport EMA des médicaments (EPAR) (consulté le 2026-10-08) : hors du circuit légal en France. Seul document EMA trouvé : une dérogation pédiatrique de 2008. Absence aux États de l'UE autres que la France : non vérifiée procédure par procédure.
 - Les effets indésirables (vertiges, somnolence, nausées, fatigue, insomnie) sont plus fréquents que sous placebo [A].
 - Alcool : désir subjectif parfois accru à dose modérée, excitation génitale réduite à 0,10 % d'alcoolémie, risque de dysfonction accru en usage chronique (voir section dédiée) [B].
-- Compléments « libido féminine », hormones (ménopause), bupropion, sexothérapie : non recherchés dans cette session [?].
+- Tribulus et ginseng : bénéfices rapportés sur le désir par une méta-analyse, mais très peu d'essais et certitude très basse [B] ; maca : résultats mixtes chez la femme [B].
+- Hormones (ménopause), sexothérapie : non recherchés dans cette session [?].
 
 ## Mécanismes
 Non extraits [?]. Un désir bas est souvent multifactoriel (relation, santé mentale, médicaments, ménopause) ; ce point n'est pas sourcé ici.
@@ -46,6 +47,13 @@ Non rédigés.
 - Conclusion : à dose modérée, l'effet est surtout psychologique (désinhibition, attente) ; à dose élevée, la réponse génitale diminue ; en usage chronique, le risque de dysfonction augmente. Pas d'essai testant l'alcool comme traitement du désir hypoactif [?].
 - Interaction : alcool contre-indiqué avec la flibansérine (hypotension, syncope, sédation) [B, essai de phase 1 et analyse poolée] (PMID 28608926).
 
+## Compléments à base de plantes (tribulus, maca, ginseng)
+- Tribulus terrestris : revue systématique de 5 ECR (279 femmes, pré et post-ménopausées) : scores de fonction sexuelle en hausse après 1 à 3 mois, testostérone en hausse chez les préménopausées, pas d'effet indésirable grave, mais **certitude GRADE très basse**, sans méta-analyse possible (hétérogénéité) [B] (PMID 32736394). Une méta-analyse de produits naturels (20 études) trouve pour le tribulus un SMD de 1,12 (IC 95 % 0,46-1,79) sur la fonction globale et de 1,08 (0,52-1,63) sur le désir, face au placebo, à partir de très peu d'essais ; ces tailles d'effet sont très élevées pour peu d'essais, donc à lire avec méfiance [B] (PMID 34638031). Essai randomisé de 104 femmes (deux posologies, 90 jours) : FSFI en hausse dans les deux bras, mais **sans groupe placebo** et sans changement de la vascularisation clitoridienne au Doppler [B, ouvert] (PMID 34142638).
+- Ginseng (Panax) : même méta-analyse, désir SMD 0,59 (0,27-0,90), excitation SMD 0,54 (0,11-0,97) face au placebo ; le trèfle rouge ne se distingue pas du placebo [B] (PMID 34638031). Voir [ginseng.md](../actifs/ginseng.md).
+- Maca (Lepidium meyenii) : revue narrative 2026 : effet sur la libido cohérent chez l'homme, résultats **mixtes chez les femmes seules, souvent ménopausées** ; essais le plus souvent à environ 3 g/j de poudre ; pas de hausse des hormones sexuelles notée [B, revue narrative] (PMID 42680584). Dans la dysfonction induite par antidépresseurs, la maca à forte dose, le SAMe et le safran peuvent aider, résultats mixtes, ginkgo et yohimbine sans effet [B] (PMID 35892716). Voir [safran.md](../actifs/safran.md).
+- Dysfonction induite par antidépresseurs chez la femme : bupropion SR 150 mg x2/j améliore désir (1,74 ; 1,03-2,44), excitation et orgasme face au placebo, mais certitude GRADE basse, médicament sur ordonnance [B] (PMID 39985829).
+- Limites : produits non standardisés (teneur variable), essais courts, souvent sans placebo ou monocentriques. Effets indésirables et interactions à long terme : non évalués dans ces résumés [?]. Statut réglementaire en France (complément alimentaire, plantes autorisées) : non vérifié ici [?].
+
 ## Quand consulter
 Baisse de désir gênante, douleurs aux rapports, ménopause, ou changement après un médicament : gynécologue ou médecin traitant.
 
@@ -56,6 +64,7 @@ Baisse de désir gênante, douleurs aux rapports, ménopause, ou changement apr�
 - EMA, rapport des médicaments : https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx — consulté le 2026-10-08.
 - EMA, décision pédiatrique P/20/2008 : https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/flibanserin — consulté le 2026-10-08.
 - PMID 7624547 (Beckman & Ackerman 1995), 19728070 (Schacht 2009), 23857517 (George 2013), 21439287 (George 2011), 20367775 (Gilmore 2010), 30958036 (George 2019), 37131197 (Salari 2023, BMC Womens Health), 28784408 (Kumar 2017), 30072650 (Jenczura 2018), 28608926 (Stevens 2017) — résumés lus via PubMed le 2026-11-18.
+- PMID 32736394 (tribulus, revue systématique 2020), 34638031 (produits naturels, méta-analyse 2021), 34142638 (tribulus, ECR 2021), 42680584 (maca, revue 2026), 35892716 (nutraceutiques et dysfonction due aux antidépresseurs, 2022), 39985829 (traitements pharmacologiques, 2025) — résumés lus via PubMed le 2026-11-18.
 - Non vérifiés : indication d'Intrarosa (RCP illisible), statut de l'Intrinsa. Liste AMA 2026 lue le 2026-11-17 dans une copie du PDF hébergée par une fédération sportive (tibolone et prastérone en S1) ; flibansérine et brémélanotide ne figurent pas dans le texte de la liste.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
