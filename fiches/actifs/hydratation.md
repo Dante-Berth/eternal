@@ -53,7 +53,10 @@ La rétention d'eau après ingestion dépend du volume, de la densité énergét
 - **Probiotiques (diarrhée aiguë infectieuse)** : Cochrane de 82 études et 12 127 participants. Dans les essais à faible risque de biais, pas de différence sur la diarrhée de 48 h ou plus (RR 1,00 ; IC 95 % 0,91 à 1,09) ni sur la durée (certitude très faible). [A] Ce n'est pas un complément d'hydratation : le soluté de réhydratation reste la base.
 - **Alanyl-glutamine** : aucun essai d'hydratation retrouvé par la recherche PubMed du 2026-11-18 (résultats hors sujet : dialyse péritonéale, entéropathie de l'enfant). [?]
 - **Eau de coco** : un seul essai relu (n=12, voir potassium), pas de méta-analyse trouvée. [B]
-- Citrulline, arginine, fibres (psyllium, graines de chia), aloe vera, vitamine D, tablettes de sel : non cherchés. [?]
+- **Citrulline, arginine** : aucun essai sur l'hydratation, la rétention d'eau ou la tolérance à la chaleur chez l'humain trouvé le 2026-11-18. [?] Les recherches PubMed ramènent des articles sur l'arginine-vasopressine (hormone antidiurétique), un autre sujet, et un article animal sur la citrulline chez le poulet exposé à la chaleur. [C] Leur intérêt supposé (oxyde nitrique, performance) n'est pas un effet d'hydratation.
+- **Fibres (psyllium, chia, glucomannane, alginate)** : aucun essai d'hydratation corporelle trouvé le 2026-11-18 ; les résultats portent sur les propriétés physiques de gels de fibres (in vitro) ou sur la constipation et la satiété, sans mesure de l'eau corporelle. [?] Le gonflement d'une fibre dans l'eau ne prouve pas qu'elle fait retenir davantage d'eau à l'organisme. [D] pour les données de gonflement in vitro.
+- **Aloe** : aucun essai d'hydratation corporelle avec le gel ou le jus d'aloe vera trouvé. [?] Les essais existants portent sur le stérol d'aloe, un extrait différent du gel, et sur la peau : 64 femmes, yaourt enrichi, 12 semaines, hydratation et perte d'eau transépidermique améliorées ; 122 volontaires, dose plus faible, perte d'eau transépidermique réduite mais hydratation améliorée seulement dans un sous-groupe « peau sèche » non prévu au protocole. [B, ECR unique n=64 ; B, ECR unique n=122] Les deux essais associent des auteurs d'un fabricant d'ingrédients (Morinaga Milk Industry). Tolérance du latex d'aloe (laxatif) : non recherchée.
+- Vitamine D, tablettes de sel : non cherchés. [?]
 
 ### Aliments riches en eau (concombre, laitue, pastèque, fraise, melon, orange, soupes)
 - Part de l'eau alimentaire dans l'apport total : enquête nationale australienne 2011-2012 (deux rappels de 24 h). L'humidité des aliments représente 25 % de l'eau totale chez l'adulte (37 % eau de boisson, 37 % autres boissons) et 29 % chez l'enfant et l'adolescent. [B, enquête transversale, population australienne] Ce chiffre décrit ce qu'on consomme, pas l'efficacité d'un aliment ; il n'est pas forcément transposable à la France.
@@ -131,5 +134,8 @@ La rétention d'eau après ingestion dépend du volume, de la densité énergét
 33. Otsuka et al. *Med Sci Sports Exerc* 2025 (glycérol, sodium, isomaltulose ou saccharose) — PMID 40472198 — [DOI](https://doi.org/10.1249/MSS.0000000000003776)
 34. Ali et al. *J Glob Health* 2024 (zinc, diarrhée de l'enfant) — PMID 39641338 — [DOI](https://doi.org/10.7189/jogh.14.04212)
 35. Collinson et al. *Cochrane Database Syst Rev* 2020 (probiotiques, diarrhée aiguë) — PMID 33295643 — [DOI](https://doi.org/10.1002/14651858.CD003048.pub4)
+36. Tanaka et al. *Skin Pharmacol Physiol* 2017 (stérol d'aloe, peau) — PMID 28088806 — [DOI](https://doi.org/10.1159/000454718)
+37. Kaminaka et al. *J Dermatol* 2020 (stérol d'aloe à faible dose, peau) — PMID 32515040 — [DOI](https://doi.org/10.1111/1346-8138.15428)
+38. Chowdhury. *Anim Sci J* 2023 (L-citrulline, poulet, chaleur) — PMID 36938778 — [DOI](https://doi.org/10.1111/asj.13826)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
