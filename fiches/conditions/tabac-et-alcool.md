@@ -4,7 +4,7 @@ type: condition
 cibles: [prevention, cerveau, coeur-metabolisme]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-18
 sources_verifiees: partielle
 ---
 # Tabac et alcool
@@ -69,6 +69,9 @@ Pourquoi la « courbe en J » apparaissait : dans les études où l'âge moyen e
 - Méta-analyse de 27 études (adultes sains) : même une faible dose (≤ 0,5 g/kg, environ 2 verres) réduit le sommeil paradoxal ; la latence au sommeil lent profond n'est raccourcie qu'à forte dose (≥ 0,85 g/kg, environ 5 verres). L'effet sur la durée totale, l'efficacité et les éveils ne peut pas être déterminé avec certitude [A, hétérogène] (PMID 39631226).
 - Essai croisé, 24 jeunes buveurs sociaux : après une alcoolémie de 0,084 % au coucher, la puissance delta NREM augmente dans les premiers cycles, mais l'alpha frontal aussi, signe d'éveil partiel [B] (PMID 25597245). Voir [sommeil profond](../actifs/sommeil-profond.md).
 
+### Alcool et fonction sexuelle féminine
+Détail et références dans [désir sexuel hypoactif chez la femme](desir-sexuel-hypoactif-femme.md) : consommation chronique associée à plus de dysfonction sexuelle (méta-analyse de 7 études, OR 1,74, IC 95 % 1,006-3,04 ; observationnel) [B] (PMID 37131197) ; excitation génitale réduite à 0,10 % d'alcoolémie [B] (PMID 21439287).
+
 ### Alcool : sevrage et maintien de l'abstinence
 - Médicaments du trouble de l'usage (ambulatoire) : acamprosate NNT 12 (8-26) pour éviter le retour à toute consommation ; naltrexone orale 50 mg/j NNT 20 pour retour à toute consommation et NNT 12 pour retour à une forte consommation ; pas de différence acamprosate vs naltrexone [A] (PMID 24825644). Nalméfène et topiramate : amélioration de certains critères de consommation, preuve modérée, usage hors AMM pour le topiramate selon la méta-analyse (PMID 24825644). Statut FR : acamprosate (Aotal et génériques) présent dans la BDPM (consulté le 2026-10-08) ; BDPM, consultée le 2026-11-17 : acamprosate en liste II, remboursé à 65 % ; naltrexone 50 mg en liste I, remboursée à 65 % ; nalméfène (SELINCRO) en liste I, remboursé à 30 %. Je ne donne aucune posologie.
 - Sevrage médicalisé : la Cochrane rappelle que les benzodiazépines constituent le traitement de première ligne du syndrome de sevrage alcoolique ; les anticonvulsants ne montrent pas de supériorité significative sur le placebo, et la carbamazépine n'a un avantage que sur le score CIWA-Ar vs benzodiazépines dans 3 études (262 participants), preuve limitée [A] (PMID 20238337). Un sevrage brutal chez un buveur dépendant est dangereux (convulsions, delirium tremens) : voir Quand consulter ; cette rubrique ne remplace pas un avis médical. Recommandations HAS/SFA sur le sevrage : [?] non consultées.
@@ -131,5 +134,6 @@ Voir aussi : [Anxiété](anxiete.md) · [Dépression](depression.md) · [Vue : D
 - Assurance maladie, prise en charge du sevrage tabagique (page du 2025-12-04) : https://www.ameli.fr/medecin/exercice-liberal/regles-de-prescription-et-formalites/medicaments-et-dispositifs/prise-en-charge-sevrage-tabagique — consulté le 2026-10-08.
 - BDPM (fichiers CIS, CIS_COMPO, CIS_CIP, CIS_CPD), https://base-donnees-publique.medicaments.gouv.fr/ — consulté le 2026-10-08 : Champix et génériques actifs, liste I, 65 % ; cytisine absente.
 - Non vérifiés : recommandations HAS (403), ANSM, Tabac Info Service, statut AMA, tarifs. Statuts BDPM revérifiés le 2026-11-17 (voir tableaux).
+- PMID 21439287 — George et al., Horm Behav 2011 (alcool, excitation vaginale) ; PMID 37131197 — Salari et al., BMC Womens Health 2023 (7 études, 50 225 femmes). Résumés lus via PubMed le 2026-11-18.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
