@@ -67,6 +67,7 @@ Baisse de désir gênante, douleurs aux rapports, ménopause, ou changement apr�
 - EMA, décision pédiatrique P/20/2008 : https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/flibanserin — consulté le 2026-10-08.
 - PMID 7624547 (Beckman & Ackerman 1995), 19728070 (Schacht 2009), 23857517 (George 2013), 21439287 (George 2011), 20367775 (Gilmore 2010), 30958036 (George 2019), 37131197 (Salari 2023, BMC Womens Health), 28784408 (Kumar 2017), 30072650 (Jenczura 2018), 28608926 (Stevens 2017) — résumés lus via PubMed le 2026-11-18.
 - PMID 38328764 (cas d'atteinte hépatorénale, 2024), 34626781 (terrestrosine D, rat, 2021) ; PMID 32736394 (tribulus, revue systématique 2020), 34638031 (produits naturels, méta-analyse 2021), 34142638 (tribulus, ECR 2021), 42680584 (maca, revue 2026), 35892716 (nutraceutiques et dysfonction due aux antidépresseurs, 2022), 39985829 (traitements pharmacologiques, 2025) — résumés lus via PubMed le 2026-11-18.
+- PMID 19719333, 18637764, 19913311 (interactions du ginseng), 33871063 (Cochrane 2021, ginseng et érection) : références vérifiées dans [ginseng.md](../actifs/ginseng.md).
 - Non vérifiés : indication d'Intrarosa (RCP illisible), statut de l'Intrinsa. Liste AMA 2026 lue le 2026-11-17 dans une copie du PDF hébergée par une fédération sportive (tibolone et prastérone en S1) ; flibansérine et brémélanotide ne figurent pas dans le texte de la liste.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
