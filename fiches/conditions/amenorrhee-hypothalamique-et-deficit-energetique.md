@@ -24,12 +24,12 @@ sources_verifiees: partielle
 ## Conséquences
 | Domaine | Ce qui est établi | Preuve |
 |---|---|---|
-| Os | Densité et microarchitecture plus basses, fractures plus fréquentes chez les oligo-aménorrhéiques (PMID 31603998) ; densité peu récupérable si la masse osseuse de pic est entamée : non sourcé dans cette fiche | [B] |
+| Os | Densité et microarchitecture plus basses, fractures plus fréquentes chez les oligo-aménorrhéiques (PMID 31603998)  ; chez l'adolescente anorexique, l'accrétion osseuse est ralentie, avec une inquiétude pour la masse osseuse de pic (revue, PMID 24898127) ; reprise de poids et reprise des règles : leviers les plus efficaces sur la densité (revue, PMID 33666707). Le caractère irréversible du déficit osseux n'est pas démontré dans ces résumés | [B] |
 | Fractures de stress | Plus de risque en énergie disponible basse (PMID 39485653) | [A, hétérogène] |
 | Cœur et vaisseaux (anorexie mentale, forme sévère) | Bradycardie, hypotension, dérégulation de la vasoconstriction périphérique, masse ventriculaire plus basse ; la mort subite par arythmie n'est pas démontrée causalement (PMID 26710932) | [A, revue systématique, anorexie sévère uniquement] |
 | Hypotension et orthostatisme | Fréquents en malnutrition de l'adolescente, réversibles à la renutrition (PMID 35527750, revue narrative) | [B] |
-| Hypotension chez une femme mince **sans** trouble alimentaire | Aucune donnée trouvée sur le risque propre | [?] |
-| Fertilité | L'infertilité fait partie des complications citées par l'Endocrine Society (PMID 28368518) ; taux de reprise des règles et délai : non cherchés | [?] |
+| Hypotension chez une femme mince **sans** trouble alimentaire | Aucune donnée spécifique trouvée (recherche PubMed AHF + pression artérielle le 2026-11-18 : résultats hors sujet) ; une tension basse isolée et asymptomatique n'est pas documentée ici comme un risque | [?] |
+| Fertilité | L'infertilité fait partie des complications citées par l'Endocrine Society (PMID 28368518) ; reprise des règles : voir ci-dessous (ECR REFUEL : HR 1,91 pour la reprise sous apport accru, n=76, PMID 34164675) ; grossesses obtenues après renutrition : non trouvées | [B, ECR unique] |
 | Fer | Carence sans anémie : fatigue −0,38 SMD sous fer, pas d'effet sur le VO2max (voir [fer et ferritine](../actifs/fer-et-ferritine.md)) | [A] |
 
 ## Longévité : ce qu'on peut et ne peut pas dire
@@ -44,21 +44,23 @@ Les chiffres suivants concernent la **ménopause précoce ou l'insuffisance ovar
 ## Traitements classés par niveau de preuve
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
-| Rétablir l'apport énergétique, réduire la dépense | Lève la cause | Pivot du traitement selon l'Endocrine Society (approche multidisciplinaire : médicale, diététique, mentale) (PMID 28368518) ; taux de reprise des règles chiffré : [?] | non applicable | — |
-| Œstradiol transdermique + progestérone cyclique | Remplace l'œstradiol | [B, ECR unique n=75, 14-25 ans, 12 mois] : meilleure microarchitecture osseuse qu'avec la pilule combinée, notamment au tibia (PMID 31603998) | médicament sur ordonnance ; détail non consulté | non recherché |
-| Pilule œstroprogestative | Règles artificielles | [B] : dans le même essai, moins bonne que le patch sur l'os ; elle masque l'aménorrhée sans traiter la cause | médicament sur ordonnance | non recherché |
+| Rétablir l'apport énergétique, réduire la dépense | Lève la cause | Pivot du traitement selon l'Endocrine Society (approche multidisciplinaire : médicale, diététique, mentale) (PMID 28368518) ; ECR REFUEL (76 femmes actives, 12 mois) : un apport accru de 330 ± 65 kcal/j (18 ± 4 %) augmente la probabilité de règles (HR 1,91, IC95 % 1,27-2,89) ; en sous-groupe, 64 % contre 19 % ont amélioré leur fonction menstruelle ; abandons plus élevés que prévu [B, ECR unique n=76] (PMID 34164675). Revue systématique (11 articles, 2 ECR) : règles restaurées en 1 à 12 mois ; effet à long terme de la seule nutrition incertain [B] (PMID 40682949) | non applicable | — |
+| Œstradiol transdermique + progestérone cyclique | Remplace l'œstradiol | [B, ECR unique n=75, 14-25 ans, 12 mois] : meilleure microarchitecture osseuse qu'avec la pilule combinée, notamment au tibia (PMID 31603998) | Patchs d'œstradiol (Dermestril, Thaïs, Femsept…) : liste II, remboursés à 65 % (BDPM, consulté le 2026-11-18) ; l'indication AMM n'est pas lue : l'usage dans l'AHF est un choix médical documenté par des essais, à ne pas assimiler à une AMM | boîte de 8 patchs : 5,87 € (prix) / 6,89 € (avec honoraires) pour Dermestril et Thaïs (BDPM, consulté le 2026-11-18) ; progestérone cyclique associée : non recherchée |
+| Pilule œstroprogestative | Règles artificielles | [B] : dans le même essai, moins bonne que le patch sur l'os ; elle masque l'aménorrhée sans traiter la cause | Pilules œstroprogestatives : médicaments sur ordonnance ; référence non consultée | non recherché |
+| Thérapie cognitivo-comportementale | Réduit le stress, la restriction | Hypothèse de revue : les œstrogènes ne corrigent pas l'activation surrénalienne ni la suppression thyroïdienne ; gain de la TCC non chiffré dans le résumé [?] (PMID 17308138, revue d'une équipe pionnière) | acte de psychothérapie | non recherché |
 | Fer (si carence mesurée) | Corrige la carence | [A] (voir [fer et ferritine](../actifs/fer-et-ferritine.md)) | médicament / complément | voir fiche |
-| Calcium, vitamine D | Soutien osseux | Fournis à tous les groupes de l'essai ci-dessus ; efficacité propre dans l'AHF : [?] ; voir [calcium](../actifs/calcium.md), [vitamine D](../actifs/vitamine-d.md) | complément | voir fiches |
+| Calcium, vitamine D | Soutien osseux | Fournis à tous les groupes de l'essai ci-dessus ; efficacité propre dans l'AHF : aucun essai trouvé [?] ; voir [calcium](../actifs/calcium.md), [vitamine D](../actifs/vitamine-d.md) | complément | voir fiches |
 
 Aucune dose, aucun schéma : à décider par un médecin.
 
 ## Protocoles : débutant / intermédiaire / avancé
 - **Débutant** : consulter, faire exclure grossesse et autres causes d'aménorrhée (le diagnostic d'AHF est d'exclusion, PMID 28368518).
 - **Intermédiaire** : bilan biologique et ostéodensitométrie décidés par le médecin ; voir [bilan hormonal de la femme](../biomarqueurs/biomarqueur-bilan-hormonal-femme.md) et [bilans biologiques](bilans-biologiques.md).
-- **Avancé** : prise en charge multidisciplinaire (médecin, diététicien, soutien psychologique), recommandée par l'Endocrine Society (PMID 28368518). Seuils de DXA, durée d'aménorrhée déclenchant le dépistage : non lus, donc non chiffrés ici [?].
+- **Avancé** : prise en charge multidisciplinaire (médecin, diététicien, soutien psychologique), recommandée par l'Endocrine Society (PMID 28368518). Les recommandations de la Female Athlete Triad Coalition (mise à jour 2025, PMID 41474492) détaillent dépistage, diagnostic, traitement osseux (patch contre voie orale) et reprise du sport ; seul le résumé est lu, donc les seuils de DXA et la durée d'aménorrhée déclenchant le dépistage ne sont pas chiffrés ici [?]. La même mise à jour s'écarte du seuil unique d'énergie disponible (30 kcal/kg de masse maigre/jour, repris par une revue de 2024, PMID 39275282).
 
 ## Erreurs fréquentes
-- Prendre la pilule pour « faire revenir les règles » : les saignements sous pilule ne sont pas des règles et laissent entier le déficit énergétique ; dans l'essai de Ackerman, la pilule fait moins bien que le patch sur la microarchitecture osseuse (PMID 31603998).
+- Prendre la pilule pour « faire revenir les règles » : dans l'essai de Ackerman, elle fait moins bien que le patch sur la microarchitecture osseuse (PMID 31603998) ; une revue conclut que les œstroprogestatifs oraux n'augmentent pas la densité osseuse dans l'anorexie (PMID 24898127) ; le traitement hormonal ne corrige pas la cause (avis d'une revue, PMID 17308138).
+- Croire que « règles revenues = guérison » : dans REFUEL, plusieurs cycles eumenorrhéiques sont nécessaires pour une exposition œstrogénique et une ovulation significatives (PMID 41099383) ; à poids normal, la reprise des règles n'est pas toujours acquise en anorexie (PMID 37773179).
 - Ne traiter que la ferritine : le fer corrige la carence, pas l'aménorrhée.
 - Attribuer la tension basse et la fatigue au seul fer : la malnutrition en est une cause documentée (PMID 35527750).
 - Se rassurer parce que le poids est « normal » : l'énergie disponible dépend aussi de la dépense ; le consensus du CIO traite de l'énergie disponible, pas de l'IMC (PMID 37752011).
@@ -74,7 +76,8 @@ Aucune dose, aucun schéma : à décider par un médecin.
 ## Sécurité
 - Œstrogènes : indications, contre-indications et risques à discuter avec un médecin ; voir [traitement hormonal de la ménopause](../actifs/traitement-hormonal-menopause.md) pour les risques de ce type de traitement chez la femme ménopausée (population différente).
 - Renutrition après dénutrition sévère : le syndrome de renutrition est un risque décrit chez l'adolescente anorexique (PMID 25830024, protocole en milieu spécialisé) : à encadrer médicalement si la dénutrition est sévère.
-- Interactions, grossesse sous traitement : non cherchées [?].
+- Bisphosphonates : à utiliser avec grande prudence chez la femme en âge de procréer (demi-vie longue, tératogénicité possible), réservés aux fractures avec densité basse si le gain de poids échoue (revue, PMID 24898127) ; ils ne sont pas approuvés pour la densité basse de l'anorexie chez la femme préménopausée (PMID 33666707).
+- Interactions médicamenteuses et grossesse sous œstrogènes ou sous pilule : non cherchées, à demander au prescripteur ; voir le CRAT [?].
 
 ## Quand consulter
 - Pas de règles depuis 3 mois ou plus alors qu'elles étaient régulières (seuil d'aménorrhée secondaire usuel : non sourcé dans cette fiche [?]).
@@ -91,6 +94,16 @@ Aucune dose, aucun schéma : à décider par un médecin.
 - PMID 31603998 — Ackerman KE et al., *J Bone Miner Res* 2020. ECR sur l'œstrogène et la microarchitecture osseuse (résumé lu).
 - PMID 26710932 — Sachs et al., *Int J Eat Disord* 2016. Complications cardiovasculaires de l'anorexie mentale (résumé lu).
 - PMID 35527750 — Burns et al., *Ann Pediatr Cardiol* 2021. Revue narrative (résumé lu).
+- PMID 34164675 — De Souza MJ et al., *Hum Reprod* 2021. Essai REFUEL (résumé lu).
+- PMID 41099383 — Mallinson RJ et al., *PM R* 2026. Analyse secondaire de REFUEL (titre et début de résumé lus).
+- PMID 40682949 — Amoroso AP et al., *Nutr Res* 2025. Revue systématique (résumé lu).
+- PMID 39275282 — Dobranowska K et al., *Nutrients* 2024. Revue narrative (début de résumé lu).
+- PMID 41474492 — Williams NI et al., *Sports Med* 2026. Mise à jour 2025 de la Female Athlete Triad Coalition, partie 2 (résumé lu).
+- PMID 24898127 — Misra M, *J Endocrinol* 2014. Revue sur anorexie et os (résumé lu).
+- PMID 33666707 — Hung C et al., *Calcif Tissue Int* 2022. Revue (résumé lu).
+- PMID 17308138 — Berga SL et al., *Ann N Y Acad Sci* 2006. Revue sur la TCC dans l'AHF (résumé lu).
+- PMID 37773179 — Galusca B et al., *J Eat Disord* 2023 (début de résumé lu).
+- BDPM (CIS_bdpm, CIS_CPD_bdpm, CIS_CIP_bdpm), consulté le 2026-11-18 : statut liste II, remboursement 65 %, prix des patchs d'œstradiol.
 - PMID 25830024 — Madden et al., *J Eat Disord* 2015. Protocole de renutrition rapide (résumé lu).
 - PMID 27627190 — Muka T et al., *JAMA Cardiol* 2016 (résumé lu).
 - PMID 33816624 — Huan L et al., *Biomed Res Int* 2021 (résumé lu).
