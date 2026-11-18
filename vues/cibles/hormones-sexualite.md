@@ -1,10 +1,10 @@
 # Cible : hormones-sexualite
 
-Hormones, sexualité, fertilité. 29 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Hormones, sexualité, fertilité. 30 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
-## Conditions (7)
+## Conditions (8)
 
-[Acné](../../fiches/conditions/acne.md) [A] (aussi : peau, sante-mentale) · [Baisse de désir chez l'homme et testostérone](../../fiches/conditions/baisse-libido-homme-et-testosterone.md) [A] · [Dysfonction érectile](../../fiches/conditions/dysfonction-erectile.md) [A] · [Hyperplasie bénigne de la prostate (HBP) et troubles urinaires](../../fiches/conditions/hyperplasie-benigne-prostate.md) [A] (aussi : prevention) · [Hypothyroïdie subclinique (fruste)](../../fiches/conditions/hypothyroidie-subclinique.md) [A] (aussi : prevention, longevite) · [SOPK (syndrome des ovaires polykystiques)](../../fiches/conditions/sopk-syndrome-ovaires-polykystiques.md) [A] (aussi : coeur-metabolisme, peau, cheveux, sante-mentale) · [Trouble du désir sexuel hypoactif chez la femme](../../fiches/conditions/desir-sexuel-hypoactif-femme.md) [A]
+[Acné](../../fiches/conditions/acne.md) [A] (aussi : peau, sante-mentale) · [Aménorrhée hypothalamique fonctionnelle et déficit énergétique](../../fiches/conditions/amenorrhee-hypothalamique-et-deficit-energetique.md) [A] (aussi : muscle-os, coeur-metabolisme, longevite) · [Baisse de désir chez l'homme et testostérone](../../fiches/conditions/baisse-libido-homme-et-testosterone.md) [A] · [Dysfonction érectile](../../fiches/conditions/dysfonction-erectile.md) [A] · [Hyperplasie bénigne de la prostate (HBP) et troubles urinaires](../../fiches/conditions/hyperplasie-benigne-prostate.md) [A] (aussi : prevention) · [Hypothyroïdie subclinique (fruste)](../../fiches/conditions/hypothyroidie-subclinique.md) [A] (aussi : prevention, longevite) · [SOPK (syndrome des ovaires polykystiques)](../../fiches/conditions/sopk-syndrome-ovaires-polykystiques.md) [A] (aussi : coeur-metabolisme, peau, cheveux, sante-mentale) · [Trouble du désir sexuel hypoactif chez la femme](../../fiches/conditions/desir-sexuel-hypoactif-femme.md) [A]
 
 ## Biomarqueurs (5)
 
