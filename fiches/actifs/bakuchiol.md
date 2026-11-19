@@ -27,7 +27,7 @@ sources_verifiees: partielle
 | Photovieillissement vs rétinol 0,5 % | Rides et pigmentation en baisse dans les deux groupes, sans différence ; moins d'irritation sous bakuchiol | [B] (PMID 29947134) |
 | Ensemble des essais humains | 15 essais, surtout ouverts, sans contrôle, formules combinées | [B, risque de biais élevé] (PMID 38564402) |
 | Grade global (revue de cosmécétiques anti-âge) | Grade C, contre A pour rétinol et vitamine C | [B] (PMID 38758222) |
-| Acné, hyperpigmentation post-inflammatoire | Évoquées dans les revues, issues d'essais combinés ; non relues individuellement | [?] |
+| Hyperpigmentation post-inflammatoire | Essai non randomisé, 20 sujets (phototypes IV-VI), bakuchiol 28 jours : amélioration significative de l'hyperpigmentation induite par TCA vs véhicule ; non significative sur l'hyperpigmentation d'origine acnéique (PMID 32253506) | [B, essai ouvert n=20] |
 | Bakuchiol vs trétinoïne ou adapalène | Aucun essai trouvé | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
@@ -55,6 +55,7 @@ sources_verifiees: partielle
 Voir aussi : [rétinoïdes](retinoides.md), [vitamine C](vitamine-c.md), [niacinamide](niacinamide.md), [protection solaire](protection-solaire.md).
 
 ## Sources
+- PMID 32253506 — Lyons AB et al., *Arch Dermatol Res* 2020 (essai non randomisé, n=20). doi:10.1007/s00403-020-02071-4
 1. Dhaliwal S et al. *Br J Dermatol* 2019 — PMID 29947134 — [DOI](https://doi.org/10.1111/bjd.16918)
 2. Fanning JE et al. *J Drugs Dermatol* 2024 — PMID 38564402 — [DOI](https://doi.org/10.36849/JDD.7763)
 3. Puyana C et al. *J Cosmet Dermatol* 2022 — PMID 36176207 — [DOI](https://doi.org/10.1111/jocd.15420)
