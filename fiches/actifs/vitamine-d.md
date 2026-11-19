@@ -77,6 +77,10 @@ Voir aussi : [ostéoporose et densité osseuse](../conditions/osteoporose-et-den
 À voir aussi : [Dépression](../conditions/depression.md) · [Dents et parodontite](../conditions/dents-et-parodontite.md).
 
 ## Sources
+- PMID 42161415 — Massé O et al., *BMJ* 2026. doi:10.1136/bmj-2025-088050
+- PMID 29279934 — Zhao JG et al., *JAMA* 2017. doi:10.1001/jama.2017.19344
+- PMID 31405892 — Zhang Y et al., *BMJ* 2019. doi:10.1136/bmj.l4673
+- PMID 37004841 — Kuznia S et al., *Ageing Res Rev* 2023. doi:10.1016/j.arr.2023.101923
 - PMID 30293909 — Bolland MJ, Grey A, Avenell A, *Lancet Diabetes Endocrinol* 2018. doi:10.1016/S2213-8587(18)30265-1
 - PMID 24768505 — Bolland MJ et al., *Lancet Diabetes Endocrinol* 2014. doi:10.1016/S2213-8587(14)70068-3
 - PMID 30415629 — Manson JE et al., *N Engl J Med* 2019 (VITAL). doi:10.1056/NEJMoa1809944
