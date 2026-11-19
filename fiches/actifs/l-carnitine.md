@@ -13,7 +13,7 @@ sources_verifiees: partielle
 ## TL;DR
 - **Récupération musculaire (L-carnitine tartrate, LCLT)** : de petits essais (n=10 à 80, tous [B]) trouvent des CK, de la myoglobine et des courbatures plus basses après un effort, surtout avec 2 g/j de carnitine pendant 3 à 5 semaines. Une méta-analyse de 7 ECR confirme moins de courbatures et des CK, myoglobine et LDH plus bas à 24 h seulement, sans effet au-delà [A] (PMID 32154768) ; plusieurs essais primaires viennent du même groupe (Kraemer, Volek) [B].
 - **Performance** : aucun effet net démontré. Un essai chez l'adulte actif de 45–52 ans trouve moins de dommages mais **aucun effet sur la force ni la puissance** [B] (PMID 20045157). La revue systématique de 11 études (pas une méta-analyse) rapporte un gain à haute intensité avec 3 à 4 g en aigu ou 2 à 2,72 g/j pendant 9 à 24 semaines, rien à intensité modérée [B] (PMID 34959912).
-- **Perte de poids** : méta-analyse de 9 ECR (n=911) : environ −1,3 kg de poids, effet qui diminue avec la durée [A] (PMID 27335245). Aucun essai ou méta-analyse trouvé sur un effet « brûleur de graisse » chez le sujet entraîné en bonne santé [?].
+- **Perte de poids** : méta-analyse de 9 ECR (n=911) : environ −1,3 kg de poids, effet qui diminue avec la durée [A] (PMID 27335245). Chez des hommes entraînés en musculation, 2 g/j pendant 9 semaines (ECR, n=23) : performance et lactate améliorés, sans critère de masse grasse dans le résumé (PMID 30661327) [B, ECR n=23]. Aucun essai trouvé sur une perte de graisse chez le sujet entraîné : l'effet « brûleur de graisse » n'est pas démontré.
 - **Sécurité** : la carnitine alimente la voie microbiote → TMA → TMAO. Un ECR de 12 semaines (LCLT 1 g/j) montre une hausse du TMAO plasmatique [B] (PMID 37533033) ; en traceur, la production de TMAO après carnitine orale est plus de 20 fois plus élevée chez les omnivores que chez les végétaliens/végétariens (PMID 30530985) [B]. Le lien TMAO → événements cardiovasculaires est observationnel, et l'effet est surestimé selon une méta-analyse parapluie de 2026 [A, observationnel] (PMID 42778937). Aucun essai de supplémentation sur des événements cardiovasculaires chez le sujet sain trouvé ; en post-infarctus, voir la section sécurité [?].
 - **Cognition (acétyl-L-carnitine)** : Cochrane sur la démence d'Alzheimer : pas de bénéfice objectif [A, négatif] (PMID 12804452).
 - **France** : spécialité Levocarnil (lévocarnitine) à la BDPM, liste I, prescription hospitalière (consulté le 2026-11-06) ; statut du complément (arrêté, ANSES) et statut AMA non consultés [?].
@@ -99,7 +99,7 @@ Lecture honnête : effet réel mais petit ; la carnitine ne remplace pas un trai
 ## Mythes marketing démontés
 - **« Brûleur de graisse »** : méta-analyse de 9 ECR : −1,3 kg environ, effet qui s'érode avec le temps [A] (PMID 27335245) ; hétérogénéité très forte dans la méta-analyse parapluie [A] (PMID 40298161). Pas de preuve d'effet sur la graisse chez le sujet entraîné non carencé [?].
 - **« Précurseur d'énergie »** : la carnitine est un transporteur d'acides gras, pas un carburant ; aucun gain de force ou de puissance dans l'essai de l'adulte actif (PMID 20045157) [B].
-- **« Améliore la mémoire / protège le cerveau » (ALCAR)** : Cochrane : aucun bénéfice objectif dans l'Alzheimer (PMID 12804452) [A, négatif] ; adulte sain : aucune donnée [?].
+- **« Améliore la mémoire / protège le cerveau » (ALCAR)** : Cochrane : aucun bénéfice objectif dans l'Alzheimer (PMID 12804452) [A, négatif] ; adulte sain : Cochrane 2017, 2 essais seulement (dont un de 18 participants, un de 400 avec effectifs non précisés pour les groupes utiles), aucun effet sur les temps de réaction, la vigilance ou la mémoire à court terme, très faible certitude, aucune conclusion possible (PMID 28349514) [B, 2 essais, très faible certitude].
 - **« Accélère la récupération »** : partiellement vrai sur des marqueurs (CK) dans de petits essais [B] ; effet sur la performance non démontré (PMID 20045157).
 - **« Sans effet secondaire, c'est naturel »** : le TMAO augmente sous LCLT [B] (PMID 37533033).
 
@@ -107,6 +107,8 @@ Lecture honnête : effet réel mais petit ; la carnitine ne remplace pas un trai
 [Carnitine Carnipure® Nutrimuscle](../produits/l-carnitine-carnipure-nutrimuscle.md) ; autres produits non relevés.
 
 ## Sources
+- PMID 30661327 — Koozehchian MS et al., *J Exerc Nutr Biochem* 2018. doi:10.20463/jenb.2018.0026
+- PMID 28349514 — Chen N et al., *Cochrane Database Syst Rev* 2017 (CD009374). doi:10.1002/14651858.CD009374.pub3
 Recherche via PubMed (MCP), résumés lus ; 2026-10-06, 2026-11-06 et 2026-11-11.
 - PMID 34684429 — Stefan M et al., *Nutrients* 2021 (ECR n=80, LCLT 5 semaines). doi:10.3390/nu13103432
 - PMID 20045157 — Ho JY et al., *Metabolism* 2010 (crossover, adultes de 45–52 ans). doi:10.1016/j.metabol.2009.11.012
