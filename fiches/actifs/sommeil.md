@@ -30,7 +30,7 @@ Non revérifié (clairance glymphatique, hormones, inflammation) : non affirmé 
 - Sommeil et MCI/Alzheimer : [B] NMA comparant des groupes à différents stades, sans intervention (PMID 41985272). Les auteurs suggèrent que cibler le sommeil « pourrait » ralentir la progression : hypothèse non testée ici [?].
 - Dormir ≥ 8 h/nuit est associé à plus de MCI dans une cohorte rurale chinoise : pas une raison de dormir moins, la causalité inverse est plausible [B] (PMID 41428471).
 - Manque de sommeil : la caféine compense en partie (vigilance SMD 0,73 vs placebo) [A] (PMID 42761483).
-- Interventions sur le sommeil et incidence de la démence : [?] non trouvées.
+- Sommeil comme facteur de risque : parmi 104 facteurs modifiables d'une méta-analyse de 243 études prospectives et 153 ECR sur la prévention d'Alzheimer, le sommeil figure dans les facteurs de niveau B, preuve plus faible (PMID 32690803) [B, observationnel]. Interventions sur le sommeil et incidence de la démence : [?] non trouvées.
 
 Voir [déclin cognitif](../conditions/declin-cognitif-et-neurodegenerescence.md).
 
@@ -104,6 +104,7 @@ Voir aussi : [Sommeil profond (N3) : leviers et preuves](sommeil-profond.md) · 
 À voir aussi : [Stress chronique et cortisol](../conditions/stress-chronique-et-cortisol.md) · [Anxiété](../conditions/anxiete.md) · [Dépression](../conditions/depression.md).
 
 ## Sources
+- PMID 32690803 — Yu JT et al., *J Neurol Neurosurg Psychiatry* 2020. doi:10.1136/jnnp-2019-321913
 - PMID 37462808 — Cunha L.A. et al., *Sports Med Open* 2023 (interventions de sommeil chez l'athlète). doi:10.1186/s40798-023-00599-z
 - PMID 41985272 — Zhang et al., *Sleep Med Rev* 2026 (sommeil et stades de la maladie d'Alzheimer, NMA). doi:10.1016/j.smrv.2026.102289
 - PMID 41428471 — Tian et al., *J Alzheimers Dis* 2025 (MCI en zone rurale chinoise). doi:10.1177/13872877251405904
