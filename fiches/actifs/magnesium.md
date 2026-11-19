@@ -31,7 +31,7 @@ Cofacteur d'enzymes impliquées dans l'énergie, la contraction musculaire et l'
 | Courbatures, récupération, performance | [B] revue de 4 études, magnésium seul, effets favorables décrits, très peu d'études (PMID 38970118) |
 | Dépression (adulte avec trouble dépressif) | [A, petits effectifs] 7 ECR, 325 sujets : scores de dépression en baisse, SMD −0,92 (IC −1,44 à −0,40) ; les auteurs appellent à de plus gros essais (PMID 38213402) |
 | Anxiété | [B] revue systématique de 15 études (7 sur l'anxiété) : amélioration dans 5 études d'anxiété sur 7, mais données hétérogènes, petits effectifs, certaines formulations avec d'autres actifs (PMID 38817505) |
-| Stress, fatigue | aucune revue dédiée trouvée (PubMed, 2026-11-11) [?] |
+| Stress, fatigue | ECR chez des patients avec fibromyalgie, magnésium 100 mg/j pendant 1 mois : stress non différent globalement (DASS-42 21,8 contre 21,6 ; p=0,93), réduit seulement dans le sous-groupe au stress léger à modéré (PMID 35631229) [B, ECR, résultat de sous-groupe] |
 | Migraine (prévention) | [A, contradictoire] : les méta-analyses divergent, voir [migraine-prevention](../conditions/migraine-prevention.md) |
 | Prévention de la carence chez le sportif | recommandation « besoins +10-20 % » avancée par les auteurs de PMID 38970118 à partir de 4 études sur les courbatures ; le résumé ne dit pas comment ce besoin a été mesuré [?] |
 
@@ -71,6 +71,7 @@ Voir aussi : [Tension artérielle](../conditions/tension-arterielle.md).
 Fiches « examen » liées : [magnésémie et ionogramme](../biomarqueurs/biomarqueur-ionogramme-calcium-magnesium.md)
 
 ## Sources
+- PMID 35631229 — Macian N et al., *Nutrients* 2022. doi:10.3390/nu14102088
 - PMID 31035385 — Gröber U, *Int J Mol Sci* 2019 (revue narrative). doi:10.3390/ijms20092094
 - PMID 32956536 — Garrison SR et al., *Cochrane Database Syst Rev* 2020. doi:10.1002/14651858.CD009402.pub3
 - PMID 41812583 — Patil S et al., *Int Dent J* 2026. doi:10.1016/j.identj.2026.109488
