@@ -27,7 +27,7 @@ Stress thermique → vasodilatation, ↑ fréquence cardiaque (+18 bpm en moyenn
 | Mortalité toutes causes avec CRP haute | Sauna fréquent : HR 1,06 (0,81–1,40) vs 1,28 chez sauna rare | [B] (PMID 36255556) |
 | Tension et fonction vasculaire | Systolique ≈ −5 mmHg à 2–4 sem | [A, hétérogène] (PMID 32814462) |
 | Insuffisance cardiaque | BNP ↓, FEVG ↑ (infrarouge 60 °C) | [A, faible qualité] (PMID 30239008) |
-| Démence, dépression | Cités par les revues ; non relus en détail | [?] |
+| Démence, dépression | Démence : cohorte prospective de 2 315 Finlandais suivis environ 21 ans ; 4 à 7 saunas par semaine vs 1 : HR 0,34 (IC 0,16-0,71), association et non causalité (PMID 27932366) [B, cohorte]. Dépression : ECR pilote de 30 patients, sauna infrarouge ajouté à la TCC contre un simulacre peu crédible ; baisse des scores dans les deux bras, donc pas d'effet isolable (PMID 41146956) | [B, cohorte ; ECR n=30] |
 | Sommeil lent profond (N3) | Chaleur modérée (bain, sauna) la veille : hausse du N3 la nuit suivante chez des personnes en climat tempéré ; chaleur aiguë : sommeil lent et total réduits. Revue narrative, pas d'essai chiffré | [B, revue narrative] (PMID 17706676) |
 | Gain musculaire ou récupération après musculation | Non recherché | [?] |
 
@@ -45,6 +45,8 @@ Non revérifiée par source officielle [?]. Prudence médicale élémentaire : h
 Aucun traité.
 
 ## Sources
+- PMID 27932366 — Laukkanen T et al., *Age Ageing* 2017. doi:10.1093/ageing/afw212
+- PMID 41146956 — Mason AE et al., *Glob Adv Integr Med Health* 2025. doi:10.1177/27536130251387714
 - PMID 30486813 — Laukkanen T et al., sauna et mortalité CV hommes/femmes. *BMC Med* 2018. doi:10.1186/s12916-018-1198-0
 - PMID 36255556 — Kunutsor SK et al., inflammation, sauna et mortalité. *Eur J Epidemiol* 2022. doi:10.1007/s10654-022-00926-w
 - PMID 32814462 — Li Z et al., sauna et fonction cardiovasculaire, méta-analyse. *Eur J Cardiovasc Nurs* 2020. doi:10.1177/1474515120944584
