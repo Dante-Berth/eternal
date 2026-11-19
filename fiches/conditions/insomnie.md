@@ -55,7 +55,7 @@ Insomnie chronique = difficultés d'endormissement ou de maintien du sommeil ave
 - **Pourquoi** : une insomnie qui cache (ou accompagne) une apnée obstructive ne se règle pas avec un somnifère. Environ 30 à 50 % des patients apnéiques d'une clinique du sommeil rapportent des symptômes d'insomnie, et l'insomnie comorbide diminue l'observance de la PPC [B, revue narrative] (PMID 36333079).
 - **COMISA** (insomnie + apnée) : plus difficile à traiter que chacune seule ; la prise en charge des deux est associée aux meilleurs résultats, TCC-I incluse [B, revue narrative] (PMID 36333079). Associée à un risque cardiovasculaire et métabolique et à une charge de santé mentale plus élevés (PMID 40258387) [B, revue narrative].
 - **Signaux d'alerte** : ronflements forts, pauses respiratoires constatées, somnolence diurne, hypertension, obésité. Dépistage par un médecin (polygraphie ou polysomnographie).
-- **Limite** : ces revues ont des auteurs financés par des fabricants de PPC (ResMed, Philips, cf. conflits d'intérêts déclarés dans PMID 36333079, 34229295). Sécurité des hypnotiques en cas d'apnée : non recherchée [?].
+- **Limite** : ces revues ont des auteurs financés par des fabricants de PPC (ResMed, Philips, cf. conflits d'intérêts déclarés dans PMID 36333079, 34229295). Sécurité respiratoire des hypnotiques en cas d'apnée : méta-analyse en réseau de 32 ECR (1 871 participants) : zolpidem, daridorexant et lemborexant n'aggravent pas l'indice d'apnées-hypopnées ni la saturation par rapport au placebo (PMID 41665171) [A] ; lemborexant, ECR croisé de 33 patients avec apnée modérée à sévère : pas de différence d'IAH ni de SpO2 à dose unique ou répétée (PMID 37677076) [B, ECR croisé n=33]. Benzodiazépines : résultats moins clairs dans cette méta-analyse, à relire.
 
 ## Protocoles : débutant / intermédiaire / avancé
 - **Débutant** : horaires fixes, lumière du matin, caféine et alcool tardifs en cause, voir [sommeil](../actifs/sommeil.md). L'hygiène seule n'est pas la composante efficace de la TCC-I (PMID 38231522).
@@ -64,7 +64,7 @@ Insomnie chronique = difficultés d'endormissement ou de maintien du sommeil ave
 
 ## Erreurs fréquentes
 - Traiter une insomnie chronique avec un hypnotique à long terme : le sevrage est difficile et la TCC-I aide à la réduction de dose sans preuve de certitude élevée sur l'arrêt complet (PMID 42751933).
-- Empiler mélatonine, magnésium, théanine, ashwagandha : aucun essai de combinaison trouvé [?].
+- Empiler mélatonine, magnésium, théanine, ashwagandha : un seul essai de combinaison trouvé : mélatonine 5 mg + magnésium 225 mg + zinc 11,25 mg pendant 8 semaines, 43 résidents âgés insomniaques, meilleur score PSQI que placebo (PMID 21226679) [B, ECR n=43, combinaison non isolée]. Théanine et ashwagandha en combinaison : aucun essai trouvé [?].
 - Ne pas chercher d'apnée, d'anxiété ou de dépression sous-jacentes.
 
 ## Mythes marketing démontés
@@ -95,6 +95,9 @@ Insomnie chronique = difficultés d'endormissement ou de maintien du sommeil ave
 Insomnie depuis 3 mois ou plus avec retentissement ; ronflements forts, pauses respiratoires, somnolence au volant ; idées dépressives ou anxiété ; prise de somnifères depuis plus de 4 semaines ; chutes ou confusion chez une personne âgée.
 
 ## Sources
+- PMID 21226679 — Rondanelli M et al., *J Am Geriatr Soc* 2011. doi:10.1111/j.1532-5415.2010.03232.x
+- PMID 41665171 — Kishi T et al., *Psychiatry Clin Neurosci* 2026 (méta-analyse en réseau). doi:10.1111/pcn.70036
+- PMID 37677076 — Cheng JY et al., *J Clin Sleep Med* 2024. doi:10.5664/jcsm.10788
 - PMID 38231522 — Furukawa Y et al., *JAMA Psychiatry* 2024 (composantes de la TCC-I).
 - PMID 42806363 — Tong et al., *BMC Med* 2026 (thérapies numériques). doi:10.1186/s12916-026-05129-8
 - PMID 42303834 — Ahmadi M. et al., *J Clin Sleep Med* 2026 (TCC-I, ondes lentes et mémoire chez les âgés, analyse secondaire d'ECR). doi:10.1007/s44470-026-00087-7
