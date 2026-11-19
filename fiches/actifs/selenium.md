@@ -31,7 +31,7 @@ sources_verifiees: partielle
 | Risque cardiovasculaire (méta-analyse de micronutriments) | Sélénium, vitamines C, D et E : aucun effet sur le risque cardiovasculaire ni le diabète de type 2 | [A] (PMID 36480969) |
 | Diabète de type 2 (prévention) | Essai NPC, 200 µg/j : HR 1,55 (IC 1,03-2,33) ; pas de bénéfice | [B, analyse secondaire d'ECR] (PMID 17620655) |
 | Thyroïdite de Hashimoto | 35 études : TSH SMD −0,21 (IC −0,43 à −0,02) chez les patients sans lévothyroxine ; anticorps anti-TPO SMD −0,96 (−1,36 à −0,56), I² = 90 % ; effets indésirables comparables (OR 0,89 ; 0,46-1,75). La méta-analyse de 2017 (9 essais contrôlés) ne trouve aucun effet sur la TSH, la qualité de vie ni l'échographie chez les patients sans lévothyroxine, certitude très faible à faible : les deux revues divergent sur la TSH | [A, anticorps seulement, hétérogène] (PMID 38243784, 27683225) |
-| Cheveux (chute) | Le sélénium en excès provoque une alopécie ; aucun essai de supplémentation sur la chute chez des sujets non carencés retrouvé | [?] (voir [alimentation et cheveux](alimentation-cheveux.md)) |
+| Cheveux (chute) | Le sélénium en excès provoque une alopécie ; aucun essai de supplémentation sur la chute chez des sujets non carencés retrouvé. Association multi-ingrédients (collagène, acides aminés, fer, sélénium) en plus d'un traitement : ECR de 83 participants, meilleure réponse à 12 semaines (PMID 37357646), sélénium non isolé, auteurs du fabricant [B, ECR n=83, produit combiné] | (voir [alimentation et cheveux](alimentation-cheveux.md)) |
 
 ## Concentrations étudiées vs concentrations vendues
 - Essais : 200 µg/j dans SELECT et dans NPC (PMID 21990298, 17620655). L'EFSA a tiré de SELECT son LOAEL de 330 µg/j (apport total) pour l'alopécie, puis la limite de 255 µg/j (PMID 36698500).
@@ -60,6 +60,7 @@ sources_verifiees: partielle
 Aucune fiche produit à ce jour. Voir aussi [vitamine E](vitamine-e.md), [vitamine C orale](vitamine-c-orale.md), [zinc](zinc.md), [antioxydants alimentaires](antioxydants-alimentaires-et-absorption.md), [N-acétylcystéine](n-acetylcysteine.md).
 
 ## Sources
+- PMID 37357646 — Milani M et al., *Skin Res Technol* 2023. doi:10.1111/srt.13381
 1. Vinceti et al. *Cochrane Database Syst Rev* 2018 — PMID 29376219 — [DOI](https://doi.org/10.1002/14651858.CD005195.pub4)
 2. Klein et al. *JAMA* 2011 — PMID 21990298 — [DOI](https://doi.org/10.1001/jama.2011.1437)
 3. Rees et al. *Cochrane Database Syst Rev* 2013 — PMID 23440843 — [DOI](https://doi.org/10.1002/14651858.CD009671.pub2)
