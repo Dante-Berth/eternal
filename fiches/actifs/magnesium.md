@@ -51,7 +51,7 @@ Cofacteur d'enzymes impliquées dans l'énergie, la contraction musculaire et l'
 - **Insuffisance rénale** : contre-indication de l'insuffisance rénale sévère (clairance < 30 mL/min) dans le RCP de MAG 2 (BDPM, 2026-11-11). Cas rapporté : hypermagnésémie sévère (8,4 mg/dL, conscience altérée) chez un patient dialysé péritonéal sous 1 980 mg/j d'oxyde de magnésium laxatif, guérie après hémodialyse [B, cas clinique] (PMID 40351982) ; autre cas sévère après des sels d'Epsom (PMID 32389435). Avis médical.
 - **Lévothyroxine** : essai croisé de 15 sujets sains, 1 mg de lévothyroxine : l'aspartate de magnésium réduit l'ASC de la thyroxine de 12 % (rapport 0,88 ; 0,81-0,95), le citrate de 7 % (non significatif) ; les auteurs conseillent de séparer les prises [B, ECR croisé n=15] (PMID 41221788).
 - **Inhibiteurs de la pompe à protons, diurétiques** : médicaments qui contribuent à l'hypomagnésémie, selon une revue (PMID 41872423) ; effet inverse de l'interaction d'absorption.
-- **Tétracyclines, quinolones, bisphosphonates** : aucune source trouvée pour le magnésium (PubMed, 2026-11-11) ; le RCP de MAG 2 mentionne « sans objet » pour les interactions (BDPM) [?]. Demander au pharmacien.
+- **Tétracyclines** : le magnésium gêne l'absorption des tétracyclines, selon une revue narrative sans essai chez l'humain (PMID 31035385) [B, revue narrative]. **Quinolones, bisphosphonates** : aucune source trouvée pour le magnésium (PubMed, 2026-11-11) ; le RCP de MAG 2 mentionne « sans objet » pour les interactions (BDPM) [?]. Demander au pharmacien.
 - Grossesse : le RCP de MAG 2 ne l'envisage que « si nécessaire » et déconseille l'allaitement (BDPM, 2026-11-11). Cochrane 2014 (10 ECR, 9 090 femmes) : pas de différence significative sur la mortalité périnatale (RR 1,10), les petits poids pour l'âge gestationnel (0,76) ni la pré-éclampsie (0,87) ; hausse possible de la mort néonatale avant sortie (RR 2,21 ; 1,02-4,75), imputée par les auteurs à un seul essai avec de nombreuses anomalies congénitales, et disparue après exclusion de ces décès [A] (PMID 24696187).
 - Dépassement de la limite de 250 mg : risque de troubles digestifs surtout ; l'EFSA rappelle la limite de 250 mg/j pour les compléments, l'eau et les aliments enrichis (PMID 32625777, 38481468) ; son fondement (diarrhée osmotique, avis du SCF de 2001) provient d'un résumé web, pas du texte d'origine (consulté le 2026-11-11) [?].
 
@@ -71,6 +71,7 @@ Voir aussi : [Tension artérielle](../conditions/tension-arterielle.md).
 Fiches « examen » liées : [magnésémie et ionogramme](../biomarqueurs/biomarqueur-ionogramme-calcium-magnesium.md)
 
 ## Sources
+- PMID 31035385 — Gröber U, *Int J Mol Sci* 2019 (revue narrative). doi:10.3390/ijms20092094
 - PMID 32956536 — Garrison SR et al., *Cochrane Database Syst Rev* 2020. doi:10.1002/14651858.CD009402.pub3
 - PMID 41812583 — Patil S et al., *Int Dent J* 2026. doi:10.1016/j.identj.2026.109488
 - PMID 41000008 — Argeros Z et al., *Hypertension* 2025. doi:10.1161/HYPERTENSIONAHA.125.25129
