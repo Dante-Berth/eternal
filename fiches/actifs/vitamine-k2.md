@@ -26,11 +26,11 @@ sources_verifiees: partielle
 | Ostéoporose post-ménopausique, densité | 16 ECR, 6 425 sujets : DMO lombaire améliorée (p = 0,006) ; uc-OC et rapport uc-OC/cOC en baisse ; effets indésirables sans différence (RR 1,03) | [A] (PMID 36033779) |
 | Fractures | Analyse globale de 6 ECR : pas de différence (RR 0,96) ; RR 0,43 après exclusion d'une étude hétérogène | [A, fragile] (PMID 36033779) |
 | Fractures, ancienne méta-analyse | Phylloquinone et ménaquinone-4 réduisent la perte osseuse ; effet fort sur les fractures chez des patients japonais | [A, ancien, population japonaise] (PMID 16801507) |
-| Marqueurs de remodelage osseux | Méta-analyse 2025 chez la femme ménopausée ostéoporotique (titre vérifié, résumé non relu) | [?] (PMID 41268154) |
+| Marqueurs de remodelage osseux | Méta-analyse de 9 ECR (2 570 participantes ménopausées avec ostéoporose) : ostéocalcine en hausse (MD 1,86), ucOC en baisse (MD −1,54), CTX à peine réduit (MD −0,09, pertinence incertaine), NTX inchangé ; densité osseuse non étudiée comme critère principal (PMID 41268154) | [A, marqueurs de substitution] |
 | Calcification et rigidité artérielles | 9 ECR : progression non prévenue de façon constante ; bénéfice possible chez ceux déjà calcifiés à l'inclusion | [A, hétérogène] (PMID 32977548) |
 | Prévention cardiovasculaire primaire | Cochrane 2015 : 1 essai, 60 sujets sains de 40-65 ans, 3 mois, pas d'effet sur tension ni lipides | [A, très faible certitude] (PMID 26389791) |
 | Glycémie, lipides (MK-7) | Méta-analyse 2025 : HOMA-IR SMD −0,56 (−0,76 à −0,35) mais I² 84 % ; autres critères sans effet significatif | [A, hétérogène] (PMID 40054729) |
-| Dépression | Revue systématique 2025 (titre vérifié, résumé non relu) | [?] (PMID 40428819) |
+| Dépression | Revue systématique 2025 : 11 études observationnelles (association inverse entre apport ou taux de vitamine K et symptômes dépressifs), 1 petit ECR (MK-7, femmes avec SOPK, amélioration modeste), 2 études animales ; limites : transversal, pas de distinction des isoformes (PMID 40428819) | [B, observationnel et petit ECR] |
 | Fractures, mortalité et événements cardiovasculaires avec MK-7 seul | Non retrouvés dans cette recherche | [?] |
 
 Voir [ostéoporose et densité osseuse](../conditions/osteoporose-et-densite-osseuse.md) pour les traitements à preuve de fractures.
