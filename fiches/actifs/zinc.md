@@ -44,7 +44,7 @@ sources_verifiees: partielle
 - Excès : anémie, neutropénie, carence en cuivre induite par le zinc (PMID 38999082) [B, revue].
 - Rhume (traitement) : probable augmentation des effets indésirables non graves, goût désagréable, nausées (PMID 38719213) [A].
 - Voies non orales : inhalation et application cutanée peuvent aussi exposer à un excès (PMID 38999082).
-- Interactions médicamenteuses, grossesse, insuffisance rénale : non recherchées dans cette fiche [?].
+- **Quinolones (ciprofloxacine)** : chez 12 volontaires, en ECR croisé, un multivitamine avec zinc réduit l'AUC de la ciprofloxacine de 14,5 à 11,3 µg·h/mL (PMID 2610494) [B, ECR croisé n=12] ; une revue confirme que fer, zinc et calcium gênent l'absorption des fluoroquinolones (PMID 1749294) [B, revue]. Autres interactions, grossesse, insuffisance rénale : non recherchées dans cette fiche [?].
 
 ## Mythes marketing démontés
 - « Booster de testostérone » : les données viennent surtout d'animaux et de petites études cliniques ; l'effet dépend du statut de départ [B] (PMID 36577241).
@@ -57,6 +57,8 @@ Aucune fiche produit à ce jour.
 Voir aussi : [fer et ferritine](fer-et-ferritine.md) (bilan de carence), [magnésium](magnesium.md), [alimentation et cheveux](alimentation-cheveux.md).
 
 ## Sources
+- PMID 2610494 — Polk RE et al., *Antimicrob Agents Chemother* 1989. doi:10.1128/AAC.33.11.1841
+- PMID 1749294 — Walker RC, Wright AJ, *Mayo Clin Proc* 1991 (revue). doi:10.1016/s0025-6196(12)62477-x
 1. Nault D et al. *Cochrane Database Syst Rev* 2024 — PMID 38719213 — [DOI](https://doi.org/10.1002/14651858.CD014914.pub2)
 2. Yee BE et al. *Dermatol Ther* 2020 — PMID 32860489 — [DOI](https://doi.org/10.1111/dth.14252)
 3. Nazari M et al. *Biol Trace Elem Res* 2024 — PMID 37870684 — [DOI](https://doi.org/10.1007/s12011-023-03895-7)
