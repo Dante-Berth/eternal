@@ -54,7 +54,7 @@ Lecture honnête : un bénéfice existe, mais il est petit (de l'ordre de 1 kg d
 - Méta-analyse 2023 (8 ECR, sujets sains) : mémoire SMD 0,29, effet porté par les 66–76 ans (SMD 0,88) (PMID 35984306) ; une lettre signale le même double comptage (PMID 36644917) [A, contradictoire].
 - EFSA 2024, sur dossier du fabricant de Creapure (Alzchem) : relation de cause à effet **non établie** entre créatine et amélioration cognitive ; effet sur la mémoire de travail vu seulement à 20 g/j pendant 5–7 jours, pas à 2,2–14 g/j (PMID 39564533).
 - Humeur, troubles affectifs : revue narrative non quantifiée [B] (PMID 42257668).
-- Prévention du déclin cognitif ou de la démence : [?].
+- Prévention du déclin cognitif ou de la démence : chez le rat femelle, dans un modèle de déficit cognitif léger induit par LPS, la créatine améliore la mémoire spatiale et la reconnaissance (PMID 34444918) [C, animal]. Aucun essai humain de prévention de la démence trouvé [?].
 
 Voir [déclin cognitif](../conditions/declin-cognitif-et-neurodegenerescence.md).
 
@@ -111,6 +111,7 @@ Top 3 selon les critères de CLAUDE.md (preuve de l'actif, concentration efficac
 Voir aussi : [sarcopénie](../conditions/sarcopenie.md), [proteines](proteines.md).
 
 ## Sources
+- PMID 34444918 — Mao X et al., *Nutrients* 2021 (étude animale, rats). doi:10.3390/nu13082758
 - PMID 29138605 — Chilibeck PD et al., *Open Access J Sports Med* 2017 (méta-analyse, âgés, musculation). doi:10.2147/OAJSM.S123529
 - PMID 24576864 — Devries MC, Phillips SM, *Med Sci Sports Exerc* 2014 (méta-analyse, âgés). doi:10.1249/MSS.0000000000000220
 - PMID 41388441 — Liu S et al., *Eur Rev Aging Phys Act* 2025 (méta-analyse, âgés). doi:10.1186/s11556-025-00392-9
