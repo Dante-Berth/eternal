@@ -88,7 +88,7 @@ Solution appliquée sur le cuir chevelu, pas la voie orale : la dose et l'object
 Ce qui suit décrit des données d'étude, pas une dose à prendre. Les « doses élevées » des essais (≥ 10 mg dans la revue de sécurité) sont 5 fois la dose du médicament adulte (2 mg) et souvent plus que les gummies vendues à l'étranger.
 
 ### Efficacité : plus de dose donne-t-il plus d'effet ?
-- **Insomnie de l'adulte** : l'effet sur l'endormissement culmine vers 4 mg/j (PMID 38888087). Aucun essai comparant directement ≥ 10 mg à 2 mg trouvé dans PubMed, et aucun gain démontré au-delà de la zone 2-4 mg [?].
+- **Insomnie de l'adulte** : l'effet sur l'endormissement culmine vers 4 mg/j (PMID 38888087). Aucun essai comparant directement ≥ 10 mg à 2 mg trouvé dans PubMed, et aucun gain démontré au-delà de la zone 2-4 mg chez l'adulte insomniaque [?]. Chez des patients Alzheimer avec troubles du sommeil, jusqu'à 10 mg : peu ou pas d'effet probable sur le sommeil nocturne, à 8-10 semaines (Cochrane 2020, 5 essais sur la mélatonine, certitude faible ; PMID 33189083) [A, faible certitude].
 - **Enfants (6-12 ans, insomnie d'endormissement)** : ECR de 1 semaine, n=72, 0,05, 0,1 ou 0,15 mg/kg contre placebo : endormissement avancé d'environ 1 h et latence réduite de 35 min, **sans différence d'effet entre les trois doses** ; l'heure de prise comptait davantage [B, ECR court] (PMID 20668840).
 - **Pharmacocinétique** : chez 27 personnes âgées insomniaques, 4 mg (25 % libération immédiate, 75 % prolongée) donne un pic de 3 999 ± 700 pg/mL contre 405 ± 93 pg/mL avec 0,4 mg, tous deux bien au-dessus des taux physiologiques de cet âge ; au-delà de 50 pg/mL pendant environ 10 h avec 4 mg, donc au-delà de la nuit [B, essai n=27] (PMID 22348451). Une revue conseille la dose la plus faible possible en libération immédiate chez les 55 ans et plus, pour éviter des taux supraphysiologiques prolongés [B, revue systématique] (PMID 24802882).
 - **Exception possible, hors sommeil** : délire postopératoire, 16 ECR, 1 981 patients : RR 0,41 dans le sous-groupe « forte dose » de mélatonine, aucun bénéfice dans le sous-groupe « faible dose » et avec le ramelteon ; analyse en sous-groupes, doses non précisées dans le résumé [A, sous-groupe] (PMID 38735057). Un effet dose est donc plausible dans cette indication, mais la méta-analyse en réseau plus large (PMID 41690769) reste la référence.
@@ -158,6 +158,7 @@ Cause de l'insomnie (apnée, anxiété, dépression, médicaments, horaires), in
 Aucune fiche produit. Préférer, si un médecin l'estime utile, une forme médicamenteuse dont la dose est garantie.
 
 ## Sources
+- PMID 33189083 — McCleery J, Sharpley AL, *Cochrane Database Syst Rev* 2020 (CD009178). doi:10.1002/14651858.CD009178.pub4
 - PMID 38791203, Greco et al., Int J Mol Sci 2024, doi:10.3390/ijms25105167 (résumé relu).
 - PMID 25908646, Claustrat et Leston, Neurochirurgie 2015 (résumé relu).
 - PMID 29477251, Cipriani et al., Lancet 2018, doi:10.1016/S0140-6736(17)32802-7 (résumé relu).
