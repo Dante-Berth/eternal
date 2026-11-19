@@ -26,8 +26,8 @@ Obstructions répétées des voies aériennes supérieures pendant le sommeil, a
 | Levier | Mécanisme | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
 | PPC (CPAP) | maintient les voies aériennes ouvertes | symptômes et qualité de vie améliorés ; événements CV non réduits : HR 1,10 (SAVE) [B, ECR unique n=2717] (PMID 27571048) ; HR 1,01 [A] (PMID 37787793) ; PA : SBP -2,6 mmHg si PA non contrôlée contre 0 si contrôlée [A] (PMID 39401854) | dispositif remboursé sous conditions (ameli, 2026-08-07) | pris en charge, reste à charge non recherché |
-| Perte de poids (diète, chirurgie, médicaments) | réduit la charge adipeuse cervicale/abdominale [?] | tirzepatide : IAH -25,3 vs -5,3 /h (essai 1, différence -20,0 ; -25,8 à -14,2) ; essai 2 (sous PPC) différence -23,8 [B, 2 ECR phase 3] (PMID 38912654). Ameli : même une perte modérée réduit nettement la sévérité (non vérifié contre un essai) [?] | tirzepatide : AMM OSA non vérifiée [?] | non recherché |
-| Orthèse d'avancée mandibulaire | avance la mâchoire, élargit le pharynx | efficacité sur l'IAH et les événements CV par rapport à la PPC : non relue [?] | dispositif sur mesure remboursé sous entente préalable (ameli, 2026-08-07) | non recherché |
+| Perte de poids (diète, chirurgie, médicaments) | réduit la charge adipeuse cervicale/abdominale ; ECR de 89 hommes sous PPC avec apnée modérée à sévère : perte de 7,1 kg et IAH −23,6 événements/h vs contrôle à 8 semaines (PMID 35452108) [B, ECR n=89, programme multidisciplinaire] | tirzepatide : IAH -25,3 vs -5,3 /h (essai 1, différence -20,0 ; -25,8 à -14,2) ; essai 2 (sous PPC) différence -23,8 [B, 2 ECR phase 3] (PMID 38912654). Ameli : même une perte modérée réduit nettement la sévérité (non vérifié contre un essai) [?] | tirzepatide : AMM OSA non vérifiée [?] | non recherché |
+| Orthèse d'avancée mandibulaire | avance la mâchoire, élargit le pharynx | moins efficace que la PPC sur l'IAH : différence de −7,1 événements/h en faveur de la PPC (méta-analyse de 14 ECR, 496 patients ; PMID 32534403) [A] ; événements cardiovasculaires : non relus [?] | dispositif sur mesure remboursé sous entente préalable (ameli, 2026-08-07) | non recherché |
 | Position latérale, arrêt de l'alcool le soir, arrêt du tabac, activité physique | réduit le collapsus des voies aériennes | ameli : dormir sur le côté peut réduire de moitié les obstructions dans l'apnée modérée (non vérifié dans un essai) [?] | non applicable | 0 |
 
 ## Ce que montrent les essais
@@ -69,6 +69,8 @@ Obstructions répétées des voies aériennes supérieures pendant le sommeil, a
 - Réveils avec asphyxie, céphalées matinales, nycturie.
 
 ## Sources
+- PMID 32534403 — Li P et al., *Sleep Med* 2020. doi:10.1016/j.sleep.2020.03.015
+- PMID 35452108 — Carneiro-Barrera A et al., *JAMA Netw Open* 2022. doi:10.1001/jamanetworkopen.2022.8212
 - PMID 27571048 — McEvoy RD et al., *N Engl J Med* 2016, SAVE (résumé relu).
 - PMID 37787793 — Sánchez-de-la-Torre M et al., *JAMA* 2023 (résumé relu).
 - PMID 39989096 — Mullins A.E. et al., *Sleep* 2025 (retrait de la PPC pendant le sommeil lent). doi:10.1093/sleep/zsaf046
