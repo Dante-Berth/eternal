@@ -16,7 +16,7 @@ sources_verifiees: partielle
 - Cognition (patients avec troubles cognitifs) : gain modeste sur le MMSE (WMD 1,52 ; 0,90-2,14), preuve limitée selon les auteurs [A, limité] (PMID 34394392). Gonarthrose : effet comparable à la kinésithérapie [B, ECR unique n=204] (PMID 27183035). Mortalité : aucune donnée retrouvée (PubMed, 2026-11-15) [?].
 
 ## Mécanisme
-- Entraînement de l'équilibre et du contrôle postural ; non détaillé dans les résumés lus [?].
+- Équilibre et chutes : méta-analyse de 24 ECR chez des personnes âgées : risque de chute RR 0,76 (IC 0,71-0,82), test « lever et marche » MD −0,69 (IC −1,09 à −0,29) ; effet plus marqué avec une durée et une fréquence plus élevées ; style Yang plus efficace que Sun, comparaison indirecte (PMID 37736087) [A].
 
 ## Preuves par indication
 | Indication | Résultat | Preuve |
@@ -43,6 +43,7 @@ sources_verifiees: partielle
 Aucun. Voir [prévention des chutes et fractures](../conditions/prevention-chutes-et-fractures.md), [étirements et mobilité](etirements-et-mobilite.md), [yoga](yoga.md).
 
 ## Sources
+- PMID 37736087 — Chen W et al., *Front Public Health* 2023 (méta-analyse de 24 ECR). doi:10.3389/fpubh.2023.1236050
 1. Chen et al. *Front Public Health* 2023 — PMID 37736087 — [DOI](https://doi.org/10.3389/fpubh.2023.1236050)
 2. Sherrington et al. *Cochrane Database Syst Rev* 2019 — PMID 30703272 — [DOI](https://doi.org/10.1002/14651858.CD012424.pub2)
 3. Gu et al. *Evid Based Complement Alternat Med* 2021 — PMID 34394392 — [DOI](https://doi.org/10.1155/2021/6679153)
