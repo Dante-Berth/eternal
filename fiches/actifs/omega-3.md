@@ -45,7 +45,7 @@ Conclusion : en prévention chez une personne sans maladie, un complément d'om�
 | Cognition, adultes ≥ 40 ans sans démence ou avec MCI (9 revues, 14 ECR, 26 881 personnes) | [A] très modeste : MMSE 0,16 (IC 0,01–0,32) ; pas de relation dose ou durée-effet (PMID 41010527) |
 | MCI (NMA de 13 essais, 2 451 sujets) | [A, fragile] AGPI 1ers (SMD 0,91, IC 0,21–1,61) mais I² = 96 % et effet atténué sans les études à haut risque de biais (PMID 42137868) |
 | TDAH enfant/ado (16 ECR) | [A] effet petit, borderline (g −0,24, IC −0,48 à −0,00), pas un traitement à lui seul (PMID 42776218) |
-| Prévention de la démence | [?] |
+| Prévention de la démence | Cochrane 2012 : 3 ECR de qualité élevée chez des plus de 60 ans sans déficit cognitif, aucun effet sur le MMSE à 24-40 mois ; aucune donnée sur la démence incidente (PMID 22696350) | [A, critère démence absent] |
 
 Voir [déclin cognitif](../conditions/declin-cognitif-et-neurodegenerescence.md).
 
@@ -143,6 +143,7 @@ Voir aussi : [ApoB, lipides et statines](../conditions/apob-lipides-et-statines.
 Voir aussi : [poissons gras, oméga-3 alimentaires et mercure](poissons-gras-omega-3-et-mercure.md).
 
 ## Sources
+- PMID 22696350 — Sydenham E et al., *Cochrane Database Syst Rev* 2012 (CD005379). doi:10.1002/14651858.CD005379.pub3
 - PMID 32114706 — Abdelhamid AS et al., *Cochrane Database Syst Rev* 2020 (prévention cardiovasculaire). doi:10.1002/14651858.CD003177.pub5
 - PMID 34612056 — Gencer B et al., *Circulation* 2021 (fibrillation atriale). doi:10.1161/CIRCULATIONAHA.121.055654
 - PMID 36103100 — Yan J et al., *Cardiovasc Drugs Ther* 2022 (efficacité et sécurité cardiovasculaires). doi:10.1007/s10557-022-07379-z
