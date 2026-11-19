@@ -32,7 +32,7 @@ sources_verifiees: partielle
 | NASH (adultes non diabétiques) | 800 UI/j pendant 96 semaines, 247 adultes : amélioration histologique 43 % vs 19 % sous placebo (p = 0,001) ; fibrose non améliorée ; transaminases et stéatose réduites | [B, ECR unique n=247] (PMID 20427778) |
 | Maladie d'Alzheimer et trouble cognitif léger | Cochrane 2017 : MCI (n = 516) : passage à la démence RR 1,03 (0,79-1,35) ; maladie d'Alzheimer (n = 304) : pas d'effet cliniquement important sur la cognition ; moindre déclin fonctionnel (ADCS-ADL, MD 3,15 ; 0,07-6,23), un seul essai | [A, 2 essais exploitables] (PMID 28128435) |
 | DMLA, vitamine E seule | 1 204 personnes, 7 événements : RR 1,36 (0,31-6,05), certitude très faible ; la vitamine E fait partie de la formule AREDS en combinaison, voir [vue, DMLA et cataracte](../conditions/vue-dmla-et-cataracte.md) | [A, très faible certitude, un seul essai] (PMID 37702300) |
-| Peau, vieillissement, cheveux | Aucun essai oral retenu dans cette fiche | [?] |
+| Peau, vieillissement, cheveux | Aucun critère clinique cutané retrouvé ; biomarqueurs seulement : 400 mg/j pendant 14 à 21 jours augmentent la vitamine E du sébum (ECR de 24 volontaires, PMID 15753144) ; 400 UI/j augmentent la vitamine E de la couche cornée, moins que l'application cutanée (ECR, PMID 15131729, auteurs du fabricant de savon) ; cheveux : aucun essai retenu | [B, biomarqueurs] ; [?] pour le résultat clinique |
 
 ## Concentrations étudiées vs concentrations vendues
 - Essais : 400 UI/j d'acétate de dl-alpha-tocophéryle (SELECT) (PMID 21990298) ; 800 UI/j dans la NASH (PMID 20427778) ; la méta-analyse de Miller couvre 16,5 à 2 000 UI/j, médiane 400 UI/j (PMID 15537682).
@@ -62,6 +62,8 @@ sources_verifiees: partielle
 Aucune fiche produit à ce jour. Voisines : [vitamine C orale](vitamine-c-orale.md), [sélénium](selenium.md), [astaxanthine](astaxanthine.md), [antioxydants alimentaires](antioxydants-alimentaires-et-absorption.md), [mitochondries](../conditions/mitochondries.md), [lutéine et zéaxanthine](luteine-et-zeaxanthine.md).
 
 ## Sources
+- PMID 15753144 — Ekanayake-Mudiyanselage S et al., *Ann N Y Acad Sci* 2004 (ECR de 24 volontaires, biomarqueurs). doi:10.1196/annals.1331.017
+- PMID 15131729 — Tavakkol A et al., *J Cosmet Sci* 2004 (ECR, biomarqueurs ; auteurs du fabricant). 
 1. Miller et al. *Ann Intern Med* 2005 — PMID 15537682 — [DOI](https://doi.org/10.7326/0003-4819-142-1-200501040-00110)
 2. Bjelakovic et al. *Cochrane Database Syst Rev* 2012 — PMID 22419320 — [DOI](https://doi.org/10.1002/14651858.CD007176.pub2)
 3. An et al. *J Am Coll Cardiol* 2022 — PMID 36480969 — [DOI](https://doi.org/10.1016/j.jacc.2022.09.048)
