@@ -53,7 +53,7 @@ Faits réglementaires (consultés le 2026-10-06) :
 ## Sécurité, interactions, incompatibilités
 - **CYP** : 1 g/j pendant 4 semaines chez 42 volontaires sains a inhibé les phénotypes CYP3A4, CYP2D6 et CYP2C9 et induit CYP1A2 [B] (PMID 20716633) : risque d'augmenter l'exposition aux médicaments métabolisés par ces voies ; **aucune étude clinique d'interaction avec un médicament particulier n'a été retenue** [?]. À doses vendues (≤150 mg), l'inhibition n'est pas quantifiée [?].
 - **Anticoagulants, antiplatelets** : recherche PubMed sans résultat pertinent, risque non démontré ni écarté [?].
-- **Metformine et antidiabétiques** : aucune étude retenue sur l'interaction [?] ; cumul d'effets hypoglycémiants possible mais non démontré chez l'humain. Voir [metformine](metformine.md).
+- **Metformine et antidiabétiques** : essai croisé randomisé (n=17, 150 mg/j, 30 j, diabète de type 2 bien contrôlé) : pas d'effet sur la sensibilité à l'insuline ; une corrélation entre un métabolite du resvératrol et la dose de metformine suggère une interaction, non démontrée (PMID 27852684) [B, ECR croisé n=17]. ECR de 2026 chez des femmes avec SOPK (n=25 par groupe) : glycémie à jeun plus basse avec resvératrol + metformine qu'avec resvératrol seul, sur 6 mois (PMID 40888876) [B, ECR n=50 analysés]. Voir [metformine](metformine.md).
 - **Entraînement** : atténuation des gains cardiovasculaires dans l'essai de 27 hommes âgés (PMID 23878368) : ne pas associer à un programme d'exercice dans cet objectif.
 - Tolérance : nausées, diarrhée, perte de poids à forte dose (PMID 26362286). Grossesse, allaitement, cancers hormono-dépendants : [?].
 
@@ -69,6 +69,8 @@ Faits réglementaires (consultés le 2026-10-06) :
 Aucune fiche produit. Voir aussi [NMN et NAD+](nmn-et-nad.md) (même logique « sirtuines »), [exercice physique](exercice-physique.md).
 
 ## Sources
+- PMID 27852684 — Timmers S et al., *Diabetes Care* 2016. doi:10.2337/dc16-0499
+- PMID 40888876 — Zahra M et al., *Naunyn Schmiedebergs Arch Pharmacol* 2026 (en ligne 2025). doi:10.1007/s00210-025-04495-z
 - PMID 15684413, Kaeberlein M et al., « Substrate-specific activation of sirtuins by resveratrol », 2005 (résumé relu).
 - PMID 20061378, Pacholec M et al., « SRT1720, SRT2183, SRT1460, and resveratrol are not direct activators of SIRT1 », 2010 (résumé relu).
 - PMID 23185430, Gertz M et al., « A molecular mechanism for direct sirtuin activation by resveratrol », 2012 (titre seul relu).
