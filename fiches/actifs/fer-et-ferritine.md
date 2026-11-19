@@ -78,6 +78,12 @@ Cause de la carence (règles abondantes, alimentation, saignement digestif, mala
 Fiches liées : [bilan biologique du fer (seuils)](../biomarqueurs/biomarqueur-fer-ferritine-transferrine.md) ; [IPP](inhibiteurs-pompe-protons-ipp.md) ; [calcium](calcium.md) ; [alimentation et cheveux](alimentation-cheveux.md) (carences et chute : association seulement).
 
 ## Sources
+- PMID 28153426 — Skelin M et al., *Clin Ther* 2017. doi:10.1016/j.clinthera.2017.01.005
+- PMID 33801406 — Wiesner A et al., *Pharmaceuticals* 2021. doi:10.3390/ph14030206
+- PMID 41109285 — Mana DL, Rizzo LFL, *Medicina* 2025.
+- PMID 34758368 — Bazeley JW, Wish JB, *Am J Kidney Dis* 2022. doi:10.1053/j.ajkd.2021.09.017
+- PMID 40603803 — Steinbicker AU, Pantopoulos K, *Adv Exp Med Biol* 2025. doi:10.1007/978-3-031-92033-2_24
+- PMID 39318735 — Arranz-Pasqual N et al., *Hosp Pharm* 2024. doi:10.1177/00185787241242756
 - PMID 27087396 — Low MS et al., *Cochrane Database Syst Rev* 2016. doi:10.1002/14651858.CD009747.pub2
 - PMID 29626044 — Houston BL et al., *BMJ Open* 2018.
 - PMID 12763985 — Verdon F et al., *BMJ* 2003.
