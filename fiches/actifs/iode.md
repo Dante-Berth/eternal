@@ -15,7 +15,7 @@ sources_verifiees: partielle
 - En France, une personne qui mange du sel iodé, du poisson, des produits laitiers et des œufs n'a en général pas de raison documentée de se supplémenter ; la prévalence de carence en France n'a pas été recherchée ici [?].
 - Grossesse : l'apport satisfaisant monte à 200 µg/jour ; mais la supplémentation en carence légère à modérée n'a pas montré de bénéfice sur le neurodéveloppement de l'enfant dans les essais randomisés disponibles [A, faible certitude] (PMID 28260263, 32320029, 29030199).
 - Algues (kombu, wakamé, nori, compléments « minceur » ou « thyroïde ») : sources très variables et parfois massives d'iode. L'ANSES déconseille les aliments et compléments à base d'algues en cas de dysfonction thyroïdienne, de grossesse ou d'allaitement sans avis médical, et note que les algues ne sont pas pertinentes pour corriger une carence en iode (avis du 25 juin 2018).
-- « Complexes thyroïde » (iode + sélénium + tyrosine) en cas de TSH élevée : aucun essai retrouvé [?].
+- « Complexes thyroïde » (iode + sélénium + tyrosine) en cas de TSH élevée : aucun essai de la combinaison retrouvé [?]. Le sélénium seul, dans la thyroïdite de Hashimoto sans traitement hormonal, baisse la TSH (SMD −0,21, IC −0,43 à −0,02) et les anticorps TPO (méta-analyse de 35 études, certitude modérée ; PMID 38243784) [A, certitude modérée]. Un ECR de 90 patientes montre aussi une baisse des anticorps TPO sous sélénium (PMID 33650299) [B, ECR n=90].
 
 ## Mécanisme
 - Substrat de la thyroïde : l'iodure capté par la glande est incorporé dans la thyroglobuline pour former T4 (4 iodes) et T3 (3 iodes) (ANSES 2018, §3.1). Ces hormones règlent croissance, maturation cellulaire, thermogenèse, métabolisme glucidique et lipidique (ANSES 2018).
@@ -35,7 +35,7 @@ sources_verifiees: partielle
 | Statut maternel et QI de l'enfant (observationnel) | 6 180 paires mère-enfant, 3 cohortes : rapport iode/créatinine urinaire < 150 µg/g non associé à un QI non verbal plus bas (−0,6 point ; IC −1,7 à 0,4) ni verbal (−0,6 ; IC −1,3 à 0,1) ; association courbe positive avec le QI verbal seulement, présente jusqu'à 14 semaines de gestation | [B, observationnel] (PMID 30920622) |
 | Iode insuffisant et hypothyroïdie subclinique ou hypothyroxinémie de grossesse | Analyse secondaire d'un essai : iodurie ≤ 150 µg/L non associée à un QI plus bas à 5 ans ; supplémenter l'iode dans cette situation est peu susceptible d'améliorer le QI selon les auteurs | [B] (PMID 38228158) |
 | Excès d'iode : effets thyroïdiens | Revue : tolérance bonne chez la plupart, mais hyperthyroïdie, hypothyroïdie, goitre, auto-immunité possibles, surtout si thyroïde malade ou ancienne carence ; troubles habituellement modérés et transitoires, hyperthyroïdie parfois grave | [B] (PMID 30891786, revue narrative) |
-| Supplémenter l'iode en zone suffisante pour une TSH élevée (hypothyroïdie subclinique) | Aucun essai retrouvé ; voir [hypothyroïdie subclinique](../conditions/hypothyroidie-subclinique.md) | [?] |
+| Supplémenter l'iode en zone suffisante pour une TSH élevée (hypothyroïdie subclinique) | ECR en zone de carence seulement : 200 µg/j pendant 6 mois, TSH −33 % (PMID 26203098, n=163) [B, ECR n=163]. Femmes enceintes avec hypothyroïdie subclinique : iode insuffisant sans lien avec le QI de l'enfant à 5 ans (analyse secondaire de 2 ECR, PMID 38228158) [B, analyse secondaire]. En zone suffisante, aucun essai retrouvé ; voir [hypothyroïdie subclinique](../conditions/hypothyroidie-subclinique.md) | [?] zone suffisante |
 | Essai PoppiE (20 vs 200 µg/jour en grossesse chez des femmes à apport alimentaire suffisant) | Protocole publié, 754 femmes prévues, fin de collecte attendue juillet 2026 ; résultats non retrouvés | [?] |
 
 Limites : la plupart des ECR concernent des régions à carence légère ; ils ne disent pas ce qui se passe en carence sévère (non testable éthiquement selon Cochrane) ni en zone suffisante.
@@ -74,6 +74,10 @@ Limites : la plupart des ECR concernent des régions à carence légère ; ils n
 Aucune fiche produit à ce stade (produits non recherchés).
 
 ## Sources
+- PMID 26203098 — Herter-Aeberli I et al., *J Nutr* 2015. doi:10.3945/jn.115.213439
+- PMID 38228158 — Casey BM et al., *Am J Perinatol* 2024. doi:10.1055/s-0043-1778037
+- PMID 38243784 — Huwiler VV et al., *Thyroid* 2024. doi:10.1089/thy.2023.0556
+- PMID 33650299 — Hu Y et al., *Clin Transl Sci* 2021. doi:10.1111/cts.12993
 Vérifiées sur résumé PubMed (MCP), 2026-11-06. Les chiffres tirés de l'avis ANSES sont lus dans le PDF de l'avis.
 
 1. Harding et al. *Cochrane Database Syst Rev* 2017 — PMID 28260263 — [DOI](https://doi.org/10.1002/14651858.CD011761.pub2)
