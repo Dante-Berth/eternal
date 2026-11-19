@@ -34,10 +34,10 @@ sources_verifiees: partielle
 | MitoQ (20 mg/j) | ECR croisé de 6 semaines (n = 18, 60-79 ans) : pas d'effet convaincant sur la fonction physique, sous-groupe ≥ 70 ans exploratoire (PMID 41733122). ECR de 12 semaines (n = 22, 65-80 ans, biopsies) : émission de H2O2 mitochondriale réduite, **respiration et réponse redox à l'exercice inchangées** (PMID 41308251). ECR croisé de 8 semaines (n = 30) : pas d'effet sur la fonction rénale (PMID 42420763) | [B] | statut non vérifié [?] |
 | Créatine | voir [créatine](../actifs/creatine.md) ; effet sur les mitochondries non revu dans cette fiche | [?] | complément alimentaire |
 | L-carnitine | voir [L-carnitine](../actifs/l-carnitine.md) ; effet mitochondrial non revu ici | [?] | voir fiche |
-| PQQ | aucun ECR sur la fonction mitochondriale retenu ; un ECR de 60 jeunes sportifs (20 mg PQQ avant un test d'effort) ne mesure que l'intéroception (PMID 41651893) | [?] | statut non vérifié |
-| Acide alpha-lipoïque | aucun ECR sur la fonction mitochondriale chez l'adulte sain retenu ; méta-analyses retrouvées sur autres critères (fertilité masculine, PMID 40327515) | [?] | statut non vérifié |
+| PQQ | ECR de 34 personnes avec troubles cognitifs légers (mélange hydrogène + PQQ, 6 semaines) : BDNF sérique en hausse ; le résumé ne détaille pas de critère mitochondrial (PMID 38908296) ; un ECR de 60 jeunes sportifs (20 mg PQQ avant un test d'effort) ne mesure que l'intéroception (PMID 41651893) | [B, ECR n=34, mélange, critère indirect] | statut non vérifié |
+| Acide alpha-lipoïque | ECR de 12 hommes en bonne santé, 1000 mg/j pendant 14 j : l'ADN et les lipides sont mieux protégés après un exercice, mais pas l'ADN mitochondrial musculaire (PMID 23470303) ; méta-analyses retrouvées sur autres critères (fertilité masculine, PMID 40327515) | [B, ECR n=12] | statut non vérifié |
 | Antioxydants à forte dose (vitamine C 1 g + vitamine E 235-400 mg ou 400 UI/j) pendant l'entraînement | **Effet inverse de l'objectif.** ECR en double aveugle, 54 jeunes adultes, 11 semaines d'endurance : COX4 +59 % et PGC-1α +19 % sous placebo, **pas de hausse** sous vitamines C+E ; VO2max (+8 %) et performance identiques dans les deux groupes (PMID 24492839). ECR, 39 hommes, 4 semaines : le gain de sensibilité à l'insuline et la hausse de PGC-1α induits par l'exercice ne surviennent qu'**en l'absence** d'antioxydants (PMID 19433800). ECR n = 11 : citrate synthase, COX IV et VO2pic non affectés, mais hausse de SOD2 et de TFAM bloquée (PMID 26482865) | [B, petits ECR concordants sur les marqueurs, pas sur la performance] | complément alimentaire |
-| Vitamines B, oméga-3 | aucune donnée mitochondriale humaine lue ; voir [oméga-3](../actifs/omega-3.md) | [?] | complément alimentaire |
+| Vitamines B, oméga-3 | Oméga-3 : ECR de 20 jeunes femmes (3 g EPA + 2 g DHA pendant 4 semaines, puis pendant 2 semaines d'immobilisation d'un membre) : la respiration et le contenu mitochondriaux musculaires sont préservés (PMID 30970218). Vitamines B : aucune donnée mitochondriale humaine lue ; voir [oméga-3](../actifs/omega-3.md) | [B, ECR n=20] pour l'oméga-3 ; [?] vitamines B | complément alimentaire |
 | Froid / chaleur | ECR de 12 hommes entraînés : 3 h à 7 °C ou 33 °C sans effet sur l'expression des gènes de biogenèse mitochondriale musculaire (PMID 28177744) ; exercice nécessaire pour observer des différences. Données animales sur le froid : surexpression de complexes mitochondriaux, mais stress oxydant accru (PMID 42464793) | [B] pour l'humain ; [C] pour l'animal (revue de 5 études chez le rat) | non_applicable |
 | Sommeil | aucune donnée mitochondriale humaine lue ; voir [sommeil](../actifs/sommeil.md) | [?] | non_applicable |
 
@@ -75,6 +75,9 @@ Aucun complément n'est un prérequis ; aucune posologie de complément n'est re
 - Avant tout complément en cas de traitement chronique, grossesse, insuffisance rénale ou hépatique (interactions non revues ici).
 
 ## Sources
+- PMID 38908296 — Baltic S et al., *J Nutr Health Aging* 2024. doi:10.1016/j.jnha.2024.100287
+- PMID 23470303 — Fogarty MC et al., *Med Sci Sports Exerc* 2013. doi:10.1249/MSS.0b013e31828bf31e
+- PMID 30970218 — Miotto PM et al., *FASEB J* 2019. doi:10.1096/fj.201900095R
 - PMID 39390310, Mølmen KS et al., Sports Med 2025, doi:10.1007/s40279-024-02120-2 (résumé relu).
 - PMID 17341128, Civitarese AE et al., PLoS Med 2007, doi:10.1371/journal.pmed.0040076 (résumé relu).
 - PMID 37823711, Das JK et al., CALERIE, Aging Cell 2023, doi:10.1111/acel.13963 (résumé relu).
