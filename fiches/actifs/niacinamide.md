@@ -67,6 +67,7 @@ Limite générale : les deux essais majeurs durent 12 semaines, sans suivi aprè
 - « Incompatible avec la vitamine C » : voir plus haut [?].
 
 ## Sources
+- PMID 22014159 — « Photochemical interaction of ascorbic acid with riboflavin, nicotinamide and alpha-tocopherol in cream formulations », *Int J Cosmet Sci* 2012 (auteurs non relus).
 - Bissett DL et al., *Dermatol Surg* 2005 — PMID 16029679 — [DOI](https://doi.org/10.1111/j.1524-4725.2005.31732)
 - Chiu PC et al., *J Cosmet Dermatol* 2007 — PMID 18047609
 - Bissett DL et al., *J Cosmet Dermatol* 2010 — PMID 19958429 (introduction seule lue)
