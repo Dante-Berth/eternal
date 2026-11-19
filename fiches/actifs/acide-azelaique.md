@@ -30,7 +30,7 @@ sources_verifiees: partielle
 | Mélasma | 7 ECR : acide azélaïque 20 % meilleur que le véhicule, meilleur que l'hydroquinone 2 % sur l'amélioration globale | [A, petits essais] (PMID 37550898) |
 | Mélasma, comparaison des traitements | Réseau de 31 RCT : lasers (Q-switched Nd:YAG, fractionné ablatif), triple association topique et acide tranexamique oral en tête | [A] (PMID 34660626) |
 | Vieillissement cutané | Aucun ECR éligible trouvé | [?] (PMID 37550898) |
-| Hyperpigmentation post-inflammatoire, autres | Non recherché | [?] |
+| Hyperpigmentation post-inflammatoire (acné) | ECR de 72 patients (60 terminés), gel à 15 %, 12 semaines, contre placebo : érythème post-inflammatoire réduit vs placebo à 8-12 semaines ; hyperpigmentation diminuée dans les deux groupes, mélanine plus basse sous acide azélaïque (PMID 38734843) | [B, ECR n=72] |
 
 ## Concentrations étudiées vs concentrations vendues
 - Médicament : crème à 20 % (acné) ; gel ou mousse à 15 % utilisés dans les essais de rosacée (PMID 18561584, PMID 24416747, PMID 26244354 : titres vérifiés, résumés non relus). Formes cosmétiques en vente libre (teneurs plus faibles) : non relevées dans cette fiche [?].
@@ -59,6 +59,7 @@ Aucune fiche produit à ce jour.
 Voir aussi : [niacinamide](niacinamide.md), [rétinoïdes](retinoides.md), [vitamine C](vitamine-c.md), [peelings](../actes/peelings.md).
 
 ## Sources
+- PMID 38734843 — Shucheng H et al., *Dermatol Ther (Heidelb)* 2024. doi:10.1007/s13555-024-01176-2
 1. King S et al. *J Cosmet Dermatol* 2023 — PMID 37550898 — [DOI](https://doi.org/10.1111/jocd.15923)
 2. Liu H et al. *Cochrane Database Syst Rev* 2020 — PMID 32356369 — [DOI](https://doi.org/10.1002/14651858.CD011368.pub2)
 3. van Zuuren EJ et al. *Br J Dermatol* 2019 — PMID 30585305 — [DOI](https://doi.org/10.1111/bjd.17590)
