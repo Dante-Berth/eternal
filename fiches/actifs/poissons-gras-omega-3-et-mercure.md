@@ -28,7 +28,8 @@ Hypothèse standard : EPA et DHA ; non démontrée comme cause du bénéfice des
 | Consommation modeste et risques | revue 2006 : 1-2 portions/semaine, surtout de poissons riches en EPA/DHA, mort coronarienne -36 % (20-50 %), mortalité totale -17 % (0-32 %) ; polluants (dioxines, PCB) dont les risques sont jugés inférieurs au bénéfice (PMID 17047219) | [B, revue de 2006] |
 | Gélules d'oméga-3 vs prévention CV | 86 ECR : mortalité totale RR 0,97, CV 0,92, événements CV 0,96 (PMID 32114706) | [A] |
 | Cognition, démence | RR 0,82 pour troubles cognitifs et démence ; 150 g/j : 0,70 (PMID 39162889) | [B] |
-| Diabète de type 2, cancer, dépression, peau | non recherchés dans cette fiche [?] | [?] |
+| Dépression | Méta-analyse de 26 études (2 160 participants) : effet modeste sur les symptômes (SMD −0,28) ; les formules à EPA dominant (≤ 1 g/j d'EPA) font mieux que le placebo, pas les formules à DHA seul (PMID 31383846) | [A, effet modeste] |
+| Diabète de type 2, cancer, peau | non recherchés dans cette fiche [?] | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
 - **Quantités des études** : 1-2 portions par semaine (PMID 17047219) ; 20 g/j (soit environ 140 g/semaine) dans l'analyse dose-réponse (PMID 29317009) ; jusqu'à 150 g/j dans l'analyse cognitive (PMID 39162889).
@@ -58,6 +59,7 @@ Fiche d'aliment générique, aucun produit fiché.
 Voir aussi : [oméga-3 (EPA/DHA)](omega-3.md) · [alimentation : synthèse](alimentation.md) · [alimentation et cerveau](alimentation-cerveau.md) · [lipides et ApoB](../conditions/apob-lipides-et-statines.md) · [huile d'olive vierge extra](huile-olive-vierge-extra.md).
 
 ## Sources
+- PMID 31383846 — Liao Y et al., *Transl Psychiatry* 2019 (méta-analyse de 26 études, oméga-3 et dépression). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 35108375 — Giosuè et al., *Adv Nutr* 2022 (poisson gras vs maigre). doi:10.1093/advances/nmac006
 - PMID 29317009 — Jayedi et al., *Public Health Nutr* 2018 (dose-réponse). doi:10.1017/S1368980017003834
 - PMID 32114706 — Abdelhamid et al., *Cochrane Database Syst Rev* 2020 (oméga-3, 86 ECR). doi:10.1002/14651858.CD003177.pub5

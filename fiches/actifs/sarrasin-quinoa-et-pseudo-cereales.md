@@ -24,7 +24,7 @@ Le sarrasin et le quinoa sont des graines de plantes non graminées (pseudo-cér
 |---|---|---|
 | Sarrasin dans la SGNC | 19 patients, croisé, 12 semaines (6 de sarrasin contre régime sans gluten habituel) : douleurs abdominales et ballonnements en baisse (p = 0,03) ; magnésium sérique +4,7 % ; interféron-γ -33,3 % et MCP-1 -46,5 % ; pas d'aveugle décrit dans le résumé (PMID 28582812) | [B, ECR unique n = 19] |
 | Sarrasin dans le diabète | 4 essais inclus dans la revue sur les « céréales anciennes » ; aucun résultat poolé pour lui (PMID 38553358) | [?] |
-| Sarrasin : cholestérol, glycémie, tension | non trouvés en essais humains ciblés | [?] |
+| Sarrasin : cholestérol, glycémie, tension | Revue systématique et méta-analyse (PMID 29762481) : chez l'animal, cholestérol total baissé dans 19 études sur 21 (−12 à −54 %) ; chez l'humain, effets sur le cholestérol, la glycémie et la tension « peu clairs » selon les auteurs | [C] animal ; humain [?] |
 | Quinoa : triglycérides | 50 g/j réduit les TG chez des personnes en surpoids (n = 50) ; 25 g/j : pas de changement (PMID 29955719) | [B, ECR unique n = 50] |
 | Quinoa : glycémie à jeun | 7 ECR, relation non linéaire, pente plus marquée vers 25 g/j (PMID 36847233) | [A, peu d'essais] |
 | Quinoa : poids, IMC | pas d'effet significatif (PMID 36847233, 29955719) | [A] |
@@ -54,6 +54,7 @@ Fiche d'aliment générique, aucun produit fiché.
 Voir aussi : [céréales complètes et raffinées](cereales-completes-et-raffinees.md) · [avoine et β-glucanes](avoine-et-beta-glucanes.md) · [blé, gluten, épeautre](ble-gluten-epeautre-et-cereales-anciennes.md) · [légumineuses](legumineuses.md) · [alimentation : synthèse](alimentation.md).
 
 ## Sources
+- PMID 29762481 — Li L et al., *Nutrients* 2018 (sarrasin et marqueurs de risque CV, revue systématique et méta-analyse). Titre et auteurs vérifiés sur PubMed le 2026-11-20. doi:10.3390/nu10050619
 - PMID 28582812 — Dinu et al., *Asia Pac J Clin Nutr* 2017 (sarrasin, SGNC). doi:10.6133/apjcn.072016.07
 - PMID 29955719 — Navarro-Perez et al., *Curr Dev Nutr* 2017 (quinoa, triglycérides). doi:10.3945/cdn.117.001321
 - PMID 36847233 — Atefi et al., *Curr Med Chem* 2024 (quinoa, glycémie, poids). doi:10.2174/0929867330666230227151852
