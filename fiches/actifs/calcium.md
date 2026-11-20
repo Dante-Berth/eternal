@@ -31,6 +31,7 @@ Constituant minéral de l'os ; la calcémie est régulée finement (vitamine D, 
 - Revue/méta-analyses du groupe d'Auckland : compléments de calcium, avec ou sans vitamine D, augmenteraient le risque d'infarctus et peut-être d'AVC ; le résultat dépend de l'inclusion de deux sous-groupes (femmes WHI déjà sous calcium, un essai en grappes ouvert) [A, résultat contesté] (PMID 25491763).
 - Calcémie élevée comme facteur de risque vasculaire en cohortes prospectives ; études mendéliennes évoquant une causalité ; apports alimentaires sans effet délétère constant, très hauts ou très bas apports possiblement défavorables [B] (PMID 28956363, revue narrative).
 - Réanalyse WHI : les analyses observationnelles (utilisatrices de compléments personnels) ne concordent pas avec la randomisation pour infarctus et AVC, ce qui rappelle que les cohortes ne tranchent pas [B] (PMID 26440516).
+- Méta-analyse d'ECR (2023) : calcium seul (dose moyenne 1 g/j) sans excès significatif d'infarctus (RR 1,15 ; IC 0,88–1,51), de décès coronarien (RR 1,24 ; 0,89–1,73) ni d'AVC (RR 1,15 ; 0,90–1,46) ; calcium plus vitamine D : pas d'excès significatif non plus (PMID 37181938) [A, faible puissance sur les événements].
 - Biais à garder en tête : ces synthèses viennent largement du même groupe (Reid, Bolland, Grey) ; leur chiffre précis n'est pas repris ici faute de relecture du texte intégral [?].
 
 ### Calculs rénaux et calcémie
@@ -48,7 +49,7 @@ Constituant minéral de l'os ; la calcémie est régulée finement (vitamine D, 
 
 ## Formes disponibles et statut
 - Alimentation : produits laitiers, eaux minérales calciques, légumes verts, sardines avec arêtes ; non évalué ici par source primaire [?].
-- Compléments : carbonate, citrate et autres sels ; différences d'absorption ou de risque entre sels non recherchées [?].
+- Compléments : carbonate et citrate, chez des adultes sains (méthode au traceur, deux charges) : absorption quasi identique, différence moyenne nulle entre les deux sels [B, étude d'absorption] (PMID 10367025). Autres sels et différences de risque : non recherchés [?].
 - Statut France/UE : complément alimentaire (DGCCRF) ; certaines spécialités calcium + vitamine D sont des médicaments, statut BDPM non consulté ce jour [?]. Statut AMA/WADA : le calcium ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
@@ -70,6 +71,8 @@ Aucune fiche produit calcium. Pour les compléments combinés, voir [vitamine D3
 À voir aussi : [Ostéoporose et densité osseuse](../conditions/osteoporose-et-densite-osseuse.md) · [Vitamine D](vitamine-d.md) · [Vitamine K2](vitamine-k2.md) · [Magnésium](magnesium.md).
 
 ## Sources
+- PMID 10367025 — Heaney RP et al., *Osteoporos Int* 1999 (absorption du calcium, carbonate et citrate, étude au traceur). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 37181938 — Huo X et al., *Curr Dev Nutr* 2023 (compléments de calcium et risque CV, méta-analyse d'ECR). Titre et auteurs vérifiés le 2026-11-20.
 - PMID 42161415 — Calcium, vitamin D, or combined supplementation to prevent fractures and falls, *BMJ* 2026. doi:10.1136/bmj-2025-088050
 - PMID 16481635 — Jackson RD et al., *N Engl J Med* 2006. (WHI)
 - PMID 24937025 — Gallagher JC et al., *Menopause* 2014.
