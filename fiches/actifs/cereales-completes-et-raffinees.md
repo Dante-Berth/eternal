@@ -27,7 +27,8 @@ Les céréales complètes gardent le son et le germe, donc fibres, minéraux et 
 | AVC, insuffisance cardiaque | AVC 0,88 (NS) puis 0,98 (0,96-1,00) ; insuffisance cardiaque 0,97 (0,89-1,07, NS) | [B] |
 | Diabète de type 2 (cohortes) | 10 cohortes : par 50 g/j, RR 0,761 (0,700-0,828), I² = 72 % ; courbe plate jusqu'à environ 150 g/j puis décroissante pour les marqueurs glycémiques des essais (PMID 38664726) | [B] |
 | Glycémie à jeun (essais) | 37 ECR : -0,103 mmol/L (-0,178 à -0,028), HbA1c -0,06 % (NS, p = 0,05) (PMID 38664726) | [A, hétérogène et effet minime] |
-| Perte de poids, tension, cancer colorectal, cognition | non recherchés dans cette fiche [?] | [?] |
+| Poids, tour de taille, cholestérol, IL-6 | Méta-analyse de 87 ECR : pour 48 g/j de céréales complètes, poids −0,20 kg, tour de taille −0,22 cm, cholestérol total −0,10 mmol/L, IL-6 −0,12 pg/mL (PMID 42743912) | [A] |
+| Tension, cancer colorectal, cognition | non recherchés dans cette fiche [?] | [?] |
 | Riz complet vs blanc | voir [riz et arsenic](riz-blanc-complet-et-arsenic.md) | [B] |
 
 ## Concentrations étudiées vs concentrations vendues
@@ -56,6 +57,7 @@ Fiche d'aliment générique, aucun produit fiché.
 Voir aussi : [alimentation : synthèse](alimentation.md) · [avoine et β-glucanes](avoine-et-beta-glucanes.md) · [riz et arsenic](riz-blanc-complet-et-arsenic.md) · [seigle et orge](seigle-et-orge.md) · [sarrasin, quinoa](sarrasin-quinoa-et-pseudo-cereales.md) · [légumineuses](legumineuses.md) · [psyllium et fibres solubles](psyllium-et-fibres-solubles.md) · [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md).
 
 ## Sources
+- PMID 42743912 — Naghshi S et al., *Eur Heart J* 2026 (céréales complètes et risque cardiométabolique, méta-analyse de 87 ECR). Titre et auteurs vérifiés sur PubMed le 2026-11-20. doi:10.1093/eurheartj/ehag519
 - PMID 27301975 — Aune et al., *BMJ* 2016 (céréales complètes, 45 études prospectives). doi:10.1136/bmj.i2716
 - PMID 36789934 — Hu et al., *Am J Clin Nutr* 2022 (complètes et raffinées, dose-réponse). doi:10.1016/j.ajcnut.2022.10.010
 - PMID 38664726 — Ying et al., *Nutr J* 2024 (céréales complètes et glycémie). doi:10.1186/s12937-024-00952-2

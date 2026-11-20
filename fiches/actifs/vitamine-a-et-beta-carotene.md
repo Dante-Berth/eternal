@@ -41,7 +41,7 @@ sources_verifiees: partielle
 ### Vision
 - Carence en vitamine A : cause de cécité nocturne et de taches de Bitot, corrigées par supplémentation [A] (PMID 35294044).
 - DMLA : le bêta-carotène de la formule AREDS d'origine augmente le cancer du poumon chez les fumeurs ; AREDS2 l'a remplacé par lutéine et zéaxanthine (HR de la forme tardive 0,82 (0,69-0,96), analyse exploratoire) [A, faible certitude] (PMID 37702300, rapporté dans [lutéine et zéaxanthine](luteine-et-zeaxanthine.md) ; voir aussi [DMLA et cataracte](../conditions/vue-dmla-et-cataracte.md)).
-- Vue du non-carencé : aucune donnée solide pour un complément de vitamine A ou de bêta-carotène [?].
+- Vue du non-carencé : méta-analyse d'ECR de bêta-carotène : aucun effet bénéfique ni nocif net sur l'incidence des cancers ; risque possible de cancer du poumon, surtout chez les fumeurs ; les auteurs ne recommandent pas le complément pour la prévention du cancer [A] (PMID 36715090). Aucune donnée solide de bénéfice chez le non-carencé pour la vitamine A.
 
 ### Peau
 - Les rétinoïdes (acide rétinoïque et dérivés, topiques) ne sont pas de la vitamine A orale : voir [rétinoïdes](retinoides.md). Complément de bêta-carotène pour « bronzage » ou protection solaire : non recherché ici [?].
@@ -73,6 +73,7 @@ sources_verifiees: partielle
 Aucune fiche produit. Voir aussi [vitamine E](vitamine-e.md) pour l'autre antioxydant testé dans ATBC.
 
 ## Sources
+- PMID 36715090 — Zhang Y et al., *Nutr Rev* 2023 (bêta-carotène et risque de cancer, méta-analyse d'ECR). Titre et auteurs vérifiés sur PubMed le 2026-11-20. doi:10.1093/nutrit/nuac110
 - PMID 8127329 — The Alpha-Tocopherol, Beta Carotene Cancer Prevention Study Group, *N Engl J Med* 1994. doi:10.1056/NEJM199404143301501
 - PMID 10217373 — Redlich et al., *Atherosclerosis* 1999 (CARET, lipides). doi:10.1016/s0021-9150(98)00303-7
 - PMID 16015255 — Cartmel et al., *Eur J Clin Nutr* 2005 (CARET, Vanguard). doi:10.1038/sj.ejcn.1602229
