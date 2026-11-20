@@ -26,7 +26,7 @@ sources_verifiees: partielle
 |---|---|---|---|
 | Syndrome de Barth | Élamipretide | Approbation accélérée aux États-Unis (septembre 2025), sur critère de force musculaire, adultes et enfants ≥ 30 kg ; première thérapie spécifique de la maladie (PMID 41335372) ; extension ouverte 168 semaines, 6MWT +96,1 m (PMID 38602181) | [B, petits effectifs, ouvert] |
 | Myopathie mitochondriale primaire | Élamipretide | MMPOWER-3, 218 patients, 24 semaines : critères principaux non atteints (6MWT −3,2 m ; fatigue −0,07, p = 0,37) | [A, négatif] (PMID 37268435) |
-| Dégénérescence maculaire sèche | Élamipretide | Essais de phase III en cours selon la revue de l'approbation ; résultats non rapportés ici | [?] (PMID 41335372) |
+| Dégénérescence maculaire sèche | Élamipretide | Deux essais de phase 1 ouverts, un centre, 24 semaines (DMLA sèche avec atrophie non centrale ; DMLA intermédiaire avec drusen à haut risque) : sécurité, faisabilité et fonction visuelle explorée ; effectifs et résultats détaillés non relus (PMID 36246181, 36246187). Phase III « en cours » selon la revue d'approbation : résultats non rapportés ici [?] (PMID 41335372) | [B, phase 1 ouverte] |
 | Muscle, performance, « longévité » du sujet sain | SS-31, MOTS-c | Aucun essai humain trouvé ; une revue 2026 des peptides non approuvés vendus aux sportifs (dont MOTS-c et SS-31) note des effets chez l'animal mais des données de sécurité humaines rares et un risque de préjudice grave (PMID 41966639) | [?] |
 | Diabète, obésité, vieillissement | MOTS-c | Effets métaboliques chez la souris ; aucun essai humain d'efficacité trouvé | [C] (PMID 36761202, PMID 35185787) |
 
@@ -58,6 +58,8 @@ Aucun (règle 7).
 Voir aussi : [mitochondries](../conditions/mitochondries.md), [épitalon](epitalon.md), [thymosine alpha-1](thymosine-alpha-1.md).
 
 ## Sources
+- PMID 36246181 — Mettu PS et al., *Ophthalmol Sci* 2022 (élamipretide sous-cutané, DMLA sèche avec atrophie non centrale, phase 1 ouverte). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 36246187 — Allingham MJ et al., *Ophthalmol Sci* 2022 (élamipretide sous-cutané, DMLA intermédiaire avec drusen à haut risque, phase 1 ouverte). Titre et auteurs vérifiés le 2026-11-20.
 1. Shirley M. *Drugs* 2026 — PMID 41335372 — [DOI](https://doi.org/10.1007/s40265-025-02269-8) (relecture sous contrôle du fabricant autorisée par la revue)
 2. Karaa A et al. *Neurology* 2023 — PMID 37268435 — [DOI](https://doi.org/10.1212/WNL.0000000000207402)
 3. Thompson WR et al. *Genet Med* 2024 — PMID 38602181 — [DOI](https://doi.org/10.1016/j.gim.2024.101138)
