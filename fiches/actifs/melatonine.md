@@ -45,7 +45,7 @@ Hormone pinéale, signal de nuit du rythme circadien ; agit sur les récepteurs 
 | Travail posté (sommeil de jour après poste de nuit) | [A, faible qualité] | Cochrane, 9 essais mélatonine : +24 min de sommeil de jour (7 essais, 263 participants) ; pas d'effet dose (PMID 25113164). |
 | Insomnie et cancer | [A] | Bénéfice moins convaincant que la TCC-I (PMID 38781520). |
 | Enfants avec autisme | [A, hétérogénéité forte] | 15 études : gain sur le temps de sommeil total (DMS 0,78) et la latence, I² 91 à 94 % (PMID 36584862). ECR de la forme pédiatrique LP (n=125, 13 semaines) : +32 min de sommeil par rapport au placebo, NNT 3,4 (PMID 29096777). Extension ouverte à 2 ans (n=80) : pas de retard de croissance ni de puberté observé (PMID 31982581) [B, extension ouverte]. |
-| Sommeil lent profond (N3) | [B, observationnel] | [?] pas d'essai randomisé avec le N3 comme critère trouvé. Observationnel : dose corrélée à plus d'activité lente < 1 Hz chez 69 vétérans avec SSPT (classement spectral, non AASM) ; ce même texte lie plus de cette activité à une moins bonne qualité subjective (PMID 34368501) [B, observationnel]. |
+| Sommeil lent profond (N3) | [B, observationnel] | Essai croisé (16 adultes sains de 55-64 ans, LP 2 mg, polysomnographie) : l'activité lente du sommeil (SWA, 0,75-4,5 Hz, mesure EEG et non scoring N3) n'est pas modifiée par la mélatonine, alors que le témazépam et le zolpidem la réduisent (PMID 25922426) [B, ECR croisé n=16]. Observationnel : dose corrélée à plus d'activité lente < 1 Hz chez 69 vétérans avec SSPT (classement spectral, non AASM) ; ce même texte lie plus de cette activité à une moins bonne qualité subjective (PMID 34368501) [B, observationnel]. |
 
 ### Hors sommeil
 | Indication | Niveau | Donnée |
@@ -187,6 +187,7 @@ Aucune fiche produit. Préférer, si un médecin l'estime utile, une forme médi
 - PMID 36584862 — Nogueira HA et al., *Prog Neuropsychopharmacol Biol Psychiatry* 2023.
 - PMID 29096777 — Gringras P et al., *J Am Acad Child Adolesc Psychiatry* 2017.
 - PMID 31982581 — Malow BA et al., *J Am Acad Child Adolesc Psychiatry* 2021.
+- PMID 25922426 — Arbon EL, Knurowska M, Dijk DJ, *J Psychopharmacol* 2015 (mélatonine LP, témazépam, zolpidem et activité lente).
 - PMID 34368501 — Onton J., Le L.D., *Neurobiol Sleep Circadian Rhythms* 2021 (mélatonine et activité lente < 1 Hz chez des vétérans avec SSPT). doi:10.1016/j.nbscr.2021.100072
 - PMID 40662882 — Tang BHY et al., *Crit Care Med* 2025.
 - PMID 41690769 — Luney M et al., *BMJ* 2026.
