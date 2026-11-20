@@ -26,7 +26,7 @@ sources_verifiees: partielle
 | Grossesse | Faible poids de naissance OR 1,31 (1,03-1,67) ; naissance prématurée 1er trimestre OR 1,22 (1,00-1,49) ; fausse couche OR 1,46 (1,06-1,99) | [B] (PMID 29167102) |
 | Fracture, femmes | Association avec un risque accru chez la femme, pas chez l'homme | [B] (PMID 29167102) |
 | Café / diterpènes et Lp(a) (revue systématique) | Café ou diterpènes : baisse de Lp(a) ≤ 11 mg/dL (6 essais, 275 participants) ou pas d'effet (2 essais, 56) ; étude transversale (309 participants) : Lp(a) médiane 13,0 mg/dL chez les buveurs de café bouilli vs 7,9 chez les buveurs de café filtré ; effet complexe, dépend de la préparation | [B] (PMID 28084806) |
-| Café filtré vs non filtré, LDL-C | Aucun essai ou méta-analyse retrouvé (recherche PubMed du 2026-11-15) | [?] |
+| Café filtré vs non filtré, LDL-C | Méta-analyse d'ECR (publiée en 2001, donc ancienne) : le café non filtré augmente le cholestérol total et le LDL, avec une relation dose-réponse ; le café filtré presque pas (PMID 11207153) | [A, ancienne] |
 
 ## Concentrations étudiées vs vendues
 - 3-4 tasses/j correspondent au creux de risque dans les méta-analyses résumées ; taille de la tasse et type de café non précisés dans l'extrait lu [?].
@@ -46,6 +46,7 @@ Aucun. Voir aussi [thé et santé](the-et-sante.md), [cacao](cacao-et-chocolat-n
 Voir aussi : [Hydratation](hydratation.md) (café et rétention d'eau, sodium en effort).
 
 ## Sources
+- PMID 11207153 — Jee SH et al., *Am J Epidemiol* 2001 (café et lipides sériques, méta-analyse d'ECR). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 1. Poole et al. *BMJ* 2017 — PMID 29167102 — [DOI](https://doi.org/10.1136/bmj.j5024)
 2. Penson et al. *Crit Rev Food Sci Nutr* 2018 — PMID 28084806 — [DOI](https://doi.org/10.1080/10408398.2016.1272045)
 

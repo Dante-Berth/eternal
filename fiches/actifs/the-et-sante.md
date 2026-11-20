@@ -55,7 +55,7 @@ Lecture : association modeste, cohérente entre méta-analyses, mais le thé ver
 ### Cognition et démence
 - Thé vert, 18 études observationnelles (58 929 sujets) : déclin cognitif OR 0,63 (0,54–0,73) ; démence OR 0,74 (0,56–0,99) ; effet absent chez les Européens [B] (PMID 39947165).
 - Essai randomisé sur le matcha, 2 g/j pendant 12 mois (n=99, déclin cognitif subjectif ou léger) : critères principaux (MoCA, activités quotidiennes) sans changement ; amélioration d'un score de perception des émotions faciales (p=0,028) [B, ECR unique n=99] (PMID 39213264).
-- Prévention de la démence par le thé : [?] aucun essai de prévention à long terme trouvé. Voir [déclin cognitif](../conditions/declin-cognitif-et-neurodegenerescence.md) et [L-théanine](l-theanine.md).
+- Prévention de la démence par le thé : méta-analyse de 7 cohortes prospectives (410 951 personnes) : risque de démence toutes causes RR 0,71 (IC 0,57–0,88 ; I² 79 %), association observationnelle (PMID 37483967) [B, observationnel] ; aucun essai de prévention à long terme trouvé [?]. Voir [déclin cognitif](../conditions/declin-cognitif-et-neurodegenerescence.md) et [L-théanine](l-theanine.md).
 
 ### Os
 - 20 études observationnelles : fractures RR 0,91 (0,85–0,98), densité osseuse et ostéoporose améliorées chez les buveurs de thé, meilleure association sous 4,5 tasses/j [B] (PMID 38057603).
@@ -113,6 +113,7 @@ Lecture : association modeste, cohérente entre méta-analyses, mais le thé ver
 - **« Le thé protège les os »** : deux méta-analyses se contredisent [B, contradictoire] (PMID 38057603, 37374383).
 
 ## Sources
+- PMID 37483967 — Jiang N et al., *PeerJ* 2023 (thé et risque de démence, méta-analyse de 7 cohortes prospectives). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 38938012 — Kim Y et al., *Epidemiol Health* 2024 (38 cohortes, mortalité). doi:10.4178/epih.e2024056
 - PMID 32073596 — Chung M et al., *Adv Nutr* 2020 (dose-réponse, 39 cohortes). doi:10.1093/advances/nmaa010
 - PMID 26202661 — Tang J et al., *Br J Nutr* 2015 (18 cohortes). doi:10.1017/S0007114515002329
