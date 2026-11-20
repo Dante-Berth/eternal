@@ -29,7 +29,7 @@ Canneberge : proanthocyanidines empêchant l'adhésion d'E. coli (hypothèse). D
 | Antibioprophylaxie | Suppression bactérienne | Comparateur de ALTAR (0,89 épisode/personne-an) ; résistances plus élevées (72 % vs 56 % de portage d'E. coli résistant) (PMID 35535708) [B] | medicament_ordonnance | non relevé [?] |
 
 ## Protocoles : débutant / intermédiaire / avancé
-- Débutant : hydratation, miction régulière, mesures d'hygiène (preuves de ces mesures non recherchées [?]).
+- Débutant : hydratation, miction régulière, mesures d'hygiène. Hydratation : ECR chez 140 femmes préménopausées avec cystites récidivantes, boire davantage d'eau : 1,7 épisode/an vs 3,2 dans le groupe témoin sur 12 mois, et moins d'antibiotiques (1,9 vs 3,6 traitements par épisode) [B, ECR unique n=140] (PMID 30285042). Méta-analyse de 7 études sur l'augmentation des apports liquidiens : réduction significative à 6 mois (OR 0,13), non significative à 12 mois (OR 0,39 ; IC 0,15-1,03), effet significatif en excluant les études à faible volume (< 200 mL) [A, 7 études, hétérogène] (PMID 31988085). Miction régulière et hygiène : preuves non recherchées ici [?].
 - Intermédiaire : essai de canneberge titrée en proanthocyanidines ; consultation pour bilan (cause anatomique, diabète, ménopause).
 - Avancé : prophylaxie médicale (méthénamine, œstrogène local, antibiotique) décidée avec le médecin ; pas de schéma de dose rédigé ici.
 
@@ -54,6 +54,8 @@ Canneberge : interactions avec la warfarine rapportées (non vérifiées ici [?]
 
 ## Sources
 - Cochrane 2023, PMID 37068952 ; Am J Obstet Gynecol 2020, PMID 32497610 ; JAMA Intern Med 2024, PMID 38587819 ; Health Technol Assess 2022 (ALTAR), PMID 35535708 ; Br J Gen Pract 2021, PMID 34001538 ; Am J Obstet Gynecol 2023, PMID 37178856.
+- PMID 30285042 — Hooton TM et al., *JAMA Intern Med* 2018 (eau et cystites récidivantes, ECR n=140). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 31988085 — Scott AM et al., *Br J Gen Pract* 2020 (méta-analyse, apports liquidiens et ITU). Titre et auteurs vérifiés le 2026-11-20.
 - BDPM/ANSM/HAS : non consultés pour cette fiche (statuts [?]).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
