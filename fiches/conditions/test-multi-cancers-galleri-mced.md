@@ -12,7 +12,7 @@ sources_verifiees: partielle
 ## TL;DR
 - Galleri analyse la méthylation de l'ADN libre circulant pour détecter un « signal cancer » et prédire son organe d'origine. Spécificité ≈ 99,5–99,6 %, mais **sensibilité faible : 26,7–37,2 % pour tous les cancers** (essai NHS-Galleri) et 39,3 % dans PATHFINDER 2 [B, descriptif sans test d'hypothèse] (PMID 42773209, 42773207). Un test négatif n'exclut donc pas un cancer.
 - Valeur prédictive positive 45,8–58,0 % selon le tour dans NHS-Galleri, 60,3 % dans PATHFINDER 2 (population ≥ 50 ans, 32 007 analysables) [B] : environ un résultat positif sur deux est un faux positif ou n'aboutit pas à un cancer identifié à 12 mois.
-- **Critère principal de l'essai randomisé NHS-Galleri (142 250 participants, 50–77 ans) non atteint** : pas de baisse des cancers de stade III/IV ; l'impact sur la mortalité n'est pas mesuré à ce stade [B, ECR unique n=142 250] ; mortalité : [?] (PMID 42773209). Une dépêche de presse spécialisée évoque une amélioration sur le stade IV seul, non vérifiée ici (PMID 42216824, news).
+- **Critère principal de l'essai randomisé NHS-Galleri (142 250 participants, 50–77 ans) non atteint** : incidence des cancers de stade III/IV identique entre les bras (rapport d'incidence 1,03 ; IC 95 % 0,92–1,14 ; p = 0,63). Critère secondaire clé : stade IV après 3 tours de dépistage, rapport d'incidence 0,86 (IC 95 % 0,74–1,00), à la limite de la significativité. Effets indésirables liés à l'essai : < 1 %, aucun grave [B, ECR unique n=142 250] (PMID 42776074). Mortalité : non mesurée à ce stade [?].
 - Les seules études publiées sont financées ou co-écrites par GRAIL (affiliations dans PMID 42773209, 42773207, 36400018, 41173830).
 - Statut France/UE : aucune information retrouvée [?]. États-Unis : demande d'approbation FDA (PMA) déposée en janvier 2026, avis favorable d'un comité consultatif le 23 septembre 2026 ; pas de décision finale trouvée au 2026-10-16 (presse et communiqués de la société, non officiel).
 
@@ -67,10 +67,11 @@ Ce n'est pas un test de symptôme. Symptômes (perte de poids inexpliquée, sang
 - Statut CE/UE, HAS, INCa, ANSM : [?].
 - Prix en France et accès via laboratoire ou clinique : [?].
 - Autres tests MCED (par ex. CancerSEEK, Shield pour le côlon) : [?].
-- Résultats détaillés du critère principal de NHS-Galleri (stade III/IV, stade IV, mortalité) : article principal non retrouvé dans PubMed ; seule la dépêche (PMID 42216824) et l'introduction de PMID 42773209 les résument [?].
+- Performances du test dans NHS-Galleri (3 tours annuels, 62 000 à 70 000 participants testés par tour) : valeur prédictive positive 58,0 %, 50,4 % et 45,8 % selon le tour ; spécificité 99,5–99,6 % ; sensibilité sur l'épisode 26,7–37,2 % pour tous les cancers et 47,6–63,4 % pour les 12 types prévus ; 1,03 %, 0,80 % et 0,90 % de tests positifs (PMID 42773209) [B, données descriptives, pas de test d'hypothèse].
 - FDA : suivre la décision finale (voir communiqués GRAIL, consulté le 2026-10-16).
 
 ## Sources
+- PMID 42776074 — Sasieni P et al., Effect of Screening with Multicancer Early-Detection Test on Late-Stage Cancer Diagnosis. *N Engl J Med* 2026;395:1374-1386. doi:10.1056/NEJMoa2505723 (titre et auteurs vérifiés sur PubMed le 2026-11-20)
 - PMID 42773209 — Neal RD et al., Performance of a MCED test in the randomized NHS-Galleri trial. *Nat Med* 2026. doi:10.1038/s41591-026-04652-8
 - PMID 42773207 — Nabavizadeh N et al., Performance and safety of a MCED test: PATHFINDER 2. *Nat Med* 2026. doi:10.1038/s41591-026-04618-w
 - PMID 41173830 — Matrana M et al., Real-world data from over 100,000 MCED tests. *Nat Commun* 2025. doi:10.1038/s41467-025-64094-7
