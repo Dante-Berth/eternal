@@ -28,7 +28,8 @@ L'orge est riche en β-glucane (fibre soluble visqueuse) ; le seigle est riche e
 | Seigle, satiété | 2 ECR croisés (n = 16 chacun) : appétit réduit avant le déjeuner avec le pain de seigle, surtout au son de seigle, vs pain de blé de référence (PMID 19709412) | [B, petit effectif, court terme] |
 | Seigle, syndrome de l'intestin irritable | pain de seigle pauvre en FODMAP vs pain classique : ECR croisé en double aveugle n = 87, 4 semaines : flatulences, douleurs, crampes moindres, hydrogène expiré plus bas ; pas de différence sur le score global ni sur la qualité de vie (PMID 27417338) | [B, ECR unique n = 87] |
 | Seigle, constipation | recommandation de la British Dietetic Association : 2 énoncés sur le pain de seigle ; niveau de preuve et sens non extraits (PMID 41081381) | [?] |
-| Seigle, mortalité, cardiovasculaire, diabète | non recherchés | [?] |
+| Seigle, glycémie et faim | Repas du soir à base de seigle entier, ECR croisés de petits effectifs : glycémie et insuline postprandiales plus basses au petit-déjeuner suivant, faim et envie de manger réduites ; effet sur la glycémie à jeun non rapporté dans ces résumés (PMID 28431559, 26990559) | [B, ECR croisés] |
+| Seigle, mortalité, cardiovasculaire, diabète à long terme | non recherchés | [?] |
 | Orge perlé vs mondé, bière, malt | non recherchés | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
@@ -57,6 +58,8 @@ Fiche d'aliment générique, aucun produit fiché.
 Voir aussi : [avoine et β-glucanes](avoine-et-beta-glucanes.md) · [céréales complètes et raffinées](cereales-completes-et-raffinees.md) · [blé, gluten, épeautre](ble-gluten-epeautre-et-cereales-anciennes.md) · [alimentation : synthèse](alimentation.md) · [psyllium et fibres solubles](psyllium-et-fibres-solubles.md).
 
 ## Sources
+- PMID 28431559 — Sandberg JC et al., *Nutr J* 2017 (seigle entier, glycémie et hormones intestinales, ECR croisé). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 26990559 — Sandberg JC et al., *PLoS One* 2016 (repas du soir à base de seigle, ECR croisé). Titre et auteurs vérifiés le 2026-11-20.
 - PMID 27273067 — Ho et al., *Eur J Clin Nutr* 2016 (β-glucane d'orge, LDL, non-HDL, apoB). doi:10.1038/ejcn.2016.89
 - PMID 20924392 — AbuMweis et al., *Eur J Clin Nutr* 2010 (β-glucane d'orge et lipides). doi:10.1038/ejcn.2010.178
 - PMID 26026211 — Zhu et al., *Nutr Metab Cardiovasc Dis* 2015 (β-glucane, hypercholestérolémie). doi:10.1016/j.numecd.2015.04.008
