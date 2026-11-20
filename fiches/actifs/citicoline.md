@@ -32,7 +32,7 @@ Précurseur de la phosphatidylcholine (choline + cytidine) ; l'hypothèse est un
 | Glaucome | 10 études, 424 patients, aucune différence sur PIO, MD 24-2, RNFL, PERG (PMID 37768938) | [B, revue systématique] |
 | Sujet sain, attention | Boisson citicoline + caféine, 60 adultes : temps de réaction, erreurs go/no-go, vitesse de traitement meilleurs que le placebo ; effet de la caféine non isolé (PMID 25046515) | [B, ECR unique n=60] |
 
-Troubles cognitifs légers de la maladie de Parkinson (un ECR de 81 patients à 200 mg × 3/j, cité dans la revue PMID 36678257), trauma crânien, mémoire de l'adulte sain : [?] non recherchés plus loin ; aucune méta-analyse lue.
+Troubles cognitifs légers de la maladie de Parkinson (un ECR de 81 patients à 200 mg × 3/j, cité dans la revue PMID 36678257), mémoire de l'adulte sain : ECR de 100 adultes âgés, 12 semaines : mémoire épisodique un peu meilleure que le placebo (0,15 vs 0,06 ; critère secondaire) [B, ECR unique n=100] (PMID 33978188). Traumatisme crânien : deux revues discordantes. Quatre ECR (1 196 patients) : pas de bénéfice, résultats neuropsychologiques meilleurs sous placebo [A, 4 ECR] (PMID 28039682) ; 11 études cliniques (2 771 patients) : indépendance fonctionnelle plus fréquente (RR 1,18 ; IC 1,05–1,33), sans effet sur la mortalité [B, plans des 11 études non relus] (PMID 36836726).
 
 ## Concentrations étudiées vs concentrations vendues
 - **Étudié** : 500 à 2 000 mg/j, par voie orale, en AVC aigu ; ICTUS : 1 000 mg toutes les 12 h par voie intraveineuse 3 jours, puis 2 × 500 mg par voie orale pendant 6 semaines (PMID 22691567). Études cognitives chroniques (texte intégral de PMID 36678257, PMC9866349) : 1 000 mg/j par voie orale dans la plupart, 500 mg 2 fois par jour dans une étude ouverte, 200 mg 3 fois par jour dans un essai randomisé en Parkinson ; sur les 7 études, **2 seulement sont des ECR** ; les autres sont des cas-témoins ou ouvertes, souvent en **ajout** à un anticholinestérasique, ce qui aggrave le biais. Dose de l'ECR citicoline-caféine (PMID 25046515) : [?] absente du résumé, texte intégral non libre. Doses des ECR AVC : 500, 1 000 et 2 000 mg/j par voie orale, 2 000 mg donnant l'écart le plus net (récupération 27,9 %, OR 1,38 ; 1,10–1,72) (PMID 12468781) ; Cochrane : 500 à 2 000 mg/j (PMID 32860632).
@@ -60,6 +60,9 @@ Aucune fiche produit.
 À voir aussi : [Déclin cognitif et neurodégénérescence](../conditions/declin-cognitif-et-neurodegenerescence.md) · [alpha-GPC](alpha-gpc.md) · [phosphatidylsérine](phosphatidylserine.md) · [caféine](cafeine.md) · [oméga-3](omega-3.md) · [créatine](creatine.md).
 
 ## Sources
+- PMID 33978188 — Nakazaki E et al., *J Nutr* 2021 (citicoline et mémoire chez l'adulte âgé sain, ECR). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 28039682 — Meshkini A et al., *J Inj Violence Res* 2017 (citicoline et traumatisme crânien, revue systématique et méta-analyse). Titre et auteurs vérifiés le 2026-11-20.
+- PMID 36836726 — Secades JJ et al., *Life (Basel)* 2023 (citicoline et traumatisme crânien aigu, revue systématique). Titre et auteurs vérifiés le 2026-11-20.
 - PMID 22691567 — Dávalos A et al., ICTUS, *Lancet* 2012. doi:10.1016/S0140-6736(12)60813-7 (résumé relu).
 - PMID 32860632 — Martí-Carvajal AJ et al., *Cochrane Database Syst Rev* 2020. doi:10.1002/14651858.CD013066.pub2 (résumé relu).
 - PMID 12468781 — Dávalos A et al., *Stroke* 2002. doi:10.1161/01.str.0000038691.03334.71 (résumé relu).
