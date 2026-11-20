@@ -14,7 +14,7 @@ sources_verifiees: partielle
 - **Les hypnotiques marchent à court terme, avec un prix** : benzodiazépines et Z-drugs sont les plus efficaces en aigu, mais zolpidem et zopiclone font plus abandonner pour effets indésirables que le placebo [A] (PMID 35843245) ; chute et déclin cognitif chez le senior [A, faible certitude] (PMID 42813493).
 - **Mélatonine, magnésium, L-théanine, ashwagandha** : effets petits, preuves de faible qualité ; aucun ne remplace la TCC-I.
 - **À écarter avant tout** : l'apnée du sommeil. 30 à 50 % des patients apnéiques en clinique du sommeil rapportent aussi des symptômes d'insomnie (PMID 36333079).
-- Hypnotiques et apnée obstructive : essai croisé unique (lemborexant 10 mg, 2 périodes de 8 nuits, apnée modérée à sévère, effectif non relu) : pas de différence de l'indice d'apnées ni de la saturation en oxygène vs placebo, après une dose unique comme après plusieurs [B, ECR croisé unique] (PMID 37677076). Les données sur les autres hypnotiques dans l'apnée ne sont pas relues [?].
+- Hypnotiques et apnée obstructive : essai croisé unique (lemborexant 10 mg, 2 périodes de 8 nuits, apnée modérée à sévère, effectif non relu) : pas de différence de l'indice d'apnées ni de la saturation en oxygène vs placebo, après une dose unique comme après plusieurs [B, ECR croisé unique] (PMID 37677076). Méta-analyse en réseau de 32 essais (1 871 patients, apnée moyenne) : lemborexant, daridorexant et zolpidem ont une sécurité respiratoire comparable au placebo [A] (PMID 41665171).
 
 ## Mécanismes
 Insomnie chronique = difficultés d'endormissement ou de maintien du sommeil avec retentissement diurne, présentes depuis au moins 3 mois (définition de l'indication Quviviq, HAS, avis du 24 mai 2023, consulté le 2026-10-10). Les mécanismes (hyperéveil, conditionnement) sont des cadres théoriques ; la fiche [sommeil](../actifs/sommeil.md) couvre l'hygiène, les rythmes et la lumière. Pour la mélatonine, voir [mélatonine](../actifs/melatonine.md).
@@ -77,7 +77,7 @@ Insomnie chronique = difficultés d'endormissement ou de maintien du sommeil ave
 - **Dépendance et sevrage** : les benzodiazépines et Z-drugs exposent à dépendance, sevrage, insomnie de rebond, troubles cognitifs et chutes, selon l'introduction de la méta-analyse sur le sevrage (PMID 42751933).
 - **Chutes** : RR ~1,47 chez le senior ; ces molécules sont classées médicaments potentiellement inappropriés [A, faible certitude] (PMID 42813493).
 - **Démence** : 13 études observationnelles, 721 354 sujets ; usage de sédatifs-hypnotiques associé à une maladie d'Alzheimer (OR 1,29, IC 1,10 à 1,53, I² 86,5 %), mais HR non significatif (1,17, IC 0,87 à 1,58). Association, pas causalité ; biais d'indication possible (l'insomnie elle-même est un facteur de risque) [B, observationnel] (PMID 42334823).
-- **Orexine** : méta-analyse en réseau de 8 essais (5 198 adultes) : tous les antagonistes de l'orexine (daridorexant, lemborexant, suvorexant) font mieux que le placebo sur le sommeil ; les auteurs ne trouvent pas de preuve de tolérance physiologique, de symptômes de sevrage ni de rebond à l'arrêt brutal, ni d'altération de l'architecture du sommeil [A] (PMID 40555730). **Doxépine et autres** : effets indésirables spécifiques non relevés dans les sources lues [?].
+- **Orexine** : méta-analyse en réseau de 8 essais (5 198 adultes) : tous les antagonistes de l'orexine (daridorexant, lemborexant, suvorexant) font mieux que le placebo sur le sommeil ; les auteurs ne trouvent pas de preuve de tolérance physiologique, de symptômes de sevrage ni de rebond à l'arrêt brutal, ni d'altération de l'architecture du sommeil [A] (PMID 40555730). **Doxépine à faible dose** (1 à 6 mg) : méta-analyse de 9 ECR (recherche arrêtée en 2014) : effet petit à moyen sur le maintien du sommeil et sa durée ; les 6 essais à faible dose étaient tous financés par l'industrie [A, faible certitude] (PMID 25047681). Effets indésirables spécifiques de la doxépine et des autres : non relevés dans les sources lues [?].
 - Interactions (alcool, opioïdes, autres sédatifs), grossesse : non recherchées dans cette fiche [?].
 
 ## Statut règlementaire (France/UE)
@@ -98,6 +98,7 @@ Insomnie depuis 3 mois ou plus avec retentissement ; ronflements forts, pauses r
 - PMID 40555730 — Kishi T et al., *Transl Psychiatry* 2025 (méta-analyse en réseau, daridorexant, lemborexant, suvorexant). doi:10.1038/s41398-025-03439-8
 - PMID 37677076 — Cheng JY et al., *J Clin Sleep Med* 2024 (lemborexant et apnée obstructive, essai croisé). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 21226679 — Rondanelli M et al., *J Am Geriatr Soc* 2011. doi:10.1111/j.1532-5415.2010.03232.x
+- PMID 25047681 — Yeung WF et al., *Sleep Med Rev* 2015 (doxépine et insomnie, méta-analyse de 9 ECR). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 41665171 — Kishi T et al., *Psychiatry Clin Neurosci* 2026 (méta-analyse en réseau). doi:10.1111/pcn.70036
 - PMID 37677076 — Cheng JY et al., *J Clin Sleep Med* 2024. doi:10.5664/jcsm.10788
 - PMID 38231522 — Furukawa Y et al., *JAMA Psychiatry* 2024 (composantes de la TCC-I).
