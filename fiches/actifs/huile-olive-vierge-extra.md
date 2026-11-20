@@ -44,7 +44,7 @@ sources_verifiees: partielle
 - Fraude et authenticité : un domaine de recherche actif (revue : PMID 35368142, titre seul) ; fréquence de l'huile « vierge extra » non conforme sur le marché français : non recherchée [?].
 
 ## Sécurité, interactions, incompatibilités
-- Aliment très énergétique : à compter dans le bilan calorique, surtout si on l'ajoute sans remplacer une autre graisse. L'effet sur le poids n'a pas été recherché ici [?].
+- Aliment très énergétique : à compter dans le bilan calorique, surtout si on l'ajoute sans remplacer une autre graisse. Poids : méta-analyse en réseau de 42 essais sur les huiles : l'huile de sésame est classée la plus favorable, et soja, palme et tournesol sont associés à une prise de poids (certitude faible à modérée). Les classements sont des probabilités de rang, pas des effets mesurés ; l'huile d'olive seule n'a pas de chiffre dans le résumé (PMID 39080785) [A, certitude faible à modérée].
 - **Cuisson** : en friture domestique répétée, les huiles d'olive (dont vierge extra AOP) ont atteint la limite légale de 25 % de composés polaires après 24 à 27 h, contre 15 h pour un mélange d'huiles végétales (mesure chimique, pas un critère clinique) (PMID 20678538). Interactions médicamenteuses et allergie : non recherchées [?].
 - Une sous-analyse de PREDIMED rapporte que le régime enrichi en huile vierge extra réduit l'initiation d'antivitamines K (HR 0,68 (0,46-0,998)) : c'est un résultat d'incidence de prescription, pas une interaction (PMID 33352771).
 
@@ -61,6 +61,7 @@ Fiche d'aliment générique, aucun produit fiché.
 Voir aussi : [graisses saturées et remplacement](graisses-saturees-et-remplacement.md) · [stérols et stanols](sterols-et-stanols-vegetaux.md) · [noix et fruits à coque](noix-et-fruits-a-coque.md) (l'autre bras de PREDIMED) · [alimentation : synthèse](alimentation.md) · [lipides et ApoB](../conditions/apob-lipides-et-statines.md) · [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md) · [alimentation et cerveau](alimentation-cerveau.md).
 
 ## Sources
+- PMID 39080785 — Abdollahi S et al., *BMC Nutr* 2024 (effet des huiles alimentaires sur le poids, méta-analyse en réseau de 42 essais). Titre et auteur vérifiés sur PubMed le 2026-11-20. doi:10.1186/s40795-024-00907-0
 - PMID 29897866 — Estruch et al., *N Engl J Med* 2018 (PREDIMED, publication corrigée). doi:10.1056/NEJMoa1800389
 - PMID 36343558 — Martínez-González et al., *Clin Nutr* 2022 (méta-analyse). doi:10.1016/j.clnu.2022.10.001
 - PMID 36330142 — Xia et al., *Front Nutr* 2022 (13 cohortes). doi:10.3389/fnut.2022.1041203
