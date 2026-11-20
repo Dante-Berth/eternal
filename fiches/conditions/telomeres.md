@@ -33,7 +33,7 @@ Limites de la randomisation mendélienne : les instruments génétiques (variant
 - Méthodes : Southern (TRF), qPCR, T/C-FISH, flow-FISH. Comparaison sur 154 sujets : accord acceptable entre méthodes, flow-FISH la plus précise et reproductible, et l'expertise du laboratoire pèse sur le résultat [B] (PMID 28593741). La méthode qPCR (la plus utilisée en épidémiologie et en commerce) exprime un ratio T/S relatif, pas des paires de bases.
 - Un estimateur par méthylation de l'ADN (DNAmTL) n'est que modérément corrélé au qPCR (r = 0,41, N = 635) et au flow-FISH (r = 0,56, N = 144), avec de larges limites d'accord [B] (PMID 34083495).
 - Sang vs salive/joue : corrélation de 0,877 sur 52 sujets en qPCR [B, petit effectif] (PMID 36210421) ; ne dit rien de la fiabilité intra-individuelle dans le temps.
-- Variabilité intra-individuelle, coefficients de variation des kits commerciaux, comparaison avec flow-FISH sur kits grand public : non retrouvés dans PubMed [?].
+- Variabilité de la mesure : une revue critique des comparaisons de méthodes qPCR (PMID 33471860) et une étude de reproductibilité selon les variables préanalytiques (PMID 28886139) [B, méthodes de laboratoire] : le résultat dépend du prélèvement, du traitement et du protocole. Coefficients de variation des kits grand public et comparaison avec le flow-FISH : non retrouvés dans PubMed [?].
 
 ## Traitements et leviers classés par niveau de preuve
 | Levier | Résultat sur la longueur des télomères | Preuve | Statut FR |
@@ -45,7 +45,7 @@ Limites de la randomisation mendélienne : les instruments génétiques (variant
 | TA-65 (activateur de télomérase, dérivé d'astragale) | **ECR indexés dans PubMed** (recherche du 2026-10-07) : 4 essais, ~285 participants. (1) 117 sujets de 53-87 ans, 12 mois : la **faible** dose allonge la LTL (+530 ± 180 pb vs −290 pb sous placebo), la **forte** dose non significative ; auteurs liés au fabricant T.A. Sciences (PMID 26950204). (2) Syndrome métabolique, croisé n = 40, 12 semaines : HDL plus haut, TNF-α plus bas ; LTL non rapportée dans le résumé (PMID 29546832). (3) Post-infarctus > 65 ans, n = 90, 12 mois : **critère principal négatif** (lymphocytes CD8+ TEMRA inchangés) ; lymphocytes totaux et hsCRP (−62 %) améliorés en critères secondaires (PMID 37086366). (4) DMLA débutante, n = 38, pilote : sensibilité maculaire +0,97 dB (PMID 26869760). La méta-analyse de 2025 annonce **8 ECR et 750 participants** (SMD 0,47 sur la LTL, aucun gain de fragilité ni d'inflammation, effet plus fort dans les essais industriels) (PMID 41286474) : effectif non retrouvé dans les essais indexés, essais inclus non identifiables dans le résumé ; à considérer avec prudence | [B, petits ECR, conflits d'intérêts, dose-réponse inversée] | statut non vérifié [?] |
 | Méditation | revue systématique : 2 ECR et 3 cas-témoins, résultats positifs mais non tous significatifs, « effet incertain » (PMID 34020720) | [B] | non_applicable |
 | Alimentation méditerranéenne | aucun ECR sur la LTL retenu. Randomisation mendélienne de 38 phénotypes alimentaires : vin (blanc/champagne, rouge) associé à des télomères plus courts, noix à des télomères plus longs, rien d'autre (PMID 41305752) | [B, génétique ; un seul article, revue par les pairs de qualité inconnue] | non_applicable |
-| Aliments ultra-transformés | aucune donnée retenue | [?] | non_applicable |
+| Aliments ultra-transformés | UK Biobank, transversal : −0,005 de longueur télomérique relative par portion/j supplémentaire ; plus forte consommation (> 8 portions/j) vs ≤ 3,5 : −0,038 (PMID 38735573). SUN, population espagnole âgée : consommation la plus haute, OR 1,82 (IC 1,05–3,22) de télomères courts (PMID 32330232) | [B, observationnel] | non_applicable |
 | Sommeil | méta-analyse de 19 études, 400 212 participants (observationnelles) : mauvais sommeil (PSQI global, OR 1,24 ; IC95 1,03-1,50) associé à une attrition plus rapide ; association, pas ECR (PMID 40107013) | [B] | non_applicable |
 | Tabac, activité physique, sommeil | revue qualitative de 83 études : non-fumeurs et personnes actives associés à moins de raccourcissement, avec des problèmes méthodologiques importants (PMID 35011817) | [B] | non_applicable |
 | Obésité | méta-analyse « Obesity accelerates leukocyte telomere length shortening » **rétractée** par la revue (PMID 38487628) ; aucune autre méta-analyse chez l'adulte retenue | [?] | non_applicable |
@@ -80,6 +80,10 @@ Pas de protocole « télomères » : aucun levier n'a de bénéfice clinique dé
 - Avant toute prise de TA-65 ou de produit « activateur de télomérase » avec antécédent de cancer.
 
 ## Sources
+- PMID 38735573 — Li C et al., *J Nutr* 2024 (aliments ultra-transformés et longueur des télomères, UK Biobank, transversal). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 32330232 — Alonso-Pedrero L et al., *Am J Clin Nutr* 2020 (aliments ultra-transformés et télomères courts, cohorte SUN). Titre et auteurs vérifiés le 2026-11-20.
+- PMID 33471860 — Lindrose AR et al., *PLoS One* 2021 (revue critique des comparaisons de méthodes de mesure des télomères par qPCR). Titre et auteurs vérifiés le 2026-11-20.
+- PMID 28886139 — Dagnall CL et al., *PLoS One* 2017 (variables préanalytiques et reproductibilité de la qPCR des télomères). Titre et auteurs vérifiés le 2026-11-20.
 - PMID 40642293, Sun L et al., exercice, télomères et télomérase, méta-analyse d'ECR, Front Physiol 2025, doi:10.3389/fphys.2025.1627292 (résumé relu).
 - PMID 38194261, Sánchez-González JL et al., JMIR Public Health Surveill 2024, doi:10.2196/46019 (résumé relu).
 - PMID 39846264, Sánchez-González JL et al., revue parapluie, JMIR Aging 2025, doi:10.2196/64539 (résumé relu).
