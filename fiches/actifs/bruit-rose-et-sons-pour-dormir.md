@@ -15,10 +15,10 @@ sources_verifiees: partielle
 - **Le meilleur essai en laboratoire va dans le mauvais sens** : chez 25 adultes sains, en polysomnographie sur 7 nuits, ajouter du bruit rose (40 ou 50 dBA) à un bruit environnemental a **réduit le sommeil paradoxal** et dégradé la structure du sommeil, avec seulement de petits gains de fragmentation. Les bouchons d'oreille ont fait mieux (PMID 41627391) [B, essai croisé n=25].
 - Pour le bruit **blanc**, une méta-analyse de 12 ECR (1 301 participants, surtout des patients hospitalisés) trouve un PSQI plus bas chez l'adulte (−3,70), avec une forte hétérogénéité (PMID 41151421) [A, hétérogène, bruit blanc, hôpital]. Ça ne se transpose pas à un sommeil à domicile avec du bruit rose.
 - **Ne pas confondre** avec la stimulation acoustique en boucle fermée : des salves de bruit rose synchronisées sur les ondes lentes par un casque EEG ont augmenté l'activité lente chez des patients Alzheimer et Huntington (n = 5 à 15, études ouvertes ou pilotes) [B]. Une vidéo de bruit continu ne fait pas ça.
-- Pas de donnée sur un bruit rose « chaud » (filtré) ni sur un ajout de 432 Hz [?] (voir [musique à 432 Hz](musique-432-hz.md)).
+- Bruit rose « chaud » (filtré) : pas de donnée trouvée [?]. Ajout de 432 Hz : pilote croisé chez 12 patients avec lésion médullaire (musique à 432 Hz ou 440 Hz, 30 min/jour) ; les auteurs concluent à la nécessité d'études plus grandes, résultats détaillés non relus ici [B, pilote n=12] (PMID 33263352) (voir [musique à 432 Hz](musique-432-hz.md)).
 
 ## Mécanisme
-- Hypothèse : masquer les bruits environnementaux, qui provoquent des éveils et des micro-éveils. Les auteurs de la méta-analyse sur le bruit blanc citent aussi une « neuromodulation » (PMID 41151421), non démontrée ici [?].
+- Hypothèse : masquer les bruits environnementaux, qui provoquent des éveils et des micro-éveils. Les auteurs de la méta-analyse sur le bruit blanc citent aussi une « neuromodulation » (PMID 41151421). Un essai à 8 participants va dans ce sens pour le sommeil profond (PMID 32765139), sans preuve clinique.
 - Dans les études de stimulation acoustique, le mécanisme est différent : des impulsions de bruit rose de 50 ms, déclenchées sur la phase montante de l'onde lente détectée à l'EEG, amplifient l'activité delta (PMID 39048400, 37593850).
 
 ## Preuves par indication
@@ -54,7 +54,7 @@ Limites : critères souvent subjectifs (PSQI, questionnaires) ; populations hosp
 - Insomnie chronique, apnée du sommeil, acouphènes : un bruit de fond ne remplace ni la TCC-I ni un bilan médical (voir [insomnie](../conditions/insomnie.md)).
 
 ## Mythes marketing démontés
-- **« Le bruit rose augmente le sommeil profond »** : l'effet sur le sommeil lent est observé avec des salves synchronisées sur l'EEG chez des patients Alzheimer ou Huntington (n = 5 à 15), pas avec du bruit continu. En laboratoire, le bruit continu a réduit le REM sans gain net de sommeil profond [B] (PMID 41627391, 39048400, 42393845).
+- **« Le bruit rose augmente le sommeil profond »** : l'effet sur le sommeil lent est observé avec des salves synchronisées sur l'EEG chez des patients Alzheimer ou Huntington (n = 5 à 15), pas avec du bruit continu. En laboratoire, le bruit continu a réduit le REM sans gain net de sommeil profond [B] (PMID 41627391, 39048400, 42393845). **Contre-exemple à confirmer** : chez 8 adultes, en 4 nuits de laboratoire croisées, un bruit rose non synchronisé a augmenté la part de N3 pendant les nuits « enrichies » et l'a réduite pendant les nuits « perturbatrices », sans changement du temps total de sommeil [B, n=8] (PMID 32765139). Le résultat contredit en partie la phrase ci-dessus.
 - **« Prouvé scientifiquement »** : la revue la plus large dit « pas de preuve solide » ; les autres études sont petites, hospitalières, ou mélangent bruit rose et musique [B] (PMID 34964434, 42389090).
 - **« Meilleur que les bouchons d'oreille »** : dans l'essai de laboratoire, c'est l'inverse [B] (PMID 41627391, 42120238).
 
@@ -63,6 +63,8 @@ Aucune fiche produit dans ce dépôt. Voir [sommeil](sommeil.md), [insomnie chro
 
 ## Sources
 - PMID 34964434, Capezuti et al., « Systematic review: auditory stimulation and sleep », J Clin Sleep Med 2022, doi:10.5664/jcsm.9860 (résumé relu).
+- PMID 32765139 — Schade MM et al., *Nat Sci Sleep* 2020 (bruit rose non synchronisé et sommeil N3, n=8). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 33263352 — Calamassi D et al., *Acta Biomed* 2020 (musique à 432 Hz, pilote croisé, n=12). Titre et auteurs vérifiés le 2026-11-20.
 - PMID 41627391, Basner et al., « Efficacy of pink noise and earplugs for mitigating the effects of intermittent environmental noise exposure on sleep », Sleep 2026, doi:10.1093/sleep/zsag001 (résumé relu).
 - PMID 42120238, Basner et al., « The efficacy of pink noise and earplugs for mitigating sleep disruption induced by different environmental noise sources », Sleep Health 2026, doi:10.1016/j.sleh.2026.03.009 (résumé relu ; même étude NCT05774977).
 - PMID 42389090, Hou et al., « The impact of sound intervention on sleep quality and stress levels in college students: a randomized controlled trial », Front Psychol 2026, doi:10.3389/fpsyg.2026.1859138 (résumé relu).
