@@ -23,6 +23,7 @@ Charge glycémique élevée de l'amidon de pomme de terre et ajout de graisses e
 | Question | Résultat | Preuve |
 |---|---|---|
 | Diabète de type 2, frites | HR 1,20 par 3 portions/semaine (PMID 40769531) ; RR 1,33 (PMID 34130021) | [B] |
+| Diabète de type 2, pomme de terre totale (dose-réponse) | Méta-analyse de 6 cohortes prospectives (17 758 cas) : HR 1,20 par portion par jour supplémentaire ; IC 95 % à partir de 1,13, borne haute illisible dans le résumé lu (PMID 30144898) | [B, observationnel] |
 | Diabète de type 2, pomme de terre non frite | HR 1,01 (NS) (PMID 40769531) ; RR 1,08 (1,00-1,16) (PMID 34130021) | [B, résultats un peu discordants] |
 | Maladie cardiovasculaire | HR 0,96 (NS) (PMID 39940309) | [B] |
 | Hypertension, frites | HR 1,10 (1,04-1,17) (PMID 39940309) | [B] |
@@ -50,6 +51,7 @@ Fiche d'aliment générique, aucun produit fiché.
 Voir aussi : [légumes : tier list](legumes-comparatif-et-tier-list.md) · [céréales complètes vs raffinées](cereales-completes-et-raffinees.md) · [alimentation : synthèse](alimentation.md).
 
 ## Sources
+- PMID 30144898 — Bidel Z et al., *Clin Nutr ESPEN* 2018 (pomme de terre et diabète de type 2, dose-réponse, 6 cohortes). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 40769531 — Mousavi et al., *BMJ* 2025 (pomme de terre et diabète de type 2, 3 cohortes et méta-analyse de substitution).
 - PMID 39940309 — Djoussé et al., *Nutrients* 2025 (pomme de terre, maladie cardiovasculaire et hypertension).
 - PMID 34130021 — Guo et al., *Clin Nutr* 2021 (pomme de terre, diabète de type 2 et gestationnel).
