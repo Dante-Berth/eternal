@@ -29,6 +29,7 @@ Hormone stéroïde dérivée du cholestérol ; son rôle dans l'absorption du ca
 | Chutes (analyse antérieure) | [A] 20 ECR, n=29 535 : pas de réduction ≥ 15 % (PMID 24768505) |
 | Cancer invasif | [B, ECR unique n=25871] HR 0,96 (IC 0,88-1,06) ; mortalité par cancer HR 0,83 (0,67-1,02), non significatif (PMID 30415629) |
 | Événements cardiovasculaires majeurs | [B, ECR unique n=25871] HR 0,97 (0,85-1,12) ; mortalité toutes causes HR 0,99 (0,87-1,12) (PMID 30415629) |
+| Événements cardiovasculaires majeurs, essai D-Health (Australie) | 21 302 participants analysés, 5 ans : HR 0,91 (IC 0,81–1,01) ; sous-groupe sous traitement cardiovasculaire HR 0,84 (0,74–0,97), interaction p = 0,12, donc exploratoire ; les auteurs écrivent que la supplémentation « pourrait réduire » ces événements (PMID 37380191) | [B, ECR unique n=21 302] |
 | Dépression (ancillaire VITAL-DEP, 2000 UI/j, 18 353 sujets ≥ 50 ans, 5,3 ans) | dépression ou symptômes cliniquement pertinents HR 0,97 (0,87-1,09) ; score PHQ-8 inchangé ; ne soutient pas la prévention de la dépression [B, ECR unique n=18353] (PMID 32749491) |
 | Infections respiratoires aiguës | 25 ECR, 11 321 sujets (données individuelles) : aOR 0,88 (0,81-0,96) ; en prise quotidienne ou hebdomadaire aOR 0,81, absent avec bolus ; baseline 25-OH-D < 25 nmol/L aOR 0,30 (0,17-0,53) contre 0,75 (0,60-0,95) au-dessus ; effets indésirables graves inchangés [A] (PMID 30675873). Mise à jour en données agrégées : 37 essais, OR 0,92 (0,86-0,99), hétérogénéité notable ; OR 0,70 à 400-1000 UI/j (10 études) et OR 0,71 chez 1-15 ans (15 études), sans interaction significative avec la dose, la fréquence, la durée ni l'âge ; aucun sous-groupe par taux de base significatif [A, effet faible] (PMID 33798465) |
 | Maladies auto-immunes (VITAL, critère secondaire) | HR 0,78 (0,61-0,99 ; P=0,05) à 5,3 ans [B, ECR unique n=25871] (PMID 35082139) ; après 2 ans sans traitement (7 ans), HR 0,98 (0,83-1,17) : l'effet n'a pas persisté (PMID 38272846) [B] |
@@ -77,6 +78,7 @@ Voir aussi : [ostéoporose et densité osseuse](../conditions/osteoporose-et-den
 À voir aussi : [Dépression](../conditions/depression.md) · [Dents et parodontite](../conditions/dents-et-parodontite.md).
 
 ## Sources
+- PMID 37380191 — Thompson B et al., *BMJ* 2023 (vitamine D et événements cardiovasculaires majeurs, essai D-Health). Titre et auteurs vérifiés sur PubMed le 2026-11-20. Seul le résumé a été lu : conclusion tronquée dans la source, formulation « pourrait réduire » reprise telle quelle.
 - PMID 42161415 — Massé O et al., *BMJ* 2026. doi:10.1136/bmj-2025-088050
 - PMID 29279934 — Zhao JG et al., *JAMA* 2017. doi:10.1001/jama.2017.19344
 - PMID 31405892 — Zhang Y et al., *BMJ* 2019. doi:10.1136/bmj.l4673
