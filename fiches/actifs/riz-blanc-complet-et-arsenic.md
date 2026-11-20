@@ -28,7 +28,8 @@ Le riz pousse en rizière inondée, où l'arsenic du sol est plus biodisponible 
 | Riz complet vs blanc, prédiabète/DT2 | HbA1c et glycémie à jeun inchangées (p = 0,15 ; p = 0,95), poids -2,2 kg (-3,13 à -1,26), tour de taille sans effet (PMID 34123581) | [A, peu d'essais] |
 | Riz et arsenic urinaire | OR 1,51 (adultes américains) ; hausse chez les nourrissons (PMID 24236891, 27111102) | [B] |
 | Riz et maladie cardiovasculaire infraclinique | pas d'association (PMID 32067593) | [B] |
-| Arsenic alimentaire et cancer, cognition de l'enfant | non recherchés dans cette fiche | [?] |
+| Cognition de l'enfant (arsenic surtout dans l'eau) | Revue de 24 études : exposition associée à un QI plus bas et à des déficits de mémoire et de langage (PMID 40009645). Eau, chez l'adulte : pas d'association sous 75 µg/L ; chez l'enfant, une seule étude de haute qualité sur cinq trouve un lien (PMID 38533692) | [B, revue d'observationnelles] |
+| Arsenic alimentaire et cancer | non recherché dans cette fiche | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
 - **Doses des cohortes** : le risque de diabète augmente surtout au-delà de ~300 g/j de riz blanc (PMID 36167362) ; la consommation moyenne en Asie (3-4 portions/jour) est bien supérieure à celle des pays occidentaux (1-2 portions/semaine) (PMID 22422870).
@@ -57,6 +58,8 @@ Fiche d'aliment générique, aucun produit fiché.
 Voir aussi : [céréales complètes et raffinées](cereales-completes-et-raffinees.md) · [sarrasin, quinoa](sarrasin-quinoa-et-pseudo-cereales.md) · [avoine](avoine-et-beta-glucanes.md) · [alimentation : synthèse](alimentation.md) · [vitamines : aliments et absorption](vitamines-aliments-et-absorption.md).
 
 ## Sources
+- PMID 40009645 — Tian Y et al., *PLoS One* 2025 (arsenic et déficit cognitif chez l'enfant, revue de 24 études). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 38533692 — Boffetta P et al., *Crit Rev Toxicol* 2024 (arsenic dans l'eau de boisson et effets cognitifs, revue systématique). Titre et auteurs vérifiés le 2026-11-20.
 - PMID 36167362 — Yu et al., *BMJ Open* 2022 (riz blanc, riz complet et diabète de type 2). doi:10.1136/bmjopen-2022-065426
 - PMID 35852223 — Lai et al., *Crit Rev Food Sci Nutr* 2023 (riz blanc, résultats cardiométaboliques et cancer). doi:10.1080/10408398.2022.2101984
 - PMID 33422584 — Ren et al., *Diabetes Res Clin Pract* 2021 (riz blanc et diabète, Asie). doi:10.1016/j.diabres.2021.108651
