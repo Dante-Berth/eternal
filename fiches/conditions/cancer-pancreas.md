@@ -12,7 +12,7 @@ sources_verifiees: partielle
 ## TL;DR
 - Le USPSTF ne trouve aucune preuve que le dépistage chez l'adulte asymptomatique améliore la morbi-mortalité ; bénéfices « au plus petits », risques « au moins modérés » : recommandation contre [A] (PMID 31386141).
 - Seul contexte étudié : personnes à très haut risque familial ou génétique. Dans le programme CAPS, 26 cancers détectés par surveillance (échoendoscopie ou IRM annuelles) : stade I 38,5 % vs 10,3 % ; survie à 5 ans 50 % vs 9 % (SEER) [B, cohorte comparative, biais d'avance au diagnostic ajusté en analyse de sensibilité] (PMID 38959011).
-- Facteurs de risque modifiables : détail chiffré non extrait dans ce travail (tabac, obésité, diabète) [?] ; voir [prévention des cancers](prevention-des-cancers.md) et [tabac](tabac-et-alcool.md).
+- Facteurs de risque modifiables : tabac, fumeurs actuels RR 1,8 et anciens fumeurs RR 1,2 vs jamais-fumeurs (78 études) [B, méta-analyse d'observationnelles] (PMID 30347287) ; IMC, +5 unités : RR 1,10 (IC 1,07–1,14 ; 23 études prospectives, 9 504 cas) [B] (PMID 21890910). Diabète d'apparition récente : âge, antécédents familiaux, lithiase ou pancréatite, perte de poids et hyperglycémie rapide sont les facteurs retenus dans une revue sur ce groupe [B, revue] (PMID 36230607). Diabète : chiffre non extrait [?] ; voir [prévention des cancers](prevention-des-cancers.md) et [tabac](tabac-et-alcool.md).
 - Les tests sanguins grand public « détection précoce » : aucune validation retrouvée [?].
 
 ## Mécanismes
@@ -23,7 +23,7 @@ Non développés [?].
 |---|---|---|---|---|
 | Dépistage population générale | Aucun bénéfice démontré (PMID 31386141) | [A] | Non recommandé aux États-Unis ; France : non consulté [?] | non applicable |
 | Surveillance de sujets à très haut risque | Stades plus précoces et survie plus longue vs SEER (PMID 38959011) | [B] | Réseau spécialisé : non consulté [?] | non recherché |
-| Arrêt du tabac | Facteur modifiable ; ampleur ici non extraite | [?] | - | - |
+| Arrêt du tabac | RR 1,8 chez les fumeurs actuels, 1,2 chez les anciens fumeurs vs jamais-fumeurs : le risque baisse à l'arrêt sans revenir au niveau des jamais-fumeurs (PMID 30347287) | [B, observationnel] | - | - |
 
 ## Protocoles : débutant / intermédiaire / avancé
 - Débutant : pas de tabac, poids contrôlé.
@@ -48,6 +48,9 @@ Pas de dépistage organisé en France à ma connaissance ; source officielle (HA
 [Foie](cancer-foie-carcinome-hepatocellulaire.md), [estomac](cancer-estomac-helicobacter-pylori.md), [tabac et alcool](tabac-et-alcool.md).
 
 ## Sources
+- PMID 30347287 — Lugo A et al., *Eur J Cancer* 2018 (tabac et cancer du pancréas, méta-analyse de 78 études). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 21890910 — Aune D et al., *Ann Oncol* 2012 (IMC, adiposité et cancer du pancréas, méta-analyse dose-réponse). Titre et auteurs vérifiés le 2026-11-20.
+- PMID 36230607 — Mellenthin C et al., *Cancers (Basel)* 2022 (facteurs de risque du cancer du pancréas chez les patients au diabète récent). Titre et auteurs vérifiés le 2026-11-20. doi:10.3390/cancers14194684
 - PMID 31386141 — USPSTF, *JAMA* 2019 (recommandation réaffirmée).
 - PMID 38959011 — Blackford AL et al., *JAMA Oncol* 2024.
 
