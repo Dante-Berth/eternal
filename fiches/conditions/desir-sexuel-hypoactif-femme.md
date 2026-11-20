@@ -15,7 +15,8 @@ sources_verifiees: partielle
 - Les effets indésirables (vertiges, somnolence, nausées, fatigue, insomnie) sont plus fréquents que sous placebo [A].
 - Alcool : désir subjectif parfois accru à dose modérée, excitation génitale réduite à 0,10 % d'alcoolémie, risque de dysfonction accru en usage chronique (voir section dédiée) [B].
 - Tribulus et ginseng : bénéfices rapportés sur le désir par une méta-analyse, mais très peu d'essais et certitude très basse [B] ; maca : résultats mixtes chez la femme [B].
-- Hormones (ménopause), sexothérapie : non recherchés dans cette session [?].
+- Hormones (ménopause) : méta-analyse Cochrane 2023 (36 études, 23 299 femmes) : œstrogènes seuls vs placebo, amélioration probable mais légère du score composite de fonction sexuelle (SMD 0,60 ; IC 0,16-1,04 ; 9 études ; certitude modérée), surtout chez les femmes symptomatiques ou en début de ménopause [A] (PMID 37619252). Le désir n'est pas isolé dans le résumé lu.
+- Sexothérapie et TCC : un ECR en ligne (266 femmes) montre un effet sur le désir et la détresse sexuelle à 3, 6 et 12 mois, mais moins d'une femme sur quatre atteint un changement cliniquement significatif du désir [B, ECR unique n=266] (PMID 39446648).
 
 ## Mécanismes
 Non extraits [?]. Un désir bas est souvent multifactoriel (relation, santé mentale, médicaments, ménopause) ; ce point n'est pas sourcé ici.
@@ -24,9 +25,9 @@ Non extraits [?]. Un désir bas est souvent multifactoriel (relation, santé men
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
 | [Flibansérine](../actifs/flibanserine.md) | non extrait | [A] effet modeste | absente de la BDPM et de l'EPAR EMA | non applicable |
-| Testostérone chez la femme, tibolone, DHEA | — | [?] non recherché | tibolone : Livial, liste I (BDPM), indication au RCP : traitement hormonal substitutif des symptômes de déficit en estrogènes chez les femmes ménopausées depuis plus d'un an, donc pas le désir sexuel ; la tibolone et la prastérone (DHEA) sont en S1 (agents anabolisants) de la liste AMA 2026, interdites en permanence ; prastérone (DHEA) vaginale : Intrarosa, liste I (BDPM ; le RCP n'a pas pu être lu, indication non vérifiée) ; testostérone : spécialités BDPM à indication masculine, aucune spécialité féminine trouvée ; Intrinsa (testostérone, EMA) cité dans le rapport EMA comme médicament centralisé, statut non lu | — |
-| Brémélanotide (PT-141, injectable) | agoniste mélanocortine | [?] non recherché ; fiche à écrire sans protocole | absent de la BDPM et du rapport EMA (consulté le 2026-10-08) ; AMA 2026 : absent du texte de la liste (lu le 2026-11-17, copie du PDF) | — |
-| TCC / sexothérapie | — | [?] non recherché | acte libre | — |
+| Testostérone chez la femme, tibolone, DHEA | — | Tibolone : ECR croisé (38 femmes ménopausées, 3 mois) : hausse du désir et des fantasmes sexuels vs placebo [B, ECR croisé n=38, étude ancienne, 2001] (PMID 11379375). Testostérone : recommandation ISSWSH 2021 (PMID 33814355), texte des recommandations non lu. DHEA vaginale : non évaluée sur le désir ici [?] | tibolone : Livial, liste I (BDPM), indication au RCP : traitement hormonal substitutif des symptômes de déficit en estrogènes chez les femmes ménopausées depuis plus d'un an, donc pas le désir sexuel ; la tibolone et la prastérone (DHEA) sont en S1 (agents anabolisants) de la liste AMA 2026, interdites en permanence ; prastérone (DHEA) vaginale : Intrarosa, liste I (BDPM ; le RCP n'a pas pu être lu, indication non vérifiée) ; testostérone : spécialités BDPM à indication masculine, aucune spécialité féminine trouvée ; Intrinsa (testostérone, EMA) cité dans le rapport EMA comme médicament centralisé, statut non lu | — |
+| Brémélanotide (PT-141, injectable) | agoniste mélanocortine | [A, 2 ECR de phase 3 identiques, 1 267 femmes randomisées préménopausées, placebo] : désir en hausse de 0,35 point vs placebo (p<0,001), détresse liée au désir en baisse ; nausées, rougeurs et céphalées plus fréquentes (PMID 31599840) ; fiche à écrire sans protocole | absent de la BDPM et du rapport EMA (consulté le 2026-10-08) ; AMA 2026 : absent du texte de la liste (lu le 2026-11-17, copie du PDF) | — |
+| TCC / sexothérapie (en ligne, TCC ou thérapie par la pleine conscience) | — | [B, ECR unique n=266, liste d'attente] : effet sur le désir à 12 mois, moins d'une femme sur quatre avec un changement cliniquement significatif (PMID 39446648) | acte libre | — |
 
 ## Protocoles : débutant / intermédiaire / avancé
 Non rédigés.
@@ -62,6 +63,11 @@ Non rédigés.
 Baisse de désir gênante, douleurs aux rapports, ménopause, ou changement après un médicament : gynécologue ou médecin traitant.
 
 ## Sources
+- PMID 37619252 — Lara LA et al., *Cochrane Database Syst Rev* 2023 (traitement hormonal et fonction sexuelle). doi:10.1002/14651858.CD009672.pub3
+- PMID 39446648 — Velten J et al., *J Consult Clin Psychol* 2024 (TCC et thérapie par la pleine conscience en ligne, désir hypoactif). doi:10.1037/ccp0000922
+- PMID 11379375 — Laan E et al., *Climacteric* 2001 (tibolone, flux vaginal et désir). 
+- PMID 31599840 — Kingsberg SA et al., *Obstet Gynecol* 2019 (brémélanotide, deux essais RECONNECT). doi:10.1097/AOG.0000000000003500
+- PMID 33814355 — Parish SJ et al., *J Sex Med* 2021 (recommandation ISSWSH, testostérone systémique chez la femme). doi:10.1016/j.jsxm.2020.10.009
 - PMID 38905407 — Kamrul-Hasan et al., Medicine (Baltimore) 2024 (8 RCT, n=7906).
 - PMID 27663307 — Terrier et al., Prog Urol 2016 (revue, 4 essais).
 - BDPM (fichiers de téléchargement), https://base-donnees-publique.medicaments.gouv.fr/telechargement — consulté le 2026-10-08 : aucune spécialité flibansérine ni brémélanotide ; Livial, Intrarosa présents.
