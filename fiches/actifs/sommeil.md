@@ -41,7 +41,7 @@ Voir [déclin cognitif](../conditions/declin-cognitif-et-neurodegenerescence.md)
 | Pleine conscience, manipulation de la lumière | [B] prometteurs, à confirmer (PMID 37462808) |
 | Hygiène du sommeil seule, retrait des écrans, immersion froide | [B] sans effet sur sommeil ou performance dans les rares études (PMID 37462808) |
 | Compléments (mélatonine, vitamine D, acides aminés) | [A, faible qualité] voir [récupération au quotidien](../conditions/recuperation-quotidien.md) |
-| Durée optimale chez le sportif | [?] non extraite (voir mortalité générale ci-dessous) |
+| Extension de sommeil chez le sportif | Revue systématique de 2 études retenues (extension de 26 à 106 min) : amélioration possible de certaines mesures sportives, très variable selon la mesure ; risque de biais élevé (PMID 33352457) [B, faible certitude] ; durée optimale : non extraite [?] (voir mortalité générale ci-dessous) |
 
 ### Cheveux
 Revue systématique de 29 études : sommeil perturbé plus fréquent dans l'alopécie areata, l'alopécie androgénétique et l'effluvium télogène ; qualité faible à modérée, études surtout transversales, relation probablement bidirectionnelle [B] (PMID 41535530). Voir [mode de vie et cheveux](../conditions/mode-de-vie-et-cheveux.md).
@@ -87,7 +87,7 @@ Le sommeil est auto-déclaré dans ces cohortes ; une durée longue peut reflét
 - Digital CBT-I vs contrôle, 96 ECR (18 419 pers.), méta-analyse en réseau : ISI −4,24 points (certitude modérée) ; latence d'endormissement −12,6 min, efficacité du sommeil +7,3 % (certitude faible) ; qualité des essais : 79 « réserves », 15 « risque élevé » ; plusieurs critères sous le seuil de pertinence clinique [A] (PMID 42806363).
 - Senior : TCC-I en présentiel, 14 ECR, amélioration cliniquement significative d'après les auteurs ; antagonistes de l'orexine (suvorexant, lemborexant, daridorexant) : latence subjective SMD −0,28 ; benzodiazépines et Z-drugs : risque de chute RR ~1,47, déclin cognitif [A, faible certitude, 22 études, forte hétérogénéité sur certaines mesures] (PMID 42813493).
 - Aide à l'arrêt des Z-drugs/benzodiazépines par TCC-I : pas de preuve de certitude élevée sur l'arrêt complet ; réduction de dose possible (3 petits essais) [A, faible certitude] (PMID 42751933).
-- Durée de la TCC-I, moments de la journée : non couverts [?]. Mélatonine : voir [melatonine.md](melatonine.md) (jet lag [A] ; insomnie : effet petit, environ 7 min d'endormissement gagnées, inférieur aux hypnotiques [A] ; retard de phase [B] ; « anti-âge » sans donnée humaine [?]).
+- Durée de la TCC-I numérique : méta-analyse en réseau sur la durée du traitement : l'effet augmente jusqu'à un plateau au-delà de 300 min ; 250 min est proposé comme dose candidate, et l'insomnie comorbide répond plus vite (PMID 41830655) [A, méta-analyse en réseau]. Moments de la journée : non couverts [?]. Mélatonine : voir [melatonine.md](melatonine.md) (jet lag [A] ; insomnie : effet petit, environ 7 min d'endormissement gagnées, inférieur aux hypnotiques [A] ; retard de phase [B] ; « anti-âge » sans donnée humaine [?]).
 
 ## Formes disponibles et statut
 Hygiène du sommeil, TCC de l'insomnie, mélatonine, hypnotiques : TCC-I documentée ci-dessus ; mélatonine : complément sous 2 mg/j, médicament sur ordonnance à 2 mg LP (voir [melatonine.md](melatonine.md)) ; autres hypnotiques non couverts [?]. Statut réglementaire des hypnotiques (liste I/II, ANSM) : non vérifié [?].
@@ -104,6 +104,8 @@ Voir aussi : [Sommeil profond (N3) : leviers et preuves](sommeil-profond.md) · 
 À voir aussi : [Stress chronique et cortisol](../conditions/stress-chronique-et-cortisol.md) · [Anxiété](../conditions/anxiete.md) · [Dépression](../conditions/depression.md).
 
 ## Sources
+- PMID 33352457 — Silva AC et al., *Sleep Med* 2021 (extension de sommeil chez les athlètes, revue systématique). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 41830655 — Huang YB et al., *Behav Res Ther* 2026 (dose de TCC-I numérique, méta-analyse en réseau). Titre et auteurs vérifiés le 2026-11-20. doi:10.1016/j.brat.2026.105017
 - PMID 32690803 — Yu JT et al., *J Neurol Neurosurg Psychiatry* 2020. doi:10.1136/jnnp-2019-321913
 - PMID 37462808 — Cunha L.A. et al., *Sports Med Open* 2023 (interventions de sommeil chez l'athlète). doi:10.1186/s40798-023-00599-z
 - PMID 41985272 — Zhang et al., *Sleep Med Rev* 2026 (sommeil et stades de la maladie d'Alzheimer, NMA). doi:10.1016/j.smrv.2026.102289
