@@ -34,7 +34,7 @@ L'infarctus et l'AVC ischémique partagent un terrain (athérosclérose, thrombo
 | Baisser le LDL (statine) | réduit le LDL | statines en prévention primaire : voir [statines](../actifs/statines.md) [A] | médicament sur ordonnance | non recherché |
 | Arrêt du tabac, activité, alimentation | multiples | voir [tabac et alcool](tabac-et-alcool.md) et [exercice physique](../actifs/exercice-physique.md) | non applicable | 0 |
 | Aspirine faible dose, prévention primaire | antiagrégant | [A] léger gain CV, surrisque hémorragique du même ordre (PMID 30667501) | voir « Statut réglementaire » | non recherché |
-| Polypilule | combine statine, antihypertenseurs ± aspirine | [B] (PMID 33186492, 31448738) | pas de polypilule de prévention primaire repérée [?] | — |
+| Polypilule | combine statine, antihypertenseurs ± aspirine | [B] (PMID 33186492, 31448738) | PolyPars, essai par grappes en Iran (4 415 adultes de 50 à 75 ans, prévention primaire et secondaire mêlées) : événement primaire réduit de moitié (HR 0,50 ; IC 0,38–0,65 ; 8 % vs 4 % à 4,6 ans), sans excès d'événements graves ; composition non française [B, ECR unique n=4 415] (PMID 38485210). Spécialité française de prévention primaire non repérée [?] | — |
 | Anticoagulant si FA | prévient l'embol cardiaque | hors périmètre de cette fiche, non recherché [?] | médicament sur ordonnance | — |
 
 ## Aspirine en prévention primaire
@@ -85,6 +85,7 @@ L'infarctus et l'AVC ischémique partagent un terrain (athérosclérose, thrombo
 - Avant de commencer ou d'arrêter une aspirine.
 
 ## Sources
+- PMID 38485210 — Malekzadeh F et al., *Heart* 2024 (polypilule, prévention primaire et secondaire, essai par grappes PolyPars). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 30667501 — Zheng SL, Roddick AJ, *JAMA* 2019, méta-analyse aspirine en prévention primaire. doi:10.1001/jama.2018.19797 (résumé relu).
 - PMID 30221597 — McNeil JJ et al., ASPREE, événements CV et hémorragies, *N Engl J Med* 2018 (résumé relu).
 - PMID 30221596 — McNeil JJ et al., ASPREE, survie sans handicap, *N Engl J Med* 2018 (résumé relu).

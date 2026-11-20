@@ -91,11 +91,13 @@ Tous ces optima sont des prédictions de modèle bayésien, avec des formes de c
 ## Ce qui reste [?]
 - Contraste direct HIIT/vigoureux vs modéré avec même volume énergétique sur la cognition chez l'adulte sain : non trouvé [?].
 - Méta-analyse sur l'effet aigu de l'intensité sur les fonctions exécutives chez l'adulte (U inversé) : non trouvée dans cette recherche [?].
-- Résultats des méta-analyses de dose-réponse observationnelles (risque de démence selon l'activité) : non recherchés (six résultats retournés, résumés jamais ouverts) [?].
+- Risque de démence selon l'activité (observationnel) : méta-analyse de cohortes prospectives : activité physique associée à un risque de démence toutes causes RR 0,80 (IC 0,77–0,84), de maladie d'Alzheimer RR 0,86 (0,80–0,93), de démence vasculaire RR 0,79 (0,66–0,95) (n = 257 983) [B, méta-analyse d'observationnelles] (PMID 35301183). Activité de haute intensité et Alzheimer : 29 études (1,45 million de participants), HR 0,74 (IC 0,67–0,83) ; la relation dose-réponse est significative, linéaire et non linéaire (PMID 40053161) [B, observationnel]. Le sens causal n'est pas établi.
 - Maintien de l'effet après arrêt du programme : non recherché [?].
 - Plateau au-delà de 1 200 MET-min/semaine chez le sujet sain : non démontré [?].
 
 ## Sources
+- PMID 35301183 — Iso-Markku P et al., *Br J Sports Med* 2022 (activité physique et démence, revue systématique et méta-analyse de cohortes). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 40053161 — Jiang Y et al., *J Neurol* 2025 (activité physique et maladie d'Alzheimer, méta-analyse dose-réponse). Titre et auteurs vérifiés le 2026-11-20.
 - PMID 42010597 : Chen W et al. Effects of exercise on executive function in cognitively healthy older adults, three-level meta-analysis. BMC Public Health 2026, [DOI](https://doi.org/10.1186/s12889-026-27418-w).
 - PMID 30629631 : Sanders LMJ et al. Dose-response relationship between exercise and cognitive function in older adults with and without cognitive impairment. PLoS One 2019, [DOI](https://doi.org/10.1371/journal.pone.0210036).
 - PMID 42027916 : Xu F et al. Exercise and cognitive function in Alzheimer's disease, meta-regression. Front Public Health 2026, [DOI](https://doi.org/10.3389/fpubh.2026.1793973).
