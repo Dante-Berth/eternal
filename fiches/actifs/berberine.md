@@ -33,7 +33,7 @@ sources_verifiees: partielle
 | Syndrome métabolique | Contre placebo : TG −0,367 mmol/L, glycémie à jeun −0,515 mmol/L, tour de taille −3,27 cm ; HDL-C, PAS, PAD inchangés | [A] (PMID 40740996) |
 | Stéatose hépatique (NAFLD) | 10 ECR, 811 patients : ALAT SMD −0,72, ASAT −0,79, HOMA-IR −1,56, IMC −0,58 ; essais courts, auteurs de médecine chinoise | [A, qualité limitée] (PMID 38429794) |
 | Vue d'ensemble | Revue parapluie de 11 méta-analyses : bénéfices sur glycémie, lipides, inflammation ; les auteurs appellent à des ECR de meilleure qualité | [A, qualité méthodologique à améliorer] (PMID 36999891) |
-| Événements cardiovasculaires, mortalité, longévité humaine | Aucun essai trouvé (recherche du 2026-11-12) | [?] |
+| Événements cardiovasculaires, mortalité, longévité humaine | Revue sur l'hypertension (5 ECR, 2 études non randomisées, 614 participants) : aucun essai ne mesure les événements cardiovasculaires ni les effets indésirables à long terme (PMID 33461163) [B, revue] ; mortalité et longévité : aucun essai trouvé (recherche du 2026-11-12) [?] |
 | Prédiabète | ECR pilote, 12 semaines, 34 patients (1,5 g/j) : glycémie à jeun 6,75 → 5,33 mmol/L, HbA1c 6,40 → 5,43 % dans le groupe berbérine ; produit d'une marque, très petite taille ; voir [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md) | [B, ECR unique n=34] (PMID 37679692) |
 | Obésité + stéatose, sans diabète | ECR 6 mois, 1 g/j, n = 337 : VAT +1,4 % (IC −2,4 à 5,2) et graisse hépatique +0,9 % (IC −0,4 à 2,1), non significatifs ; LDL-C −7,72 mg/dL, ApoB −3,42 mg/dL, hs-CRP −0,072 mg/dL | [B, ECR unique n=337] (PMID 41543854) |
 | SOPK | 4 ECR (n = 452) tous jugés à haut risque d'intégrité (pas d'enregistrement, calendriers de recrutement implausibles, duplication possible) : aucune conclusion fiable | [A, intégrité mise en cause] (PMID 42836929) |
@@ -68,6 +68,7 @@ Aucune fiche produit à ce jour.
 Voir aussi : [lipides, ApoB et statines](../conditions/apob-lipides-et-statines.md), [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md), [taurine](taurine.md), [oméga-3](omega-3.md).
 
 ## Sources
+- PMID 33461163 — Suadoni MT et al., *Complement Ther Clin Pract* 2021 (berbérine et hypertension, revue systématique). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 1. Xie W et al. *Front Pharmacol* 2022 — PMID 36467075 — [DOI](https://doi.org/10.3389/fphar.2022.1015045)
 2. Guo J et al. *Oxid Med Cell Longev* 2021 — PMID 34956436 — [DOI](https://doi.org/10.1155/2021/2074610)
 3. Liang Y et al. *Endocr J* 2018 — PMID 30393248 — [DOI](https://doi.org/10.1507/endocrj.EJ18-0109)
