@@ -33,7 +33,7 @@ Non revérifié ici [?]. Les effets cités ci-dessous sont mesurés (force, VO2,
 | Entraînement en force + whey ou HMB, sarcopénie | gains de masse maigre et de certains tests ; peu d'ECR, petits effectifs, risque de biais modéré à élevé, sous-groupes incohérents : « prometteur, pas définitif » selon les auteurs (PMID 42700006) | [A, faible certitude] |
 | Compléments multi-ingrédients + entraînement en force, 35 essais (1 387 pers.) | masse maigre +0,80 kg vs non-MIP ; chez les âgés +0,77 kg ; **pas supérieur à la protéine seule** (PMID 30824459) | [A] |
 
-Les gains de masse maigre sont de l'ordre du kilo : ne pas les confondre avec l'amélioration de la fonction (marche, lever de chaise), non démontrée dans ces seules sources [?].
+Les gains de masse maigre sont de l'ordre du kilo : ne pas les confondre avec l'amélioration de la fonction. Sarcopénie de la personne âgée : réseau de 42 ECR (3 728 participants) : musculation, avec ou sans nutrition, est parmi les options les plus efficaces pour la qualité de vie (SMD 0,68 à 1,11, certitude modérée à élevée) ; la force de préhension gagne 4,19 kg avec musculation, équilibre et nutrition (certitude modérée) (PMID 37057640) [A]. Marche et lever de chaise : non détaillés dans ce résumé [?].
 
 ### Mortalité et événements cardiovasculaires (cohortes)
 | Exposition | Résultat | Preuve |
@@ -104,6 +104,7 @@ Voir aussi : [Tension artérielle](../conditions/tension-arterielle.md) · [ApoB
 À voir aussi : [Stress chronique et cortisol](../conditions/stress-chronique-et-cortisol.md) · [Anxiété](../conditions/anxiete.md) · [Dépression](../conditions/depression.md).
 
 ## Sources
+- PMID 37057640 — Shen Y et al., *J Cachexia Sarcopenia Muscle* 2023 (exercice et sarcopénie chez la personne âgée, méta-analyse en réseau de 42 ECR). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 42570706 — Ohta T. et al., *Ageing Res Rev* 2026 (force spécifique, 41 ECR). doi:10.1016/j.arr.2026.103271
 - PMID 42712944 — Gou et al., *Front Med (Lausanne)* 2026 (exercice, femmes sarcopéniques, NMA). doi:10.3389/fmed.2026.1938860
 - PMID 42700006 — Hernandez-Martinez et al., *Medicine (Baltimore)* 2026 (force + whey/HMB). doi:10.1097/MD.0000000000050477
