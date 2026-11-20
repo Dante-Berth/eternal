@@ -57,8 +57,8 @@ Conversion : 1 ng/mL = 1 µg/L. Densité : ng/mL ÷ mL (ou cc, équivalents).
 - **Volume de la prostate / âge** : le PSA monte avec l'âge et le volume (PMID 19293477, 19675786, 30731465).
 - **5-alpha-réductase (finastéride, dutastéride)** : baisse de 40-50 % ; règle du doublement. Un PSA « normal » sous traitement n'est pas rassurant (PMID 17196507). Voir [finastéride](../actifs/finasteride.md) et [dutastéride](../actifs/dutasteride.md).
 - **Testostérone exogène** : effet sur le PSA et la prostate décrit dans la fiche [testostérone](../actifs/testosterone.md) ; seuil de surveillance : non repris ici [?].
-- **Éjaculation, vélo, infection urinaire/prostatite, sondage, toucher rectal, biopsie récente** : facteurs connus d'élévation transitoire mais **non sourcés dans cette fiche** [?]. Le délai avant dosage est à demander au médecin.
-- **Population** : percentiles 95 variant d'un facteur 2 selon les pays (ci-dessus) ; aucune référence relue pour la France [?].
+- **Éjaculation** : le PSA monte chez 87 % des hommes après éjaculation (+0,8 ng/mL en moyenne à 1 h, puis +0,2 à +0,4 ng/mL à 24–48 h, valeurs de base médianes 0,7 ng/mL) [B, série de volontaires] (PMID 8638359). **Vélo, infection urinaire/prostatite, sondage, toucher rectal, biopsie récente** : facteurs connus d'élévation transitoire, **non sourcés dans cette fiche** [?]. Le délai avant dosage est à demander au médecin.
+- **Population** : percentiles 95 variant d'un facteur 2 selon les pays (ci-dessus). Référence allemande : 1 037 hommes sains (médiane 46 ans), PSA 5e–95e percentile 0,32–2,79 ng/mL, médiane 0,81 (PMID 42789055) [B, cohorte de référence] ; aucune référence relue pour la France [?].
 - **Dosage** : le même laboratoire et la même méthode pour suivre une tendance ; impact de la méthode et du kit : non sourcé [?].
 - **Compléments « prostate » (palmier de Floride, etc.)** : aucune fiche relue ne les relie à une baisse du PSA ; un PSA abaissé par un produit peut masquer un cancer. Non démontré [?].
 
@@ -97,6 +97,8 @@ Examen de biologie médicale sur ordonnance ; cotation, prix et remboursement : 
 Difficultés ou douleurs à uriner, sang dans les urines ou le sperme, douleurs osseuses persistantes ; PSA ≥ 3 ng/mL ; antécédent familial ou mutation BRCA2/HOXB13 (surveillance plus précoce, voir fiche dépistage) ; tout traitement par 5-ARI ou testostérone avant le dosage.
 
 ## Sources
+- PMID 8638359 — Tchetgen MB et al., *Urology* 1996 (éjaculation et PSA sérique). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 42789055 — Lindholz M et al., *Eur Radiol* 2026 (valeurs de référence du PSA, de la densité et du volume prostatique chez des hommes allemands sains). Titre et auteurs vérifiés le 2026-11-20.
 - PMID 35534215 — Jin Y et al., Diagnostic accuracy of PSA below 4 ng/mL as a cutoff. *Investig Clin Urol* 2022 (résumé relu)
 - PMID 39321360 — Hugosson J et al., Results after four years of screening for prostate cancer with PSA and MRI. *N Engl J Med* 2024 (résumé relu)
 - PMID 41714267 — Bancroft EK et al., Targeted prostate cancer screening in BRCA1/2 carriers, IMPACT. *Eur Urol* 2026 (résumé relu)
