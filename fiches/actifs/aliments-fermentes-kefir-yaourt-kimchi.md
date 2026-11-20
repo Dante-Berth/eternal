@@ -30,8 +30,9 @@ Hypothèses : bactéries vivantes, peptides bioactifs, amines biogènes, transfo
 | Kéfir, marqueurs cardiométaboliques | insuline -3,69, HOMA-IR -2,56 ; lipides, glycémie, HbA1c, poids sans effet (PMID 37102491) | [A, 6 ECR, n=314] |
 | Kéfir, tension et CRP | SBP -1,76 mmHg (-5,21 à +1,69), DBP -1,19, CRP -0,17 mg/L, tous non significatifs (PMID 41139305) | [A, 7 ECR, n=385] |
 | Santé digestive, fermentés en général | très peu de preuves cliniques ; kéfir : au moins un ECR pour la malabsorption du lactose et l'éradication d'H. pylori (PMID 31387262) | [B, revue] |
-| Kimchi : effet clinique | aucun ECR sur la santé digestive (PMID 31387262) ; autres essais non lus [?] | [?] |
-| Os, immunité, humeur | non recherchés dans cette fiche [?] | [?] |
+| Kimchi : effet clinique | aucun ECR sur la santé digestive (PMID 31387262). ECR de 4 semaines, 39 étudiants chinois : pas de changement des lymphocytes, des cytokines ni des immunoglobulines (PMID 25136537) | [B, ECR unique n=39] ; santé digestive [?] |
+| Immunité | ECR de 17 semaines, régime riche en aliments fermentés (18 par bras) : le critère principal (score de réponse aux cytokines) ne change pas ; des profils immunitaires distincts apparaissent (PMID 34256014) | [B, ECR unique n=18 par bras] |
+| Os, humeur | non recherchés dans cette fiche [?] | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
 - **Quantités** : non extraites des résumés (portions de yaourt, volume de kéfir par jour) [?]. Le régime fermenté de l'ECR de 17 semaines est décrit comme « riche en aliments fermentés » ; portions non lues dans le résumé (PMID 34256014).
@@ -59,6 +60,8 @@ Fiche d'aliment générique, aucun produit fiché.
 Voir aussi : [probiotiques](probiotiques.md) · [alimentation : synthèse](alimentation.md) · [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md) · [dépistage du cancer colorectal](../conditions/depistage-cancer-colorectal.md).
 
 ## Sources
+- PMID 34256014 — Wastyk HC et al., *Cell* 2021 (régime à fibres ou à aliments fermentés et système immunitaire, ECR de 17 semaines). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 25136537 — Lee H et al., *Clin Nutr Res* 2014 (kimchi et immunité, ECR de 4 semaines). Titre et auteurs vérifiés le 2026-11-20. doi:10.7762/cnr.2014.3.2.98
 - PMID 32277831 — Companys et al., *Adv Nutr* 2020 (produits laitiers fermentés, probiotiques). doi:10.1093/advances/nmaa030
 - PMID 34256014 — Wastyk et al., *Cell* 2021 (régimes ciblant le microbiote). doi:10.1016/j.cell.2021.06.019
 - PMID 37102491 — Yahyapoor et al., *Curr Drug Targets* 2023 (kéfir, 6 ECR). doi:10.2174/1389450124666230427095742
