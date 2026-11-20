@@ -74,8 +74,8 @@ L'exercice d'équilibre réduit les fractures liées aux chutes (RR 0,73 ; 0,56-
 
 ## Mythes marketing démontés
 - « Calcium + D3 pour des os solides » : pas d'effet cliniquement important sur les fractures chez l'adulte sans risque élevé [A] (PMID 42161415).
-- « Lait ou thé = os solides » : effet du thé sur les fractures non relu dans une source primaire pour cette fiche [?] ; voir [thé et santé](../actifs/the-et-sante.md).
-- « Collagène, silicium, compléments “osseux” » : non recherchés [?].
+- « Lait ou thé = os solides » : méta-analyse de 20 études observationnelles : fractures 0,91 (IC 0,85-0,98) chez les buveurs de thé vs non-buveurs, fractures de hanche 0,90 (0,84-0,97), ostéoporose 0,80 (0,67-0,95) ; association, pas causalité [B, méta-analyse observationnelle] (PMID 38057603). Voir [thé et santé](../actifs/the-et-sante.md).
+- « Collagène, silicium, compléments “osseux” » : collagène peptidique, méta-analyse d'ECR : hausse de la DMO du col fémoral et du rachis, hétérogénéité forte (I² 80 %), effet plus net associé au calcium et à la vitamine D [A, hétérogène] (PMID 41049371) ; un ECR chez 102 femmes ménopausées allant dans le même sens sur la DMO du rachis et du col (PMID 29337906) [B, ECR n=102]. Silicium : une revue ombrelle, presque entièrement animale, ne trouve pas de seuil d'efficacité chez l'humain [C] (PMID 38337624). Pas d'essai humain de fracture trouvé pour ces trois compléments.
 
 ## Ce que peu de gens savent (sourcé uniquement)
 - Un seul traitement de zolédronate à 56 ans en moyenne réduit encore les fractures vertébrales morphométriques à 10 ans (RR 0,56 pour deux perfusions) [B, ECR unique n=1054] (PMID 39813642).
@@ -91,6 +91,10 @@ Fracture à faible énergie, perte de taille ou dos voûté, corticoïdes prolon
 - PMID 37130601 — Händel MN et al., *BMJ* 2023. doi:10.1136/bmj-2021-068033
 - PMID 36592455 — Ayers C et al., *Ann Intern Med* 2023. doi:10.7326/M22-0684 (l'abstract chiffré partiellement relu)
 - PMID 42161415 — Massé O et al., *BMJ* 2026. doi:10.1136/bmj-2025-088050
+- PMID 38057603 — Zhou F et al., *J Bone Miner Metab* 2024 (méta-analyse, thé et os). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 41049371 — Sun C et al., *Front Nutr* 2025 (méta-analyse, collagène peptidique, os et muscle). Titre et auteurs vérifiés le 2026-11-20.
+- PMID 29337906 — König D et al., *Nutrients* 2018 (collagène peptidique, femmes ménopausées, n=102).
+- PMID 38337624 — Pritchard A, Nielsen BD, *Nutrients* 2024 (revue ombrelle, silicium et os). doi:10.3390/nu16030339
 - PMID 30293909 — Bolland MJ et al., *Lancet Diabetes Endocrinol* 2018 (repris de la fiche vitamine D)
 - PMID 39808441 — Kahwati LC et al., *JAMA* 2025 (revue pour l'USPSTF)
 - PMID 28892457 — Saag KG et al., *N Engl J Med* 2017 (ARCH)
