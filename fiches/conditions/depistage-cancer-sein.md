@@ -26,7 +26,7 @@ Ce n'est pas un traitement : tableau des stratégies.
 |---|---|---|---|---|
 | Mammographie 50-74 ans, tous les 2 ans | Mortalité : RR 0,80 (0,73-0,89), 11 ECR (PMID 23117178) ; RR 0,90 (0,79-1,02) en randomisation adéquate (PMID 23737396) | [A, contradictoire] | Programme organisé, 100 % | non applicable |
 | Mammographie avant 50 ans | RR 0,89 (0,79-1,01), 10 ECR (PMID 42330711) | [A] | Hors programme, sur prescription | non applicable |
-| Mammographie après 74 ans | Non recherché dans cette fiche [?] | [?] | Décision individualisée (source secondaire) | non applicable |
+| Mammographie après 74 ans | Revue de 27 études observationnelles et 9 modèles : bénéfices et risques mixtes ; beaucoup de comparaisons peu informatives, donc biais possible en faveur du dépistage (PMID 38030747) | [B, observationnel et modèles] | Décision individualisée (source secondaire) | non applicable |
 | Tomosynthèse, IRM, échographie systématique | Non recherché ici ; une méta-analyse récente compare les caractéristiques des cancers détectés par tomosynthèse (PMID 42595635, résumé non relu en détail) [?] | [?] | Non vérifié | non applicable |
 
 ## Protocoles : débutant / intermédiaire / avancé
@@ -51,7 +51,7 @@ Non applicable : le dépistage se décide avec un médecin.
 Méta-analyse de 10 essais (femmes de 39-49 ans) : RR 0,89 (0,79-1,01) ; en excluant l'essai canadien CNBSS, RR 0,85 (0,76-0,95). Les auteurs invitent à lire les essais historiques avec prudence (PMID 42330711) [A].
 
 ## Sécurité
-- Irradiation : dose faible par examen ; risque de cancer radio-induit non recherché dans cette fiche [?].
+- Irradiation : dose faible par examen. Modèle (Miglioretti 2016) : pour 100 000 femmes dépistées chaque année de 40 à 74 ans, environ 125 cancers radio-induits et 16 décès, contre 968 décès évités par la détection précoce [B, modèle] (PMID 26756460).
 - Compression douloureuse, anxiété du rappel : non chiffrés ici.
 - Contre-indication relative : grossesse (prévenir le radiologue) ; non sourcé [?].
 - Densité mammaire élevée : sensibilité moindre de la mammographie, non recherché [?].
@@ -68,7 +68,7 @@ France : 47,5 % en 2025 parmi les femmes invitées d'après un site secondaire c
 ## Mythes marketing démontés
 - « Le dépistage évite 100 % des décès » : un décès évité pour environ 3 cancers surdiagnostiqués dans l'estimation britannique (PMID 23117178) [A, incertain].
 - « La mammographie est inutile » : la méta-analyse indépendante conclut à une baisse de la mortalité (RR 0,80) ; la Cochrane la conteste en randomisation adéquate, donc débat réel (PMID 23117178, 23737396) [A, contradictoire].
-- « La thermographie ou un test sanguin remplace la mammographie » : non recherché dans cette fiche [?].
+- « La thermographie ou un test sanguin remplace la mammographie » : thermographie, 22 études : sensibilité 88,5 % et spécificité 71,8 %, hétérogénéité très forte (PMID 39609910) [B, précision diagnostique] ; ces chiffres ne mesurent pas un effet sur la mortalité, et aucun essai la comparant à la mammographie n'a été relu [?].
 
 ## Ce que peu de gens savent (sourcé uniquement)
 - Aucun essai à randomisation adéquate ne montre de baisse de la mortalité toutes causes (RR 0,99, 0,95-1,03) (PMID 23737396) [A].
@@ -82,6 +82,9 @@ Masse ou épaississement du sein, écoulement mamelonnaire sanglant, rétraction
 - Pas de statut AMA applicable.
 
 ## Sources
+- PMID 38030747 — Mathieu E et al., *Br J Cancer* 2024 (mammographie après 75 ans, revue systématique : 27 observationnelles, 9 modèles). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 39609910 — Goñi-Arana A et al., *Syst Rev* 2024 (thermographie du sein, revue systématique et méta-analyse de 22 études). Titre et auteurs vérifiés le 2026-11-20.
+- PMID 26756460 — Miglioretti DL et al., *Ann Intern Med* 2016 (cancers radio-induits par la mammographie numérique, modèle). Titre et auteurs vérifiés le 2026-11-20.
 - PMID 23117178 — Independent UK Panel on Breast Cancer Screening, *Lancet* 2012. doi:10.1016/S0140-6736(12)61611-0
 - PMID 23737396 — Gøtzsche PC, Jørgensen KJ, *Cochrane Database Syst Rev* 2013, CD001877. doi:10.1002/14651858.CD001877.pub5
 - PMID 42330711 — Reis et al., *Cancer Epidemiol* 2026. doi:10.1016/j.canep.2026.103145
