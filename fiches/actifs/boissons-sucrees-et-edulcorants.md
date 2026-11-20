@@ -34,7 +34,7 @@ sources_verifiees: partielle
 - Aliment ; édulcorants = additifs alimentaires. Statut et DJA : non consultés.
 
 ## Sécurité, interactions, incompatibilités
-- Pas d'effet néfaste observé dans les ECR de substitution (PMID 35285920) [A]. Effets sur le microbiote, goût sucré, cancer : non recherchés [?].
+- Pas d'effet néfaste observé dans les ECR de substitution (PMID 35285920) [A]. Microbiote : chez des adultes sains, aspartame ou sucralose pris chaque jour à doses élevées ne modifient guère la composition du microbiote ni les acides gras à courte chaîne fécaux (revue systématique d'essais, PMID 33171964) [B]. Cancer : méta-analyse de 10 méta-analyses (35 jeux de données) : pas d'association avec le risque de cancer, RR 0,99 (IC 0,96–1,01), résultat groupé pour tous les édulcorants, à ne pas extrapoler molécule par molécule (PMID 40988757) [B, observationnel]. Goût sucré : non recherché [?].
 
 ## Mythes marketing démontés
 - « Zéro sucre = santé » : les boissons light sont associées à plus de diabète et de maladies CV dans les cohortes ; l'effet net en ECR de substitution est toutefois proche de celui de l'eau.
@@ -44,6 +44,8 @@ sources_verifiees: partielle
 Aucun. Voir [vinaigre de cidre](vinaigre-de-cidre.md), [aliments ultra-transformés](aliments-ultra-transformes.md), [prévention du diabète de type 2](../conditions/prevention-diabete-type-2.md), [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md).
 
 ## Sources
+- PMID 33171964 — Ahmad SY et al., *Nutrients* 2020 (aspartame et sucralose, microbiote, revue systématique d'essais chez l'adulte sain). Titre et auteurs vérifiés sur PubMed le 2026-11-20. doi:10.3390/nu12113408
+- PMID 40988757 — Abu-Zaid A et al., *Front Med (Lausanne)* 2025 (édulcorants et cancer, méta-analyse de méta-analyses). Titre et auteurs vérifiés le 2026-11-20.
 1. Meng et al. *Nutrients* 2021 — PMID 34444794 — [DOI](https://doi.org/10.3390/nu13082636)
 2. McGlynn et al. *JAMA Netw Open* 2022 — PMID 35285920 — [DOI](https://doi.org/10.1001/jamanetworkopen.2022.2092)
 3. Toews et al. *BMJ* 2019 — PMID 30602577 — [DOI](https://doi.org/10.1136/bmj.k4718)
