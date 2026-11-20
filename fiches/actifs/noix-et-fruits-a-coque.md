@@ -26,7 +26,7 @@ Non extrait des sources lues comme explication démontrée [?]. L'essai de 28 pe
 | Événements CV et mortalité (cohortes) | coronaropathie RR 0,81 (0,75-0,87), CV total 0,86, mortalité CV 0,74, mortalité totale 0,77 ; dose-réponse non linéaire pour la mortalité toutes causes ; AVC par 28 g/sem. RR 0,99 (0,97-1,01) non significatif (PMID 41350177) | [B] |
 | Prévention primaire (haut risque) | PREDIMED, noix : HR 0,72 (0,54-0,95) ; 83 événements (3,4 %) vs 109 (4,4 %) sous contrôle (PMID 29897866) | [B, ECR unique n=7447] |
 | Lipides sanguins | LDL -0,12 mmol/L, TG -0,05, ApoB -0,04 g/L ; sous-groupes modifient la plupart des paramètres (PMID 39638677) | [A] |
-| Amandes | méta-analyse des ECR sur les lipides (Musa-Veloso 2025) : non lue en détail [?] (PMID 40944180, titre seul) | [?] |
+| Amandes | méta-analyse de 36 publications (48 comparaisons, 2 485 participants) : LDL-C −0,13 mmol/L (IC −0,19 à −0,08), cholestérol total −0,16 mmol/L, apoB −4,6 mg/dL ; les auteurs concluent à une amélioration du profil lipidique (PMID 40944180) | [A, hétérogène] |
 | Poids, adiposité | ECR : +0,09 kg ; métarégression : plus de noix associé à moins de poids et de masse grasse (PMID 34494363) | [A] |
 | Cognition, flux sanguin cérébral | 60 g/j, 16 semaines : débit sanguin cérébral régional +5,0 à +5,6 mL/100 g/min selon la région ; mémoire visuospatiale -4 erreurs, mémoire verbale +1 mot ; fonction exécutive et vitesse psychomotrice inchangées (PMID 37296019) | [B, ECR croisé n=28] |
 | Noix du Brésil, sélénium | 8 ECR : sélénium sanguin SMD 6,93 (3,99-9,87), glutathion peroxydase SMD 0,53 ; lipides inchangés (PMID 35204285) ; 2 noix/j pendant 12 semaines élèvent le sélénium plasmatique de 64,2 % (apport réel moyen 53 µg/j, de 20 à 84 selon les noix), comparable à 100 µg de sélénométhionine (PMID 18258628) | [A] pour le sélénium ; [?] pour tout bénéfice clinique |
@@ -64,7 +64,7 @@ Voir aussi : [graisses saturées et remplacement](graisses-saturees-et-remplacem
 - PMID 35204285 — Godos et al., *Antioxidants* 2022 (noix du Brésil, 8 ECR). doi:10.3390/antiox11020403
 - PMID 18258628 — Thomson et al., *Am J Clin Nutr* 2008 (noix du Brésil et sélénium). doi:10.1093/ajcn/87.2.379
 - PMID 31026738 — Duarte et al., *Nutrition* 2019 (noix du Brésil, femmes obèses). doi:10.1016/j.nut.2019.02.009
-- PMID 40944180 — Musa-Veloso et al., *Nutrients* 2025 (amandes et lipides ; titre seul). doi:10.3390/nu17172791
+- PMID 40944180 — Musa-Veloso et al., *Nutrients* 2025 (amandes et lipides, méta-analyse de RCT ; résumé lu le 2026-11-20). doi:10.3390/nu17172791
 - Règlement (UE) n° 1169/2011, annexe II (EUR-Lex, consulté le 2026-10-14).
 - PMID 36698500 — Turck et al. (EFSA NDA Panel), *EFSA J* 2023 (limite supérieure sélénium). doi:10.2903/j.efsa.2023.7704
 - PMID 21856002 — Lemire et al., *Environ Int* 2012 (sélénium, Amazonie). doi:10.1016/j.envint.2011.07.005

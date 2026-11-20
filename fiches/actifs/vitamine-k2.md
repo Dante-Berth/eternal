@@ -31,6 +31,7 @@ sources_verifiees: partielle
 | Prévention cardiovasculaire primaire | Cochrane 2015 : 1 essai, 60 sujets sains de 40-65 ans, 3 mois, pas d'effet sur tension ni lipides | [A, très faible certitude] (PMID 26389791) |
 | Glycémie, lipides (MK-7) | Méta-analyse 2025 : HOMA-IR SMD −0,56 (−0,76 à −0,35) mais I² 84 % ; autres critères sans effet significatif | [A, hétérogène] (PMID 40054729) |
 | Dépression | Revue systématique 2025 : 11 études observationnelles (association inverse entre apport ou taux de vitamine K et symptômes dépressifs), 1 petit ECR (MK-7, femmes avec SOPK, amélioration modeste), 2 études animales ; limites : transversal, pas de distinction des isoformes (PMID 40428819) | [B, observationnel et petit ECR] |
+| Densité osseuse avec MK-7 seul | ECR de 3 ans, MK-7 faible dose, femmes ménopausées : perte osseuse réduite (PMID 23525894) [B, ECR unique] ; ECR de vitamine K2 (forme non relue dans le résumé) en début de ménopause : pas d'effet sur la perte osseuse (PMID 19937427) [B, ECR unique] | [B] |
 | Fractures, mortalité et événements cardiovasculaires avec MK-7 seul | Non retrouvés dans cette recherche | [?] |
 
 Voir [ostéoporose et densité osseuse](../conditions/osteoporose-et-densite-osseuse.md) pour les traitements à preuve de fractures.
@@ -58,6 +59,8 @@ Aucune fiche produit à ce jour.
 Voir aussi : [vitamine D](vitamine-d.md), [magnésium](magnesium.md), [ostéoporose et densité osseuse](../conditions/osteoporose-et-densite-osseuse.md).
 
 ## Sources
+- PMID 23525894 — Knapen MH et al., *Osteoporos Int* 2013 (MK-7 sur 3 ans, perte osseuse, femmes ménopausées). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 19937427 — Emaus N et al., *Osteoporos Int* 2010 (vitamine K2 et perte osseuse, ménopause précoce, ECR). Titre et auteurs vérifiés le 2026-11-20.
 1. Ma ML et al. *Front Public Health* 2022 — PMID 36033779 — [DOI](https://doi.org/10.3389/fpubh.2022.979649)
 2. Cockayne S et al. *Arch Intern Med* 2006 — PMID 16801507 — [DOI](https://doi.org/10.1001/archinte.166.12.1256)
 3. Vlasschaert C et al. *Nutrients* 2020 — PMID 32977548 — [DOI](https://doi.org/10.3390/nu12102909)
