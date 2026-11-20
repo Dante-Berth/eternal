@@ -5,7 +5,7 @@ famille: complement
 cibles: [sante-mentale, muscle-os]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-20
 sources_verifiees: partielle
 ---
 # Magnésium
@@ -33,13 +33,13 @@ Cofacteur d'enzymes impliquées dans l'énergie, la contraction musculaire et l'
 | Anxiété | [B] revue systématique de 15 études (7 sur l'anxiété) : amélioration dans 5 études d'anxiété sur 7, mais données hétérogènes, petits effectifs, certaines formulations avec d'autres actifs (PMID 38817505) |
 | Stress, fatigue | ECR chez des patients avec fibromyalgie, magnésium 100 mg/j pendant 1 mois : stress non différent globalement (DASS-42 21,8 contre 21,6 ; p=0,93), réduit seulement dans le sous-groupe au stress léger à modéré (PMID 35631229) [B, ECR, résultat de sous-groupe] |
 | Migraine (prévention) | [A, contradictoire] : les méta-analyses divergent, voir [migraine-prevention](../conditions/migraine-prevention.md) |
-| Prévention de la carence chez le sportif | recommandation « besoins +10-20 % » avancée par les auteurs de PMID 38970118 à partir de 4 études sur les courbatures ; le résumé ne dit pas comment ce besoin a été mesuré [?] |
+| Prévention de la carence chez le sportif | conclusion des auteurs de PMID 38970118 (revue systématique de 4 études sur les courbatures) : besoin « 10-20 % plus élevé » chez les sportifs intensifs, prise en capsules 2 h avant l'effort. Le résumé ne dit pas comment ce besoin a été mesuré : [B, revue de 4 études, méthode du +10-20 % non vérifiée] |
 
 ## Concentrations étudiées vs concentrations vendues
 - BP : 82-637 mg/j de magnésium élémentaire, médiane 365 mg/j (PMID 41000008).
 - Insomnie : 320 à 729 mg/j de magnésium élémentaire, en 2 à 3 prises, sous forme d'oxyde ou de citrate (texte intégral de PMID 33865376, PMC8053283) ; les auteurs jugent plausible < 1 g/j d'élémentaire.
 - Repères officiels : valeur nutritionnelle de référence (étiquetage) 375 mg/j (règlement (UE) n° 1169/2011, annexe XIII, partie A point 1, lu sur la copie legislation.gov.uk du texte de l'UE, copie non officielle, consulté le 2026-11-11) ; limite supérieure de sécurité 250 mg/j de magnésium apporté par des compléments ou l'enrichissement, pas par l'alimentation (ANSES, avis saisine n° 2023-SA-0165 du 2024-07-31, consulté le 2026-10-06) ; dose journalière maximale proposée dans les compléments pour l'adulte : 360 mg (projet d'arrêté, même avis), au-dessus de la limite de 250 mg, avec une comparaison jugée impossible faute de données par l'ANSES. Lecture : les doses des ECR (médiane 365 mg) dépassent la limite de sécurité de 250 mg qui concerne les sels dissociables (chiffre ANSES).
-- Formes : une revue d'ECR chez l'adulte sain classe le citrate et le chlorure de magnésium comme bien biodisponibles et l'oxyde comme peu biodisponible (faible solubilité) [B, revue] (PMID 40931546). L'EFSA juge le citrate malate biodisponible mais sans pouvoir établir son niveau par rapport aux autres sources (PMID 32625777), et le L-thréonate biodisponible (nouvel aliment, hors femmes enceintes ou allaitantes) (PMID 38481468). Bisglycinate : aucune comparaison de biodisponibilité trouvée (PubMed, 2026-11-11) [?].
+- Formes : une revue d'ECR chez l'adulte sain classe le citrate et le chlorure de magnésium comme bien biodisponibles et l'oxyde comme peu biodisponible (faible solubilité) [B, revue] (PMID 40931546). L'EFSA juge le citrate malate biodisponible mais sans pouvoir établir son niveau par rapport aux autres sources (PMID 32625777), et le L-thréonate biodisponible (nouvel aliment, hors femmes enceintes ou allaitantes) (PMID 38481468). Bisglycinate : un ECR croisé (40 adultes, financé par le fabricant d'une autre forme) ne montre aucune hausse significative du magnésium plasmatique 1, 4 ou 6 h après le bisglycinate, alors que l'oxyde et le citrate en font monter [B, ECR croisé n=40, mesure plasmatique à 6 h] (PMID 39770988). Un seul essai, sur une mesure courte : à ne pas étendre aux autres critères.
 
 ## Formes disponibles et statut
 - **Complément alimentaire** oral : statut ci-dessus ; les formes de magnésium autorisées en France relèvent de l'annexe II de l'arrêté du 9 mai 2006, dont le texte n'a pas pu être lu (Légifrance, 2026-11-11) [?].
@@ -51,14 +51,14 @@ Cofacteur d'enzymes impliquées dans l'énergie, la contraction musculaire et l'
 - **Insuffisance rénale** : contre-indication de l'insuffisance rénale sévère (clairance < 30 mL/min) dans le RCP de MAG 2 (BDPM, 2026-11-11). Cas rapporté : hypermagnésémie sévère (8,4 mg/dL, conscience altérée) chez un patient dialysé péritonéal sous 1 980 mg/j d'oxyde de magnésium laxatif, guérie après hémodialyse [B, cas clinique] (PMID 40351982) ; autre cas sévère après des sels d'Epsom (PMID 32389435). Avis médical.
 - **Lévothyroxine** : essai croisé de 15 sujets sains, 1 mg de lévothyroxine : l'aspartate de magnésium réduit l'ASC de la thyroxine de 12 % (rapport 0,88 ; 0,81-0,95), le citrate de 7 % (non significatif) ; les auteurs conseillent de séparer les prises [B, ECR croisé n=15] (PMID 41221788).
 - **Inhibiteurs de la pompe à protons, diurétiques** : médicaments qui contribuent à l'hypomagnésémie, selon une revue (PMID 41872423) ; effet inverse de l'interaction d'absorption.
-- **Tétracyclines** : le magnésium gêne l'absorption des tétracyclines, selon une revue narrative sans essai chez l'humain (PMID 31035385) [B, revue narrative]. **Quinolones, bisphosphonates** : aucune source trouvée pour le magnésium (PubMed, 2026-11-11) ; le RCP de MAG 2 mentionne « sans objet » pour les interactions (BDPM) [?]. Demander au pharmacien.
+- **Tétracyclines** : le magnésium gêne l'absorption des tétracyclines, selon une revue narrative sans essai chez l'humain (PMID 31035385) [B, revue narrative]. **Quinolones** : un antiacide magnésium-aluminium pris jusqu'à 4 h avant la ciprofloxacine réduit son absorption (biodisponibilité relative 15 % à 5-10 min, 23 % à 2 h, 70 % à 4 h) ; pris 2 h après, pas d'effet ; la ranitidine n'en a pas [B, 3 petites études croisées chez des volontaires sains] (PMID 2598571). Le RCP de MAG 2 mentionne « sans objet » pour les interactions (BDPM). **Bisphosphonates** : aucune étude d'interaction trouvée (PubMed, 2026-11-20) [?]. Demander au pharmacien.
 - Grossesse : le RCP de MAG 2 ne l'envisage que « si nécessaire » et déconseille l'allaitement (BDPM, 2026-11-11). Cochrane 2014 (10 ECR, 9 090 femmes) : pas de différence significative sur la mortalité périnatale (RR 1,10), les petits poids pour l'âge gestationnel (0,76) ni la pré-éclampsie (0,87) ; hausse possible de la mort néonatale avant sortie (RR 2,21 ; 1,02-4,75), imputée par les auteurs à un seul essai avec de nombreuses anomalies congénitales, et disparue après exclusion de ces décès [A] (PMID 24696187).
-- Dépassement de la limite de 250 mg : risque de troubles digestifs surtout ; l'EFSA rappelle la limite de 250 mg/j pour les compléments, l'eau et les aliments enrichis (PMID 32625777, 38481468) ; son fondement (diarrhée osmotique, avis du SCF de 2001) provient d'un résumé web, pas du texte d'origine (consulté le 2026-11-11) [?].
+- Dépassement de la limite de 250 mg : risque de troubles digestifs surtout ; l'EFSA rappelle la limite de 250 mg/j pour les compléments, l'eau et les aliments enrichis (PMID 32625777, 38481468) ; le fondement est l'avis du SCF de 2001 : effet critique la diarrhée osmotique, dose sans effet nocif observé 250 mg/j, facteur d'incertitude 1 ; réaffirmé par le BfR en 2017 (BfR, avis sur les teneurs maximales en magnésium, consulté le 2026-11-20 ; le texte du SCF 2001 n'a pas été lu).
 
 ## Mythes marketing démontés
 - **« Contre les crampes »** : [A] aucun effet net chez l'adulte âgé (PMID 32956536) ; seul résultat positif possible en grossesse, contradictoire.
 - **« Pour mieux dormir »** : [A, très faible certitude] petit signal chez l'âgé insomniaque (PMID 33865376) ; revue de 15 études plus larges : 5 études de sommeil sur 8 améliorées, conclusion limitée par l'hétérogénéité [B] (PMID 38817505). En polysomnographie objective à domicile (cohorte suisse, 1 561 à 3 887 personnes, utilisateurs contre non-utilisateurs), aucune différence significative des paramètres de sommeil, pourcentage de sommeil lent profond compris, n'a été trouvée [B, observationnel] (PMID 41697399). Les utilisateurs ont plus souvent des crampes nocturnes ou un syndrome des jambes sans repos [B] (même étude).
-- **« Meilleure absorption de la forme X »** : seul l'oxyde ressort comme peu biodisponible face au citrate et au chlorure [B] (PMID 40931546) ; aucun résumé lu ne démontre la supériorité du bisglycinate ou du thréonate.
+- **« Meilleure absorption de la forme X »** : seul l'oxyde ressort comme peu biodisponible face au citrate et au chlorure [B] (PMID 40931546) ; dans un ECR croisé (n=40) le bisglycinate n'augmente pas le magnésium plasmatique, contrairement à l'oxyde et au citrate (PMID 39770988, essai financé par un fabricant concurrent) ; aucun résumé lu ne démontre la supériorité du thréonate.
 - **Spécialité « contre les crampes »** : l'étiquetage BDPM de MAG 2 cite les crampes parmi les symptômes visés, alors que la Cochrane ne trouve aucun bénéfice utile chez l'adulte âgé (PMID 32956536).
 
 ## Produits notables
@@ -82,6 +82,9 @@ Fiches « examen » liées : [magnésémie et ionogramme](../biomarqueurs/biomar
 - PMID 38817505 — Rawji A et al., *Cureus* 2024 (magnésium, anxiété et sommeil). doi:10.7759/cureus.59317
 - PMID 41221788 — Attinger MC et al., *Clin Transl Sci* 2025 (lévothyroxine et magnésium). doi:10.1111/cts.70409
 - PMID 41697399 — Stadie N. et al., *Eur J Nutr* 2026 (magnésium, sommeil et crampes, cohorte CoLaus). doi:10.1007/s00394-026-03910-2
+- PMID 2598571 — Nix DE et al., *Clin Pharmacol Ther* 1989 (antiacide et ciprofloxacine).
+- PMID 39770988 — Pajuelo D et al., *Nutrients* 2024 (absorption du magnésium selon la forme ; financé par un fabricant). doi:10.3390/nu16244367
+- BfR, avis sur les teneurs maximales de magnésium dans les aliments et compléments (2017), consulté le 2026-11-20.
 - PMID 24696187 — Makrides M et al., *Cochrane Database Syst Rev* 2014 (grossesse). doi:10.1002/14651858.CD000937.pub2
 - PMID 40351982 — Torigoe K et al., *Cureus* 2025 (hypermagnésémie, dialyse péritonéale). doi:10.7759/cureus.81923
 - PMID 32389435 — Walker P et al., *J Emerg Med* 2020 (sels d'Epsom). doi:10.1016/j.jemermed.2020.04.023
