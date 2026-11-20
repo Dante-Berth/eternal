@@ -38,15 +38,15 @@ sources_verifiees: partielle
 ## Protocoles : débutant / intermédiaire / avancé
 - Débutant : examen ophtalmologique complet si antécédent familial, myopie forte ou plus de 50 ans ; ne pas se fier à une tonométrie seule.
 - Intermédiaire (glaucome diagnostiqué) : PIO cible fixée par l'ophtalmologiste, suivi par champ visuel et OCT ; discuter SLT versus collyres (PMID 30862377).
-- Avancé : chirurgie filtrante ou MIGS si échec ; non recherché ici [?].
-- Observance : non recherchée dans cette fiche [?] ; c'est pourtant la limite pratique des collyres.
+- Avancé : chirurgie filtrante ou MIGS si échec. Méta-analyse de 18 études (2 476 yeux) : la trabéculectomie baisse davantage la PIO (−2,0 mmHg de plus) ; les MIGS demandent moins de collyres après l'opération (−0,19 médicament en moyenne) [B, méta-analyse, schémas des essais non relus] (PMID 41689131).
+- Observance : un ECR a fait passer la prise des collyres à l'heure prévue de 62 % à 85 % des doses prescrites [B, ECR unique] (PMID 33892170) ; c'est la limite pratique des collyres.
 
 ## Erreurs fréquentes
 - Se croire sain parce que la PIO est « normale » (PMID 35608575).
 - Arrêter les collyres parce qu'on ne sent rien : la perte de champ est irréversible, la maladie ne fait pas mal.
 
 ## Mythes marketing démontés
-- « Compléments / ginkgo / myrtille pour le glaucome » : aucun essai relu ici, donc rien de démontré [?]. Non recherché spécifiquement (nicotinamide, cannabis, nitrate : non lus).
+- « Compléments / ginkgo / myrtille pour le glaucome » : ginkgo, série avant-après chez des patients à pression normale : champ visuel amélioré après traitement (MD 11,4 à 8,8 dB) ; un témoin n'est pas décrit dans le résumé lu, donc pas de preuve d'effet [B, avant-après] (PMID 12578781). Myrtille : aucun essai relu [?]. Non recherché spécifiquement (nicotinamide, cannabis, nitrate : non lus).
 - « Le yoga ou le sport soigne le glaucome » : l'exercice baisse la PIO sur quelques heures, durablement non démontré [B, faible] (PMID 39160282).
 
 ## Ce que peu de gens savent (sourcé uniquement)
@@ -60,6 +60,9 @@ Antécédent familial, myopie forte, diabète : examen régulier. Urgence imméd
 [Vue : DMLA et cataracte](vue-dmla-et-cataracte.md) · [Myopie de l'enfant](myopie-enfant-adolescent.md) (myopie = facteur de risque) · [Exercice physique](../actifs/exercice-physique.md) · [Tabac et alcool](tabac-et-alcool.md)
 
 ## Sources
+- PMID 41689131 — Chen KY et al., *Eur J Med Res* 2026 (trabéculectomie vs procédures micro-invasives, méta-analyse de 18 études). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 33892170 — Muir KW et al., *Ophthalmol Glaucoma* 2022 (observance des collyres, ECR). Titre et auteurs vérifiés le 2026-11-20.
+- PMID 12578781 — Quaranta L et al., *Ophthalmology* 2003 (extrait de ginkgo et champ visuel, pression normale). Titre et auteurs vérifiés le 2026-11-20.
 - PMID 12365904 — Heijl A et al., EMGT, *Arch Ophthalmol* 2002 (résumé relu).
 - PMID 25533656 — Garway-Heath DF et al., UKGTS, *Lancet* 2015 (résumé relu ; financement Pfizer).
 - PMID 30862377 — Gazzard G et al., LiGHT, *Lancet* 2019 (résumé relu).
