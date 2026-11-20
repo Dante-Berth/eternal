@@ -27,7 +27,10 @@ Fruit riche en ellagitanins (punicalagine), transformés par le microbiote intes
 | Lipides selon le métabotype | forte dose d'extrait : LDL -14,9 %, ApoB -12 %, LDL oxydé -24 % chez les UM-B seulement ; 49 participants (PMID 27879044) | [B, ECR croisé n=49, sous-groupe] |
 | PSA, cancer avancé | aucune différence de PSA ni de douleur vs placebo, 102 patients (PMID 24069070) | [B, nul] |
 | PSA, après traitement initial | doublement du PSA : 11,1 → 15,6 mois (placebo), 12,9 → 14,5 (extrait), 12,7 → 20,3 (jus) ; différences entre groupes non significatives (PMID 26169045) | [B, nul] |
-| Longévité, peau, mémoire, érection | non recherchés dans cette fiche [?] | [?] |
+| Mémoire | Jus de grenade, 12 mois, adultes d'âge moyen et âgés (98 et 102 complétants) : apprentissage visuel stabilisé, effet inter-groupes 0,45 (PMID 31711104) | [B, ECR unique] |
+| Érection | Pilote croisé (2 périodes de 4 semaines, 53 complétants) : pas de différence significative avec le placebo (P = 0,058) ; les auteurs suggèrent un essai plus grand (PMID 17568759) | [B, pilote] |
+| Poids corporel | Méta-analyse de 53 ECR (2 306 participants) : réduction faible du poids (SMD −0,14) avec les produits de grenade (PMID 40617711) | [A, effet faible] |
+| Longévité, peau | non recherchés dans cette fiche [?] | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
 - **Jus** : 500 mL puis 250 mL par jour dans l'essai prostate (PMID 24069070) ; effet sur la tension signalé aussi à moins de 240 mL/j, dans une méta-analyse qui n'explique pas l'écart (PMID 27888156).
@@ -55,6 +58,9 @@ Fiche d'aliment générique, aucun produit fiché.
 Voir aussi : [urolithine A](urolithine-a.md) · [alimentation : synthèse](alimentation.md) · [tension artérielle](../conditions/tension-arterielle.md) · [antioxydants alimentaires](antioxydants-alimentaires-et-absorption.md) · [dépistage du cancer de la prostate (PSA)](../conditions/depistage-cancer-prostate-psa.md).
 
 ## Sources
+- PMID 31711104 — Siddarth P et al., *Am J Clin Nutr* 2020 (jus de grenade et mémoire, ECR sur 12 mois). Titre et auteurs vérifiés sur PubMed le 2026-11-20. doi:10.1093/ajcn/nqz241
+- PMID 17568759 — Forest CP et al., *Int J Impot Res* 2007 (jus de grenade et érection, pilote croisé). Titre et auteurs vérifiés le 2026-11-20. doi:10.1038/sj.ijir.3901570
+- PMID 40617711 — Mohammadi S et al., *Nutr Metab Cardiovasc Dis* 2025 (méta-analyse de 53 ECR, grenade et facteurs cardiométaboliques). Titre et auteurs vérifiés le 2026-11-20. Seul le poids corporel a été lu dans le résumé.
 - PMID 27888156 — Sahebkar et al., *Pharmacol Res* 2017 (jus et tension, 8 ECR). doi:10.1016/j.phrs.2016.11.018
 - PMID 38410857 — Bahari et al., *Phytother Res* 2024 (22 ECR). doi:10.1002/ptr.8170
 - PMID 27879044 — González-Sarrías et al., *Mol Nutr Food Res* 2017 (métabotypes urolithine). doi:10.1002/mnfr.201600830

@@ -28,7 +28,8 @@ Le débat porte sur le cholestérol alimentaire. Les cohortes ne trouvent pas de
 | Diabète de type 2 (incidence) | +1 œuf/jour : cohortes américaines +14 % (7-20 %) ; méta-analyse RR 1,07 (0,99-1,15), États-Unis 1,18 (PMID 32453379) | [B, hétérogène par région] |
 | Diabétique ou prédiabétique, ECR | 140 personnes, 3 mois, 2 œufs/jour : lipides et glycémie inchangés, satiété accrue (PMID 25833969) | [B, ECR n=140] |
 | Mortalité | toutes causes RR 1,02 (0,94-1,11) ; cancer RR 1,20 (1,04-1,39) ; AVC 0,81 (0,64-1,02, NS) (PMID 35396834) | [B] |
-| Satiété, perte de poids, muscle | partiel (satiété dans l'ECR ci-dessus) ; reste non recherché [?] | [?] |
+| Muscle, après l'exercice | Chez de jeunes hommes, les œufs entiers stimulent davantage la synthèse protéique musculaire que les seuls blancs ; la leucine plasmatique est identique sur 300 min (PMID 28978542) | [B, étude chez de jeunes hommes] |
+| Satiété, perte de poids | satiété : partiel (ci-dessus) ; perte de poids : non recherché [?] | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
 - **Quantités** : la plupart des participants mangent de 1 à moins de 5 œufs par semaine dans les cohortes américaines (PMID 32132002) ; l'unité des méta-analyses est +1 œuf par jour ou par semaine (PMID 35396834) ; essai diabétique : 2 œufs/jour, 6 jours sur 7 (PMID 25833969).
@@ -53,6 +54,7 @@ Fiche d'aliment générique, aucun produit fiché.
 Voir aussi : [alimentation : synthèse](alimentation.md) · [lipides et ApoB](../conditions/apob-lipides-et-statines.md) · [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md) · [protéines](proteines.md).
 
 ## Sources
+- PMID 28978542 — van Vliet S et al., *Am J Clin Nutr* 2017 (œufs entiers vs blancs et synthèse protéique musculaire après exercice). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 32132002 — Drouin-Chartier et al., *BMJ* 2020 (maladie CV). doi:10.1136/bmj.m513
 - PMID 32635569 — Li et al., *Nutrients* 2020 (LDL, 17 ECR). doi:10.3390/nu12071995
 - PMID 31599222 — Mah et al., *Public Health Nutr* 2020 (revue parapluie). doi:10.1017/S1368980019002441
