@@ -28,7 +28,9 @@ Hypothèse : les flavanols augmentent la formation d'oxyde nitrique endothélial
 | Événements CV, extrait de cacao | COSMOS : CV total HR 0,90 (0,78-1,02), mortalité CV HR 0,73 (0,54-0,98) ; per-protocole HR 0,85 (0,72-0,99) ; pas de problème de sécurité (PMID 35294962) | [B, ECR unique, critère principal négatif] |
 | Cognition | TMT-A -4,51 s, TMT-B -13,1 s, fluence verbale +3,15 (PMID 42641106) ; adultes sains : temps de fonction exécutive réduit, 7 essais, hétérogénéité (PMID 37211619) | [A, fragile] |
 | Mortalité, cohortes | ATBC : HR 0,88-0,91 selon la catégorie vs la plus basse, mortalité CV -13 %, cancer -12 % ; méta-analyse (908 390 personnes) : risque CV par 5 g/j RR 0,98 (PMID 35460393) | [B] |
-| Photoprotection de la peau, LDL, humeur | essais contradictoires ou non lus dans cette fiche [?] (voir [alimentation et peau](alimentation-peau.md)) | [?] |
+| Photoprotection de la peau | ECR parallèle (74 analysés) : pas de protection supplémentaire contre l'érythème UV par un chocolat riche en flavanols vs pauvre, à 12 semaines (PMID 24970388) [B, ECR unique n=74] ; un chocolat riche en flavanols améliore un peu la peau dans d'autres essais, non relus ici (voir [alimentation et peau](alimentation-peau.md)) | [B] photoprotection non confirmée |
+| LDL, cholestérol total | méta-analyse de 31 ECR (1 986 participants) : LDL −9,47 mg/dL (IC −13,75 à −5,20), cholestérol total −8,35 mg/dL (−14,01 à −2,69) (PMID 38931273) | [A] |
+| Humeur | Chocolat noir 85 % (30 g/j, 3 semaines, 48 adultes en trois bras) : affect négatif en baisse vs témoin, pas avec le 70 % (PMID 34530112) ; 30 jours de polyphénols de cacao, 72 participants : calme et sérénité accrus à forte dose vs placebo, cognition inchangée (PMID 23364814) | [B, ECR unique] |
 
 ## Concentrations étudiées vs concentrations vendues
 - **Cochrane** : 30 à 1 218 mg de flavanols (moyenne 670 mg) dans 1,4 à 105 g de produits du cacao par jour (PMID 28439881). **Méta-analyse 2026** : 10,6 à 1 680 mg/j (PMID 42679502). **COSMOS** : 500 mg de flavanols dont 80 mg d'épicatéchine en extrait standardisé (PMID 35294962). **Cognition** : effet plus net à ≥ 500 mg/j et ≥ 8 semaines (PMID 42641106).
@@ -40,7 +42,7 @@ Hypothèse : les flavanols augmentent la formation d'oxyde nitrique endothélial
 
 ## Sécurité, interactions, incompatibilités
 - **Métaux lourds** : sur 72 produits cacaotés américains (2014-2022), 43 % dépassaient la limite californienne (Prop 65) pour le plomb et 35 % pour le cadmium, 0 % pour l'arsenic ; médianes sous les limites, avec des valeurs aberrantes ; **les produits « bio » étaient plus souvent plus riches en plomb et cadmium** ; plusieurs portions par jour cumulées à d'autres sources peuvent dépasser les limites [B, une série de produits américains] (PMID 39144282). Données sur le marché français : non recherchées [?].
-- **Sucre, calories, graisses saturées** : l'effet du chocolat à 70-85 % vs 50 % sur le poids ou la glycémie : non recherché [?].
+- **Poids et glycémie** : méta-analyse de 35 ECR de cacao ou chocolat noir : pas d'effet sur le poids (−0,11 kg, IC −0,26 à 0,05), l'IMC ni le tour de taille ; réduction de la glycémie à jeun (−4,9 mg/dL, IC −8,3 à −1,5) et de la PA dans la méta-analyse de 31 ECR (SBP −2,5 mmHg, DBP −1,6 mmHg) (PMID 29553824 ; PMID 38931273) [A, hétérogène]. Une analyse en sous-groupe suggère une baisse de poids à ≥ 30 g/j pendant 4-8 semaines : hypothèse, pas un résultat principal. Pour 70-85 % vs 50 % : non comparé dans ces essais [?].
 - **Théobromine, caféine, sommeil, anxiété** : teneurs non extraites ; voir [caféine](cafeine.md) [?].
 - **Oxalates** : le chocolat figure parmi les aliments riches en oxalate dans le dosage de 1980 (PMID 7410821). Interactions médicamenteuses : non recherchées [?]. Effets indésirables du cacao dans la Cochrane : troubles digestifs et nausées chez 1 % des participants sous cacao vs 0,4 % sous contrôle [A] (PMID 28439881).
 
@@ -57,6 +59,11 @@ Fiche d'aliment générique, aucun produit fiché.
 Voir aussi : [alimentation : synthèse](alimentation.md) · [alimentation et cerveau](alimentation-cerveau.md) · [tension artérielle](../conditions/tension-arterielle.md) · [thé et santé](the-et-sante.md) · [caféine](cafeine.md).
 
 ## Sources
+- PMID 34530112 — Shin JH et al., *J Nutr Biochem* 2022 (chocolat noir 85 %, humeur et microbiote, ECR). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 23364814 — Pase MP et al., *J Psychopharmacol* 2013 (polyphénols du cacao, humeur, ECR). Titre et auteurs vérifiés le 2026-11-20. doi:10.1177/0269881112473791
+- PMID 24970388 — Mogollon JA et al., *Nutr J* 2014 (flavanols du chocolat et photoprotection, ECR). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 38931273 — Arisi TOP et al., *Nutrients* 2024 (méta-analyse de 31 ECR, cacao et marqueurs cardiométaboliques). Titre et auteurs vérifiés le 2026-11-20.
+- PMID 29553824 — Kord-Varkaneh H et al., *Crit Rev Food Sci Nutr* 2019 (méta-analyse de 35 ECR, cacao et poids). Titre et auteurs vérifiés le 2026-11-20.
 - PMID 12944955 — Serafini M. et al., *Nature* 2003 (lettre, sans résumé). doi:10.1038/4241013a
 - PMID 20222713 — Urpi-Sarda M. et al., *J Agric Food Chem* 2010 (lait et métabolites du cacao). doi:10.1021/jf904440h
 - PMID 31247980 — Gómez-Juaristi M. et al., *Nutrients* 2019 (biodisponibilité des flavanols). doi:10.3390/nu11071441
