@@ -31,7 +31,8 @@ sources_verifiees: partielle
 | Force avec musculation | 3 ECR poolables (n = 161) : 1RM développé couché SMD 0,60, membres inférieurs 0,52 ; pas d'effet sur la masse grasse ; avec la correction de Hartung-Knapp, les deux résultats de force ne sont plus significatifs et chacun dépend d'un seul essai ; certitude faible (PMID 42738987) | [A, faible certitude] |
 | Performance physique (13 études) | méta-analyse bayésienne favorable, sans taille d'effet chiffrée dans le résumé (PMID 33670194) | [A, résumé peu informatif] |
 | Testostérone (homme) | revue de 32 ECR sur les plantes : ashwagandha et fenugrec associés à une hausse ; 6 études sur 32 à faible risque de biais ; surtout des hommes jeunes (PMID 33150931). ECR croisé, 43-57 hommes de 40-70 ans en surpoids : testostérone salivaire +14,7 %, DHEA-S +18 %, mais **pas de différence** sur la fatigue, la vigueur ou les symptômes du vieillissement masculin (PMID 30854916) | [B] |
-| Cognition, longévité | non revu en détail ; aucune donnée de longévité humaine | [?] |
+| Cognition | Méta-analyse de 20 études (1 249 participants) : mémoire SMD 0,52 (IC 0,27–0,78), attention et vitesse de traitement SMD 0,29 (0,07–0,51) ; fonction exécutive SMD −0,42 (−0,70 à −0,13), sens de cotation à vérifier dans le texte intégral (PMID 42199854) | [A, design des études non relu] |
+| Longévité | aucune donnée de longévité humaine | [?] |
 
 Financement : de nombreux ECR testent des extraits de marque (KSM-66, Sensoril, Shoden, Witholytin) ; la part des essais financés par les fabricants n'est pas chiffrée dans les résumés lus [?].
 
@@ -66,6 +67,7 @@ Aucune fiche produit pour l'instant. Avant tout achat : vérifier la partie de p
 Voir aussi : [Stress chronique et cortisol](../conditions/stress-chronique-et-cortisol.md) · [Anxiété](../conditions/anxiete.md).
 
 ## Sources
+- PMID 42199854 — Zhu X et al., *Front Pharmacol* 2026 (ashwagandha, cognition et fonction physique, revue systématique et méta-analyse de 20 études). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 36017529 — Akhgarjand C et al., *Phytother Res* 2022. doi:10.1002/ptr.7598 (résumé relu).
 - PMID 41644067 — Alsanie SA et al., *Complement Ther Med* 2026. doi:10.1016/j.ctim.2026.103325 (résumé relu).
 - PMID 41140145 — Marchi M et al., *BJPsych Open* 2025. doi:10.1192/bjo.2025.10885 (résumé relu).
