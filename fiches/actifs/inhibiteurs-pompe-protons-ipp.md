@@ -22,7 +22,7 @@ Blocage irréversible de la pompe H+/K+-ATPase des cellules pariétales gastriqu
 ## Preuves par indication
 | Question | Résultat | Tag |
 |---|---|---|
-| RGO, œsophagite : efficacité | non recherchée dans cette fiche | [?] |
+| RGO, œsophagite : efficacité | Réseau de 39 ECR (cicatrisation de l'œsophagite érosive à 8 semaines) : ésoméprazole 40 mg et vonoprazan 20 mg font mieux que rabéprazole 20 mg et oméprazole 20 mg, différence de risque 0,05 à 0,11 (certitude modérée) (PMID 41768276) | [A] |
 | Protection digestive sous aspirine/rivaroxaban (patients cardiovasculaires stables) | pas de baisse significative des événements digestifs hauts (HR 0,88 ; IC95 % 0,67-1,15) ; baisse des saignements de lésions gastroduodénales (HR 0,52 ; 0,28-0,94), mais nombre de sujets à traiter 982 (PMID 31054846) | [B, ECR unique n=17 598] |
 | Barrett | pas un traitement d'ablation : classés parmi les moins efficaces pour l'ablation dans une méta-analyse en réseau (voir [cancer-oesophage-barrett](../conditions/cancer-oesophage-barrett.md)) ; l'effet d'un IPP sur la progression du Barrett n'a pas été recherché ici | [?] |
 
@@ -39,8 +39,8 @@ Synthèse : umbrella review de 42 méta-analyses, majoritairement observationnel
 | Polypes des glandes fundiques | OR 2,46 (1,42-4,27) (PMID 34114655) | [A, faible certitude, observationnel] |
 | Cancers non gastriques, maladies neurologiques | aucune association retenue ; données cardiovasculaires contradictoires (PMID 34114655) | [A, contradictoire] |
 | Démence | umbrella review de 11 méta-analyses : la majorité ne retrouve pas de lien, une seule méta-analyse de haute confiance en trouve un, preuve de faible certitude, causalité jugée peu probable (PMID 41087608). Méta-analyse 2026 de 23 études : HR 1,18 (1,02-1,37), non différent des anti-H2 (HR 1,04 ; 0,89-1,20), dépendant du choix du comparateur et du traitement des biais temporels (PMID 42951866). L'ECR de 3 ans suivait la démence comme critère de sécurité sans excès (PMID 31152740) | [A, contradictoire] |
-| Hypomagnésémie | cas cliniques décrits (ex. crise convulsive, QT long, hypocalcémie après 8 ans d'oméprazole, corrigée seulement à l'arrêt) (PMID 42969997) ; fréquence et seuil de risque : non quantifiés ici | [B, cas clinique] ; fréquence [?] |
-| Carence en B12 | lien fréquemment décrit (voir [vitamine-b12-et-folates](vitamine-b12-et-folates.md) et le [biomarqueur](../biomarqueurs/biomarqueur-vitamine-b12-folates.md)) ; chiffre vérifié sur une méta-analyse : non retrouvé ici | [?] |
+| Hypomagnésémie | cas cliniques décrits (ex. crise convulsive, QT long, hypocalcémie après 8 ans d'oméprazole, corrigée seulement à l'arrêt) (PMID 42969997) ; méta-analyse de 14 études : RR 1,44 (IC 1,13–1,76), hétérogénéité forte (I² 85 %) (PMID 30921222) ; seuil de risque : non établi [?] | [B, cas clinique et observationnel] |
+| Carence en B12 | méta-analyse de 25 études : carence en B12 plus fréquente chez les utilisateurs d'IPP, OR 1,42 (IC 1,16–1,73) ; la plupart des études ne trouvent pas de différence de B12 sérique moyenne (PMID 37060552) ; voir [vitamine-b12-et-folates](vitamine-b12-et-folates.md) et le [biomarqueur](../biomarqueurs/biomarqueur-vitamine-b12-folates.md) | [B, observationnel] |
 | Carence en fer | mécanisme plausible (acidité nécessaire à l'absorption du fer non héminique) ; série de 50 patients carencés sous oméprazole : réponse au sulfate ferreux souvent insuffisante (hémoglobine normale chez 16 %), sans groupe témoin ; un autre travail, avec un autre sel de fer, ne trouve pas d'effet (voir [fer-et-ferritine](fer-et-ferritine.md), PMID 21150767, 35821366) | [B, faible] |
 
 Lecture : les chiffres de fractures, d'infections et de cancer gastrique viennent de comparaisons entre utilisateurs et non-utilisateurs, qui diffèrent par l'âge, les comorbidités et l'indication. Un RR de 1,2 est compatible avec un simple marqueur de fragilité.
@@ -75,6 +75,9 @@ Dose de l'ECR de sécurité : pantoprazole 40 mg/jour (PMID 31152740). Doses d'A
 Aucune fiche produit (médicaments génériques et spécialités : pas de classement prix/preuve dans ce dépôt).
 
 ## Sources
+- PMID 41768276 — Al Hayek M et al., *EClinicalMedicine* 2026 (P-CAB et IPP pour l'œsophagite érosive, réseau de 39 ECR). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
+- PMID 30921222 — Liao S et al., *Medicine (Baltimore)* 2019 (IPP et hypomagnésémie, méta-analyse de 14 études). Titre et auteurs vérifiés le 2026-11-20.
+- PMID 37060552 — Choudhury A et al., *Expert Rev Gastroenterol Hepatol* 2023 (IPP et carence en vitamine B12, méta-analyse de 25 études). Titre et auteurs vérifiés le 2026-11-20.
 - PMID 34114655 — Salvo EM et al., Aliment Pharmacol Ther 2021 : umbrella review de 42 méta-analyses sur la sécurité des IPP.
 - PMID 31152740 — Moayyedi P et al., Gastroenterology 2019 : sécurité du pantoprazole dans l'essai COMPASS (n=17 598) ; essai cofinancé par Bayer.
 - PMID 31054846 — Moayyedi P et al., Gastroenterology 2019 : pantoprazole et événements gastroduodénaux sous rivaroxaban/aspirine (COMPASS) ; co-auteurs Bayer.
