@@ -105,3 +105,6 @@ Café et thé : voir [caféine](../../fiches/actifs/cafeine.md) et [thé et sant
 - [Types d'exercice : comparaison directe sur mémoire et fonctions exécutives](../../fiches/actifs/comparaison-types-exercice-memoire-fonctions-executives.md)
 - [Équilibre, mobilité et prévention des chutes](../../fiches/actifs/equilibre-mobilite-et-prevention-chutes.md)
 - [Myokines](../../fiches/actifs/myokines.md)
+
+## Environnement
+- [Pollution de l'air (PM2.5) et purificateurs HEPA](../../fiches/actifs/pollution-de-l-air-et-purificateurs.md)

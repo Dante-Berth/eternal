@@ -29,7 +29,7 @@ Non développés : les essais ci-dessous testent des interventions, pas des méc
 
 - Les gains des essais multidomaines sont **petits** (centièmes d'écart-type par an) et mesurés sur un score, pas sur le diagnostic de démence ; la pertinence clinique reste à démontrer (les auteurs de US POINTER le disent) [B].
 - Hypoacousie, activité physique, tension : leur place dans la liste de la Commission repose sur des cohortes ; les essais randomisés cités ne confirment pas tous l'effet sur la démence.
-- Autres facteurs de la Commission (tabac, alcool, dépression, isolement, pollution, LDL, vision, traumatismes, diabète, obésité, éducation) : liste non vérifiée contre un résumé [?]. Tabac et alcool : voir [tabac et alcool](tabac-et-alcool.md).
+- Autres facteurs de la Commission (tabac, alcool, dépression, isolement, pollution, LDL, vision, traumatismes, diabète, obésité, éducation) : pollution : méta-analyse HR 1,08 pour Alzheimer par hausse de PM2.5, association seulement [B] (PMID 35864632, voir [pollution de l'air](../actifs/pollution-de-l-air-et-purificateurs.md)) ; autres facteurs de la liste non vérifiés contre un résumé [?]. Tabac et alcool : voir [tabac et alcool](tabac-et-alcool.md).
 
 ## Protocoles : débutant / intermédiaire / avancé
 - Débutant : contrôler la tension, activité physique, arrêt du tabac, alcool limité.
@@ -60,5 +60,6 @@ Troubles mémoire gênants, désorientation, changement de comportement ; hypert
 - PMID 40720610 — Baker LD et al., *JAMA* 2025 (US POINTER).
 - PMID 30688979 — SPRINT MIND Investigators, *JAMA* 2019.
 - PMID 37478886 — Lin FR et al., *Lancet* 2023 (ACHIEVE).
+- PMID 35864632 — Dhiman V. et al., *Neurol India* 2022, méta-analyse pollution et démence. doi:10.4103/0028-3886.349654
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
