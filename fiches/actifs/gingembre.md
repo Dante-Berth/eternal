@@ -27,6 +27,7 @@ Non établi par les résumés lus. Les composés phénoliques (gingérols, shoga
 | Nausées postopératoires | 10 ECR (918 patients) : sévérité réduite (SMD −0,247 ; IC −0,455 à −0,040) ; incidence et recours aux antiémétiques non significatifs | [A] (PMID 30466995) |
 | Arthrose du genou, voie orale | 4 études poolées : douleur −7,88 mm (IC −11,92 à −3,85), fonction non significative ; conclusion des auteurs : preuves insuffisantes | [A, qualité faible] (PMID 32214292) |
 | Arthrose, toutes localisations, voie orale | 5 ECR (593 patients) : douleur SMD −0,30 (IC −0,50 à −0,09), incapacité −0,22 ; abandons plus de deux fois plus fréquents que sous placebo (RR 2,33 ; IC 1,04 à 5,22) | [A, certitude modérée] (PMID 25300574) |
+| Dysménorrhée primaire | 12 études poolées : douleur SMD −1,13 (IC −1,59 à −0,68), I² 81 % ; pas de différence avec les AINS | [A, forte hétérogénéité] (PMID 38770631, voir [Dysménorrhée primaire](../conditions/dysmenorrhee-primaire.md)) |
 | Diabète de type 2 | 5 études, 1,2 à 2 g/j, 4 à 12 semaines : aucun effet significatif sur la glycémie à jeun ou l'HbA1c (2 études individuelles positives sur la glycémie) | [A, 5 ECR] (PMID 39053695) |
 
 ## Concentrations étudiées vs concentrations vendues
@@ -58,6 +59,6 @@ Aucune fiche produit.
 - PMID 25300574 — Bartels E.M. et al., *Osteoarthritis Cartilage* 2015. doi:10.1016/j.joca.2014.09.024
 - PMID 39053695 — Schumacher J.C. et al., *Clin Nutr ESPEN* 2024. doi:10.1016/j.clnesp.2024.07.011
 - PMID 23437345 — Miao Y. et al., *PLoS One* 2013 (6-gingérol). doi:10.1371/journal.pone.0057226
-- PMID 29267793 — Hou C. et al., *An Acad Bras Cienc* 2017. doi:10.1590/0001-3765201720170354
+- PMID 29267793 — Hou C. et al., *An Acad Bras Cienc* 2017. doi:10.1590/0001-3765201720170354- PMID 38770631 — Moshfeghinia R. et al., *J Integr Complement Med* 2024. doi:10.1089/jicm.2023.0799
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

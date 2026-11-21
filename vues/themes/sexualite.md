@@ -11,6 +11,7 @@ Dossier ouvert le 2026-10-08 ; premières fiches seulement. Hors périmètre ici
 - [Biomarqueur : testostérone, SHBG, testostérone libre calculée](../../fiches/biomarqueurs/biomarqueur-testosterone-shbg.md)
 - [Biomarqueur : bilan hormonal de la femme](../../fiches/biomarqueurs/biomarqueur-bilan-hormonal-femme.md)
 - [SOPK (syndrome des ovaires polykystiques)](../../fiches/conditions/sopk-syndrome-ovaires-polykystiques.md)
+- [Dysménorrhée primaire](../../fiches/conditions/dysmenorrhee-primaire.md)
 - [Trouble du désir sexuel hypoactif chez la femme](../../fiches/conditions/desir-sexuel-hypoactif-femme.md)
 - [Aménorrhée hypothalamique et déficit énergétique](../../fiches/conditions/amenorrhee-hypothalamique-et-deficit-energetique.md)
 
