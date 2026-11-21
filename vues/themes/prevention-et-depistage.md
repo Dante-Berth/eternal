@@ -5,6 +5,7 @@
 Périmètre : dépistages organisés, tabac, alcool, vaccins. Souvent les leviers anti-âge à la preuve la plus solide, et les plus mal couverts. Complète les [bilans biologiques](../../fiches/conditions/bilans-biologiques.md).
 
 ## Conditions
+- [Calculs rénaux : prévention de la récidive](../../fiches/conditions/calculs-renaux-prevention-recidive.md)
 - [Dépistage du cancer colorectal](../../fiches/conditions/depistage-cancer-colorectal.md)
 - [Dépistage du cancer de la prostate (PSA)](../../fiches/conditions/depistage-cancer-prostate-psa.md)
 - [Hyperplasie bénigne de la prostate (traitements, effet sur le PSA)](../../fiches/conditions/hyperplasie-benigne-prostate.md)

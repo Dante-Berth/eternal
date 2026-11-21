@@ -119,4 +119,6 @@ Voir aussi : [vitamine C topique](vitamine-c.md), [fer et ferritine](fer-et-ferr
 21. ANSES, avis saisine 2023-SA-0165 (31 juillet 2024), mise à jour de l'arrêté du 9 mai 2006, consulté le 2026-10-13 — [PDF](https://www.anses.fr/fr/system/files/NUT2023SA0165.pdf)
 - Relus le 2026-11-12 (résumés) : PMID 17921406 (Cosgrove MC, *Am J Clin Nutr* 2007) ; 41690651 (Badash A, *Clin Dermatol* 2026) ; 32162041 (Righi NC, *Eur J Nutr* 2020) ; 40506693 (Carr AC, *Basic Clin Pharmacol Toxicol* 2025) ; 39237620 (Purpura M, *Eur J Nutr* 2024) ; 39861409 (Calder PC, *Nutrients* 2025) ; 42925834 (Carr AC, Gupta S, *Nutr Res* 2026) ; 24492839 (Paulsen G, *J Physiol* 2014) ; 40584396 (Pereira AGA, *Rev Bras Ginecol Obstet* 2025). Réglementaire : Liste des interdictions AMA 2026 (PDF, consulté le 2026-11-12).
 
+Voir aussi : [calculs rénaux](../conditions/calculs-renaux-prevention-recidive.md) (risque de calculs chez l'homme à ≥ 1 000 mg/j, cohortes NHS et HPFS).
+
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
