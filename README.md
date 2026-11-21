@@ -3,7 +3,7 @@
 Fiches personnelles pour savoir ce qui marche vraiment pour mieux vieillir, et avec quel niveau de preuve. Règles : [CLAUDE.md](CLAUDE.md). Architecture et finalité (base de connaissances d'une application de suivi) : [architecture.md](architecture.md). Échelle de preuves, sources acceptées et définition d'une fiche terminée : [methodologie.md](methodologie.md).
 
 ## Ce qui marche vraiment
-Synthèse des fiches (détail, chiffres et références dans chacune) ; état au 2026-11-16.
+Synthèse des fiches (détail, chiffres et références dans chacune) ; état au 2026-11-21.
 - **Musculation** : meilleur levier sur la force chez les 60 ans et plus [A, forte hétérogénéité] → [Exercice physique](fiches/actifs/exercice-physique.md). Marche quotidienne et condition cardio-respiratoire : liées à la mortalité, mais en cohortes [B] (association, pas causalité prouvée).
 - **Protection solaire quotidienne** : seul essai long de prévention anti-âge, vieillissement cutané 24 % moindre [B, ECR unique n=903] → [Protection solaire](fiches/actifs/protection-solaire.md).
 - **Trétinoïne topique** : seul actif anti-photovieillissement avec plusieurs grands essais [A] ; gain modeste → [Rétinoïdes](fiches/actifs/retinoides.md).
@@ -14,8 +14,16 @@ Synthèse des fiches (détail, chiffres et références dans chacune) ; état au
 - **Acné légère à modérée** : adapalène + peroxyde de benzoyle en tête dans les réseaux de méta-analyses ; les monothérapies ne diffèrent pas entre elles [A, faible certitude] → [Peroxyde de benzoyle](fiches/actifs/peroxyde-de-benzoyle.md), [Epiduo](fiches/produits/epiduo-adapalene-peroxyde-0-1-2-5.md).
 - **Statines en prévention primaire** : mortalité toutes causes RR 0,92, gains absolus petits [A] → [Statines](fiches/actifs/statines.md).
 - **Protéines et sommeil** : voir [Protéines](fiches/actifs/proteines.md) et [Sommeil](fiches/actifs/sommeil.md).
+- **Lombalgie chronique** : l'exercice est le premier choix (douleur −15 points sur 100 vs aucun traitement, 249 essais) [A, certitude modérée] ; manipulations et yoga : effets petits ou de très faible certitude → [Lombalgie chronique](fiches/conditions/lombalgie-chronique.md).
+- **Syndrome des jambes sans repos** : bilan de fer (seuils de ferritine propres à cette maladie) et gabapentinoïdes ; les agonistes dopaminergiques ne sont plus de première intention (augmentation, 7 à 10 % par an) [A] → [Jambes sans repos](fiches/conditions/syndrome-jambes-sans-repos.md).
+- **Canal carpien** : l'infiltration de corticoïde bat le placebo à 3 mois (SMD −0,77) [A, certitude modérée] ; l'attelle n'a pas montré d'effet clinique important → [Canal carpien](fiches/conditions/syndrome-canal-carpien.md).
 
 ## Argent gaspillé
+- **Maca « booster de testostérone »** : aucune hausse hormonale dans les ECR chez l'homme sain ; effets sur la libido petits, essais courts [B] → [Maca](fiches/actifs/maca.md).
+- **Vitamine B6 à forte dose** : la limite de sécurité EFSA 2023 est de 12 mg/jour (neuropathie) ; un risque de cancer du poumon est associé à > 20 mg/j chez l'homme en cohorte [B] → [Vitamine B6](fiches/actifs/vitamine-b6.md).
+- **Gingembre « anti-chute », « anti-diabète »** : aucun essai humain sur les cheveux ; pas d'effet poolé sur glycémie et HbA1c [A] → [Gingembre](fiches/actifs/gingembre.md).
+- **Purificateur d'air « anti-infarctus »** : seule la pression systolique (−3 mmHg) est mesurée, sur 3 jours à 1 mois ; aucun essai sur les événements [B] → [Pollution de l'air](fiches/actifs/pollution-de-l-air-et-purificateurs.md).
+- **COVID long : compléments et oxygène hyperbare** : aucune preuve convaincante ; TCC en ligne et réadaptation ont une certitude modérée [A] → [COVID long](fiches/conditions/covid-long.md).
 - **Collagène oral pour la peau** : le petit effet disparaît dans les essais non financés par l'industrie et de bonne qualité [A] → [Collagène oral](fiches/actifs/collagene-oral.md).
 - **Vitamine D chez l'adulte non carencé** : ni fractures ni chutes évitées (81 ECR) [A] ; la correction d'une carence relève d'un dosage et d'un médecin → [Vitamine D](fiches/actifs/vitamine-d.md).
 - **Huile de romarin « = minoxidil »** : un seul essai contre minoxidil 2 % [B] ; minoxidil 5 % supérieur en méta-analyse en réseau [A, faible certitude] → [Romarin](fiches/actifs/romarin.md).
