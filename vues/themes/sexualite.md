@@ -17,6 +17,7 @@ Dossier ouvert le 2026-10-08 ; premières fiches seulement. Hors périmètre ici
 ## Actifs
 - [Flibansérine](../../fiches/actifs/flibanserine.md)
 - [Tadalafil](../../fiches/actifs/tadalafil.md)
+- [Maca (libido, érection, sperme)](../../fiches/actifs/maca.md)
 - [Testostérone (TRT)](../../fiches/actifs/testosterone.md)
 - [SARMs et stéroïdes anabolisants (prise de muscle, réduction des risques)](../../fiches/actifs/sarms-et-anabolisants.md)
 - [Brémélanotide (PT-141) et mélanotan](../../fiches/actifs/melanotan-et-bremelanotide.md)

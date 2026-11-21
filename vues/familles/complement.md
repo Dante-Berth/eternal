@@ -1,8 +1,8 @@
 # Famille : complement
 
-Complément alimentaire ou ingrédient de complément. 107 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Complément alimentaire ou ingrédient de complément. 108 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (81)
+## Actifs (82)
 
 - [5-HTP (5-hydroxytryptophane, Griffonia)](../../fiches/actifs/5-htp.md) [B] — sante-mentale
 - [Acide alpha-lipoïque (ALA)](../../fiches/actifs/acide-alpha-lipoique.md) [A] — coeur-metabolisme, longevite
@@ -50,6 +50,7 @@ Complément alimentaire ou ingrédient de complément. 107 fiches. Page génér�
 - [Lactoferrine (bovine)](../../fiches/actifs/lactoferrine.md) [A] — prevention, coeur-metabolisme
 - [Leucine, acides aminés essentiels (EAA) et BCAA](../../fiches/actifs/leucine-eaa-et-bcaa.md) [B] — muscle-os
 - [Lutéine et zéaxanthine](../../fiches/actifs/luteine-et-zeaxanthine.md) [B] — sens-bouche, prevention
+- [Maca (Lepidium meyenii)](../../fiches/actifs/maca.md) [B] — hormones-sexualite, sante-mentale
 - [Magnésium](../../fiches/actifs/magnesium.md) [A] — sante-mentale, muscle-os
 - [Millepertuis (Hypericum perforatum)](../../fiches/actifs/millepertuis.md) [A] — sante-mentale
 - [MSM (méthylsulfonylméthane)](../../fiches/actifs/msm.md) [B] — muscle-os
