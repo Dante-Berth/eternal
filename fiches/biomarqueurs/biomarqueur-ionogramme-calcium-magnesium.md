@@ -7,7 +7,7 @@ marqueurs: [sodium, potassium, chlore, bicarbonates, calcium, magnesium]
 unite: ""
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-11-11
+derniere_maj: 2026-11-21
 sources_verifiees: partielle
 ---
 # Biomarqueur : ionogramme sanguin (sodium, potassium, chlore, bicarbonates), calcémie et magnésémie
@@ -73,7 +73,7 @@ Ces associations sont observationnelles : elles montrent qu'un taux anormal sign
 
 ## Ce qui fait varier le résultat (leviers, médicaments, compléments, conditions de prélèvement)
 - **Rein** : DFG bas et albuminurie augmentent le risque d'hyperkaliémie > 5,5 mmol/L (PMID 29554312). Voir [prévention de la maladie rénale chronique](../conditions/prevention-maladie-renale-chronique.md).
-- **Médicaments** : la fiche [spironolactone](../actifs/spironolactone.md) est le cas typique d'actif qui expose à l'hyperkaliémie ; les diurétiques thiazidiques et les inhibiteurs du système rénine-angiotensine modifient sodium et potassium : effets bien connus en pratique mais non relus dans un résumé ici [?]. Dans le consortium CKD-PC, les courbes de risque restent semblables chez les utilisateurs d'inhibiteurs RAA (PMID 29554312).
+- **Médicaments** : la fiche [spironolactone](../actifs/spironolactone.md) est le cas typique d'actif qui expose à l'hyperkaliémie ; les diurétiques thiazidiques provoquent une hyponatrémie dans les cas publiés (102 articles) : âge moyen 75 ans, 79 % de femmes, délai moyen 19 jours après le début (IC 8 à 30), sodium moyen au plus bas 116 mmol/L, potassium 3,3 mmol/L ; un contrôle unique à 7 à 14 jours peut être insuffisant [B, série de cas poolée] (PMID 25139696). Effet des inhibiteurs du système rénine-angiotensine sur le potassium : non relu dans un résumé ici [?]. Dans le consortium CKD-PC, les courbes de risque restent semblables chez les utilisateurs d'inhibiteurs RAA (PMID 29554312).
 - **Compléments** : [magnésium](../actifs/magnesium.md) (la magnésémie sérique reflète mal le statut en magnésium [?]) ; [vitamine D](../actifs/vitamine-d.md) et calcium en excès peuvent élever la calcémie (non relu ici [?]) ; compléments « potassium » et substituts de sel : risque en cas de DFG bas (non relu ici [?]).
 - **Alimentation** : apports en potassium des régimes riches en végétaux ([DASH](../actifs/regime-dash.md)) ; le texte KDIGO (PMID 31706619) discute un virage de la restriction diététique vers des profils alimentaires végétaux associés à de meilleurs résultats, tout en notant le peu de données sur l'effet d'une modification alimentaire sur un potassium anormal.
 - **Prélèvement** : un tube hémolysé élève faussement le potassium ; L'hémolyse in vitro est la première cause de fausse hyperkaliémie : dans un service d'urgences (2 440 patients avec K ≥ 5,0 mmol/L et un dosage répété le jour même), 35 % des hyperkaliémies étaient factices et 69 % de celles-ci avaient une hémolyse initiale [B, étude rétrospective monocentrique] (PMID 39918159) ; sur des hémolysats de 14 volontaires, la hausse du potassium suit celle de l'indice d'hémolyse (r = 0,97) [D, in vitro, 14 volontaires] (PMID 40776419). Poing serré, garrot prolongé, délai avant centrifugation : sources non relues [?]. Un potassium isolé inattendu se répète avant d'agir.
@@ -130,5 +130,6 @@ Faiblesse musculaire marquée, crampes ou palpitations avec un potassium anormal
 - PMID 40776419 — Lefèvre CR et al., Hemokalc project. *Clin Chem Lab Med* 2025 (résumé relu).
 - PMID 25549843 — Gaggl M et al., Effect of oral alkali supplementation on progression of chronic kidney disease. *Curr Hypertens Rev* 2014. doi:10.2174/1573402111666141231123314 (revue narrative).
 - PMID 40455923 — Severe symptomatic hyponatremia in Europe: insights into current clinical practice. *Eur J Endocrinol* 2025 (résumé relu partiellement ; cité seulement pour la mention du risque de démyélinisation osmotique).
+- PMID 25139696 — Barber J. et al., *Br J Clin Pharmacol* 2015. doi:10.1111/bcp.12499
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
