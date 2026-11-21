@@ -36,7 +36,7 @@ sources_verifiees: partielle
 - Comportement, cours collectifs ; pas de statut réglementaire.
 
 ## Sécurité, interactions, incompatibilités
-- Plus d'événements indésirables que l'absence d'exercice dans la lombalgie, comparable aux autres exercices (PMID 36398843) [A]. Pas de blessure plus fréquente dans les 3 ECR sur l'anxiété (PMID 29697885) [B].
+- Plus d'événements indésirables que l'absence d'exercice dans la lombalgie, comparable aux autres exercices (PMID 36398843) [A]. Voir [lombalgie chronique](../conditions/lombalgie-chronique.md). Pas de blessure plus fréquente dans les 3 ECR sur l'anxiété (PMID 29697885) [B].
 
 ## Mythes marketing démontés
 - « Le yoga remplace le sport » : la revue parapluie récente donne l'avantage à l'aérobie et au tai-chi sur les paramètres cardiométaboliques (PMID 41762472).

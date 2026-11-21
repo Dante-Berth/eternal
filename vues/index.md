@@ -2,15 +2,15 @@
 
 Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-512 fiches dans `fiches/` : 104 conditions, 39 biomarqueurs, 289 actifs, 60 produits, 9 actes, 11 protocoles.
+513 fiches dans `fiches/` : 105 conditions, 39 biomarqueurs, 289 actifs, 60 produits, 9 actes, 11 protocoles.
 
 ## Par cible (système du corps)
 
 - [cheveux](cibles/cheveux.md) — cheveux et cuir chevelu (44)
 - [peau](cibles/peau.md) — peau (67)
 - [cerveau](cibles/cerveau.md) — cognition, neurologie (88)
-- [sante-mentale](cibles/sante-mentale.md) — stress, anxiété, humeur, sommeil psychique (47)
-- [muscle-os](cibles/muscle-os.md) — muscle, os, articulations, récupération (140)
+- [sante-mentale](cibles/sante-mentale.md) — stress, anxiété, humeur, sommeil psychique (48)
+- [muscle-os](cibles/muscle-os.md) — muscle, os, articulations, récupération (141)
 - [coeur-metabolisme](cibles/coeur-metabolisme.md) — cœur, vaisseaux, lipides, glycémie, poids, foie, rein (169)
 - [hormones-sexualite](cibles/hormones-sexualite.md) — hormones, sexualité, fertilité (31)
 - [sens-bouche](cibles/sens-bouche.md) — vue, audition, dents (16)
