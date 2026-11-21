@@ -34,6 +34,8 @@ Le sommeil profond est le stade N3 (ondes lentes) de la polysomnographie. Il dim
 - Alcool : il augmente la puissance delta mais aussi l'activité alpha, ce qui fragmente le sommeil (PMID 25597245).
 
 ## Preuves par levier
+Chaleur, froid, literie et torpeur : fiche dédiée [thermorégulation du sommeil](thermoregulation-du-sommeil.md).
+
 | Levier | Effet sur le N3 | Preuve |
 |---|---|---|
 | Exercice régulier (≥ 4 séances/semaine) | +2,2 min (IC 0,4 à 4,0) chez les troubles du sommeil | [A, effet petit] (PMID 40675043) |
