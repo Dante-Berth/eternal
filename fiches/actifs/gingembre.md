@@ -59,6 +59,7 @@ Aucune fiche produit.
 - PMID 25300574 — Bartels E.M. et al., *Osteoarthritis Cartilage* 2015. doi:10.1016/j.joca.2014.09.024
 - PMID 39053695 — Schumacher J.C. et al., *Clin Nutr ESPEN* 2024. doi:10.1016/j.clnesp.2024.07.011
 - PMID 23437345 — Miao Y. et al., *PLoS One* 2013 (6-gingérol). doi:10.1371/journal.pone.0057226
-- PMID 29267793 — Hou C. et al., *An Acad Bras Cienc* 2017. doi:10.1590/0001-3765201720170354- PMID 38770631 — Moshfeghinia R. et al., *J Integr Complement Med* 2024. doi:10.1089/jicm.2023.0799
+- PMID 29267793 — Hou C. et al., *An Acad Bras Cienc* 2017. doi:10.1590/0001-3765201720170354
+- PMID 38770631 — Moshfeghinia R. et al., *J Integr Complement Med* 2024. doi:10.1089/jicm.2023.0799
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
