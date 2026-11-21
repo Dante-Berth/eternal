@@ -2,7 +2,7 @@
 
 Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-523 fiches dans `fiches/` : 113 conditions, 39 biomarqueurs, 291 actifs, 60 produits, 9 actes, 11 protocoles.
+524 fiches dans `fiches/` : 114 conditions, 39 biomarqueurs, 291 actifs, 60 produits, 9 actes, 11 protocoles.
 
 ## Par cible (système du corps)
 
@@ -14,7 +14,7 @@ Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pa
 - [coeur-metabolisme](cibles/coeur-metabolisme.md) — cœur, vaisseaux, lipides, glycémie, poids, foie, rein (172)
 - [hormones-sexualite](cibles/hormones-sexualite.md) — hormones, sexualité, fertilité (33)
 - [sens-bouche](cibles/sens-bouche.md) — vue, audition, dents (16)
-- [prevention](cibles/prevention.md) — dépistage, vaccins, cancers, risques (180)
+- [prevention](cibles/prevention.md) — dépistage, vaccins, cancers, risques (181)
 - [longevite](cibles/longevite.md) — vieillissement en général, molécules « anti-âge » (131)
 
 ## Par famille (actifs et produits)

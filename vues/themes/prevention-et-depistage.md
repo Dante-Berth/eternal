@@ -8,6 +8,7 @@ Périmètre : dépistages organisés, tabac, alcool, vaccins. Souvent les levier
 - [Calculs rénaux : prévention de la récidive](../../fiches/conditions/calculs-renaux-prevention-recidive.md)
 - [Reflux gastro-œsophagien](../../fiches/conditions/reflux-gastro-oesophagien.md)
 - [COVID long : ce qui a un effet démontré](../../fiches/conditions/covid-long.md)
+- [Rhinite allergique](../../fiches/conditions/rhinite-allergique.md)
 - [Dépistage du cancer colorectal](../../fiches/conditions/depistage-cancer-colorectal.md)
 - [Dépistage du cancer de la prostate (PSA)](../../fiches/conditions/depistage-cancer-prostate-psa.md)
 - [Hyperplasie bénigne de la prostate (traitements, effet sur le PSA)](../../fiches/conditions/hyperplasie-benigne-prostate.md)
