@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os, coeur-metabolisme]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-21
 sources_verifiees: partielle
 ---
 # L-carnitine (tartrate, acétyl-L-carnitine, propionyl)
@@ -92,7 +92,7 @@ Lecture honnête : effet réel mais petit ; la carnitine ne remplace pas un trai
   - Chez des patients en infarctus aigu (13 essais contrôlés, 3 629 patients, revue de 2013), la carnitine était associée à une mortalité toutes causes plus basse (OR 0,73 ; IC 0,54-0,99), moins d'arythmies ventriculaires (RR 0,35) et d'angine (RR 0,60), sans effet sur l'insuffisance cardiaque ni la récidive d'infarctus [A, essais anciens, population hospitalisée, non transposable à un complément pris par un sujet sain] (PMID 23597877). Aucun essai de supplémentation chez le sujet sain n'a testé les événements cardiovasculaires dans les sources lues [?]. Position honnête : hausse du TMAO prouvée, conséquence clinique **inconnue**, signal observationnel faible. Prudence raisonnable en cas de maladie cardiovasculaire, d'insuffisance rénale ou de risque élevé.
 - **Hormones thyroïdiennes** : la carnitine antagonise l'action périphérique des hormones thyroïdiennes (ECR n=50, femmes sous lévothyroxine à dose suppressive, 2 ou 4 g/j, 6 mois : moins de symptômes d'hyperthyroïdie) [B, ECR n=50] (PMID 11502782). Chez 60 hypothyroïdiens traités par lévothyroxine et fatigués, 990 mg deux fois par jour pendant 12 semaines n'a pas modifié le score global de fatigue ni la fatigue physique, mais a réduit la fatigue mentale (p<0,01) [B, ECR n=60] (PMID 27432821) ; le résumé ne dit rien du contrôle de la TSH sous carnitine : atténuation de l'effet de la lévothyroxine non écartée [?]. Avis médical si thyroïde.
 - **Anticoagulants** : aucune étude trouvée dans PubMed (recherche « carnitine acenocoumarol INR » : 0 résultat) ; interaction non documentée dans mes sources [?]. Un article de 2006 (Hathcock, industrie) affirme l'absence d'interaction mais ne fait pas autorité ici (PMID 16901595).
-- **Odeur de poisson, troubles digestifs** : non retrouvés dans les résumés lus ; recherche PubMed ciblée (carnitine, effets indésirables, odeur de poisson, essai randomisé, 2026-11-06) : 0 résultat ; fréquence inconnue [?]. L'odeur corporelle de poisson est plausible par production de TMA, mais non sourcée ici [?].
+- **Odeur de poisson, troubles digestifs** : non retrouvés dans les résumés lus ; recherche PubMed ciblée (carnitine, effets indésirables, odeur de poisson, essai randomisé, 2026-11-06) : 0 résultat ; fréquence inconnue [?]. L'odeur de poisson (triméthylaminurie) est due à la triméthylamine (TMA), métabolisée normalement par l'enzyme FMO3 ; son déficit héréditaire est la cause la plus fréquente de la maladie [B, revue] (PMID 24307925). Comme la carnitine alimente la voie TMA (ci-dessus), une odeur est plausible, surtout en cas de déficit en FMO3 : aucune étude n'a mesuré cette odeur sous supplément chez des sujets sains, donc [?].
 - **Insuffisance rénale, dialyse, grossesse** : populations particulières ; en dialyse pédiatrique, une revue systématique (9 études, 194 patients, dont 3 ECR) décrit un gain d'hémoglobine et une baisse des besoins en EPO dans une cohorte, qualité limitée (PMID 40864195) ; dialyse adulte et grossesse non lues. Avis médical obligatoire.
 - **Niveau de sécurité global** : « sûr jusqu'à 2 000 mg/j » est une évaluation de l'industrie, à nuancer (PMID 16901595).
 
@@ -143,5 +143,6 @@ Recherche via PubMed (MCP), résumés lus ; 2026-10-06, 2026-11-06 et 2026-11-11
 - PMID 27432821 — An J.H. et al., *Endocr J* 2016 (hypothyroïdie, fatigue). doi:10.1507/endocrj.EJ16-0109
 - PMID 40864195 — Chen J et al., *Pediatr Nephrol* 2025 (dialyse pédiatrique). doi:10.1007/s00467-025-06929-5
 - PMID 18993165 — Volek JS et al., *Am J Cardiol* 2008. doi:10.1016/j.amjcard.2008.07.022
+- PMID 24307925 — Messenger J. et al., *J Clin Aesthet Dermatol* 2013, triméthylaminurie (revue).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
