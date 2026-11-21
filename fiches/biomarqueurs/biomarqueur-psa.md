@@ -7,7 +7,7 @@ marqueurs: [psa, psa-densite]
 unite: "ng/mL"
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-11-01
+derniere_maj: 2026-11-21
 sources_verifiees: partielle
 ---
 # Biomarqueur : PSA (antigène prostatique spécifique) : seuils, densité, vélocité
@@ -56,10 +56,10 @@ Conversion : 1 ng/mL = 1 µg/L. Densité : ng/mL ÷ mL (ou cc, équivalents).
 ## Ce qui fait varier le résultat (leviers, médicaments, compléments, conditions de prélèvement)
 - **Volume de la prostate / âge** : le PSA monte avec l'âge et le volume (PMID 19293477, 19675786, 30731465).
 - **5-alpha-réductase (finastéride, dutastéride)** : baisse de 40-50 % ; règle du doublement. Un PSA « normal » sous traitement n'est pas rassurant (PMID 17196507). Voir [finastéride](../actifs/finasteride.md) et [dutastéride](../actifs/dutasteride.md).
-- **Testostérone exogène** : effet sur le PSA et la prostate décrit dans la fiche [testostérone](../actifs/testosterone.md) ; seuil de surveillance : non repris ici [?].
-- **Éjaculation** : le PSA monte chez 87 % des hommes après éjaculation (+0,8 ng/mL en moyenne à 1 h, puis +0,2 à +0,4 ng/mL à 24–48 h, valeurs de base médianes 0,7 ng/mL) [B, série de volontaires] (PMID 8638359). **Vélo, infection urinaire/prostatite, sondage, toucher rectal, biopsie récente** : facteurs connus d'élévation transitoire, **non sourcés dans cette fiche** [?]. Le délai avant dosage est à demander au médecin.
+- **Testostérone exogène** : effet sur le PSA et la prostate décrit dans la fiche [testostérone](../actifs/testosterone.md). Méta-analyse de 15 ECR (739 traités, 385 témoins, 3 à 12 mois) : PSA +0,154 ng/mL en moyenne (IC 95 % 0,069 à 0,238), +0,271 en intramusculaire ; part de PSA élevés après traitement similaire aux témoins (OR 1,02) [A] (PMID 25621688). Seuil de surveillance : non repris ici [?].
+- **Éjaculation** : le PSA monte chez 87 % des hommes après éjaculation (+0,8 ng/mL en moyenne à 1 h, puis +0,2 à +0,4 ng/mL à 24–48 h, valeurs de base médianes 0,7 ng/mL) [B, série de volontaires] (PMID 8638359). **Vélo** : méta-analyse de 6 études, pas d'augmentation moyenne de PSA (+0,027 ng/mL ; IC 95 % −0,17 à 0,23), sans ECR [B] (PMID 25939515). **Toucher rectal** : +0,26 µg/L en moyenne 30 min après chez 202 hommes de 50 à 85 ans ; 6 (2,9 %) passent de < 4 à > 4 µg/L [B] (PMID 7531426). **Infection urinaire fébrile** : PSA élevé chez 58 des 70 hommes (médiane 14 ng/mL), avec une décroissance parfois lente après antibiotiques [B] (PMID 10468764). **Sondage, biopsie récente** : facteurs d'élévation transitoire non sourcés ici [?]. Le délai avant dosage est à demander au médecin.
 - **Population** : percentiles 95 variant d'un facteur 2 selon les pays (ci-dessus). Référence allemande : 1 037 hommes sains (médiane 46 ans), PSA 5e–95e percentile 0,32–2,79 ng/mL, médiane 0,81 (PMID 42789055) [B, cohorte de référence] ; aucune référence relue pour la France [?].
-- **Dosage** : le même laboratoire et la même méthode pour suivre une tendance ; impact de la méthode et du kit : non sourcé [?].
+- **Dosage** : le même laboratoire et la même méthode pour suivre une tendance. Après calibration OMS, 7 techniques commerciales testées sur 167 échantillons (0 à 20 µg/L) diffèrent encore de plus de 10 % à certains seuils critiques (3, 4 et 10 µg/L pour certaines) [B] (PMID 24092573). En Irlande, 6 techniques dans 9 hôpitaux donnent des valeurs différentes pour les mêmes sérums ; l'uniformisation de la technique réduit l'écart [B] (PMID 22897326).
 - **Compléments « prostate » (palmier de Floride, etc.)** : aucune fiche relue ne les relie à une baisse du PSA ; un PSA abaissé par un produit peut masquer un cancer. Non démontré [?].
 
 ## Que faire d'un résultat anormal
@@ -111,5 +111,11 @@ Difficultés ou douleurs à uriner, sang dans les urines ou le sperme, douleurs 
 - PMID 17196507 — D'Amico AV, Roehrborn CG, Effect of 1 mg/day finasteride on serum PSA. *Lancet Oncol* 2007 (résumé partiellement relu : objectifs et méthodes ; chiffres cités d'après la fiche dépistage)
 - PMID 27013850, 21894356, 19293477, 19675786, 30731465 — percentiles de PSA par âge au Nigeria, Soudan, Iran, Inde, Arabie saoudite (résumés relus)
 - AFU (CCAFU) : seuils ≥ 3 ng/mL et densité 0,15, âges de début, tels que rapportés dans [la fiche dépistage](../conditions/depistage-cancer-prostate-psa.md) (consultés le 2026-10-08, non rouverts le 2026-11-01). HAS : site non ouvert.
+- PMID 25621688 — Kang D.Y. et al., *Medicine (Baltimore)* 2015. doi:10.1097/MD.0000000000000410
+- PMID 25939515 — Jiandani D. et al., *Prostate Cancer Prostatic Dis* 2015. doi:10.1038/pcan.2015.16
+- PMID 7531426 — Internal Medicine Clinic Research Consortium, *Arch Intern Med* 1995.
+- PMID 10468764 — Ulleryd P. et al., *BJU Int* 1999. doi:10.1046/j.1464-410x.1999.00164.x
+- PMID 24092573 — Foj L. et al., *Tumour Biol* 2014. doi:10.1007/s13277-013-1249-2
+- PMID 22897326 — Forde J.C. et al., *BJU Int* 2012. doi:10.1111/j.1464-410X.2011.10923.x
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
