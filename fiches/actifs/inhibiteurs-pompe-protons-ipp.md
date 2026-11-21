@@ -94,4 +94,6 @@ Aucune fiche produit (médicaments génériques et spécialités : pas de classe
 - PMID 21150767 — Ajmera AV et al., *Am J Ther* 2012.
 - PMID 35821366 — Ito K, Yokoyama K, *Int Urol Nephrol* 2023.
 
+Voir aussi : [reflux gastro-œsophagien](../conditions/reflux-gastro-oesophagien.md) (mesures non médicamenteuses, alginates, arrêt à la demande).
+
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
