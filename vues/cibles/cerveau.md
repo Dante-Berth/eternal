@@ -1,6 +1,6 @@
 # Cible : cerveau
 
-Cognition, neurologie. 92 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Cognition, neurologie. 93 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
 ## Conditions (10)
 
@@ -27,6 +27,10 @@ Cognition, neurologie. 92 fiches. Page générée par `python3 scripts/graphe.py
 ## Produits (9)
 
 **complement** : [Circadin 2 mg (mélatonine à libération prolongée)](../../fiches/produits/circadin-2-mg.md) [A] (aussi : sante-mentale) · [Créatine (Creapure) en poudre — Nutrimuscle](../../fiches/produits/creatine-creapure-nutrimuscle.md) [A] (aussi : muscle-os) · [Créatine monohydrate neutre 500 g — Decathlon](../../fiches/produits/creatine-monohydrate-decathlon.md) [A] (aussi : muscle-os) · [EGCg extrait de thé vert 400 mg — NOW Foods](../../fiches/produits/extrait-the-vert-egcg-now-foods.md) [B] (aussi : coeur-metabolisme) · [L-théanine 200 mg — Nutriforce](../../fiches/produits/l-theanine-200mg-nutriforce.md) [B] (aussi : sante-mentale) · [Matcha de cérémonie bio Premium — Aromandise](../../fiches/produits/matcha-bio-ceremonial-aromandise.md) [B] (aussi : coeur-metabolisme) · [Omacor 1000 mg (oméga-3 esters éthyliques)](../../fiches/produits/omacor-1000-mg.md) [A] (aussi : coeur-metabolisme) · [Oméga 3 EPAX — Nutri&Co](../../fiches/produits/nutri-and-co-omega-3-epax.md) [A] (aussi : coeur-metabolisme) · [Oméga 3 Epax — Nutrimuscle](../../fiches/produits/omega-3-epax-nutrimuscle.md) [A] (aussi : coeur-metabolisme)
+
+## Actes (1)
+
+[Acupuncture (douleur chronique)](../../fiches/actes/acupuncture.md) [A] (aussi : muscle-os)
 
 ## Protocoles (1)
 

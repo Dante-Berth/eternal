@@ -1,6 +1,6 @@
 # Cible : muscle-os
 
-Muscle, os, articulations, récupération. 144 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Muscle, os, articulations, récupération. 145 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
 ## Conditions (35)
 
@@ -27,6 +27,10 @@ Muscle, os, articulations, récupération. 144 fiches. Page générée par `pyth
 ## Produits (14)
 
 **complement** : [Bêta-Alanine Carnosyn® en poudre — Nutrimuscle](../../fiches/produits/beta-alanine-carnosyn-nutrimuscle-poudre.md) [A] · [Carnitine Carnipure® en gélules — Nutrimuscle](../../fiches/produits/l-carnitine-carnipure-nutrimuscle.md) [B] (aussi : coeur-metabolisme) · [Citrulline (L-citrulline base) en poudre — Nutrimuscle](../../fiches/produits/citrulline-base-nutrimuscle-poudre.md) [A] · [Collagène Peptides Peptan en poudre — Nutrimuscle](../../fiches/produits/collagene-peptan-nutrimuscle.md) [A] (aussi : peau) · [Créatine (Creapure) en poudre — Nutrimuscle](../../fiches/produits/creatine-creapure-nutrimuscle.md) [A] (aussi : cerveau) · [Créatine monohydrate neutre 500 g — Decathlon](../../fiches/produits/creatine-monohydrate-decathlon.md) [A] (aussi : cerveau) · [Isolat de protéine de pois — Bulk](../../fiches/produits/proteine-pois-isolat-bulk.md) [B] · [Magnésium bisglycinate, malate et liposomé — Nutri&Co](../../fiches/produits/magnesium-nutri-and-co-bisglycinate-malate-liposome.md) [B] (aussi : sante-mentale) · [Poudres et sachets d'électrolytes pour l'hydratation (sport, chaleur)](../../fiches/produits/poudres-electrolytes-hydratation.md) [B] (aussi : prevention) · [Taurine en gélules — Nutrimuscle](../../fiches/produits/taurine-nutrimuscle-gelules.md) [A] (aussi : coeur-metabolisme) · [Uvedose 100 000 UI (vitamine D3, médicament)](../../fiches/produits/uvedose-100000-ui.md) [A] (aussi : prevention) · [Vitamine D3 lanoline en gouttes — Nutri&Co](../../fiches/produits/vitamine-d3-nutri-and-co-lanoline.md) [A] (aussi : prevention) · [Whey Native — Nutrimuscle](../../fiches/produits/whey-native-nutrimuscle.md) [A] · [Zymad 10 000 UI/ml, gouttes (vitamine D3, médicament)](../../fiches/produits/zymad-vitamine-d3.md) [A] (aussi : prevention)
+
+## Actes (1)
+
+[Acupuncture (douleur chronique)](../../fiches/actes/acupuncture.md) [A] (aussi : cerveau)
 
 ## Protocoles (3)
 
