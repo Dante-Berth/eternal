@@ -1,8 +1,8 @@
 # Famille : complement
 
-Complément alimentaire ou ingrédient de complément. 108 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Complément alimentaire ou ingrédient de complément. 109 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (82)
+## Actifs (83)
 
 - [5-HTP (5-hydroxytryptophane, Griffonia)](../../fiches/actifs/5-htp.md) [B] — sante-mentale
 - [Acide alpha-lipoïque (ALA)](../../fiches/actifs/acide-alpha-lipoique.md) [A] — coeur-metabolisme, longevite
@@ -36,6 +36,7 @@ Complément alimentaire ou ingrédient de complément. 108 fiches. Page génér�
 - [Fadogia agrestis](../../fiches/actifs/fadogia-agrestis.md) [C] — hormones-sexualite
 - [Fer et ferritine](../../fiches/actifs/fer-et-ferritine.md) [A] — prevention, cheveux, muscle-os
 - [Fisétine](../../fiches/actifs/fisetine.md) [C] — longevite
+- [Gingembre (Zingiber officinale)](../../fiches/actifs/gingembre.md) [A] — prevention, muscle-os, coeur-metabolisme, cheveux
 - [Ginkgo biloba](../../fiches/actifs/ginkgo.md) [A] — cerveau, sens-bouche
 - [Ginseng (Panax ginseng)](../../fiches/actifs/ginseng.md) [A] — cerveau, hormones-sexualite
 - [Glucosamine et chondroïtine](../../fiches/actifs/glucosamine-et-chondroitine.md) [A] — muscle-os

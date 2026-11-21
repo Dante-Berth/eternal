@@ -6,6 +6,7 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 
 ## Actifs
 - [Bêta-alanine](../../fiches/actifs/beta-alanine.md)
+- [Gingembre (nausées, arthrose, glycémie, cheveux)](../../fiches/actifs/gingembre.md)
 - [Citrulline](../../fiches/actifs/citrulline.md)
 - [Créatine monohydrate](../../fiches/actifs/creatine.md)
 - [Oméga-3 (EPA/DHA)](../../fiches/actifs/omega-3.md)

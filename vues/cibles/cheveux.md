@@ -1,6 +1,6 @@
 # Cible : cheveux
 
-Cheveux et cuir chevelu. 44 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Cheveux et cuir chevelu. 45 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
 ## Conditions (6)
 
@@ -10,11 +10,11 @@ Cheveux et cuir chevelu. 44 fiches. Page générée par `python3 scripts/graphe.
 
 [Biomarqueur : bilan du fer (ferritine, saturation de la transferrine, fer sérique)](../../fiches/biomarqueurs/biomarqueur-fer-ferritine-transferrine.md) [A] (aussi : prevention, coeur-metabolisme)
 
-## Actifs (18)
+## Actifs (19)
 
 **medicament** : [Dutastéride](../../fiches/actifs/dutasteride.md) [A] · [Finastéride](../../fiches/actifs/finasteride.md) [A] · [Kétoconazole topique](../../fiches/actifs/ketoconazole.md) [B] · [Minoxidil](../../fiches/actifs/minoxidil.md) [A] · [Minoxidil oral à faible dose](../../fiches/actifs/minoxidil-oral.md) [B] · [Pyrilutamide (KX-826) et clascotérone topiques](../../fiches/actifs/pyrilutamide-et-clascoterone.md) [M] · [Spironolactone (alopécie androgénétique féminine)](../../fiches/actifs/spironolactone.md) [B]
 
-**complement** : [Biotine (vitamine B8) pour cheveux et ongles](../../fiches/actifs/biotine.md) [B] (aussi : prevention) · [Fer et ferritine](../../fiches/actifs/fer-et-ferritine.md) [A] (aussi : prevention, muscle-os) · [Mélatonine](../../fiches/actifs/melatonine.md) [A] (aussi : cerveau, sante-mentale) · [Serenoa (palmier de Floride) et graines de courge](../../fiches/actifs/serenoa-et-graines-de-courge.md) [B] (aussi : hormones-sexualite) · [Zinc](../../fiches/actifs/zinc.md) [A] (aussi : prevention, peau)
+**complement** : [Biotine (vitamine B8) pour cheveux et ongles](../../fiches/actifs/biotine.md) [B] (aussi : prevention) · [Fer et ferritine](../../fiches/actifs/fer-et-ferritine.md) [A] (aussi : prevention, muscle-os) · [Gingembre (Zingiber officinale)](../../fiches/actifs/gingembre.md) [A] (aussi : prevention, muscle-os, coeur-metabolisme) · [Mélatonine](../../fiches/actifs/melatonine.md) [A] (aussi : cerveau, sante-mentale) · [Serenoa (palmier de Floride) et graines de courge](../../fiches/actifs/serenoa-et-graines-de-courge.md) [B] (aussi : hormones-sexualite) · [Zinc](../../fiches/actifs/zinc.md) [A] (aussi : prevention, peau)
 
 **peptide** : [Peptides capillaires (Capixyl, Procapil) et Redensyl, Baicapil](../../fiches/actifs/peptides-capillaires.md) [B]
 
