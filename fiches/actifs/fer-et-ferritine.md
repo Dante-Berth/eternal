@@ -112,4 +112,6 @@ Fiches liées : [bilan biologique du fer (seuils)](../biomarqueurs/biomarqueur-f
 - Plafond 14 mg : arrêté du 9 mai 2006 et fiche DGCCRF, via résumé de recherche web du 2026-11-06 ; avis ANSES NUT2023SA0165 non lu. Prix : pharmacie-lamalgue.fr, atida.fr, 2026-11-06.
 - BDPM Tardyferon 80 mg et 50 mg (base-donnees-publique.medicaments.gouv.fr), HAS avis Tardyferon (has-sante.fr/jcms/p_3245669), consultés le 2026-10-10.
 
+Voir aussi : [syndrome des jambes sans repos](../conditions/syndrome-jambes-sans-repos.md) (seuils de ferritine spécifiques).
+
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

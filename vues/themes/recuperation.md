@@ -22,6 +22,7 @@
 ## Tendons
 - [Tendinopathies : vue d'ensemble](../../fiches/conditions/tendinopathies.md)
 - [Lombalgie chronique non spécifique](../../fiches/conditions/lombalgie-chronique.md)
+- [Syndrome des jambes sans repos](../../fiches/conditions/syndrome-jambes-sans-repos.md)
 - [Achille](../../fiches/conditions/tendinopathie-achilleenne.md) · [Rotulien](../../fiches/conditions/tendinopathie-rotulienne.md) · [Coiffe des rotateurs](../../fiches/conditions/tendinopathie-coiffe-des-rotateurs.md) · [Coude (épicondyle)](../../fiches/conditions/epicondylalgie-laterale.md) · [Fessier](../../fiches/conditions/tendinopathie-gluteale.md) · [Fascia plantaire](../../fiches/conditions/fasciopathie-plantaire.md)
 - [Ischio-jambiers proximaux](../../fiches/conditions/tendinopathie-proximale-ischio-jambiers.md)
 - [Retour au sport après tendinopathie](../../fiches/actifs/retour-au-sport-tendon.md)
