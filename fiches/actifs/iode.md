@@ -5,7 +5,7 @@ famille: complement
 cibles: [hormones-sexualite, cerveau, prevention]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-21
 sources_verifiees: partielle
 ---
 # Iode
@@ -59,7 +59,7 @@ Limites : la plupart des ECR concernent des régions à carence légère ; ils n
 - Population à risque d'excès selon l'ANSES : dysfonction thyroïdienne, cardiopathie, insuffisance rénale, traitement par un médicament iodé ou par le lithium, grossesse et allaitement ; vigilance chez l'enfant (données insuffisantes) (ANSES 2018).
 - Grossesse : chez des femmes non carencées avec apports excessifs, risque de troubles thyroïdiens pour la mère et l'enfant ; iodurie > 500 µg/L associée à un risque élevé d'hypothyroïdie maternelle, troubles subcliniques dès environ 250 µg/L (ANSES 2018, citant Shi 2015, non relu ici). Observationnel : apport trop bas comme trop haut associés à un moins bon neurodéveloppement, d'où l'essai PoppiE (PMID 37164467, protocole) [?].
 - Hyperthyroïdie induite par l'iode : surtout dans les régions anciennement carencées avec nodules thyroïdiens autonomes, mais possible aussi avec des apports optimaux ; sources : sel, algues, compléments, eau, produits de contraste iodés, amiodarone ; l'iode inorganique peut aggraver une maladie de Basedow chez certains patients (PMID 39510448, revue).
-- Interactions : lithium et médicaments iodés (ANSES 2018). Sélénium : voir [sélénium](selenium.md) pour la thyroïde ; association iode + sélénium dans les « complexes thyroïde » non testée en essai retrouvé [?].
+- Interactions : lithium et médicaments iodés (ANSES 2018). Sélénium : voir [sélénium](selenium.md) pour la thyroïde ; association iode + sélénium : ECR de 100 volontaires de 60 à 80 ans en Nouvelle-Zélande (80 µg d'iode, 100 µg de sélénium, les deux ou placebo, 3 mois) : la thyroglobuline baisse de 24 % avec l'iode seul ; TSH, T3 et T4 libres inchangées ; aucune synergie iode-sélénium [B, ECR unique n=100, population modérément carencée en iode] (PMID 19692495).
 - Troubles digestifs sous supplémentation en grossesse (RR 15,33, très faible qualité, un seul petit essai) (PMID 28260263).
 - Régime végétalien : risque à la fois de carence (pas de produits animaux) et d'excès (algues, compléments) (PMID 40405969, revue narrative). Voir [régime végétarien et végétalien](regime-vegetarien-vegetalien.md).
 - Diagnostic : l'iode ne se juge pas sur un seul dosage ; l'iodurie reflète l'apport récent ; la TSH et les anticorps anti-TPO sont décrits dans [TSH, T4 et anti-TPO](../biomarqueurs/biomarqueur-thyroide-tsh-t4-anti-tpo.md).
@@ -67,7 +67,7 @@ Limites : la plupart des ECR concernent des régions à carence légère ; ils n
 ## Mythes marketing démontés
 - « Algues pour la thyroïde ou pour maigrir » : les compléments d'algues peuvent dépasser la limite de sécurité, sont souvent mal étiquetés en iode, et font l'objet de mésusage en régimes amaigrissants (ANSES 2018). Aucun effet minceur démontré retrouvé [?]. L'ANSES juge les algues non pertinentes pour corriger une carence.
 - « Plus d'iode, c'est mieux pour la thyroïde » : faux, la relation est en U (PMID 30891786).
-- « Complexes thyroïde » sans bilan préalable : en cas de maladie auto-immune thyroïdienne, l'iode en excès est un facteur possible de dysfonction ; indication non étayée par un essai retrouvé [?].
+- « Complexes thyroïde » sans bilan préalable : en cas de maladie auto-immune thyroïdienne, une exposition chronique à un excès d'iode induit une thyroïdite auto-immune, en partie parce que la thyroglobuline très iodée est plus immunogène ; l'introduction du sel iodé universel peut avoir un effet similaire, transitoire [B, revue narrative] (PMID 28290237, 30208979). Aucun essai retrouvé n'a testé l'intérêt d'un « complexe thyroïde » iodé chez ces patients [?].
 - « Iode à dose élevée » (Lugol, iode moléculaire, plusieurs mg/jour) : défendu par des revues d'orientation naturopathique (PMID 18590348, 23607319), en tension avec les limites de sécurité EFSA/ANSES ; pas d'essai randomisé retrouvé sur un bénéfice clinique [?].
 
 ## Produits notables
@@ -96,5 +96,8 @@ Vérifiées sur résumé PubMed (MCP), 2026-11-06. Les chiffres tirés de l'avis
 14. ANSES, avis saisine 2017-SA-0086, 25 juin 2018 — https://www.anses.fr/system/files/NUT2017SA0086.pdf — lu le 2026-11-06.
 15. ANSES, « Iode : pourquoi et comment en consommer » — https://www.anses.fr/fr/content/iode-pourquoi-et-comment-en-consommer — consulté le 2026-11-06.
 16. Arrêté du 9 mai 2006 (dose maximale de 150 µg d'iode en complément), cité par l'avis ANSES ci-dessus ; texte non relu sur Légifrance.
+- PMID 19692495 — Thomson C.D. et al., *Am J Clin Nutr* 2009. doi:10.3945/ajcn.2009.28190
+- PMID 28290237 — Hu S., Rayman M.P., *Thyroid* 2017. doi:10.1089/thy.2016.0635
+- PMID 30208979 — Rayman M.P., *Proc Nutr Soc* 2019. doi:10.1017/S0029665118001192
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
