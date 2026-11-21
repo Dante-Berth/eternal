@@ -22,6 +22,7 @@
 ## Tendons
 - [Tendinopathies : vue d'ensemble](../../fiches/conditions/tendinopathies.md)
 - [Lombalgie chronique non spécifique](../../fiches/conditions/lombalgie-chronique.md)
+- [Sciatique (hernie discale)](../../fiches/conditions/sciatique-hernie-discale.md)
 - [Syndrome des jambes sans repos](../../fiches/conditions/syndrome-jambes-sans-repos.md)
 - [Syndrome du canal carpien](../../fiches/conditions/syndrome-canal-carpien.md)
 - [Achille](../../fiches/conditions/tendinopathie-achilleenne.md) · [Rotulien](../../fiches/conditions/tendinopathie-rotulienne.md) · [Coiffe des rotateurs](../../fiches/conditions/tendinopathie-coiffe-des-rotateurs.md) · [Coude (épicondyle)](../../fiches/conditions/epicondylalgie-laterale.md) · [Fessier](../../fiches/conditions/tendinopathie-gluteale.md) · [Fascia plantaire](../../fiches/conditions/fasciopathie-plantaire.md)

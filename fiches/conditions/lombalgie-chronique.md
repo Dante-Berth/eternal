@@ -49,7 +49,7 @@ Aucun protocole de séances n'est établi par les revues lues : elles ne disting
 - Les approches psychologiques sont les plus efficaces associées à la kinésithérapie, pas seules [A] (PMID 35354560).
 
 ## Quand consulter
-Résumés lus : seules les lombalgies non spécifiques sont concernées. Fièvre, perte de poids inexpliquée, antécédent de cancer, déficit moteur, troubles sphinctériens, douleur nocturne croissante ou traumatisme : consultation rapide ; les signaux d'alerte détaillés ne sont pas sourcés ici [?] (aucune recommandation sur les drapeaux rouges lue pour cette fiche).
+Voir aussi [sciatique](sciatique-hernie-discale.md) si la douleur descend dans la jambe. Résumés lus : seules les lombalgies non spécifiques sont concernées. Fièvre, perte de poids inexpliquée, antécédent de cancer, déficit moteur, troubles sphinctériens, douleur nocturne croissante ou traumatisme : consultation rapide ; les signaux d'alerte détaillés ne sont pas sourcés ici [?] (aucune recommandation sur les drapeaux rouges lue pour cette fiche).
 
 ## Sources
 - PMID 34580864 — Hayden J.A. et al., *Cochrane Database Syst Rev* 2021. doi:10.1002/14651858.CD009790.pub2
