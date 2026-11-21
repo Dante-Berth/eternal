@@ -1,8 +1,8 @@
 # Famille : comportement
 
-Exercice, sommeil, exposition (froid, chaleur, son…). 52 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Exercice, sommeil, exposition (froid, chaleur, son…). 53 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (52)
+## Actifs (53)
 
 - [Adaptations neurales et force maximale](../../fiches/actifs/adaptations-neurales-et-force-maximale.md) [A] — muscle-os
 - [Athlètes et cognition : que montrent les comparaisons entre sports ?](../../fiches/actifs/athletes-et-cognition-comparaison-des-sports.md) [B] — cerveau, longevite
@@ -27,6 +27,7 @@ Exercice, sommeil, exposition (froid, chaleur, son…). 52 fiches. Page génér�
 - [Immersion en eau froide / cryothérapie](../../fiches/actifs/immersion-froide.md) [A] — muscle-os
 - [Lactate et longévité](../../fiches/actifs/lactate-et-longevite.md) [B] — longevite, cerveau, coeur-metabolisme, muscle-os
 - [Lactate, zone 5, souffrance et BDNF](../../fiches/actifs/lactate-zone-5-souffrance-et-bdnf.md) [A] — cerveau, longevite
+- [Liens sociaux, isolement et solitude](../../fiches/actifs/liens-sociaux-et-solitude.md) [B] — longevite, sante-mentale, coeur-metabolisme, cerveau
 - [Musculation et récepteurs androgéniques : testostérone circulante, AR musculaire et hypertrophie](../../fiches/actifs/musculation-et-recepteurs-androgeniques.md) [B] — muscle-os
 - [Musique accordée à 432 Hz](../../fiches/actifs/musique-432-hz.md) [B] — cerveau, sante-mentale
 - [Myokines (irisine, IL-6, BDNF, cathepsine B, apeline)](../../fiches/actifs/myokines.md) [C] — muscle-os, longevite, cerveau

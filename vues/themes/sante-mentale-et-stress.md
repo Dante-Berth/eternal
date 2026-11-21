@@ -15,6 +15,7 @@ Périmètre : stress chronique et cortisol, anxiété, dépression, et ce qui es
 - [Bruit rose et sons pour dormir (bruit blanc, stimulation acoustique)](../../fiches/actifs/bruit-rose-et-sons-pour-dormir.md)
 - [Musique accordée à 432 Hz](../../fiches/actifs/musique-432-hz.md)
 - [Psilocybine (non autorisée : preuves en dépression, alcool, cancer)](../../fiches/actifs/psilocybine.md)
+- [Liens sociaux, isolement et solitude](../../fiches/actifs/liens-sociaux-et-solitude.md)
 - [Méditation et pleine conscience](../../fiches/actifs/meditation-et-pleine-conscience.md)
 - [Respiration lente et cohérence cardiaque](../../fiches/actifs/respiration-lente-et-coherence-cardiaque.md)
 - [Thérapie cognitive et comportementale de l'insomnie (TCC-I)](../../fiches/actifs/therapie-cognitive-comportementale-insomnie.md)
