@@ -25,8 +25,8 @@ Hyperuricémie chronique (excès de production, surtout défaut d'élimination r
 | Levier | Mécanisme | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
 | Allopurinol (fond) | inhibe la xanthine oxydase | première intention, cible < 360 µmol/L [B, recommandations] (PMID 27457514) ; soins infirmiers 95 % vs 30 % sous cible [B, ECR unique n=517] (PMID 30343856) | médicament sur ordonnance (ameli) | non recherché |
-| Febuxostat | idem, non purinique | CARES : HR 1,03 critère composite ; mortalité CV HR 1,34 vs allopurinol [B, ECR unique n=6190] (PMID 29527974) | médicament ; BDPM non consultée [?] | non recherché |
-| Uricosuriques, pegloticase | élimination rénale / enzyme | recommandés en seconde ligne ou goutte réfractaire (EULAR) [B] (PMID 27457514) | non consulté [?] | — |
+| Febuxostat | idem, non purinique | CARES : HR 1,03 critère composite ; mortalité CV HR 1,34 vs allopurinol [B, ECR unique n=6190] (PMID 29527974) | Liste I, 26 spécialités actives (BDPM, consultée le 2026-11-22) | remboursé à 65 % ; coût non relevé |
+| Uricosuriques, pegloticase | élimination rénale / enzyme | recommandés en seconde ligne ou goutte réfractaire (EULAR) [B] (PMID 27457514) | BDPM, consultée le 2026-11-22 : probénécide 1 spécialité (liste II) ; aucune spécialité de benzbromarone, de lésinurad ni de pégloticase avec autorisation active | probénécide remboursé à 30 % ; coût non relevé |
 | Colchicine (crise) | anti-inflammatoire | EULAR : colchicine, AINS ou corticoïdes pour la crise [B] (PMID 27457514) ; posologie abaissée par l'ANSM (ameli, sans insuffisance rénale : 1 mg puis 0,5 mg 1 h après, puis 0,5 mg 2-3 fois/j) | médicament sur ordonnance ; toxique en surdosage (ameli) | non recherché |
 | Perte de poids | baisse de l'uricémie | revue de 11 études (11 256 patients) après chirurgie bariatrique : goutte 4,1 % → 2,9 % à 8,5 mois en moyenne, mais poussées plus fréquentes en début de suivi [B] (PMID 39520613) | acte | — |
 | Réduction alcool, bière, viande/fruits de mer, fructose ; plus de laitages | baisse de l'apport en purines / fructose | cohortes : voir ci-dessous [B] (PMID 15094272, 15014182, 30485934) | non applicable | 0 |
@@ -68,7 +68,7 @@ Hyperuricémie chronique (excès de production, surtout défaut d'élimination r
 ## Statut réglementaire (France/UE)
 - Ameli, « Goutte » (définition et facteurs ; traitement), pages mises à jour le 2026-10-12, consultées le 2026-10-15 : allopurinol en première intention en l'absence d'insuffisance rénale ; colchicine contre-indiquée en insuffisance rénale chronique sévère ; AINS < 7 jours ; traitement de fond non prescrit en cas d'hyperuricémie sans symptôme.
 - ANSM : posologie curative et préventive de la colchicine abaissée (rapporté par ameli ; communiqué ANSM non consulté).
-- Febuxostat, uricosuriques, pegloticase : BDPM non consultée [?].
+- Febuxostat, uricosuriques, pégloticase : statuts BDPM relevés le 2026-11-22 (voir le tableau) à partir des fichiers téléchargés ; les indications autorisées ne figurent pas dans ces fichiers.
 - AMA : non concerné.
 
 ## Quand consulter
