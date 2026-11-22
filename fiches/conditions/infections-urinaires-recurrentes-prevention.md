@@ -56,6 +56,6 @@ Canneberge : interactions avec la warfarine rapportées (non vérifiées ici [?]
 - Cochrane 2023, PMID 37068952 ; Am J Obstet Gynecol 2020, PMID 32497610 ; JAMA Intern Med 2024, PMID 38587819 ; Health Technol Assess 2022 (ALTAR), PMID 35535708 ; Br J Gen Pract 2021, PMID 34001538 ; Am J Obstet Gynecol 2023, PMID 37178856.
 - PMID 30285042 — Hooton TM et al., *JAMA Intern Med* 2018 (eau et cystites récidivantes, ECR n=140). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 31988085 — Scott AM et al., *Br J Gen Pract* 2020 (méta-analyse, apports liquidiens et ITU). Titre et auteurs vérifiés le 2026-11-20.
-- BDPM/ANSM/HAS : non consultés pour cette fiche (statuts [?]).
+- BDPM (fichiers téléchargés le 2026-11-22) : aucune spécialité de méthénamine avec autorisation active en France ; fosfomycine : 17 spécialités, toutes en liste I (2 réservées à l'usage hospitalier), remboursées à 65 % pour 15 d'entre elles ; nitrofurantoïne : 1 spécialité, liste I, remboursée à 65 %. ANSM et HAS : non consultées (statuts [?]).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
