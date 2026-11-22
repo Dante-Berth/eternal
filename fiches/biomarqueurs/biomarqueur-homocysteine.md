@@ -23,7 +23,7 @@ Fiche « examen ». Statut B12/folates, formes de vitamines et supplémentation 
 ## Mécanisme et ce que mesure l'examen
 - Acide aminé soufré intermédiaire du métabolisme de la méthionine ; remis en méthionine grâce à la B12 et aux folates, ou orienté vers la cystéine (vitamine B6). Un déficit en B12/folates fait monter l'homocystéine (voir la [fiche B12/folates](../actifs/vitamine-b12-et-folates.md), qui cite l'avis EFSA PMID 42109795).
 - Unité : µmol/L. Seuil de « hyperhomocystéinémie », valeurs de référence par méthode et âge, effet du jeûne et du délai de centrifugation du prélèvement : non vérifiés ici [?].
-- Rare maladie héréditaire (homocystinurie) : hors périmètre ; elle donne des taux très élevés et un tableau clinique spécifique, non sourcé ici [?].
+- Rare maladie héréditaire (homocystinurie) : hors périmètre ; les recommandations sur le déficit en cystathionine bêta-synthase (homocystinurie classique) décrivent une forme sévère de l'enfant (ectopie du cristallin, difficultés d'apprentissage, anomalies osseuses) et une forme légère de l'adulte révélée par des thromboses, avec un objectif d'homocystéine totale < 100 µmol/L (la qualité des preuves est jugée faible) [B, recommandations d'experts] (PMID 27778219).
 
 ## Valeurs, unités et seuils (avec la source de chaque seuil)
 Unité usuelle : µmol/L. Aucun seuil d'hyperhomocystéinémie ni valeur de référence n'a pu être lu dans un résumé vérifié ce jour ; la seule valeur chiffrée lue est un écart (pas un seuil).
@@ -79,5 +79,6 @@ Fiches « examen » liées : [B12 et folates](biomarqueur-vitamine-b12-folates.m
 - PMID 28816346 — Martí-Carvajal AJ et al., Homocysteine-lowering interventions for preventing cardiovascular events. *Cochrane Database Syst Rev* 2017 (résumé relu).
 - PMID 20937919 — Clarke R et al., Effects of lowering homocysteine levels with B vitamins on CVD, cancer and mortality: 8 randomized trials, 37,485 individuals. *Arch Intern Med* 2010 (résumé relu).
 - PMID 42109795 — avis EFSA 2015 sur la B12, cité dans la [fiche B12/folates](../actifs/vitamine-b12-et-folates.md) (non relu ici).
+- PMID 27778219 — Morris AA et al., *J Inherit Metab Dis* 2017 (recommandations, déficit en cystathionine bêta-synthase). doi:10.1007/s10545-016-9979-0
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
