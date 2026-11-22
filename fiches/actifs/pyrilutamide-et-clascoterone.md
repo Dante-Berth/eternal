@@ -39,7 +39,7 @@ Les revues citées placent ces molécules dans le « pipeline » (PMID 42290527,
 ## Formes disponibles et statut
 - **Clascotérone crème 1 % (Winlevi)** : FDA 2020 (acné) (PMID 33030710). Statut dans l'UE et en France : non consulté [?].
 - **Clascotérone solution (Breezula)** : en développement ; selon des sources de presse, dépôt de demande aux États-Unis prévu début 2027 (dates divergentes selon les sources, non confirmées par le fabricant) [?].
-- **Pyrilutamide** : en Chine, dépôt de demande d'autorisation annoncé par l'entreprise ; aucune autorisation en France ou dans l'UE trouvée ; BDPM et EMA non consultées [?].
+- **Pyrilutamide** : en Chine, dépôt de demande d'autorisation annoncé par l'entreprise ; aucune autorisation en France ou dans l'UE trouvée ; BDPM (fichiers téléchargés le 2026-11-22) : aucune spécialité de pyrilutamide ni de clascostérone avec autorisation active en France ; EMA non consultée [?].
 - AMA : ni le pyrilutamide ni le clascotérone ne sont nommés dans la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17) ; le pyrilutamide, expérimental, relèverait de S0 par définition (déduction).
 
 ## Sécurité, interactions, incompatibilités

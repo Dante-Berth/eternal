@@ -34,7 +34,7 @@ sources_verifiees: partielle
 Sans objet (règle 7 : pas de posologie). Contenu réel des flacons du marché gris : inconnu sans analyse.
 
 ## Formes disponibles et statut
-- Médicament Zadaxin (thymalfasine) : autorisé dans plusieurs pays hors UE selon des sources secondaires (hépatite B, surtout Asie et Amérique latine) ; aucune autorisation centralisée de l'EMA ni de la FDA trouvée dans les sources lues (pages commerciales et d'information, non officielles) [?]. Base ANSM / BDPM / EMA : non consultée directement [?].
+- Médicament Zadaxin (thymalfasine) : autorisé dans plusieurs pays hors UE selon des sources secondaires (hépatite B, surtout Asie et Amérique latine) ; aucune autorisation centralisée de l'EMA ni de la FDA trouvée dans les sources lues (pages commerciales et d'information, non officielles) [?]. BDPM (fichiers téléchargés le 2026-11-22) : aucune spécialité de thymalfasine ni de thymosine avec autorisation active en France ; EMA et ANSM : non consultées directement [?].
 - La page ANSM sur les « peptides » vendus en ligne (mise à jour le 2026-08-31, consultée le 2026-10-11, voir [mélanotan](melanotan-et-bremelanotide.md)) ne cite pas la thymosine alpha-1 nommément.
 - AMA : la thymosine alpha-1 n'est pas nommée dans la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17) ; seule la thymosine-β4 et ses dérivés (TB-500) le sont, en S2, interdits en permanence. Ne pas confondre les deux peptides.
 

@@ -34,7 +34,7 @@ sources_verifiees: partielle
 Sans objet (règle 7 : pas de posologie). Le contenu réel des flacons « SS-31 » ou « MOTS-c » du marché gris est inconnu sans analyse.
 
 ## Formes disponibles et statut
-- **Élamipretide (Forzinity)** : médicament à autorisation accélérée aux États-Unis depuis septembre 2025 pour le syndrome de Barth (PMID 41335372). Statut dans l'UE et en France : non consulté (EMA, ANSM, BDPM) [?].
+- **Élamipretide (Forzinity)** : médicament à autorisation accélérée aux États-Unis depuis septembre 2025 pour le syndrome de Barth (PMID 41335372). BDPM (fichiers téléchargés le 2026-11-22) : aucune spécialité d'élamipretide ni de MOTS-c avec autorisation active en France ; EMA et ANSM : non consultées [?].
 - **MOTS-c, et SS-31 vendu en ligne** : non autorisés comme produits de santé pour l'usage « anti-âge » ou « performance ». La page ANSM sur les « peptides » vendus en ligne (2026-08-31, consultée le 2026-10-11) ne les cite pas nommément.
 - AMA : **MOTS-c est nommé** parmi les activateurs de l'AMPK en S4.4.1 (modulateurs métaboliques), interdit en permanence ; le SS-31 (élamipretide) n'est pas nommé dans la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17) (S0 selon son statut d'approbation, non vérifié [?]).
 

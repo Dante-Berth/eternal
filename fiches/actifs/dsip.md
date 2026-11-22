@@ -31,7 +31,7 @@ sources_verifiees: partielle
 Sans objet (règle 7 : pas de posologie). Contenu réel des flacons vendus inconnu sans analyse.
 
 ## Formes disponibles et statut
-- Aucune autorisation de médicament à base de DSIP trouvée en France ; ANSM, BDPM, EMA non consultées [?]. La page ANSM sur les « peptides » vendus en ligne (2026-08-31, consultée le 2026-10-11) ne cite pas le DSIP nommément. AMA : le DSIP ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
+- Aucune autorisation de médicament à base de DSIP trouvée en France ; BDPM (fichiers téléchargés le 2026-11-22) : aucune spécialité de DSIP ; ANSM et EMA non consultées [?]. La page ANSM sur les « peptides » vendus en ligne (2026-08-31, consultée le 2026-10-11) ne cite pas le DSIP nommément. AMA : le DSIP ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Études physiologiques à très faibles effectifs (≤ 10 sujets) : aucune donnée de sécurité sur un usage répété ou prolongé [?]. Interactions avec les hypnotiques, l'alcool, les antidépresseurs : aucune donnée trouvée [?].
