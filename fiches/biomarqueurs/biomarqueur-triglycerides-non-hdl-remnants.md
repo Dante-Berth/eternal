@@ -95,7 +95,7 @@ Examens de biologie médicale prescrits (bilan lipidique standard). Remboursemen
 Les remnants riches en triglycérides sont au moins 3,9 fois plus athérogènes par particule que le LDL (PMID 39322327) : un non-HDL-C identique peut cacher un risque supérieur quand la part de remnants est élevée (même article).
 
 ## Quand consulter
-Triglycérides très élevés, douleurs abdominales intenses, xanthomes, antécédent familial d'infarctus précoce, diabète : avis médical ; seuils de risque de pancréatite non sourcés ici [?].
+Triglycérides très élevés, douleurs abdominales intenses, xanthomes, antécédent familial d'infarctus précoce, diabète : avis médical ; risque de pancréatite : dans une cohorte rétrospective de 7,1 millions d'adultes américains, l'incidence annuelle de pancréatite aiguë passe de 0,08 % (TG < 2,26 mmol/L, soit < 200 mg/dL) à 1,21 % (TG > 11,29 mmol/L, soit > 1 000 mg/dL), et augmente nettement après un antécédent de pancréatite [B, cohorte rétrospective] (PMID 34275452). Cette cohorte ne définit pas de seuil d'action : la décision reste médicale.
 
 ## Sources
 - PMID 31504418 — Mach F et al., 2019 ESC/EAS Guidelines for the management of dyslipidaemias. *Eur Heart J* 2020 (texte lu sur academic.oup.com, consulté le 2026-11-01).
@@ -107,5 +107,6 @@ Triglycérides très élevés, douleurs abdominales intenses, xanthomes, antéc�
 - PMID 38503751 — Zhao Y et al., Elevated blood remnant cholesterol and triglycerides are causally related to cardiometabolic multimorbidity. *Nat Commun* 2024 (résumé relu).
 - PMID 36342113 — Das Pradhan A et al., Triglyceride lowering with pemafibrate to reduce cardiovascular risk (PROMINENT). *N Engl J Med* 2022 (résumé relu, tronqué en fin).
 - PMID 30415628 — Bhatt DL et al., Cardiovascular risk reduction with icosapent ethyl for hypertriglyceridemia (REDUCE-IT). *N Engl J Med* 2019 (résumé relu ; financement Amarin).
+- PMID 34275452 — Sanchez RJ et al., *Lipids Health Dis* 2021 (triglycérides et pancréatite aiguë, cohorte rétrospective). doi:10.1186/s12944-021-01488-8
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
