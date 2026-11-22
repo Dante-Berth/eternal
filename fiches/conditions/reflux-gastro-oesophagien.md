@@ -24,8 +24,8 @@ Obésité abdominale : pression intragastrique accrue et déficit de la barrièr
 | Perte de poids | Moins de pression abdominale | Temps d'acidité œsophagienne réduit dans 2 ECR [A] ; symptômes réduits dans des cohortes [B] (PMID 25956834) | Comportement | négligeable |
 | Tête de lit surélevée | Gravité | Exposition acide couchée 21 % → 15 % vs à plat [A, ECR] (PMID 25956834) | Aucun | négligeable |
 | Éviter les repas tardifs | Moins de reflux nocturne | Exposition acide couchée +5,2 points après repas tardif [A, ECR] (PMID 25956834) | Aucun | négligeable |
-| Alginates | Barrière physique, poche acide | OR 4,42 vs placebo ou antiacides [A] (PMID 28375448) | Médicaments ou dispositifs ; BDPM non consultée | non consulté |
-| IPP | Inhibition de la pompe à protons | Supérieurs aux autres traitements dans le RGO sans œsophagite [A] (PMID 36153790) ; voir [Inhibiteurs de la pompe à protons](../actifs/inhibiteurs-pompe-protons-ipp.md) | Médicaments (certains sans ordonnance) | non consulté |
+| Alginates | Barrière physique, poche acide | OR 4,42 vs placebo ou antiacides [A] (PMID 28375448) | Médicaments (BDPM, consultée le 2026-11-22) : 19 spécialités à base d'alginate de sodium, toutes hors liste de prescription | remboursement à 15 % pour 8 d'entre elles, sans taux pour 10 ; exemple : 3,05 € la boîte d'une spécialité générique remboursée |
+| IPP | Inhibition de la pompe à protons | Supérieurs aux autres traitements dans le RGO sans œsophagite [A] (PMID 36153790) ; voir [Inhibiteurs de la pompe à protons](../actifs/inhibiteurs-pompe-protons-ipp.md) | Liste II pour la majorité (BDPM, consultée le 2026-11-22) : oméprazole 90 spécialités (13 hors liste), ésoméprazole 46 (5 hors liste), pantoprazole 51 (8 hors liste), lansoprazole 43, rabéprazole 24 (toutes liste II) | remboursés à 65 % pour l'essentiel ; ceux hors liste, vendus sans ordonnance, le plus souvent sans taux ; coût non relevé |
 | Arrêt ou usage à la demande des IPP | Réduction de la charge médicamenteuse | 6 essais (1 758 patients) : perte de contrôle RR 1,71 ; −3,79 comprimés/semaine [A] (PMID 28301676) | — | — |
 
 ## Protocoles : débutant / intermédiaire / avancé
