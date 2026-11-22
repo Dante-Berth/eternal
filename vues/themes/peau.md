@@ -4,6 +4,7 @@
 
 ## Conditions
 - [Acné](../../fiches/conditions/acne.md)
+- [Hyperhidrose primaire](../../fiches/conditions/hyperhidrose.md)
 - [Verrues cutanées et plantaires](../../fiches/conditions/verrues-cutanees.md)
 - [Onychomycose (mycose des ongles)](../../fiches/conditions/onychomycose.md)
 - [Dermite séborrhéique et pellicules](../../fiches/conditions/dermite-seborrheique-et-pellicules.md)
