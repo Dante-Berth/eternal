@@ -65,7 +65,7 @@ Dégénérescence du cartilage avec remaniement de l'os sous-chondral et inflamm
 
 ## Statut réglementaire (France/UE)
 - Page ameli « Arthrose du genou (gonarthrose) », traitement médical et chirurgical, mise à jour le 2026-01-22, consultée le 2026-10-15 : paracétamol en première intention, AINS 5 jours maximum, AINS locaux utiles, rééducation guidée par kinésithérapeute, genouillère possible.
-- Sémaglutide, AINS, corticoïdes : médicaments sur ordonnance (ou sans pour paracétamol/ibuprofène à faible dose) ; BDPM non consultée [?]. Glucosamine : statut dans la fiche dédiée.
+- Sémaglutide, AINS, corticoïdes : médicaments sur ordonnance (ou sans pour paracétamol/ibuprofène à faible dose) ; BDPM (fichiers téléchargés le 2026-11-22) : sémaglutide 13 spécialités en liste I ; diclofénac 64 spécialités (46 hors liste, 17 en liste II) ; glucosamine 5 spécialités (4 hors liste, aucune remboursée). Glucosamine : statut dans la fiche dédiée.
 - Recommandations HAS sur l'arthrose : non consultées [?].
 
 ## Quand consulter
