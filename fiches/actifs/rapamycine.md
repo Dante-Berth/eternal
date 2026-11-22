@@ -32,7 +32,7 @@ Inhibition de mTOR (complexe mTORC1 surtout), voie de croissance/nutriments, li�
 Les produits « longévité » sont souvent préparés en pharmacie (préparations magistrales) ; deux analyses de la même société (un petit essai de biodisponibilité, puis 316 utilisateurs réels) estiment qu'une forme composée donne environ 31 % de la biodisponibilité d'une forme commerciale pour la même dose, avec une grande variabilité d'une personne à l'autre (PMID 39873920) [B]. Aucune dose n'est indiquée ici : à décider avec un médecin seulement.
 
 ## Formes disponibles et statut
-- Sirolimus : médicament sur ordonnance dans le cadre de la transplantation ; autres indications à vérifier en BDPM (non consulté pour cette fiche).
+- Sirolimus : médicament sur ordonnance dans le cadre de la transplantation. BDPM (fichiers téléchargés le 2026-11-22) : Rapamune (0,5, 1 et 2 mg en comprimés, 1 mg/mL en solution buvable), autorisation active, commercialisé, liste I, prescription initiale hospitalière semestrielle, remboursé à 100 % ; aucune spécialité de rapamycine en vente libre ou hors ordonnance. Les indications autorisées ne figurent pas dans ces fichiers.
 - Usage longévité : hors AMM ; pas de recommandation officielle [?].
 - AMA/WADA : la rapamycine (sirolimus) ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 - Circuits de vente en ligne ou « peptides » : risque de produit non conforme.
