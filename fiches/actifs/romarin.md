@@ -37,7 +37,7 @@ sources_verifiees: partielle
 
 ## Formes disponibles et statut
 - Huiles essentielles et huiles capillaires : vendues comme cosmétiques ou produits d'aromathérapie en pharmacie, parapharmacie et magasins bio. Statut CosIng non consulté (pas d'accès à la base ici).
-- BDPM : non consultée ici ; aucun médicament à base de romarin pour la chute de cheveux n'est connu de cette fiche.
+- BDPM (fichiers téléchargés le 2026-11-22) : 5 spécialités actives contenant du romarin (Calyptol et Peruboré en inhalation, Boldoflorine, Canéphron : toutes hors liste de prescription et sans remboursement), qui sont des médicaments à base de plantes ou de mélanges ; aucune n'est destinée au cuir chevelu par son nom. Les indications ne figurent pas dans ces fichiers.
 - AMA : sans objet.
 
 ## Sécurité, interactions, incompatibilités
