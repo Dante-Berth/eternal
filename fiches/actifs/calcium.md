@@ -50,7 +50,7 @@ Constituant minéral de l'os ; la calcémie est régulée finement (vitamine D, 
 ## Formes disponibles et statut
 - Alimentation : produits laitiers, eaux minérales calciques, légumes verts, sardines avec arêtes ; non évalué ici par source primaire [?].
 - Compléments : carbonate et citrate, chez des adultes sains (méthode au traceur, deux charges) : absorption quasi identique, différence moyenne nulle entre les deux sels [B, étude d'absorption] (PMID 10367025). Autres sels et différences de risque : non recherchés [?].
-- Statut France/UE : complément alimentaire (DGCCRF) ; certaines spécialités calcium + vitamine D sont des médicaments, statut BDPM non consulté ce jour [?]. Statut AMA/WADA : le calcium ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
+- Statut France/UE : complément alimentaire (DGCCRF) ; certaines spécialités calcium + vitamine D sont des médicaments, BDPM (fichiers téléchargés le 2026-11-22) : 29 spécialités associant calcium et vitamine D3 avec autorisation active (Cacit, Calcidose, Calciforte…), 26 hors liste de prescription, 2 en liste II et 1 en liste I ; les remboursements et indications ne sont pas relevés ici. Statut AMA/WADA : le calcium ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Calculs rénaux, hypercalciurie, hypercalcémie [A, B] (voir ci-dessus). Antécédent de lithiase calcique : avis médical.
