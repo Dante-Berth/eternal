@@ -53,6 +53,7 @@ Périmètre : dépistages organisés, tabac, alcool, vaccins. Souvent les levier
 - [Prévention du cancer colorectal hors dépistage](../../fiches/conditions/prevention-cancer-colorectal-hors-depistage.md)
 - [Maladie cœliaque et intolérances : quand dépister](../../fiches/conditions/maladie-coeliaque-et-intolerances.md)
 - [Syndrome du côlon irritable : ce qui soulage vraiment](../../fiches/conditions/syndrome-colon-irritable.md)
+- [Cystite aiguë non compliquée](../../fiches/conditions/cystite-aigue-non-compliquee.md)
 - [Constipation chronique : ce qui marche vraiment](../../fiches/conditions/constipation-chronique.md)
 - [Dyspepsie fonctionnelle](../../fiches/conditions/dyspepsie-fonctionnelle.md)
 - [Hémorroïdes : phlébotoniques, procédures, grossesse](../../fiches/conditions/hemorroides.md)
