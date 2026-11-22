@@ -136,5 +136,6 @@ Voir aussi : [Anxiété](anxiete.md) · [Dépression](depression.md) · [Vue : D
 - BDPM (fichiers CIS, CIS_COMPO, CIS_CIP, CIS_CPD), https://base-donnees-publique.medicaments.gouv.fr/ — consulté le 2026-10-08 : Champix et génériques actifs, liste I, 65 % ; cytisine absente.
 - Non vérifiés : recommandations HAS (403), ANSM, Tabac Info Service, statut AMA, tarifs. Statuts BDPM revérifiés le 2026-11-17 (voir tableaux).
 - PMID 21439287 — George et al., Horm Behav 2011 (alcool, excitation vaginale) ; PMID 37131197 — Salari et al., BMC Womens Health 2023 (7 études, 50 225 femmes). Résumés lus via PubMed le 2026-11-18.
+- PMID 36939271 — Banks E et al., *Med J Aust* 2023 (revue parapluie et revue systématique, 400 publications, e-cigarettes et santé). doi:10.5694/mja2.51890
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
