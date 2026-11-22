@@ -35,7 +35,7 @@ Coenzyme du métabolisme des acides aminés et de l'homocystéine. Les résumés
 - Contenu de multivitamines et de « boosters » : les 50 produits « T boosters » de la fiche [Boosters de testostérone](boosters-de-testosterone.md) contenaient en médiane 1 291 % des apports de référence en vitamines B (voir cette fiche).
 
 ## Formes disponibles et statut
-Complément alimentaire en France ; limites réglementaires françaises et statut du médicament associé (ex. doxylamine-pyridoxine) non consultés le 2026-11-21. AMA : non concerné.
+Complément alimentaire en France. Base de données publique des médicaments (BDPM, fichiers téléchargés le 2026-11-22) : 22 spécialités contenant de la pyridoxine, dont Vitamine B6 Arrow Conseil 250 mg (comprimé, autorisation active, commercialisé, hors liste de prescription, non remboursé : une dose unitaire environ 20 fois la limite de sécurité EFSA de 12 mg/j) et des associations magnésium/vitamine B6 (comprimés 48 mg/5 mg, hors liste). Doxylamine-pyridoxine (Xonvea, Cariban) : médicament de liste I, non remboursé (aucun taux de remboursement dans la BDPM). Limites réglementaires françaises pour les compléments (arrêté, DGCCRF) : non consultées. AMA : non concerné.
 
 ## Sécurité, interactions, incompatibilités
 - Neuropathie périphérique : effet critique retenu par l'EFSA ; point de référence 50 mg/j issu d'une étude cas-témoins, soutenu par des cas rapportés ; temps d'apparition inversement lié à la dose [B] (PMID 37207271).
