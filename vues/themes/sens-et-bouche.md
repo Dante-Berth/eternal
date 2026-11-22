@@ -8,6 +8,7 @@ Périmètre : ce qui pèse sur la qualité de vie et l'autonomie avec l'âge. Fi
 - [Vue : DMLA et cataracte](../../fiches/conditions/vue-dmla-et-cataracte.md)
 - [Audition et perte auditive](../../fiches/conditions/audition-et-perte-auditive.md)
 - [Acouphènes persistants](../../fiches/conditions/acouphenes.md)
+- [VPPB (vertige positionnel)](../../fiches/conditions/vppb-vertige-positionnel.md)
 - [Dents et parodontite](../../fiches/conditions/dents-et-parodontite.md)
 - [Glaucome](../../fiches/conditions/glaucome.md)
 - [Myopie de l'enfant et de l'adolescent](../../fiches/conditions/myopie-enfant-adolescent.md)
