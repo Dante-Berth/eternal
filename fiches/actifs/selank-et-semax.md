@@ -34,7 +34,7 @@ sources_verifiees: partielle
 Sans objet (règle 7 : pas de posologie). Formes vendues en ligne, teneur réelle et pureté inconnues sans analyse.
 
 ## Formes disponibles et statut
-- Autorisation en Russie sous forme de gouttes nasales ou d'injection : annoncée dans la littérature russe, non vérifiée par une source officielle [?]. Aucune autorisation en France ou dans l'UE trouvée ; ANSM, BDPM, EMA : non consultées pour ces molécules [?]. La page ANSM sur les « peptides » vendus en ligne (2026-08-31, consultée le 2026-10-11) ne cite pas Selank ni Semax.
+- Autorisation en Russie sous forme de gouttes nasales ou d'injection : annoncée dans la littérature russe, non vérifiée par une source officielle [?]. Aucune autorisation en France ou dans l'UE trouvée ; BDPM (fichiers téléchargés le 2026-11-22) : aucune spécialité de Selank ni de Semax ; ANSM et EMA : non consultées pour ces molécules [?]. La page ANSM sur les « peptides » vendus en ligne (2026-08-31, consultée le 2026-10-11) ne cite pas Selank ni Semax.
 - AMA : ni Selank ni Semax ne figurent dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
