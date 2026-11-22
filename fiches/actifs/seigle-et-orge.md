@@ -27,7 +27,7 @@ L'orge est riche en β-glucane (fibre soluble visqueuse) ; le seigle est riche e
 | Orge, glycémie | effet postprandial précoce ; pas d'effet sur glycémie à jeun ni HbA1c (PMID 41651462) | [A] |
 | Seigle, satiété | 2 ECR croisés (n = 16 chacun) : appétit réduit avant le déjeuner avec le pain de seigle, surtout au son de seigle, vs pain de blé de référence (PMID 19709412) | [B, petit effectif, court terme] |
 | Seigle, syndrome de l'intestin irritable | pain de seigle pauvre en FODMAP vs pain classique : ECR croisé en double aveugle n = 87, 4 semaines : flatulences, douleurs, crampes moindres, hydrogène expiré plus bas ; pas de différence sur le score global ni sur la qualité de vie (PMID 27417338) | [B, ECR unique n = 87] |
-| Seigle, constipation | recommandation de la British Dietetic Association : 2 énoncés sur le pain de seigle ; niveau de preuve et sens non extraits (PMID 41081381) | [?] |
+| Seigle, constipation | méta-analyse (2 essais, n = 48) : pain de seigle vs pain blanc, +0,43 selles/semaine (IC 0,03 à 0,83), IC à la limite du nul (PMID 37905980). ECR de 51 adultes constipés, 3 semaines : temps de transit total −23 % et +1,4 défécation/semaine vs pain de blé blanc, sans plus d'effets digestifs indésirables (PMID 20089780). La recommandation de la British Dietetic Association compte 2 énoncés sur le pain de seigle ; leur sens et leur grade ne figurent pas dans le résumé (PMID 41081381) | [A, faible effectif] |
 | Seigle, glycémie et faim | Repas du soir à base de seigle entier, ECR croisés de petits effectifs : glycémie et insuline postprandiales plus basses au petit-déjeuner suivant, faim et envie de manger réduites ; effet sur la glycémie à jeun non rapporté dans ces résumés (PMID 28431559, 26990559) | [B, ECR croisés] |
 | Seigle, mortalité, cardiovasculaire, diabète à long terme | non recherchés | [?] |
 | Orge perlé vs mondé, bière, malt | non recherchés | [?] |
@@ -67,8 +67,10 @@ Voir aussi : [avoine et β-glucanes](avoine-et-beta-glucanes.md) · [céréales 
 - PMID 32728756 — Tosh et al., *Nutr Rev* 2020 (avoine, orge, β-glucanes : mécanismes). doi:10.1093/nutrit/nuz085
 - PMID 19709412 — Isaksson et al., *Nutr J* 2009 (pain de seigle, satiété). doi:10.1186/1475-2891-8-39
 - PMID 27417338 — Laatikainen et al., *Aliment Pharmacol Ther* 2016 (pain de seigle pauvre en FODMAP, SII). doi:10.1111/apt.13726
-- PMID 41081381 — Dimidi et al., *Neurogastroenterol Motil* 2025 (recommandations diététiques, constipation ; énoncés sur le pain de seigle non extraits). doi:10.1111/nmo.70173
+- PMID 41081381 — Dimidi et al., *Neurogastroenterol Motil* 2025 (recommandations diététiques, constipation ; énoncés sur le pain de seigle : sens non précisé dans le résumé). doi:10.1111/nmo.70173
 - PMID 42016010, 42016012 — EFSA NDA Panel, *EFSA J* 2011 (allégations β-glucane d'orge ; titres seuls).
+- PMID 37905980 — Van Der Schoot A et al., *Aliment Pharmacol Ther* 2024 (aliments, boissons et régimes dans la constipation chronique, méta-analyse). doi:10.1111/apt.17782
+- PMID 20089780 — Holma R et al., *J Nutr* 2010 (pain de seigle vs blé vs laxatifs, constipation). doi:10.3945/jn.109.118570
 - Règlements (UE) n° 432/2012 et n° 828/2014 (EUR-Lex, consultés le 2026-10-18).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
