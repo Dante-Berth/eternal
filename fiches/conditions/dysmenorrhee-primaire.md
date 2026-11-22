@@ -22,8 +22,8 @@ Non détaillés dans les résumés lus. Les AINS ciblent la voie des prostagland
 ## Traitements classés par niveau de preuve
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
-| AINS | Anti-prostaglandines | OR 4,37 vs placebo ; supérieurs au paracétamol (OR 1,89 ; IC 1,05 à 3,43, 3 ECR) ; aucun AINS démontré meilleur qu'un autre [A, qualité faible] (PMID 26224322) | Médicaments ; BDPM non consultée | non consulté |
-| Contraceptif oral combiné | Suppression ovulatoire | Efficace ; schéma continu probablement plus efficace que le schéma standard ; comparaison avec AINS : données insuffisantes [A] (PMID 37523477) | Médicament sur ordonnance | non consulté |
+| AINS | Anti-prostaglandines | OR 4,37 vs placebo ; supérieurs au paracétamol (OR 1,89 ; IC 1,05 à 3,43, 3 ECR) ; aucun AINS démontré meilleur qu'un autre [A, qualité faible] (PMID 26224322) | Médicaments (BDPM, consultée le 2026-11-22) : ibuprofène 94 spécialités actives dont 65 hors liste de prescription, les autres en liste I ou II | remboursement 30 % ou 65 % selon la présentation ; coût non relevé |
+| Contraceptif oral combiné | Suppression ovulatoire | Efficace ; schéma continu probablement plus efficace que le schéma standard ; comparaison avec AINS : données insuffisantes [A] (PMID 37523477) | Médicament de liste I (BDPM, consultée le 2026-11-22) : 96 spécialités contenant de l'éthinylestradiol, dont 95 en liste I | remboursés à 65 % pour 21 spécialités, sans taux pour 75 ; coût non relevé |
 | Chaleur locale (patch, bouillotte) | Antalgie locale | −1,85 cm vs rien à 3 mois ; −3,52 cm dans les 24 h (3 ECR, 248 femmes) ; vs AINS −1,10 cm à 3 mois [A, certitude faible] (PMID 41657584) | Dispositif | non consulté |
 | Exercice | Non établi | ≈ −25 mm/100 [A, qualité faible] (PMID 31538328) | Comportement | négligeable |
 | Gingembre | Anti-inflammatoire (hypothèse) | SMD −1,13 (IC −1,59 à −0,68) ; équivalent aux AINS (SMD 0,01) [A, forte hétérogénéité] (PMID 38770631) ; voir [Gingembre](../actifs/gingembre.md) | Complément | non consulté |
