@@ -29,6 +29,7 @@
   - `partielle` : tout le reste ;
   - `false` : références non contrôlées.
 - `python3 scripts/verifier.py` avant chaque commit ; `--dette` liste les fiches à compléter, `--pmid` interroge PubMed.
+- Statut réglementaire en France sans passer par le site de la BDPM (pages dynamiques, résultats vides pour un robot) : les fichiers plats sont téléchargeables, par exemple `https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt` (aussi `CIS_COMPO_bdpm.txt`, `CIS_CPD_bdpm.txt` pour les conditions de prescription et `CIS_CIP_bdpm.txt` pour le taux de remboursement et le prix). Séparateur tabulation, encodage ISO-8859-1 pour `CIS_COMPO`. Chercher la substance **avec ses accents** (« fébuxostat », pas « febuxostat »). Ces fichiers donnent l'existence, la liste de prescription et le remboursement d'une spécialité, **pas ses indications** : ne pas conclure sur l'indication. Une absence est un fait daté (« aucune spécialité de X, fichiers téléchargés le AAAA-MM-JJ »). Une recherche par sous-chaîne peut ramener des substances voisines (« sirolimus » trouve aussi le temsirolimus).
 - `python3 scripts/verifier_sources.py` (réseau) : contrôle croisé des PMID via Europe PMC et OpenAlex (PMID introuvable, article rétracté ou retiré, DOI discordant, texte intégral libre ; `--texte` liste les PMCID). À lancer avant un gros commit de références ; ne prouve pas que le chiffre cité figure dans l'article.
 
 ## Ordre de recherche
