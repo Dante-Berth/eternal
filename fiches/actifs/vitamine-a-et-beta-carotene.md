@@ -61,7 +61,7 @@ sources_verifiees: partielle
 - **Hypervitaminose A chronique** (maux de tête, atteinte hépatique, os) : sur la base de la physiologie, non sourcée dans cette fiche [?].
 - **Os** : forts apports de rétinol chez la personne âgée ou ostéoporotique, voir ci-dessus [A, contradictoire].
 - Interactions : cumul avec isotrétinoïne, acitrétine ou rétinoïdes oraux (risque d'excès) ; cumul vitamine A du multivitamine + huile de foie de morue + foie. Interactions médicamenteuses détaillées non recherchées [?].
-- Le bêta-carotène en excès colore la peau en orange (caroténodermie) sans toxicité hépatique : non sourcé ici [?].
+- Le bêta-carotène en excès colore la peau en jaune-orange (caroténodermie) : revue d'environ 100 cas, coloration diffuse, surtout sur les zones épaisses (paume), durée de 14 jours à 4,5 ans [B, revue de cas] (PMID 37916485). L'absence de toxicité hépatique n'est pas établie dans ce résumé [?].
 - Vomissements dans les 48 h après une forte dose chez l'enfant [A] (PMID 35294044).
 
 ## Mythes marketing démontés
@@ -84,5 +84,6 @@ Aucune fiche produit. Voir aussi [vitamine E](vitamine-e.md) pour l'autre antiox
 - PMID 38711977 — Lerner, *Front Endocrinol* 2024 (revue). doi:10.3389/fendo.2024.1298851
 - PMID 35294044 — Imdad et al., Cochrane 2022. doi:10.1002/14651858.CD008524.pub4
 - PMID 37702300 — Cochrane 2023 lutéine/zéaxanthine DMLA, abstract non relu dans cette session (repris de la fiche luteine-et-zeaxanthine) [partiel]
+- PMID 37916485 — Kapsetaki ME, *Int J Dermatol* 2024 (caroténodermie d'origine alimentaire, revue de cas). doi:10.1111/ijd.16891
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
