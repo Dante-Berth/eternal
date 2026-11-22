@@ -21,8 +21,8 @@ L'immunothérapie vise la physiopathologie allergique elle-même (EAACI) ; les s
 ## Traitements classés par niveau de preuve
 | Actif | Mécanisme | Preuve | Statut FR | Coût/mois |
 |---|---|---|---|---|
-| Antihistaminique + corticoïde nasal (azélastine-fluticasone) | Anti-allergique + anti-inflammatoire local | Mieux classé sur score nasal, oculaire et qualité de vie [A, certitude haute à modérée] (PMID 39548801) | Médicaments ; BDPM non consultée | non consulté |
-| Corticoïde nasal (furoate de fluticasone, etc.) | Anti-inflammatoire local | Deuxième classe la plus efficace [A] (PMID 39548801) | Médicaments, certains sans ordonnance, non vérifié | non consulté |
+| Antihistaminique + corticoïde nasal (azélastine-fluticasone) | Anti-allergique + anti-inflammatoire local | Mieux classé sur score nasal, oculaire et qualité de vie [A, certitude haute à modérée] (PMID 39548801) | Liste I (BDPM, consultée le 2026-11-22) : 13 spécialités contenant de l'azélastine ; association azélastine-fluticasone non isolée dans la recherche par substance | azélastine remboursée à 30 % pour 11 spécialités, sans taux pour 2 ; coût non relevé |
+| Corticoïde nasal (furoate de fluticasone, etc.) | Anti-inflammatoire local | Deuxième classe la plus efficace [A] (PMID 39548801) | Liste I (BDPM, consultée le 2026-11-22) : furoate de fluticasone 9 spécialités, propionate de fluticasone 60 (voies nasale et autres) | remboursement 30 % ou 65 % selon la spécialité ; coût non relevé |
 | Immunothérapie allergénique (SLIT, SCIT) | Modifie la réponse immunitaire | Bénéfice à court terme ; ≥ 3 ans pour un effet durable ; graminées les mieux établies [A] (PMID 28940458) ; réseau de 22 ECR, 4 941 patients : SLIT acarien classé en tête, devant SCIT acarien et pharmacothérapie [A] (PMID 37063866) | Médicaments biologiques (allergènes) ; non consulté | non consulté |
 | Lavage salin | Rinçage mécanique des allergènes | Gravité réduite vs rien à ≤ 3 mois ; qualité faible à très faible [A, faible] ; vs corticoïde nasal : incertain (PMID 29932206) | Dispositif | non consulté |
 
