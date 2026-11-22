@@ -4,6 +4,7 @@
 
 ## Conditions
 - [Acné](../../fiches/conditions/acne.md)
+- [Onychomycose (mycose des ongles)](../../fiches/conditions/onychomycose.md)
 - [Dermite séborrhéique et pellicules](../../fiches/conditions/dermite-seborrheique-et-pellicules.md)
 - [Rosacée](../../fiches/conditions/rosacee.md)
 - [Dermatite atopique (eczéma)](../../fiches/conditions/dermatite-atopique.md)
