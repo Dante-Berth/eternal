@@ -5,6 +5,7 @@
 Périmètre : ce qui pèse le plus sur la mortalité et la durée de vie en bonne santé. Les fiches distinguent un marqueur qui bouge (tension, ApoB, HbA1c) d'un résultat clinique (infarctus, AVC, mortalité). Liens utiles dans les autres dossiers : [bilans biologiques](../../fiches/conditions/bilans-biologiques.md), [sémaglutide et GLP-1](../../fiches/actifs/semaglutide-et-glp1.md), [metformine](../../fiches/actifs/metformine.md), [oméga-3](../../fiches/actifs/omega-3.md), [exercice physique](../../fiches/actifs/exercice-physique.md).
 
 ## Conditions
+- [Insuffisance veineuse chronique](../../fiches/conditions/insuffisance-veineuse-chronique.md)
 - [Tension artérielle](../../fiches/conditions/tension-arterielle.md)
 - [ApoB, lipides et statines](../../fiches/conditions/apob-lipides-et-statines.md)
 - [Glycémie et prédiabète](../../fiches/conditions/glycemie-et-prediabete.md)
