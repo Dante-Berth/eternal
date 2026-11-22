@@ -60,7 +60,7 @@ Les seuils sont dans les fiches par marqueur, pour ne pas les dupliquer ; cette 
 - **Un bénéfice hors cardiovasculaire** : Ferrucci écrit que savoir si moduler l'inflammation améliore l'évolution des problèmes non cardiovasculaires est controversé, et que l'effet sur fragilité et multimorbidité repose sur des mécanismes qui « requièrent confirmation chez l'humain » [B, revue] (PMID 30065258).
 - **Un score d'inflammaging validé en pratique** : Franceschi propose de nouveaux biomarqueurs (méthylation, glycomique, métabolomique) pour évaluer l'âge biologique [revue, hypothèse] (PMID 30046148) ; voir [horloges épigénétiques](horloges-epigenetiques-et-age-biologique.md). Un score pour décider d'un traitement : non établi [?].
 - **Que les compléments « anti-inflammatoires » réduisent le risque** : une baisse de CRP isolée n'est pas un critère clinique (voir [fiche CRP](biomarqueur-crp-hscrp.md)).
-- **Le statut en France de la colchicine à 0,5 mg/j en prévention cardiovasculaire** : non consulté (BDPM) [?].
+- **Le statut en France de la colchicine à 0,5 mg/j en prévention cardiovasculaire** : BDPM (fichiers téléchargés le 2026-11-22) : 2 spécialités de colchicine, toutes deux en liste I et remboursées à 65 % (Colchimax, colchicine Opocalcium 1 mg) ; aucune spécialité à 0,5 mg dans ces résultats, et l'indication en prévention cardiovasculaire n'y figure pas.
 
 ## Leviers non médicamenteux documentés
 Pas des « traitements de l'inflammaging », mais des leviers qui font baisser des marqueurs :
