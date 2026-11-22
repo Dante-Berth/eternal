@@ -19,7 +19,7 @@ sources_verifiees: partielle
 
 ## Mécanisme proposé
 - Agoniste des récepteurs du GIP, du GLP-1 et du glucagon : les deux premiers réduisent l'appétit et améliorent la glycémie ; l'action sur le glucagon est censée augmenter la dépense énergétique et la combustion des graisses du foie. Mécanisme décrit par les essais, part de chaque récepteur dans l'effet humain non établie [?].
-- Graisse du foie : essai de phase 2a dans la stéatose hépatique métabolique (PMID 38858523) ; chiffres non extraits ici [?].
+- Graisse du foie : ECR de phase 2a en double aveugle (n = 98, sous-étude d'un essai d'obésité) : la graisse hépatique baisse de 42,9 % (dose la plus faible) à 82,4 % (dose la plus élevée) à 24 semaines vs +0,3 % sous placebo, et 86 % des participants de la dose la plus élevée atteignent une graisse hépatique normale (< 5 %) vs 0 % sous placebo [B, ECR de phase 2a n=98] (PMID 38858523). Pas de critère clinique (fibrose, événements hépatiques).
 
 ## Preuves par indication
 | Indication | Résultat | Preuve |
@@ -76,7 +76,7 @@ Aucun (règle 7).
 - PMID 42814954 — Jastreboff AM et al., TRIUMPH-1, *N Engl J Med* 2026. doi:10.1056/NEJMoa2604169 (résumé relu).
 - PMID 42810372 — Bellido V et al., TRIUMPH-2, *Lancet* 2026. doi:10.1016/S0140-6736(26)01861-1 (résumé relu).
 - PMID 40609566 — Coskun T et al., composition corporelle, *Lancet Diabetes Endocrinol* 2025. doi:10.1016/S2213-8587(25)00092-0 (résumé relu).
-- PMID 38858523 — Sanyal AJ et al., stéatose hépatique, *Nat Med* 2024 (titre relu, chiffres non extraits).
+- PMID 38858523 — Sanyal AJ et al., stéatose hépatique, *Nat Med* 2024 (résumé relu le 2026-11-22).
 - PMID 42168638 — Laroche ML et al., dysesthésies et GLP-1, *Eur J Clin Pharmacol* 2026. doi:10.1007/s00228-026-04079-7 (résumé relu).
 - PMID 25168622 — Krug O et al., *Eur J Clin Pharmacol* 2014. doi:10.1007/s00228-014-1743-5 (repris de la fiche [épitalon](epitalon.md)).
 - PMID 30029448 — Janvier S et al., *Talanta* 2018. doi:10.1016/j.talanta.2018.06.023 (repris de la fiche épitalon).
