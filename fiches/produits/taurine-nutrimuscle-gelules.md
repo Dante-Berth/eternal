@@ -33,8 +33,8 @@ Complément alimentaire ; l'acide aminé n'est pas un médicament. Évaluation E
 |---|---|
 | Hydratation et équilibre électrolytique, endurance, résistance à la fatigue | Endurance : g = 0,40 sur 10 études (PMID 29546641), mais g = 0,25 et certitude basse à très basse en dose unique, résultats fragiles (PMID 40852891) [A, faible certitude] |
 | Force et puissance | Non retrouvé dans les méta-analyses lues pour la fiche taurine [?] |
-| Digestion et absorption des graisses | Non vérifié [?] |
-| « Synergie » avec créatine, caféine, BCAA | Non vérifié [?] ; la hausse de tension des boissons énergisantes vient de la caféine, pas de la taurine (PMID 30805607) [B] |
+| Digestion et absorption des graisses | Seule donnée humaine retrouvée : mucoviscidose (21 enfants, ECR croisé en double aveugle 12 mois), coefficient d'absorption des graisses inchangé sous taurine (84,0 % vs 84,4 %) [B, ECR croisé n=21] (PMID 3309233) ; aucune donnée chez le sujet sain [?] |
+| « Synergie » avec créatine, caféine, BCAA | Caféine + taurine : méta-analyse en réseau de 12 études, effet crédible sur la capacité anaérobie (g = 0,46) et le temps de réaction (g = 0,75) vs caféine ou taurine seules [A, faible effectif] (PMID 41032459) ; créatine + taurine : un ECR croisé simple aveugle (12 étudiants en sport, chaleur humide) montre un temps jusqu'à épuisement plus long vs placebo, sans différence entre groupes sur les sprints répétés [B, ECR croisé n=12] (PMID 39972259) ; BCAA : [?] ; la hausse de tension des boissons énergisantes vient de la caféine, pas de la taurine (PMID 30805607) [B] |
 | Anti-âge (non revendiqué sur la page lue) | Chez l'humain, aucune donnée de longévité ; la baisse de taurine avec l'âge est contestée (PMID 37289866, PMID 41061678, PMID 40472098) |
 
 Voir [taurine](../actifs/taurine.md).
@@ -59,6 +59,7 @@ Non consultés [?].
 ## Sources
 1. Nutrimuscle, « Taurine en gélules » — https://eu.nutrimuscle.com/fr/products/taurine-en-gelules (consulté le 2026-10-12)
 2. Nutritienda, Prolab Taurine 1000 mg — résultat de recherche du 2026-10-12, page non lue.
-3. PMID 41275513, PMID 40852891, PMID 29546641, PMID 30805607, PMID 18325648, PMID 26781281, PMID 40546935, PMID 37289866, PMID 41061678, PMID 40472098, PMID 40369079 : études reprises de la fiche [taurine](../actifs/taurine.md) (résumés relus lors de sa rédaction).
+3. PMID 41275513, PMID 40852891, PMID 29546641, PMID 30805607, PMID 18325648, PMID 26781281, PMID 40546935, PMID 37289866, PMID 41061678, PMID 40472098, PMID 40369079 : études reprises de la fiche [taurine](../actifs/taurine.md) (résumés relus lors de sa rédaction)
+4. PMID 3309233 (Thompson 1987), PMID 41032459 (Deng 2025), PMID 39972259 (Yu 2025) : résumés lus le 2026-11-22.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
