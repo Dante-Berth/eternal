@@ -53,6 +53,7 @@ Périmètre : dépistages organisés, tabac, alcool, vaccins. Souvent les levier
 - [Maladie cœliaque et intolérances : quand dépister](../../fiches/conditions/maladie-coeliaque-et-intolerances.md)
 - [Syndrome du côlon irritable : ce qui soulage vraiment](../../fiches/conditions/syndrome-colon-irritable.md)
 - [Constipation chronique : ce qui marche vraiment](../../fiches/conditions/constipation-chronique.md)
+- [Hémorroïdes : phlébotoniques, procédures, grossesse](../../fiches/conditions/hemorroides.md)
 
 ## Vaccins de l'adulte
 - [Zona (Shingrix) et lien démence](../../fiches/actifs/vaccin-zona-shingrix.md)
