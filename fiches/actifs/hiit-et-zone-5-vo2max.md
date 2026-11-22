@@ -45,8 +45,8 @@ Intervalles proches du VO2max (zone 5, ~90-95 % FC max dans les protocoles 4x4) 
 ### Populations particulières
 - Patients CV à haut risque, 4 semaines (161 pers., rétrospectif) : gain de VO2 pic 2,6 (HIIT) vs 2,8 mL/kg/min (intervalles modérés), événements indésirables légers < 1 %, aucun événement cardiaque grave [B, étude rétrospective] (PMID 41671384).
 - Après AVC : revue de 20 études, 658 pers. : aucun décès lié au HIIT, risque d'événements indésirables non différent ; applicable à des survivants choisis, plutôt jeunes et peu atteints, supervisés [A, certitude faible à modérée] (PMID 41232083).
-- Diabète de type 2 : méta-analyse de 21 ECR HIIT vs MICT sur glycémie, résultats non extraits ici [?] (PMID 42211454).
-- Obèses : réseau de méta-analyses HIIT vs MICT sur composition corporelle, non extrait ici [?] (PMID 41998744).
+- Diabète de type 2 : méta-analyse de 21 ECR HIIT vs MICT sur glycémie, HIIT vs MICT : glycémie à jeun et VO2max plus améliorées sous HIIT, HbA1c réduite dans les deux cas sans différence entre les deux ; IMC, LDL et HDL sans différence ; les auteurs jugent les études peu nombreuses et de qualité limitée [A, faible certitude] (PMID 42211454).
+- Obèses : réseau de méta-analyses HIIT vs MICT sur composition corporelle (18 ECR, 8-16 semaines) : HIIT ≥ 75 min/semaine vs témoin, masse grasse −3,05 points (IC crédible −4,69 à −1,42), tour de taille −4,82 cm, VO2max +5,94 mL/kg/min (2,97 à 8,88), premier au classement SUCRA [A, faible certitude] (PMID 41998744).
 
 ### Comparaison à l'entraînement continu (MICT)
 Avantage du HIIT sur le VO2max faible mais répété ; équivalence sur tension, lipides, tour de taille (PMID 41810896, PMID 42730846). Gains de temps réels : l'essentiel de l'effet est obtenu avec des séances courtes (PMID 42730846). L'observance à long terme hors supervision n'est pas établie [?].
