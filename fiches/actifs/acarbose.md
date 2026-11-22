@@ -39,7 +39,7 @@ Limites : le principal essai humain positif (STOP-NIDDM) a fait l'objet d'une co
 STOP-NIDDM : 100 mg trois fois par jour, titré progressivement, chez des patients avec intolérance au glucose, sous surveillance médicale (PMID 12876091). Les doses utilisées pour un usage « longévité » chez le sujet sain ne sont pas étudiées [?]. Aucune posologie personnelle n'est donnée ici : c'est une décision médicale.
 
 ## Formes disponibles et statut
-- Comprimés : médicament sur ordonnance (diabète de type 2). Statut et indications précises à confirmer en BDPM (non consulté pour cette fiche).
+- Comprimés : médicament sur ordonnance (diabète de type 2). BDPM (fichiers téléchargés le 2026-11-22) : 12 spécialités d'acarbose, toutes en liste I et remboursées à 65 % ; les indications ne figurent pas dans ces fichiers.
 - Usage longévité ou prévention primaire chez le sujet sans diabète ni prédiabète : hors AMM, aucune recommandation officielle trouvée [?].
 - AMA/WADA : l'acarbose ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 - Vente en ligne hors ordonnance : circuit illégitime, risque de produit non conforme.

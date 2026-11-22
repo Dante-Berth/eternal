@@ -35,7 +35,7 @@ Limite : l'effet sur la glycémie, les lipides et le poids n'était pas différe
 Dans MASTERS, la dose était celle d'un traitement antidiabétique, sous surveillance. Pas de forme « longévité » légale en France : la vente est sous ordonnance. Aucune posologie n'est donnée ici ; c'est une décision médicale.
 
 ## Formes disponibles et statut
-- Comprimés : médicament sur ordonnance (diabète de type 2). Statut et indications à confirmer en BDPM (non consulté pour cette fiche).
+- Comprimés : médicament sur ordonnance (diabète de type 2). BDPM (fichiers téléchargés le 2026-11-22) : 76 spécialités contenant de la metformine, toutes en liste I, remboursées à 15, 30 ou 65 % selon la spécialité (association ou non) ; les indications ne figurent pas dans ces fichiers.
 - Prescription pour la longévité : hors AMM, à la discrétion d'un médecin ; aucune recommandation officielle de l'utiliser pour le vieillissement [?].
 - AMA/WADA : la metformine ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 - Vente en ligne « sans ordonnance » : circuit illégitime, risque de qualité et de contrefaçon.
