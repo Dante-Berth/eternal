@@ -48,7 +48,7 @@ Pas de dose reprise. La manœuvre doit être faite après confirmation par le te
 Vertige avec déficit neurologique, céphalée inhabituelle, troubles de la parole ou de la vision : urgence, ce n'est pas un VPPB ; la recommandation demande de différencier le VPPB des autres causes de vertige (PMID 28248609). Récidives fréquentes ou persistance au-delà d'un mois : avis ORL ; critères précis non repris ici [?].
 
 ## Sources
-- PMID 25485940 — Hilton MP, Pinder DK, *Cochrane Database Syst Rev* 2014 (manœuvre d'Epley). doi:10.1002/14651858.CD003162.pub3
+- PMID 25485940 — Hilton MP et al., *Cochrane Database Syst Rev* 2014 (manœuvre d'Epley). doi:10.1002/14651858.CD003162.pub3
 - PMID 28248609 — Bhattacharyya N et al., *Otolaryngol Head Neck Surg* 2017 (recommandation, mise à jour). doi:10.1177/0194599816689667
 - PMID 32759193 — Jeong SH et al., *Neurology* 2020 (vitamine D et calcium, prévention des récidives). doi:10.1212/WNL.0000000000010343
 - PMID 40308226 — Li Y et al., *Front Neurol* 2025 (vitamine D et VPPB, méta-analyse). doi:10.3389/fneur.2025.1560616

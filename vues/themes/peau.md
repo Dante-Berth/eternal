@@ -4,6 +4,7 @@
 
 ## Conditions
 - [Acné](../../fiches/conditions/acne.md)
+- [Dermite séborrhéique et pellicules](../../fiches/conditions/dermite-seborrheique-et-pellicules.md)
 - [Rosacée](../../fiches/conditions/rosacee.md)
 - [Dermatite atopique (eczéma)](../../fiches/conditions/dermatite-atopique.md)
 - [Psoriasis](../../fiches/conditions/psoriasis.md)

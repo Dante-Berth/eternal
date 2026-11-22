@@ -1,10 +1,10 @@
 # Cible : cheveux
 
-Cheveux et cuir chevelu. 45 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Cheveux et cuir chevelu. 46 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
-## Conditions (6)
+## Conditions (7)
 
-[Alopécie androgénétique](../../fiches/conditions/alopecie-androgenetique.md) [A] · [Alopécie androgénétique chez la femme (FPHL)](../../fiches/conditions/alopecie-androgenetique-femme.md) [B] · [Effluvium télogène](../../fiches/conditions/effluvium-telogene.md) [B] · [Mode de vie, sport et cheveux](../../fiches/conditions/mode-de-vie-et-cheveux.md) [B] (aussi : longevite) · [SOPK (syndrome des ovaires polykystiques)](../../fiches/conditions/sopk-syndrome-ovaires-polykystiques.md) [A] (aussi : hormones-sexualite, coeur-metabolisme, peau, sante-mentale) · [Épaississement et diamètre du cheveu](../../fiches/conditions/epaississement-et-diametre-du-cheveu.md) [A]
+[Alopécie androgénétique](../../fiches/conditions/alopecie-androgenetique.md) [A] · [Alopécie androgénétique chez la femme (FPHL)](../../fiches/conditions/alopecie-androgenetique-femme.md) [B] · [Dermite séborrhéique et pellicules : antifongiques, corticoïdes, shampooings](../../fiches/conditions/dermite-seborrheique-et-pellicules.md) [A] (aussi : peau) · [Effluvium télogène](../../fiches/conditions/effluvium-telogene.md) [B] · [Mode de vie, sport et cheveux](../../fiches/conditions/mode-de-vie-et-cheveux.md) [B] (aussi : longevite) · [SOPK (syndrome des ovaires polykystiques)](../../fiches/conditions/sopk-syndrome-ovaires-polykystiques.md) [A] (aussi : hormones-sexualite, coeur-metabolisme, peau, sante-mentale) · [Épaississement et diamètre du cheveu](../../fiches/conditions/epaississement-et-diametre-du-cheveu.md) [A]
 
 ## Biomarqueurs (1)
 

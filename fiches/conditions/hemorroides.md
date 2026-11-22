@@ -50,6 +50,6 @@ Saignement rectal, surtout après 50 ans ou associé à un changement du transit
 - PMID 22895941 — Perera N et al., *Cochrane Database Syst Rev* 2012 (phlébotoniques). doi:10.1002/14651858.CD004322.pub3
 - PMID 36331754 — Lohsiriwat V et al., *Adv Ther* 2023 (récidive et traitements pharmacologiques). doi:10.1007/s12325-022-02351-7
 - PMID 34633439 — Jin JZ et al., *BJS Open* 2021 (traitements interventionnels, méta-analyse en réseau). doi:10.1093/bjsopen/zrab091
-- PMID 16034920 — Quijano CE, Abalos E, *Cochrane Database Syst Rev* 2005 (grossesse et post-partum). doi:10.1002/14651858.CD004077.pub2
+- PMID 16034920 — Quijano CE et al., *Cochrane Database Syst Rev* 2005 (grossesse et post-partum). doi:10.1002/14651858.CD004077.pub2
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
