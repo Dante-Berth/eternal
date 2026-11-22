@@ -43,7 +43,7 @@ Hypothèse : les flavanols augmentent la formation d'oxyde nitrique endothélial
 ## Sécurité, interactions, incompatibilités
 - **Métaux lourds** : sur 72 produits cacaotés américains (2014-2022), 43 % dépassaient la limite californienne (Prop 65) pour le plomb et 35 % pour le cadmium, 0 % pour l'arsenic ; médianes sous les limites, avec des valeurs aberrantes ; **les produits « bio » étaient plus souvent plus riches en plomb et cadmium** ; plusieurs portions par jour cumulées à d'autres sources peuvent dépasser les limites [B, une série de produits américains] (PMID 39144282). Données sur le marché français : non recherchées [?].
 - **Poids et glycémie** : méta-analyse de 35 ECR de cacao ou chocolat noir : pas d'effet sur le poids (−0,11 kg, IC −0,26 à 0,05), l'IMC ni le tour de taille ; réduction de la glycémie à jeun (−4,9 mg/dL, IC −8,3 à −1,5) et de la PA dans la méta-analyse de 31 ECR (SBP −2,5 mmHg, DBP −1,6 mmHg) (PMID 29553824 ; PMID 38931273) [A, hétérogène]. Une analyse en sous-groupe suggère une baisse de poids à ≥ 30 g/j pendant 4-8 semaines : hypothèse, pas un résultat principal. Pour 70-85 % vs 50 % : non comparé dans ces essais [?].
-- **Théobromine, caféine, sommeil, anxiété** : teneurs non extraites ; voir [caféine](cafeine.md) [?].
+- **Théobromine, caféine, sommeil, anxiété** : analyses de chocolats espagnols : théobromine de 4 à 10 mg/g dans les chocolats noirs (soit 400 à 1 000 mg pour 100 g) et caféine plus faible que dans le café [B, analyse de composition] (PMID 29207513) ; teneur en flavanols des 12 marques testées de 93,5 à 651,1 mg équivalent épicatéchine/100 g, sans lien fiable avec le pourcentage de cacao affiché [B, analyse de composition] (PMID 21699218). Effets sur le sommeil et l'anxiété : [?] ; voir [caféine](cafeine.md).
 - **Oxalates** : le chocolat figure parmi les aliments riches en oxalate dans le dosage de 1980 (PMID 7410821). Interactions médicamenteuses : non recherchées [?]. Effets indésirables du cacao dans la Cochrane : troubles digestifs et nausées chez 1 % des participants sous cacao vs 0,4 % sous contrôle [A] (PMID 28439881).
 
 ## Produits notables
@@ -78,5 +78,7 @@ Voir aussi : [alimentation : synthèse](alimentation.md) · [alimentation et cer
 - PMID 21699218 — Langer et al., *J Agric Food Chem* 2011 (flavanols, chocolats noirs du commerce). doi:10.1021/jf201398t
 - PMID 19754118 — Miller et al., *J Agric Food Chem* 2009 (flavan-3-ols, produits américains ; auteurs de la Hershey Company). doi:10.1021/jf901821x
 - PMID 7410821 — Kasidas et al., *J Hum Nutr* 1980 (oxalate des aliments). doi:10.3109/09637488009143446
+- PMID 29207513 — Sanchez JM et al., *Foods* 2017 (méthylxanthines dans les aliments en Espagne). doi:10.3390/foods6120109
+- PMID 21699218 — Langer S et al., *J Agric Food Chem* 2011 (flavanols et méthylxanthines, chocolats noirs du commerce). doi:10.1021/jf201398t
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
