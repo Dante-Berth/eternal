@@ -21,7 +21,7 @@ sources_verifiees: partielle
 - **Trois phases en pratique** : éviction, réintroduction, personnalisation. Les essais regroupés portent sur l'éviction et n'ont pas étudié la réintroduction (PMID 34376515) ; l'accompagnement par un diététicien est recommandé en 2e ligne par la BDA (PMID 27272325).
 - **Comparateurs des essais** : régime habituel, conseils BDA/NICE (alimentation saine), régime riche en FODMAP, régime « traditionnel » (PMID 34376515, 28846594). La définition du témoin varie, ce qui explique une partie de l'hétérogénéité.
 - **Durée des essais** : 3 à 12 semaines (PMID 40573159).
-- **Listes d'aliments** (blé, oignon, ail, légumineuses, certains fruits, polyols) : description courante, non extraite des résumés lus [?]. Voir [légumineuses](legumineuses.md), [ail et oignon](ail-et-oignon.md).
+- **Listes d'aliments** (blé, oignon, ail, légumineuses, certains fruits, polyols) : les résumés lus ne les énumèrent pas [?] ; une revue précise que les FODMAP sont les oligosaccharides (fructanes, galacto-oligosaccharides), les polyols (mannitol, sorbitol), le lactose et le fructose en excès par rapport au glucose, que les seuils « pauvre en FODMAP » ont été fixés par portion type, et que la teneur varie avec la transformation et le pays, les auteurs jugeant nécessaires des données de composition plus complètes à l’international [B, revue] (PMID 28244665). Voir [légumineuses](legumineuses.md), [ail et oignon](ail-et-oignon.md).
 
 ## Mécanisme
 Non revérifié [?]. Réduction des glucides fermentescibles (oligosaccharides, disaccharides, monosaccharides, polyols) qui peuvent déclencher ou aggraver les symptômes du SII (PMID 28846594).
@@ -50,5 +50,6 @@ Voir aussi : [légumineuses](legumineuses.md) · [ail et oignon](ail-et-oignon.m
 - PMID 28846594 — Altobelli E. et al., *Nutrients* 2017. doi:10.3390/nu9090940
 - PMID 40573159 — Kuźmin et al., *Nutrients* 2025. doi:10.3390/nu17122045
 - PMID 27272325 — McKenzie Y.A. et al., *J Hum Nutr Diet* 2016. doi:10.1111/jhn.12385
+- PMID 28244665 — Varney J et al., *J Gastroenterol Hepatol* 2017 (FODMAP : composition des aliments et seuils). doi:10.1111/jgh.13698
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
