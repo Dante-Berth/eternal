@@ -4,7 +4,7 @@ type: condition
 cibles: [muscle-os]
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-11-09
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Ténosynovites de la main : De Quervain (pouce) et doigt à ressort
@@ -14,8 +14,8 @@ Inflammation des gaines des tendons de la main, pas une tendinopathie de charge 
 ## TL;DR
 - Les revues de 2018 et 2019 concluent que les preuves sont **limitées** pour le traitement conservateur du doigt à ressort et de De Quervain ; les auteurs réclament davantage d'essais randomisés de bonne qualité [A, faible certitude].
 - Doigt à ressort : une revue de 2019 recommande l'immobilisation d'une seule articulation du doigt concerné pendant 6 à 10 semaines avec une orthèse ; les résultats étaient similaires quelle que soit l'articulation immobilisée [B, revue de séries et d'essais].
-- Revue de 2020 sur les modalités physiques du poignet et de la main : résumé non relu dans cette session, aucun chiffre repris ici [?].
-- Essai pilote (2023) : physiothérapie classique vs manipulation fasciale du doigt à ressort ; résultats non relus dans cette session [?].
+- Revue systématique de 2020 sur les modalités physiques (De Quervain, Dupuytren, doigt à ressort) : 15 études retenues sur 2 422, dont 10 ECR et seulement 2 à plus faible risque de biais ; pour De Quervain (7 articles), laser de basse intensité et ultrasons thérapeutiques sont les plus utilisés et jugés les plus efficaces ; pour le doigt à ressort (5 articles), les ondes de choc sont la modalité la plus étudiée ; les auteurs demandent des études de meilleure qualité (PMID 33065423) [B, revue d'essais de faible qualité].
+- Essai pilote randomisé (2023, 34 patients, 8 séances) : physiothérapie classique contre manipulation fasciale du doigt à ressort : QuickDASH et EVA améliorés dans les deux groupes à 6 mois, sans différence entre eux ; 22 % (stade 1), 30 % (stade 2) et 40 % (stade 3A) des patients ont eu besoin d'un traitement complémentaire (PMID 37129129) [B, ECR pilote n=34].
 
 ## Mécanismes
 Mécanisme non documenté dans les sources lues [?].
@@ -24,7 +24,7 @@ Mécanisme non documenté dans les sources lues [?].
 | Option | Ce que disent les sources | Preuve |
 |---|---|---|
 | Orthèse immobilisant une articulation (6 à 10 semaines) | Résultats similaires quelle que soit l'articulation | [B, revue] |
-| Modalités physiques (poignet et main) | Revue 2020 non relue dans le détail | [?] |
+| Modalités physiques (poignet et main) | Revue 2020 : 15 études (10 ECR, 2 à faible risque de biais) ; laser et ultrasons pour De Quervain, ondes de choc pour le doigt à ressort (PMID 33065423) | [B, faible qualité] |
 | Infiltration de corticoïde, manipulation fasciale | Non détaillées ici | [?] |
 
 ## Sécurité
