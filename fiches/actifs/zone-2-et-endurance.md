@@ -17,6 +17,8 @@ sources_verifiees: partielle
 - **VO2max et mortalité** : association forte et graduée, sans plafond observé [B, cohorte] (PMID 19454641, PMID 30646252). Cela ne montre pas que la zone 2 soit la façon d'augmenter le VO2max.
 - **Mitochondries** : l'entraînement continu à intensité faible ou modérée augmente le contenu mitochondrial musculaire de 23 ± 5 %, similaire à HIT (27 ± 5 %) et SIT (27 ± 7 %) à fréquence égale [A, méta-régression] (PMID 39390310). Par heure d'exercice, SIT et HIT sont plus efficaces.
 - **Répartition d'intensité** (polarisée vs autres) : pas de différence sur VO2max ni chronos chez des athlètes en réseau de méta-analyses [A] (PMID 39888556) ; sur-représenter la zone 2 ne se justifie pas par ces essais.
+- **Cortisol** : l'effort modéré continu ne provoque pas le pic du HIIT (PMID 42373698) ; effet durable sur le cortisol de repos mitigé selon la population ; rien sur la zone 2 ni la respiration nasale en particulier [?].
+- **Cognition** : l'exercice améliore cognition, mémoire et fonctions exécutives [A] (PMID 40049759) ; le rôle de la biogenèse mitochondriale dans ce gain n'est pas démontré chez l'humain [?].
 - **Mortalité spécifique zone 2** : aucune donnée comparative trouvée [?].
 
 ## Mécanisme
@@ -49,6 +51,19 @@ Méta-régression de 353 articles (5 973 participants, mitochondries) : gains si
 - RCT femmes obèses sédentaires (n=40, 10 semaines) : polarisé, HIIT et seuil améliorent tous VO2max, glycémie à jeun, LDL, masse grasse ; le groupe polarisé fait mieux sur plusieurs critères [B, ECR unique n=40] (PMID 42318265). Petit effectif, jeunes femmes, supervisé.
 - Cochrane sur HIIT chez sédentaires : voir [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md) pour la comparaison avec l'entraînement continu modéré (PMID 41810896).
 
+### Cortisol (recherches PubMed du 2026-11-23)
+Aucune étude trouvée sur « zone 2 » ou sur la respiration nasale à l'effort et le cortisol [?]. Ce qui existe porte sur l'exercice d'intensité modérée en général.
+- **Une séance** : à intensité modérée continue (< 65 % VO2max), le cortisol ne monte pas juste après l'effort et passe sous la valeur de repos à 2 h ; seule la séance HIIE (> 80 % VO2max) l'élève [B, 10 hommes, croisé randomisé] (PMID 42373698). Même schéma à travail égal chez 10 cyclistes entraînés : cortisol et ACTH plus hauts après HIIT (81,6 % VO2max) qu'après effort modéré (66,7 %) [B] (PMID 25096178). Une course de 5 km à intensité modérée n'a pas élevé le cortisol salivaire chez 21 étudiants [B] (PMID 41488959).
+- **Entraînement régulier, cortisol de repos** : résultats mitigés selon la population. Baisse chez des adultes (10 études, surtout cancer du sein, aucune personne âgée) : SMD -0,37 (-0,52 à -0,21) [A, certitude modérée, peu généralisable] (PMID 35777076) ; chez les 65 ans et plus, 22 ECR : baisse du cortisol [A, certitude faible à modérée] (PMID 35981715). Pas d'effet significatif chez les enfants et adolescents (14 études, différence -17,4 nmol/L) [A, certitude faible] (PMID 35727479). Lombalgie chronique (4 ECR) : cortisol plus haut après 6 semaines ou plus d'exercice [A, très hétérogène] (PMID 33073695).
+- **Intensité modérée vs reste** : réseau de 44 ECR, voir [stress chronique et cortisol](../conditions/stress-chronique-et-cortisol.md) (PMID 41441399).
+- **Respiration nasale** : aucune donnée sur le cortisol [?] ; la seule revue trouvée sur le souffle et le stress porte sur une méthode de respiration au repos, pas sur l'effort (PMID 40792649, résumé non relu).
+- **Lecture** : 25 minutes de zone 2 n'induisent pas de pic de cortisol, contrairement au HIIT ; le baisser durablement n'est pas démontré pour cette intensité, et une baisse mesurée n'a pas de bénéfice clinique prouvé (voir [biomarqueur cortisol](../biomarqueurs/biomarqueur-cortisol.md)).
+
+### Cognition et performance mentale
+- L'exercice améliore la cognition : revue de 133 revues (2 724 ECR, 258 279 participants) : cognition générale SMD 0,42, mémoire 0,26, fonctions exécutives 0,24 ; effets en général plus grands pour les intensités faibles et modérées [A] (PMID 40049759). Chez les 45 ans et plus (42 ECR) : flexibilité cognitive g = 0,34, mémoire de travail 0,39, inhibition 0,23, planification non améliorée ; le plus grand effet sur l'inhibition avec de l'aérobie de faible intensité, 20-45 min, 3-4 jours/semaine [A] (PMID 39326271).
+- **Rôle des mitochondries** : l'augmentation du contenu mitochondrial musculaire est démontrée chez l'humain (voir plus haut), pas son rôle dans le gain cognitif. Une revue narrative cite la biogenèse mitochondriale parmi 5 mécanismes possibles, à côté des facteurs de croissance, du lactate, de l'inflammation et des neurotransmetteurs, sans l'isoler (PMID 36736379) [C/D selon les mécanismes, revue narrative]. Aucun essai humain trouvé qui mesure la biogenèse mitochondriale et relie son changement au gain cognitif d'un entraînement en zone 2 [?].
+- **Performance physique** : le VO2max et l'endurance progressent avec l'entraînement aérobie ; le gain de contenu mitochondrial est le même avec HIT/SIT à fréquence égale (PMID 39390310). Pas d'avantage démontré de la zone 2 seule sur le chrono (PMID 39888556).
+
 ### Répartition de l'intensité (athlètes)
 | Étude | Résultat | Preuve |
 |---|---|---|
@@ -64,7 +79,9 @@ Méta-régression de 353 articles (5 973 participants, mitochondries) : gains si
 - **« Il faut 80 % de zone 2 (entraînement polarisé) pour progresser »** : avantage du polarisé limité au VO2peak, chez des athlètes très entraînés et sur moins de 12 semaines ; aucune différence sur le chrono ni les seuils (tableau ci-dessus, PMID 38717713) [A].
 - **« Zone 2 = la zone magique de la longévité »** : la mortalité est associée à la condition physique (cohortes), pas à une zone d'entraînement testée [B]. Pas de comparaison zone 2 vs autres intensités sur la mortalité [?].
 - **« Zone 2 pour construire les mitochondries, le HIIT non »** : faux d'après la méta-régression : HIT et SIT augmentent le contenu mitochondrial autant, plus par heure d'exercice [A] (PMID 39390310).
-- **« Le HIIT détruit le cortisol/les articulations, la zone 2 est sûre »** : non étayé par les sources lues [?] ; voir sécurité dans [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md).
+- **« Le HIIT fait monter le cortisol, la zone 2 non »** : vrai pour l'effet aigu (PMID 42373698, 25096178) [B], mais transitoire : retour sous la valeur de repos en 2 h, et normalisation à 24 h après HIIT (PMID 34022085). Aucune donnée de santé ne montre que ce pic soit nuisible chez un sujet sain [?] ; voir sécurité dans [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md).
+- **« La zone 2 améliore le cerveau grâce à la biogenèse mitochondriale »** : l'exercice améliore bien la cognition [A] (PMID 40049759), et les mitochondries musculaires augmentent [A] (PMID 39390310), mais le lien entre les deux n'est pas démontré chez l'humain [?].
+- **« Respirer par le nez fait baisser le cortisol à l'effort »** : aucune étude trouvée [?]. Le nez sert surtout de repère d'intensité.
 - **« Zone 2 = 180 moins l'âge » (ou 220 moins l'âge)** : formules approximatives. La régression de 351 études (18 712 sujets) donne FC max = 208 − 0,7 × âge, indépendante du sexe et du niveau d'activité, et montre que « 220 − âge » sous-estime la FC max des personnes âgées (PMID 11153730) [A]. Sur 4 796 adultes testés à l'effort maximal, la formule 209,3 − 0,72 × âge est juste en moyenne mais l'erreur individuelle est grande (erreur-type 11,35 bpm, limites d'accord d'environ ±25 bpm) : les auteurs déconseillent de s'en servir pour juger l'effort (PMID 26920596) [B]. La zone 2 dépend en outre de la méthode et le seuil individuel varie (PMID 41302017, animal). Un test lactate ou ventilatoire donne la valeur réelle.
 - **« Lactate zone 2 entre 1,7 et 2 mmol/L »** : valeur non vérifiée dans mes sources [?].
 - **Montres connectées et FC max** : la précision des estimations n'a pas été vérifiée ici [?].
@@ -100,5 +117,17 @@ Résumés lus via PubMed MCP. Les chiffres sont ceux des résumés.
 - PMID 41810896 : Strauss JA et al. HIIT, Cochrane, sédentaires.
 - PMID 32100573 : Franklin BA et al. AHA scientific statement, risques de l'exercice.
 - PMID 34574843 : Franklin BA et al. Chronic stress, exercise and CVD (revue).
+- PMID 42373698 : Steroid hormone responses to three exercise modalities by LC-MS/MS, randomized crossover (Sci Rep 2026). doi:10.1038/s41598-026-58281-9 (résumé relu)
+- PMID 25096178 : Metabolic and hormonal responses to isoenergetic HIIT and continuous moderate-intensity exercise (Am J Physiol Endocrinol Metab 2014). doi:10.1152/ajpendo.00276.2014 (résumé relu)
+- PMID 41488959 : Single-task vs dual-task acute moderate-intensity exercise, cortisol and cognition (Front Psychol 2025). doi:10.3389/fpsyg.2025.1700931 (résumé relu)
+- PMID 35777076 : De Nys L et al. Effects of physical activity on cortisol and sleep, meta-analysis (Psychoneuroendocrinology 2022). doi:10.1016/j.psyneuen.2022.105843 (résumé relu)
+- PMID 35981715 : De Nys L et al. Physical activity, cortisol and DHEA(S) in older adults, meta-analysis (J Aging Phys Act 2023). doi:10.1123/japa.2021-0501 (résumé relu)
+- PMID 35727479 : Jansson D et al. Resistance and endurance training, hormones in children and adolescents (Sports Med Open 2022). doi:10.1186/s40798-022-00471-6 (résumé relu)
+- PMID 33073695 : Barros Dos Santos AO et al. Exercise, low back pain and cortisol, meta-analysis (Pain Manag 2021). doi:10.2217/pmt-2020-0020 (résumé relu)
+- PMID 40792649 : The A52 Breath Method, narrative review of breathwork (2025) (résumé non relu, cité pour absence de données à l'effort)
+- PMID 40049759 : Singh B et al. Exercise and cognition, umbrella review (Br J Sports Med 2025). doi:10.1136/bjsports-2024-108589 (résumé relu)
+- PMID 39326271 : Ye M et al. Aerobic exercise and executive function, middle-aged and older adults (Int J Nurs Stud 2024). doi:10.1016/j.ijnurstu.2024.104912 (résumé relu)
+- PMID 36736379 : Physical activity for cognitive health, neurobiological mechanisms (Ageing Res Rev 2023). doi:10.1016/j.arr.2023.101868 (résumé relu, revue narrative)
+- PMID 34022085 : Dote-Montero M et al. HIIT acute and cortisol, méta-analyse (Scand J Med Sci Sports 2021), voir [stress chronique et cortisol](../conditions/stress-chronique-et-cortisol.md)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
