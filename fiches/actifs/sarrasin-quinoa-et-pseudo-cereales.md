@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [coeur-metabolisme, prevention]
 preuve_globale: B
 statut_fr: aliment
-derniere_maj: 2026-10-18
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Sarrasin, quinoa et pseudo-céréales
@@ -28,7 +28,8 @@ Le sarrasin et le quinoa sont des graines de plantes non graminées (pseudo-cér
 | Quinoa : triglycérides | 50 g/j réduit les TG chez des personnes en surpoids (n = 50) ; 25 g/j : pas de changement (PMID 29955719) | [B, ECR unique n = 50] |
 | Quinoa : glycémie à jeun | 7 ECR, relation non linéaire, pente plus marquée vers 25 g/j (PMID 36847233) | [A, peu d'essais] |
 | Quinoa : poids, IMC | pas d'effet significatif (PMID 36847233, 29955719) | [A] |
-| Millet, amarante, teff, épeautre, riz sauvage | non recherchés | [?] |
+| Millet perlé (réponse glycémique et satiété) | ECR croisé, 14 adultes de poids normal, repas appariés en glucides disponibles : réponse glycémique globale (capteur de glucose en continu) plus basse avec tous les aliments à base de millet et le couscous de blé qu'avec le riz blanc (p ≤ 0,05) ; vidange gastrique normale (< 3 h) et sans différence entre aliments ; satiété meilleure seulement avec le couscous de millet fait maison (PMID 33308328) | [B, ECR croisé n=14, critères glycémiques] |
+| Amarante, teff, épeautre, riz sauvage | non recherchés | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
 - **Quinoa** : 15 à 50 g/j selon les essais, 28 à 180 jours (PMID 36847233) ; 25 et 50 g/j dans l'essai sur les TG (PMID 29955719).
@@ -54,6 +55,7 @@ Fiche d'aliment générique, aucun produit fiché.
 Voir aussi : [céréales complètes et raffinées](cereales-completes-et-raffinees.md) · [avoine et β-glucanes](avoine-et-beta-glucanes.md) · [blé, gluten, épeautre](ble-gluten-epeautre-et-cereales-anciennes.md) · [légumineuses](legumineuses.md) · [alimentation : synthèse](alimentation.md).
 
 ## Sources
+- PMID 33308328 — Hayes AMR et al., *Br J Nutr* 2021. doi:10.1017/S0007114520005036
 - PMID 29762481 — Li L et al., *Nutrients* 2018 (sarrasin et marqueurs de risque CV, revue systématique et méta-analyse). Titre et auteurs vérifiés sur PubMed le 2026-11-20. doi:10.3390/nu10050619
 - PMID 28582812 — Dinu et al., *Asia Pac J Clin Nutr* 2017 (sarrasin, SGNC). doi:10.6133/apjcn.072016.07
 - PMID 29955719 — Navarro-Perez et al., *Curr Dev Nutr* 2017 (quinoa, triglycérides). doi:10.3945/cdn.117.001321
