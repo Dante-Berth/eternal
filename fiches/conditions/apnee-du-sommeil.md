@@ -4,7 +4,7 @@ type: condition
 cibles: [prevention, coeur-metabolisme]
 preuve_globale: B
 statut_fr: mixte
-derniere_maj: 2026-10-15
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Apnée obstructive du sommeil : dépistage, risques cardiovasculaires, traitements
@@ -27,7 +27,7 @@ Obstructions répétées des voies aériennes supérieures pendant le sommeil, a
 |---|---|---|---|---|
 | PPC (CPAP) | maintient les voies aériennes ouvertes | symptômes et qualité de vie améliorés ; événements CV non réduits : HR 1,10 (SAVE) [B, ECR unique n=2717] (PMID 27571048) ; HR 1,01 [A] (PMID 37787793) ; PA : SBP -2,6 mmHg si PA non contrôlée contre 0 si contrôlée [A] (PMID 39401854) | dispositif remboursé sous conditions (ameli, 2026-08-07) | pris en charge, reste à charge non recherché |
 | Perte de poids (diète, chirurgie, médicaments) | réduit la charge adipeuse cervicale/abdominale ; ECR de 89 hommes sous PPC avec apnée modérée à sévère : perte de 7,1 kg et IAH −23,6 événements/h vs contrôle à 8 semaines (PMID 35452108) [B, ECR n=89, programme multidisciplinaire] | tirzepatide : IAH -25,3 vs -5,3 /h (essai 1, différence -20,0 ; -25,8 à -14,2) ; essai 2 (sous PPC) différence -23,8 [B, 2 ECR phase 3] (PMID 38912654). Ameli : même une perte modérée réduit nettement la sévérité (non vérifié contre un essai) [?] | tirzepatide : AMM OSA non vérifiée [?] | non recherché |
-| Orthèse d'avancée mandibulaire | avance la mâchoire, élargit le pharynx | moins efficace que la PPC sur l'IAH : différence de −7,1 événements/h en faveur de la PPC (méta-analyse de 14 ECR, 496 patients ; PMID 32534403) [A] ; événements cardiovasculaires : non relus [?] | dispositif sur mesure remboursé sous entente préalable (ameli, 2026-08-07) | non recherché |
+| Orthèse d'avancée mandibulaire | avance la mâchoire, élargit le pharynx | moins efficace que la PPC sur l'IAH : différence de −7,1 événements/h en faveur de la PPC (méta-analyse de 14 ECR, 496 patients ; PMID 32534403) [A] ; pression artérielle : ECR de non-infériorité, 220 hypertendus à risque avec apnée modérée à sévère, 24 h de PAM −2,5 mmHg sous orthèse (p = 0,003), sans changement sous PPC, différence −1,6 mmHg (IC −3,51 à 0,24), non-infériorité de l'orthèse confirmée (PMID 38588926) [B, ECR unique n=220] ; événements cardiovasculaires : non recherchés [?] | dispositif sur mesure remboursé sous entente préalable (ameli, 2026-08-07) | non recherché |
 | Position latérale, arrêt de l'alcool le soir, arrêt du tabac, activité physique | réduit le collapsus des voies aériennes | ameli : dormir sur le côté peut réduire de moitié les obstructions dans l'apnée modérée (non vérifié dans un essai) [?] | non applicable | 0 |
 
 ## Ce que montrent les essais
@@ -69,6 +69,7 @@ Obstructions répétées des voies aériennes supérieures pendant le sommeil, a
 - Réveils avec asphyxie, céphalées matinales, nycturie.
 
 ## Sources
+- PMID 38588926 — Ou Q et al., *J Am Coll Cardiol* 2024. doi:10.1016/j.jacc.2024.03.359
 - PMID 32534403 — Li P et al., *Sleep Med* 2020. doi:10.1016/j.sleep.2020.03.015
 - PMID 35452108 — Carneiro-Barrera A et al., *JAMA Netw Open* 2022. doi:10.1001/jamanetworkopen.2022.8212
 - PMID 27571048 — McEvoy RD et al., *N Engl J Med* 2016, SAVE (résumé relu).
