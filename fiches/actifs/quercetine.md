@@ -5,7 +5,7 @@ famille: complement
 cibles: [longevite, coeur-metabolisme]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-14
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Quercétine (et dasatinib + quercétine, « sénolytiques »)
@@ -30,7 +30,10 @@ sources_verifiees: partielle
 | D + Q, fibrose pulmonaire idiopathique | ouvert, 14 patients, 3 semaines à raison de 3 jours par semaine : marche de 6 min, vitesse de marche, lever de chaise améliorés (p < 0,05) ; fonction pulmonaire inchangée ; 1 événement grave (PMID 30616998). ECR de 12 patients (6 vs 6) : faisabilité et tolérance ; pas de différence nette de fonction (sous-puissance) ; troubles du sommeil et anxiété 4/6 sous D + Q vs 0/6 (PMID 36857968) | [B] ; l'étude ouverte positive n'a pas été confirmée par l'ECR (puissance insuffisante) |
 | D + Q, Alzheimer débutant | 5 patients, 12 semaines : bien toléré, critères cognitifs et d'imagerie inchangés ; IL-6 et GFAP du LCR en **hausse** (PMID 37679434) | [B, n=5] |
 | Quercétine seule, « sénolytique », « anti-âge », longévité | aucun essai humain trouvé | [?] |
-| Allergies, infections respiratoires, performance | non recherché dans le détail | [?] |
+| Performance d'endurance | méta-analyse de 11 études, 254 sujets, ~1 000 mg/j : effet significatif mais « trivial à petit », ES 0,15 (IC 0,02-0,27), soit environ 2 % (PMID 21606866) ; autre méta-analyse, 7 études, 288 sujets : +0,74 % de performance (IC 0,10-1,39), +1,94 % de VO2max, effet nul chez les sujets entraînés (+0,09 %, p = 0,92) ; les auteurs concluent que la quercétine est peu susceptible d'être ergogène (PMID 22805526) | [A, effet trivial] |
+| Récupération après dommage musculaire | 13 études, 249 participants, 1 000 mg/j : courbatures SMD −1,33 (p = 0,03), CK à 24-48 h SMD −1,15 (p = 0,02) ; IL-6 inchangée ; doutes sur le risque de biais dans toutes les études (PMID 37398956) | [A, faible certitude] |
+| Infections respiratoires hautes | ECR, 1 002 sujets, 500 ou 1 000 mg/j pendant 12 semaines : aucune différence sur l'ensemble ; sous-groupe exploratoire (≥ 40 ans, se déclarant en forme, n=325, 1 000 mg/j) : jours de maladie −31 % (p = 0,048) (PMID 20478383) | [B, ECR unique n=1 002, résultat nul global] |
+| Allergies | non recherché dans le détail | [?] |
 
 Limites : biomarqueurs dans la plupart des cas ; études ouvertes ; durées de 3 jours à 12 semaines ; financements académiques (NIH, fondations) pour les essais D + Q.
 
@@ -68,6 +71,10 @@ Limites : biomarqueurs dans la plupart des cas ; études ouvertes ; durées de 3
 Aucune fiche produit dans ce dépôt. Voir [fisétine](fisetine.md) (autre « sénolytique » candidat), [rapamycine](rapamycine.md), [metformine](metformine.md), [curcumine](curcumine.md), [EGCG](egcg-et-extraits-de-the-vert.md) (autres polyphénols à biodisponibilité faible).
 
 ## Sources
+- PMID 21606866, Kressler J et al., *Med Sci Sports Exerc* 2011. doi:10.1249/MSS.0b013e31822495a7
+- PMID 22805526, Pelletier DM et al., *Int J Sport Nutr Exerc Metab* 2013. doi:10.1123/ijsnem.23.1.73
+- PMID 37398956, Rojano-Ortega D et al., *Biol Sport* 2023. doi:10.5114/biolsport.2023.121320
+- PMID 20478383, Heinz SA et al., *Pharmacol Res* 2010. doi:10.1016/j.phrs.2010.05.001
 - PMID 27405810, Serban et al., « Effects of Quercetin on Blood Pressure: A Systematic Review and Meta-Analysis of Randomized Controlled Trials », J Am Heart Assoc 2016 (résumé relu).
 - PMID 31940027, Huang et al., « Effect of quercetin supplementation on plasma lipid profiles, blood pressure, and glucose levels », Nutr Rev 2020 (résumé relu).
 - PMID 31542391, Hickson et al., « Senolytics decrease senescent cells in humans: Preliminary report from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney disease », EBioMedicine 2019 (résumé relu).
