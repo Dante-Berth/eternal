@@ -5,7 +5,7 @@ famille: comportement
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-11-23
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Zone 2 et entraînement d'endurance
@@ -47,6 +47,14 @@ Association ; état de santé de base et génétique confondent. Ces études mes
 ### Mitochondries et capillaires
 Méta-régression de 353 articles (5 973 participants, mitochondries) : gains similaires avec endurance faible-modérée (23 %), HIT (27 %), SIT (27 %), non influencés par âge, sexe ou maladie ; fréquence plus élevée (6 > 4 > 2 séances/sem) associée à de plus grands gains ; capillaires par mm² : plus d'augmentation avec l'endurance (+13 %) qu'avec HIT/SIT (PMID 39390310). [A, méta-régression, études hétérogènes]. Les gains sont plus grands chez les moins entraînés.
 
+### Respiration mitochondriale : intervalles vs continu (recherche PubMed du 2026-11-23)
+Hypothèse testée : « zone 2 = densité mitochondriale, zone 5 = efficacité des mitochondries ». Aucune méta-analyse trouvée ; quelques petites études humaines, aucune ne la confirme.
+- **Jambe contre jambe, travail égal** (10 hommes actifs, 6 séances en 2 semaines) : l'intervalle (5 min à 65 % de la puissance max, pas du zone 5 maximal) augmente plus que le continu à 50 % la citrate synthase et la capacité de phosphorylation oxydative par mg de muscle (complexes I+II : 58,2 vs 42,2) ; mais la fonction mitochondriale rapportée à la citrate synthase (par unité de mitochondrie) n'a pas changé avec l'entraînement, dans aucune des deux jambes [B, n=10, 2 semaines] (PMID 27396440). Lecture : plus de mitochondries, pas de mitochondries « meilleures » ; l'écart d'intensité joue sur la quantité.
+- **12 semaines, adultes obèses** (31 sujets, HIIT 10 × 1 min à 90 % FC max vs 45 min à 70 % FC max) : mêmes hausses de nombreuses protéines musculaires de la respiration mitochondriale et mêmes gains de sensibilité à l'insuline, VO2peak +10 % dans les deux [B, ECR n=31] (PMID 32492705).
+- **Une séance** (8 sujets, croisé) : HIIE, sprints et continu modifient de façon similaire respiration mitochondriale, émission de H2O2 et signalisation (PPARGC1A × 13), même avec moins de travail [B, n=8] (PMID 30183338).
+- **Surcharge** : chez 27 athlètes d'élite, 4 semaines d'entraînement intensifié (HIIT puis continu, 3 jours/semaine en plus) ont baissé la respiration mitochondriale d'environ 20 % alors que des marqueurs de densité montaient de 5 à 50 % ; la performance s'est améliorée quelques jours plus tard [B, sans groupe témoin, effet temporaire] (PMID 34110230).
+- **Limites** : petits effectifs, 2 à 12 semaines, hommes actifs ou athlètes, intervalles de 65-90 % et non des efforts maximaux ; effet de l'entraînement à long terme sur la qualité mitochondriale non comparé [?].
+
 ### Santé métabolique
 - RCT femmes obèses sédentaires (n=40, 10 semaines) : polarisé, HIIT et seuil améliorent tous VO2max, glycémie à jeun, LDL, masse grasse ; le groupe polarisé fait mieux sur plusieurs critères [B, ECR unique n=40] (PMID 42318265). Petit effectif, jeunes femmes, supervisé.
 - Cochrane sur HIIT chez sédentaires : voir [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md) pour la comparaison avec l'entraînement continu modéré (PMID 41810896).
@@ -80,6 +88,7 @@ Aucune étude trouvée sur « zone 2 » ou sur la respiration nasale à l'effort
 - **« Zone 2 = la zone magique de la longévité »** : la mortalité est associée à la condition physique (cohortes), pas à une zone d'entraînement testée [B]. Pas de comparaison zone 2 vs autres intensités sur la mortalité [?].
 - **« Zone 2 pour construire les mitochondries, le HIIT non »** : faux d'après la méta-régression : HIT et SIT augmentent le contenu mitochondrial autant, plus par heure d'exercice [A] (PMID 39390310).
 - **« Le HIIT fait monter le cortisol, la zone 2 non »** : vrai pour l'effet aigu (PMID 42373698, 25096178) [B], mais transitoire : retour sous la valeur de repos en 2 h, et normalisation à 24 h après HIIT (PMID 34022085). Aucune donnée de santé ne montre que ce pic soit nuisible chez un sujet sain [?] ; voir sécurité dans [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md).
+- **« Zone 2 = quantité de mitochondries, zone 5 = qualité »** : non démontré. Dans la seule comparaison intra-sujet trouvée, l'intervalle augmente plus le contenu, et la fonction par unité de mitochondrie ne bouge dans aucun cas [B, n=10] (PMID 27396440) ; en 12 semaines, mêmes adaptations protéiques (PMID 32492705).
 - **« La zone 2 améliore le cerveau grâce à la biogenèse mitochondriale »** : l'exercice améliore bien la cognition [A] (PMID 40049759), et les mitochondries musculaires augmentent [A] (PMID 39390310), mais le lien entre les deux n'est pas démontré chez l'humain [?].
 - **« Respirer par le nez fait baisser le cortisol à l'effort »** : aucune étude trouvée [?]. Le nez sert surtout de repère d'intensité.
 - **« Zone 2 = 180 moins l'âge » (ou 220 moins l'âge)** : formules approximatives. La régression de 351 études (18 712 sujets) donne FC max = 208 − 0,7 × âge, indépendante du sexe et du niveau d'activité, et montre que « 220 − âge » sous-estime la FC max des personnes âgées (PMID 11153730) [A]. Sur 4 796 adultes testés à l'effort maximal, la formule 209,3 − 0,72 × âge est juste en moyenne mais l'erreur individuelle est grande (erreur-type 11,35 bpm, limites d'accord d'environ ±25 bpm) : les auteurs déconseillent de s'en servir pour juger l'effort (PMID 26920596) [B]. La zone 2 dépend en outre de la méthode et le seuil individuel varie (PMID 41302017, animal). Un test lactate ou ventilatoire donne la valeur réelle.
@@ -130,5 +139,9 @@ Résumés lus via PubMed MCP. Les chiffres sont ceux des résumés.
 - PMID 36736379 : Physical activity for cognitive health, neurobiological mechanisms (Ageing Res Rev 2023). doi:10.1016/j.arr.2023.101868 (résumé relu, revue narrative)
 - PMID 34022085 : Dote-Montero M et al. HIIT acute and cortisol, méta-analyse (Scand J Med Sci Sports 2021), voir [stress chronique et cortisol](../conditions/stress-chronique-et-cortisol.md)
 - PMID 41441399 : Li X et al., Sports (Basel) 2025, réseau de 44 ECR exercice et cortisol. doi:10.3390/sports13120415 (résumé relu)
+- PMID 27396440 : MacInnis MJ et al., *J Physiol* 2017, intervalle vs continu à travail égal, cyclisme à une jambe. doi:10.1113/JP272570 (résumé relu)
+- PMID 32492705 : Ryan BJ et al., *J Clin Endocrinol Metab* 2020, HIIT vs MICT, adultes obèses, ECR. doi:10.1210/clinem/dgaa345 (résumé relu)
+- PMID 30183338 : Trewin AJ et al., *Am J Physiol Regul Integr Comp Physiol* 2018, HIIE vs endurance, respiration mitochondriale aiguë. doi:10.1152/ajpregu.00096.2018 (résumé relu)
+- PMID 34110230 : Cardinale DA et al., *J Appl Physiol* 2021, entraînement intensifié, athlètes d'élite. doi:10.1152/japplphysiol.00829.2020 (résumé relu)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
