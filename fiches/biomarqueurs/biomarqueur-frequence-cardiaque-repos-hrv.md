@@ -7,7 +7,7 @@ marqueurs: [fc-repos, sdnn, rmssd]
 unite: ""
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-11-16
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Biomarqueur : fréquence cardiaque de repos et variabilité de la fréquence cardiaque (HRV)
@@ -53,14 +53,14 @@ Conversion : FC (bpm) = 60 000 / RR (ms) ; 1 s = 1 000 ms. Aucune référence de
 | FCR et insuffisance cardiaque à fraction d'éjection préservée | +10 bpm : décès toutes causes HR 1,04 (1,02–1,06), pas d'association en fibrillation atriale | [B, méta-analyse de 6 études] (PMID 29069045) |
 | HRV et pronostic après infarctus | SDNN 24 h < 50 ms vs > 100 ms : risque de décès × 5,3, indépendant de la fraction d'éjection | [B, cohorte n=808] (PMID 3812275) |
 | HRV et pronostic dans les maladies cardiovasculaires | HR 2,27 de décès pour la HRV la plus basse | [B, méta-analyse de 28 cohortes] (PMID 31558032) |
-| HRV chez le sujet sain, utilité de suivi individuel | pas de norme ; pas d'étude de suivi d'une montre retrouvée [?] | [?] |
+| HRV chez le sujet sain, utilité de suivi individuel | pas de norme ; pas d'étude de suivi d'une montre retrouvée [?] ; concordance montre vs ECG mesurée seulement chez des patients (voir Montres ci-dessous) | [?] |
 
 Limites : tous ces résultats viennent de cohortes. La FCR reflète le tonus autonome, la condition physique, la forme physique (voir [VO2max](vo2max-et-aptitude-cardio-respiratoire.md)), l'état inflammatoire et la maladie sous-jacente : le sens de la causalité n'est pas établi.
 
 ## Ce qui fait varier le résultat (leviers, médicaments, compléments, conditions de prélèvement)
 - **Entraînement d'endurance** : chaque 30 minutes par semaine d'exercice aérobie baisse la FCR de 1,08 bpm (IC −1,46 à −0,71) chez des hypertendus, 23 essais [A, certitude faible] (PMID 37872373). Voir [exercice physique](../actifs/exercice-physique.md), [zone 2 et endurance](../actifs/zone-2-et-endurance.md), [HIIT et VO2max](../actifs/hiit-et-zone-5-vo2max.md). Effet sur la HRV : méta-analyse de 16 essais randomisés (623 adultes sains), l'entraînement augmente le SDNN (SMD 0,58 ; IC 0,16–1,00), le RMSSD (SMD 0,84 ; 0,36–1,31) et la puissance HF (SMD 0,89 ; 0,27–1,51) vs témoins, avec peu d'essais et un effet modulé par le sexe, l'âge et le type d'exercice [A, peu d'essais] (PMID 39015867). Chez l'enfant prépubère, 2 essais seulement, sans effet démontré (PMID 24722980) [A, 2 essais, n=57].
 - **Caféine** : pas de méta-analyse trouvée sur la caféine seule et la FCR au repos [?] (recherche PubMed du 2026-11-11, « caffeine resting heart rate meta-analysis randomized » : seule la méta-analyse sur boissons énergisantes est sortie ; voir [fiche caféine](../actifs/cafeine.md)). Pour la récupération de la HRV après effort : revue systématique d'essais randomisés chez des adultes actifs, la caféine (100-400 mg) n'a pas modifié la récupération vagale après exercice [A, revue systématique de RCT] (PMID 35272883). Boissons énergisantes (caféine + autres ingrédients) : méta-analyse de 17 essais randomisés chez l'adulte sain, après une prise aiguë, la FC de repos ne varie pas de façon significative (PMID 37695306) [A, effet aigu ; certitude non notée pour la FC]. Revue de 43 études prospectives : FC de repos en hausse dans 71 % des études, significative dans 38 % seulement (PMID 33631440) [B].
-- **Médicaments et maladies** : effet des médicaments sur la FC (bêtabloquants, stimulants, thyroxine…) et des maladies (thyroïde, anémie, fièvre, fibrillation atriale) non recherchés dans ce cycle [?]. Voir [thyroïde](biomarqueur-thyroide-tsh-t4-anti-tpo.md).
+- **Hyperthyroïdie** : méta-analyse de 22 études (10 811 sujets dont 1 002 hyperthyroïdiens non traités) : HRV plus basse (SDNN, RMSSD, pNN50, puissance totale, HF) et rapport LF/HF plus élevé ; effets environ deux fois plus grands en hyperthyroïdie franche qu'en subclinique ; hormones thyroïdiennes plus hautes et TSH plus basse associées à des intervalles RR plus courts [A, méta-analyse d'études observationnelles] (PMID 35329294). Une HRV basse et une FCR haute persistantes sans cause évidente peuvent justifier un avis médical et un dosage de TSH (déduction, non testée comme stratégie de dépistage). Médicaments (bêtabloquants, stimulants, thyroxine), anémie, fièvre, fibrillation atriale : non recherchés [?]. Voir [thyroïde](biomarqueur-thyroide-tsh-t4-anti-tpo.md).
 - **Conditions de mesure** : l'effet de la posture, du moment de la journée, du sommeil et du stress n'a pas été quantifié dans les sources lues [?]. Alcool : une revue de 2011 note que la HRV est plus sensible que la FC de repos à une consommation aiguë, sans mécanisme ni ampleur établis [B, revue narrative] (PMID 21332532). La revue de Nunan cite comme sources de valeurs disparates le traitement des données RR (reconnaissance et édition des battements) (PMID 20663071). Comparer toujours sur la même condition (réveil, couché, même appareil).
 - **Capteur** : la FC d'un poignet est proche de l'ECG : écart moyen −1,80 bpm (Apple Watch 3) et −3,47 bpm (Fitbit Charge 2) sur 24 h, un seul sujet [B, étude à sujet unique] (PMID 30855232). La HRV d'un capteur optique est moins fidèle, y compris sur du matériel de recherche, dès que l'on bouge (PMID 39905563) [B, 40 sujets, 4 appareils]. Pendant le sommeil, une montre au poignet (Samsung Gear Sport) corrèle de façon significative avec un ECG pour la FC, la HRV temporelle, le LF et le HF, et de façon modérée pour le LF/HF : étude de validation technique, pas un suivi d'effet clinique [B, étude de validation] (PMID 36480505).
 
@@ -77,6 +77,7 @@ Limites : tous ces résultats viennent de cohortes. La FCR reflète le tonus aut
 
 ## Statut réglementaire (France/UE)
 - Mesure par ECG ou Holter : acte médical, inscrit à la CCAM (Holter ECG : DEQP005, 77,01 €, ameli.fr, annexe 24 de la convention médicale 2024-2026, consulté le 2026-11-11).
+- **Précision des montres** : photopléthysmographie de poignet vs ECG haute résolution sur 30 min au repos (Garmin vivoactive 4 ; 104 infarctus, 129 AVC ischémiques, 30 témoins) : concordance excellente pour la FC moyenne (ρc 0,9998), SDANN (0,96) et la puissance VLF (0,96), seulement modérée pour le RMSSD (0,66) et le DFA α1 (0,59) : les indices de variabilité à court terme, ceux que les applications de « récupération » utilisent, sont les moins fiables [B, n=263, patients cardiaques, un seul modèle] (PMID 37265873). Méta-analyse sur l'Apple Watch (56 études) : FC biais moyen −0,12 bpm, limites d'accord −11,1 à +10,8 bpm, donc correcte en moyenne mais avec une erreur individuelle de ±11 bpm ; dépense énergétique hors tolérance [A] (PMID 40199339). Aucune étude trouvée sur la précision du RMSSD de montre chez le sujet sain au repos nocturne [?].
 - Montres, bagues, ceintures : produits grand public, bien-être ou dispositif médical selon la revendication ; certaines fonctions (ECG, détection de fibrillation) peuvent être des dispositifs médicaux. Statut des marques non consulté [?].
 - Aucune recommandation officielle (HAS, ESC) sur la HRV d'une montre retrouvée [?].
 
@@ -129,5 +130,8 @@ Limites : tous ces résultats viennent de cohortes. La FCR reflète le tonus aut
 - PMID 39905563, Sinichi et al., Psychophysiology 2025 (résumé relu).
 - Fiches liées : [Tension artérielle (marqueur)](biomarqueur-tension-arterielle.md), [VO2max](vo2max-et-aptitude-cardio-respiratoire.md), [Exercice physique](../actifs/exercice-physique.md), [Caféine](../actifs/cafeine.md).
 - PMID 21332532, Romanowicz et al., Alcohol Clin Exp Res 2011, doi:10.1111/j.1530-0277.2011.01442.x
+- PMID 35329294, Brusseau V et al., Int J Environ Res Public Health 2022, doi:10.3390/ijerph19063606 (résumé relu).
+- PMID 37265873, Theurl F et al., Eur Heart J Digit Health 2023, doi:10.1093/ehjdh/ztad022 (résumé relu).
+- PMID 40199339, Choe JP, Kang M, Physiol Meas 2025, doi:10.1088/1361-6579/adca82 (résumé relu).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
