@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [coeur-metabolisme, prevention]
 preuve_globale: B
 statut_fr: aliment
-derniere_maj: 2026-10-18
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Pomme de terre et frites
@@ -34,7 +34,7 @@ Charge glycémique élevée de l'amidon de pomme de terre et ajout de graisses e
 - **Portion** : taille de portion de référence des cohortes non relevée [?]. Chips, produits surgelés précuits, purée industrielle : non distingués dans les résumés lus [?].
 
 ## Formes disponibles et statut
-Aliment. Acrylamide dans les produits frits : non recherché ici [?].
+Aliment. Acrylamide (formé dans les produits frits ou grillés) : méta-analyse dose-réponse de 16 études, 1 151 189 participants, 48 175 cancers, apport moyen estimé 23 µg/j : aucune association entre l'exposition alimentaire la plus haute et chaque cancer non gynécologique étudié, sans seuil ; seule exception, un sur-risque de cancer du poumon chez les fumeurs (PMID 35548558) [B, cohortes]. Les cancers gynécologiques et l'exposition mesurée par biomarqueurs ne sont pas traités ici.
 
 ## Sécurité, interactions, incompatibilités
 - **Diabète, prédiabète** : voir [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md).
@@ -51,6 +51,7 @@ Fiche d'aliment générique, aucun produit fiché.
 Voir aussi : [légumes : tier list](legumes-comparatif-et-tier-list.md) · [céréales complètes vs raffinées](cereales-completes-et-raffinees.md) · [alimentation : synthèse](alimentation.md).
 
 ## Sources
+- PMID 35548558 — Filippini T et al., *Front Nutr* 2022. doi:10.3389/fnut.2022.875607
 - PMID 30144898 — Bidel Z et al., *Clin Nutr ESPEN* 2018 (pomme de terre et diabète de type 2, dose-réponse, 6 cohortes). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 40769531 — Mousavi et al., *BMJ* 2025 (pomme de terre et diabète de type 2, 3 cohortes et méta-analyse de substitution).
 - PMID 39940309 — Djoussé et al., *Nutrients* 2025 (pomme de terre, maladie cardiovasculaire et hypertension).
