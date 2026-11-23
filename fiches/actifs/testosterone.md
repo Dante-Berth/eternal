@@ -5,7 +5,7 @@ famille: medicament
 cibles: [hormones-sexualite, muscle-os, longevite]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Testostérone (traitement substitutif, « TRT »)
@@ -33,7 +33,9 @@ Dosage (matin, à jeun, SHBG, testostérone libre) : [biomarqueur testostérone 
 | Fonction érectile (données individuelles) | IIEF-15 +5,52, sous-score érection +2,14 vs placebo, indépendant de l'âge, de l'obésité, du diabète | [A] (PMID 37804846) |
 | Homme âgé symptomatique | Sexualité et humeur modestement améliorées ; pas de bénéfice sur la vitalité ni la marche | [A] (PMID 26886521) |
 | Obèse hypogonadique (mode de vie + TRT) | Voir [baisse de libido et testostérone](../conditions/baisse-libido-homme-et-testosterone.md) : gain minime à confiance faible | [A, faible certitude] |
-| Dépression chez l'hypogonadique, prédiabète vers diabète, os | Sous-études TRAVERSE et revues (PMID 38205962, PMID 38315466, PMID 42141303, PMID 41947034) : titres vérifiés, résumés non relus | [?] |
+| Humeur et énergie, hypogonadique (sous-étude TRAVERSE) | 5 204 hommes de 45 à 80 ans ; 2 643 (50,8 %) avec symptômes dépressifs notables, mais seulement 49 (1,5 %) remplissant les critères stricts de trouble dépressif persistant de faible intensité (aucune différence, puissance faible) ; dans l'ensemble, améliorations « modestes mais significatives » de l'humeur et de l'énergie, pas de la cognition ni du sommeil (PMID 38205962) | [B, ECR, sous-étude] |
+| Prédiabète vers diabète, hypogonadique (sous-étude TRAVERSE) | 1 175 hommes prédiabétiques : progression vers le diabète à 24 mois 10,1 % (testostérone) contre 14,6 % (placebo), omnibus p = 0,49 ; pas de rémission glycémique ni d'amélioration de la glycémie ou de l'HbA1c chez 3 880 diabétiques ; les auteurs déconseillent la testostérone seule pour prévenir ou traiter le diabète (PMID 38315466) | [B, ECR, sous-étude, résultat nul] |
+| Os, fractures | revues narratives : densité osseuse améliorée (surtout vertébrale) mais aucune réduction démontrée des fractures ; TRAVERSE : plus de fractures sous testostérone (HR 1,43 rapporté par la revue PMID 41947034, valeur non vérifiée dans l'article source) ; chez un homme hypogonade à haut risque de fracture, les auteurs recommandent un traitement antifracturaire éprouvé (PMID 42141303, 41947034) | [B, revues narratives] |
 | Muscle, performance, longévité chez l'homme sans hypogonadisme | Non retrouvé dans les sources lues | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
@@ -71,7 +73,7 @@ Fiches « examen » liées : [PSA](../biomarqueurs/biomarqueur-psa.md)
 4. Hudson J et al. *Lancet Healthy Longev* 2023 — PMID 37804846 — [DOI](https://doi.org/10.1016/S2666-7568(23)00169-1)
 5. Cruickshank M et al. *Health Technol Assess* 2024 — PMID 39248210 — [DOI](https://doi.org/10.3310/JRYT3981)
 6. Snyder PJ et al. *N Engl J Med* 2016 — PMID 26886521 — [DOI](https://doi.org/10.1056/NEJMoa1506119)
-7. PMID 38205962, PMID 38315466, PMID 42141303, PMID 41947034 : titres vérifiés (dépression, prédiabète, os), résumés non relus.
+7. PMID 38205962 (Bhasin, *J Clin Endocrinol Metab* 2024), PMID 38315466 (Bhasin, *JAMA Intern Med* 2024), PMID 42141303 (Kafel, *Curr Osteoporos Rep* 2026), PMID 41947034 (Szarpak, *Aging Male* 2026) : résumés lus le 2026-11-23.
 8. Fiche [baisse de libido et testostérone](../conditions/baisse-libido-homme-et-testosterone.md) : statuts BDPM et PMID 42435198.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
