@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [coeur-metabolisme, cerveau, prevention]
 preuve_globale: B
 statut_fr: aliment
-derniere_maj: 2026-10-14
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Poissons gras : oméga-3 alimentaires, mercure et polluants
@@ -29,7 +29,9 @@ Hypothèse standard : EPA et DHA ; non démontrée comme cause du bénéfice des
 | Gélules d'oméga-3 vs prévention CV | 86 ECR : mortalité totale RR 0,97, CV 0,92, événements CV 0,96 (PMID 32114706) | [A] |
 | Cognition, démence | RR 0,82 pour troubles cognitifs et démence ; 150 g/j : 0,70 (PMID 39162889) | [B] |
 | Dépression | Méta-analyse de 26 études (2 160 participants) : effet modeste sur les symptômes (SMD −0,28) ; les formules à EPA dominant (≤ 1 g/j d'EPA) font mieux que le placebo, pas les formules à DHA seul (PMID 31383846) | [A, effet modeste] |
-| Diabète de type 2, cancer, peau | non recherchés dans cette fiche [?] | [?] |
+| Cancer (méta-analyses de cohortes, vue d'ensemble) | revue parapluie de 15 articles (57 méta-analyses) sur poisson et oméga-3 : 15 méta-analyses significatives, preuves faibles pour le cancer du foie, du sein, de la prostate et les tumeurs cérébrales, aucune preuve convaincante ni suggestive ; à interpréter avec prudence (PMID 32488249) | [B, association, preuves faibles] |
+| Santé globale (revue parapluie, 63 études) | preuves « possibles » d'un moindre risque de syndrome coronarien aigu, de cancer du foie et de dépression avec plus de poisson ; « limitées » pour le reste (DMLA, Alzheimer, insuffisance cardiaque, mortalité, AVC) à cause de l'hétérogénéité et de facteurs de confusion (PMID 35758202) | [B, association] |
+| Diabète de type 2, peau | non recherchés dans cette fiche | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
 - **Quantités des études** : 1-2 portions par semaine (PMID 17047219) ; 20 g/j (soit environ 140 g/semaine) dans l'analyse dose-réponse (PMID 29317009) ; jusqu'à 150 g/j dans l'analyse cognitive (PMID 39162889).
@@ -59,6 +61,8 @@ Fiche d'aliment générique, aucun produit fiché.
 Voir aussi : [oméga-3 (EPA/DHA)](omega-3.md) · [alimentation : synthèse](alimentation.md) · [alimentation et cerveau](alimentation-cerveau.md) · [lipides et ApoB](../conditions/apob-lipides-et-statines.md) · [huile d'olive vierge extra](huile-olive-vierge-extra.md).
 
 ## Sources
+- PMID 32488249 — Lee JY et al., *Adv Nutr* 2020. doi:10.1093/advances/nmaa055
+- PMID 35758202 — Jurek J et al., *Int J Food Sci Nutr* 2022. doi:10.1080/09637486.2022.2090520
 - PMID 31383846 — Liao Y et al., *Transl Psychiatry* 2019 (méta-analyse de 26 études, oméga-3 et dépression). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 35108375 — Giosuè et al., *Adv Nutr* 2022 (poisson gras vs maigre). doi:10.1093/advances/nmac006
 - PMID 29317009 — Jayedi et al., *Public Health Nutr* 2018 (dose-réponse). doi:10.1017/S1368980017003834
