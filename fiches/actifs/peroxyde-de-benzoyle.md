@@ -5,7 +5,7 @@ famille: medicament
 cibles: [peau]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-13
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Peroxyde de benzoyle (acné)
@@ -36,7 +36,7 @@ sources_verifiees: partielle
 - Gels, crèmes et lotions ; associations fixes avec l'adapalène ou la clindamycine.
 - **France : médicament sur ordonnance.** Cutacnyl 2,5 %, 5 % et 10 % (Galderma) : indication « acné vulgaire », liste II, sur ordonnance uniquement, remboursable à 30 %, AMM valide (BDPM, fiches Cutacnyl, consulté le 2026-10-13 ; RCP du 25/04/2017). La Commission de la transparence a rendu le 2026-01-28 un avis sur une demande de radiation déposée pour ces trois spécialités et a maintenu ses conclusions de 2019, faute de données cliniques fournies par le laboratoire (HAS, consulté le 2026-10-13) ; la portée exacte de cette radiation (remboursement ou commercialisation) n'est pas précisée sur la page lue, vérifier la disponibilité en pharmacie.
 - Association adapalène 0,1 % / peroxyde 2,5 % (Epiduo, Galderma) : liste I, sur ordonnance uniquement, non remboursée (SMR modéré, ASMR V), AMM valide ; **contre-indiquée pendant la grossesse et en cas de projet de grossesse** (BDPM, consulté le 2026-10-13 ; RCP du 21/10/2024).
-- Peroxyde de benzoyle seul en vente libre (cosmétique ou OTC) en France : non vérifié dans la BDPM [?].
+- **Peroxyde de benzoyle seul sans ordonnance** : le fichier BDPM (ANSM, version du 03/11/2026, consulté le 2026-11-24) contient deux gels à 5 % de peroxyde de benzoyle seul, **Curaspot 5 %** (AMM 2000) et **Acuspot 5 %** (AMM 2021), commercialisés, avec AMM active et **sans liste I ni II** dans le fichier des conditions de prescription : ce sont des médicaments non soumis à prescription obligatoire, pas des cosmétiques. Les Cutacnyl 2,5 %, 5 % et 10 % restent en liste II. Le fichier ne donne ni prix ni remboursement des deux premiers (non relevés) ; la possibilité d'une vente en libre accès en pharmacie n'est pas lue dans ce fichier.
 
 ## Sécurité, interactions, incompatibilités
 - Retraits dus aux effets indésirables bas dans le réseau de 40 essais (PMID 33825196). Dans la revue Cochrane (120 essais), le risque d'arrêt pour effet indésirable est plus élevé que sous placebo (RR 2,13 ; IC 95 % 1,55-2,93 ; 24 essais, 13 744 participants), surtout pour érythème, prurit et brûlure, qui relèvent de la tolérance plutôt que de la sécurité [A, faible certitude] (PMID 32175593). Effets les plus fréquents : sécheresse, irritation, dermite, érythème, douleur d'application, prurit (même source). La revue 2026 ajoute le blanchiment cutané et ne trouve pas d'association avec la benzénémie ni le risque de cancer [B, hétérogène] (PMID 42592775).
