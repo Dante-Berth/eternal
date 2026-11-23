@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [coeur-metabolisme, prevention]
 preuve_globale: A
 statut_fr: aliment
-derniere_maj: 2026-10-18
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Seigle et orge
@@ -29,7 +29,8 @@ L'orge est riche en β-glucane (fibre soluble visqueuse) ; le seigle est riche e
 | Seigle, syndrome de l'intestin irritable | pain de seigle pauvre en FODMAP vs pain classique : ECR croisé en double aveugle n = 87, 4 semaines : flatulences, douleurs, crampes moindres, hydrogène expiré plus bas ; pas de différence sur le score global ni sur la qualité de vie (PMID 27417338) | [B, ECR unique n = 87] |
 | Seigle, constipation | méta-analyse (2 essais, n = 48) : pain de seigle vs pain blanc, +0,43 selles/semaine (IC 0,03 à 0,83), IC à la limite du nul (PMID 37905980). ECR de 51 adultes constipés, 3 semaines : temps de transit total −23 % et +1,4 défécation/semaine vs pain de blé blanc, sans plus d'effets digestifs indésirables (PMID 20089780). La recommandation de la British Dietetic Association compte 2 énoncés sur le pain de seigle ; leur sens et leur grade ne figurent pas dans le résumé (PMID 41081381) | [A, faible effectif] |
 | Seigle, glycémie et faim | Repas du soir à base de seigle entier, ECR croisés de petits effectifs : glycémie et insuline postprandiales plus basses au petit-déjeuner suivant, faim et envie de manger réduites ; effet sur la glycémie à jeun non rapporté dans ces résumés (PMID 28431559, 26990559) | [B, ECR croisés] |
-| Seigle, mortalité, cardiovasculaire, diabète à long terme | non recherchés | [?] |
+| Seigle et diabète de type 2 (cohortes scandinaves) | cohorte danoise de 55 465 personnes de 50-65 ans, 7 417 diabètes en 15 ans : par portion de 16 g/j de céréales complètes, HR 0,89 (0,87-0,91) chez l'homme et 0,93 (0,91-0,96) chez la femme ; le pain de seigle, le pain complet et le muesli/flocons d'avoine sont associés à un moindre risque dans les deux sexes (PMID 30016529) [B, cohorte] ; étude cas-témoins nichée (931 paires) : alkylrésorcinols totaux non associés au diabète (OR 1,34 ; 0,95-1,88), mais un rapport seigle/blé plus élevé est associé à un moindre risque (OR 0,54 ; 0,37-0,78), ce qui suggère qu'une consommation dominée par le seigle serait favorable (PMID 27281306) [B, cas-témoins nichée] |
+| Seigle, mortalité, cardiovasculaire | non recherchés dans cette fiche | [?] |
 | Orge perlé vs mondé, bière, malt | non recherchés | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
@@ -58,6 +59,8 @@ Fiche d'aliment générique, aucun produit fiché.
 Voir aussi : [avoine et β-glucanes](avoine-et-beta-glucanes.md) · [céréales complètes et raffinées](cereales-completes-et-raffinees.md) · [blé, gluten, épeautre](ble-gluten-epeautre-et-cereales-anciennes.md) · [alimentation : synthèse](alimentation.md) · [psyllium et fibres solubles](psyllium-et-fibres-solubles.md).
 
 ## Sources
+- PMID 30016529 — Kyrø C et al., *J Nutr* 2018. doi:10.1093/jn/nxy112
+- PMID 27281306 — Biskup I et al., *Am J Clin Nutr* 2016. doi:10.3945/ajcn.116.133496
 - PMID 28431559 — Sandberg JC et al., *Nutr J* 2017 (seigle entier, glycémie et hormones intestinales, ECR croisé). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 26990559 — Sandberg JC et al., *PLoS One* 2016 (repas du soir à base de seigle, ECR croisé). Titre et auteurs vérifiés le 2026-11-20.
 - PMID 27273067 — Ho et al., *Eur J Clin Nutr* 2016 (β-glucane d'orge, LDL, non-HDL, apoB). doi:10.1038/ejcn.2016.89
