@@ -5,7 +5,7 @@ famille: peptide
 cibles: [cerveau, sante-mentale]
 preuve_globale: B
 statut_fr: non_autorise
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Selank et Semax (peptides « nootropiques » russes)
@@ -40,7 +40,7 @@ Sans objet (règle 7 : pas de posologie). Formes vendues en ligne, teneur réell
 ## Sécurité, interactions, incompatibilités
 - Effets indésirables des essais russes : non extraits des résumés lus ; seul l'essai combiné rapporte moins d'effets de la benzodiazépine avec le Selank (PMID 26356395). Sécurité à long terme, interactions, grossesse : aucune donnée trouvée [?].
 - Le Semax est un fragment de l'ACTH : conséquences hormonales (axe du cortisol) chez l'humain non évaluées dans les sources lues [?].
-- Des analyses d'anticoagulation avec ces peptides existent dans la littérature russe (PMID 16634437) ; pertinence clinique non relue [?].
+- Des analyses d'anticoagulation avec ces peptides existent dans la littérature russe (PMID 16634437) ; le résumé accessible est une introduction générale (peptides régulateurs à effets anticoagulants décrits, usage pratique évoqué) sans donnée chiffrée sur Selank ou Semax chez l'humain ; aucune pertinence clinique démontrée [?].
 
 ## Qualité des produits du marché gris
 Risques génériques des peptides vendus sans autorisation : sous-dosage, mauvaise molécule, contamination, endotoxines (ANSM, 2026). Analyse de produits Selank ou Semax : aucune trouvée [?].
@@ -64,6 +64,6 @@ Voir aussi : [épitalon](epitalon.md), [BPC-157](bpc-157.md), [anxiété](../con
 5. Volkova A et al. *Front Pharmacol* 2016 — PMID 26924987 ; Filatova E et al. *Front Pharmacol* 2017 — PMID 28293190 ; Vyunova TV et al. *Protein Pept Lett* 2018 — PMID 30255741 (cellules en culture, revue) : résumés relus partiellement.
 6. Liu R et al. *Br J Pharmacol* 2025 — PMID 40692165 (souris).
 7. Mavrych V et al. *Front Aging* 2026 — PMID 42021992 — [DOI](https://doi.org/10.3389/fragi.2026.1790247) (revue narrative, 20 sources).
-8. PMID 16634437 (Liapina LA et al., *Izv Akad Nauk Ser Biol* 2006) : titre vérifié, résumé non relu.
+8. PMID 16634437 (Liapina LA et al., *Izv Akad Nauk Ser Biol* 2006) : résumé lu le 2026-11-23 (sans donnée chiffrée).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
