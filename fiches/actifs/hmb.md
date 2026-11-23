@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # HMB (β-hydroxy-β-méthylbutyrate)
@@ -35,7 +35,7 @@ Métabolite de la leucine produit naturellement par l'organisme. Mécanisme prop
 | Cancer (cachexie) | 15 études dont 6 ECR, HMB souvent avec acides aminés (3 g/j de Ca-HMB) : bénéfice sur la masse musculaire dans 4 études de meilleure qualité sur 4 (comptage de votes, sans méta-analyse) ; pas de bénéfice sur la qualité de vie (PMID 35301826) | [B, revue systématique sans méta-analyse] |
 | Testostérone et cortisol, athlètes | 7 articles : pas d'effet global sur testostérone ou cortisol ; en sous-groupes, cortisol −3,30 (IC −5,50 à −1,10) avec la musculation, testostérone +1,56 avec sports mixtes aérobie/anaérobie, post-hoc (PMID 36171789) | [A, sous-groupes exploratoires] |
 | Dommage musculaire après séance intense | 20 hommes entraînés, 3 g/j HMB-FA : CK +104 % contre +329 % sous placebo à 48 h ; récupération perçue meilleure (PMID 23286834) | [B, ECR n=20] |
-| Atrophie de désuétude (immobilisation, alitement) | ISSN : effet « possible » (point 11) ; essais non relus ici (PMID 39699070) | [?] |
+| Atrophie de désuétude (alitement), sujets âgés sains | ECR unique, 24 sujets de 60-76 ans (19 évaluables), 3 g/j de HMB-Ca, 10 jours d'alitement strict : masse maigre −2,05 kg sous placebo (p=0,02) contre −0,17 kg sous HMB (différence entre groupes p=0,02, un sujet exclu de l'analyse) ; aucune différence sur les paramètres fonctionnels, effectif trop faible ; les auteurs demandent une confirmation (PMID 23514626). Position ISSN : effet « possible » (PMID 39699070) | [B, ECR unique n=24] |
 
 Une revue systématique sur les « boosters de testostérone » classe le HMB parmi les rares produits « efficaces » pour augmenter la testostérone chez l'athlète (PMID 37697053) : cela contredit la méta-analyse dédiée (PMID 36171789), qui ne trouve pas d'effet global. Voir [boosters de testostérone](boosters-de-testosterone.md).
 
@@ -60,7 +60,7 @@ Une revue systématique sur les « boosters de testostérone » classe le HMB pa
 - **« Mieux que la créatine ou les protéines »** : dans la comparaison en réseau chez l'âgé, c'est la créatine qui domine pour la masse et les protéines pour la force, pas le HMB [A, preuve indirecte] (PMID 40901287). Voir [créatine](creatine.md), [protéines](proteines.md).
 
 ## Où le HMB peut avoir un sens
-Patient cancéreux avec perte musculaire : données encourageantes mais de qualité variable [B] (PMID 35301826) ; immobilisation ou alitement : [?] (position ISSN seule). Ce sont des indications cliniques à discuter avec un médecin ou un diététicien. Pas une aide pour gagner du muscle chez une personne en bonne santé qui s'entraîne : priorités documentées dans [entraînement en résistance](entrainement-en-resistance.md), [protéines](proteines.md) (apport total ~1,6 g/kg/j), [créatine](creatine.md). Voir aussi [leucine, EAA et BCAA](leucine-eaa-et-bcaa.md) et [sarcopénie](../conditions/sarcopenie.md).
+Patient cancéreux avec perte musculaire : données encourageantes mais de qualité variable [B] (PMID 35301826) ; alitement chez le sujet âgé : un seul petit essai, positif sur la masse maigre mais sans effet fonctionnel [B, ECR unique n=24] (PMID 23514626). Ce sont des indications cliniques à discuter avec un médecin ou un diététicien. Pas une aide pour gagner du muscle chez une personne en bonne santé qui s'entraîne : priorités documentées dans [entraînement en résistance](entrainement-en-resistance.md), [protéines](proteines.md) (apport total ~1,6 g/kg/j), [créatine](creatine.md). Voir aussi [leucine, EAA et BCAA](leucine-eaa-et-bcaa.md) et [sarcopénie](../conditions/sarcopenie.md).
 
 ## Produits notables
 Aucune fiche produit HMB dans le dépôt.
@@ -80,6 +80,7 @@ Aucune fiche produit HMB dans le dépôt.
 - PMID 23286834 — Wilson JM et al., *Br J Nutr* 2013. doi:10.1017/S0007114512005387
 - PMID 39699070 — Rathmacher JA et al., *J Int Soc Sports Nutr* 2025 (position ISSN). doi:10.1080/15502783.2024.2434734
 - PMID 27934654 — Borack MS, Volpi E, *J Nutr* 2016. doi:10.3945/jn.116.230771
+- PMID 23514626 — Deutz NEP et al., *Clin Nutr* 2013. doi:10.1016/j.clnu.2013.02.011
 - PMID 37697053 — Morgado et al., *Int J Impot Res* 2024. doi:10.1038/s41443-023-00763-9
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
