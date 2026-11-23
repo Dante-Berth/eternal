@@ -5,7 +5,7 @@ famille: medicament
 cibles: [prevention]
 preuve_globale: B
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-11-16
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Vaccins de l'adulte : tétanos-diphtérie-coqueluche (dTcaP) et HPV
@@ -23,11 +23,11 @@ sources_verifiees: partielle
 ## Preuves par indication
 ### dTcaP
 - PMID 31008974 : 17 essais de vaccin à composant coquelucheux chez adolescents et adultes ; protection 88,89 % après vaccination ; la qualité est en partie non précisée dans le résumé ; effet à long terme et sur la mortalité non rapportés [A, court terme].
-- Tétanos et diphtérie : protection reposant sur la séroprotection ; mise en évidence de la persistance des anticorps antitétaniques dans l'étude PMID 30269918 (résumé non relu pour les chiffres) [B]. Pas de nouvelle donnée sur l'incidence réelle du tétanos en France recherchée [?].
+- Tétanos et diphtérie : protection reposant sur la séroprotection ; étude chez des militaires italiens (HLA typés) : demi-vie des anticorps estimée à une persistance au-dessus du seuil protecteur (0,1 UI/mL) de plus de 65 ans pour le tétanos et plus de 20 ans pour la diphtérie ; les auteurs suggèrent des rappels à plus de 10 ans d'intervalle ; l'allèle HLA-DRB1*01 est associé à une réponse diphtérique défectueuse ; critère biologique (anticorps), pas incidence de la maladie (PMID 30269918) [B, étude immunologique]. Pas de nouvelle donnée sur l'incidence réelle du tétanos en France recherchée [?].
 - Coqueluche : cas en hausse en France et en Europe depuis 2024 ; efficacité de 85 % à presque 100 % chez le nourrisson selon SPF (donnée de la page, sans étude citée) ; le principal enjeu est la protection du nourrisson (vaccination de la femme enceinte dès la 20e semaine, cocooning).
 
 ### HPV adulte
-- Muñoz et al., 24-45 ans : essai randomisé en double aveugle du qHPV (PMID 19493565, résumé non relu pour les chiffres) ; analyse de fin d'étude (Castellsagué et al.) : 88,7 % per protocole ; 66,9 % si exposée ; aucune réaction grave liée au vaccin [B, ECR unique n=3 819] (PMID 21629249). Financement de l'essai : non vérifié dans le résumé.
+- Muñoz et al., 24-45 ans : essai randomisé en double aveugle du qHPV (PMID 19493565) : 3 819 femmes de 24 à 45 ans, vaccin (n=1 911) ou placebo ; efficacité per protocole 90,5 % (IC 73,7-97,5) sur infection ou maladie liée aux HPV 6/11/16/18 et 83,1 % (50,6-95,8) pour HPV 16/18 ; en intention de traiter seulement 30,9 % (11,1-46,5) car infection ou lésion déjà présentes à l'inclusion ; aucun événement grave lié au vaccin ; financé par Merck ; analyse de fin d'étude (Castellsagué et al.) : 88,7 % per protocole ; 66,9 % si exposée ; aucune réaction grave liée au vaccin [B, ECR unique n=3 819] (PMID 21629249).
 - Cochrane 2018 : 26 essais (73 428 participants) ; moins de 26 ans, naïves : CIN2+ HPV16/18 de 164 à 2 pour 10 000 ; 24 ans et plus (HPV16/18 négatives) : de 45 à 14 pour 10 000 [A] (PMID 29740819). Cancer du col : non évalué faute de durée.
 - Hommes adultes : non recherché [?].
 
@@ -48,8 +48,8 @@ sources_verifiees: partielle
 
 ## Sources
 - PMID 31008974 — Xu Y et al., *Medicine (Baltimore)* 2019
-- PMID 30269918 — Ferlito et al., *Vaccine* 2018 (résumé non relu pour les chiffres)
-- PMID 19493565 — Muñoz N et al., *Lancet* 2009 (résumé non relu pour les chiffres)
+- PMID 30269918 — Ferlito et al., *Vaccine* 2018 (résumé lu le 2026-11-23)
+- PMID 19493565 — Muñoz N et al., *Lancet* 2009 (résumé lu le 2026-11-23)
 - PMID 21629249 — Castellsagué X et al., *Br J Cancer* 2011. doi:10.1038/bjc.2011.185
 - PMID 29740819 — Arbyn M et al., *Cochrane Database Syst Rev* 2018
 - Web, consulté le 2026-10-15 : vaccination-info-service.fr (Santé publique France), pages Coqueluche, HPV, Adultes 27-64 ans (mise à jour du 2026-04-20).
