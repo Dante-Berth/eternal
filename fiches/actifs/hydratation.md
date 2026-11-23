@@ -5,7 +5,7 @@ famille: comportement
 cibles: [prevention, cerveau, muscle-os]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-18
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Hydratation : boissons, aliments, solutés de réhydratation
@@ -89,7 +89,7 @@ La rétention d'eau après ingestion dépend du volume, de la densité énergét
 
 ## Sécurité, interactions, incompatibilités
 - **Hyponatrémie** : risque en effort prolongé en cas de consommation excessive de boissons hypotoniques (revue de 2017, résumé lu). Confusion, vomissements, céphalées pendant ou après un effort long : ne pas conclure à un simple coup de chaleur et boire davantage, car l'hydratation excessive aggrave l'hyponatrémie ; avis médical (lignes directrices WMS 2019). Le consensus 2015 (PMID 26227507 et 26102445) est inaccessible le 2026-11-17 (pas de résumé PubMed, pas de PMC, éditeurs en 403) : seuils chiffrés non relus. [?]
-- **Populations à risque** nécessitant un avis médical avant tout ajustement : insuffisance cardiaque ou rénale (restriction hydrique, potassium), traitement par diurétiques ou lithium (voir [Lithium faible dose](lithium-faible-dose.md)), personnes âgées, jeunes enfants, grossesse. Les données chiffrées pour ces populations n'ont pas été recherchées ici. [?]
+- **Populations à risque** nécessitant un avis médical avant tout ajustement : insuffisance cardiaque ou rénale (restriction hydrique, potassium), traitement par diurétiques ou lithium (voir [Lithium faible dose](lithium-faible-dose.md)), personnes âgées, jeunes enfants, grossesse. **Personnes âgées** : méta-analyse de 44 études (22 398 participants au total pour les 61 études incluses) : 24 % (IC 95 % 7 à 46) des plus de 65 ans non hospitalisés ont une osmolalité sérique > 300 mOsm/kg, 34 % en établissement et 19 % à domicile ; hétérogénéité forte, qualité GRADE faible sur la prévalence exacte [A, qualité faible] (PMID 37330324). À l'admission à l'hôpital : 23 % (IC 95 % 17 à 30 ; 19 études, 14 398 patients, I² 98 %), probablement un quart à un tiers [A, moyenne qualité] (PMID 42158549). Ce sont des prévalences, pas l'effet d'une intervention : aucun essai sur « faire boire » ces patients n'est cité par ces revues, qui appellent à en faire. Pour insuffisance cardiaque ou rénale, diurétiques, lithium, enfants, grossesse : aucune donnée chiffrée recherchée ici. [?]
 - Sodium et potassium : voir [Sodium et potassium](sodium-et-potassium.md) (hypertension, substituts de sel, hyperkaliémie).
 
 ## Mythes marketing démontés
@@ -153,5 +153,7 @@ La rétention d'eau après ingestion dépend du volume, de la densité énergét
 48. Armstrong et al. *J Nutr* 2012 (déshydratation légère et humeur chez la femme) — PMID 22190027 — [DOI](https://doi.org/10.3945/jn.111.142000)
 49. Johannsen et al. *Int J Sport Nutr Exerc Metab* 2013 (soupe avant l'effort) — PMID 23239679 — [DOI](https://doi.org/10.1123/ijsnem.23.3.287)
 50. Samocha-Bonet et al. *PLoS One* 2014 (L-glutamine, diabète de type 2) — PMID 25412338 — [DOI](https://doi.org/10.1371/journal.pone.0113366)
+51. Parkinson et al. *Clin Nutr* 2023 (déshydratation par faible apport, plus de 65 ans non hospitalisés) — PMID 37330324 — [DOI](https://doi.org/10.1016/j.clnu.2023.06.010)
+52. Hooper et al. *BMJ Public Health* 2026 (déshydratation par faible apport, patients âgés hospitalisés) — PMID 42158549 — [DOI](https://doi.org/10.1136/bmjph-2025-002985)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
