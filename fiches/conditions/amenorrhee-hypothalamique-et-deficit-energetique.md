@@ -4,7 +4,7 @@ type: condition
 cibles: [hormones-sexualite, muscle-os, coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: non_applicable
-derniere_maj: 2026-11-18
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Aménorrhée hypothalamique fonctionnelle et déficit énergétique
@@ -48,7 +48,7 @@ Les chiffres suivants concernent la **ménopause précoce ou l'insuffisance ovar
 | Œstradiol transdermique + progestatif cyclique (ou stérilet libérant un progestatif) | Remplace l'œstradiol ; le progestatif protège l'endomètre ; ce n'est pas un contraceptif | [B, ECR unique n=75, 14-25 ans, 12 mois] : meilleure microarchitecture osseuse qu'avec la pilule combinée, notamment au tibia (PMID 31603998). Même essai, chiffres lus dans le texte intégral de la mise à jour 2025 : densité +2,75 % au rachis, +5,25 % au col fémoral, +1,85 % à la hanche totale avec le patch contre pilule ou rien ; la pilule n'augmente pas l'os et le patch ne fait pas monter la SHBG ni baisser l'IGF-1 (PMID 41474492). Un essai chez l'anorexie sur 18 mois va dans le même sens [B] | Patchs d'œstradiol (Dermestril, Thaïs, Femsept…) : liste II, remboursés à 65 % (BDPM, consulté le 2026-11-18) ; l'indication AMM n'est pas lue (la mise à jour 2025 de la Triad décrit le patch avec un progestatif cyclique pour l'os) : l'usage dans l'AHF est un choix médical documenté par des essais, à ne pas assimiler à une AMM | boîte de 8 patchs : 5,87 € (prix) / 6,89 € (avec honoraires) pour Dermestril et Thaïs (BDPM, consulté le 2026-11-18) ; progestérone cyclique associée : non recherchée |
 | Pilule œstroprogestative | Règles artificielles | [B] : dans le même essai, moins bonne que le patch sur l'os ; elle masque l'aménorrhée sans traiter la cause | Pilules œstroprogestatives : médicaments sur ordonnance ; référence non consultée | non recherché |
 | Bisphosphonates, tériparatide, lévothyroxine… : autres traitements osseux | Antirésorptif / ostéoformateur | Données surtout dans l'anorexie : risédronate 12 mois, ECR, densité rachis et hanche en hausse chez l'adulte ; alendronate chez l'adolescente, pas de gain au rachis ; tériparatide 6 mois, ECR, gain au rachis seulement ; testostérone, DHEA, IGF-1 et leptine sans bénéfice convaincant. Preuves jugées insuffisantes pour une recommandation chez les sportives (PMID 41474492) [B] | médicaments sur ordonnance, hors cadre de cette fiche | non recherché |
-| Thérapie cognitivo-comportementale | Réduit le stress, la restriction | Hypothèse de revue : les œstrogènes ne corrigent pas l'activation surrénalienne ni la suppression thyroïdienne ; gain de la TCC non chiffré dans le résumé [?] (PMID 17308138, revue d'une équipe pionnière) | acte de psychothérapie | non recherché |
+| Thérapie cognitivo-comportementale | Réduit le stress, la restriction | Hypothèse de revue : les œstrogènes ne corrigent pas l'activation surrénalienne ni la suppression thyroïdienne ; ECR de 20 semaines, 16 femmes de poids normal sans trouble psychiatrique ni excès d'exercice : reprise de l'activité ovarienne chez 87,5 % sous TCC contre 25,0 % en observation (8 femmes par groupe, χ² = 7,14) (PMID 14556820) ; ECR de 17 femmes : la TCC, et non l'observation, a baissé le cortisol et relevé la leptine et la TSH, T3 et T4 inchangées (PMID 23507474) [B, ECR n=16 et n=17, même équipe] ; revue de la même équipe (PMID 17308138) | acte de psychothérapie | non recherché |
 | Fer (si carence mesurée) | Corrige la carence | [A] (voir [fer et ferritine](../actifs/fer-et-ferritine.md)) | médicament / complément | voir fiche |
 | Calcium, vitamine D | Soutien osseux | Fournis à tous les groupes de l'essai ci-dessus ; efficacité propre dans l'AHF : aucun essai trouvé [?] ; voir [calcium](../actifs/calcium.md), [vitamine D](../actifs/vitamine-d.md) | complément | voir fiches |
 
@@ -92,6 +92,8 @@ Aucune dose, aucun schéma : à décider par un médecin.
 - Voir aussi [surentraînement](surentrainement-et-inflammation-de-bas-grade.md) (l'aménorrhée y figure parmi les signes) et [ostéoporose](osteoporose-et-densite-osseuse.md).
 
 ## Sources
+- PMID 14556820 — Berga SL et al., *Fertil Steril* 2003. doi:10.1016/s0015-0282(03)01124-5
+- PMID 23507474 — Michopoulos V et al., *Fertil Steril* 2013. doi:10.1016/j.fertnstert.2013.02.036
 - PMID 28368518 — Gordon CM et al., *J Clin Endocrinol Metab* 2017. Recommandation de l'Endocrine Society sur l'AHF (résumé lu).
 - PMID 37752011 — Mountjoy M et al., *Br J Sports Med* 2023. Consensus du CIO sur le REDs (résumé lu).
 - PMID 39287777 — Jeukendrup AE et al., *Sports Med* 2024. Titre seul lu : « Does REDs Syndrome Exist? ».
