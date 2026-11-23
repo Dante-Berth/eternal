@@ -5,7 +5,7 @@ famille: complement
 cibles: [longevite]
 preuve_globale: B
 statut_fr: mixte
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # NMN, nicotinamide riboside (NR) et NAD+
@@ -60,6 +60,7 @@ Faits réglementaires (consultés le 2026-10-06 ; le catalogue Novel Food en lig
 
 ## Sécurité, interactions, incompatibilités
 - Méta-analyse NMN : pas d'excès d'événements indésirables globaux, graves, ni d'élévation d'ALAT/ASAT, mais **court terme** (au plus 24 semaines) [A, hétérogène] (PMID 42514320). Tolérance NR à 1 g/j : bonne dans les petits essais cités [B].
+- Essais de tolérance du NMN chez l'adulte sain : dose unique de 100, 250 ou 500 mg chez 10 hommes, sans symptôme clinique, constantes stables, bilirubine un peu plus haute et créatinine, chlorure, glycémie plus basses mais dans les normes (PMID 31685720) [B, non randomisé n=10] ; 1 250 mg/j pendant 4 semaines chez 31 adultes de 20 à 65 ans, ECR, aucun événement grave ni variation hors de la physiologie (PMID 36002548) [B, ECR unique n=31] ; 300, 600 ou 900 mg/j pendant 60 jours chez 80 adultes d'âge moyen, ECR, NAD sanguin augmenté dans tous les groupes traités, sans problème de sécurité (PMID 36482258) [B, ECR unique n=80]. Durées de 4 à 8 semaines au plus, populations saines.
 - Sécurité à long terme, grossesse et allaitement, insuffisance rénale ou hépatique : [?] (EFSA exclut grossesse et allaitement pour le NMN).
 - Hypothèse (modèles animaux) : élever le NAD+ pourrait théoriquement soutenir des cellules tumorales ; aucune donnée humaine retenue [?]. À discuter avec un médecin en cas d'antécédent de cancer.
 - Interactions médicamenteuses : [?].
@@ -78,6 +79,9 @@ Aucune fiche produit dans ce repo à ce jour. Voir [mode de vie : exercice physi
 Voir aussi : [mitochondries et vieillissement](../conditions/mitochondries.md), [resveratrol](resveratrol.md), [fisetine](fisetine.md).
 
 ## Sources
+- PMID 31685720 — Irie J et al., *Endocr J* 2020. doi:10.1507/endocrj.EJ19-0313
+- PMID 36002548 — Fukamizu Y et al., *Sci Rep* 2022. doi:10.1038/s41598-022-18272-y
+- PMID 36482258 — Yi L et al., *Geroscience* 2023. doi:10.1007/s11357-022-00705-1
 - PMID 29599478, Martens CR et al., NR chronique chez adultes d'âge moyen et âgés, 2018 (résumé relu ; pas de chiffre repris).
 - PMID 33888596, Yoshino M et al., « Nicotinamide mononucleotide increases muscle insulin sensitivity in prediabetic women », 2021 (résumé relu).
 - PMID 34326206, Brenner C, commentaire sur Yoshino et al., 2021 (titre seulement).
