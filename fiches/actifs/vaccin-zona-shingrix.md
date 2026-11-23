@@ -5,7 +5,7 @@ famille: medicament
 cibles: [prevention, cerveau]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-10-15
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Vaccin du zona (Shingrix) et lien avec la démence
@@ -27,7 +27,7 @@ Glycoprotéine E du virus varicelle-zona (VZV) recombinante associée à l'adjuv
 | ZOE-70, 70 ans et plus (n = 13 900 évaluables, suivi moyen 3,7 ans) : zona | 0,9 vs 9,2 pour 1 000 personnes-années ; efficacité 89,8 % | [A] (PMID 27626517, ZOE-50 PMID 26465999 : 97,2 % chez les 50 ans et plus, chiffre cité dans le résumé de ZOE-70) |
 | Poolé ZOE-50 + ZOE-70, 70 ans et plus (n = 16 596) : zona | efficacité 91,3 % (86,8-94,5) | [A] |
 | Poolé : névralgie post-zostérienne | 88,8 % (68,7-97,1) | [A] |
-| Fragiles (analyse de sous-groupe des ZOE) | efficace et bien toléré selon le résumé de PMID 33197294 (chiffre non relu) | [B] |
+| Fragiles (analyse de sous-groupe des ZOE) | 29 305 participants des ZOE-50/70 (92 % analysés ; 45,6 % pré-fragiles, 11,3 % fragiles) : efficacité contre le zona 95,8 % (IC 91,6-98,2) non fragiles, 90,4 % (84,4-94,4) pré-fragiles, 90,2 % (75,4-97,0) fragiles ; anticorps anti-gE au-dessus du niveau initial à au moins 3 ans ; effets indésirables sollicités plutôt moins fréquents avec la fragilité (PMID 33197294) | [B, analyse de sous-groupes d'ECR] |
 Durée de protection au-delà du suivi des essais : non relue ici [?].
 
 ### Démence (hypothèse, non prouvée)
@@ -57,7 +57,7 @@ Shingrix (GSK) : seul disponible. Zostavax : plus commercialisé depuis juin 202
 ## Sources
 - PMID 27626517 — Cunningham AL et al., *N Engl J Med* 2016 (ZOE-70). doi:10.1056/NEJMoa1603800
 - PMID 26465999 — Lal H et al., *N Engl J Med* 2015 (ZOE-50, pas de résumé sur PubMed ; chiffre 97,2 % repris du résumé de ZOE-70)
-- PMID 33197294 — Curran D et al., *J Am Geriatr Soc* 2021 (résumé non relu en détail)
+- PMID 33197294 — Curran D et al., *J Am Geriatr Soc* 2021 (résumé lu le 2026-11-23)
 - PMID 39053634 — Taquet M et al., *Nat Med* 2024
 - PMID 42754179 — Kivimäki M et al., *Brain Behav Immun* 2026
 - PMID 41910703 — Dos Reis et al., *Drug Saf* 2026
