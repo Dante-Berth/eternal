@@ -61,7 +61,7 @@ Aucune étude trouvée sur « zone 2 » ou sur la respiration nasale à l'effort
 
 ### Cognition et performance mentale
 - L'exercice améliore la cognition : revue de 133 revues (2 724 ECR, 258 279 participants) : cognition générale SMD 0,42, mémoire 0,26, fonctions exécutives 0,24 ; effets en général plus grands pour les intensités faibles et modérées [A] (PMID 40049759). Chez les 45 ans et plus (42 ECR) : flexibilité cognitive g = 0,34, mémoire de travail 0,39, inhibition 0,23, planification non améliorée ; le plus grand effet sur l'inhibition avec de l'aérobie de faible intensité, 20-45 min, 3-4 jours/semaine [A] (PMID 39326271).
-- **Rôle des mitochondries** : l'augmentation du contenu mitochondrial musculaire est démontrée chez l'humain (voir plus haut), pas son rôle dans le gain cognitif. Une revue narrative cite la biogenèse mitochondriale parmi 5 mécanismes possibles, à côté des facteurs de croissance, du lactate, de l'inflammation et des neurotransmetteurs, sans l'isoler (PMID 36736379) [C/D selon les mécanismes, revue narrative]. Aucun essai humain trouvé qui mesure la biogenèse mitochondriale et relie son changement au gain cognitif d'un entraînement en zone 2 [?].
+- **Rôle des mitochondries** : l'augmentation du contenu mitochondrial musculaire est démontrée chez l'humain (voir plus haut), pas son rôle dans le gain cognitif. Une revue narrative cite la biogenèse mitochondriale parmi 5 mécanismes possibles, à côté des facteurs de croissance, du lactate, de l'inflammation et des neurotransmetteurs, sans l'isoler (PMID 36736379) [revue narrative, pas de niveau de preuve attribuable]. Aucun essai humain trouvé qui mesure la biogenèse mitochondriale et relie son changement au gain cognitif d'un entraînement en zone 2 [?].
 - **Performance physique** : le VO2max et l'endurance progressent avec l'entraînement aérobie ; le gain de contenu mitochondrial est le même avec HIT/SIT à fréquence égale (PMID 39390310). Pas d'avantage démontré de la zone 2 seule sur le chrono (PMID 39888556).
 
 ### Répartition de l'intensité (athlètes)
@@ -129,5 +129,6 @@ Résumés lus via PubMed MCP. Les chiffres sont ceux des résumés.
 - PMID 39326271 : Ye M et al. Aerobic exercise and executive function, middle-aged and older adults (Int J Nurs Stud 2024). doi:10.1016/j.ijnurstu.2024.104912 (résumé relu)
 - PMID 36736379 : Physical activity for cognitive health, neurobiological mechanisms (Ageing Res Rev 2023). doi:10.1016/j.arr.2023.101868 (résumé relu, revue narrative)
 - PMID 34022085 : Dote-Montero M et al. HIIT acute and cortisol, méta-analyse (Scand J Med Sci Sports 2021), voir [stress chronique et cortisol](../conditions/stress-chronique-et-cortisol.md)
+- PMID 41441399 : Li X et al., Sports (Basel) 2025, réseau de 44 ECR exercice et cortisol. doi:10.3390/sports13120415 (résumé relu)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
