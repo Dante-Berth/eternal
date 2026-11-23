@@ -6,7 +6,7 @@ mesure: sang
 marqueurs: [hba1c]
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-11-01
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Biomarqueur : HbA1c (hémoglobine glyquée)
@@ -72,7 +72,7 @@ Les auteurs de la Cochrane recommandent la prudence avant d'intervenir de façon
 | Anémie, EPO, variantes de l'hémoglobine, grossesse, hémodialyse, G6PD | ADA 2026 déconseille de se fier à l'HbA1c : utiliser la glycémie | consensus ADA (PMID 41358893) |
 | Origine (Noirs américains vs Blancs) | HbA1c plus élevée à glycémie égale : +0,13 (SIGT) et +0,21 (NHANES III) en tolérance normale ; +0,26 et +0,30 en prédiabète ; +0,47 pour les deux en diabète ; mécanisme inconnu | [B, 2 études transversales] (PMID 20547905) |
 | Origine, patients avec intolérance au glucose (DPP, 3 819 sujets) | HbA1c ajustée : 5,78 % (Blancs), 5,93 % (Hispanique), 6,00 % (Asiatiques), 6,12 % (Amérindiens), 6,18 % (Noirs) ; la comparaison entre groupes peut être invalide | [A, ECR/analyse transversale du DPP, P < 0,001] (PMID 17536077) |
-| Âge, autres facteurs (hémoglobine, hématocrite) | HbA1c et hémoglobine corrélées dans une étude de population (PMID 39980144, résumé non relu) | [?] |
+| Âge, autres facteurs (hémoglobine, hématocrite) | 217 991 adultes de 20 à 69 ans (centres de bilan de santé, Chine du Sud-Ouest) : HbA1c plus basse quand l'hémoglobine monte chez l'homme et la femme préménopausée, relation inverse (positive) après 45 ans chez la femme ; HbA1c en hausse avec l'âge dans les deux sexes, davantage chez la femme après 45 ans ; corrélations, mécanisme oestrogénique seulement suggéré (PMID 39980144) | [B, étude transversale de population] |
 
 Lecture : une « HbA1c prédiabétique » sans anémie, sans carence en fer et avec une glycémie à jeun normale mérite d'abord un contrôle (ferritine : voir [fer et ferritine](../actifs/fer-et-ferritine.md)).
 
@@ -116,7 +116,7 @@ Fiches « examen » liées : [bilan du fer (une carence fausse l'HbA1c)](biomarq
 - PMID 42828220 — Souza EMC, Domingueti CP, carence en fer et HbA1c. *Biochem Med* 2026 (repris de la fiche liée, résumé relu).
 - PMID 40887553 — Mungkalasut P et al., déficit en G6PD et HbA1c. *Diabetologia* 2025 (repris de la fiche liée, résumé relu).
 - PMID 41358893 — ADA, Diagnosis and Classification of Diabetes: Standards of Care 2026. *Diabetes Care* 2026 (repris de la fiche liée).
-- PMID 39980144 — Zhang T et al., HbA1c et hémoglobine, étude de population. *J Diabetes* 2025 (titre seulement ; résumé non relu).
+- PMID 39980144 — Zhang T et al., HbA1c et hémoglobine, étude de population. *J Diabetes* 2025 (résumé lu le 2026-11-23).
 - ameli, page sur le dépistage du diabète de type 2 (lue le 2026-10-13, via la fiche liée).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
