@@ -5,7 +5,7 @@ famille: medicament
 cibles: [prevention]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-15
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Vaccins respiratoires de l'adulte : grippe, covid, VRS
@@ -32,7 +32,7 @@ sources_verifiees: partielle
 - Efficacité sur la mortalité toutes causes chez l'adulte en bonne santé : non recherchée [?].
 
 ### VRS
-- AReSVi-006, RSVPreF3 OA, 60 ans et plus : atteintes respiratoires basses confirmées 82,6 % (57,9-94,1) ; forme sévère 94,1 % (62,4-99,9) ; infection respiratoire aiguë 71,7 % (56,2-82,3) ; suivi médian 6,7 mois ; événements graves comparables [B, ECR unique n=24 966] (PMID 36791160). Deuxième saison : voir PMID 40245915 (essai randomisé, résumé non relu pour les chiffres) [?].
+- AReSVi-006, RSVPreF3 OA, 60 ans et plus : atteintes respiratoires basses confirmées 82,6 % (57,9-94,1) ; forme sévère 94,1 % (62,4-99,9) ; infection respiratoire aiguë 71,7 % (56,2-82,3) ; suivi médian 6,7 mois ; événements graves comparables [B, ECR unique n=24 966] (PMID 36791160). Sur trois saisons (24 966 participants analysés), une dose unique atteint une efficacité cumulée de 62,9 % (IC 97,5 % 46,7-74,8) contre les atteintes respiratoires basses à VRS ; l'efficacité diminue avec le temps ; une revaccination à 1 an donne une efficacité du même ordre qu'une dose unique ; événements graves jugés liés au vaccin < 1 % dans tous les groupes (PMID 40245915) [B, ECR unique n=24 966].
 - RENOIR, RSVpreF, 60 ans et plus : 66,7 % (28,8-85,8) avec au moins 2 symptômes, 85,7 % (32,0-98,7) avec au moins 3 [B, ECR unique n=34 284] (PMID 37018468) ; deux saisons : 88,9 % puis 77,8 % sur ≥ 3 symptômes [B, ECR unique n=34 284] (PMID 39928572).
 - Hospitalisation et décès par VRS : non critères principaux, non rapportés dans les résumés lus [?].
 
@@ -46,7 +46,7 @@ sources_verifiees: partielle
 ## Sécurité
 - Grippe : réactions locales très fréquentes, fièvre et myalgies fréquentes, allergie grave très rare. Cochrane : détails des effets indésirables non relus ici [?].
 - Covid : myocardite et péricardite rares (moins de 1 pour 100 000 injections selon SPF) ; douleur locale, céphalée, fatigue, fièvre.
-- VRS : douleur au site, céphalée, myalgie, fatigue ; réactogénicité supérieure au placebo, événements graves et maladies à médiation immune comparables dans AReSVi-006. Signal de syndrome de Guillain-Barré avec les vaccins VRS évoqué dans la littérature récente (non relu : PMID 42684247, JAMA 2026) [?].
+- VRS : douleur au site, céphalée, myalgie, fatigue ; réactogénicité supérieure au placebo, événements graves et maladies à médiation immune comparables dans AReSVi-006. Guillain-Barré : aucun cas dans 3 ECR ; une série de cas auto-contrôlée chez les plus de 60 ans rapporte un risque possiblement accru dans les 42 jours suivant la vaccination ; revue de 75 études, VE contre l'hospitalisation à VRS 83,3 % (IC 42,9-96,9) chez les plus âgés, plus faible les saisons suivantes (PMID 42684247) [B, revue de littérature].
 - Contre-indications communes : allergie aux composants ; report en cas de fièvre aiguë.
 
 ## Mythes marketing démontés
@@ -59,10 +59,10 @@ sources_verifiees: partielle
 - PMID 42476160 — Zhao et al., *Lancet Healthy Longev* 2026
 - PMID 40691108 — Ma et al., *J Microbiol Immunol Infect* 2026
 - PMID 36791160 — Papi A et al., *N Engl J Med* 2023 (GSK)
-- PMID 40245915 — Ison et al., *Lancet Respir Med* 2025 (résumé non relu)
+- PMID 40245915 — Ison et al., *Lancet Respir Med* 2025 (résumé lu le 2026-11-23)
 - PMID 37018468 — Walsh EE et al., *N Engl J Med* 2023 (Pfizer)
 - PMID 39928572 — Walsh EE et al., *Clin Infect Dis* 2026
-- PMID 42684247 — Senerth et al., *JAMA* 2026 (non relu)
+- PMID 42684247 — Senerth et al., *JAMA* 2026 (résumé lu le 2026-11-23)
 - Web, consulté le 2026-10-15 : vaccination-info-service.fr (Santé publique France), pages Grippe, Covid-19, VRS, Seniors.
 
 Voir aussi : [pneumocoque](vaccin-pneumocoque.md), [zona](vaccin-zona-shingrix.md), [dTcaP et HPV](vaccins-dtcap-et-hpv-adulte.md), [vitamine D](vitamine-d.md).
