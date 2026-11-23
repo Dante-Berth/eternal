@@ -4,7 +4,7 @@ type: condition
 cibles: [hormones-sexualite, coeur-metabolisme, peau, cheveux, sante-mentale]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # SOPK (syndrome des ovaires polykystiques)
@@ -27,7 +27,7 @@ sources_verifiees: partielle
 | Létrozole (infertilité) | Inhibiteur de l'aromatase, ovulation | [B, ECR unique n=750] : naissances vivantes cumulées 27,5 % vs 19,1 % sous clomifène, RR 1,44 (1,10 à 1,87) (PMID 25006718) | médicament sur ordonnance ; hors AMM dans le SOPK : le RCP Femara (BDPM, consulté le 2026-11-06) ne mentionne que le cancer du sein de la femme ménopausée | non recherché |
 | Contraceptif oral combiné | Cycles, hyperandrogénie | Recommandé par la ligne directrice adolescente pour cycles irréguliers et hyperandrogénie clinique (faibles doses) (PMID 40069730) | médicament sur ordonnance | non recherché |
 | [Metformine](../actifs/metformine.md) | Sensibilité à l'insuline | [A, faible certitude] : vs pilule, moins efficace sur le cycle (Peto OR 0,08 ; 0,01 à 0,45) et la testostérone totale, mais baisse davantage l'insuline à jeun (−3,46) ; 4 ECR, 104 patientes, ancienne (2007) (PMID 17261574) ; envisageable chez l'adolescente pour métabolisme et cycle (PMID 40069730) | hors AMM dans le SOPK : Glucophage indiqué dans le diabète de type 2 (BDPM, consulté le 2026-11-06) | non recherché |
-| [Spironolactone](../actifs/spironolactone.md) | Antiandrogène | Hirsutisme : voir la fiche ; efficacité dans le SOPK en tant que tel non étudiée ici [?] | AMM hirsutisme chez l'adulte (BDPM, consultée le 2026-10-13, via fiche spironolactone) | voir fiche |
+| [Spironolactone](../actifs/spironolactone.md) | Antiandrogène | Hirsutisme : voir la fiche ; méta-analyse d'ECR de 6 mois ou plus (13 études, 961 femmes sous contraception ; finasteride, flutamide, spironolactone, bicalutamide) : antiandrogènes + mode de vie supérieurs à metformine + mode de vie sur l'hirsutisme (WMD −1,59 ; IC −3,06 à −0,12), non supérieurs au placebo + mode de vie (−0,93 ; −3,37 à 1,51) ; prise quotidienne plus efficace que tous les 3 jours ; 7 études sur 20 à haut risque de biais (PMID 37583655) [A, faible certitude] | AMM hirsutisme chez l'adulte (BDPM, consultée le 2026-10-13, via fiche spironolactone) | voir fiche |
 | [Inositol](../actifs/inositol.md) | Signal insuline | [A, faible certitude] : preuve « limitée et non concluante » : 30 essais (n=2230), 19 poolés ; bénéfices possibles sur certains paramètres métaboliques, DCI possible sur l'ovulation, metformine peut-être meilleure sur rapport taille-hanches et hirsutisme (PMID 38163998) ; voir la fiche | complément alimentaire | voir fiche |
 | [Régime à faible index glycémique](../actifs/regime-faible-index-glycemique.md) | Réponse glycémique | [A, hétérogénéité forte] : HOMA-IR −0,78 (10 ECR, 403 femmes) ; pas d'effet sur le poids (voir la fiche) | non applicable | — |
 | Régime cétogène | Faible teneur en glucides | [A, faible certitude] méta-analyse de 7 études, femmes en surpoids ou obèses (PMID 39978319) : baisse de poids, d'IMC, de HOMA-IR, de LDL, de triglycérides, de LH et de testostérone, hausse de SHBG (SMD du résumé, signes incohérents dans le texte ; chiffres non repris). Petites études, probablement non randomisées pour certaines : à relire en texte intégral | non applicable | — |
@@ -62,6 +62,7 @@ sources_verifiees: partielle
 - Cycles irréguliers persistants, hirsutisme, acné ou chute de cheveux féminine ([alopécie androgénétique féminine](alopecie-androgenetique-femme.md), [acné](acne.md)), difficulté à concevoir, projet de grossesse, ou symptômes de diabète ou d'apnée du sommeil.
 
 ## Sources
+- PMID 37583655 — Alesi S et al., *EClinicalMedicine* 2023. doi:10.1016/j.eclinm.2023.102162
 - PMID 39223729 : Teede HJ et al., Med J Aust 2024, résumé de la recommandation internationale 2023 (version australienne).
 - PMID 40069730 : Peña AS et al., BMC Med 2025, recommandations adolescentes.
 - PMID 42906749 : Cardozo LLY et al., Am J Med Sci 2026, revue (renommage PMOS), consulté via résumé.
