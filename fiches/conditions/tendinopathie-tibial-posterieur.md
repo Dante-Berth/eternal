@@ -4,7 +4,7 @@ type: condition
 cibles: [muscle-os]
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-11-09
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Tendinopathie du tibial postérieur (douleur de la face interne de la cheville)
@@ -13,8 +13,8 @@ Douleur sur le trajet du tendon du tibial postérieur, derrière la malléole in
 
 ## TL;DR
 - **Essai randomisé (2009, n=36)** sur les stades I et II : orthèses et étirements seuls réduisent la douleur et améliorent la fonction ; ajouter un renforcement **concentrique** ou **excentrique** réduit la douleur davantage et améliore la perception de fonction [B, ECR unique n=36].
-- Revue de portée (2022) sur la recherche consacrée à ce tendon : résumé non relu dans le détail, aucun chiffre repris ici [?].
-- Électrolyse percutanée guidée par échographie en complément de l'exercice et de la thérapie manuelle (2026) : résultats non relus dans cette session [?].
+- Revue de portée (2022, 44 études sur les stades précoces) : patients surtout des femmes de plus de 40 ans (86,4 % des études), 81,5 % en surpoids selon l'IMC moyen ; la recherche sur les traitements non chirurgicaux porte surtout sur les orthèses, avec des preuves essentiellement observationnelles ; le meilleur programme d'exercices reste inconnu faute d'études de qualité (PMID 36557060) [B, revue de portée].
+- Électrolyse percutanée guidée par échographie en complément de l'exercice et de la thérapie manuelle (2026) : résultats non relus dans cette session ; une recherche PubMed du 2026-11-23 (« percutaneous electrolysis posterior tibial tendinopathy ») n'a pas retrouvé l'article [?].
 
 ## Mécanismes
 Non documentés dans les sources lues [?]. L'essai teste une prise en charge par orthèse et charge du tendon, sans mécanisme tendineux mesuré.
@@ -24,7 +24,7 @@ Non documentés dans les sources lues [?]. L'essai teste une prise en charge par
 |---|---|---|
 | Orthèses et étirements | Bénéfice sur douleur et fonction (stades précoces) | [B, ECR unique n=36] |
 | Ajout d'un renforcement concentrique ou excentrique | Douleur et fonction améliorées au-delà du groupe orthèses | [B, ECR unique n=36] |
-| Électrolyse percutanée (essai 2026) | Non relu | [?] |
+| Électrolyse percutanée (essai 2026) | Non relu ; recherche PubMed du 2026-11-23 sans résultat | [?] |
 
 ## Sécurité
 - Les effets indésirables ne sont pas détaillés dans les sources lues [?].
