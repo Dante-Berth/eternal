@@ -4,7 +4,7 @@ type: condition
 cibles: [prevention, longevite]
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Tests sanguins multi-cancers (MCED) : Galleri de GRAIL
@@ -39,7 +39,7 @@ Les auteurs de PATHFINDER 2 précisent que des essais randomisés et un suivi pl
 ## Sécurité, risques, limites
 - **Faux négatifs** : sensibilité globale 26,7–39,3 % ; un résultat négatif ne dispense pas des dépistages recommandés [B].
 - **Faux positifs et bilans inutiles** : ≈ 40–54 % des positifs ne mènent pas à un cancer identifié selon les PPV ci-dessus ; 0,6 % des personnes testées ont eu un geste invasif après test positif dans PATHFINDER 2 [B].
-- **Détresse psychologique** après un « signal cancer détecté » : des travaux qualitatifs existent (PMID 40926064, 41567711), non relus ici [?].
+- **Détresse psychologique** après un « signal cancer détecté » : deux études qualitatives par entretiens auprès de 41 participants de l'essai NHS-Galleri ayant eu un signal cancer (20 avec cancer, 21 sans) : le signal est souvent inattendu, les attentes de cancer (antécédents familiaux, symptômes) modèlent les réactions émotionnelles, et chez ceux sans cancer la crainte qu'il soit présent altère le sentiment d'être rassuré (PMID 40926064) ; le parcours diagnostique est très variable selon le site prédit (nombre d'examens, délais), avec 5 thèmes dont devoir se battre pour obtenir des examens et attendre (PMID 41567711). Données qualitatives, sans mesure de la fréquence de la détresse ; la seconde étude a été financée et sponsorisée par GRAIL, fabricant du test [B, études qualitatives, n=41].
 - **Surdiagnostic** : risque théorique de détecter des cancers indolents (comme pour le PSA, voir [fiche](depistage-cancer-prostate-psa.md)) ; non quantifié pour les MCED dans ce que j'ai relu [?].
 - Biais de sélection des cohortes « réelles » (clients payants) : les chiffres de suivi sont incomplets (PMID 41173830).
 
@@ -77,8 +77,8 @@ Ce n'est pas un test de symptôme. Symptômes (perte de poids inexpliquée, sang
 - PMID 41173830 — Matrana M et al., Real-world data from over 100,000 MCED tests. *Nat Commun* 2025. doi:10.1038/s41467-025-64094-7
 - PMID 36400018 — Jamshidi A et al., cfDNA approaches for MCED. *Cancer Cell* 2022. doi:10.1016/j.ccell.2022.10.022
 - PMID 42216824 — Galleri MCED Test Fails to Meet Primary Endpoint in Large Trial. *Cancer Discov* 2026 (news). doi:10.1158/2159-8290.CD-NW2026-0060
-- PMID 40926064 — Marlow LAV et al., cancer expectations et réponses psychologiques, MCED. *Br J Cancer* 2025 (non relu en détail).
-- PMID 41567711 — Marlow LAV et al., expérience du bilan après un test MCED positif (NHS-Galleri), entretiens qualitatifs. *EClinicalMedicine* 2026 (non relu en détail).
+- PMID 40926064 — Marlow LAV et al., cancer expectations et réponses psychologiques, MCED. *Br J Cancer* 2025 (résumé lu le 2026-11-23).
+- PMID 41567711 — Marlow LAV et al., expérience du bilan après un test MCED positif (NHS-Galleri), entretiens qualitatifs. *EClinicalMedicine* 2026 (résumé lu le 2026-11-23 ; financée par GRAIL).
 - Statut FDA : communiqués de GRAIL et presse, recherche web du 2026-10-16 (non officiel, pas de décision finale trouvée).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
