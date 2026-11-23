@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [coeur-metabolisme]
 preuve_globale: A
 statut_fr: non_applicable
-derniere_maj: 2026-10-23
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Régime à faible index glycémique (IG) ou charge glycémique (CG)
@@ -19,8 +19,8 @@ sources_verifiees: partielle
 
 ## Variantes et contenu
 - **Index glycémique (IG)** : mesure de la réponse glycémique à un aliment ; **charge glycémique (CG)** : tient aussi compte de la quantité de glucides consommée (PMID 34348965). Les essais testent soit un faible IG (8 sur 10 chez les femmes avec SOPK), soit une faible CG (2 sur 10) (PMID 32805007).
-- **Seuils d'IG (bas, moyen, haut)** : non précisés dans les résumés lus [?].
-- **Aliments** (légumineuses, avoine, céréales intactes, la plupart des légumes : IG bas ; pain blanc, riz blanc, pommes de terre : IG plus haut) : description courante, non sourcée par les résumés lus [?]. Voir [légumineuses](legumineuses.md), [céréales complètes vs raffinées](cereales-completes-et-raffinees.md), [pomme de terre et frites](pomme-de-terre-et-frites.md), [riz](riz-blanc-complet-et-arsenic.md).
+- **Seuil d'IG bas** : ≤ 55 sur l'échelle de 0 à 100 (glucose = 100) ; les seuils moyen et haut ne figurent pas dans le résumé lu (PMID 34258626).
+- **Aliments** d'après les tables internationales 2021 : produits laitiers, légumineuses, pâtes et fruits sont en général à IG bas, avec des valeurs cohérentes d'un pays à l'autre ; céréales et produits céréaliers (y compris complets), pains, céréales du petit-déjeuner et riz existent en versions à IG haut, moyen et bas selon la fabrication ; la plupart des variétés de pomme de terre sont à IG haut, quelques variétés à IG bas (PMID 34258626) [B, compilation de mesures]. Voir [légumineuses](legumineuses.md), [céréales complètes vs raffinées](cereales-completes-et-raffinees.md), [pomme de terre et frites](pomme-de-terre-et-frites.md), [riz](riz-blanc-complet-et-arsenic.md).
 - **Témoin** : régime à IG/CG plus élevé (PMID 34348965) ; teneur en glucides et en fibres des deux bras : non détaillée dans les résumés lus [?].
 
 ## Mécanisme
@@ -47,6 +47,7 @@ Statut réglementaire : sans objet.
 Voir aussi : [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md) · [HbA1c](../biomarqueurs/biomarqueur-hba1c.md) · [légumineuses](legumineuses.md) · [céréales complètes vs raffinées](cereales-completes-et-raffinees.md) · [pomme de terre et frites](pomme-de-terre-et-frites.md) · [comparatif des régimes](regimes-comparatif.md).
 
 ## Sources
+- PMID 34258626 — Atkinson FS et al., *Am J Clin Nutr* 2021. doi:10.1093/ajcn/nqab233
 - PMID 34348965 — Chiavaroli L. et al., *BMJ* 2021. doi:10.1136/bmj.n1651
 - PMID 32805007 — Kazemi M. et al., *Adv Nutr* 2021. doi:10.1093/advances/nmaa092
 - PMID 37761441 — Kalaitzopoulou et al., *Children (Basel)* 2023. doi:10.3390/children10091481
