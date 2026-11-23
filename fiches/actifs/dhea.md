@@ -5,7 +5,7 @@ famille: medicament
 cibles: [longevite, hormones-sexualite]
 preuve_globale: B
 statut_fr: mixte
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # DHEA (déhydroépiandrostérone, prastérone)
@@ -37,8 +37,8 @@ sources_verifiees: partielle
 Les méta-analyses regroupent des doses variées, avec un effet hormonal plus fort au-dessus de 50 mg/j (PMID 33045358) : ce sont des effets de dosage hormonal, pas des doses recommandées. Doses des essais osseux, lipidiques et cognitifs : non extraites ici [?].
 
 ## Formes disponibles et statut
-- **DHEA orale en complément** : selon des réponses ministérielles anciennes, la DHEA répond à la définition du médicament et exigerait une AMM, aucune n'ayant été accordée ni demandée à l'époque ; état actuel de cette qualification en France non vérifié sur Légifrance/ANSM (sources de plus de vingt ans) [?]. Le complément vendu librement aux États-Unis n'est pas le même cadre.
-- **Prastérone vaginale** (Intrarosa) : médicament sur liste I selon la BDPM citée dans la fiche [désir sexuel hypoactif de la femme](../conditions/desir-sexuel-hypoactif-femme.md), indication non vérifiée ici [?].
+- **DHEA orale en complément** : selon des réponses ministérielles anciennes, la DHEA répond à la définition du médicament et exigerait une AMM, aucune n'ayant été accordée ni demandée à l'époque ; état actuel de cette qualification en France non vérifié sur Légifrance/ANSM (sources de plus de vingt ans) [?]. Constat récent : aucune spécialité orale de DHEA n'existe dans la BDPM (recherche de la substance « prastérone », 2026-11-24), donc aucun médicament oral autorisé à ce jour. Le complément vendu librement aux États-Unis n'est pas le même cadre.
+- **Prastérone vaginale** (Intrarosa 6,5 mg, ovule) : seule spécialité contenant de la prastérone dans la BDPM (ANSM, fichier du 03/11/2026, consulté le 2026-11-24 ; aucune forme orale) : AMM du 08/01/2018, commercialisée, liste I. Indication européenne (page EPAR de l'EMA, consultée le 2026-11-24) : atrophie vulvo-vaginale de la femme ménopausée aux symptômes modérés à sévères ; **pas une indication de libido, de vieillissement ni de fatigue**. Voir [désir sexuel hypoactif de la femme](../conditions/desir-sexuel-hypoactif-femme.md).
 - **AMA** : la prastérone (DHEA) est nommée en S1 (agents anabolisants), interdite en permanence (liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17)), de même que les 7-hydroxy-DHEA et 7-céto-DHEA.
 
 ## Sécurité, interactions, incompatibilités
