@@ -5,7 +5,7 @@ famille: comportement
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Zone 2 et entraînement d'endurance
@@ -61,10 +61,11 @@ Méta-régression de 353 articles (5 973 participants, mitochondries) : gains si
 - Aucun ECR trouvé testant « X heures de zone 2 par semaine » contre mortalité ou vieillissement chez l'adulte non athlète [?]. Les repères de volumes populaires (3-4 h/sem) ne sont pas sourcés ici [?].
 
 ## Mythes marketing démontés
+- **« Il faut 80 % de zone 2 (entraînement polarisé) pour progresser »** : avantage du polarisé limité au VO2peak, chez des athlètes très entraînés et sur moins de 12 semaines ; aucune différence sur le chrono ni les seuils (tableau ci-dessus, PMID 38717713) [A].
 - **« Zone 2 = la zone magique de la longévité »** : la mortalité est associée à la condition physique (cohortes), pas à une zone d'entraînement testée [B]. Pas de comparaison zone 2 vs autres intensités sur la mortalité [?].
 - **« Zone 2 pour construire les mitochondries, le HIIT non »** : faux d'après la méta-régression : HIT et SIT augmentent le contenu mitochondrial autant, plus par heure d'exercice [A] (PMID 39390310).
 - **« Le HIIT détruit le cortisol/les articulations, la zone 2 est sûre »** : non étayé par les sources lues [?] ; voir sécurité dans [hiit-et-zone-5-vo2max.md](hiit-et-zone-5-vo2max.md).
-- **« Zone 2 = 180 moins l'âge » (ou 220 moins l'âge)** : formules approximatives ; le seuil individuel varie, la zone dépend de la méthode (PMID 41302017, animal). Un test lactate ou ventilatoire donne la valeur réelle ; non quantifié ici [?].
+- **« Zone 2 = 180 moins l'âge » (ou 220 moins l'âge)** : formules approximatives. La régression de 351 études (18 712 sujets) donne FC max = 208 − 0,7 × âge, indépendante du sexe et du niveau d'activité, et montre que « 220 − âge » sous-estime la FC max des personnes âgées (PMID 11153730) [A]. Sur 4 796 adultes testés à l'effort maximal, la formule 209,3 − 0,72 × âge est juste en moyenne mais l'erreur individuelle est grande (erreur-type 11,35 bpm, limites d'accord d'environ ±25 bpm) : les auteurs déconseillent de s'en servir pour juger l'effort (PMID 26920596) [B]. La zone 2 dépend en outre de la méthode et le seuil individuel varie (PMID 41302017, animal). Un test lactate ou ventilatoire donne la valeur réelle.
 - **« Lactate zone 2 entre 1,7 et 2 mmol/L »** : valeur non vérifiée dans mes sources [?].
 - **Montres connectées et FC max** : la précision des estimations n'a pas été vérifiée ici [?].
 
@@ -79,6 +80,8 @@ Avant de démarrer si sédentaire de longue date et d'âge moyen ou plus, diabè
 Voir aussi : [mitochondries et vieillissement](../conditions/mitochondries.md).
 
 ## Sources
+- PMID 11153730 — Tanaka H et al., *J Am Coll Cardiol* 2001. doi:10.1016/s0735-1097(00)01054-8
+- PMID 26920596 — Arena R et al., *Am Heart J* 2016. doi:10.1016/j.ahj.2015.12.006
 Résumés lus via PubMed MCP. Les chiffres sont ceux des résumés.
 - PMID 39390310 : Mølmen KS et al. Exercise Training on Mitochondrial and Capillary Growth in Human Skeletal Muscle, méta-régression.
 - PMID 19454641 : Kodama S et al. Cardiorespiratory fitness as a quantitative predictor of all-cause mortality (JAMA 2009).
