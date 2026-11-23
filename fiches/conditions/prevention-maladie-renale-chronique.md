@@ -4,7 +4,7 @@ type: condition
 cibles: [prevention, coeur-metabolisme]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-15
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Prévention de la maladie rénale chronique
@@ -25,7 +25,7 @@ Les deux causes principales de MRC sont l'hypertension et le diabète (ameli.fr,
 - **Test** : prise de sang (créatinine, donc DFGe) + analyse d'urine (albuminurie et créatininurie, sur un échantillon à n'importe quelle heure) ; l'ameli indique un dépistage annuel pour les personnes à risque, qui permet de retarder l'évolution (ameli.fr, page « Prévenir et dépister la maladie rénale chronique » du 8 janvier 2025, consulté le 2026-10-15).
 - **Population ciblée selon l'ameli** : diabète, obésité, maladie cardiovasculaire (HTA, insuffisance cardiaque, athérome), maladie auto-immune, maladie urologique ou épisode d'insuffisance rénale aiguë, MRC dans la famille, exposition professionnelle toxique (plomb, cadmium, mercure) ou à des produits de contraste iodés, prise prolongée de médicaments toxiques pour les reins (AINS, chimiothérapie).
 - Dépistage par bandelette urinaire à la médecine du travail (ameli.fr, même page).
-- Dépistage de **toute la population générale** : non recommandé dans les sources lues ici ; les revues de coût-efficacité de 2024 (PMID 38186904, 38213490, 38299045) n'ont pas été lues en détail [?].
+- Dépistage de **toute la population générale** : non recommandé dans les sources lues ici ; revue systématique de 21 études de coût-efficacité : ICER de 113 à 430 595 $ par QALY, médiane 26 662 $ ; la majorité jugent le dépistage rentable au seuil de 50 000 $/QALY, surtout chez les diabétiques (médiane 27 471 $/QALY) et les groupes à haut risque (PMID 38186904) ; un éditorial associé conclut que le dépistage des populations à haut risque est rentable mais que les preuves pour la population générale sont limitées (PMID 38213490) ; modélisation néerlandaise du dépistage à domicile de l'albuminurie chez les 45-80 ans : 9 225 €/QALY, probabilité de rentabilité de 95 % au seuil de 20 000 €/QALY (PMID 38299045) [B, modélisations économiques, pas d'essai de dépistage sur critères cliniques].
 - **Guideline de référence** : KDIGO 2024 (PMID 38490803), titre vérifié, texte non lu ici : les seuils de classification (G/A) ne sont pas repris [?]. Guide HAS « parcours de soins MRC de l'adulte » (2023) cité par l'ameli : non consulté directement.
 
 ## Traitements et leviers classés par niveau de preuve
@@ -40,7 +40,7 @@ Les deux causes principales de MRC sont l'hypertension et le diabète (ameli.fr,
 ## AINS et autres médicaments néphrotoxiques
 - **AINS au long cours** : méta-analyse de 40 études (1 757 118 personnes), observationnelles : OR 1,24 (1,11-1,39) pour la survenue de MRC, HR 1,50 (1,31-1,7) pour la survenue ou la progression ; HR 1,31 sans MRC de départ, HR 1,67 (1,38-2,02) avec MRC préexistante. Hétérogénéité très élevée (I² ≈ 91 %), donc ordre de grandeur plus que valeur précise ; un lien causal pur n'est pas démontré (confusion par l'indication douleur/maladie) [B] (PMID 39412516).
 - **« Triple whammy » (diurétique + IEC ou sartan + AINS)** : lésion rénale aiguë OR 2,01 (1,30-3,10) dans 5 études cas-témoins (410 130 personnes), certitude faible ; pas d'effet significatif sur la mortalité (certitude très faible) [B, observationnel] (PMID 40876867).
-- Autres médicaments (inhibiteurs de la pompe à protons, produits de contraste, lithium, chimiothérapies) : les associations avec la MRC sont décrites dans la littérature mais n'ont pas été relues ici [?]. Un médecin ou un pharmacien ajuste ou évite ces médicaments en cas de DFGe bas, de déshydratation ou de grand âge.
+- Autres médicaments (inhibiteurs de la pompe à protons, produits de contraste, lithium, chimiothérapies) : inhibiteurs de la pompe à protons : méta-analyse de 12 études observationnelles (700 125 participants), HR de MRC incidente 1,26 (IC 1,16-1,38) contre non-utilisateurs et 1,34 (1,13-1,59) contre anti-H2, association et non causalité démontrée (PMID 39061988) [B, observationnel] ; produits de contraste, lithium, chimiothérapies : non relus ici [?]. Un médecin ou un pharmacien ajuste ou évite ces médicaments en cas de DFGe bas, de déshydratation ou de grand âge.
 - Conduite pratique : en cas de douleur, demander au médecin ou au pharmacien l'alternative adaptée (par exemple paracétamol) ; ne pas associer AINS + diurétique + IEC/sartan sans avis ; suspendre les AINS en cas de déshydratation (vomissements, diarrhée, forte chaleur) — recommandation générale non sourcée dans les études lues [?].
 
 ## Protocoles : débutant / intermédiaire / avancé
@@ -74,6 +74,10 @@ Les deux causes principales de MRC sont l'hypertension et le diabète (ameli.fr,
 Fiches « examen » liées : [ionogramme](../biomarqueurs/biomarqueur-ionogramme-calcium-magnesium.md)
 
 ## Sources
+- PMID 38186904 — Yeo SC et al., *Clin Kidney J* 2024. doi:10.1093/ckj/sfad137
+- PMID 38213490 — van Mil D et al., *Clin Kidney J* 2024. doi:10.1093/ckj/sfad254
+- PMID 38299045 — Pouwels XGLV et al., *EClinicalMedicine* 2024. doi:10.1016/j.eclinm.2023.102414
+- PMID 39061988 — Ang et al., *Biomedicines* 2024. doi:10.3390/biomedicines12071414
 - PMID 27383068 — Hill NR et al., *PLoS One*, prévalence mondiale de la MRC (résumé relu).
 - PMID 37787795 — Grams ME et al. (CKD Prognosis Consortium), *JAMA* 2023 (résumé relu).
 - PMID 36351458 — Nuffield Dept of Population Health Renal Studies Group, *Lancet* 2022, SGLT2 et reins (résumé relu).
