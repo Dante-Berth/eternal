@@ -4,7 +4,7 @@ type: condition
 cibles: [prevention, muscle-os]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-15
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Arthrose : poids, exercice et ce qui est vendu pour les articulations
@@ -30,7 +30,7 @@ Dégénérescence du cartilage avec remaniement de l'os sous-chondral et inflamm
 | AINS topiques | anti-inflammatoire local | OARSI niveau 1A pour le genou [B, recommandations] (PMID 31278997) ; ameli : « peuvent être utiles » | médicament | non recherché |
 | AINS oraux | inhibition COX | à éviter si comorbidité cardiovasculaire ou fragilité (OARSI) [B] (PMID 31278997) ; ameli : 5 jours maximum | médicament | non recherché |
 | Paracétamol | antalgique | OARSI : déconseillé sous condition (niveau 4A/4B) [B] (PMID 31278997) ; ameli : première intention | médicament sans ordonnance | non recherché |
-| Corticoïdes intra-articulaires | anti-inflammatoire local | OARSI niveau 1B/2 (genou) [B] (PMID 31278997) ; Cochrane 2015 : non relu [?] | acte médical | non recherché |
+| Corticoïdes intra-articulaires | anti-inflammatoire local | OARSI niveau 1B/2 (genou) [B] (PMID 31278997) ; Cochrane 2015 : 27 ECR, 1 767 participants, douleur SMD −0,40 (IC −0,58 à −0,22), soit environ 1 cm sur 10, NNTB 8 ; bénéfice modéré à 1-2 semaines, nul à 26 semaines (SMD −0,07, IC −0,25 à 0,11) ; effets plus faibles dans les grands essais, hétérogénéité forte, certitude faible (PMID 26490760) [A, certitude faible] | acte médical | non recherché |
 | Glucosamine, chondroïtine | cartilage (supposé) | effet au mieux faible, instable ; voir [glucosamine et chondroïtine](../actifs/glucosamine-et-chondroitine.md) | complément / médicament selon pays | voir fiche |
 | MSM | anti-inflammatoire supposé | petits ECR, signification clinique inconnue ; voir [MSM](../actifs/msm.md) | complément | voir fiche |
 | Curcumine, boswellia, collagène | anti-inflammatoire / matrice | faible certitude ; voir [curcumine](../actifs/curcumine.md), [boswellia](../actifs/boswellia.md), [collagène oral](../actifs/collagene-oral.md) | compléments | voir fiches |
@@ -74,6 +74,7 @@ Dégénérescence du cartilage avec remaniement de l'os sous-chondral et inflamm
 - Échec des mesures de base : discussion infiltration ou chirurgie.
 
 ## Sources
+- PMID 26490760 — Jüni P et al., *Cochrane Database Syst Rev* 2015. doi:10.1002/14651858.CD005328.pub3
 - PMID 39625083 — Lawford BJ et al., Cochrane 2024, exercice et arthrose du genou (résumé relu).
 - PMID 24065013 — Messier SP et al., *JAMA* 2013, IDEA (résumé relu).
 - PMID 39476339 — Bliddal H et al., *N Engl J Med* 2024, STEP 9 (résumé relu).
