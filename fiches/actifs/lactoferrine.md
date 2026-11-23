@@ -5,7 +5,7 @@ famille: complement
 cibles: [prevention, coeur-metabolisme]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-14
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Lactoferrine (bovine)
@@ -29,7 +29,11 @@ sources_verifiees: partielle
 | Inflammation (adulte) | IL-6 −24,9 pg/mL (IC −41,6 à −8,1) ; CRP non modifiée (SMD −0,09, IC −0,82 à 0,65) ; 200 mg/j évoqué comme dose à effet sur l'inflammation systémique (PMID 35481594) | [A, biomarqueurs] |
 | Infections respiratoires | enfants/nourrissons OR 0,78 (IC 0,61-0,98) ; adultes OR 1,00 (IC 0,76-1,32) ; sur 10 études, 6 rapportent une réduction de l'incidence, de la fréquence ou de la durée (PMID 35481594) | [A, pédiatrie] ; adulte [A, résultat nul] |
 | Prématurés, infections tardives | 2 203 nouveau-nés < 32 SA, lactoferrine 150 mg/kg/j (max 300 mg/j) vs saccharose : infection tardive 29 % vs 31 %, RR 0,95 (IC 0,86-1,04, p = 0,233) (PMID 30635141). Une méta-analyse en réseau (probiotiques, prébiotiques, lactoferrine) (106 ECR, 25 840 prématurés) conclut que les **associations** (probiotiques + prébiotiques ou lactoferrine) sont associées à la plus grande réduction de morbi-mortalité ; probiotique monosouche + lactoferrine : sepsis RR 0,33 (IC 0,14-0,78) ; seuls les probiotiques multisouches réduisent la mortalité toutes causes (RR 0,69) ; la lactoferrine seule n'est pas mise en avant dans le résumé (PMID 37782505) | [B, ECR unique n=2203] négatif ; réseau : [A] pour les probiotiques |
-| Peau, acné, COVID-19, H. pylori, prévention cancer, longévité | non recherché dans le détail | [?] |
+| Éradication d'*H. pylori* (ajout au traitement antibiotique) | 9 ECR, 1 343 patients : éradication 86,6 % avec lactoferrine contre 74,4 % sans (analyse en intention de traiter), OR 2,26 (IC 1,70-3,00) ; effets indésirables 9,1 % contre 16,3 % (PMID 19298339). Autre méta-analyse, 5 ECR, 682 sujets : OR 2,22 (IC 1,44-3,44), pas de différence d'effets indésirables ; les auteurs jugent les preuves limitées (PMID 19183156). Deux méta-analyses de 2009 : les essais sont anciens, hétérogènes (schémas antibiotiques, associations aux probiotiques) et n'ont pas été relus individuellement | [A, faible certitude] |
+| COVID-19 hospitalisé | ECR, 218 patients, 800 mg/j : décès ou soins intensifs RR 1,06 (IC 0,63-1,79), sortie ou NEWS2 ≤ 2 à 14 jours RR 0,85 (IC 0,70-1,04) ; aucun bénéfice, bonne tolérance (PMID 36904283) | [B, ECR unique n=218, résultat nul] |
+| COVID-19, prévention (soignants) | ECR arrêté prématurément (vaccins disponibles), 209 participants, 600 mg/j pendant 90 jours : infection 10,6 % (lactoferrine) contre 8,6 % (placebo), IRR 1,23 (IC 0,51-3,06) ; effet non démontré (PMID 36474100) | [B, ECR unique n=209, sous-dimensionné] |
+| COVID long (fatigue) | ECR, 72 patients, 1 200 mg/j pendant 6 semaines : fatigue améliorée de façon équivalente dans les deux bras (lactoferrine 3,9 ; placebo 4,1), aucune différence sur les autres critères (PMID 39076533) | [B, ECR unique n=72, résultat nul] |
+| Peau, acné, prévention cancer, longévité | non recherché dans le détail | [?] |
 
 Limites : essais souvent financés par l'industrie laitière (non vérifié dans les résumés) [?] ; produits, doses, origines (bovine, humaine recombinante) variables.
 
@@ -66,6 +70,11 @@ Aucune fiche produit dans ce dépôt. Voir [fer et ferritine](fer-et-ferritine.m
 - PMID 38291525, Christofi et al., « The effectiveness of oral bovine lactoferrin compared to iron supplementation in patients with a low hemoglobin profile », BMC Nutr 2024 (résumé relu).
 - PMID 30635141, ELFIN trial investigators group, « Enteral lactoferrin supplementation for very preterm infants: a randomised placebo-controlled trial », Lancet 2019 (résumé relu).
 - PMID 37782505, Wang et al., réseau de méta-analyses probiotiques, prébiotiques et lactoferrine chez le prématuré, JAMA Pediatr 2023 (résumé relu).
+- PMID 19298339, Zou J et al., *Helicobacter* 2009. doi:10.1111/j.1523-5378.2009.00666.x
+- PMID 19183156, Sachdeva A, Nagpal J, *Aliment Pharmacol Ther* 2009. doi:10.1111/j.1365-2036.2009.03934.x
+- PMID 36904283, Matino E et al., *Nutrients* 2023. doi:10.3390/nu15051285
+- PMID 36474100, Navarro S et al., *Biometals* 2023. doi:10.1007/s10534-022-00477-3
+- PMID 39076533, Redel et al., *ERJ Open Res* 2024. doi:10.1183/23120541.00031-2024
 - Règlement d'exécution (UE) 2017/2470 consolidé 2026-08-10 ; BDPM ; Liste AMA 2026 ; consultés le 2026-10-14.
 - Décision d'exécution 2012/727/UE (lactoferrine bovine, nouvel aliment), legislation.gov.uk, consulté le 2026-10-14 (article 1 lu, annexes non lues).
 
