@@ -7,7 +7,7 @@ marqueurs: [egfr, rac, creatinine, cystatine-c]
 unite: ""                # plusieurs marqueurs (mL/min/1,73 m², mg/g, µmol/L, mg/L)
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-11-11
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Biomarqueur : fonction rénale (créatinine, cystatine C, eGFR, albuminurie)
@@ -78,7 +78,7 @@ Lecture : association pronostique (observationnelle), pas démonstration qu'agir
 ## Que faire d'un résultat anormal
 - Pas de protocole ici : confirmation, recherche de cause (diabète, hypertension, médicaments, obstruction) et traitement relèvent du médecin / néphrologue.
 - Leviers du risque global : tension, glycémie, lipides ([ApoB](biomarqueur-apob.md)), poids, tabac, activité ([exercice](../actifs/exercice-physique.md)). Effet propre sur l'eGFR : chez des patients en maladie rénale stade 3-4, l'entraînement aérobie (11 ECR, 362 participants, 35 semaines en moyenne) améliore l'eGFR de +2,16 mL/min/1,73 m² (IC 95 % 0,18 à 4,13) [A, petits essais, effet modeste] (PMID 30204785) ; chez le sujet sans maladie rénale, effet sur l'eGFR ou la RAC non retrouvé [?].
-- Médicaments néphrotoxiques : la HAS cite les AINS (et chimiothérapie, produits de contraste iodés) parmi les facteurs de risque justifiant le dépistage annuel (avis 2023.0034). Compléments néphrotoxiques : recherche ciblée non faite [?].
+- Médicaments néphrotoxiques : la HAS cite les AINS (et chimiothérapie, produits de contraste iodés) parmi les facteurs de risque justifiant le dépistage annuel (avis 2023.0034). Compléments néphrotoxiques : analyse de pharmacovigilance FAERS (2004-2021) : 231 couples événement rénal-produit naturel signalés, mais seulement 3 signaux significatifs sur 15 cas : gingembre (11 cas, ROR 6,21 ; IC 95 % 3,85–10), fusain/petit houx (butcher's broom, 2 cas, ROR 7,99) et valériane (2 cas, ROR 2,03) ; les auteurs précisent qu'une association causale ne peut pas être établie [B, signal de pharmacovigilance, causalité non démontrée] (PMID 42274044). Pas de liste fiable de compléments néphrotoxiques chez le sujet sain retrouvée ; en cas d'eGFR bas ou d'albuminurie, informer le médecin de tout complément pris [?].
 
 ## Statut réglementaire (France/UE)
 Examens de biologie médicale prescrits. Créatininémie (acte 0592), albuminurie (1133) et créatininurie (0627, associées l'une à l'autre) : avis favorable de la HAS, service attendu suffisant, ASA de niveau II, pour le dépistage ciblé annuel de la MRC chez l'adulte à risque (avis n° 2023.0034/AC/SEAP du 27 septembre 2023, consulté le 2026-11-11). Cystatine C : aucun texte HAS ni cotation NABM retrouvés (recherche web du 2026-11-11, le seul avis d'agence trouvé est québécois, INESSS 2018) ; conditions de remboursement en France [?].
@@ -119,5 +119,6 @@ eGFR < 60, RAC ≥ 10 mg/g (limite à partir de laquelle le risque monte dans PM
 - HAS, avis n° 2023.0034/AC/SEAP du 27 septembre 2023 relatif au dépistage ciblé annuel de la MRC chez l'adulte (has-sante.fr, consulté le 2026-11-11).
 - PMID 38490803 — KDIGO 2024 Clinical Practice Guideline for CKD. *Kidney Int* 2024 (résumé non disponible). doi:10.1016/j.kint.2023.10.018
 - PMID 39251807 — Ahmad S et al., GWAS meta-analysis of blood NfL. *Commun Biol* 2024. doi:10.1038/s42003-024-06804-3
+- PMID 42274044 — Lukan CJ et al., Pharmacovigilance disproportionality analysis of nephrotoxicity and natural products (FAERS). *J Integr Complement Med* 2026. doi:10.1177/27683605261456017 (résumé relu)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
