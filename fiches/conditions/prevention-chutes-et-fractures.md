@@ -4,7 +4,7 @@ type: condition
 cibles: [prevention, muscle-os]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-15
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Prévention des chutes et des fractures chez les personnes âgées
@@ -38,7 +38,7 @@ Une chute combine facteurs propres à la personne (faiblesse musculaire, trouble
 - **Médicaments** : 5 essais, 1 305 participants : retirer des médicaments augmentant le risque de chute n'a pas modifié le taux de chutes (RaR 0,98 ; 0,63-1,51), ni les blessures ; aucun essai sur les fractures [A, faible puissance] (PMID 33568364). Autre méta-analyse (49 études hétérogènes) : revue de médicaments seule, RR 1,05 (0,85-1,29) pour les chuteurs ; ne pas l'utiliser comme mesure isolée, mais en complément d'une approche multimodale (PMID 36153749). Quels médicaments augmentent le risque de chute (sédatifs, hypnotiques, antidépresseurs, antihypertenseurs…) et de combien : non chiffré dans les sources lues [?].
 
 ## Vitamine D et calcium
-Chez les adultes de la population générale, la supplémentation en vitamine D n'évite ni fractures ni chutes (PMID 30293909 ; 24768505 pour les chutes, 20 ECR, pas de réduction ≥ 15 %) [A]. Chez la personne en institution, carencée ou à très haut risque, la question est plus nuancée et n'a pas été rouverte ici [?] : un dosage et un avis médical, comme dans la fiche [vitamine D](../actifs/vitamine-d.md). Calcium + vitamine D et fractures chez l'adulte non à risque : voir [ostéoporose et densité osseuse](osteoporose-et-densite-osseuse.md).
+Chez les adultes de la population générale, la supplémentation en vitamine D n'évite ni fractures ni chutes (PMID 30293909 ; 24768505 pour les chutes, 20 ECR, pas de réduction ≥ 15 %) [A]. En établissement de soins (Cochrane 2025, 104 ECR, 68 964 participants, la plupart à haut risque de biais), la vitamine D (avec ou sans calcium) réduit probablement le taux de chutes (RaR 0,63 ; IC 0,46-0,86 ; 5 essais, 4 603 participants) mais pas la proportion de personnes qui chutent (RR 0,99 ; 0,90-1,08), dans des populations à taux de vitamine D bas ; les interventions multifactorielles ont probablement peu ou pas d'effet sur le taux de chutes (RaR 0,87 ; 0,68-1,12) ; un essai de produits laitiers supplémentaires (7 195 participants) rapporte moins de fractures (RR 0,67 ; 0,48-0,93), certitude faible (PMID 40832852) [A, certitude modérée pour la vitamine D]. Chez la personne carencée ou à très haut risque hors établissement, la question n'a pas été rouverte ici [?] : un dosage et un avis médical, comme dans la fiche [vitamine D](../actifs/vitamine-d.md). Calcium + vitamine D et fractures chez l'adulte non à risque : voir [ostéoporose et densité osseuse](osteoporose-et-densite-osseuse.md).
 
 ## Dépistage du risque de fracture
 Dépistage FRAX puis DMO chez la femme ≥ 65 ans à risque : RR 0,83 pour les fractures de hanche [A] ; détail et références dans la fiche [ostéoporose et densité osseuse](osteoporose-et-densite-osseuse.md) (PMID 39808441, cité par cette fiche, non relu ici).
@@ -71,6 +71,7 @@ Pas de recommandation française officielle consultée dans cette session (HAS, 
 - Fracture de fragilité (poignet, vertèbre, hanche) : évaluation de l'ostéoporose.
 
 ## Sources
+- PMID 40832852 — Dyer SM et al., *Cochrane Database Syst Rev* 2025. doi:10.1002/14651858.CD016064
 - PMID 30703272 — Sherrington C et al., Cochrane 2019, exercice et chutes (résumé relu).
 - PMID 22972103 — Gillespie LD et al., Cochrane 2012, interventions de prévention des chutes (résumé relu en partie).
 - PMID 38833257 — Guirguis-Blake JM et al., *JAMA* 2024, rapport USPSTF (résumé relu).
