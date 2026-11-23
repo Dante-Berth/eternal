@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os, coeur-metabolisme]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Vitamine K2 (ménaquinones : MK-4, MK-7)
@@ -31,7 +31,7 @@ sources_verifiees: partielle
 | Prévention cardiovasculaire primaire | Cochrane 2015 : 1 essai, 60 sujets sains de 40-65 ans, 3 mois, pas d'effet sur tension ni lipides | [A, très faible certitude] (PMID 26389791) |
 | Glycémie, lipides (MK-7) | Méta-analyse 2025 : HOMA-IR SMD −0,56 (−0,76 à −0,35) mais I² 84 % ; autres critères sans effet significatif | [A, hétérogène] (PMID 40054729) |
 | Dépression | Revue systématique 2025 : 11 études observationnelles (association inverse entre apport ou taux de vitamine K et symptômes dépressifs), 1 petit ECR (MK-7, femmes avec SOPK, amélioration modeste), 2 études animales ; limites : transversal, pas de distinction des isoformes (PMID 40428819) | [B, observationnel et petit ECR] |
-| Densité osseuse avec MK-7 seul | ECR de 3 ans, MK-7 faible dose, femmes ménopausées : perte osseuse réduite (PMID 23525894) [B, ECR unique] ; ECR de vitamine K2 (forme non relue dans le résumé) en début de ménopause : pas d'effet sur la perte osseuse (PMID 19937427) [B, ECR unique] | [B] |
+| Densité osseuse avec MK-7 seul | ECR de 3 ans, 244 femmes ménopausées en bonne santé, MK-7 180 µg/j : déclin de la densité osseuse réduit au rachis lombaire et au col fémoral, pas à la hanche totale ; perte de hauteur vertébrale thoracique moindre (PMID 23525894) [B, ECR unique n=244] ; ECR de 12 mois, 334 femmes norvégiennes de 50 à 60 ans, 1 à 5 ans après la ménopause, MK-7 360 µg/j sous forme de capsules de natto : ucOC abaissée mais aucune différence de perte osseuse, ni à la hanche ni ailleurs (PMID 19937427) [B, ECR unique n=334, résultat nul] | [B] |
 | Fractures, mortalité et événements cardiovasculaires avec MK-7 seul | Non retrouvés dans cette recherche | [?] |
 
 Voir [ostéoporose et densité osseuse](../conditions/osteoporose-et-densite-osseuse.md) pour les traitements à preuve de fractures.
@@ -44,7 +44,7 @@ Voir [ostéoporose et densité osseuse](../conditions/osteoporose-et-densite-oss
 - MK-4 (forme médicament au Japon), MK-7 (extrait de natto, forme la plus vendue en complément en Europe), K1 (phylloquinone, alimentaire). Statut réglementaire en France (plafonds, allégations), statut du MK-4 : non consultés [?]. AMA : la vitamine K (ni la ménaquinone) ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
-- **Antivitamines K (warfarine, fluindione, acénocoumarol)** : la vitamine K s'oppose à leur mécanisme ; un supplément de vitamine K, ou son arrêt, peut modifier l'INR (cas publié : INR élevé à l'arrêt d'un supplément, PMID 21205949, titre vérifié, résumé non relu). Une revue systématique conclut que, pour la vitamine K *alimentaire* (hors suppléments), la restriction n'améliore pas l'anticoagulation ; l'essentiel est de garder des apports stables (PMID 26962786). Ces données ne couvrent pas les suppléments : **ne pas commencer ni arrêter un supplément sans avis du prescripteur.** Anticoagulants oraux directs : non recherchés [?].
+- **Antivitamines K (warfarine, fluindione, acénocoumarol)** : la vitamine K s'oppose à leur mécanisme ; un supplément de vitamine K, ou son arrêt, peut modifier l'INR (cas publié : INR à 8,5, sans saignement, deux semaines après l'arrêt d'un supplément de vitamine K pris pendant 9 mois sous warfarine, après augmentation de 14,3 % de la dose de warfarine ; retour à 2,9 après reprise du supplément et réduction de la warfarine, PMID 21205949) [B, cas unique]. Une revue systématique conclut que, pour la vitamine K *alimentaire* (hors suppléments), la restriction n'améliore pas l'anticoagulation ; l'essentiel est de garder des apports stables (PMID 26962786). Ces données ne couvrent pas les suppléments : **ne pas commencer ni arrêter un supplément sans avis du prescripteur.** Anticoagulants oraux directs : non recherchés [?].
 - Effets indésirables dans la méta-analyse osseuse : pas de différence avec le contrôle (RR 1,03) (PMID 36033779).
 - Grossesse, allaitement, insuffisance rénale ou hépatique : non recherchés [?].
 
@@ -67,6 +67,6 @@ Voir aussi : [vitamine D](vitamine-d.md), [magnésium](magnesium.md), [ostéopor
 4. Hartley L et al. *Cochrane Database Syst Rev* 2015 — PMID 26389791 — [DOI](https://doi.org/10.1002/14651858.CD011148.pub2)
 5. Nikpayam O et al. *Prostaglandins Other Lipid Mediat* 2025 — PMID 40054729 — [DOI](https://doi.org/10.1016/j.prostaglandins.2025.106970)
 6. Violi F et al. *Medicine (Baltimore)* 2016 — PMID 26962786 — [DOI](https://doi.org/10.1097/MD.0000000000002895)
-7. PMID 21205949 (Miesner AR, *Ann Pharmacother* 2011), PMID 41268154 (Zhang Z, *Front Endocrinol* 2025), PMID 40428819 (Hashim MH, *Medicina* 2025) : titres et premiers auteurs vérifiés, résumés non relus.
+7. PMID 21205949 (Miesner AR, *Ann Pharmacother* 2011), PMID 41268154 (Zhang Z, *Front Endocrinol* 2025), PMID 40428819 (Hashim MH, *Medicina* 2025) : résumés lus le 2026-11-23.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
