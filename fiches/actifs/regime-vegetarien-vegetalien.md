@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [coeur-metabolisme, prevention, muscle-os]
 preuve_globale: A
 statut_fr: non_applicable
-derniere_maj: 2026-10-23
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Régimes végétarien et végétalien (vegan)
@@ -52,7 +52,7 @@ B12 chez les vegans : B12 sérique plus basse, homocystéine plus haute que chez
 
 ## Mythes marketing démontés
 - « Le vegan est forcément plus sain » : végétarien ≈ vegan sur la plupart des marqueurs ; les vegans ont plus de fractures et de carence en B12 sans suivi [B] (PMID 33222682, 39373282).
-- « Les protéines végétales suffisent sans y penser » : l'apport en protéines est plus bas mais dans les repères ; effet sur la masse musculaire non relu ici [?] (PMID 35010904).
+- « Les protéines végétales suffisent sans y penser » : l'apport en protéines est plus bas mais dans les repères (PMID 35010904). Sur le muscle, seule la supplémentation en protéines végétales est documentée : méta-analyse de 5 études chez des adultes sédentaires de 18 à 59 ans en musculation, protéines de soja ou de pois comparées à la whey, masse maigre et masse grasse (DEXA) améliorées sans différence entre les groupes ; un seul essai sur la protéine de chia, sans effet sur la masse maigre (PMID 42954267) [A, petit effectif]. Cela ne dit rien du régime végan entier, ni des sujets âgés ou entraînés.
 
 ## Sécurité, populations à risque
 Supplémentation B12 obligatoire chez les végans ([vitamine B12](vitamine-b12-et-folates.md)) ; surveiller vitamine D, fer ([fer et ferritine](fer-et-ferritine.md)), zinc, iode, calcium. Grossesse, enfants, personnes âgées : populations non couvertes par les résumés lus, suivi diététique et médical [?]. Oméga-3 (EPA/DHA) plus bas : voir [oméga-3](omega-3.md).
@@ -62,6 +62,7 @@ Statut réglementaire : sans objet (pattern alimentaire).
 Voir aussi : [légumineuses](legumineuses.md) · [régime méditerranéen](regime-mediterraneen.md) · [synthèse alimentation](alimentation.md) · [vitamine D](vitamine-d.md).
 
 ## Sources
+- PMID 42954267 — Callegari et al., *J Int Soc Sports Nutr* 2026. doi:10.1080/15502783.2026.2752317
 - PMID 35672940 — Termannsen A.-D. et al., *Obes Rev* 2022. doi:10.1111/obr.13462
 - PMID 40037300 — Lv M. et al., *Nutr Rev* 2025. doi:10.1093/nutrit/nuaf011
 - PMID 36030329 — Dybvik J.S., Svendsen M., Aune D., *Eur J Nutr* 2023. doi:10.1007/s00394-022-02942-8
