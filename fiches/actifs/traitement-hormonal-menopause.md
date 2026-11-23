@@ -5,7 +5,7 @@ famille: medicament
 cibles: [hormones-sexualite, muscle-os, coeur-metabolisme]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-10-12
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Traitement hormonal de la ménopause (THM, ex-THS)
@@ -31,8 +31,9 @@ sources_verifiees: partielle
 | Revue Cochrane au long cours (24 études, 45 660 femmes) | Œstrogène seul : peu ou pas de différence sur les événements coronariens, plus d'AVC et de maladie de la vésicule, peu ou pas de différence sur le cancer du sein, moins de fractures ; combiné : plus de thromboembolie et de cancer du sein ; basé sur un traitement oral | [A] (PMID 41307293) |
 | Cancer du sein | Œstroprogestatif : plus de cas (HR >1) ; œstrogène seul : HR 0,78 sur l'incidence et 0,60 sur la mortalité du cancer du sein dans WHI (femmes hystérectomisées) | [A] (PMID 32721007, PMID 31474332) |
 | Os | Moins de fractures sous œstrogène seul (Cochrane 2025) ; voir [ostéoporose et densité osseuse](../conditions/osteoporose-et-densite-osseuse.md) | [A] (PMID 41307293) |
-| Cancer de l'ovaire / endomètre, démence, humeur, peau, libido | Études citées dans les résultats de recherche (PMID 39173088 et autres) : titres vérifiés, résumés non relus | [?] |
-| Femmes ayant eu un cancer du sein | Revues de sécurité existantes (PMID 34731351, PMID 38385734) : résumés non relus | [?] |
+| Démence, humeur, peau, libido | non relus ici (cancers de l'ovaire et de l'endomètre : voir plus bas) | [?] |
+| Femmes ayant eu un cancer du sein (sécurité) | Méta-analyse de 4 ECR, 4 050 patientes (œstroprogestatif ou tibolone) : récidive HR 1,46 (IC 1,12-1,91), HR 1,8 (1,15-2,82) si tumeur à récepteurs hormonaux positifs, HR 1,19 (0,80-1,77, non significatif) si négatifs (PMID 34731351). Autre revue, 12 études : sur 3 ECR RR de récidive 1,46 (0,99-2,24, non significatif) ; avec études observationnelles RR 0,85 (0,54-1,33) ; les auteurs classent le THM « le risque l'emporte en général sur le bénéfice » ou « à ne pas utiliser » (tibolone) si tumeur hormonodépendante, et envisageable si récepteurs négatifs, en demandant des essais supplémentaires (PMID 38385734). Les deux revues divergent sur la significativité : prudence, décision spécialisée | [A, faible certitude] |
+| Cancers de l'ovaire et de l'endomètre (WHI, 20 ans) | CEE seul : ovaire HR 2,04 (1,14-3,65), mortalité par cancer de l'ovaire augmentée ; CEE + MPA : ovaire HR 1,14 (0,82-1,59, n.s.), endomètre HR 0,72 (0,56-0,92) (PMID 39173088) | [A, ECR, suivi prolongé] |
 
 ## Concentrations étudiées vs concentrations vendues
 Les essais WHI utilisaient des œstrogènes équins conjugués par voie orale, avec ou sans acétate de médroxyprogestérone ; les traitements actuels (estradiol, voie cutanée, progestérone micronisée) diffèrent, et la Cochrane 2025 souligne que ses conclusions reposent sur une étude orale « pouvant ne pas représenter » la pratique actuelle (PMID 41307293). Doses : sans objet pour cette fiche (prescription individuelle).
@@ -69,6 +70,6 @@ Fiches « examen » liées : [bilan hormonal de la femme](../biomarqueurs/biomar
 5. Collaborative Group on Hormonal Factors in Breast Cancer. *Lancet* 2019 — PMID 31474332 — [DOI](https://doi.org/10.1016/S0140-6736(19)31709-X)
 6. Chlebowski RT et al. *JAMA* 2020 — PMID 32721007 — [DOI](https://doi.org/10.1001/jama.2020.9482)
 7. HAS, « Traitements hormonaux de la ménopause », communiqué du 2014-07-16 — https://www.has-sante.fr/jcms/c_1754596/fr/traitements-hormonaux-de-la-menopause (consulté le 2026-10-12)
-8. PMID 39173088 (Chlebowski RT, *J Clin Oncol* 2024), PMID 34731351 (Poggio F, *Breast Cancer Res Treat* 2022), PMID 38385734 (Coronado PJ, *Menopause* 2024) : titres vérifiés, résumés non relus.
+8. PMID 39173088 (Chlebowski RT, *J Clin Oncol* 2024), PMID 34731351 (Poggio F, *Breast Cancer Res Treat* 2022), PMID 38385734 (Coronado PJ, *Menopause* 2024) : résumés lus le 2026-11-23.
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
