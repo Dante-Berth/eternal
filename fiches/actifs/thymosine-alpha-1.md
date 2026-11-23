@@ -5,7 +5,7 @@ famille: peptide
 cibles: [prevention, longevite]
 preuve_globale: A
 statut_fr: non_autorise
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Thymosine alpha-1 (thymalfasine, Zadaxin)
@@ -27,7 +27,9 @@ sources_verifiees: partielle
 | Sepsis, méta-analyse | 11 ECR (1 927 patients) : OR 0,73 sur la mortalité à 28 jours, non confirmé dans les essais de haute qualité ; effectif insuffisant selon l'analyse séquentielle | [A, fragile] (PMID 40969554) |
 | COVID-19 modéré à critique | 8 études : mortalité RR 0,59 (0,37-0,93), I² 84 % ; pas de baisse de ventilation mécanique ni de durée d'hospitalisation ; effet lié à la taille d'échantillon | [A, hétérogène] (PMID 37845598) |
 | Cancer, en appoint | Cochrane : pas de bénéfice sur la survie ou la progression avec les extraits thymiques ; Tα1 : tendance non significative ; moins d'infections graves avec les extraits thymiques bruts (pTE) | [A, négatif] (PMID 21328265) |
-| Hépatite B chronique, BPCO exacerbée, pancréatite aiguë | Méta-analyses et essais existent (PMID 33076834, PMID 39648386, PMID 40599771) : titres vérifiés, résumés non relus | [?] |
+| Cirrhose liée au VHB (ajout à l'entécavir) | 7 ECR, 1 144 sujets : réponse complète RR 1,18 (IC 1,07-1,30) ; ADN du VHB indétectable à 24 semaines RR 1,91 (1,56-2,35) mais plus de différence à 48-52 semaines (RR 1,07 ; 1,17) ; perte de l'HBsAg RR 1,03 (0,15-7,26) ; événements indésirables RR 0,48 (0,24-0,95) ; hétérogénéité importante (PMID 33076834) | [A, faible certitude] |
+| BPCO exacerbée (en plus du traitement habituel) | 39 ECR, 3 329 patients : VEMS +0,29 (IC 0,26-0,32), PaO2 +7,24, séjour −5,39 jours, CD4+ en hausse ; les auteurs demandent des essais de meilleure qualité (PMID 39648386) | [A, faible certitude] |
+| Pancréatite aiguë grave | 5 ECR, 706 patients : CD4+ +4,53, infections extrapancréatiques RR 0,56 (0,40-0,78), score APACHE II −1,52 ; CRP plus basse avec la dose faible seulement ; durée de séjour non significative (PMID 40599771) | [A, faible certitude] |
 | Sujet sain, immunité, vieillissement | Aucun essai trouvé | [?] |
 
 ## Concentrations étudiées vs concentrations vendues
@@ -61,7 +63,7 @@ Voir aussi : [TB-500](tb-500.md), [épitalon](epitalon.md), [BPC-157](bpc-157.md
 2. Gu B et al. *Front Cell Infect Microbiol* 2025 — PMID 40969554 — [DOI](https://doi.org/10.3389/fcimb.2025.1673959)
 3. Soeroto AY et al. *Inflammopharmacology* 2023 — PMID 37845598 — [DOI](https://doi.org/10.1007/s10787-023-01354-2)
 4. Wolf E et al. *Cochrane Database Syst Rev* 2011 — PMID 21328265 — [DOI](https://doi.org/10.1002/14651858.CD003993.pub3)
-5. PMID 33076834 (Peng D, *BMC Gastroenterol* 2020), PMID 39648386 (Cao A, *J Coll Physicians Surg Pak* 2024), PMID 40599771 (Tian Y, *Front Immunol* 2025) : titres vérifiés, résumés non relus.
+5. PMID 33076834 (Peng D, *BMC Gastroenterol* 2020), PMID 39648386 (Cao A, *J Coll Physicians Surg Pak* 2024), PMID 40599771 (Tian Y, *Front Immunol* 2025) : résumés lus le 2026-11-23 ; recherches incluant des bases chinoises (CNKI, VIP, Wanfang), essais cliniques de pratique hospitalière : transposabilité à la personne en bonne santé non démontrée.
 6. Statut hors UE : résultats de recherche web du 2026-10-12 (pages commerciales et de vulgarisation, non officielles, non reprises comme preuve).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
