@@ -7,7 +7,7 @@ marqueurs: [b12, holotranscobalamine, acide-methylmalonique, folates, homocystei
 unite: ""
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-11-01
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Biomarqueur : vitamine B12 et folates (B12 sérique, holotranscobalamine, acide méthylmalonique, folates)
@@ -76,7 +76,7 @@ Conversions : B12 1 pmol/L ≈ 1,355 pg/mL (1 pg/mL ≈ 0,738 pmol/L, masse mola
 - **Âge** : les personnes âgées sont à risque de malabsorption de la B12 liée aux aliments (PMID 25756278).
 - **Insuffisance rénale** (MMA et homocystéine montent) : non recherché dans les sources relues [?].
 - **Jeûne, heure du prélèvement, délai avant analyse** : non recherchés [?].
-- **Grossesse** : seuils de B12 et de folates en grossesse non retrouvés [?].
+- **Grossesse** : étude de 114 femmes britanniques suivies sur les 3 trimestres : tous les marqueurs de B12 changent significativement ; l'indicateur combiné cB12 est stable jusqu'à la semaine 20 puis chute de 66 % au 3e trimestre (p < 0,001) tout en restant dans les limites normales ; la B12 sérique totale passe sous les seuils recommandés chez un tiers de la cohorte au 3e trimestre alors que les autres marqueurs restent surtout normaux ; l'étude propose des intervalles de référence par trimestre (valeurs non reprises ici), mais aucun marqueur ne prédit fiablement le statut ultérieur ; cohorte de femmes à statut B12 satisfaisant (PMID 35155515) [B, cohorte n=114]. Un taux bas de B12 sérique au 3e trimestre ne suffit donc pas à diagnostiquer une carence : MMA et holotranscobalamine à interpréter avec un médecin. Seuils de folates en grossesse : non retrouvés [?].
 - **Enrichissement alimentaire en acide folique** : change la prévalence de carence en folates d'une population (avant/après enrichissement aux États-Unis : < 1 % contre 5,6–7,4 % de risque de carence selon le dosage) (PMID 27680995).
 
 ## Que faire d'un résultat anormal
@@ -115,6 +115,7 @@ Actes de biologie médicale, sur prescription. Cotation, remboursement et recomm
 Fourmillements, engourdissement, troubles de l'équilibre ou de la mémoire avec B12 basse ou limite ; anémie macrocytaire ; B12 < 140 pmol/L (≈ 190 pg/mL) ou MMA > 300 nmol/L ; fatigue avec régime végétalien non supplémenté, metformine ou IPP au long cours ; femme enceinte ou projet de grossesse (folates).
 
 ## Sources
+- PMID 35155515 — Dib MJ et al., *Front Nutr* 2021. doi:10.3389/fnut.2021.789357
 - PMID 24942828 — Devalia V, Hamilton MS, Molloy AM; British Committee for Standards in Haematology, Guidelines for the diagnosis and treatment of cobalamin and folate disorders. *Br J Haematol* 2014. doi:10.1111/bjh.12959
 - PMID 31193945 — Wolffenbuttel BHR, Wouters HJCM, Heiner-Fokkema MR et al., The Many Faces of Cobalamin (Vitamin B12) Deficiency. *Mayo Clin Proc Innov Qual Outcomes* 2019. doi:10.1016/j.mayocpiqo.2019.03.002 (texte intégral en accès libre lu le 2026-11-01 ; les chiffres cités sont ceux de la revue, qui cite elle-même d'autres études)
 - PMID 25470607 — Aparicio-Ugarriza R et al., A review of the cut-off points for the diagnosis of vitamin B12 deficiency in the general population. *Clin Chem Lab Med* 2015. doi:10.1515/cclm-2014-0784
