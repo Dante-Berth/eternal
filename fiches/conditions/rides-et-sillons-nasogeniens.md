@@ -4,7 +4,7 @@ type: condition
 cibles: [peau]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-03
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Rides du visage, vieillissement cutané et sillons nasogéniens
@@ -34,7 +34,7 @@ sources_verifiees: partielle
 | Acide hyaluronique topique (crème) | Hydratation de surface | [?] non vérifié | Cosmétique | ? |
 
 ## Protocoles
-Pas de protocole rédigé pour les injectables (règle 7). Pour le topique : voir les fiches actifs ; protocole complet à écrire après vérification des essais rétinoïdes vs placebo.
+Protocole complet (topiques, gestes, dispositifs, actes à évaluer par un médecin) : [protocole sillons nasogéniens](../protocoles/protocole-sillons-nasogeniens.md). Pas de protocole d'injection (règle 7).
 
 ## Erreurs fréquentes
 - Attendre d'un sérum qu'il comble un sillon nasogénien : les seules données de comblement concernent l'injection [A].

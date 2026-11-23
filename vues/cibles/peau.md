@@ -1,6 +1,6 @@
 # Cible : peau
 
-Peau. 71 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Peau. 72 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
 ## Conditions (13)
 
@@ -32,6 +32,6 @@ Peau. 71 fiches. Page générée par `python3 scripts/graphe.py` à partir du fr
 
 [Acide hyaluronique injectable (filler) — sillon nasogénien](../../fiches/actes/acide-hyaluronique-filler.md) [A] · [Lasers fractionnés (CO2, erbium) — rajeunissement et cicatrices](../../fiches/actes/lasers-fractionnes.md) [A] · [LED et photobiomodulation pour la peau (masques LED, lumière rouge, lumière bleue)](../../fiches/actes/led-photobiomodulation-peau.md) [B] · [Microneedling (dermapen, dermaroller, radiofréquence microneedling)](../../fiches/actes/microneedling.md) [A] · [Peelings chimiques (AHA, BHA, TCA)](../../fiches/actes/peelings.md) [A] · [Toxine botulique à visée esthétique (rides d'expression)](../../fiches/actes/toxine-botulique.md) [A]
 
-## Protocoles (1)
+## Protocoles (2)
 
-[Protocole débutant — routine anti-âge minimale](../../fiches/protocoles/protocole-debutant-peau.md) [A]
+[Protocole débutant — routine anti-âge minimale](../../fiches/protocoles/protocole-debutant-peau.md) [A] · [Protocole sillons nasogéniens — crèmes, gestes, dispositifs, actes](../../fiches/protocoles/protocole-sillons-nasogeniens.md) [A]

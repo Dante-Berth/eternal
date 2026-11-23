@@ -79,6 +79,7 @@
 
 ## Protocoles
 - [Débutant](../../fiches/protocoles/protocole-debutant-peau.md)
+- [Sillons nasogéniens](../../fiches/protocoles/protocole-sillons-nasogeniens.md)
 
 ## Fiches transversales
 - [Collagène oral](../../fiches/actifs/collagene-oral.md) · [Sommeil](../../fiches/actifs/sommeil.md) · [Alimentation : synthèse](../../fiches/actifs/alimentation.md)
