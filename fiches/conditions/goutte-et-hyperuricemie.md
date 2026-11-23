@@ -4,7 +4,7 @@ type: condition
 cibles: [prevention, coeur-metabolisme]
 preuve_globale: B
 statut_fr: mixte
-derniere_maj: 2026-10-15
+derniere_maj: 2026-11-23
 sources_verifiees: partielle
 ---
 # Goutte et hyperuricémie
@@ -54,7 +54,7 @@ Hyperuricémie chronique (excès de production, surtout défaut d'élimination r
 - Compter sur le régime seul pour atteindre la cible : non évalué ici [?].
 
 ## Mythes marketing démontés
-- **« Cerise, vinaigre de cidre, détox pour dissoudre l'acide urique »** [M] : non recherché ; seule la cible d'uricémie sous traitement a un effet démontré sur la dissolution des cristaux (ameli) [?].
+- **« Cerise, vinaigre de cidre, détox pour dissoudre l'acide urique »** [M] : cerise, association observée mais non prouvée : étude cas-croisé de 633 goutteux, cerises sur 2 jours = 35 % de crises en moins (OR 0,65 ; IC 0,50-0,85), extrait de cerise OR 0,55 (0,30-0,98), cerise + allopurinol OR 0,25 (0,15-0,42) (PMID 23023818) [B, observationnel] ; revue systématique de 6 études, sans méta-analyse possible (hétérogénéité) : moins de crises et uricémie plus basse avec le jus de cerise acide, essais de plus grande qualité nécessaires (PMID 31885677) [B]. Aucune preuve que la cerise « dissolve » les cristaux ; seule la cible d'uricémie sous traitement a cet effet démontré (ameli). Vinaigre de cidre et détox : aucune étude recherchée [?].
 - **« Éviter tous les légumes riches en purines »** [M] : pas d'association au risque de goutte (RR non significatif) [B, cohorte] (PMID 15014182).
 - **« L'hyperuricémie, c'est une maladie du cœur et des reins à traiter »** : ALL-HEART et CKD-FIX montrent l'absence de bénéfice de l'allopurinol dans ces populations (PMID 36216006, 32579811).
 - **« La goutte est une maladie d'excès alimentaires »** : ameli la décrit surtout comme un défaut d'élimination rénale de l'acide urique, avec facteurs alimentaires associés.
@@ -80,6 +80,8 @@ Hyperuricémie chronique (excès de production, surtout défaut d'élimination r
 Fiches « examen » liées : [acide urique](../biomarqueurs/biomarqueur-acide-urique.md)
 
 ## Sources
+- PMID 23023818 — Zhang Y et al., *Arthritis Rheum* 2012. doi:10.1002/art.34677
+- PMID 31885677 — Chen PE et al., *Evid Based Complement Alternat Med* 2019. doi:10.1155/2019/9896757
 - PMID 27457514 — Richette P et al., *Ann Rheum Dis* 2017, EULAR goutte (résumé relu).
 - PMID 30343856 — Doherty M et al., *Lancet* 2018 (résumé relu).
 - PMID 36216006 — Mackenzie IS et al., *Lancet* 2022, ALL-HEART (résumé relu).
