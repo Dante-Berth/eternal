@@ -7,7 +7,7 @@ marqueurs: [pa-cabinet, pa-domicile, mapa-24h, mapa-jour, mapa-nuit]
 unite: "mmHg"
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-11-21
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Biomarqueur : tension artérielle (cabinet, automesure, MAPA)
@@ -73,7 +73,7 @@ Le blouse blanche est donc discuté : risque un peu plus élevé chez le non tra
 - **Technique, HAS 2016** : appareil au bras, électronique et validé ; au moins 2 mesures avec un brassard adapté ; première fois aux deux bras (retenir le bras le plus haut) ; position assise ou allongée, repos de 3 à 5 minutes, sans parler ; recherche d'hypotension orthostatique à 1 et 3 minutes debout.
 - **Technique, automesure HAS** : « règle des 3 » : 3 mesures le matin avant le petit déjeuner et les médicaments, 3 mesures avant le coucher, 3 jours de suite, avant-bras posé sur la table, valeurs notées par écrit. **ESC 2024** : 3 à 7 jours, deux mesures par séance à 1–2 minutes, matin et soir ; prolonger 7 jours si la moyenne de 3 jours est proche du seuil. Les deux protocoles ne sont pas identiques : suivre celui du médecin.
 - **MAPA (ESC 2024)** : une mesure toutes les 15–30 minutes le jour, toutes les 30–60 minutes la nuit ; session valide si au moins 70 % de mesures utilisables, typiquement ≥ 27 sur 24 h.
-- **Appareil** : au bras, oscillométrique, validé ; ESC 2024 note que les appareils de plus de 4 ans peuvent être inexacts. La HAS renvoie à la liste de l'ANSM des autotensiomètres, non consultée directement ici [?]. Les poignets et les montres : pas de validation lue [?].
+- **Appareil** : au bras, oscillométrique, validé ; ESC 2024 note que les appareils de plus de 4 ans peuvent être inexacts. La HAS renvoie à la liste de l'ANSM des autotensiomètres, non consultée directement ici [?]. Montres et bracelets « sans brassard » : la Société européenne d'hypertension (ESH) écrit qu'il n'existe pas de protocole de validation généralement accepté pour ces appareils et propose six tests (statique, position, effet d'un traitement, éveil/sommeil, effort, recalibrage) [recommandation d'experts] (PMID 37303198). Un essai sur 40 patients en MAPA de 24 h (Samsung Galaxy Watch Active 2, marquage CE) montre un biais proportionnel : pressions basses surestimées, hautes sous-estimées, diastolique toujours surestimée ; sensibilité 83 %, spécificité 41 % pour détecter une hypertension [B, n=40, un seul modèle, après calibration] (PMID 35898281). Poignets oscillométriques : pas de validation lue [?].
 - **Leviers sur la valeur mesurée** (détail dans [la fiche condition](../conditions/tension-arterielle.md)) : perte de poids (≈ −1 mmHg par kg perdu, 25 ECR) [A] (PMID 12975389) ; exercice d'endurance chez l'hypertendu −8,3/−5,2 mmHg [A] (PMID 23525435) ; moins de sel ; alcool au-delà de 2 verres/jour [A] (PMID 29253389) ; magnésium (voir [magnésium](../actifs/magnesium.md)), ail, hibiscus : effets de 2 à 4 mmHg, certitude faible.
 - **Substances qui font monter la pression** : la caféine aiguë l'augmente [A, revue parapluie] (voir [caféine](../actifs/cafeine.md)). **AINS** : méta-analyse de 38 ECR contre placebo, pression moyenne supine +5,0 mmHg (IC 95 % 1,2 à 8,7), +6,2 mmHg chez les patients sous bêtabloquants ; piroxicam le plus hypertenseur, aspirine et sulindac le moins [A] (PMID 8037411). **Réglisse** (≥ 100 mg d'acide glycyrrhizique/j) : 18 études, 337 personnes : systolique +5,45 mmHg (IC 3,51 à 7,39), diastolique +3,19 (0,10 à 6,29), potassium −0,33 mmol/L ; effet dose-dépendant [A] (PMID 28660884). **Décongestionnants oraux** : Cochrane 2025, effet nul ou très faible en usage chronique (systolique +0,91 mmHg, IC −0,57 à 2,38 ; certitude très faible) ; une méta-analyse plus ancienne trouve +0,99 mmHg de systolique et +2,83 bpm pour la pseudoéphédrine [A] (PMID 40145549, 16087815). **Contraceptifs hormonaux non oraux** : injectable +3,24 mmHg de systolique vs non-hormonal, stérilet hormonal −4,50 mmHg [B] (PMID 35510324). Œstroprogestatifs oraux : non repris ici [?].
 - **Sommeil** : apnée du sommeil et pression : voir [apnée du sommeil](../conditions/apnee-du-sommeil.md) (la PPC baisse la pression de consultation seulement si elle est non contrôlée au départ, −2,6 mmHg [A], PMID 39401854).
@@ -106,7 +106,7 @@ Le blouse blanche est donc discuté : risque un peu plus élevé chez le non tra
 - Arrêter son traitement parce que la tension est « bonne » : cette fiche ne couvre pas le traitement.
 
 ## Mythes marketing démontés
-- « Le tensiomètre de poignet ou la montre mesurent comme un brassard » : aucune validation lue pour ce cycle [?] ; la HAS demande un appareil au bras électronique et validé.
+- « Le tensiomètre de poignet ou la montre mesurent comme un brassard » : pour la montre, un essai de 40 patients trouve une spécificité de 41 % pour l'hypertension (PMID 35898281) [B] et l'ESH constate l'absence de protocole de validation accepté (PMID 37303198) ; poignet oscillométrique : aucune validation lue [?] ; la HAS demande un appareil au bras électronique et validé.
 - « 12/8, c'est la tension idéale » : le risque vasculaire diminue avec la pression au moins jusqu'à 115/75 (PMID 12493255) ; la cible thérapeutique HAS est 130–139/< 90 pour un patient traité. Un « idéal » universel n'est pas démontré.
 - « Un chiffre élevé au cabinet est toujours dû au stress » : l'hypertension blouse blanche existe mais la masquée aussi, et elle est plus à risque (HR 2,09, PMID 20847724).
 - « Les infusions et compléments remplacent un traitement » : voir la fiche condition (aucun essai sur les événements) [?].
@@ -139,5 +139,7 @@ Le blouse blanche est donc discuté : risque un peu plus élevé chez le non tra
 - PMID 40145549 — Chan J.J. et al., *Cochrane Database Syst Rev* 2025. doi:10.1002/14651858.CD007895.pub3
 - PMID 16087815 — Salerno S.M. et al., *Arch Intern Med* 2005. doi:10.1001/archinte.165.15.1686
 - PMID 35510324 — Kalenga C.Z. et al., *Physiol Rep* 2022. doi:10.14814/phy2.15267
+- PMID 37303198 — Stergiou G.S. et al., *J Hypertens* 2023 (recommandations ESH, validation des appareils sans brassard). doi:10.1097/HJH.0000000000003483 (résumé relu)
+- PMID 35898281 — Falter M. et al., *Front Cardiovasc Med* 2022 (montre Samsung, MAPA, n=40). doi:10.3389/fcvm.2022.958212 (résumé relu)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
