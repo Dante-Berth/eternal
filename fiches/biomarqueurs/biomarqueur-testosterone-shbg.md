@@ -6,7 +6,7 @@ mesure: sang
 marqueurs: [testosterone, shbg]
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-11-01
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Biomarqueur : testostérone, SHBG, testostérone libre calculée (homme)
@@ -36,7 +36,7 @@ Conversion (calcul à partir de la masse molaire 288,4) : testostérone 1 nmol/L
 | SHBG | nmol/L | non retrouvé [?] | Intervalle de référence par âge non relu | Homme adulte | [?] |
 | Testostérone totale, femme | nmol/L | non retrouvé [?] | Hors périmètre de cette fiche (homme) | Femme | [?] |
 
-Les seuils des autres sociétés savantes (Endocrine Society, AUA, ISSAM, seuils en ng/dL) : non relus dans une source consultée [?]. Un seuil de laboratoire n'est pas un seuil diagnostique : il varie selon la méthode (LC-MS/MS préférée, immunodosage acceptable) (PMID 42177105).
+Autres sociétés savantes : l'Endocrine Society 2018 recommande de poser le diagnostic d'hypogonadisme seulement avec des symptômes **et** une testostérone sérique basse de façon nette et répétée, de doser la testostérone totale le matin à jeun avec un dosage fiable, de **confirmer par un second dosage**, et de mesurer la testostérone libre (dialyse à l'équilibre ou formule) si la totale est proche de la limite basse ou si la SHBG est modifiée ; elle déconseille de démarrer un traitement en cas de projet de fertilité proche, de cancer du sein ou de la prostate, de PSA > 4 ng/mL (> 3 chez les hommes à risque), d'hématocrite élevé, d'apnée du sommeil sévère non traitée, d'insuffisance cardiaque non contrôlée ou d'infarctus/AVC récent [recommandation d'experts, méthode GRADE ; résumé relu, seuil chiffré de testostérone non lu dans le résumé] (PMID 29562364). Valeurs de référence harmonisées sur 9 054 hommes de 4 cohortes (étalonnées sur la méthode de référence du CDC), hommes de 19 à 39 ans non obèses : 2,5ᵉ au 97,5ᵉ percentile = 264 à 916 ng/dL (≈ 9,2 à 31,8 nmol/L), médiane 531 ng/dL (≈ 18,4 nmol/L) [B, cohortes] (PMID 28324103). Cette limite basse de 264 ng/dL (≈ 9,2 nmol/L) est un percentile de jeunes hommes sains, pas un seuil de traitement, et diffère du seuil EAU de 12 nmol/L ci-dessus. Seuils de l'AUA et de l'ISSAM : non retrouvés [?]. Un seuil de laboratoire n'est pas un seuil diagnostique : il varie selon la méthode (LC-MS/MS préférée, immunodosage acceptable) (PMID 42177105).
 
 ## Conditions de prélèvement (EAU 2026)
 | Point | Recommandation | Source |
@@ -76,5 +76,7 @@ Baisse durable du désir ou de l'énergie, troubles de l'érection, infertilité
 - PMID 20400148 — Collier CP et al., Significance of biological variation in the diagnosis of testosterone deficiency. *J Urol* 2010. doi:10.1016/j.juro.2010.02.011
 - PMID 42864396 — Thompson T et al., Update on testosterone deficiency and therapeutic options for TRT. *Nat Rev Urol* 2026. doi:10.1038/s41585-026-01190-3
 - PMID 42177105 — Corona G et al., EAU Guidelines on Sexual and Reproductive Health: Summary of the 2026 Recommendations for Measurement and Biochemical Confirmation of Hypogonadism. *Eur Urol Focus* 2026. doi:10.1016/j.euf.2026.04.015
+- PMID 29562364 — Bhasin S et al., Testosterone therapy in men with hypogonadism: Endocrine Society guideline. *J Clin Endocrinol Metab* 2018. doi:10.1210/jc.2018-00229 (résumé relu)
+- PMID 28324103 — Travison TG et al., Harmonized reference ranges for circulating testosterone in men. *J Clin Endocrinol Metab* 2017. doi:10.1210/jc.2016-2935 (résumé relu)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
