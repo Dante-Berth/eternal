@@ -5,7 +5,7 @@ famille: medicament
 cibles: [coeur-metabolisme, prevention]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Colchicine à faible dose (prévention cardiovasculaire secondaire)
@@ -16,7 +16,7 @@ sources_verifiees: partielle
 - Les deux méta-analyses de 2025 portent sur 6 ECR (~21 800 patients) ; un ECR récent a fait douter du bénéfice, d'où l'écart entre les deux bornes basses.
 
 ## Mécanisme
-- Inhibition des microtubules et de l'inflammasome NLRP3 proposée ; non vérifiée par les résumés lus [?]. Lien avec le CRP : voir [CRP/hsCRP](../biomarqueurs/biomarqueur-crp-hscrp.md).
+- Mécanisme : action anti-inflammatoire passant surtout par l'inhibition de l'assemblage des microtubules, avec baisse de la libération de cytokines pro-inflammatoires, inhibition de NF-κB et de l'activation de l'inflammasome NLRP3 (revue pharmacologique, résumé relu) [C, mécanisme décrit en laboratoire et chez l'animal ; revue narrative] (PMID 35046517). Les cristaux de cholestérol activent NLRP3 dans les monocytes et les neutrophiles, avec production d'IL-1β et d'IL-18 (PMID 29352570). La colchicine est qualifiée d'inhibiteur **non sélectif** de NLRP3 (PMID 34906598) : on ne sait pas lequel de ces effets explique le bénéfice clinique observé. Lien avec le CRP : voir [CRP/hsCRP](../biomarqueurs/biomarqueur-crp-hscrp.md).
 
 ## Preuves par indication
 | Indication | Résultat | Preuve |
@@ -30,7 +30,7 @@ sources_verifiees: partielle
 - Essai LoDoCo2 : 0,5 mg une fois par jour (PMID 32865380). Spécialités BDPM : Colchicine Opocalcium 1 mg, Colchimax (consulté le 2026-11-15).
 
 ## Formes disponibles et statut
-- France : Colchicine Opocalcium 1 mg et Colchimax sont inscrits en liste I (CIS_CPD_bdpm, consulté le 2026-11-15). L'indication AMM cardiovasculaire n'a pas été lue : usage cardiovasculaire à considérer comme non vérifié.
+- France : Colchicine Opocalcium 1 mg et Colchimax sont inscrits en liste I (CIS_CPD_bdpm, consulté le 2026-11-15). Aucune spécialité de colchicine à 0,5 mg (la dose de l'essai LoDoCo2) ni à indication cardiovasculaire n'a été trouvée dans la BDPM (ANSM, fichier du 03/11/2026, consulté le 2026-11-24) : seules existent deux spécialités à 1 mg (Colchimax, qui associe tiémonium et opium, et Colchicine Opocalcium), à indication non lue ici. L'usage cardiovasculaire est donc **hors AMM en France** d'après cette recherche (indications officielles des spécialités non relues [?]).
 - AMA : la colchicine ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
@@ -50,5 +50,8 @@ Aucun. Voir [prévention AVC et infarctus](../conditions/prevention-avc-et-infar
 4. Nidorf et al. *N Engl J Med* 2020 (LoDoCo2) — PMID 32865380 — [DOI](https://doi.org/10.1056/NEJMoa2021372)
 5. van der Velden et al. *Neth J Med* 2008 — PMID 18490798
 6. Buckley et al. *Arterioscler Thromb Vasc Biol* 2024 — PMID 38511324 — [DOI](https://doi.org/10.1161/ATVBAHA.124.319851)
+7. Zhang et al. *Acta Pharmacol Sin* 2022 (revue pharmacologique) — PMID 35046517 — [DOI](https://doi.org/10.1038/s41401-021-00835-w)
+8. Martínez et al. *Atherosclerosis* 2018 (NLRP3 et colchicine) — PMID 29352570 — [DOI](https://doi.org/10.1016/j.atherosclerosis.2017.12.027)
+9. Toldo et al. *Pharmacol Ther* 2022 (NLRP3 et maladies cardiovasculaires) — PMID 34906598 — [DOI](https://doi.org/10.1016/j.pharmthera.2021.108053)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
