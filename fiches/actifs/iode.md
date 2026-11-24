@@ -5,7 +5,7 @@ famille: complement
 cibles: [hormones-sexualite, cerveau, prevention]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-21
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Iode
@@ -52,7 +52,7 @@ Limites : la plupart des ECR concernent des régions à carence légère ; ils n
 - Sel de table iodé : voie principale de prévention en France et dans le monde (PMID 28294052, revue). Statut : aliment.
 - Aliments : sources principales citées par l'ANSES : algues, sel iodé, poissons marins ; aussi mollusques, crustacés, jaune d'œuf, lait (selon l'alimentation des animaux). Répartition des apports en France selon INCA3 : viandes-poissons-œufs 22 % (poissons 9,2 %), produits laitiers 20 %, fruits et légumes 12 %, céréales 12 % (ANSES 2018).
 - Compléments alimentaires (iodure de potassium, multivitamines grossesse, complexes thyroïde) : statut complément alimentaire, dose maximale de 150 µg/jour d'iode par dose journalière (arrêté du 9 mai 2006). Compléments à base d'algues : la teneur en iode est souvent mal indiquée et peut faire dépasser cette dose (ANSES 2018).
-- Médicaments : des comprimés d'iodure de potassium existent pour la prophylaxie nucléaire (protection de la thyroïde, hors usage nutritionnel), non vérifiés ici dans la BDPM [?]. Produits de contraste iodés et amiodarone : sources médicamenteuses d'excès d'iode (PMID 39510448).
+- Médicaments : deux comprimés sécables d'iodure de potassium 65 mg (Iodure de potassium SERB, AMM 2021 ; Iodure de potassium Pharmacie centrale des armées, AMM 2009) figurent dans la BDPM (ANSM, fichier du 03/11/2026, consulté le 2026-11-24), commercialisés, avec la mention de prescription « à ne prendre que sur instructions des autorités sanitaires » : prophylaxie nucléaire de la thyroïde, **pas un complément d'iode**. Les autres spécialités iodées de la BDPM sont des iodes radioactifs (123I, 131I) ou des oligo-éléments injectables. Produits de contraste iodés et amiodarone : sources médicamenteuses d'excès d'iode (PMID 39510448).
 - Consultations réglementaires : avis ANSES saisine 2017-SA-0086 du 25 juin 2018 (https://www.anses.fr/system/files/NUT2017SA0086.pdf, consulté le 2026-11-06) ; page ANSES « Iode : pourquoi et comment en consommer » (consultée le 2026-11-06, sans chiffres). BDPM non interrogée avec succès (page de recherche vide) : statut précis des spécialités iodées non vérifié [?]. Statut AMA : l'iode ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
