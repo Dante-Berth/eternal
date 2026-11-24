@@ -5,7 +5,7 @@ famille: complement
 cibles: [muscle-os, coeur-metabolisme]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-11-21
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # L-carnitine (tartrate, acétyl-L-carnitine, propionyl)
@@ -90,6 +90,8 @@ Lecture honnête : effet réel mais petit ; la carnitine ne remplace pas un trai
   - Cohorte clinique (n=2 918) : γ-butyrobétaïne plasmatique associée aux événements cardiovasculaires ; souris axéniques : le microbe qui convertit le γBB en TMA augmente le TMAO et la thrombose [B, cohorte + C, souris] (PMID 34949826). Cette étude vient d'un groupe avec des liens industriels déclarés.
   - Méta-analyse parapluie 2026 (120 publications ; 34 cohortes) : HR TMAO–MACE 1,20 (IC 1,12–1,27), intervalle de prédiction 0,93–1,54 ; après correction du biais de publication HR 1,10 ; les cas-témoins après correction : OR 1,05 (non significatif). Les auteurs concluent que les résultats « ne soutiennent pas » une cause ou un marqueur de MACE [A, observationnel] (PMID 42778937).
   - Chez des patients en infarctus aigu (13 essais contrôlés, 3 629 patients, revue de 2013), la carnitine était associée à une mortalité toutes causes plus basse (OR 0,73 ; IC 0,54-0,99), moins d'arythmies ventriculaires (RR 0,35) et d'angine (RR 0,60), sans effet sur l'insuffisance cardiaque ni la récidive d'infarctus [A, essais anciens, population hospitalisée, non transposable à un complément pris par un sujet sain] (PMID 23597877). Aucun essai de supplémentation chez le sujet sain n'a testé les événements cardiovasculaires dans les sources lues [?]. Position honnête : hausse du TMAO prouvée, conséquence clinique **inconnue**, signal observationnel faible. Prudence raisonnable en cas de maladie cardiovasculaire, d'insuffisance rénale ou de risque élevé.
+  - **Insuffisance cardiaque chronique** : méta-analyse de 17 ECR (1 625 patients, base de données en partie chinoises) : meilleure fraction d'éjection (+4,14 points), meilleur débit cardiaque et baisse du BNP et du NT-proBNP, mais **aucune différence sur la mortalité toutes causes, le test de marche de 6 minutes ni les événements indésirables** [A, méta-analyse d'ECR de qualité probablement faible, critères de substitution] (PMID 28497060). La carnitine ne remplace pas le traitement de l'insuffisance cardiaque.
+  - **Claudication intermittente (propionyl-L-carnitine, 1 à 2 g/j)** : revue Cochrane de 12 ECR (1 423 participants), certitude globale modérée : distance maximale de marche +50,9 m (IC 95 % 50,3 à 51,4 ; 9 études, +26 %) et distance sans douleur +33,0 m (+31 %) contre placebo ; forte hétérogénéité et forte proportion d'études financées par l'industrie [A] (PMID 34954832). Forme et indication différentes de la L-carnitine vendue en complément ; aucun essai contre exercice ou chirurgie.
 - **Hormones thyroïdiennes** : la carnitine antagonise l'action périphérique des hormones thyroïdiennes (ECR n=50, femmes sous lévothyroxine à dose suppressive, 2 ou 4 g/j, 6 mois : moins de symptômes d'hyperthyroïdie) [B, ECR n=50] (PMID 11502782). Chez 60 hypothyroïdiens traités par lévothyroxine et fatigués, 990 mg deux fois par jour pendant 12 semaines n'a pas modifié le score global de fatigue ni la fatigue physique, mais a réduit la fatigue mentale (p<0,01) [B, ECR n=60] (PMID 27432821) ; le résumé ne dit rien du contrôle de la TSH sous carnitine : atténuation de l'effet de la lévothyroxine non écartée [?]. Avis médical si thyroïde.
 - **Anticoagulants** : aucune étude trouvée dans PubMed (recherche « carnitine acenocoumarol INR » : 0 résultat) ; interaction non documentée dans mes sources [?]. Un article de 2006 (Hathcock, industrie) affirme l'absence d'interaction mais ne fait pas autorité ici (PMID 16901595).
 - **Odeur de poisson, troubles digestifs** : nausées ou diarrhées chez 5 des 18 femmes sous 4 g/j dans l'essai de perte de poids, ayant conduit à l'abandon [B, ECR unique n=36] (PMID 10861338) ; fréquence en population générale inconnue [?]. L'odeur de poisson (triméthylaminurie) est due à la triméthylamine (TMA), métabolisée normalement par l'enzyme FMO3 ; son déficit héréditaire est la cause la plus fréquente de la maladie [B, revue] (PMID 24307925). Comme la carnitine alimente la voie TMA (ci-dessus), une odeur est plausible, surtout en cas de déficit en FMO3 : aucune étude n'a mesuré cette odeur sous supplément chez des sujets sains, donc [?].
@@ -146,5 +148,7 @@ Recherche via PubMed (MCP), résumés lus ; 2026-10-06, 2026-11-06 et 2026-11-11
 - PMID 24307925 — Messenger J. et al., *J Clin Aesthet Dermatol* 2013, triméthylaminurie (revue).
 - PMID 10861338 — Villani R.G. et al., *Int J Sport Nutr Exerc Metab* 2000. doi:10.1123/ijsnem.10.2.199
 - PMID 16521850 — Broad E.M. et al., *Int J Sport Nutr Exerc Metab* 2005. doi:10.1123/ijsnem.15.6.665
+- PMID 28497060 — Song X et al., *Biomed Res Int* 2017. doi:10.1155/2017/6274854 (résumé relu)
+- PMID 34954832 — Kamoen O et al., *Cochrane Database Syst Rev* 2021. doi:10.1002/14651858.CD010117.pub2 (résumé relu)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
