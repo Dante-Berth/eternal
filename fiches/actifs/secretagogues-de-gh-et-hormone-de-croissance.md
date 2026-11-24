@@ -5,7 +5,7 @@ famille: peptide
 cibles: [muscle-os, longevite]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-13
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Hormone de croissance (somatropine) et sécrétagogues de la GH pour la prise de muscle
@@ -77,7 +77,7 @@ Sans objet (règle 7 : aucune posologie ni protocole). Les produits vendus en li
 ## Qualité des produits du marché gris
 - L'analyse de 337 produits du marché noir au laboratoire antidopage de Cologne (2010–2013) : 67 principes actifs, dont 49 classés dopants ; 12,8 % de peptides hormonaux et facteurs de croissance, surtout de l'hGH et des GHRP ; la douane allemande a saisi 3 500 ampoules d'hGH sur la période 2012–2013 ; les auteurs concluent que plusieurs substances sont « fausses ou non autorisées » et présentent de gros risques [B, analyse de produits saisis] (PMID 25168622).
 - Autres analyses de flacons, GHRP, pureté et métaux lourds : voir [fiche sécrétagogues](secretagogues-gh.md).
-- Contrefaçons de somatropine : aucune étude spécifique trouvée dans cette recherche [?]. Endotoxines, stérilité, teneur réelle des flacons de MK-677, ipamoréline, CJC-1295 : aucune analyse trouvée [?].
+- **Marché illégal, données chiffrées** : surveillance européenne de 324 échantillons saisis (14 laboratoires officiels de contrôle, 13 pays, 5 ans) de SARMs, modulateurs métaboliques et sécrétagogues de GH : l'**ibutamoren (MK-677) arrive en tête** des molécules retrouvées ; 65 % des produits se présentaient comme des médicaments et 24 % comme des compléments alimentaires (le consommateur ne sait alors pas qu'il prend un produit pharmaceutique non autorisé) ; d'après les données quantitatives limitées, la plupart des échantillons contenaient une dose active et certains étaient surdosés [B, analyses de laboratoire, échantillons saisis] (PMID 40551438). En France, sur 110 produits saisis chez des culturistes (2016-2019), 33 % des médicaments étaient hors tolérance de dosage et 32 % contrefaits ; ces produits étaient surtout des stéroïdes anabolisants, pas de la GH : le chiffre montre le niveau de fraude du circuit, pas celui de la somatropine [B] (PMID 33838562). Contrefaçons de somatropine spécifiquement, endotoxines, stérilité, teneur de l'ipamoréline et du CJC-1295 : aucune analyse trouvée [?].
 - ANSM : risques généraux des « peptides » frauduleux, plus élevés pour les produits injectables : infection au point d'injection, réaction allergique sévère, atteinte du foie, nausées, fatigue intense, hospitalisations signalées (surtout avec le rétatrutide) (ANSM, consultée le 2026-10-13).
 
 ## Mythes marketing démontés
@@ -129,5 +129,7 @@ Fiches « examen » liées : [dosage de l'IGF-1](../biomarqueurs/biomarqueur-igf
 19. BDPM (base de données publique des médicaments), fichiers CIS_bdpm et CIS_CPD, RCP Genotonorm (CIS 66702538) — https://base-donnees-publique.medicaments.gouv.fr/ (consulté le 2026-10-13)
 20. Liste des interdictions AMA 2026 (copie nsa.gov.cz) — https://nsa.gov.cz/wp-content/uploads/2025/11/3_Priloha-I_en.pdf (consulté le 2026-10-13)
 21. ANSM, « “Peptides” vendus en ligne : ne les utilisez pas, ils peuvent être dangereux », mis à jour 2026-08-31 — https://ansm.sante.fr/actualites/peptides-vendus-en-ligne-ne-les-utilisez-pas-ils-peuvent-etre-dangereux (consulté le 2026-10-13)
+22. Barrios et al. *Drug Test Anal* 2025 (SARMs, modulateurs métaboliques, sécrétagogues de GH, GEON) — PMID 40551438 — [DOI](https://doi.org/10.1002/dta.3918)
+23. Fabresse et al. *Forensic Sci Int* 2021 (produits saisis chez des culturistes en France) — PMID 33838562 — [DOI](https://doi.org/10.1016/j.forsciint.2021.110771)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
