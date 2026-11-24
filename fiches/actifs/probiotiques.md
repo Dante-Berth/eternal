@@ -5,7 +5,7 @@ famille: complement
 cibles: [prevention, sante-mentale]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-10-22
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Probiotiques
@@ -42,7 +42,7 @@ sources_verifiees: partielle
 - Les produits vendus : souche non toujours précisée, viabilité en fin de vie du produit inconnue sans analyse [?].
 
 ## Formes disponibles et statut
-- Gélules, sachets, aliments fermentés (yaourt, kéfir). Pas de médicament équivalent en France dans cette recherche ; certains produits contenant *Saccharomyces boulardii* sont vendus comme médicament : statut non vérifié [?]. Statut complément, déclaration DGCCRF, allégations autorisées : non consultés [?].
+- Gélules, sachets, aliments fermentés (yaourt, kéfir). Pas de médicament équivalent en France dans cette recherche ; *Saccharomyces boulardii* CNCM I-745 existe comme médicament : **Ultra-Levure** 50 mg, 200 mg (gélules) et 100 mg (sachet), AMM active et commercialisé en France, sans liste I ni II dans le fichier de prescription de la BDPM (ANSM, fichier du 03/11/2026, consulté le 2026-11-24). Aucune autre souche probiotique (lactobacilles, bifidobactéries) n'a été relevée comme substance active dans la BDPM par cette recherche sur le nom de substance (limite : non testée espèce par espèce). Statut complément, déclaration DGCCRF, allégations autorisées : non consultés [?].
 
 ## Sécurité, interactions, incompatibilités
 - Revue de sécurité : usage généralement sûr, mais la littérature n'est pas équipée pour répondre « avec confiance » à la question de la sécurité ; risques théoriques : infections systémiques, effets métaboliques indésirables, stimulation immunitaire excessive chez les sujets sensibles, transfert de gènes, troubles digestifs (PMID 25922398) [B].
