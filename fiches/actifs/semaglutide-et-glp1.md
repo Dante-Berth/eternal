@@ -5,7 +5,7 @@ famille: medicament
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Sémaglutide, tirzépatide et agonistes du GLP-1
@@ -46,6 +46,7 @@ Les deux essais d'obésité et l'essai SELECT sont financés par les fabricants 
 
 ## Formes disponibles et statut
 - **Wegovy (sémaglutide) et Mounjaro (tirzépatide), obésité** : remboursables depuis le **15 juin 2026**, uniquement chez l'adulte avec IMC ≥ 40 kg/m², ou ≥ 35 kg/m² avec au moins une comorbidité liée au poids, après échec d'une prise en charge nutritionnelle bien conduite (perte < 5 % à 6 mois). Prescription initiale réservée à certains spécialistes de l'obésité (endocrinologie-diabétologie-nutrition, médecins compétents en nutrition, chirurgiens bariatriques) ; renouvellement possible par le médecin traitant (arrêté du 10 juin 2026, NOR SFHS2614799A, Légifrance ; ameli.fr, « Obésité : de nouveaux médicaments peuvent être pris en charge dans des conditions encadrées », 2026-06-16 ; consultés le 2026-10-07). En dehors de ces critères, la prescription reste possible mais n'est pas remboursée (taux de remboursement non relevé).
+- **Inventaire BDPM** (ANSM, fichier du 03/11/2026, consulté le 2026-11-24 ; statut administratif seulement, indications, prix et remboursement non relus) : tous en **liste I** (prescription obligatoire), AMM active et commercialisés : sémaglutide injectable (**Ozempic** 0,5 et 1 mg ; **Wegovy** FlexTouch 0,25 à 2,4 mg, AMM du 31/03/2023), **sémaglutide oral Wegovy en comprimés 4, 9 et 25 mg (AMM du 14/07/2026)**, tirzépatide (**Mounjaro** KwikPen 2,5 à 12,5 mg, AMM du 19/04/2024), liraglutide (**Victoza**, **Saxenda**, générique Sun depuis 2025, association **Xultophy** avec l'insuline dégludec) et dulaglutide (**Trulicity**). Bydureon (exénatide) : autorisation abrogée. Le comprimé de Wegovy est nouveau : aucune étude relue ici ne le concerne, et le sémaglutide oral à 14 mg testé dans l'essai Alzheimer ci-dessus est une autre présentation [?].
 - **Ozempic (sémaglutide)** : indiqué dans le diabète de type 2 ; l'ANSM rappelle qu'il est « à utiliser uniquement dans le traitement du diabète de type 2 » (ANSM, actualité « Ozempic (sémaglutide) : un médicament à utiliser uniquement dans le traitement du diabète de type 2 », date non relevée, consultée le 2026-10-07).
 - **Vente en ligne** : illégale en France pour un médicament sur prescription. L'ANSM a signalé une dizaine de sites, saisi le procureur et analyse des produits vendus en ligne (patchs notamment) ; elle rappelle que ces médicaments « ne doivent pas être utilisés à des fins esthétiques pour perdre du poids en dehors des situations d'obésité » (ANSM, « Lutte contre la vente et la publicité illégale de médicaments aGLP-1 », 2025-09-11, mise à jour 2025-11-18, consultée le 2026-10-07).
 - **Faux stylos** : l'EMA a signalé des stylos Ozempic 1 mg falsifiés chez des grossistes de l'UE et du Royaume-Uni (ANSM, information de sécurité « L'EMA alerte sur la circulation de stylos Ozempic falsifiés », date non relevée, consultée le 2026-10-07).
