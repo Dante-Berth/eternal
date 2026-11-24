@@ -5,7 +5,7 @@ famille: complement
 cibles: [longevite]
 preuve_globale: A
 statut_fr: complement_alimentaire
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Resvératrol
@@ -52,7 +52,7 @@ Faits réglementaires (consultés le 2026-10-06) :
 
 ## Sécurité, interactions, incompatibilités
 - **CYP** : 1 g/j pendant 4 semaines chez 42 volontaires sains a inhibé les phénotypes CYP3A4, CYP2D6 et CYP2C9 et induit CYP1A2 [B] (PMID 20716633) : risque d'augmenter l'exposition aux médicaments métabolisés par ces voies ; **aucune étude clinique d'interaction avec un médicament particulier n'a été retenue** [?]. À doses vendues (≤150 mg), l'inhibition n'est pas quantifiée [?].
-- **Anticoagulants, antiplatelets** : recherche PubMed sans résultat pertinent, risque non démontré ni écarté [?].
+- **Anticoagulants, antiplatelets** : chez la souris, un régime à 0,5 % de trans-resvératrol pendant 12 semaines a **renforcé l'effet anticoagulant de la warfarine**, alors que les doses de 0,05 % n'interagissaient pas ; l'extrait de graines de melinjo n'avait pas cet effet [C] (PMID 26947597). Aucune donnée humaine trouvée sur warfarine ou antiagrégants : risque non démontré chez l'humain, non écarté [?] ; la warfarine a une marge thérapeutique étroite, donc avis médical avant toute association.
 - **Metformine et antidiabétiques** : essai croisé randomisé (n=17, 150 mg/j, 30 j, diabète de type 2 bien contrôlé) : pas d'effet sur la sensibilité à l'insuline ; une corrélation entre un métabolite du resvératrol et la dose de metformine suggère une interaction, non démontrée (PMID 27852684) [B, ECR croisé n=17]. ECR de 2026 chez des femmes avec SOPK (n=25 par groupe) : glycémie à jeun plus basse avec resvératrol + metformine qu'avec resvératrol seul, sur 6 mois (PMID 40888876) [B, ECR n=50 analysés]. Voir [metformine](metformine.md).
 - **Entraînement** : atténuation des gains cardiovasculaires dans l'essai de 27 hommes âgés (PMID 23878368) : ne pas associer à un programme d'exercice dans cet objectif.
 - Tolérance : nausées, diarrhée, perte de poids à forte dose (PMID 26362286). Grossesse, allaitement, cancers hormono-dépendants : [?].
@@ -85,6 +85,7 @@ Aucune fiche produit. Voir aussi [NMN et NAD+](nmn-et-nad.md) (même logique « 
 - PMID 29548848, Huhn S et al., resvératrol, mémoire et hippocampe, 2018 (résumé relu).
 - PMID 26362286, Turner RS et al., resvératrol dans la maladie d'Alzheimer, 2015 (résumé relu).
 - PMID 20716633, Chow HH et al., « Resveratrol modulates drug- and carcinogen-metabolizing enzymes in a healthy volunteer study », 2010 (résumé relu).
+- PMID 26947597 — Chiba T et al., *J Atheroscler Thromb* 2016 (resvératrol et warfarine, souris). doi:10.5551/jat.31765 (résumé relu)
 - Décision d'exécution (UE) 2016/1190 du 19 juillet 2016 (trans-resvératrol, nouvel aliment), consultée le 2026-10-06 via extraits de recherche (EUR-Lex, legislation.gov.uk).
 - EFSA Journal 2016;14:4368, « Safety of synthetic trans-resveratrol as a novel food », consulté le 2026-10-06 (liste de résultats).
 
