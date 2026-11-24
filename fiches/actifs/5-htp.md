@@ -5,7 +5,7 @@ famille: complement
 cibles: [sante-mentale]
 preuve_globale: B
 statut_fr: complement_alimentaire
-derniere_maj: 2026-11-16
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # 5-HTP (5-hydroxytryptophane, extrait de graines de Griffonia)
@@ -31,7 +31,9 @@ Le 5-HTP est converti en sérotonine par une décarboxylase puis en mélatonine 
 | Sommeil, sujets âgés | 30 sujets (66 ± 3 ans), 100 mg/j vs aucun supplément, 12 semaines, **simple aveugle** : score global de sommeil subjectif amélioré chez les « poor sleepers » (ΔSL −2,80 ± 1,10 min, p=0,005, unité telle que rapportée dans le résumé) ; sérotonine sanguine ↑ ; pas d'amélioration chez les bons dormeurs (PMID 38309227) | [B, ECR n=30 sans placebo] |
 | Cognition et humeur, sujets âgés | Même design, 30 sujets : MoCA 26,6 → 27,6 (p < 0,05) dans le groupe 5-HTP ; GDS 1,2 → 0,7 à la semaine 8 ; pas d'effet sur l'anxiété (GAI) ; auteurs : à interpréter prudemment (PMID 40944161) | [B, ECR n=30 sans placebo] |
 | Myoclonus post-anoxique (médicament) | Indication de l'AMM française de Levotonine (1981) ; aucun essai contrôlé dans les sources lues (PubMed « oxitriptan / 5-HTP myoclonus » ne renvoie que des articles anciens (1967–1998), sans essai contrôlé exploitable) | [?] |
-| Anxiété, fibromyalgie, migraine, obésité | Recherches PubMed du 2026-11-16 (5-HTP + chaque indication) : aucun essai ni méta-analyse retrouvé ; seule une revue narrative de 1998 affirme un effet dans la fibromyalgie, l'hyperphagie liée à l'obésité et les céphalées chroniques, sans chiffre dans le résumé (PMID 9727088) ; revue de 2020 sans donnée clinique chiffrée (PMID 33375373) | [?] |
+| Maladie de Parkinson, trouble du comportement en sommeil paradoxal | ECR croisé en double aveugle contre placebo, 18 patients, 50 mg/j pendant 4 semaines : hausse du pourcentage de sommeil paradoxal sans plus d'épisodes de trouble comportemental, amélioration de l'UPDRS partie II ; effectif minuscule, étude préliminaire, critères principaux non précisés dans le résumé (PMID 34403081) | [B, ECR croisé n=18] |
+| Composition corporelle (sujets entraînés) | ECR 8 semaines, 48 sujets randomisés (31 sous 5-HTP 100 mg/j, produit de marque, vs 17 sous maltodextrine) : masse maigre et % de graisse inchangés, masse grasse en baisse dans le groupe 5-HTP (p = 0,02 ; différence entre groupes p = 0,048), mesurée par impédancemétrie, sans effet sur l'apport alimentaire déclaré ; essai préliminaire, groupes déséquilibrés, produit commercial testé (PMID 35583055) | [B, ECR n=48, préliminaire] |
+| Anxiété, fibromyalgie, migraine, obésité (perte de poids) | Recherches PubMed du 2026-11-16 (5-HTP + chaque indication ; reprises le 2026-11-24 pour l'obésité) : hors l'essai de composition corporelle ci-dessus, aucun essai ni méta-analyse retrouvé ; seule une revue narrative de 1998 affirme un effet dans la fibromyalgie, l'hyperphagie liée à l'obésité et les céphalées chroniques, sans chiffre dans le résumé (PMID 9727088) ; revue de 2020 sans donnée clinique chiffrée (PMID 33375373) | [?] |
 
 Les deux publications portent sur 30 sujets âgés de 66 ± 3 ans, 100 mg/j, 12 semaines, même design sans placebo : probablement le même essai (non précisé), donc pas deux confirmations indépendantes (PMID 38309227, 40944161).
 
@@ -79,5 +81,7 @@ Aucune fiche produit.
 - Registre de l'UE des allégations nutritionnelles et de santé, édition générée le 14/02/2013 (fichier du 2026-10-13, relu le 2026-10-14) : entrées Art. 13(1) 5-hydroxytryptophane (EFSA 2009;7(9):1273), statut « Non-authorised ».
 - Liste des interdictions AMA 2026, recherche par nom, fichier du 2026-10-13.
 - PMID 9727088 — Birdsall TC, *Altern Med Rev* 1998 (revue narrative, résumé relu ; pas de DOI).
+- PMID 34403081 — Meloni M et al., *Sleep Breath* 2022. doi:10.1007/s11325-021-02417-w (résumé relu)
+- PMID 35583055 — Evans M et al., *J Diet Suppl* 2023. doi:10.1080/19390211.2022.2076760 (résumé relu)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
