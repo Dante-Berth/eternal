@@ -5,7 +5,7 @@ famille: complement
 cibles: [sante-mentale, cerveau]
 preuve_globale: B
 statut_fr: mixte
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Valériane
@@ -28,7 +28,7 @@ sources_verifiees: partielle
 - Doses et extraits : très variables (PMID 17145239) ; non précisés ici.
 
 ## Formes disponibles et statut
-- France : statut AMM ou complément non consulté pour cette fiche. AMA : la valériane ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
+- France : la valériane existe **comme médicament à base de plantes** (BDPM, ANSM, fichiers du 03/11/2026, consultée le 2026-11-24, aucune liste I ni II) : **Sedinax** 500 mg (extrait sec de racine de valériane seule, comprimé pelliculé, AMM 2020), et en association avec la passiflore (**Dormicalm**, **Euphytose**) ou l'aubépine (**Spasmine**, **Biocarde**) ; Tranquital et Elusanes Valériane existent au registre mais ne sont pas commercialisés. Les compléments alimentaires à base de valériane : statut et teneurs non consultés [?]. Un signal de pharmacovigilance rénale pour la valériane (ROR 2,03 ; 2 cas) est décrit dans la fiche [reins](../biomarqueurs/biomarqueur-reins-creatinine-cystatine-albuminurie.md) : association non causale. AMA : la valériane ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Sécurité, interactions, incompatibilités
 - Sans effet secondaire apparent dans les essais lus (PMID 17145239) mais qualité faible ; interactions avec sédatifs et alcool, foie, grossesse : aucune revue retrouvée (recherche PubMed du 2026-11-15) [?].
