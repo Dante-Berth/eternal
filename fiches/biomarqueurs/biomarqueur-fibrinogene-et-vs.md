@@ -6,7 +6,7 @@ mesure: sang
 marqueurs: [fibrinogene, vs]
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-11-11
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Biomarqueurs : fibrinogène et vitesse de sédimentation (VS)
@@ -74,7 +74,7 @@ Examens de biologie médicale prescrits. **VS** : la HAS recommande d'arrêter s
 ## Mythes marketing démontés
 - **« Le fibrinogène est un meilleur marqueur de risque que le cholestérol »** : HR ≈ 1,8 par g/L après facteurs classiques, sans seuil ni traitement ciblé retrouvé ; ne remplace pas l'[ApoB](biomarqueur-apob.md) (PMID 16219884).
 - **« Une VS normale prouve que le cœur va bien »** : aucune donnée de prévention retrouvée (PubMed, 2026-11-11) [?] ; la VS n'est plus remboursée en France (radiation NABM, 2026).
-- **« Les compléments anti-fibrinogène (nattokinase, etc.) protègent le cœur »** : recherche PubMed du 2026-11-11 : seul un essai croisé d'une dose unique chez 12 jeunes hommes sains (effets sur la fibrinolyse, valeurs restées dans la norme) [B] (PMID 26109079) ; aucun essai d'événements cardiovasculaires retrouvé [?].
+- **« Les compléments anti-fibrinogène (nattokinase, etc.) protègent le cœur »** : un essai croisé d'une dose unique chez 12 jeunes hommes sains montre un effet sur la fibrinolyse, valeurs restées dans la norme [B] (PMID 26109079) ; l'essai le plus long (265 adultes sans maladie cardiovasculaire, âge médian 65 ans, 2 000 unités fibrinolytiques par jour contre placebo, médiane de 3 ans, double aveugle) ne trouve **aucune différence** sur l'épaisseur intima-média carotidienne, la rigidité artérielle, la pression artérielle ni sur aucun des dosages de laboratoire, dont les marqueurs de coagulation et de fibrinolyse [B, ECR unique n=265] (PMID 33843667) ; une méta-analyse de 6 ECR (546 participants) conclut à une baisse de pression artérielle (systolique −3,45 mmHg) mais avec des effets défavorables sur le cholestérol (hétérogènes) [A, petite méta-analyse] (PMID 39076715). Aucun essai d'événements cardiovasculaires retrouvé [?]. Voir [nattokinase](../actifs/nattokinase.md).
 
 ## Ce que peu de gens savent (sourcé uniquement)
 - L'ajustement sur la CRP ne change pas l'association du fibrinogène avec la maladie coronaire, alors que l'ajustement sur le fibrinogène réduit l'association de la CRP (PMID 16219884, PMID 20031199).
@@ -99,5 +99,7 @@ VS ou fibrinogène très élevés sans cause évidente, ou avec fièvre, douleur
 - HAS, « Non pertinence de la vitesse de sédimentation – Un examen dépassé et qui n'est plus utile », fiche adoptée le 13 novembre 2025 (has-sante.fr, consulté le 2026-11-11).
 - PMID 22421339 — Sarwar N et al. (IL6R Genetics Consortium), Interleukin-6 receptor pathways in coronary heart disease. *Lancet* 2012. doi:10.1016/S0140-6736(11)61931-4
 - PMID 34015342 — Ridker PM et al., IL-6 inhibition with ziltivekimab (RESCUE). *Lancet* 2021. doi:10.1016/S0140-6736(21)00520-1
+- PMID 33843667 — Hodis HN et al., Nattokinase atherothrombotic prevention study. *Clin Hemorheol Microcirc* 2021. doi:10.3233/CH-211147 (résumé relu)
+- PMID 39076715 — Li et al., Nattokinase and cardiovascular risk factors, méta-analyse. *Rev Cardiovasc Med* 2023. doi:10.31083/j.rcm2408234 (résumé relu)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
