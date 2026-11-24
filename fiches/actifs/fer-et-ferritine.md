@@ -5,7 +5,7 @@ famille: complement
 cibles: [prevention, cheveux, muscle-os]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-06
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Fer et ferritine
@@ -13,7 +13,7 @@ sources_verifiees: partielle
 ## TL;DR
 - Le fer ne se prend **pas à l'aveugle** : il se prescrit sur une carence mesurée (ferritine). Chez une femme réglée, la supplémentation quotidienne réduit l'anémie (RR 0,39) et la carence (RR 0,62), améliore la performance à l'effort et réduit la fatigue ressentie [A] (PMID 27087396).
 - Chez les adultes carencés **sans anémie**, le fer réduit la fatigue déclarée (SMD −0,38) mais pas les mesures objectives de capacité physique (VO2max) [A] (PMID 29626044). Un essai sur 144 femmes montre le bénéfice seulement si la ferritine est ≤ 50 µg/l [B, ECR unique n=144] (PMID 12763985).
-- Cheveux : le lien ferritine basse – chute diffuse est une association [B] ; aucun essai de supplémentation contrôlé trouvé [?]. Voir [effluvium télogène](../conditions/effluvium-telogene.md).
+- Cheveux : le lien ferritine basse – chute diffuse est une association [B] ; aucun essai de supplémentation contrôlé trouvé [?]. Méta-analyse de 36 études (10 029 femmes) : les femmes avec alopécie non cicatricielle ont une ferritine plus basse (différence moyenne −18,5 ; IC 95 % −25,9 à −11,2, unité « ng/dL » dans le résumé, probablement ng/mL) et 21 % ont une ferritine ≤ 10-15 ; association, pas démonstration que corriger le fer fait repousser (PMID 35415182) [A, méta-analyse d'études observationnelles]. Voir [effluvium télogène](../conditions/effluvium-telogene.md).
 - Prix à payer : effets digestifs fréquents avec le sulfate ferreux (OR 2,32 contre placebo) [A] (PMID 25700159).
 - Seuils : l'ASH 2026 place la carence à une ferritine ≤ 30 ng/mL chez la plupart des adultes (50 ng/mL pour certains profils à risque), avec ou sans anémie ; l'ancien seuil était 15 ng/mL (ASH 2026, PMID 42747316 ; chiffres lus dans la presse spécialisée, pas dans le texte intégral).
 
@@ -35,7 +35,7 @@ Le fer entre dans l'hémoglobine, la myoglobine et des enzymes du métabolisme �
 Dose et schéma relèvent du médecin ou du pharmacien. Ce que disent les études :
 - **Sulfate ferreux** (référence des essais) : effets digestifs OR 2,32 contre placebo, sans relation dose-effet [A] (PMID 25700159).
 - **Bisglycinate ferreux** : 17 essais, mais seulement 4 sur adultes non enceintes ou hommes (non méta-analysés). Contre les autres sels : moins d'effets digestifs (IRR 0,36) et plus d'hémoglobine chez la femme enceinte (SMD 0,54) ; pas de différence chez l'enfant ; ferritine : tendance non significative [A, hétérogène] (PMID 36728680). Chez l'adulte non enceinte, avantage non démontré [?].
-- **Fumarate** : aucune méta-analyse comparative trouvée ; pas de donnée sur sa tolérance relative [?]. Le sulfate, le fumarate et le bisglycinate sont des sels de fer(II) ; le pyrophosphate ferrique (formes « sucrosomiales ») est un fer(III).
+- **Fumarate** : revue systématique de 111 études (10 695 patients, publications jusqu'à 2009, hétérogènes) : incidence d'effets indésirables de 47,0 % pour le fumarate ferreux (OR 19,87 vs référence), 32,3 % pour le sulfate ferreux sans mucoprotéose, 30,9 % pour le gluconate, contre 4,1 % pour le sulfate à libération prolongée avec mucoprotéose (référence, la mieux tolérée) [B, revue systématique ancienne, comparaisons indirectes entre études] (PMID 23252877). Comparaison directe chez la femme enceinte en prévention (deux ECR en double aveugle, 482 femmes) : bisglycinate 25 mg de fer = profil digestif le plus favorable ; fumarate 40 mg et sulfate 50 mg = profils plus défavorables et similaires ; à 80 mg de fer en fumarate, plus de constipation et de laxatifs [B, ECR, grossesse] (PMID 39582678). Chez l'adulte non enceinte : pas de comparaison directe retrouvée [?]. Le sulfate, le fumarate et le bisglycinate sont des sels de fer(II) ; le pyrophosphate ferrique (formes « sucrosomiales ») est un fer(III).
 - **Prise à jour alterné** : essai randomisé de 66 femmes carencées (ferritine < 30 ng/mL, 42 jours) : 21 mg de fer un jour sur deux (pyrophosphate ferrique micronisé associé à un modulateur du microbiote) a élevé la ferritine comme 30 mg/jour de pyrophosphate sucrosomial, avec peu d'effets digestifs ; l'hémoglobine est restée stable ; auteurs liés au fabricant [B, ECR unique n=66] (PMID 42927507). Cohorte observationnelle non randomisée (171 femmes anémiques, sulfate ferreux) : hémoglobine à 3 mois 12,79 vs 12,68 g/dL (24 h vs 48 h, p = 0,692), mais recours au fer IV plus fréquent en alterné (26,8 % vs 13,9 %, p = 0,056) ; équivalence non démontrable [B] (PMID 42577054). Chez la femme enceinte, une revue narrative juge le quotidien plus efficace pour maintenir le statut, mais plus d'effets secondaires (PMID 42681977). Aucune méta-analyse d'ECR sur ce point trouvée dans PubMed [?].
 - **Prix (compléments, fer élément 14 mg/gélule)** : environ 0,17 à 0,30 € la gélule, soit 5 à 9 €/mois à 1 gélule/jour (Nat&Form 8,90 € les 30 sur une pharmacie en ligne ; Novoma 90 gélules à 0,22 €/gélule sur Atida ; relevé via recherche web, prix de vendeurs, jamais une preuve, 2026-11-06). Le médicament [Tardyferon 80 mg](../produits/tardyferon-80-mg.md) (80 mg de fer élément, sulfate) coûte 3,7 à 8,1 € par mois, remboursable : à efficacité documentée supérieure, il est moins cher.
 - Teneur réelle mesurée des compléments : non recherchée [?].
@@ -109,6 +109,9 @@ Fiches liées : [bilan biologique du fer (seuils)](../biomarqueurs/biomarqueur-f
 - PMID 42776532 — Sales SK et al., *JAMA Netw Open* 2026.
 - PMID 41458685 — Alharbi BS et al., *Cureus* 2025.
 - PMID 35662478 — EASL 2022, *J Hepatol* (recommandations hémochromatose), seuils lus dans le résumé.
+- PMID 23252877 — Cancelo-Hidalgo MJ et al., *Curr Med Res Opin* 2013. doi:10.1185/03007995.2012.761599 (résumé relu)
+- PMID 39582678 — Milman N et al., *J Pregnancy* 2024. doi:10.1155/2024/1716798 (résumé relu)
+- PMID 35415182 — Treister-Goltzman Y, Yarza S, Peleg R, *Skin Appendage Disord* 2022. doi:10.1159/000519952 (résumé relu)
 - Plafond 14 mg : arrêté du 9 mai 2006 et fiche DGCCRF, via résumé de recherche web du 2026-11-06 ; avis ANSES NUT2023SA0165 non lu. Prix : pharmacie-lamalgue.fr, atida.fr, 2026-11-06.
 - BDPM Tardyferon 80 mg et 50 mg (base-donnees-publique.medicaments.gouv.fr), HAS avis Tardyferon (has-sante.fr/jcms/p_3245669), consultés le 2026-10-10.
 
