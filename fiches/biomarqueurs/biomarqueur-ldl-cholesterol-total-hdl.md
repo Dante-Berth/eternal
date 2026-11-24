@@ -7,7 +7,7 @@ marqueurs: [ldl-c, hdl-c, cholesterol-total, non-hdl-c, apob, triglycerides]
 unite: ""
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-11-01
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Biomarqueur : LDL-C, cholestérol total et HDL-C
@@ -20,7 +20,7 @@ Fiche « examen » du bilan lipidique de base. Traitements, preuves des statines
 - **Cibles ESC/EAS 2019, inchangées par la mise à jour 2025** : < 1,4 mmol/L (55 mg/dL) et baisse ≥ 50 % en risque très élevé ; < 1,8 mmol/L (70 mg/dL) en risque élevé ; < 2,6 en risque modéré (« à considérer ») ; < 3,0 en risque faible. Ce sont des **cibles d'experts, jamais testées en essai randomisé** comme telles (extrapolation des essais « plus vs moins intensif ») (voir [fiche liée](../conditions/apob-lipides-et-statines.md), PMID 21067804).
 - **Cholestérol total** : peu utile seul ; sert à calculer le non-HDL-C (cholestérol total − HDL-C) et le risque SCORE2.
 - **HDL-C** : « plus c'est haut, mieux c'est » est faux. Les médicaments qui l'augmentent n'ont pas réduit les événements sous statine ; un HDL-C très élevé (≥ 80 mg/dL chez l'homme, ≥ 100 mg/dL chez la femme) est associé à une mortalité plus haute [B, revue narrative] (PMID 37437107).
-- HAS : pas de recommandation française récente sur les cibles retrouvée (fiche mémo 2017 abrogée) [?] (voir Valeurs). Remboursement et cotation : non retrouvés [?].
+- HAS : pas de recommandation française récente sur les cibles retrouvée (fiche mémo 2017 abrogée) [?] (voir Valeurs). Aux États-Unis, la recommandation ACC/AHA 2018 sur le cholestérol est **retirée et remplacée** par la recommandation 2026 sur la prise en charge des dyslipidémies (LDL-C, hypertriglycéridémie, lipoprotéine(a)) (PMID 41824590, résumé relu) ; ses seuils et cibles chiffrés ne figurent pas dans le résumé et n'ont pas été lus [?] : ne pas reprendre des cibles de 2018 comme actuelles. Remboursement et cotation : non retrouvés [?].
 
 ## Ce que mesure l'examen
 - **Cholestérol total** : cholestérol de toutes les lipoprotéines (LDL, HDL, VLDL, remnants, Lp(a)). **HDL-C** : cholestérol des HDL, mesuré directement. **LDL-C** : cholestérol des LDL, **calculé** à partir des trois autres lignes ou **dosé directement** (méthode enzymatique homogène).
@@ -123,6 +123,7 @@ LDL-C très élevé, antécédent familial d'infarctus ou d'AVC précoce (hyperc
 - PMID 42813263 — Meng Y et al., Multi-National Evaluation of LDL-C Equations in Young Adulthood. *Circ Popul Health Outcomes* 2026 (résumé relu).
 - PMID 22797450, 19903920, 27122601 — voir [ApoB](biomarqueur-apob.md) et [triglycérides](biomarqueur-triglycerides-non-hdl-remnants.md) (chiffres repris de ces fiches, qui indiquent un résumé relu pour 19903920 et 27122601).
 - PMID 32954428 — Kotwal A et al., *J Clin Endocrinol Metab* 2020 (traitement des dysthyroïdies et lipides, méta-analyse). doi:10.1210/clinem/dgaa672
+- PMID 41824590 — Blumenthal RS et al., 2026 ACC/AHA Guideline on the Management of Dyslipidemia. *J Am Coll Cardiol* 2026. doi:10.1016/j.jacc.2025.11.016 (résumé relu)
 - Arrêtés 2023-04-07 et 2023-06-12 (anti-PCSK9), HAS fiche mémo 2017 abrogée : repris de [ApoB, LDL-C et statines](../conditions/apob-lipides-et-statines.md).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
