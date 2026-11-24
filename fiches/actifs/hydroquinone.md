@@ -5,7 +5,7 @@ famille: medicament
 cibles: [peau]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-13
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Hydroquinone (mélasma)
@@ -36,7 +36,7 @@ sources_verifiees: partielle
 ## Formes disponibles et statut
 - Préparations dermatologiques à 4 % dans les essais ; dans la formule de Kligman, associée à un rétinoïde et à un corticoïde.
 - **Cosmétique : interdite dans l'UE.** L'hydroquinone figure à l'annexe II (substances interdites) du règlement (CE) 1223/2009, entrée 1339, avec une exception renvoyant à l'entrée 14 de l'annexe III ; le règlement (UE) 2021/1099 y a ajouté la désoxyarbutine (entrée 1657) parce qu'elle libère de l'hydroquinone (texte du règlement consulté via le Journal officiel de l'UE republié, 2026-10-13). Un produit « éclaircissant » du commerce qui en contient est donc non conforme ; la DGDDI a retiré 253 références de produits éclaircissants en 2022, dont plusieurs pour hydroquinone (sante.fr, « Produits à visée éclaircissante », consulté le 2026-10-13).
-- Usage médical (préparation prescrite) : cadre exact (préparation magistrale, ANSM) non vérifié [?].
+- **Aucune spécialité pharmaceutique à base d'hydroquinone n'existe dans la BDPM** (ANSM, fichiers de composition du 03/11/2026, recherche par substance « hydroquinone » et « hydroquinon », consultée le 2026-11-24 : 0 résultat) : en France, il n'existe pas de médicament avec AMM contenant de l'hydroquinone, ni en crème ni en association type Kligman. Un usage médical ne peut passer que par une préparation magistrale prescrite ; son cadre réglementaire exact (ANSM, pharmacopée) n'a pas été vérifié [?]. La formule de Kligman reste donc hors AMM.
 
 ## Sécurité, interactions, incompatibilités
 - Ochronose exogène et toxicité mélanocytaire sur usage prolongé (PMID 39685940, PMID 39673630) [A, citée en introduction].
