@@ -2,12 +2,12 @@
 
 Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-541 fiches dans `fiches/` : 129 conditions, 39 biomarqueurs, 291 actifs, 60 produits, 10 actes, 12 protocoles.
+542 fiches dans `fiches/` : 129 conditions, 39 biomarqueurs, 292 actifs, 60 produits, 10 actes, 12 protocoles.
 
 ## Par cible (système du corps)
 
 - [cheveux](cibles/cheveux.md) — cheveux et cuir chevelu (46)
-- [peau](cibles/peau.md) — peau (72)
+- [peau](cibles/peau.md) — peau (73)
 - [cerveau](cibles/cerveau.md) — cognition, neurologie (94)
 - [sante-mentale](cibles/sante-mentale.md) — stress, anxiété, humeur, sommeil psychique (52)
 - [muscle-os](cibles/muscle-os.md) — muscle, os, articulations, récupération (145)
@@ -22,7 +22,7 @@ Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pa
 - [medicament](familles/medicament.md) — molécule pharmaceutique, autorisée ou expérimentale (hors peptides) (53)
 - [complement](familles/complement.md) — complément alimentaire ou ingrédient de complément (110)
 - [peptide](familles/peptide.md) — peptide topique ou injectable (40)
-- [cosmetique](familles/cosmetique.md) — actif ou produit cosmétique (24)
+- [cosmetique](familles/cosmetique.md) — actif ou produit cosmétique (25)
 - [alimentation](familles/alimentation.md) — aliment, groupe d'aliments ou régime (65)
 - [comportement](familles/comportement.md) — exercice, sommeil, exposition (froid, chaleur, son…) (53)
 - [dispositif](familles/dispositif.md) — dispositif médical (6)

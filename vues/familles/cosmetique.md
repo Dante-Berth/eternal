@@ -1,12 +1,13 @@
 # Famille : cosmetique
 
-Actif ou produit cosmétique. 24 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Actif ou produit cosmétique. 25 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (8)
+## Actifs (9)
 
 - [AHA et BHA (acides glycolique, lactique, mandélique, salicylique) en cosmétique](../../fiches/actifs/aha-bha.md) [B] — peau
 - [Bakuchiol](../../fiches/actifs/bakuchiol.md) [B] — peau
 - [Caféine topique](../../fiches/actifs/cafeine-topique.md) [B] — cheveux
+- [Crème hydratante du visage (émollients, occlusifs) : bénéfices, excès, risques](../../fiches/actifs/hydratants-visage.md) [B] — peau
 - [Niacinamide topique (nicotinamide, vitamine B3)](../../fiches/actifs/niacinamide.md) [B] — peau
 - [Protection solaire (écrans UVA/UVB)](../../fiches/actifs/protection-solaire.md) [B] — peau
 - [Romarin (huile essentielle et extraits)](../../fiches/actifs/romarin.md) [B] — cheveux

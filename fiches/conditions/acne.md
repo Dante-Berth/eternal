@@ -51,6 +51,7 @@ Non prescription : ce que la littérature appuie, à valider avec un médecin.
 ## Erreurs fréquentes
 - Multiplier les produits cosmétiques « sébo-régulateurs » alors que les associations médicamenteuses fixes sont mieux classées [A, faible certitude] (PMID 35789996).
 - Compter sur la pilule ou les antibiotiques oraux seuls (PMID 35789996).
+- Sauter l'hydratant sous rétinoïde ou peroxyde de benzoyle : trois petits ECR le montrent mieux toléré avec, sans perte d'efficacité rapportée ; choisir une texture légère (voir [Crème hydratante du visage](../actifs/hydratants-visage.md)) [B].
 - Arrêter à 4 semaines : les essais retenus par la méta-analyse topique durent ≥ 12 semaines (PMID 38943431).
 
 ## Mythes marketing démontés

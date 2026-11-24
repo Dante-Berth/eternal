@@ -28,6 +28,7 @@
 - [Protection solaire](../../fiches/actifs/protection-solaire.md)
 - [Alimentation et rides](../../fiches/actifs/alimentation-peau.md)
 - [Nicotinamide orale (vitamine B3) et cancers cutanés](../../fiches/actifs/nicotinamide-orale.md)
+- [Crème hydratante du visage : excès, comédons, allergènes](../../fiches/actifs/hydratants-visage.md)
 
 ## Produits
 - [Anthelios UVMune 400 (La Roche-Posay)](../../fiches/produits/la-roche-posay-anthelios-uvmune-400-fluide.md)
