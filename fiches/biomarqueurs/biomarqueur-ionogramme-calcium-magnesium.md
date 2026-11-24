@@ -7,7 +7,7 @@ marqueurs: [sodium, potassium, chlore, bicarbonates, calcium, magnesium]
 unite: ""
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-11-21
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Biomarqueur : ionogramme sanguin (sodium, potassium, chlore, bicarbonates), calcémie et magnésémie
@@ -36,14 +36,14 @@ Seuils officiels et de recommandation (aucun tag) :
 | Marqueur | Unité | Borne | Signification | Population | Source |
 |---|---|---|---|---|---|
 | Sodium | mmol/L | < 135 | hyponatrémie (définition) | adulte | ESICM/ESE/ERBP, Clinical practice guideline on diagnosis and treatment of hyponatraemia, 2014, PMID 24569496 (résumé relu le 2026-11-01) |
-| Sodium | mmol/L | > 145 (valeur usuelle) | hypernatrémie | adulte | non retrouvé dans une source officielle lue [?] (PubMed 2026-11-11, « hypernatraemia guideline diagnosis treatment » et « hypernatremia adults review… » : aucune recommandation d'adulte sortie, seulement des cas et des revues de réanimation) |
+| Sodium | mmol/L | > 145 (valeur usuelle) | hypernatrémie | adulte | revue de pratique (hypernatrémie = natrémie > 145 mEq/L, soit > 145 mmol/L ; résumé relu) (PMID 26813151) [revue narrative, pas une recommandation officielle] ; aucune recommandation officielle d'adulte trouvée (PubMed 2026-11-11 et 2026-11-24) [?] |
 | Potassium | mmol/L | 3,5–5,0 | plage de référence utilisée comme « normokaliémie » dans une méta-analyse | patients hospitalisés | Logan Ellis 2023, PMID 37620271 (convention de l'étude, pas une recommandation) |
 | Potassium | mmol/L | < 3,5 | hypokaliémie (seuil utilisé pour les analyses) | insuffisance cardiaque | PMID 42206478 (convention de l'étude) |
 | Potassium | mmol/L | > 5,5 | hyperkaliémie (seuil utilisé pour les analyses) | tout DFG, CKD-PC | PMID 29554312 (convention de l'étude) |
 | Chlore | mmol/L | — | plage de référence | adulte | non retrouvé [?] |
 | Bicarbonates | mmol/L | < 22 | seuil d'acidose métabolique utilisé pour inclure les patients (convention des essais, pas une recommandation lue) | MRC stades 3–5 | PMID 31196951 (critère d'inclusion : < 22 mEq/L, soit < 22 mmol/L) ; borne officielle non retrouvée [?] |
 | Calcium total | mmol/L | — | plage de référence ; seuils d'hypo/hypercalcémie | adulte | non retrouvé [?] |
-| Magnésium | mmol/L | — | plage de référence ; seuil d'hypomagnésémie | adulte | non retrouvé [?] (PubMed 2026-11-11, « hypomagnesemia review diagnosis serum magnesium reference » : revues sans intervalle de référence relu dans le résumé ; PMID 29036357 dit seulement que le taux est souvent dans la plage normale malgré un déficit) |
+| Magnésium | mmol/L | 0,71-0,93 (hommes), 0,70-0,91 (femmes) | intervalle de référence de la population américaine « métaboliquement saine » (NHANES 2021-2023 ; 5 474 adultes dans l'échantillon total) : 1,72-2,26 mg/dL chez l'homme et 1,70-2,21 mg/dL chez la femme | adulte | PMID 42000046 [B, enquête transversale américaine, méthode du laboratoire non transposable telle quelle en France] ; le seuil de 0,85 mmol/L (« carence latente chronique ») classe 67,8 % des adultes américains en carence : il ne discrimine pas, à lire comme repère de risque non validé ; PMID 29036357 : le taux sanguin est souvent normal malgré un déficit |
 
 Seuils pronostiques issus d'études (tag + PMID) :
 
@@ -134,5 +134,7 @@ Faiblesse musculaire marquée, crampes ou palpitations avec un potassium anormal
 - PMID 18598586 — Arnaud M.J., *Br J Nutr* 2008. doi:10.1017/S000711450800682X
 - PMID 22064327 — Witkowski M. et al., *Magnes Res* 2011. doi:10.1684/mrh.2011.0292
 - PMID 27604776 — Malihi Z. et al., *Am J Clin Nutr* 2016. doi:10.3945/ajcn.116.134981
+- PMID 42000046 — Jiao J et al., *J Nutr* 2026, intervalle de référence du magnésium sérique, NHANES 2021-2023. doi:10.1016/j.tjnut.2026.101539 (résumé relu)
+- PMID 26813151 — Liamis G et al., *Postgrad Med* 2016, hypernatrémie, guide pratique. doi:10.1080/00325481.2016.1147322 (résumé relu)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
