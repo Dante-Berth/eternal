@@ -5,7 +5,7 @@ famille: comportement
 cibles: [longevite, cerveau, coeur-metabolisme, muscle-os]
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-11-01
+derniere_maj: 2026-11-24
 sources_verifiees: partielle
 ---
 # Lactate et longévité
@@ -14,6 +14,7 @@ Le lactate n'est ni un « bon produit » ni un poison pour vivre plus longtemps 
 
 ## TL;DR
 - **Longévité humaine : aucune étude** de lactate (exogène ou endogène) sur la durée de vie ou un critère de vieillissement [?].
+- **Ce qui existe chez l'humain, c'est la perfusion hospitalière de lactate de sodium, pas un complément** : une revue de 34 études (diabète, traumatisme crânien, Alzheimer, cardiopathie, une étude pédiatrique) la juge bien tolérée sans effet secondaire majeur, avec des bénéfices possibles dans l'hypoglycémie, le traumatisme crânien et l'insuffisance cardiaque [B, revue exploratoire, protocoles hétérogènes] (PMID 35304646) ; la revue de 2025 sur le lactate hypertonique rapporte une hausse du débit cardiaque et de la fraction d'éjection et, après traumatisme crânien, une baisse de la pression intracrânienne, avec pour seul effet fréquent de petites variations électrolytiques, et conclut que des essais de grande taille sont nécessaires [B, revue narrative] (PMID 40440417). Ces perfusions concernent des patients, par voie intraveineuse, sur des critères cliniques aigus : elles ne disent rien du lactate avalé ni de la longévité.
 - **Animal : contradictoire.** Le lactate prolonge la vie du nématode (préprint, intervention précoce requise) [C, préprint non relu] (PMID 41040152), mais la surexpression de la LDH (qui fait du lactate) raccourcit la vie de la drosophile et sa baisse la prolonge [C] (PMID 32484787). Chez la souris âgée, le lactate monte dans la microglie sénescente et alimente l'inflammation [C] (PMID 37697347).
 - **Lactate chronique élevé = signal défavorable (humain, association)** : lactate plasmatique de base associé à plus de diabète de type 2 incident dans PREDIMED [B, cas-cohorte] (PMID 32060497) ; lactate à 2,5 mmol/L dans l'obésité sévère, normalisé après chirurgie bariatrique [B, n=24] (PMID 34133526). Association, pas causalité.
 - **Lactate d'effort puis repos vs effort sans lactate pour le cerveau** : plusieurs essais humains montrent lactate et BDNF qui montent ensemble ; deux isolent le lactate par perfusion (au repos, n=8 ; pendant l'effort) et font monter le BDNF sanguin ; aucun ne l'isole pour la cognition. Section dédiée plus bas.
@@ -157,5 +158,7 @@ Résumés lus (PubMed MCP pour la recherche, eutils efetch pour la lecture des r
 - PMID 36050306 : Li X et al. Lactate metabolism in human health and disease. Signal Transduct Target Ther 2022, [DOI](https://doi.org/10.1038/s41392-022-01151-3).
 - PMID 40879933 : Brooks GA. Muscle fuel utilization with glycolysis viewed right side up. Adv Exp Med Biol 2025, [DOI](https://doi.org/10.1007/978-3-031-88361-3_1).
 - PMID 38870090 : Ineichen BV et al. Analysis of animal-to-human translation shows that only 5% of animal-tested therapeutic interventions obtain regulatory approval for human applications. PLoS Biol 2024, [DOI](https://doi.org/10.1371/journal.pbio.3002667).
+- PMID 35304646 : van Gemert LA et al. Lactate infusion as therapeutical intervention: a scoping review (Eur J Pediatr 2022). doi:10.1007/s00431-022-04446-3 (résumé relu)
+- PMID 40440417 : Pedersen et al. Clinical Use of Hypertonic Lactate (J Clin Endocrinol Metab 2025). doi:10.1210/clinem/dgaf321 (résumé relu)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
