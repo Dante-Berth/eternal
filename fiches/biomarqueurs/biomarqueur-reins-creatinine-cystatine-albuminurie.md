@@ -7,7 +7,7 @@ marqueurs: [egfr, rac, creatinine, cystatine-c]
 unite: ""                # plusieurs marqueurs (mL/min/1,73 m², mg/g, µmol/L, mg/L)
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-11-24
+derniere_maj: 2026-11-25
 sources_verifiees: partielle
 ---
 # Biomarqueur : fonction rénale (créatinine, cystatine C, eGFR, albuminurie)
@@ -46,7 +46,7 @@ Seuils diagnostiques (recommandation officielle, sans tag de preuve). La maladie
 | RAC urinaire | mg/g | < 30 | A1 : normale à légèrement augmentée (< 3 mg/mmol ; excrétion < 30 mg/24 h) | Adulte | KDIGO 2024, consulté le 2026-11-01 |
 | RAC urinaire | mg/g | 30–300 | A2 : modérément augmentée (3–30 mg/mmol ; 30–300 mg/24 h) | Adulte | KDIGO 2024, consulté le 2026-11-01 |
 | RAC urinaire | mg/g | > 300 | A3 : sévèrement augmentée (> 30 mg/mmol ; > 300 mg/24 h) | Adulte | KDIGO 2024, consulté le 2026-11-01 |
-| Créatinine sérique | µmol/L | non retrouvé [?] | Intervalle de référence par sexe : les sites grand public consultés donnent des bornes discordantes (p. ex. femme 45–90 à 60–107, homme 60–110 à 80–115) ; aucune source officielle retrouvée. Utiliser l'intervalle imprimé sur le compte rendu du laboratoire | Femme / homme | non retrouvé [?] |
+| Créatinine sérique | µmol/L | non retrouvé [?] | Intervalle de référence par sexe : les sites grand public consultés donnent des bornes discordantes (p. ex. femme 45–90 à 60–107, homme 60–110 à 80–115) ; une étude de référence existe : CHMS-CALIPER, environ 12 000 Canadiens de 3 à 79 ans, intervalles par âge et par sexe (PMID 26044506, *Clin Chem* 2015) ; les valeurs chiffrées ne sont pas dans le résumé et restent à relire en texte intégral. Utiliser l'intervalle imprimé sur le compte rendu du laboratoire | Femme / homme | non retrouvé [?] |
 | Cystatine C | mg/L | non retrouvé [?] | Intervalle de référence : dépend du réactif et du laboratoire, non sourcé ici | Adulte | non retrouvé [?] |
 
 Seuils pronostiques issus d'études (tag + PMID) : mortalité stable entre eGFR 75 et 105, HR 1,18 à eGFR 60 (vs eGFR 95), puis en hausse ; RAC liée à la mortalité sans seuil [A, méta-analyse de cohortes] (PMID 20483451). Fréquence de suivi par stade : KDIGO 2024, figure 13 (non détaillée ici ; figure graphique non extraite le 2026-11-11) [?].
@@ -104,6 +104,7 @@ eGFR < 60, RAC ≥ 10 mg/g (limite à partir de laquelle le risque monte dans PM
 - PMID 20483451 — Matsushita K et al., eGFR and albuminuria with all-cause and cardiovascular mortality in general population cohorts. *Lancet* 2010. doi:10.1016/S0140-6736(10)60674-5
 - PMID 26028594 — Matsushita K et al., eGFR and albuminuria for prediction of cardiovascular outcomes (IPD meta-analysis). *Lancet Diabetes Endocrinol* 2015. doi:10.1016/S2213-8587(15)00040-6
 - PMID 37787795 — CKD Prognosis Consortium, eGFR, albuminuria and adverse outcomes: IPD meta-analysis. *JAMA* 2023. doi:10.1001/jama.2023.17002
+- PMID 26044506 — Adeli K et al., Biochemical marker reference values across pediatric, adult, and geriatric ages (CHMS-CALIPER). *Clin Chem* 2015. doi:10.1373/clinchem.2015.240515
 - PMID 24004120 — Shlipak MG et al., Cystatin C versus creatinine in determining risk based on kidney function. *N Engl J Med* 2013. doi:10.1056/NEJMoa1214234
 - PMID 22762315 — Inker LA et al., Estimating GFR from serum creatinine and cystatin C. *N Engl J Med* 2012. doi:10.1056/NEJMoa1114248
 - PMID 34554658 — Inker LA et al., New creatinine- and cystatin C-based equations to estimate GFR without race. *N Engl J Med* 2021. doi:10.1056/NEJMoa2102953
