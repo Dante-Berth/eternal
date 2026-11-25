@@ -5,7 +5,7 @@ famille: medicament
 cibles: [cheveux]
 preuve_globale: A
 statut_fr: hors_amm
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-25
 sources_verifiees: partielle
 ---
 # Dutastéride
@@ -56,7 +56,7 @@ AMA : le dutastéride ne figure pas dans le texte de la liste AMA 2026 (texte du
 - Femmes, enfants, adolescents : éviter tout contact avec des capsules endommagées (passage cutané ; risque pour un fœtus masculin) (RCP).
 - Demi-vie longue (3 à 5 semaines) : imprégnation et effets prolongés après l'arrêt (RCP).
 - Contre-indications : insuffisance hépatique sévère ; allergie au soja ou à l'arachide (excipient) (RCP).
-- Interactions : ne pas associer à un autre inhibiteur de la 5α-réductase (RCP finastéride 1 mg). Section interactions du RCP Avodart non relue en détail dans cette session [?].
+- Interactions : ne pas associer à un autre inhibiteur de la 5α-réductase (RCP finastéride 1 mg). RCP Avodart (ANSM, consulté le 2026-11-25, rubrique 4.5) : métabolisme par CYP3A4 et CYP3A5 ; les concentrations sont 1,6 à 1,8 fois plus élevées avec vérapamil ou diltiazem (chez un petit nombre de patients) ; les inhibiteurs puissants du CYP3A4 (ritonavir, indinavir, néfazodone, itraconazole, kétoconazole oral) peuvent les augmenter au long cours, sans étude d'interaction faite avec ces molécules. Le RCP signale aussi la baisse des PSA pendant le traitement.
 
 ## Produits notables
 Pas de fiche produit : médicament sur ordonnance et hors AMM pour les cheveux. Ce qu'un médecin peut évaluer : intérêt après échec ou réponse insuffisante au finastéride, projet parental, antécédents psychiatriques, PSA de référence. Alternatives autorisées à meilleure base réglementaire : [finastéride](finasteride.md) 1 mg oral ou spray, [minoxidil](minoxidil.md).
