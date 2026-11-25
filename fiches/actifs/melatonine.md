@@ -5,7 +5,7 @@ famille: complement
 cibles: [cerveau, sante-mentale, cheveux]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-11
+derniere_maj: 2026-11-25
 sources_verifiees: partielle
 ---
 # Mélatonine
@@ -17,7 +17,7 @@ sources_verifiees: partielle
 - **Indications hors sommeil les plus solides** : délire en réanimation (RR 0,72, faible certitude) [A] (PMID 40662882), délire postopératoire chez les 60 ans et plus [A] (PMID 41690769), prévention de la migraine (−1,5 jour de céphalée par mois, moins efficace que l'amitriptyline) [A] (PMID 41627537).
 - **« Anti-âge »** : aucune donnée humaine de longévité [?].
 - **Le piège** : le contenu réel des compléments va de −83 % à +478 % de l'étiquette (PMID 27855744). L'ANSES déconseille les compléments aux femmes enceintes, aux enfants et en cas de maladie auto-immune (ANSES, 2018).
-- **Doses élevées (≥ 5-10 mg)** : aucune donnée trouvée montrant un gain de sommeil au-delà de la zone 2-4 mg [?]. La sécurité à court terme est plutôt bonne, mais les essais à ≥ 10 mg rapportent mal les effets indésirables (37 % n'en parlent pas) et les effets augmentent légèrement (RR 1,40) [A, faible certitude] (PMID 34923676). Un signal hépatique existe à 300 mg/j sur 4 patients [B, très faible certitude] (PMID 42856919). Chez l'enfant, la sécurité à long terme n'est pas établie [A, faible certitude] (PMID 37483551).
+- **Doses élevées (≥ 5-10 mg)** : la méta-analyse dose-réponse place le pic d'efficacité à 4 mg/j (PMID 38888087) [A] ; aucune donnée trouvée au-delà [?]. La sécurité à court terme est plutôt bonne, mais les essais à ≥ 10 mg rapportent mal les effets indésirables (37 % n'en parlent pas) et les effets augmentent légèrement (RR 1,40) [A, faible certitude] (PMID 34923676). Un signal hépatique existe à 300 mg/j sur 4 patients [B, très faible certitude] (PMID 42856919). Chez l'enfant, la sécurité à long terme n'est pas établie [A, faible certitude] (PMID 37483551).
 - **Gummies du commerce (États-Unis)** : 88 % des 25 produits analysés étaient mal dosés, de 74 % à 347 % de l'étiquette (PMID 37097362) ; teneur de 0 % à 667 % sur 110 produits « enfants » (PMID 39482109). Pas d'étude française trouvée (recherche PubMed « melatonin content food supplements Europe analysis labelled amount », 0 résultat, 2026-11-11) [?].
 
 ## Mécanisme
@@ -88,7 +88,7 @@ Solution appliquée sur le cuir chevelu, pas la voie orale : la dose et l'object
 Ce qui suit décrit des données d'étude, pas une dose à prendre. Les « doses élevées » des essais (≥ 10 mg dans la revue de sécurité) sont 5 fois la dose du médicament adulte (2 mg) et souvent plus que les gummies vendues à l'étranger.
 
 ### Efficacité : plus de dose donne-t-il plus d'effet ?
-- **Insomnie de l'adulte** : l'effet sur l'endormissement culmine vers 4 mg/j (PMID 38888087). Aucun essai comparant directement ≥ 10 mg à 2 mg trouvé dans PubMed, et aucun gain démontré au-delà de la zone 2-4 mg chez l'adulte insomniaque [?]. Chez des patients Alzheimer avec troubles du sommeil, jusqu'à 10 mg : peu ou pas d'effet probable sur le sommeil nocturne, à 8-10 semaines (Cochrane 2020, 5 essais sur la mélatonine, certitude faible ; PMID 33189083) [A, faible certitude].
+- **Insomnie de l'adulte** : l'effet sur l'endormissement culmine vers 4 mg/j (PMID 38888087). Aucun essai comparant directement ≥ 10 mg à 2 mg trouvé dans PubMed, et la courbe dose-réponse de 26 essais (1 689 observations) culmine à 4 mg/j sans gain démontré au-delà dans cette analyse [A] ; aucune étude d'insomnie adulte à plus de 4 mg/j trouvée [?]. Chez des patients Alzheimer avec troubles du sommeil, jusqu'à 10 mg : peu ou pas d'effet probable sur le sommeil nocturne, à 8-10 semaines (Cochrane 2020, 5 essais sur la mélatonine, certitude faible ; PMID 33189083) [A, faible certitude].
 - **Enfants (6-12 ans, insomnie d'endormissement)** : ECR de 1 semaine, n=72, 0,05, 0,1 ou 0,15 mg/kg contre placebo : endormissement avancé d'environ 1 h et latence réduite de 35 min, **sans différence d'effet entre les trois doses** ; l'heure de prise comptait davantage [B, ECR court] (PMID 20668840).
 - **Pharmacocinétique** : chez 27 personnes âgées insomniaques, 4 mg (25 % libération immédiate, 75 % prolongée) donne un pic de 3 999 ± 700 pg/mL contre 405 ± 93 pg/mL avec 0,4 mg, tous deux bien au-dessus des taux physiologiques de cet âge ; au-delà de 50 pg/mL pendant environ 10 h avec 4 mg, donc au-delà de la nuit [B, essai n=27] (PMID 22348451). Une revue conseille la dose la plus faible possible en libération immédiate chez les 55 ans et plus, pour éviter des taux supraphysiologiques prolongés [B, revue systématique] (PMID 24802882).
 - **Exception possible, hors sommeil** : délire postopératoire, 16 ECR, 1 981 patients : RR 0,41 dans le sous-groupe « forte dose » de mélatonine, aucun bénéfice dans le sous-groupe « faible dose » et avec le ramelteon ; analyse en sous-groupes, doses non précisées dans le résumé [A, sous-groupe] (PMID 38735057). Un effet dose est donc plausible dans cette indication, mais la méta-analyse en réseau plus large (PMID 41690769) reste la référence.
