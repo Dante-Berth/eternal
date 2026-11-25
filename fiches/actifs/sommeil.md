@@ -5,7 +5,7 @@ famille: comportement
 cibles: [cerveau, sante-mentale, coeur-metabolisme]
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-11-04
+derniere_maj: 2026-11-25
 sources_verifiees: partielle
 ---
 # Sommeil
@@ -30,7 +30,7 @@ Non revérifié (clairance glymphatique, hormones, inflammation) : non affirmé 
 - Sommeil et MCI/Alzheimer : [B] NMA comparant des groupes à différents stades, sans intervention (PMID 41985272). Les auteurs suggèrent que cibler le sommeil « pourrait » ralentir la progression : hypothèse non testée ici [?].
 - Dormir ≥ 8 h/nuit est associé à plus de MCI dans une cohorte rurale chinoise : pas une raison de dormir moins, la causalité inverse est plausible [B] (PMID 41428471).
 - Manque de sommeil : la caféine compense en partie (vigilance SMD 0,73 vs placebo) [A] (PMID 42761483).
-- Sommeil comme facteur de risque : parmi 104 facteurs modifiables d'une méta-analyse de 243 études prospectives et 153 ECR sur la prévention d'Alzheimer, le sommeil figure dans les facteurs de niveau B, preuve plus faible (PMID 32690803) [B, observationnel]. Interventions sur le sommeil et incidence de la démence : [?] non trouvées.
+- Sommeil comme facteur de risque : parmi 104 facteurs modifiables d'une méta-analyse de 243 études prospectives et 153 ECR sur la prévention d'Alzheimer, le sommeil figure dans les facteurs de niveau B, preuve plus faible (PMID 32690803) [B, observationnel]. Interventions sur le sommeil et incidence de la démence : aucun essai randomisé avec ce critère trouvé (recherche PubMed du 2026-11-25) ; seuls des protocoles en cours (PMID 43060647, multidomaine, n=120 prévu) et un essai pilote croisé de couverture lestée chez 14 résidents avec troubles du comportement liés à la démence, sans effet statistique sur le sommeil, avec moins de chutes signalées (PMID 42679410) [B, pilote n=14]. [?]
 
 Voir [déclin cognitif](../conditions/declin-cognitif-et-neurodegenerescence.md).
 
@@ -104,6 +104,8 @@ Voir aussi : [Sommeil profond (N3) : leviers et preuves](sommeil-profond.md) · 
 À voir aussi : [Stress chronique et cortisol](../conditions/stress-chronique-et-cortisol.md) · [Anxiété](../conditions/anxiete.md) · [Dépression](../conditions/depression.md).
 
 ## Sources
+- PMID 42679410 — Dawson S et al., *Geriatr Nurs* 2026 (couverture lestée, essai croisé pilote, démence). doi:10.1016/j.gerinurse.2026.104269
+- PMID 43060647 — Shan J et al., *Front Aging Neurosci* 2026 (protocole LIFECODES, essai randomisé en cours). doi:10.3389/fnagi.2026.1837717
 - PMID 33352457 — Silva AC et al., *Sleep Med* 2021 (extension de sommeil chez les athlètes, revue systématique). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 41830655 — Huang YB et al., *Behav Res Ther* 2026 (dose de TCC-I numérique, méta-analyse en réseau). Titre et auteurs vérifiés le 2026-11-20. doi:10.1016/j.brat.2026.105017
 - PMID 32690803 — Yu JT et al., *J Neurol Neurosurg Psychiatry* 2020. doi:10.1136/jnnp-2019-321913
