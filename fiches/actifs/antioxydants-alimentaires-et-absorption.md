@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: A
 statut_fr: aliment
-derniere_maj: 2026-10-08
+derniere_maj: 2026-11-25
 sources_verifiees: partielle
 ---
 # Antioxydants alimentaires : lesquels, et ce qu'on en absorbe
@@ -41,7 +41,10 @@ Non évalué pour les produits « super-antioxydants » du commerce [?]. Les ess
 | Thé vert | Pic plasmatique à 1,6–2,3 h, quasi disparu à 8 h ; excrétion urinaire de 28,5 % de l'(épi)catéchine ingérée (PMID 24172307) | [B, revue] |
 | Polyphénols en général | Faible biodisponibilité orale, forte variabilité entre individus ; les valeurs in vitro peuvent induire en erreur (PMID 29405736) | [B, revue] |
 
-Autres points couramment avancés (lait dans le thé, poivre noir et curcumine, graisse pour les vitamines liposolubles, cuisson et vitamine C) : non vérifiés dans cette session [?].
+Autres points couramment avancés :
+- **Graisse et caroténoïdes** : chez 16 hommes, une salade crue avec 3 œufs entiers (apport lipidique de 18 g) a multiplié par 8 l'absorption des caroténoïdes par rapport à la même salade sans œuf (aire sous la courbe dans les lipoprotéines riches en triglycérides : 125,7 contre 14,9 nmol/L·10 h) [B, essai croisé n=16] (PMID 26016861). À l'inverse, un repas laitier riche en graisse (18 g) n'a pas fait monter le bêta-carotène plasmatique chez 7 sujets : biodisponibilité faible, bio-accessibilité six fois plus basse qu'avec de l'huile d'olive, métabolisme par BCMO1 probable [B, essai croisé n=7] (PMID 38753174). La graisse aide donc, mais la matrice alimentaire compte.
+- **Poivre noir (pipérine) et curcumine** : un essai croisé randomisé de 14 volontaires compare un extrait de curcuma à 1 % de pipérine à un autre à 10 % : l'extrait testé est plus biodisponible que le mélange à 1 % (Cmax 647,97 contre 10,94 ng/mL), et seul un mélange à 10 % de pipérine égale ses valeurs [B, ECR unique n=14] (PMID 41426786). Les auteurs sont rattachés au fabricant de l'extrait, à prendre avec prudence. Une revue 2026 conclut à une preuve insuffisante pour la pipérine seule en tant qu'agent thérapeutique (PMID 42800936) [D, revue].
+- **Lait dans le thé, cuisson et vitamine C** : non recherchés dans cette session [?].
 
 ## Formes disponibles et statut
 Aliments : libres. Gélules d'antioxydants : compléments alimentaires, évaluation du risque par l'ANSES (non consultée ici) [?].
@@ -67,5 +70,9 @@ Voir aussi : [baies et anthocyanes](baies-myrtilles-et-anthocyanes.md) · [cruci
 - PMID 31138872 — Honda et al., Sci Rep 2019 (in vitro ; coauteurs de Kagome).
 - PMID 33920623 — Vitucci et al., Nutrients 2021 (pilote).
 - PMID 34959933 — Dreher, Cheng, Ford, Nutrients 2021 (revue, liens avec l'Avocado Nutrition Center).
+- PMID 26016861 — Kim JE et al., *Am J Clin Nutr* 2015 (œufs et caroténoïdes, salade). doi:10.3945/ajcn.115.111062
+- PMID 38753174 — Kruger J et al., *Eur J Nutr* 2024 (bêta-carotène, repas laitier gras). doi:10.1007/s00394-024-03423-w
+- PMID 41426786 — Malhotra VK et al., *Cureus* 2025 (biodisponibilité curcuma et pipérine). doi:10.7759/cureus.97127
+- PMID 42800936 — Syailatussuraya MS et al., *Drug Des Devel Ther* 2026 (revue pipérine). doi:10.2147/DDDT.S639169
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
