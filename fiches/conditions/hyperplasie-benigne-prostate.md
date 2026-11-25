@@ -4,7 +4,7 @@ type: condition
 cibles: [hormones-sexualite, prevention]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-25
 sources_verifiees: partielle
 ---
 # Hyperplasie bénigne de la prostate (HBP) et troubles urinaires
@@ -109,9 +109,9 @@ Pas de protocole de dosage ici : la prescription et la posologie relèvent du m�
 - PMID 21168223 — Chatziralli et al., Ophthalmology 2011 (IFIS et alpha-bloquants) ; relu contre le résumé.
 - PMID 33415211 — Zhang et al., SAGE Open Nurs 2018 (revue sur les SBAU, mode de vie) ; relu contre le résumé.
 - PMID 26630349 — Imamura et al., Cochrane 2015 (mode de vie et incontinence, hors sujet) ; relu contre le résumé.
-- PMID 17196507 — repris de la fiche finastéride (PSA sous 1 mg), non relu de nouveau ici.
+- PMID 17196507 — D'Amico AV, Roehrborn CG, *Lancet Oncol* 2007 (finastéride 1 mg, PSA, ECR n=355). Titre, auteurs et chiffres (baisse médiane de PSA 40 % à 40-49 ans, 50 % à 50-60 ans) vérifiés dans le résumé PubMed le 2026-11-25.
 - BDPM, fichiers de téléchargement (CIS_bdpm, CIS_COMPO_bdpm, CIS_CPD_bdpm), https://base-donnees-publique.medicaments.gouv.fr/telechargement — consulté le 2026-11-06 (comptage des spécialités par substance, liste I).
 - EMA, EPAR Cialis ; BDPM Avodart, Permixon : repris des fiches tadalafil, dutastéride, serenoa, aux dates indiquées.
-- Non relus : RCP des alpha-bloquants, recommandations AFU/EAU/HAS, AMA ; PMID 17196507 repris sans relecture.
+- Non relus : RCP des alpha-bloquants, recommandations AFU/EAU/HAS, AMA. PMID 17196507 relu (voir Sources).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
