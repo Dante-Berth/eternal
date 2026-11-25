@@ -44,7 +44,8 @@ Non évalué pour les produits « super-antioxydants » du commerce [?]. Les ess
 Autres points couramment avancés :
 - **Graisse et caroténoïdes** : chez 16 hommes, une salade crue avec 3 œufs entiers (apport lipidique de 18 g) a multiplié par 8 l'absorption des caroténoïdes par rapport à la même salade sans œuf (aire sous la courbe dans les lipoprotéines riches en triglycérides : 125,7 contre 14,9 nmol/L·10 h) [B, essai croisé n=16] (PMID 26016861). À l'inverse, un repas laitier riche en graisse (18 g) n'a pas fait monter le bêta-carotène plasmatique chez 7 sujets : biodisponibilité faible, bio-accessibilité six fois plus basse qu'avec de l'huile d'olive, métabolisme par BCMO1 probable [B, essai croisé n=7] (PMID 38753174). La graisse aide donc, mais la matrice alimentaire compte.
 - **Poivre noir (pipérine) et curcumine** : un essai croisé randomisé de 14 volontaires compare un extrait de curcuma à 1 % de pipérine à un autre à 10 % : l'extrait testé est plus biodisponible que le mélange à 1 % (Cmax 647,97 contre 10,94 ng/mL), et seul un mélange à 10 % de pipérine égale ses valeurs [B, ECR unique n=14] (PMID 41426786). Les auteurs sont rattachés au fabricant de l'extrait, à prendre avec prudence. Une revue 2026 conclut à une preuve insuffisante pour la pipérine seule en tant qu'agent thérapeutique (PMID 42800936) [D, revue].
-- **Lait dans le thé, cuisson et vitamine C** : non recherchés dans cette session [?].
+- **Lait dans le thé** : aucun essai humain trouvé (recherche PubMed du 2026-11-25). Les données sont in vitro : les protéines du lait fixent l'EGCG du thé et modifient son transfert à travers des cellules intestinales (Caco-2) ; un vecteur à base de ferritine libère moins d'EGCG en présence de lait [D] (PMID 26328543, PMID 28693994). Ces résultats ne mesurent pas l'effet sur l'absorption chez l'humain [?].
+- **Cuisson et vitamine C** : une revue narrative sur le régime neutropénique décrit une perte de vitamine C à l'ébullition des légumes, sans chiffre dans le résumé [B, revue narrative] (PMID 38042024). Une étude in vitro sur le brocoli cuit puis digéré (sans humains) montre une vitamine C plus basse après digestion qu'à cru [D] (PMID 41272185). Le sous-vide conserve davantage de vitamine C selon une revue 2026 (PMID 41596805) [B, revue narrative]. Pas d'essai humain chiffré trouvé [?].
 
 ## Formes disponibles et statut
 Aliments : libres. Gélules d'antioxydants : compléments alimentaires, évaluation du risque par l'ANSES (non consultée ici) [?].
@@ -74,5 +75,10 @@ Voir aussi : [baies et anthocyanes](baies-myrtilles-et-anthocyanes.md) · [cruci
 - PMID 38753174 — Kruger J et al., *Eur J Nutr* 2024 (bêta-carotène, repas laitier gras). doi:10.1007/s00394-024-03423-w
 - PMID 41426786 — Malhotra VK et al., *Cureus* 2025 (biodisponibilité curcuma et pipérine). doi:10.7759/cureus.97127
 - PMID 42800936 — Syailatussuraya MS et al., *Drug Des Devel Ther* 2026 (revue pipérine). doi:10.2147/DDDT.S639169
+- PMID 26328543 — Guri A et al., *Food Funct* 2015 (EGCG, protéines du lait, mucus, in vitro). doi:10.1039/c5fo00654f
+- PMID 28693994 — Yang R et al., *Int J Biol Macromol* 2017 (ferritine-chitosane, EGCG, lait, in vitro). doi:10.1016/j.ijbiomac.2017.07.040
+- PMID 38042024 — Karavelioglu B et al., *Nutr Res* 2024 (régime neutropénique, cuisson des légumes, revue). doi:10.1016/j.nutres.2023.11.003
+- PMID 41272185 — Abd Allah MA et al., *Sci Rep* 2025 (brocoli cuit et digestion in vitro). doi:10.1038/s41598-025-26034-9
+- PMID 41596805 — Głuchowski A et al., *Foods* 2026 (sous-vide et légumes, revue). doi:10.3390/foods15020206
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
