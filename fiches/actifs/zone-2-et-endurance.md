@@ -5,7 +5,7 @@ famille: comportement
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: B
 statut_fr: non_applicable
-derniere_maj: 2026-11-24
+derniere_maj: 2026-11-25
 sources_verifiees: partielle
 ---
 # Zone 2 et entraînement d'endurance
@@ -92,8 +92,8 @@ Aucune étude trouvée sur « zone 2 » ou sur la respiration nasale à l'effort
 - **« La zone 2 améliore le cerveau grâce à la biogenèse mitochondriale »** : l'exercice améliore bien la cognition [A] (PMID 40049759), et les mitochondries musculaires augmentent [A] (PMID 39390310), mais le lien entre les deux n'est pas démontré chez l'humain [?].
 - **« Respirer par le nez fait baisser le cortisol à l'effort »** : aucune étude trouvée [?]. Le nez sert surtout de repère d'intensité.
 - **« Zone 2 = 180 moins l'âge » (ou 220 moins l'âge)** : formules approximatives. La régression de 351 études (18 712 sujets) donne FC max = 208 − 0,7 × âge, indépendante du sexe et du niveau d'activité, et montre que « 220 − âge » sous-estime la FC max des personnes âgées (PMID 11153730) [A]. Sur 4 796 adultes testés à l'effort maximal, la formule 209,3 − 0,72 × âge est juste en moyenne mais l'erreur individuelle est grande (erreur-type 11,35 bpm, limites d'accord d'environ ±25 bpm) : les auteurs déconseillent de s'en servir pour juger l'effort (PMID 26920596) [B]. La zone 2 dépend en outre de la méthode et le seuil individuel varie (PMID 41302017, animal). Un test lactate ou ventilatoire donne la valeur réelle.
-- **« Lactate zone 2 entre 1,7 et 2 mmol/L »** : valeur non vérifiée dans mes sources [?].
-- **Montres connectées et FC max** : la précision des estimations n'a pas été vérifiée ici [?].
+- **« Lactate zone 2 entre 1,7 et 2 mmol/L »** : la littérature sur coureurs et rameurs d'élite place la zone 2 entre les seuils LT1 et LT2, soit environ 2 à 4 mmol/L, et non sous 2 mmol/L (revues systématiques, PMID 35418513 et 40185480) [B, revues]. La borne 1,7 n'est sourcée nulle part ; définition variable selon les auteurs.
+- **Montres connectées et FC max** : recherche PubMed du 2026-11-25 (« wearable heart rate maximum estimation accuracy ») : aucune étude de précision de la FC max estimée par montre parmi les 5 premiers résultats, qui portent sur d'autres sujets [?].
 
 ## Sécurité, contre-indications
 - Risque faible en intensité modérée chez l'adulte sain, mais la littérature cardiologique signale, pour les fortes charges d'endurance et les intensités vigoureuses, un risque de fibrillation auriculaire et de calcifications coronaires (relation en U ou J inversé) [B, déclaration de société savante] (PMID 32100573).
@@ -108,6 +108,8 @@ Voir aussi : [mitochondries et vieillissement](../conditions/mitochondries.md).
 ## Sources
 - PMID 11153730 — Tanaka H et al., *J Am Coll Cardiol* 2001. doi:10.1016/s0735-1097(00)01054-8
 - PMID 26920596 — Arena R et al., *Am Heart J* 2016. doi:10.1016/j.ahj.2015.12.006
+- PMID 35418513 — Casado A et al., *Int J Sports Physiol Perform* 2022 (revue systématique, coureurs d'élite ; zone 2 entre LT1 et LT2, 2 à 4 mmol/L). doi:10.1123/ijspp.2021-0435
+- PMID 40185480 — Zhong Y et al., *Int J Sports Physiol Perform* 2025 (revue systématique, rameurs d'élite ; mêmes bornes lactate). doi:10.1123/ijspp.2024-0433
 Résumés lus via PubMed MCP. Les chiffres sont ceux des résumés.
 - PMID 39390310 : Mølmen KS et al. Exercise Training on Mitochondrial and Capillary Growth in Human Skeletal Muscle, méta-régression.
 - PMID 19454641 : Kodama S et al. Cardiorespiratory fitness as a quantitative predictor of all-cause mortality (JAMA 2009).
