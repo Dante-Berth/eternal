@@ -4,7 +4,7 @@ type: condition
 cibles: [hormones-sexualite]
 preuve_globale: A
 statut_fr: mixte
-derniere_maj: 2026-10-08
+derniere_maj: 2026-11-25
 sources_verifiees: partielle
 ---
 # Dysfonction érectile
@@ -26,7 +26,7 @@ Non extraits dans cette session [?]. Les PDE5i bloquent la dégradation du GMPc 
 | [Tadalafil](../actifs/tadalafil.md) | PDE5i, demi-vie longue | [A] OR 7,13 (20 mg), 3,14 (10 mg) ; le moins d'effets indésirables des 4 | médicament sur ordonnance (liste I, BDPM ; Cialis non remboursé d'après la BDPM) | non relevé |
 | Vardénafil | PDE5i | [A] OR 7,78 (10 mg) ; le plus d'effets indésirables | médicament sur ordonnance (liste I, BDPM) | non relevé |
 | Avanafil | PDE5i | [A] OR 3,42 (200 mg), 1,75 (100 mg) | médicament sur ordonnance (Spedra, liste I, BDPM) | non relevé |
-| Alprostadil intra-urétral, vacuum, ondes de choc | autres | [A, faible certitude] seulement associés au tadalafil après prostatectomie | alprostadil intracaverneux (Edex, Caverject) : liste I, remboursé 30 % ; crème Vitaros : prescription, remboursée 15 % (BDPM) ; vacuum et ondes de choc : non vérifié | non relevé |
+| Alprostadil intra-urétral, vacuum, ondes de choc | autres | [A, faible certitude] seulement associés au tadalafil après prostatectomie | alprostadil intracaverneux (Edex, Caverject) : liste I, remboursé 30 % ; crème Vitaros : prescription, remboursée 15 % (BDPM) ; vacuum : méta-analyse de 18 études (1 065 patients) sur ED réfractaire, efficacité agrégée 0,80 (IC 95 % 0,76 à 0,84), hématome pénien 24 % (PMID 40542251) [B, méta-analyse de séries et d'essais non randomisés, pas de comparateur chiffré dans le résumé] ; ondes de choc à faible intensité : 4 essais contrôlés par placebo (226 patients), effet à court terme Hedges' g 0,91 (IC 95 % 0,61 à 1,21), qualité modérée, bénéfice non démontré au-delà du court terme dans l'analyse post-prostatectomie (PMID 42994177 ; PMID 42397517, 5 ECR, 297 patients) [A] | non relevé |
 | Mode de vie (exercice, poids, tabac, alcool) | vasculaire | [?] non recherché | libre | 0 € |
 
 ## Protocoles : débutant / intermédiaire / avancé
@@ -56,5 +56,8 @@ Voir aussi : [Tabac et alcool](tabac-et-alcool.md).
 - ANSM, vente de médicaments sur Internet : https://ansm.sante.fr/actualites/vente-de-medicament-sur-internet-hors-du-circuit-legal-attention-aux-falsifications — consulté le 2026-10-08.
 - EMA, RCP Cialis : https://www.ema.europa.eu/en/documents/product-information/cialis-epar-product-information_en.pdf — consulté le 2026-10-08.
 - Non vérifiés : RCP du sildénafil, vardénafil, avanafil ; statut AMA.
+- PMID 40542251 — Zhang F et al., *Int J Impot Res* 2026 (vacuum, ED réfractaire, méta-analyse). doi:10.1038/s41443-025-01102-w
+- PMID 42994177 — Sánchez-Sierra A et al., *Eur J Obstet Gynecol Reprod Biol* 2026 (ondes de choc à faible intensité, ECR contrôlés par placebo). doi:10.1016/j.ejogrb.2026.115516
+- PMID 42397517 — Zhou Z et al., *Int Urol Nephrol* 2026 (ondes de choc après prostatectomie, 5 ECR). doi:10.1007/s11255-026-05248-4
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
