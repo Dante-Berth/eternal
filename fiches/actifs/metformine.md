@@ -5,7 +5,7 @@ famille: medicament
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: C
 statut_fr: hors_amm
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-25
 sources_verifiees: partielle
 ---
 # Metformine (usage longévité)
@@ -41,8 +41,9 @@ Dans MASTERS, la dose était celle d'un traitement antidiabétique, sous surveil
 - Vente en ligne « sans ordonnance » : circuit illégitime, risque de qualité et de contrefaçon.
 
 ## Sécurité, interactions, incompatibilités
-- Effets indésirables connus du médicament (troubles digestifs, carence en vitamine B12 à long terme, acidose lactique rare) et contre-indications rénales : à confirmer dans le RCP/BDPM, non vérifié ici.
-- Interaction : produits de contraste iodés, alcool excessif, insuffisance rénale ou hépatique : non vérifié ici.
+- Effets indésirables (RCP GLUCOPHAGE 1000 mg, ANSM, mise à jour 10/02/2026, consulté le 2026-11-25) : troubles digestifs très fréquents ; carence en vitamine B12 fréquente ; acidose lactique très rare (rubrique 4.8).
+- Contre-indications (même RCP, rubrique 4.3) : insuffisance rénale sévère, acidose métabolique aiguë, précoma diabétique, déshydratation ou infection grave, insuffisance cardiaque en décompensation, insuffisance hépatocellulaire, alcoolisme aigu ou chronique.
+- Interactions (même RCP, rubrique 4.5) : alcool aigu (risque d'acidose lactique) et produits de contraste iodés (arrêt au moment de l'examen, reprise après 48 h si fonction rénale stable). Précaution : AINS, IEC, ARA II, diurétiques de l'anse, corticoïdes, avec surveillance rénale.
 - Chez le sujet sain, le rapport bénéfice/risque n'est pas établi [?].
 - Effet attendu sur l'entraînement : atténuation de l'hypertrophie et de la progression du VO2 pic (voir ci-dessus).
 
@@ -65,6 +66,7 @@ Voir aussi : [Glycémie et prédiabète](../conditions/glycemie-et-prediabete.md
 - PMID 42051241 — Etayo-Urtasun P et al., *EClinicalMedicine* 2026. doi:10.1016/j.eclinm.2026.103915
 - PMID 36281624 — Parish AJ, Swindell WR, *Aging Cell* 2022. doi:10.1111/acel.13733
 - PMID 42579881 — Manneh J et al., *Aging (Albany NY)*, revue narrative.
+- RCP GLUCOPHAGE 1000 mg, comprimé pelliculé sécable (ANSM, base de données publique des médicaments, mis à jour le 10/02/2026, consulté le 2026-11-25) : rubriques 4.3, 4.5 et 4.8.
 - Statut réglementaire : 71 spécialités commercialisées contenant de la metformine dans la BDPM, en liste I (GLUCOPHAGE 1000 mg remboursé à 65 %) ; ANSM non consultée ; AMA : voir plus haut (BDPM, fichiers CIS, CIS_COMPO, CIS_CPD et CIS_CIP, téléchargés le 2026-11-17).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
