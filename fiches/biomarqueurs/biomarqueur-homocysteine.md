@@ -6,7 +6,7 @@ mesure: sang
 marqueurs: [homocysteine]
 preuve_globale: A
 statut_fr: acte_medical
-derniere_maj: 2026-11-02
+derniere_maj: 2026-11-25
 sources_verifiees: partielle
 ---
 # Biomarqueur : homocystéine
@@ -22,11 +22,11 @@ Fiche « examen ». Statut B12/folates, formes de vitamines et supplémentation 
 
 ## Mécanisme et ce que mesure l'examen
 - Acide aminé soufré intermédiaire du métabolisme de la méthionine ; remis en méthionine grâce à la B12 et aux folates, ou orienté vers la cystéine (vitamine B6). Un déficit en B12/folates fait monter l'homocystéine (voir la [fiche B12/folates](../actifs/vitamine-b12-et-folates.md), qui cite l'avis EFSA PMID 42109795).
-- Unité : µmol/L. Seuil de « hyperhomocystéinémie », valeurs de référence par méthode et âge, effet du jeûne et du délai de centrifugation du prélèvement : non vérifiés ici [?].
+- Unité : µmol/L. Intervalle de référence chez l'adulte sain : 5,6 à 18,4 µmol/L chez 404 adultes de 18 à 65 ans, avec des intervalles par tranche d'âge (PMID 40134062, *Asia Pac J Clin Nutr* 2025) [B, étude transversale, population turque]. Seuil de « hyperhomocystéinémie » (au-delà de quelle valeur) et effet du jeûne ou du délai de centrifugation : non retrouvés dans PubMed (recherche du 2026-11-25) [?].
 - Rare maladie héréditaire (homocystinurie) : hors périmètre ; les recommandations sur le déficit en cystathionine bêta-synthase (homocystinurie classique) décrivent une forme sévère de l'enfant (ectopie du cristallin, difficultés d'apprentissage, anomalies osseuses) et une forme légère de l'adulte révélée par des thromboses, avec un objectif d'homocystéine totale < 100 µmol/L (la qualité des preuves est jugée faible) [B, recommandations d'experts] (PMID 27778219).
 
 ## Valeurs, unités et seuils (avec la source de chaque seuil)
-Unité usuelle : µmol/L. Aucun seuil d'hyperhomocystéinémie ni valeur de référence n'a pu être lu dans un résumé vérifié ce jour ; la seule valeur chiffrée lue est un écart (pas un seuil).
+Unité usuelle : µmol/L. Une valeur de référence est lue dans un résumé vérifié (adulte sain 18-65 ans, 5,6 à 18,4 µmol/L, PMID 40134062) ; aucun seuil d'hyperhomocystéinémie n'a été lu.
 
 | Marqueur | Unité | Borne | Signification | Population | Source |
 |---|---|---|---|---|---|
@@ -80,5 +80,6 @@ Fiches « examen » liées : [B12 et folates](biomarqueur-vitamine-b12-folates.m
 - PMID 20937919 — Clarke R et al., Effects of lowering homocysteine levels with B vitamins on CVD, cancer and mortality: 8 randomized trials, 37,485 individuals. *Arch Intern Med* 2010 (résumé relu).
 - PMID 42109795 — avis EFSA 2015 sur la B12, cité dans la [fiche B12/folates](../actifs/vitamine-b12-et-folates.md) (non relu ici).
 - PMID 27778219 — Morris AA et al., *J Inherit Metab Dis* 2017 (recommandations, déficit en cystathionine bêta-synthase). doi:10.1007/s10545-016-9979-0
+- PMID 40134062 — Özdemir S, Demirtaş S, *Asia Pac J Clin Nutr* 2025 (intervalles de référence B12, homocystéine, holoTC, MMA chez 404 adultes). doi:10.6133/apjcn.202504_34(2).0010
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
