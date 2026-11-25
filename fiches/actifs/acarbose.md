@@ -5,7 +5,7 @@ famille: medicament
 cibles: [coeur-metabolisme, longevite]
 preuve_globale: B
 statut_fr: hors_amm
-derniere_maj: 2026-11-17
+derniere_maj: 2026-11-25
 sources_verifiees: partielle
 ---
 # Acarbose (usage longévité)
@@ -46,7 +46,7 @@ STOP-NIDDM : 100 mg trois fois par jour, titré progressivement, chez des patien
 
 ## Sécurité, interactions, incompatibilités
 - Effets digestifs très fréquents et dose-dépendants (flatulences, diarrhée, douleurs abdominales), liés au mécanisme (glucides non digérés fermentés dans le côlon) : dans STOP-NIDDM, 24 % des patients ont arrêté l'essai prématurément, avec davantage d'arrêts dans le groupe acarbose (211/714) que placebo (130/715) (PMID 12876091). Détail symptôme par symptôme non relu ici [?].
-- Risque d'hypoglycémie en association avec l'insuline ou les sulfonylurées : à confirmer dans le RCP/BDPM, non vérifié ici [?].
+- Risque d'hypoglycémie en association avec l'insuline, les sulfonylurées ou la metformine : le RCP de GLUCOR (ANSM, consulté le 2026-11-25, rubrique 4.5) précise que l'acarbose seul « n'induit pas lui-même d'hypoglycémie », mais qu'en association la glycémie peut baisser jusqu'à l'hypoglycémie et que la posologie des médicaments associés peut devoir être ajustée. Des cas isolés de choc hypoglycémique sont rapportés. En cas d'hypoglycémie sévère, le glucose (et non le saccharose) est à utiliser, car la transformation du saccharose est ralentie pendant le traitement.
 - Contre-indications hépatiques, digestives inflammatoires chroniques, insuffisance rénale sévère : non vérifié ici [?].
 - Grossesse, allaitement : non vérifié ici [?].
 - Chez le sujet sain sans trouble glycémique, le rapport bénéfice/risque à long terme n'est pas établi [?].
