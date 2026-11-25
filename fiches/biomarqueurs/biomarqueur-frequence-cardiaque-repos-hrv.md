@@ -7,7 +7,7 @@ marqueurs: [fc-repos, sdnn, rmssd]
 unite: ""
 preuve_globale: B
 statut_fr: acte_medical
-derniere_maj: 2026-11-24
+derniere_maj: 2026-11-25
 sources_verifiees: partielle
 ---
 # Biomarqueur : fréquence cardiaque de repos et variabilité de la fréquence cardiaque (HRV)
@@ -40,7 +40,7 @@ Conversion : FC (bpm) = 60 000 / RR (ms) ; 1 s = 1 000 ms. Aucune référence de
 | FC de repos | bpm | +10 | mortalité toutes causes RR 1,17 (1,14–1,19) ; cardiovasculaire RR 1,15 (1,11–1,18) ; cancer total RR 1,14 (1,06–1,23) ; relation en J pour la fibrillation atriale (pas d'excès) | adultes | [B, 87 études] (PMID 28552551) |
 | SDNN sur 24 h (Holter) | ms | < 50 | mortalité × 5,3 vs > 100 ms (suivi moyen 31 mois) | patients 11 ± 3 jours après un infarctus | [B, cohorte n=808] (PMID 3812275) |
 | SDNN sur 24 h (Holter) | ms | > 100 | groupe de référence | patients après infarctus | [B] (PMID 3812275) |
-| HRV (SDNN, RMSSD) | ms | valeurs de référence adulte sain | non retrouvées : variations interindividuelles très larges, méthodes hétérogènes | adulte sain | [?] (PMID 20663071) |
+| HRV (SDNN, RMSSD) | ms | valeurs de référence adulte sain | pas de norme unique : SDNN moyen 27 ms chez 417 jeunes hommes japonais (PMID 22738348) contre 48 ± 35 ms chez 840 adultes jeunes nigérians de 15 à 40 ans (PMID 39340793) ; norme de population indienne (n=249, 2026) établie mais différente des valeurs internationales (PMID 42389362) ; pas de plage officielle retrouvée | adulte sain, populations non européennes | [B, études transversales] (PMID 22738348, 39340793, 42389362) ; synthèse de référence : [B] (PMID 20663071) |
 | HRV, patients avec maladie cardiovasculaire | rapport | HRV basse vs haute | décès toutes causes HR 2,27 (1,72–3,00) ; événements cardiovasculaires HR 1,41 (1,16–1,72) ; 28 cohortes, 3 094 sujets | patients cardiovasculaires, suivi ≥ 1 an | [B, méta-analyse de cohortes] (PMID 31558032) |
 
 ## Ce que dit la preuve (valeur prédictive, utilité clinique)
@@ -53,7 +53,7 @@ Conversion : FC (bpm) = 60 000 / RR (ms) ; 1 s = 1 000 ms. Aucune référence de
 | FCR et insuffisance cardiaque à fraction d'éjection préservée | +10 bpm : décès toutes causes HR 1,04 (1,02–1,06), pas d'association en fibrillation atriale | [B, méta-analyse de 6 études] (PMID 29069045) |
 | HRV et pronostic après infarctus | SDNN 24 h < 50 ms vs > 100 ms : risque de décès × 5,3, indépendant de la fraction d'éjection | [B, cohorte n=808] (PMID 3812275) |
 | HRV et pronostic dans les maladies cardiovasculaires | HR 2,27 de décès pour la HRV la plus basse | [B, méta-analyse de 28 cohortes] (PMID 31558032) |
-| HRV chez le sujet sain, utilité de suivi individuel | pas de norme ; pas d'étude de suivi d'une montre retrouvée [?] ; concordance montre vs ECG mesurée seulement chez des patients (voir Montres ci-dessous) | [?] |
+| HRV chez le sujet sain, utilité de suivi individuel | reproductibilité jour à jour modérée : coefficient intraclasse ≈ 0,5 à 0,6 pour la plupart des indices, chez de jeunes hommes japonais (PMID 22738348) ; suivi quotidien de 14 jours par ceinture Polar H10 (41 adultes) : RMSSD plus haut associé à un meilleur sommeil, moins de fatigue et moins de stress, effets modestes (PMID 40732543) ; pas d'étude de suivi d'une montre retrouvée [?] | [B, transversale ; B, observationnelle n=41] |
 
 Limites : tous ces résultats viennent de cohortes. La FCR reflète le tonus autonome, la condition physique, la forme physique (voir [VO2max](vo2max-et-aptitude-cardio-respiratoire.md)), l'état inflammatoire et la maladie sous-jacente : le sens de la causalité n'est pas établi.
 
@@ -86,7 +86,7 @@ Limites : tous ces résultats viennent de cohortes. La FCR reflète le tonus aut
 - Interpréter la HRV mesurée en mouvement ou pendant l'effort avec une montre optique : l'accord avec l'ECG se dégrade (PMID 39905563).
 - Appliquer à un sujet sain le seuil de 50 ms de SDNN validé après infarctus (PMID 3812275).
 - Faire de la FC de repos un score de longévité individuel : les méta-analyses sont hétérogènes (I² jusqu'à 94 %) et observationnelles (PMID 28552551).
-- Se comparer à des « moyennes par âge » sans source : les valeurs de référence de la HRV adulte sont mal établies [?].
+- Se comparer à des « moyennes par âge » sans source : les valeurs de référence varient selon la population et la méthode (PMID 22738348, 39340793, 42389362).
 
 ## Mythes marketing démontés
 - « Votre score de récupération (HRV) dit si vous êtes prêt à vous entraîner » : piloter l'entraînement d'endurance sur la HRV, comparé à un plan fixe, améliore les indices vagaux de la HRV (SMD 0,50 ; IC 0,09–0,91) mais pas la FC de repos (SMD 0,04), et seulement d'une marge petite et non significative la VO2max (SMD 0,20 ; −0,07 à 0,47) et la performance (SMD 0,20 ; −0,09 à 0,48) [A, petits essais, effet faible ou nul] (PMID 34639599) ; 8 études (198 sujets) : effet moyen sur des paramètres sous-maximaux (g 0,296 ; IC 0,031–0,562), non significatif sur la performance et la VO2peak [A, 8 études] (PMID 34489178). Aucun essai sur les blessures retrouvé [?] ; la valeur du capteur dépend de l'appareil et du mouvement (PMID 39905563).
@@ -133,5 +133,9 @@ Limites : tous ces résultats viennent de cohortes. La FCR reflète le tonus aut
 - PMID 35329294, Brusseau V et al., Int J Environ Res Public Health 2022, doi:10.3390/ijerph19063606 (résumé relu).
 - PMID 37265873, Theurl F et al., Eur Heart J Digit Health 2023, doi:10.1093/ehjdh/ztad022 (résumé relu).
 - PMID 40199339, Choe JP, Kang M, Physiol Meas 2025, doi:10.1088/1361-6579/adca82 (résumé relu).
+- PMID 22738348, Kobayashi H et al., J Physiol Anthropol 2012, doi:10.1186/1880-6805-31-9 (résumé relu ; SDNN moyen 27,17 ms, reproductibilité ICC).
+- PMID 39340793, Adamu DB et al., West Afr J Med 2024 (résumé relu ; n=840, 15 à 40 ans).
+- PMID 42389362, Singhal A et al., Ann Neurosci 2026, doi:10.1177/09727531261454450 (résumé relu).
+- PMID 40732543, Hannon J et al., Sensors 2025, doi:10.3390/s25144415 (résumé relu ; ceinture Polar H10, pas une montre).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
