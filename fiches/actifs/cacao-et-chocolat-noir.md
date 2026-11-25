@@ -5,7 +5,7 @@ famille: alimentation
 cibles: [coeur-metabolisme, cerveau]
 preuve_globale: A
 statut_fr: aliment
-derniere_maj: 2026-10-16
+derniere_maj: 2026-11-25
 sources_verifiees: partielle
 ---
 # Cacao et chocolat noir
@@ -52,7 +52,7 @@ Fiche d'aliment générique, aucun produit fiché.
 ## Mythes marketing démontés
 - **« Le chocolat noir protège le cœur »** : -2 mmHg en moyenne [A] (PMID 28439881) ; COSMOS négatif sur le critère principal [B] (PMID 35294962) ; cohortes : association [B] (PMID 35460393). Vrai pour des flavanols à dose précise, pas pour une tablette quelconque [M].
 - **« Plus le pourcentage de cacao est élevé, plus il y a de flavanols »** : corrélation moyenne seulement (R² 0,41-0,49 pour les solides de cacao dégraissés calculés) ; la teneur étiquetée ne reflétait pas toujours les flavanols mesurés (PMID 21699218).
-- **« Le lait détruit les flavanols du chocolat »** : l'idée vient d'une lettre à *Nature* de 2003 (Serafini et al.), sans résumé disponible sur PubMed, donc non vérifiable ici [?] (PMID 12944955). Les essais retrouvés ne montrent pas de « destruction » : dans un essai croisé (21 volontaires), le lait modifie la formation de neuf métabolites microbiens du cacao dans les urines, dont sept diminuent et deux augmentent [B, petit essai croisé, le débat sur les métabolites de phase II est qualifié d'« objet de nombreuses discussions » par les auteurs] (PMID 20222713). Les essais de biodisponibilité sont menés dans du lait (poudre de cacao dissoute dans du lait demi-écrémé : flavanols absorbés avec récupération d'environ 35 %) [B, 13 volontaires] (PMID 31247980), ce qui montre que les flavanols sont absorbés en présence de lait, sans comparer avec l'eau. Aucun résultat sur la santé n'a été trouvé [?]. Skyr et yaourts : aucune étude trouvée [?].
+- **« Le lait détruit les flavanols du chocolat »** : l'idée vient d'une lettre à *Nature* de 2003 (Serafini et al.), sans résumé disponible sur PubMed, donc non vérifiable ici [?] (PMID 12944955). Les essais retrouvés ne montrent pas de « destruction » : dans un essai croisé (21 volontaires), le lait modifie la formation de neuf métabolites microbiens du cacao dans les urines, dont sept diminuent et deux augmentent [B, petit essai croisé, 21 volontaires, ordre aléatoire ; résumé consulté le 2026-11-25] (PMID 20222713). Les essais de biodisponibilité sont menés dans du lait (poudre de cacao dissoute dans du lait demi-écrémé : flavanols absorbés avec récupération d'environ 35 %) [B, 13 volontaires] (PMID 31247980), ce qui montre que les flavanols sont absorbés en présence de lait, sans comparer avec l'eau. Aucun résultat sur la santé n'a été trouvé [?]. Skyr et yaourts : aucune étude trouvée [?].
 - **« Le chocolat bio est plus sain »** : dans une série de 72 produits, les « bio » avaient plus de plomb et de cadmium [B] (PMID 39144282).
 - **« Le chocolat améliore la mémoire »** : effets sur des tests précis (TMT, fluence), pas sur le MMSE [A, fragile] (PMID 42641106).
 
