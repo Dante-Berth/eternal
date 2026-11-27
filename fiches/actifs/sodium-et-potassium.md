@@ -26,7 +26,7 @@ sources_verifiees: partielle
 | Étude | Résultat | Tag |
 |---|---|---|
 | 85 essais, apports de 0,4 à 7,6 g/j de sodium, ≥ 4 semaines | Relation approximativement linéaire entre sodium atteint et pression systolique et diastolique, sans aplatissement ; même schéma avec ou sans hypertension, pente plus raide chez l'hypertendu. Pas de chiffre en mmHg dans le résumé | [A] (PMID 33586450) |
-| Consensus taïwanais (avis d'experts, non méta-analyse propre) | Cite environ −3 mmHg de systolique par gramme de sodium en moins chez l'hypertendu, et environ +6 % de risque cardiovasculaire par gramme de sodium supplémentaire ; chiffres repris d'autres méta-analyses non relues ici | [?] (PMID 42780603) |
+| Consensus taïwanais (avis d'experts, non méta-analyse propre) | Cite environ −3 mmHg de systolique par gramme de sodium en moins chez l'hypertendu, et environ +6 % de risque cardiovasculaire par gramme de sodium supplémentaire ; chiffres lus dans le résumé, méta-analyses sous-jacentes non relues ici | avis d'experts (PMID 42780603, résumé lu) |
 
 ### Substituts de sel enrichis en potassium
 | Étude | Résultat | Tag |
