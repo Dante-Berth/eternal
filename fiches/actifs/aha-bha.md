@@ -13,7 +13,7 @@ sources_verifiees: partielle
 ## TL;DR
 - Exfoliants chimiques en soin quotidien : **AHA** (glycolique, lactique, mandélique) hydrosolubles, **BHA** (salicylique) liposoluble qui pénètre le sébum. Vendus pour le « grain de peau », les pores, l'acné et l'« éclat ». Les peelings en cabinet sont dans [peelings](../actes/peelings.md) ; cette fiche traite des produits **à domicile**.
 - Le mieux établi : l'**acide glycolique réduit la rugosité** de la peau photovieillie, mais il fait partie des actifs avec le **plus d'événements indésirables** (réseau de 23 RCT, 3 905 participants) ; pour les rides fines et les taches, les rétinoïdes passent devant (tretinoïne, rétinol, isotrétinoïne) [A] (PMID 40707570).
-- Acné : acide salicylique comparé à la trétinoïne, peu ou pas de différence sur l'évaluation globale (RR 1,00 ; IC 95 % 0,92-1,09, une étude de 46 participants), preuve de faible qualité ; contre le peroxyde de benzoyle, pas de critère comparable mesuré [A, très faible à faible certitude] (PMID 32356369).
+- Acné : acide salicylique comparé à la trétinoïne, peu ou pas de différence sur l'évaluation globale (RR 1,00 ; IC 95 % 0,92-1,09, une étude de 46 participants), preuve de faible qualité ; contre le peroxyde de benzoyle, pas de critère comparable mesuré [B, très faible à faible certitude] (PMID 32356369).
 - Un essai randomisé de 150 personnes : crème dermocosmétique à l'acide salicylique + niacinamide + zinc + autres actifs aussi efficace que le peroxyde de benzoyle 5 % sur les lésions de l'acné légère à modérée, mieux tolérée ; **essai d'un produit de dermocosmétique (liens des auteurs avec la marque non vérifiés dans le résumé), produit multi-actifs** donc l'effet de l'acide seul n'est pas isolé [B] (PMID 37941097).
 - Le piège : photosensibilité, irritation, barrière cutanée ; un consensus d'experts classe les acides glycolique, lactique et salicylique comme inadaptés le jour d'un soin en cabinet (voir [peelings](../actes/peelings.md)).
 
@@ -24,7 +24,7 @@ sources_verifiees: partielle
 | Indication | Résultat | Preuve |
 |---|---|---|
 | Photovieillissement (rugosité, rides, taches) | 23 RCT : rétinoïdes en tête pour rides fines et hyperpigmentation ; acide glycolique réduit la rugosité ; tazarotène et acide glycolique avec plus d'effets indésirables | [A] (PMID 40707570) |
-| Acné, acide salicylique vs trétinoïne | Peu ou pas de différence (RR 1,00), 1 étude n=46 ; vs acide pyruvique : incertain ; vs peroxyde de benzoyle : non comparable | [A, faible certitude] (PMID 32356369) |
+| Acné, acide salicylique vs trétinoïne | Peu ou pas de différence (RR 1,00), 1 étude n=46 ; vs acide pyruvique : incertain ; vs peroxyde de benzoyle : non comparable | [B, faible certitude] (PMID 32356369) |
 | Acné, crème multi-actifs à l'acide salicylique | 150 sujets, 56 jours : lésions en baisse comme sous BPO 5 %, meilleure tolérance ; produit de marque, liens des auteurs non vérifiés | [B] (PMID 37941097) |
 | Mélasma, acné active (peeling) | Voir [peelings](../actes/peelings.md) : l'acide glycolique est « le plus sûr et le plus efficace » en peeling, sans méta-analyse possible | [A, faible certitude] |
 | Pores, « éclat », « renouvellement cellulaire » à domicile | Aucun essai sur les produits quotidiens sans prescription trouvé dans cette recherche | [?] |
