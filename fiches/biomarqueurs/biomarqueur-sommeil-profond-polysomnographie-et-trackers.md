@@ -41,7 +41,7 @@ Les IC larges (2,4 à 35,6 % chez les plus de 60 ans) montrent que la variabilit
 ## Ce qui fait varier le résultat
 - Consommation d'alcool ou de caféine le soir ; heure du coucher ; température de la chambre ; apnée non traitée (voir [sommeil profond](../actifs/sommeil-profond.md)).
 - Pour les trackers : appareil, version du logiciel, fréquence cardiaque pendant la nuit, indice de masse corporelle (une association avec l'écart de veille après l'endormissement a été relevée, PMID 33792456).
-- Pour la PSG : première nuit en laboratoire souvent moins représentative (non vérifié ici [?]).
+- Pour la PSG : effet de première nuit confirmé dans l'insomnie (méta-analyse de 7 études, 639 patients avec insomnie, PMID 37254247) : continuité du sommeil et architecture modifiées, sauf le sommeil lent profond ; une nuit d'adaptation est recommandée quand on étudie le sommeil [B, méta-analyse de 7 études observationnelles, insomnie uniquement]. Chez les dormeurs sains, non chiffré ici.
 
 ## Que faire d'un résultat anormal
 - Un N3 bas sur tracker, sans autre symptôme, n'est pas une indication médicale. À discuter si la somnolence diurne, les ronflements ou les pauses respiratoires persistent.
@@ -76,6 +76,7 @@ Les IC larges (2,4 à 35,6 % chez les plus de 60 ans) montrent que la variabilit
 - PMID 42175611 : Agostinho M. et al., *Behav Sleep Med* 2026 (trackers vs PSG chez l'adulte sain, méta-analyse). doi:10.1080/15402002.2026.2673893
 - PMID 42032002 : Markov K. et al., *npj Biomed Innov* 2025 (wEEG vs PSG, méta-analyse de 43 études). doi:10.1038/s44385-025-00034-w
 - PMID 33792456 : Menghini L. et al., *Chronobiol Int* 2021 (Fitbit Charge 3 vs PSG, adolescents). doi:10.1080/07420528.2021.1903481
+- PMID 37254247 : Hu S. et al., *J Sleep Res* 2024 (effet de première nuit en insomnie, méta-analyse de 7 études). doi:10.1111/jsr.13942
 - PMID 32713257 : Miller D.J. et al., *J Sports Sci* 2020 (WHOOP vs PSG). doi:10.1080/02640414.2020.1797448
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
