@@ -27,7 +27,7 @@ Composition et posologie : BDPM (base-donnees-publique.medicaments.gouv.fr, fich
 ## Statut réglementaire
 - Médicament, **liste II (sur ordonnance)**, remboursable à 65 %, AMM du 22 août 1989, laboratoire Crinex (BDPM, consulté le 2026-10-06).
 - Indication : traitement et prévention de la carence en vitamine D (BDPM, consulté le 2026-10-06).
-- Prix relevé : 1,33 € hors honoraires, 2,35 € honoraires inclus (BDPM via recherche web et fiche, consultés le 2026-10-06). Non vérifié sur le Journal officiel [?].
+- Prix : 1,33 € hors honoraires, 2,35 € honoraires inclus, remboursement 65 % (BDPM, fichier CIS_CIP_bdpm.txt téléchargé le 2026-11-27, ligne CIP 3322218). Non recoupé avec le Journal officiel.
 - Antidopage : la vitamine D ne figure pas dans le texte de la liste AMA 2026 (texte du PDF lu dans une copie hébergée par une fédération sportive, wada-ama.org étant inaccessible à l'outil ; consulté le 2026-11-17).
 
 ## Ce que dit la marque vs ce que disent les études
