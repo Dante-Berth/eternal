@@ -33,7 +33,7 @@ Les deux causes principales de MRC sont l'hypertension et le diabète (ameli.fr,
 |---|---|---|---|---|
 | Contrôler la tension | réduit la pression glomérulaire | cible intensive : bénéfice net positif y compris sur les événements rénaux [A, analyse post hoc] (PMID 40902616) | médicament sur ordonnance | non recherché |
 | Contrôler la glycémie | diminue l'atteinte microvasculaire | association [B] ; voir [glycémie et prédiabète](glycemie-et-prediabete.md) | variable | — |
-| Inhibiteurs de SGLT2 | hémodynamique glomérulaire (non détaillé) | 13 ECR, 90 409 participants : progression de la maladie rénale RR 0,63 (0,58-0,69) ; lésion rénale aiguë RR 0,77 ; décès CV ou hospitalisation IC RR 0,77 ; effets similaires avec ou sans diabète [A] (PMID 36351458) | médicament sur ordonnance, indication exacte non consultée (BDPM) [?] | non recherché |
+| Inhibiteurs de SGLT2 | hémodynamique glomérulaire (non détaillé) | 13 ECR, 90 409 participants : progression de la maladie rénale RR 0,63 (0,58-0,69) ; lésion rénale aiguë RR 0,77 ; décès CV ou hospitalisation IC RR 0,77 ; effets similaires avec ou sans diabète [A] (PMID 36351458) | médicament sur ordonnance (liste I) : FORXIGA (dapagliflozine) et JARDIANCE (empagliflozine), commercialisés, procédure centralisée (BDPM, fichiers consultés le 2026-11-27) ; indications non relues dans le RCP [?] | non recherché |
 | Éviter les AINS au long cours | évite la baisse du flux rénal | [B, observationnel] (PMID 39412516) | AINS : médicament, certains sans ordonnance | — |
 | Arrêt du tabac, alimentation, activité, poids | diminution des facteurs de risque | liste de l'ameli (consulté le 2026-10-15) ; effet rénal chiffré non recherché [?] | non applicable | 0 |
 
@@ -63,7 +63,7 @@ Les deux causes principales de MRC sont l'hypertension et le diabète (ameli.fr,
 
 ## Statut réglementaire (France/UE)
 - Dépistage de la MRC : proposé aux personnes à risque par le médecin traitant, annuel (ameli.fr, consulté le 2026-10-15).
-- Statut BDPM des AINS (certains en vente libre) et des SGLT2 : non consulté dans cette session [?].
+- SGLT2 : liste I, dapagliflozine et empagliflozine commercialisées (BDPM, consulté le 2026-11-27). AINS : statut BDPM (certains en vente libre) non relu dans les fichiers téléchargés [?].
 - Pas de dépistage organisé de population en France repéré.
 
 ## Quand consulter
