@@ -22,7 +22,7 @@ Fiche de synthèse : elle dit **comment décider** (score de risque, qui traiter
 L'infarctus et l'AVC ischémique partagent un terrain (athérosclérose, thrombose) et des facteurs de risque (tension, LDL, tabac, diabète). L'AVC emboligène de la fibrillation atriale (FA) est un mécanisme distinct (caillot cardiaque), d'où une prévention par anticoagulant et non par aspirine. L'AVC hémorragique est favorisé par la tension élevée et aggravé par les antithrombotiques : c'est ce qui rend l'aspirine ambiguë en prévention primaire [?] (lien mécanistique général, non sourcé ici ; le surrisque hémorragique est, lui, mesuré ci-dessous).
 
 ## Estimer son risque
-- **SCORE2** (Europe, 40-69 ans, sans maladie CV ni diabète) : modèle sexe-spécifique à 5 variables (âge, tabac, tension systolique, cholestérol total et HDL), calibré par région de risque. Exemple de l'abstract : fumeur de 50 ans, TAS 140, CT 5,5, HDL 1,3 mmol/L : 5,9 % (hommes, pays à bas risque) à 14,0 % (pays à très haut risque). C-indices en validation externe de 0,67 à 0,81 [B, modèle de prédiction] (PMID 34120177). Les extensions SCORE2-OP (≥ 70 ans) et SCORE2-Diabetes existent (PMID 37247330 pour le diabète, résumé non relu en détail [?]).
+- **SCORE2** (Europe, 40-69 ans, sans maladie CV ni diabète) : modèle sexe-spécifique à 5 variables (âge, tabac, tension systolique, cholestérol total et HDL), calibré par région de risque. Exemple de l'abstract : fumeur de 50 ans, TAS 140, CT 5,5, HDL 1,3 mmol/L : 5,9 % (hommes, pays à bas risque) à 14,0 % (pays à très haut risque). C-indices en validation externe de 0,67 à 0,81 [B, modèle de prédiction] (PMID 34120177). Les extensions SCORE2-OP (≥ 70 ans) et SCORE2-Diabetes existent (PMID 37247330 pour le diabète : résumé lu, 229 460 participants et 43 706 événements, modèle recalibré ; risque à 10 ans de 11 % à 17 % pour un homme de 60 ans, selon HbA1c et eGFR).
 - La mise à jour 2025 des recommandations ESC/EAS sur les lipides retient SCORE2/SCORE2-OP et ajoute calcium coronaire et Lp(a) comme modificateurs : voir [ApoB, lipides et statines](apob-lipides-et-statines.md).
 - Les recommandations ESC 2021 de prévention cardiovasculaire (PMID 34458905) sont le cadre européen ; leur texte intégral n'a pas pu être lu ici (aucun résumé sur PubMed, texte non accessible) : les seuils de traitement par score ne sont **pas** repris dans cette fiche [?].
 - Ameli (Assurance Maladie) : le médecin traitant estime le risque cardiovasculaire global à partir de l'âge, de la tension, du cholestérol, des antécédents familiaux et du tabac, puis conseille d'abord le mode de vie, éventuellement un traitement (diabète, cholestérol, tension, rythme) (ameli.fr, « Prévenir l'AVC », page du 18 juin 2026, consulté le 2026-10-15).
@@ -74,8 +74,8 @@ L'infarctus et l'AVC ischémique partagent un terrain (athérosclérose, thrombo
 - Le niveau de risque absolu fixe le bénéfice absolu : dans la méta-analyse, le risque CV de base médian était de 9,2 % sur la durée de suivi (PMID 30667501).
 
 ## Statut réglementaire (France/UE)
-- Aspirine faible dose : statut BDPM et indications exactes (prévention secondaire) non consultés dans cette session [?].
-- Polypilule de prévention primaire : aucune spécialité repérée en France, sans consultation de la BDPM [?].
+- Aspirine faible dose : spécialités présentes dans le fichier BDPM CIS_bdpm.txt (téléchargé le 2026-11-27) : ASPIRINE PROTECT 100 mg, ASPIRINE ARROW 75 mg et 100 mg (comprimés gastro-résistants). Aucune ligne de condition de prescription dans CIS_CPD_bdpm.txt pour ces codes (délivrance libre, à confirmer sur la fiche BDPM). Indications exactes (prévention secondaire) : non lues dans les fichiers plats, donc non tranchées ici (BDPM, consultée le 2026-11-27).
+- Polypilule de prévention primaire : aucune spécialité associant aspirine et statine dans CIS_COMPO_bdpm.txt (BDPM, fichiers téléchargés le 2026-11-27) ; combinaison statine + antihypertenseur non recherchée dans ce fichier. Absence datée, pas une preuve d'inexistence.
 - Dépistage et estimation du risque : pas de dépistage organisé du risque CV ni de la FA en France repéré ; ameli oriente vers le médecin traitant (consulté le 2026-10-15).
 
 ## Quand consulter
@@ -96,7 +96,7 @@ L'infarctus et l'AVC ischémique partagent un terrain (athérosclérose, thrombo
 - PMID 34469764 — Svennberg E et al., STROKESTOP, *Lancet* 2021 (résumé relu).
 - PMID 34469766 — Svendsen JH et al., LOOP, *Lancet* 2021 (résumé relu).
 - PMID 34120177 — SCORE2 working group, *Eur Heart J* 2021 (résumé relu).
-- PMID 37247330 — SCORE2-Diabetes, *Eur Heart J* 2023 (titre vérifié, résumé non relu).
+- PMID 37247330 — SCORE2-Diabetes (titre et résumé lus sur PubMed, 2026-11-27).
 - PMID 34458905 — Visseren FLJ et al., ESC 2021 prévention CV, *Eur Heart J* (titre vérifié, texte non lu).
 - PMID 39210723 — Van Gelder IC et al., ESC/EACTS 2024 FA, *Eur Heart J* (titre vérifié, texte non lu).
 - PMID 40902616 — voir [tension artérielle](tension-arterielle.md).
