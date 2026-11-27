@@ -24,7 +24,7 @@ Les carences (fer, vitamine D, minéraux) jouent un rôle dans la chute selon un
 |---|---|---|
 | Vitamine D / fer élevés | Alopécie en général | [B] association inverse (PMID 40836838) |
 | Alcool, boissons sucrées | Chute | [B] association positive (PMID 40836838) |
-| Vitamine D et zinc bas | Alopécie areata | [A, méta-analyse d'études observationnelles] 34 articles, 4931 participants : vitamine D et zinc sériques plus bas chez les patients ; carence en vitamine D OR 2,48 pour le risque d'AA ; ne prouve pas que supplémenter guérit (PMID 39739356) |
+| Vitamine D et zinc bas | Alopécie areata | [B, méta-analyse d'observationnelles] 34 articles, 4931 participants : vitamine D et zinc sériques plus bas chez les patients ; carence en vitamine D OR 2,48 pour le risque d'AA ; ne prouve pas que supplémenter guérit (PMID 39739356) |
 | Vitamine D topique/intralésionnelle | Alopécie areata | [A] méta-analyse : taux de succès ~54 % ; petit nombre d'essais randomisés ; ce n'est pas de l'alimentation (PMID 40814988) |
 | Oméga 3&6 + antioxydants | Alopécie féminine | [B, ECR unique n=120] 6 mois, densité ↑ et télogène ↓ vs un groupe témoin non décrit comme placebo ; essai mené par le fabricant (Laboratoires Innéov) : biais possible (PMID 25573272) |
 | Huile de graines de courge, palmier nain, extraits (Nutrafol, tocotriénols…) | AGA | [A] NMA de 19 RCT (1658 patients), 16 compléments : amélioration de la densité mais « futurs essais de qualité nécessaires » ; ce sont des compléments, pas des aliments (PMID 41561175) |
