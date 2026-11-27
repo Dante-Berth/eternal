@@ -14,7 +14,7 @@ sources_verifiees: partielle
 - Acide dicarboxylique topique à usage **médical (acné, rosacée) et cosmétique (taches, texture)**. L'un des rares actifs de peau à preuve [A] pour plusieurs indications, bien toléré par rapport aux rétinoïdes.
 - Revue systématique de 43 ECR : mieux que le véhicule dans la rosacée (érythème, lésions inflammatoires), l'acné et le mélasma ; dans la rosacée, plus efficace que le métronidazole 0,75 % ; dans le mélasma, acide azélaïque 20 % meilleur que l'hydroquinone 2 % sur l'amélioration globale. **Aucun ECR trouvé sur le vieillissement cutané** [A] (PMID 37550898).
 - Rosacée papulo-pustuleuse : certitude élevée pour l'acide azélaïque topique et l'ivermectine topique [A] (PMID 30585305). Fiche condition : [rosacée](../conditions/rosacee.md).
-- Acné : probablement **moins efficace que le peroxyde de benzoyle** (RR 0,82 ; IC 95 % 0,72-0,95), peu ou pas de différence avec la trétinoïne (RR 0,94 ; 0,78-1,14) [A] (PMID 32356369). Il n'est pas un traitement de première ligne de l'acné.
+- Acné : probablement **moins efficace que le peroxyde de benzoyle** (RR 0,82 ; IC 95 % 0,72-0,95), peu ou pas de différence avec la trétinoïne (RR 0,94 ; 0,78-1,14) [B, ECR unique] (PMID 32356369). Il n'est pas un traitement de première ligne de l'acné.
 - Mélasma : l'acide azélaïque est évalué dans plusieurs essais, mais les recommandations fortes d'une revue vont à la cystéamine, à la triple association et à l'acide tranexamique (PMID 31741361) ; en réseau, lasers et association triple devant les actifs topiques seuls (PMID 34660626).
 - « Anti-âge » : aucune donnée (PMID 37550898).
 
