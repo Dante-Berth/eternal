@@ -14,12 +14,12 @@ sources_verifiees: partielle
 - **Valeur pronostique solide** : dans MESA (6 722 sujets sans maladie cardiovasculaire, suivi médian 3,8 ans), le risque d'événement coronarien était multiplié par 9,67 pour un score > 300 versus 0, dans les quatre groupes ethniques [B, cohorte prospective unique, n=6 722] (PMID 18367736).
 - **Aucun essai randomisé trouvé montrant qu'un dépistage par CAC réduit infarctus ou mortalité chez l'asymptomatique** [?]. La recherche PubMed faite pour cette fiche n'en a pas retourné.
 - **Ne pas confondre** : le CAC (calcium des plaques, asymptomatique) et le coroscanner injecté (CCTA, personne avec douleur thoracique). Le CCTA a des essais randomisés ; le CAC de dépistage, non.
-- Un score à 0 n'exclut pas une plaque molle non calcifiée. Chiffres sur la durée de validité d'un CAC à 0 : non lus dans cette fiche [?].
+- Un score à 0 n'exclut pas une plaque molle non calcifiée. Un CAC à 0 a une évolution favorable à long terme : cohorte rétrospective de Turku, 606 patients symptomatiques à CAC 0 suivis 7,3 ans (médiane), taux annuel d'événements (infarctus, angor instable, décès) de 0,26 % chez les hommes et 0,43 % chez les femmes ; population symptomatique, non dépistage asymptomatique [B, cohorte rétrospective n=606] (PMID 41549197, résumé lu le 2026-11-27).
 
 ## Mécanismes
 - Le calcium des artères coronaires se dépose dans les plaques d'athérome. Le scanner non injecté le quantifie (score d'Agatston : surface × densité) ; le score reflète la charge de plaque calcifiée cumulée, pas la sténose ni la vulnérabilité de la plaque.
 - Le CCTA (injecté, iode) visualise la lumière et les plaques, calcifiées ou non. Il sert à confirmer ou écarter une sténose chez un patient symptomatique, pas à dépister.
-- Les plaques non calcifiées échappent au CAC : un CAC à 0 ne dit pas « pas de plaque ». Cette limite est connue de la littérature ; je n'ai pas lu d'étude chiffrée ici [?].
+- Les plaques non calcifiées échappent au CAC : un CAC à 0 ne dit pas « pas de plaque ». Dans la même cohorte (PMID 41549197), une analyse IA du scanner injecté retrouve une maladie coronaire non obstructive chez 88,5 % des hommes et 85,6 % des femmes à CAC 0, plaques non calcifiées dominantes, contre 16,7 % et 11,6 % à la lecture clinique ; maladie obstructive chez environ 5 % des hommes et 2 % des femmes [B, cohorte rétrospective n=606].
 
 ## Traitements classés par niveau de preuve
 | Question | Résultat | Preuve |
@@ -71,7 +71,8 @@ Limites : SCOT-HEART est un essai ouvert chez des patients symptomatiques ; ses 
 2. Detrano R et al. *N Engl J Med* 2008 — PMID 18367736
 3. SCOT-HEART Investigators. *N Engl J Med* 2018 — PMID 30145934
 4. Williams MC et al. *Lancet* 2025 — PMID 39863372
-5. DISCHARGE Trial Group. *N Engl J Med* 2022 — PMID 35240010
-6. Grundy SM et al. *J Am Coll Cardiol* 2018 — PMID 30423391 (titre vérifié, résumé indisponible)
+5. Molnar D. et al., *Int J Cardiovasc Imaging* 2026 (CAC 0, cohorte de Turku, n=606) — PMID 41549197. doi:10.1007/s10554-026-03623-x
+6. DISCHARGE Trial Group. *N Engl J Med* 2022 — PMID 35240010
+7. Grundy SM et al. *J Am Coll Cardiol* 2018 — PMID 30423391 (titre vérifié, résumé indisponible)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
