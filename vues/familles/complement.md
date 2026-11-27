@@ -1,8 +1,8 @@
 # Famille : complement
 
-Complément alimentaire ou ingrédient de complément. 110 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Complément alimentaire ou ingrédient de complément. 120 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (84)
+## Actifs (94)
 
 - [5-HTP (5-hydroxytryptophane, Griffonia)](../../fiches/actifs/5-htp.md) [B] — sante-mentale
 - [Acide alpha-lipoïque (ALA)](../../fiches/actifs/acide-alpha-lipoique.md) [A] — coeur-metabolisme, longevite
@@ -13,21 +13,25 @@ Complément alimentaire ou ingrédient de complément. 110 fiches. Page génér�
 - [Astaxanthine](../../fiches/actifs/astaxanthine.md) [A] — peau, sens-bouche
 - [Bacopa (Bacopa monnieri, brahmi)](../../fiches/actifs/bacopa.md) [A] — cerveau, sante-mentale
 - [Berbérine](../../fiches/actifs/berberine.md) [A] — coeur-metabolisme
+- [Bicarbonate de sodium (performance sportive, tamponnage)](../../fiches/actifs/bicarbonate-de-sodium.md) [A] — muscle-os
 - [Biotine (vitamine B8) pour cheveux et ongles](../../fiches/actifs/biotine.md) [B] — cheveux, prevention
 - [Boosters de testostérone (tribulus, fenugrec, DAA, ZMA…)](../../fiches/actifs/boosters-de-testosterone.md) [A] — muscle-os, hormones-sexualite
 - [Boswellia (encens indien, acides boswelliques)](../../fiches/actifs/boswellia.md) [A] — muscle-os
 - [Butyrate et tributyrine](../../fiches/actifs/butyrate-et-tributyrine.md) [B] — prevention, coeur-metabolisme
 - [Bêta-alanine](../../fiches/actifs/beta-alanine.md) [A] — muscle-os
 - [Calcium (alimentation vs compléments)](../../fiches/actifs/calcium.md) [A] — muscle-os, coeur-metabolisme, prevention
+- [Cannabidiol (CBD)](../../fiches/actifs/cannabidiol-cbd.md) [B] — sante-mentale, muscle-os
 - [Cannelle](../../fiches/actifs/cannelle.md) [A] — coeur-metabolisme
 - [Carnosine et ansérine](../../fiches/actifs/carnosine-et-anserine.md) [A] — cerveau, coeur-metabolisme, longevite
 - [Choline](../../fiches/actifs/choline.md) [B] — cerveau, prevention
+- [Chrome (chrome trivalent, picolinate de chrome)](../../fiches/actifs/chrome.md) [A] — coeur-metabolisme
 - [Citicoline (CDP-choline)](../../fiches/actifs/citicoline.md) [A] — cerveau
 - [Citrulline (L-citrulline et citrulline malate)](../../fiches/actifs/citrulline.md) [A] — muscle-os
 - [Coenzyme Q10 (ubiquinone, ubiquinol)](../../fiches/actifs/coenzyme-q10.md) [A] — coeur-metabolisme, longevite
 - [Collagène hydrolysé et vitamine C avec l'entraînement : effets sur le tendon](../../fiches/actifs/collagene-et-entrainement-tendon.md) [B] — muscle-os
 - [Collagène hydrolysé oral](../../fiches/actifs/collagene-oral.md) [A] — peau, muscle-os
 - [Créatine monohydrate](../../fiches/actifs/creatine.md) [A] — muscle-os, cerveau
+- [Cuivre (oligo-élément, compléments)](../../fiches/actifs/cuivre.md) [?] — coeur-metabolisme, prevention
 - [Curcumine (curcuma)](../../fiches/actifs/curcumine.md) [A] — muscle-os, coeur-metabolisme, cerveau
 - [Cétones exogènes (esters, sels de BHB) et MCT](../../fiches/actifs/cetones-exogenes-et-mct.md) [A] — muscle-os, cerveau, coeur-metabolisme
 - [Ecdystérone (20-hydroxyecdysone, turkesterone)](../../fiches/actifs/ecdysterone.md) [B] — muscle-os
@@ -36,14 +40,17 @@ Complément alimentaire ou ingrédient de complément. 110 fiches. Page génér�
 - [Fadogia agrestis](../../fiches/actifs/fadogia-agrestis.md) [C] — hormones-sexualite
 - [Fer et ferritine](../../fiches/actifs/fer-et-ferritine.md) [A] — prevention, cheveux, muscle-os
 - [Fisétine](../../fiches/actifs/fisetine.md) [C] — longevite
+- [Gelée royale](../../fiches/actifs/gelee-royale.md) [B] — hormones-sexualite
 - [Gingembre (Zingiber officinale)](../../fiches/actifs/gingembre.md) [A] — prevention, muscle-os, coeur-metabolisme, cheveux
 - [Ginkgo biloba](../../fiches/actifs/ginkgo.md) [A] — cerveau, sens-bouche
 - [Ginseng (Panax ginseng)](../../fiches/actifs/ginseng.md) [A] — cerveau, hormones-sexualite
+- [Glucomannane (konjac)](../../fiches/actifs/glucomannane.md) [A] — coeur-metabolisme
 - [Glucosamine et chondroïtine](../../fiches/actifs/glucosamine-et-chondroitine.md) [A] — muscle-os
 - [Glycine (et GlyNAC)](../../fiches/actifs/glycine.md) [B] — cerveau, longevite
 - [Hericium erinaceus (crinière de lion)](../../fiches/actifs/lions-mane-hericium.md) [B] — cerveau
 - [HMB (β-hydroxy-β-méthylbutyrate)](../../fiches/actifs/hmb.md) [A] — muscle-os
 - [Huperzine A](../../fiches/actifs/huperzine-a.md) [A] — cerveau
+- [Hydroxytyrosol](../../fiches/actifs/hydroxytyrosol.md) [B] — longevite, coeur-metabolisme
 - [Inositol (myo-inositol, D-chiro-inositol)](../../fiches/actifs/inositol.md) [A] — hormones-sexualite, coeur-metabolisme, sante-mentale
 - [Iode](../../fiches/actifs/iode.md) [A] — hormones-sexualite, cerveau, prevention
 - [L-carnitine (tartrate, acétyl-L-carnitine, propionyl)](../../fiches/actifs/l-carnitine.md) [A] — muscle-os, coeur-metabolisme
@@ -64,6 +71,7 @@ Complément alimentaire ou ingrédient de complément. 110 fiches. Page génér�
 - [Phosphatidylsérine](../../fiches/actifs/phosphatidylserine.md) [B] — cerveau, sante-mentale
 - [PQQ (pyrroloquinoléine quinone)](../../fiches/actifs/pqq.md) [B] — cerveau, longevite
 - [Probiotiques](../../fiches/actifs/probiotiques.md) [A] — prevention, sante-mentale
+- [Propolis](../../fiches/actifs/propolis.md) [A] — sens-bouche, peau, coeur-metabolisme
 - [Protéines péri-effort](../../fiches/actifs/proteines.md) [A] — muscle-os
 - [Psyllium et fibres solubles](../../fiches/actifs/psyllium-et-fibres-solubles.md) [A] — coeur-metabolisme, prevention
 - [Quercétine (et dasatinib + quercétine, « sénolytiques »)](../../fiches/actifs/quercetine.md) [A] — longevite, coeur-metabolisme
@@ -81,7 +89,9 @@ Complément alimentaire ou ingrédient de complément. 110 fiches. Page génér�
 - [Valériane](../../fiches/actifs/valeriane.md) [B] — sante-mentale, cerveau
 - [Vinaigre de cidre](../../fiches/actifs/vinaigre-de-cidre.md) [A] — coeur-metabolisme
 - [Vitamine A (rétinol) et bêta-carotène](../../fiches/actifs/vitamine-a-et-beta-carotene.md) [A] — prevention, muscle-os, sens-bouche
+- [Vitamine B1 (thiamine)](../../fiches/actifs/vitamine-b1-thiamine.md) [B] — cerveau, sante-mentale
 - [Vitamine B12 et folates (B9)](../../fiches/actifs/vitamine-b12-et-folates.md) [A] — prevention, cerveau
+- [Vitamine B2 (riboflavine)](../../fiches/actifs/vitamine-b2.md) [A] — cerveau, sante-mentale
 - [Vitamine B6 (pyridoxine)](../../fiches/actifs/vitamine-b6.md) [B] — cerveau, sante-mentale, prevention, hormones-sexualite
 - [Vitamine C orale (acide ascorbique)](../../fiches/actifs/vitamine-c-orale.md) [A] — prevention, coeur-metabolisme, peau
 - [Vitamine D](../../fiches/actifs/vitamine-d.md) [A] — muscle-os, prevention

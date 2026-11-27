@@ -1,8 +1,8 @@
 # Famille : comportement
 
-Exercice, sommeil, exposition (froid, chaleur, son…). 53 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Exercice, sommeil, exposition (froid, chaleur, son…). 55 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (53)
+## Actifs (55)
 
 - [Adaptations neurales et force maximale](../../fiches/actifs/adaptations-neurales-et-force-maximale.md) [A] — muscle-os
 - [Athlètes et cognition : que montrent les comparaisons entre sports ?](../../fiches/actifs/athletes-et-cognition-comparaison-des-sports.md) [B] — cerveau, longevite
@@ -39,6 +39,7 @@ Exercice, sommeil, exposition (froid, chaleur, son…). 53 fiches. Page génér�
 - [Rameur / aviron (ergomètre Concept2)](../../fiches/actifs/rameur-aviron.md) [B] — coeur-metabolisme, longevite
 - [Respiration lente et cohérence cardiaque](../../fiches/actifs/respiration-lente-et-coherence-cardiaque.md) [B] — sante-mentale, coeur-metabolisme
 - [Retour au sport après une tendinopathie : critères de reprise](../../fiches/actifs/retour-au-sport-tendon.md) [B] — muscle-os
+- [Sachets de nicotine](../../fiches/actifs/nicotine-pouches.md) [B] — prevention, sens-bouche, coeur-metabolisme
 - [Sauna (finlandais et infrarouge)](../../fiches/actifs/sauna.md) [B] — coeur-metabolisme, longevite, prevention
 - [Sieste](../../fiches/actifs/sieste.md) [B] — cerveau, coeur-metabolisme
 - [Sommeil](../../fiches/actifs/sommeil.md) [B] — cerveau, sante-mentale, coeur-metabolisme
@@ -52,6 +53,7 @@ Exercice, sommeil, exposition (froid, chaleur, son…). 53 fiches. Page génér�
 - [Thérapie manuelle et exercice pour la douleur du coude latéral (Cochrane 2024)](../../fiches/actifs/therapie-manuelle-et-exercice-coude.md) [A] — muscle-os
 - [Tier list des sports pour la longévité](../../fiches/actifs/tier-list-sports-longevite.md) [B] — muscle-os, coeur-metabolisme, longevite
 - [Types de sports : comparatif](../../fiches/actifs/types-de-sports.md) [A] — muscle-os, coeur-metabolisme, longevite
+- [Vapotage (cigarette électronique)](../../fiches/actifs/vapotage.md) [A] — prevention, cerveau, coeur-metabolisme, sens-bouche
 - [Volume du tendon d'Achille sous charge : ce que montre la méta-analyse de 2021](../../fiches/actifs/volume-tendon-achille-sous-charge.md) [A] — muscle-os
 - [Yoga](../../fiches/actifs/yoga.md) [A] — sante-mentale, muscle-os, coeur-metabolisme
 - [Zone 2 et entraînement d'endurance](../../fiches/actifs/zone-2-et-endurance.md) [B] — coeur-metabolisme, longevite
