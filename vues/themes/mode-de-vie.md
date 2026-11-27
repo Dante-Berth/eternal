@@ -108,3 +108,7 @@ Café et thé : voir [caféine](../../fiches/actifs/cafeine.md) et [thé et sant
 
 ## Environnement
 - [Pollution de l'air (PM2.5) et purificateurs HEPA](../../fiches/actifs/pollution-de-l-air-et-purificateurs.md)
+
+## Ajouts récents (2026-11-27)
+- [Vapotage (cigarette électronique)](../../fiches/actifs/vapotage.md)
+- [Sachets de nicotine](../../fiches/actifs/nicotine-pouches.md)

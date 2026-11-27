@@ -19,3 +19,7 @@ Périmètre : ce qui pèse sur la qualité de vie et l'autonomie avec l'âge. Fi
 
 ## À écrire (non commencé)
 Acouphènes en fiche dédiée, blanchiment dentaire, implants, bruxisme, odorat et goût.
+
+## Ajouts récents (2026-11-27)
+- [Bruit, casque et écouteurs](../../fiches/conditions/bruit-casque-ecouteurs.md)
+- [Propolis](../../fiches/actifs/propolis.md)

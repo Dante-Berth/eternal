@@ -29,3 +29,7 @@ Périmètre : stress chronique et cortisol, anxiété, dépression, et ce qui es
 
 ## À écrire (non commencé)
 Psychothérapies (TCC, pleine conscience) en fiche acte, antidépresseurs et anxiolytiques (benzodiazépines : dépendance), burn-out, solitude et lien social, millepertuis, oméga-3 et dépression, autres psychédéliques (LSD, MDMA, kétamine), TDAH.
+
+## Ajouts récents (2026-11-27)
+- [Hypnose](../../fiches/actes/hypnose.md)
+- [Cannabidiol (CBD)](../../fiches/actifs/cannabidiol-cbd.md)

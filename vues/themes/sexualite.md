@@ -31,3 +31,7 @@ Sildénafil/vardénafil/avanafil en fiches séparées, ménopause et sécheresse
 ## Fiches transversales
 - [Exercice physique](../../fiches/actifs/exercice-physique.md) · [Sommeil](../../fiches/actifs/sommeil.md) · [Alimentation : synthèse](../../fiches/actifs/alimentation.md)
 - [Finastéride](../../fiches/actifs/finasteride.md) (effets indésirables sexuels)
+
+## Ajouts récents (2026-11-27)
+- [Soja et isoflavones](../../fiches/actifs/soja-et-isoflavones.md)
+- [Gelée royale](../../fiches/actifs/gelee-royale.md)

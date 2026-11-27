@@ -50,3 +50,6 @@ Périmètre : ce qui est proposé pour « ralentir le vieillissement ». Règle 
 ## Fiches transversales
 - [Créatine](../../fiches/actifs/creatine.md) · [Oméga-3 (EPA/DHA)](../../fiches/actifs/omega-3.md) · [Vitamine D](../../fiches/actifs/vitamine-d.md) · [Protéines](../../fiches/actifs/proteines.md)
 - [Mélatonine](../../fiches/actifs/melatonine.md) (sommeil, jet lag ; pas de donnée « anti-âge ») · [Tadalafil](../../fiches/actifs/tadalafil.md) (usage hors AMM muscle et longévité)
+
+## Ajouts récents (2026-11-27)
+- [Hydroxytyrosol](../../fiches/actifs/hydroxytyrosol.md)

@@ -84,3 +84,6 @@
 
 ## Fiches transversales
 - [Collagène oral](../../fiches/actifs/collagene-oral.md) · [Sommeil](../../fiches/actifs/sommeil.md) · [Alimentation : synthèse](../../fiches/actifs/alimentation.md)
+
+## Ajouts récents (2026-11-27)
+- [Mycoses cutanées (teignes et dermatophytoses)](../../fiches/conditions/mycoses-cutanees.md)

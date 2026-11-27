@@ -63,3 +63,8 @@
 ## Fiches transversales
 - [Sommeil](../../fiches/actifs/sommeil.md) · [Sommeil profond](../../fiches/actifs/sommeil-profond.md) · [Thermorégulation du sommeil](../../fiches/actifs/thermoregulation-du-sommeil.md) · [Protéines](../../fiches/actifs/proteines.md) · [Créatine](../../fiches/actifs/creatine.md) · [Oméga-3](../../fiches/actifs/omega-3.md)
 - [BPC-157 (peptide injectable non autorisé)](../../fiches/actifs/bpc-157.md)
+
+## Ajouts récents (2026-11-27)
+- [Ostéopathie (manipulation ostéopathique)](../../fiches/actes/osteopathie.md)
+- [Kinésithérapie](../../fiches/actes/kinesitherapie.md)
+- [Chiropraxie (manipulation vertébrale)](../../fiches/actes/chiropractie.md)

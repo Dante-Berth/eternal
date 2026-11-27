@@ -48,3 +48,11 @@ Périmètre : ce qui pèse le plus sur la mortalité et la durée de vie en bonn
 
 ## À écrire (non commencé)
 Ézétimibe et inhibiteurs de PCSK9, obésité et perte de poids, MASLD (foie gras), apnée du sommeil, sel et potassium, score de risque cardiovasculaire.
+
+## Ajouts récents (2026-11-27)
+- [Syndrome métabolique](../../fiches/conditions/syndrome-metabolique.md)
+- [Glucomannane (konjac)](../../fiches/actifs/glucomannane.md)
+- [Hydroxytyrosol](../../fiches/actifs/hydroxytyrosol.md)
+- [Huile de coco](../../fiches/actifs/huile-de-coco.md)
+- [Graines de lin et graines de chia](../../fiches/actifs/graines-de-lin-et-chia.md)
+- [Amidon résistant](../../fiches/actifs/amidon-resistant.md)

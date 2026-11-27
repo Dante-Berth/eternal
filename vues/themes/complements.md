@@ -100,3 +100,12 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 1. [Créatine monohydrate Decathlon](../../fiches/produits/creatine-monohydrate-decathlon.md) : actif le mieux prouvé [A], environ 2 €/mois ; traçabilité et antidopage non vérifiés.
 2. [Uvedose 100 000 UI](../../fiches/produits/uvedose-100000-ui.md) : environ 0,8 €/mois, remboursé ; utile seulement si une carence est documentée (pas de bénéfice chez le non-carencé [A]).
 3. [Oméga-3 EPAX Nutrimuscle](../../fiches/produits/omega-3-epax-nutrimuscle.md) : le moins cher au gramme d'EPA+DHA ; preuve cardiovasculaire faible en prévention [A], et la dose d'étiquette dépasse 1 g/j dès 2 capsules.
+
+## Ajouts récents (2026-11-27)
+- [Hydroxytyrosol](../../fiches/actifs/hydroxytyrosol.md)
+- [Glucomannane (konjac)](../../fiches/actifs/glucomannane.md)
+- [Cuivre (oligo-élément, compléments)](../../fiches/actifs/cuivre.md)
+- [Chrome (chrome trivalent, picolinate de chrome)](../../fiches/actifs/chrome.md)
+- [Propolis](../../fiches/actifs/propolis.md)
+- [Gelée royale](../../fiches/actifs/gelee-royale.md)
+- [Bicarbonate de sodium (performance sportive, tamponnage)](../../fiches/actifs/bicarbonate-de-sodium.md)

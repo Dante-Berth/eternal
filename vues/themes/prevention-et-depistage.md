@@ -67,3 +67,6 @@ Périmètre : dépistages organisés, tabac, alcool, vaccins. Souvent les levier
 
 ## À écrire (non commencé)
 Dépistage du cancer du sein, du col de l'utérus, du poumon (fumeurs), de la peau ; protection solaire (voir [peau](../../fiches/actifs/protection-solaire.md)).
+
+## Ajouts récents (2026-11-27)
+- [Syndrome métabolique](../../fiches/conditions/syndrome-metabolique.md)
