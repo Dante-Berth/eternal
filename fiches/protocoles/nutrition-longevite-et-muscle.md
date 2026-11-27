@@ -22,6 +22,8 @@ Fiche de synthèse : elle classe les apports alimentaires et les compléments pa
 - Pour : adulte en bonne santé qui veut hiérarchiser son alimentation et ses compléments pour vivre longtemps et garder ou gagner du muscle.
 - Pas pour : maladie rénale chronique (apport protéique élevé hors données, avis néphrologique [?]), grossesse, diabète traité, anticoagulants (la vitamine K2 est contre-indiquée sans avis médical avec les antivitamine K), troubles du comportement alimentaire. Les synthèses de muscle portent surtout sur de jeunes adultes, hommes en majorité.
 
+- **Tester soi-même un complément** (essai N-of-1, bruit de mesure, placebo) : voir [auto-expérimentation](auto-experimentation.md).
+
 ## Étapes (chacune taguée, avec lien vers la fiche)
 ### A. Socle alimentaire (aliments)
 1. **Pattern méditerranéen** comme base : huile d'olive vierge extra, noix, légumineuses, légumes, poisson. Bénéfice cardiovasculaire modeste en cohortes (maladie coronarienne HR 0,95, mortalité CV HR 0,97) ; la meilleure preuve vient de PREDIMED [B] (PMID 42090744). On ne sait pas quelle partie porte l'effet [?]. [Régime méditerranéen](../actifs/regime-mediterraneen.md), [huile d'olive](../actifs/huile-olive-vierge-extra.md), [noix](../actifs/noix-et-fruits-a-coque.md).

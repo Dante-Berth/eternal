@@ -19,6 +19,8 @@ Idée reçue : « chaque personne est singulière, donc il faut expérimenter »
 - **Conséquence pratique** : un test sur soi sans placebo ni répétition mesure surtout le placebo, la régression vers la moyenne et le hasard. Un effet de quelques % sur une force (créatine, protéines) est inférieur au « changement minimal détectable » d'un 1RM (exemple chiffré plus bas) : non testable seul.
 - Ce qui vaut la peine d'être mesuré : des **grands effets** (une tension d'hypertendu, une carence documentée, un décalage horaire) avec une **mesure répétable**.
 
+- **Pour les protocoles nutrition et muscle** (créatine, protéines, vitamine D) : voir [nutrition, longévité et muscle](nutrition-longevite-et-muscle.md).
+
 ## Mécanismes (pourquoi le bruit)
 
 ### Variabilité observée = vrai effet + erreur de mesure + variation du jour
