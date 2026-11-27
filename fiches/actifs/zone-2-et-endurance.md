@@ -145,5 +145,7 @@ Résumés lus via PubMed MCP. Les chiffres sont ceux des résumés.
 - PMID 32492705 : Ryan BJ et al., *J Clin Endocrinol Metab* 2020, HIIT vs MICT, adultes obèses, ECR. doi:10.1210/clinem/dgaa345 (résumé relu)
 - PMID 30183338 : Trewin AJ et al., *Am J Physiol Regul Integr Comp Physiol* 2018, HIIE vs endurance, respiration mitochondriale aiguë. doi:10.1152/ajpregu.00096.2018 (résumé relu)
 - PMID 34110230 : Cardinale DA et al., *J Appl Physiol* 2021, entraînement intensifié, athlètes d'élite. doi:10.1152/japplphysiol.00829.2020 (résumé relu)
+- PMID 36081752 : Accuracy of wrist-worn wearable devices for determining exercise intensity. *Digit Health* 2022. doi:10.1177/20552076221124393 (résumé relu)
+- PMID 43081371 : Evaluating Reliability and Validity of Heart Rate from the Garmin Instinct 2 During Deadlift Exercises at Different Intensities. *J Funct Morphol Kinesiol* 2026. doi:10.3390/jfmk11040471 (résumé relu)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
