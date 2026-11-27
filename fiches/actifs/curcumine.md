@@ -47,7 +47,7 @@ sources_verifiees: partielle
 - Interactions (anticoagulants, antiplaquettaires, chimiothérapies, CYP), grossesse, calculs biliaires : non recherchées dans cette fiche [?]. Prudence en cas de maladie du foie ou de traitement hépatotoxique.
 
 ## Mythes marketing démontés
-- « Anti-inflammatoire naturel qui remplace les AINS » : la baisse de CRP est petite (−0,58 mg/L) et les ECR d'arthrose sont de qualité faible (PMID 36804260, PMID 35935936) ; pas de comparaison solide avec les médicaments relue ici [?].
+- « Anti-inflammatoire naturel qui remplace les AINS » : la baisse de CRP est petite (−0,58 mg/L) et les ECR d'arthrose sont de qualité faible (PMID 36804260, PMID 35935936) ; revue Cochrane 2026 sur l'arthrose (PMID 43051256, CD014683, publiée le 2026-11-19 ; résumé lu) : 4 essais contre AINS (673 participants) existent, mais le résumé ne rapporte pas le résultat de cette comparaison, seulement celui contre placebo (douleur −0,72 point sur 10, IC 95 % −1,39 à −0,06, sous le seuil de 1,5 point ; « peu ou pas d'amélioration » selon les auteurs). Résultat contre AINS [?].
 - « Protège le cerveau / contre Alzheimer » : efficace chez le rongeur, nul sur la cognition globale chez l'humain (PMID 40579315).
 - « Plus c'est biodisponible, mieux c'est » : les cas d'hépatite concernent précisément les formes à haute biodisponibilité (PMID 32656820).
 - « Sans danger car naturel » : voir hépatotoxicité.
@@ -65,5 +65,6 @@ Voir aussi : [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md
 5. Kou H et al. *Front Immunol* 2023 — PMID 37325651 — [DOI](https://doi.org/10.3389/fimmu.2023.1121655)
 6. Yu L et al. *J Prev Alzheimers Dis* 2025 — PMID 40579315 — [DOI](https://doi.org/10.1016/j.tjpad.2025.100248)
 7. Lombardi N et al. *Br J Clin Pharmacol* 2021 — PMID 32656820 — [DOI](https://doi.org/10.1111/bcp.14460)
+8. Shirinsky I et al. *Cochrane Database Syst Rev* 2026 (CD014683) — PMID 43051256 — [DOI](https://doi.org/10.1002/14651858.CD014683.pub2)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
