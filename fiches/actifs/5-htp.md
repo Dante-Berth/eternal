@@ -38,7 +38,7 @@ Le 5-HTP est converti en sérotonine par une décarboxylase puis en mélatonine 
 Les deux publications portent sur 30 sujets âgés de 66 ± 3 ans, 100 mg/j, 12 semaines, même design sans placebo : probablement le même essai (non précisé), donc pas deux confirmations indépendantes (PMID 38309227, 40944161).
 
 ## Concentrations étudiées vs concentrations vendues
-- **Étudié** : 100 mg/j (sujets âgés) ; 100 mg × 2/j (MICI). Doses des essais de dépression : [?] absentes des résumés de la Cochrane (PMID 11869656) et de la méta-analyse de 2020 (PMID 31504850), textes intégraux non libres. **Médicament (RCP Levotonine)** : adulte 700 mg à 1 g/j, augmenté progressivement sur 2 à 4 semaines.
+- **Étudié** : 100 mg/j (sujets âgés) ; 100 mg × 2/j (MICI). Doses des essais de dépression : non précisées dans les résumés de la Cochrane (PMID 11869656) ni de la méta-analyse de 2020 (PMID 31504850), textes intégraux non libres. Seul dosage lu dans un essai de symptômes dépressifs : 50 mg/j pendant 4 semaines, 25 patients parkinsoniens, baisse de l'HDRS versus placebo [B, ECR unique n=25] (PMID 32067288, résumé lu). **Médicament (RCP Levotonine)** : adulte 700 mg à 1 g/j, augmenté progressivement sur 2 à 4 semaines.
 - **Vendu** : gélules d'extrait de Griffonia titré en 5-HTP (extraits « standardisés à 30 % » vus chez des revendeurs français, source de fait uniquement) ; teneurs et dosages du marché français : [?] non relevés. Des vendeurs invoquent une dose maximale « ANSES » de 50 à 100 mg/j : **aucun avis ANSES sur le 5-HTP ou le Griffonia retrouvé** (recherche web), donc chiffre non sourcé.
 
 ## Formes disponibles et statut
@@ -73,6 +73,7 @@ Aucune fiche produit.
 - PMID 37309284 — Mikkelsen N et al., *Basic Clin Pharmacol Toxicol* 2023. doi:10.1111/bcpt.13912 (résumé relu).
 - PMID 25978918 — Ostabal Artigas MI et al., *Med Clin (Barc)* 2015. doi:10.1016/j.medcli.2015.03.010 (titre seul lu ; pas de résumé dans PubMed).
 - PMID 15068828 — Das YT et al., *Toxicol Lett* 2004. doi:10.1016/j.toxlet.2003.12.070 (résumé relu).
+- PMID 32067288 — Meloni M et al., *Eur J Neurol* 2020. doi:10.1111/ene.14179 (résumé relu).
 - PMID 16023217 — Turner EH et al., *Pharmacol Ther* 2006. doi:10.1016/j.pharmthera.2005.06.004 (résumé relu).
 - PMID 33375373 — Maffei ME, *Int J Mol Sci* 2020. doi:10.3390/ijms22010181 (résumé relu).
 - PMID 6997735 — Sternberg EM et al., *N Engl J Med* 1980 (résumé relu).
