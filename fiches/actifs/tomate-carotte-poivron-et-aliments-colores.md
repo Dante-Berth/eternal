@@ -18,7 +18,7 @@ sources_verifiees: partielle
 - **Piège : le bêta-carotène en complément.** Les essais ATBC et CARET chez des fumeurs ont rapporté plus de tumeurs pulmonaires après une supplémentation élevée et prolongée ; d'autres études (Physicians' Health, Linxian) n'ont pas confirmé ; la revue qui le décrit est écrite par une salariée d'un fabricant de bêta-carotène (DSM) et conclut à un bénéfice chez les non-fumeurs en bonne santé [B, revue d'un auteur à conflit d'intérêts] (PMID 20155614). Les carotènes des aliments ne sont pas ceux des gélules à haute dose.
 
 ## Mécanisme
-Lycopène (tomate), bêta-carotène (carotte, poivron, courges), vitamine C et polyphénols. L'étude de 2026 sur la tomate note l'absence de dose-réponse au lycopène : l'effet, s'il existe, serait celui de l'aliment entier plutôt que d'une molécule isolée [?] (PMID 42300210, résumé tronqué dans les sources lues).
+Lycopène (tomate), bêta-carotène (carotte, poivron, courges), vitamine C et polyphénols. Une méta-analyse de 2026 sur la tomate (47 études dont 11 ECR, PMID 42300210, résumé lu) note l'absence de dose-réponse au lycopène et suggère une synergie de la matrice alimentaire plutôt que le lycopène seul (interprétation des auteurs) [B].
 
 ## Preuves par indication
 | Question | Résultat | Preuve |
