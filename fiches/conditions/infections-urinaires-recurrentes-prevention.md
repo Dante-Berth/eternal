@@ -14,7 +14,7 @@ sources_verifiees: partielle
 - D-mannose : méta-analyse de 3 petites études favorable (RR 0,23) mais le plus gros ECR (n=598) est négatif (51,0 % vs 55,7 %) [A, contradictoire].
 - Méthénamine hippurate : non-infériorité aux antibiotiques prophylactiques dans un ECR (ALTAR), mais méta-analyse non concluante [B].
 - Œstrogène vaginal après la ménopause : réduction des récidives dans des données observationnelles [B].
-- Une cystite récidivante = 2 épisodes en 6 mois ou 3 par an (définition courante, source officielle non relue [?]).
+- Une cystite récidivante = au moins 4 épisodes en 12 mois (HAS, « Choix et durées d'antibiothérapies : cystite aiguë simple, à risque de complication ou récidivante, de la femme », consultée le 2026-11-27). La définition « 2 épisodes en 6 mois ou 3 par an » qui figurait ici n'apparaît dans aucune source lue : retirée.
 
 ## Mécanismes
 Canneberge : proanthocyanidines empêchant l'adhésion d'E. coli (hypothèse). D-mannose : leurre des adhésines FimH (hypothèse). Méthénamine : libère du formaldéhyde en urine acide. Œstrogène : restaure flore vaginale à lactobacilles.
@@ -56,6 +56,6 @@ Canneberge : interactions avec la warfarine rapportées (non vérifiées ici [?]
 - Cochrane 2023, PMID 37068952 ; Am J Obstet Gynecol 2020, PMID 32497610 ; JAMA Intern Med 2024, PMID 38587819 ; Health Technol Assess 2022 (ALTAR), PMID 35535708 ; Br J Gen Pract 2021, PMID 34001538 ; Am J Obstet Gynecol 2023, PMID 37178856.
 - PMID 30285042 — Hooton TM et al., *JAMA Intern Med* 2018 (eau et cystites récidivantes, ECR n=140). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 31988085 — Scott AM et al., *Br J Gen Pract* 2020 (méta-analyse, apports liquidiens et ITU). Titre et auteurs vérifiés le 2026-11-20.
-- BDPM (fichiers téléchargés le 2026-11-22) : aucune spécialité de méthénamine avec autorisation active en France ; fosfomycine : 17 spécialités, toutes en liste I (2 réservées à l'usage hospitalier), remboursées à 65 % pour 15 d'entre elles ; nitrofurantoïne : 1 spécialité, liste I, remboursée à 65 %. ANSM et HAS : non consultées (statuts [?]).
+- BDPM (fichiers téléchargés le 2026-11-22) : aucune spécialité de méthénamine avec autorisation active en France ; fosfomycine : 17 spécialités, toutes en liste I (2 réservées à l'usage hospitalier), remboursées à 65 % pour 15 d'entre elles ; nitrofurantoïne : 1 spécialité, liste I, remboursée à 65 %. HAS (consultée le 2026-11-27, page cystite récidivante) : antibioprophylaxie par fosfomycine-trométamol 3 g si au moins 1 épisode par mois, après ECBU ; canneberge proposée à 36 mg/j de proanthocyanidines ; œstrogènes locaux proposés chez la femme ménopausée après avis gynécologique ; méthénamine non mentionnée. ANSM : non consultée (statut [?]).
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
