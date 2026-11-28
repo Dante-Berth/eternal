@@ -70,3 +70,6 @@ Dépistage du cancer du sein, du col de l'utérus, du poumon (fumeurs), de la pe
 
 ## Ajouts récents (2026-11-27)
 - [Syndrome métabolique](../../fiches/conditions/syndrome-metabolique.md)
+
+## Ajouts récents (2026-11-28)
+- [Métaux lourds : exposition et réduction](../../fiches/conditions/metaux-lourds-exposition-et-reduction.md)
