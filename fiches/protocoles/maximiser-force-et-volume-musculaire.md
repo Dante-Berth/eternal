@@ -19,6 +19,7 @@ Fiche de synthèse : elle classe les leviers par poids de preuve en renvoyant au
 - **Surplus calorique** : un déficit d'environ 500 kcal/j annule les gains de masse maigre, la force reste comparable [A] (PMID 34623696) ; un surplus d'environ 500 kcal/j a fait +2,8 % de masse maigre contre rien en alimentation libre, chez 21 athlètes [B, ECR n=21] (PMID 21851204).
 - **Sommeil** : 5 nuits à 4 h abaissent la synthèse des protéines myofibrillaires (1,24 vs 1,53 %/j) [B, ECR n=24] (PMID 32078168). Effet à long terme sur le gain de muscle : non trouvé [?].
 - **Produits « anabolisants » du marché gris (peptides, SARM, facteurs de croissance)** : aucune preuve humaine d'un gain de muscle sûr ; voir [IGF-1 LR3 et MGF](../actifs/igf-1-lr3-et-mgf.md) et les [sécrétagogues de la GH](../actifs/secretagogues-de-gh-et-hormone-de-croissance.md).
+- **Pour aller plus loin** : pour régler le tempo et le repos : [durée de répétition et tempo](../actifs/duree-de-repetition-et-tempo.md), [repos entre séries](../actifs/repos-entre-series.md).
 
 ## Pour qui (et pour qui pas)
 - Pour : adulte en bonne santé qui veut gagner du muscle ou de la force, y compris après 60 ans (la musculation est le traitement de référence de la [sarcopénie](../conditions/sarcopenie.md) [A], PMID 37057640).
