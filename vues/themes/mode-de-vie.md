@@ -112,3 +112,6 @@ Café et thé : voir [caféine](../../fiches/actifs/cafeine.md) et [thé et sant
 ## Ajouts récents (2026-11-27)
 - [Vapotage (cigarette électronique)](../../fiches/actifs/vapotage.md)
 - [Sachets de nicotine](../../fiches/actifs/nicotine-pouches.md)
+
+## Ajouts récents (2026-11-28)
+- [Jeûne 16:8 et prise de muscle](../../fiches/actifs/time-restricted-eating-et-muscle.md)
