@@ -21,6 +21,7 @@ sources_verifiees: partielle
 **Réserve** : une méta-analyse bayésienne (75 études, 1206 athlètes, PMID 41433039) trouve que tous les effets significatifs viennent d'essais à énergie non appariée : le bénéfice peut venir des calories/protéines totales, pas de la poudre [A]. Voir [alimentation](alimentation-recuperation.md).
 
 Voir aussi : [prise de masse, surplus calorique et recomposition](prise-de-masse-surplus-calorique-et-recomposition.md) (apport total, déficit, répartition en repas).
+- **Pour aller plus loin** : Pour la répartition sur la journée, la caséine nocturne et les sources végétales : [répartition des protéines](repartition-proteines-sur-la-journee.md), [protéines avant le coucher](proteines-avant-le-coucher-caseine.md), [protéines animales et végétales](proteines-animales-et-vegetales.md).
 
 ## Mécanisme
 Fourniture d'acides aminés pour la réparation et la synthèse musculaire. L'hypothèse « la whey stimule plus la synthèse protéique aiguë grâce à sa teneur en leucine » est admise par les auteurs d'une méta-analyse, mais les essais longs (≥ 6 semaines) ne montrent pas de supériorité sur la masse maigre ni la force (PMID 29722584) [A]. Le lien entre synthèse aiguë et gain à long terme n'est pas établi : chez 23 hommes novices, la synthèse myofibrillaire aiguë après la première séance (+235 % à 1-3 h, +184 % à 3-6 h) n'est pas corrélée à l'hypertrophie du quadriceps après 16 semaines (r = 0,02 à 0,16) [B, cohorte n=23] (PMID 24586775) ; une revue critique de cette relation en discute les limites méthodologiques (PMID 34697259).
