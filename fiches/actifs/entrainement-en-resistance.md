@@ -20,6 +20,7 @@ Complément ciblé de [exercice-physique.md](exercice-physique.md). Les gains de
 - **Sénior** : la résistance est l'intervention la plus efficace sur la force spécifique du muscle (SMD 0,65 ; I² 83,5 % ; le résumé cite 41 ECR toutes interventions confondues, sans isoler la part de la résistance) [A, forte hétérogénéité] (PMID 42570706).
 - **Mortalité** : activités de renforcement musculaire associées à 10-17 % de risque en moins (toutes causes, CVD, cancer total), maximum vers 30-60 min/semaine [B, méta-analyse de cohortes] (PMID 35228201).
 - Vitesse d'exécution / entraînement en puissance chez le sénior : aucune synthèse vérifiée retenue [?].
+- **Pour aller plus loin** : Pour la restriction du flux sanguin à faible charge : [restriction du flux sanguin (BFR)](restriction-du-flux-sanguin.md).
 
 ## Mécanisme
 Tension mécanique répétée, activation des motoneurones et synthèse protéique musculaire ; la force gagne aussi par adaptations neurales (la force progresse à RIR variable sans gain de taille proportionnel, cf. ci-dessus). Détail moléculaire non sourcé dans cette fiche [?].
