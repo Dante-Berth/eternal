@@ -74,3 +74,4 @@
 - [Restriction du flux sanguin (BFR)](../../fiches/actifs/restriction-du-flux-sanguin.md)
 - [Repos entre séries](../../fiches/actifs/repos-entre-series.md)
 - [Répartition des protéines sur la journée](../../fiches/actifs/repartition-proteines-sur-la-journee.md)
+- [Protéines avant le coucher et caséine](../../fiches/actifs/proteines-avant-le-coucher-caseine.md)
