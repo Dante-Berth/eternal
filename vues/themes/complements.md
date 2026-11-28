@@ -109,3 +109,6 @@ Une molécule = une fiche, avec une section par indication (cerveau, récupérat
 - [Propolis](../../fiches/actifs/propolis.md)
 - [Gelée royale](../../fiches/actifs/gelee-royale.md)
 - [Bicarbonate de sodium (performance sportive, tamponnage)](../../fiches/actifs/bicarbonate-de-sodium.md)
+
+## Ajouts récents (2026-11-28)
+- [Tribulus terrestris](../../fiches/actifs/tribulus-terrestris.md)
