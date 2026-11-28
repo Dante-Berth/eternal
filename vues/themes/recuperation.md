@@ -72,3 +72,4 @@
 ## Ajouts récents (2026-11-28)
 - [Durée de répétition et tempo](../../fiches/actifs/duree-de-repetition-et-tempo.md)
 - [Restriction du flux sanguin (BFR)](../../fiches/actifs/restriction-du-flux-sanguin.md)
+- [Repos entre séries](../../fiches/actifs/repos-entre-series.md)
