@@ -51,6 +51,9 @@ Complément alimentaire (déclaré comme tel ; aucun texte officiel DGCCRF relu 
 ## Retours utilisateurs (tolérance/texture uniquement)
 Non relevés de façon systématique [?].
 
+## Voir aussi
+- [Protéines avant le coucher et caséine](../actifs/proteines-avant-le-coucher-caseine.md) : moment de la prise (essais petits, la quantité totale compte).
+
 ## Sources
 - PMID 28698222 — Morton RW et al., *Br J Sports Med* 2018. doi:10.1136/bjsports-2017-097608
 - PMID 29722584 — Messina M et al., *Int J Sport Nutr Exerc Metab* 2018. doi:10.1123/ijsnem.2018-0071
