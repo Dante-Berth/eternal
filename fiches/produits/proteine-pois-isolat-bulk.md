@@ -46,6 +46,9 @@ Selon la marque : 1 portion (30 g) dans 300 mL d'eau, 1 à 3 portions/j selon be
 ## Retours utilisateurs (tolérance/texture uniquement)
 Note de 4/5 sur plus de 2 400 avis, « goût vanille naturel » loué sur la version aromatisée (bulk.com/fr, avis non relus ; arôme non comparable à la version neutre) [?]. Ballonnements éventuels : [?] non relevés.
 
+## Voir aussi
+- [Protéines animales et végétales : masse maigre](../actifs/proteines-animales-et-vegetales.md) : comparaison des sources sur la masse maigre (méta-analyse de 16 essais).
+
 ## Sources
 - PMID 28698222 — Morton RW et al., *Br J Sports Med* 2018. doi:10.1136/bjsports-2017-097608
 - PMID 33670701 — Lim MT et al., *Nutrients* 2021. doi:10.3390/nu13020661
