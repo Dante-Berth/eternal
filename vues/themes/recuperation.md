@@ -68,3 +68,6 @@
 - [Ostéopathie (manipulation ostéopathique)](../../fiches/actes/osteopathie.md)
 - [Kinésithérapie](../../fiches/actes/kinesitherapie.md)
 - [Chiropraxie (manipulation vertébrale)](../../fiches/actes/chiropractie.md)
+
+## Ajouts récents (2026-11-28)
+- [Durée de répétition et tempo](../../fiches/actifs/duree-de-repetition-et-tempo.md)

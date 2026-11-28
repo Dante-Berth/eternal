@@ -1,8 +1,8 @@
 # Famille : comportement
 
-Exercice, sommeil, exposition (froid, chaleur, son…). 55 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Exercice, sommeil, exposition (froid, chaleur, son…). 59 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (55)
+## Actifs (59)
 
 - [Adaptations neurales et force maximale](../../fiches/actifs/adaptations-neurales-et-force-maximale.md) [A] — muscle-os
 - [Athlètes et cognition : que montrent les comparaisons entre sports ?](../../fiches/actifs/athletes-et-cognition-comparaison-des-sports.md) [B] — cerveau, longevite
@@ -11,6 +11,8 @@ Exercice, sommeil, exposition (froid, chaleur, son…). 55 fiches. Page génér�
 - [Charge lourde-lente (HSR) pour les tendons : ce que disent les essais](../../fiches/actifs/charge-lourde-lente-tendon.md) [A] — muscle-os
 - [Contraction isométrique et douleur du tendon rotulien : effet immédiat, deux essais croisés](../../fiches/actifs/isometrique-rotulien-analgesie.md) [B] — muscle-os
 - [Course à pied](../../fiches/actifs/course-a-pied.md) [B] — coeur-metabolisme, longevite, muscle-os
+- [Durée de répétition et tempo (phase excentrique)](../../fiches/actifs/duree-de-repetition-et-tempo.md) [A] — muscle-os
+- [Entraînement avec restriction du flux sanguin (BFR)](../../fiches/actifs/restriction-du-flux-sanguin.md) [A] — muscle-os
 - [Entraînement concurrent et périodisation](../../fiches/actifs/entrainement-concurrent-et-periodisation.md) [A] — muscle-os
 - [Entraînement de puissance et de vitesse (power training, plyométrie, sprint)](../../fiches/actifs/entrainement-de-puissance-et-vitesse.md) [A] — muscle-os
 - [Entraînement en résistance (musculation)](../../fiches/actifs/entrainement-en-resistance.md) [A] — muscle-os
@@ -25,6 +27,7 @@ Exercice, sommeil, exposition (froid, chaleur, son…). 55 fiches. Page génér�
 - [Hydratation : boissons, aliments, solutés de réhydratation](../../fiches/actifs/hydratation.md) [A] — prevention, cerveau, muscle-os
 - [Hypertrophie : volume, fréquence, proximité de l'échec, charge, tempo et repos](../../fiches/actifs/hypertrophie-volume-frequence-et-proximite-de-lechec.md) [A] — muscle-os
 - [Immersion en eau froide / cryothérapie](../../fiches/actifs/immersion-froide.md) [A] — muscle-os
+- [Jeûne à fenêtre réduite (16:8) et prise de muscle](../../fiches/actifs/time-restricted-eating-et-muscle.md) [B] — muscle-os, coeur-metabolisme
 - [Lactate et longévité](../../fiches/actifs/lactate-et-longevite.md) [B] — longevite, cerveau, coeur-metabolisme, muscle-os
 - [Lactate, zone 5, souffrance et BDNF](../../fiches/actifs/lactate-zone-5-souffrance-et-bdnf.md) [A] — cerveau, longevite
 - [Liens sociaux, isolement et solitude](../../fiches/actifs/liens-sociaux-et-solitude.md) [B] — longevite, sante-mentale, coeur-metabolisme, cerveau
@@ -37,6 +40,7 @@ Exercice, sommeil, exposition (froid, chaleur, son…). 55 fiches. Page génér�
 - [Pliométrie et raideur du tendon : ce que montrent les méta-analyses](../../fiches/actifs/pliometrie-raideur-tendon.md) [A] — muscle-os
 - [Quel type d'exercice pour la mémoire et les fonctions exécutives ? Comparaisons directes](../../fiches/actifs/comparaison-types-exercice-memoire-fonctions-executives.md) [B] — cerveau, longevite
 - [Rameur / aviron (ergomètre Concept2)](../../fiches/actifs/rameur-aviron.md) [B] — coeur-metabolisme, longevite
+- [Repos entre séries : durée et progression](../../fiches/actifs/repos-entre-series.md) [B] — muscle-os
 - [Respiration lente et cohérence cardiaque](../../fiches/actifs/respiration-lente-et-coherence-cardiaque.md) [B] — sante-mentale, coeur-metabolisme
 - [Retour au sport après une tendinopathie : critères de reprise](../../fiches/actifs/retour-au-sport-tendon.md) [B] — muscle-os
 - [Sachets de nicotine](../../fiches/actifs/nicotine-pouches.md) [B] — prevention, sens-bouche, coeur-metabolisme

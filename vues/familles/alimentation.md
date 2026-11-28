@@ -1,8 +1,8 @@
 # Famille : alimentation
 
-Aliment, groupe d'aliments ou régime. 69 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Aliment, groupe d'aliments ou régime. 73 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (68)
+## Actifs (72)
 
 - [AGEs alimentaires (produits de glycation avancée) : réduire l'exposition](../../fiches/actifs/ages-glycation-alimentaire.md) [B] — coeur-metabolisme, longevite, prevention
 - [Ail et oignon (Allium)](../../fiches/actifs/ail-et-oignon.md) [A] — coeur-metabolisme, prevention
@@ -30,6 +30,7 @@ Aliment, groupe d'aliments ou régime. 69 fiches. Page générée par `python3 s
 - [Crucifères (brocoli, chou) et sulforaphane](../../fiches/actifs/cruciferes-brocoli-et-sulforaphane.md) [B] — prevention, coeur-metabolisme, longevite
 - [Céréales : comparatif et top 3](../../fiches/actifs/cereales-comparatif-et-top-3.md) [A] — coeur-metabolisme, prevention
 - [Céréales complètes vs raffinées (pain, riz, pâtes, céréales du petit-déjeuner)](../../fiches/actifs/cereales-completes-et-raffinees.md) [B] — coeur-metabolisme, prevention, longevite
+- [Glucides et hypertrophie](../../fiches/actifs/glucides-et-hypertrophie.md) [A] — muscle-os, longevite
 - [Graines de lin et graines de chia](../../fiches/actifs/graines-de-lin-et-chia.md) [A] — coeur-metabolisme, prevention
 - [Graisses saturées : réduire et par quoi remplacer](../../fiches/actifs/graisses-saturees-et-remplacement.md) [A] — coeur-metabolisme, prevention, longevite
 - [Grenade (jus, fruit, extraits)](../../fiches/actifs/grenade.md) [A] — coeur-metabolisme, prevention, longevite
@@ -47,6 +48,8 @@ Aliment, groupe d'aliments ou régime. 69 fiches. Page générée par `python3 s
 - [Pomme de terre et frites](../../fiches/actifs/pomme-de-terre-et-frites.md) [B] — coeur-metabolisme, prevention
 - [Prise de masse : surplus calorique, recomposition, protéines et déficit](../../fiches/actifs/prise-de-masse-surplus-calorique-et-recomposition.md) [B] — muscle-os
 - [Produits laitiers](../../fiches/actifs/produits-laitiers.md) [B] — coeur-metabolisme, muscle-os, prevention
+- [Protéines animales et végétales : masse maigre](../../fiches/actifs/proteines-animales-et-vegetales.md) [A] — muscle-os
+- [Protéines avant le coucher et caséine](../../fiches/actifs/proteines-avant-le-coucher-caseine.md) [B] — muscle-os
 - [Riz (blanc, complet) et arsenic](../../fiches/actifs/riz-blanc-complet-et-arsenic.md) [B] — coeur-metabolisme, prevention
 - [Régime anti-inflammatoire et indice inflammatoire alimentaire (DII)](../../fiches/actifs/regime-anti-inflammatoire.md) [B] — coeur-metabolisme, prevention, longevite
 - [Régime carnivore](../../fiches/actifs/regime-carnivore.md) [B] — coeur-metabolisme
@@ -63,6 +66,7 @@ Aliment, groupe d'aliments ou régime. 69 fiches. Page générée par `python3 s
 - [Régime à faible index glycémique](../../fiches/actifs/regime-faible-index-glycemique.md) [A] — coeur-metabolisme
 - [Régimes : comparatif et classement des preuves](../../fiches/actifs/regimes-comparatif.md) [A] — coeur-metabolisme, prevention, longevite
 - [Régimes végétarien et végétalien (vegan)](../../fiches/actifs/regime-vegetarien-vegetalien.md) [A] — coeur-metabolisme, prevention, muscle-os
+- [Répartition des protéines sur la journée](../../fiches/actifs/repartition-proteines-sur-la-journee.md) [B] — muscle-os
 - [Sarrasin, quinoa et pseudo-céréales](../../fiches/actifs/sarrasin-quinoa-et-pseudo-cereales.md) [B] — coeur-metabolisme, prevention
 - [Seigle et orge](../../fiches/actifs/seigle-et-orge.md) [A] — coeur-metabolisme, prevention
 - [Sodium et potassium (sel, substituts de sel)](../../fiches/actifs/sodium-et-potassium.md) [A] — coeur-metabolisme, prevention

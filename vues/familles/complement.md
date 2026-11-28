@@ -1,8 +1,8 @@
 # Famille : complement
 
-Complément alimentaire ou ingrédient de complément. 120 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Complément alimentaire ou ingrédient de complément. 121 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (94)
+## Actifs (95)
 
 - [5-HTP (5-hydroxytryptophane, Griffonia)](../../fiches/actifs/5-htp.md) [B] — sante-mentale
 - [Acide alpha-lipoïque (ALA)](../../fiches/actifs/acide-alpha-lipoique.md) [A] — coeur-metabolisme, longevite
@@ -85,6 +85,7 @@ Complément alimentaire ou ingrédient de complément. 120 fiches. Page génér�
 - [Taurine](../../fiches/actifs/taurine.md) [A] — longevite, coeur-metabolisme, muscle-os
 - [Thé et santé (vert, noir, oolong, matcha, pu-erh)](../../fiches/actifs/the-et-sante.md) [B] — coeur-metabolisme, cerveau
 - [Tongkat ali (Eurycoma longifolia)](../../fiches/actifs/tongkat-ali.md) [A] — hormones-sexualite, muscle-os
+- [Tribulus terrestris (prise de muscle et testostérone)](../../fiches/actifs/tribulus-terrestris.md) [B] — muscle-os, hormones-sexualite
 - [Urolithine A](../../fiches/actifs/urolithine-a.md) [B] — longevite
 - [Valériane](../../fiches/actifs/valeriane.md) [B] — sante-mentale, cerveau
 - [Vinaigre de cidre](../../fiches/actifs/vinaigre-de-cidre.md) [A] — coeur-metabolisme
