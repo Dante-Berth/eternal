@@ -17,6 +17,7 @@ Fiche de synthèse : elle classe les apports alimentaires et les compléments pa
 - **Muscle** : l'entraînement fait l'essentiel. Côté assiette : énergie suffisante (un déficit d'environ 500 kcal/j annule le gain de masse maigre [A], PMID 34623696) et protéines jusqu'à ~1,6 g/kg/j d'apport total, puis plateau [A] (PMID 28698222) ; la position ISSN 2026 donne 1,6-2,2 g/kg/j [A, position stand] (PMID 42867412).
 - **Compléments avec effet démontré** : créatine (+~1,4 kg de masse maigre chez l'adulte âgé, avec musculation) [A] (PMID 29138605). Protéines en poudre : petit effet, qui peut venir des calories totales [A] (PMID 28698222, PMID 41433039).
 - **Compléments souvent conseillés mais sans bénéfice démontré chez la personne non carencée** : vitamine D (81 ECR, fractures RR 1,00, chutes 0,97) [A] (PMID 30293909) ; calcium (fractures : « peu ou pas » d'effet) [A] (PMID 42161415) ; oméga-3 (mortalité totale inchangée, 86 ECR) [A] (PMID 32114706) ; magnésium (crampes sans bénéfice) [A] (PMID 32956536). Ils se dosent ou se corrigent sur carence, ils ne se prennent pas « par défaut ».
+- **Pour aller plus loin** : pour la répartition des protéines et les sources : [répartition des protéines](../actifs/repartition-proteines-sur-la-journee.md), [protéines animales et végétales](../actifs/proteines-animales-et-vegetales.md).
 
 ## Pour qui (et pour qui pas)
 - Pour : adulte en bonne santé qui veut hiérarchiser son alimentation et ses compléments pour vivre longtemps et garder ou gagner du muscle.
