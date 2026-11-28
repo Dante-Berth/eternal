@@ -15,6 +15,7 @@ sources_verifiees: partielle
 - **Ce qui compte, c'est le déficit énergétique**, pas l'horaire des repas [A, méta-analyse en réseau] (PMID 40367516).
 - **Régime mimant le jeûne (cures de 5 jours)** : petits bénéfices cardiométaboliques et signaux cliniques (diabète de type 2, Crohn) dans des ECR souvent financés par le fabricant ; aucune donnée de survie, supériorité sur une restriction énergétique simple non démontrée [B].
 - **Longévité humaine** : aucune donnée de mortalité ou de durée de vie ; seuls des marqueurs de « vitesse de vieillissement » ont bougé, modestement, sous 25 % de restriction pendant 2 ans [B, ECR unique, analyse post hoc] (PMID 37118425). L'allongement de durée de vie est démontré chez l'animal, pas chez l'humain [C].
+- **Pour aller plus loin** : Pour le jeûne 16:8 chez des personnes entraînées en surplus : [jeûne 16:8 et prise de muscle](time-restricted-eating-et-muscle.md).
 
 ## Mécanisme
 Non revérifié ici [?]. Les revues citées décrivent le JI comme une restriction énergétique déguisée.
