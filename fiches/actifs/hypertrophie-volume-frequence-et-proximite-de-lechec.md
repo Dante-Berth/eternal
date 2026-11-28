@@ -20,6 +20,7 @@ Fiche de détail pour la prise de muscle. Elle complète [entrainement-en-resist
 - **Tempo** : une large plage de durées de répétition (environ 0,5 à 8 s) donne la même hypertrophie [A] (PMID 25601394, 42709703).
 - **Amplitude et longueur musculaire** : pas de différence d'hypertrophie démontrée entre travail en position allongée et raccourcie (12 études) [A, jeunes adultes, écart de longueur faible] (PMID 40570881).
 - **Repos entre séries** : un seul petit ECR sur des hommes entraînés (n=21) trouve plus de gain à 3 min qu'à 1 min [B, ECR unique n=21] (PMID 26605807). Pas de méta-analyse vérifiée [?].
+- **Pour aller plus loin** : Pour le tempo, le repos et le BFR : [durée de répétition et tempo](duree-de-repetition-et-tempo.md), [repos entre séries](repos-entre-series.md), [restriction du flux sanguin](restriction-du-flux-sanguin.md).
 
 ## Mécanisme
 Tension mécanique répétée sur les fibres, recrutement des unités motrices de haut seuil quand la série approche l'échec, puis synthèse protéique. Un résumé d'experts (conférence de Jyväskylä 2025) décrit l'hypertrophie comme une croissance radiale (plus de myofibrilles) et longitudinale (sarcomères ajoutés le long des fibres) et note que volume hebdomadaire, repos entre séries et proximité de l'échec influencent le résultat alors que le choix des exercices est flexible [B, résumé de conférence, pas une méta-analyse] (PMID 42172438). Le détail moléculaire n'est pas repris ici [?].
