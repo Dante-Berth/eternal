@@ -16,6 +16,7 @@ sources_verifiees: partielle
 - **Reins sains : pas de signe d'atteinte, mais le recul manque** : eGFR en hausse (SMD 0,39) sans changement de la créatinine sérique (SMD 0,08, IC −0,09 à 0,25) ; les auteurs y voient plutôt une adaptation hémodynamique de courte durée et jugent l'effet rénal à long terme incertain [A, faible certitude] (PMID 42289790).
 - **Mortalité en cohortes : l'origine de la protéine compte** : plus de protéines végétales = moins de mortalité ; le total est associé soit à moins (RR 0,94), soit à plus (RR 1,05) de décès selon la méta-analyse [B, contradictoire] (PMID 32699048, 32076944).
 - **Diabète de type 2** : pas d'amélioration de la glycémie ni de la tension ; LDL et triglycérides un peu plus bas [A] (PMID 31466731).
+- **Pour aller plus loin** : Pour comparer les sources de protéines (animales, végétales) : [protéines animales et végétales](proteines-animales-et-vegetales.md).
 
 ## Mécanisme
 Non revérifié [?]. Pas d'étude lue ici ne tranche si les effets viennent des protéines ou de ce qu'elles remplacent (glucides, graisses).
