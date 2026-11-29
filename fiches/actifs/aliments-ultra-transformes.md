@@ -46,6 +46,10 @@ sources_verifiees: partielle
 ## Produits notables
 Aucun. Voir [régime anti-inflammatoire](regime-anti-inflammatoire.md), [régime méditerranéen](regime-mediterraneen.md), [boissons sucrées](boissons-sucrees-et-edulcorants.md), [prévention du diabète de type 2](../conditions/prevention-diabete-type-2.md).
 
+## Voir aussi
+
+- [Viande rouge et viande transformée](viande-rouge-et-transformee.md) : charcuteries transformées.
+
 ## Sources
 1. Barbaresko et al. *Crit Rev Food Sci Nutr* 2025 — PMID 38363072 — [DOI](https://doi.org/10.1080/10408398.2024.2317877)
 2. Dai et al. *Clin Nutr* 2024 — PMID 38688162 — [DOI](https://doi.org/10.1016/j.clnu.2024.04.016)

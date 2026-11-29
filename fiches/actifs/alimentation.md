@@ -69,6 +69,8 @@ Voir aussi : [Tension artérielle](../conditions/tension-arterielle.md) · [ApoB
 
 ## Voir aussi
 
+- [Produits laitiers](produits-laitiers.md) : lait, yaourt, fromage.
+- [Viande rouge et viande transformée](viande-rouge-et-transformee.md) : viandes rouges et charcuteries.
 - [Amidon résistant](amidon-resistant.md) : fibres fermentescibles.
 - [AGEs alimentaires (produits de glycation avancée) : réduire l'exposition](ages-glycation-alimentaire.md) : produits de glycation alimentaires.
 
