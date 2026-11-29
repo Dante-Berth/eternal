@@ -47,6 +47,10 @@ Pas de dose reprise. Les revues ne tranchent pas entre hormonal et non hormonal 
 ## Quand consulter
 Bouffées invalidantes, saignements après la ménopause, antécédent de cancer du sein ou de thrombose : avis médical ; critères détaillés non repris ici [?].
 
+## Voir aussi
+
+- [Soja et isoflavones](../actifs/soja-et-isoflavones.md) : option non hormonale étudiée.
+
 ## Sources
 - PMID 40592206 — Oliveira Amador WF et al., *Eur J Obstet Gynecol Reprod Biol* 2025 (réseau, traitements pharmacologiques). doi:10.1016/j.ejogrb.2025.114552
 - PMID 38016166 — Morga A et al., *Menopause* 2024 (fézolinétant vs hormonaux et non hormonaux). doi:10.1097/GME.0000000000002281

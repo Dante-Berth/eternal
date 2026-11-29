@@ -47,6 +47,10 @@ Pas de dose reprise. Le choix et le séquençage (contraceptif ou progestatif en
 ## Quand consulter
 Douleurs pelviennes menstruelles invalidantes, douleurs pendant les rapports ou à la défécation, difficulté à concevoir : avis gynécologique ; critères précis de la recommandation non repris ici [?].
 
+## Voir aussi
+
+- [SOPK (syndrome des ovaires polykystiques)](sopk-syndrome-ovaires-polykystiques.md) : autre trouble gynécologique hormonal.
+
 ## Sources
 - PMID 40373315 — Kou L et al., *Obstet Gynecol* 2025 (interventions pharmacologiques, méta-analyse en réseau). doi:10.1097/AOG.0000000000005923
 - PMID 40517509 — Dick A et al., *Eur J Obstet Gynecol Reprod Biol* 2025 (analogues de la GnRH et diénogest). doi:10.1016/j.ejogrb.2025.114093

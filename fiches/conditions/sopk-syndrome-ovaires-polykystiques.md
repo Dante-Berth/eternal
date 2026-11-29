@@ -61,6 +61,10 @@ sources_verifiees: partielle
 ## Quand consulter
 - Cycles irréguliers persistants, hirsutisme, acné ou chute de cheveux féminine ([alopécie androgénétique féminine](alopecie-androgenetique-femme.md), [acné](acne.md)), difficulté à concevoir, projet de grossesse, ou symptômes de diabète ou d'apnée du sommeil.
 
+## Voir aussi
+
+- [Aménorrhée hypothalamique fonctionnelle et déficit énergétique](amenorrhee-hypothalamique-et-deficit-energetique.md) : autre trouble du cycle.
+
 ## Sources
 - PMID 37583655 — Alesi S et al., *EClinicalMedicine* 2023. doi:10.1016/j.eclinm.2023.102162
 - PMID 39223729 : Teede HJ et al., Med J Aust 2024, résumé de la recommandation internationale 2023 (version australienne).
