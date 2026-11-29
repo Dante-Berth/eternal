@@ -58,6 +58,10 @@ Top 3 (preuve de l'actif, concentration, prix, tolérance) :
 3. Aucun troisième choix défendable : les shampooings « anti-chute » cosmétiques ne contiennent pas de kétoconazole.
 Autre générique : [Kétoconazole Viatris 2 %](../produits/ketoconazole-viatris-2-gel-sachet.md) (le générique Zentiva est supprimé depuis le 14/02/2025, Vidal).
 
+## Voir aussi
+
+- [Mycoses cutanées (teignes et dermatophytoses)](../conditions/mycoses-cutanees.md) : antifongique cutané.
+
 ## Sources
 - PMID 9669136 — Piérard-Franchimont C. et al., *Dermatology* 1998. doi:10.1159/000017954
 - PMID 15863844 — Jiang J. et al., *J Dermatol* 2005, souris. doi:10.1111/j.1346-8138.2005.tb00756.x

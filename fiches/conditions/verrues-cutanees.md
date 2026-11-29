@@ -47,6 +47,10 @@ Pas de dose. D'après les revues : acide salicylique en première intention ; cr
 ## Quand consulter
 Verrue qui saigne, change d'aspect, douloureuse, chez un diabétique ou une personne immunodéprimée, ou lésions extensives : avis médical ; critères détaillés non repris ici [?].
 
+## Voir aussi
+
+- [Mycoses cutanées (teignes et dermatophytoses)](mycoses-cutanees.md) : autre infection cutanée fréquente.
+
 ## Sources
 - PMID 22972052 — Kwok CS et al., *Cochrane Database Syst Rev* 2012 (traitements topiques des verrues). doi:10.1002/14651858.CD001781.pub3
 - PMID 21652750 — Cockayne S et al., *BMJ* 2011 (cryothérapie vs acide salicylique, verrues plantaires, ECR EVerT).
