@@ -69,6 +69,7 @@ Voir aussi : [Tension artérielle](../conditions/tension-arterielle.md) · [ApoB
 
 ## Voir aussi
 
+- [Spiruline et chlorelle](spiruline-et-chlorelle.md) : micro-algues.
 - [Huile de coco](huile-de-coco.md) : graisses saturées d'origine végétale.
 - [Graines de lin et graines de chia](graines-de-lin-et-chia.md) : sources végétales d'oméga-3.
 - [Produits laitiers](produits-laitiers.md) : lait, yaourt, fromage.
