@@ -79,6 +79,11 @@ Top 3 (critères : preuve de l'actif, concentration efficace, prix, tolérance) 
 Autres fiches : [Minoxidil Bailleul 2 %](../produits/minoxidil-bailleul-2-solution.md) (femme et homme, environ 3 €/mois, avec propylène glycol).
 Princeps : [Regaine Homme 5 % mousse](../produits/regaine-minoxidil-5-mousse.md) (même mousse qu'Alostil, importée, environ 24 €/mois).
 
+## Voir aussi
+
+- [Stémoxydine topique](stemoxydine.md) : autre traitement topique de l'alopécie androgénétique.
+- [Pyrilutamide (KX-826) et clascotérone topiques](pyrilutamide-et-clascoterone.md) : autre traitement topique de l'alopécie androgénétique.
+
 ## Sources
 - PMID 14996087 — Messenger A.G., Rundegren J., *Br J Dermatol* 2004, mécanismes. doi:10.1111/j.1365-2133.2004.05785.x
 - PMID 34159872 — Gupta A.K. et al., *J Dermatolog Treat* 2021, revue. doi:10.1080/09546634.2021.1945527

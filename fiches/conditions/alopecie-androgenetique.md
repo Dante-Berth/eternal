@@ -68,6 +68,10 @@ Voir [mode-de-vie-et-cheveux.md](mode-de-vie-et-cheveux.md) : aucune preuve fort
 ## Quand consulter
 Perte rapide ou diffuse, plaques, démangeaisons/inflammation, cheveux perdus chez une femme avec signes d'hyperandrogénie, ou avant tout traitement systémique.
 
+## Voir aussi
+
+- [Pyrilutamide (KX-826) et clascotérone topiques](../actifs/pyrilutamide-et-clascoterone.md) : traitements topiques en développement.
+
 ## Sources
 - PMID 42168420 — Bai Y. et al., *Aesthetic Plast Surg*, NMA combinaisons minoxidil (27 articles, n=3012). doi:10.1007/s00266-026-05872-6
 - PMID 41041440 — Xia Y. et al., *Front Med*, NMA minoxidil combiné. doi:10.3389/fmed.2025.1638496
