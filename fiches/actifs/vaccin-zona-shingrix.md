@@ -54,6 +54,10 @@ Shingrix (GSK) : seul disponible. Zostavax : plus commercialisé depuis juin 202
 - « Le vaccin du zona protège du Alzheimer » : association observationnelle, effet non causal démontré ; les ordres de grandeur des études naturelles sont incompatibles avec un effet du seul vaccin.
 - « Efficacité à 97 % » : c'est celle des 50 ans et plus dans ZOE-50 ; chez les 70 ans et plus elle est de 90 % environ, et il s'agit de zona, pas de mortalité.
 
+## Voir aussi
+
+- [Zona et névralgie post-zostérienne : antiviraux, topiques, médicaments de la douleur neuropathique](../conditions/zona-et-nevralgie-post-zosterienne.md) : maladie prévenue par le vaccin.
+
 ## Sources
 - PMID 27626517 — Cunningham AL et al., *N Engl J Med* 2016 (ZOE-70). doi:10.1056/NEJMoa1603800
 - PMID 26465999 — Lal H et al., *N Engl J Med* 2015 (ZOE-50, pas de résumé sur PubMed ; chiffre 97,2 % repris du résumé de ZOE-70)

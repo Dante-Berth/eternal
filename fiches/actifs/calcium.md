@@ -70,6 +70,10 @@ Aucune fiche produit calcium. Pour les compléments combinés, voir [vitamine D3
 
 À voir aussi : [Ostéoporose et densité osseuse](../conditions/osteoporose-et-densite-osseuse.md) · [Vitamine D](vitamine-d.md) · [Vitamine K2](vitamine-k2.md) · [Magnésium](magnesium.md).
 
+## Voir aussi
+
+- [Bisphosphonates et dénosumab (ostéoporose)](bisphosphonates-et-denosumab.md) : prévention de l'ostéoporose.
+
 ## Sources
 - PMID 10367025 — Heaney RP et al., *Osteoporos Int* 1999 (absorption du calcium, carbonate et citrate, étude au traceur). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 37181938 — Huo X et al., *Curr Dev Nutr* 2023 (compléments de calcium et risque CV, méta-analyse d'ECR). Titre et auteurs vérifiés le 2026-11-20.

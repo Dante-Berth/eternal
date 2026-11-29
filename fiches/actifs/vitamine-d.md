@@ -77,6 +77,10 @@ Voir aussi : [ostéoporose et densité osseuse](../conditions/osteoporose-et-den
 
 À voir aussi : [Dépression](../conditions/depression.md) · [Dents et parodontite](../conditions/dents-et-parodontite.md).
 
+## Voir aussi
+
+- [Bisphosphonates et dénosumab (ostéoporose)](bisphosphonates-et-denosumab.md) : prévention de l'ostéoporose.
+
 ## Sources
 - PMID 37380191 — Thompson B et al., *BMJ* 2023 (vitamine D et événements cardiovasculaires majeurs, essai D-Health). Titre et auteurs vérifiés sur PubMed le 2026-11-20. Seul le résumé a été lu : conclusion tronquée dans la source, formulation « pourrait réduire » reprise telle quelle.
 - PMID 42161415 — Massé O et al., *BMJ* 2026. doi:10.1136/bmj-2025-088050

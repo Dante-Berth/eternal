@@ -57,6 +57,7 @@ L'acte esthétique le mieux prouvé pour les rides d'expression du tiers supéri
 
 ## Voir aussi
 
+- [Hyperhidrose primaire : anticholinergiques, aluminium, toxine, chirurgie](../conditions/hyperhidrose.md) : option évaluée pour l'hyperhidrose.
 - [Bruxisme du sommeil : gouttières, biofeedback, toxine botulique](../conditions/bruxisme.md) : option évaluée pour le bruxisme.
 
 ## Sources

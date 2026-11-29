@@ -105,6 +105,11 @@ Pas de protocole chiffré (dose, volume d'exercice) dans les sources lues. Ordre
 ## Quand consulter
 Diagnostic initial par un médecin (rhumatologue, centre de la douleur) pour écarter une autre cause ; consulter si perte de poids inexpliquée, fièvre, faiblesse musculaire objective, idées suicidaires, ou aggravation brutale. Demander un avis spécialisé si deux classes de médicaments échouent.
 
+## Voir aussi
+
+- [Syndrome de fatigue chronique / encéphalomyélite myalgique : TCC, gestion de l'activité, exercice gradué contesté](syndrome-fatigue-chronique-encephalomyelite.md) : fatigue et douleurs associées.
+- [Cannabidiol (CBD)](../actifs/cannabidiol-cbd.md) : usage évoqué, preuves à lire dans la fiche.
+
 ## Sources
 - PMID 34813518 — Kundakci B et al., *Pain* 2022 (167 ECR, interventions non médicamenteuses). doi:10.1097/j.pain.0000000000002500
 - PMID 28984402 — Bernardy K et al., *Eur J Pain* 2018 (TCC, 29 ECR). doi:10.1002/ejp.1121

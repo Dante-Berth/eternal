@@ -43,6 +43,10 @@ sources_verifiees: partielle
 ## Produits notables
 Aucun. Voir [prévention AVC et infarctus](../conditions/prevention-avc-et-infarctus.md), [statines](statines.md), [score calcique coronaire](../conditions/depistage-score-calcique-coronaire-cac.md).
 
+## Voir aussi
+
+- [Colchicine à faible dose (prévention cardiovasculaire secondaire)](colchicine-prevention-cardiovasculaire.md) : autre levier de prévention cardiovasculaire.
+
 ## Sources
 1. Zheng et al. *JAMA* 2019 — PMID 30667501 — [DOI](https://doi.org/10.1001/jama.2018.20578)
 2. McNeil et al. *N Engl J Med* 2018 — PMID 30221597 — [DOI](https://doi.org/10.1056/NEJMoa1805819)

@@ -74,6 +74,10 @@ Les remnants riches en triglycérides sont environ 4 fois plus athérogènes par
 ## Quand consulter
 LDL-C très élevé ou antécédent familial d'infarctus précoce : avis médical (hypercholestérolémie familiale possible) ; seuils chiffrés non relus dans ce travail [?].
 
+## Voir aussi
+
+- [Score polygénique et tests génétiques grand public : risque cardiovasculaire et cancers](../conditions/depistage-genetique-score-polygenique-grand-public.md) : risque cardiovasculaire et génétique.
+
 ## Sources
 - PMID 42287590 — Comparing the 2025 ESC/EAS Focused Update and the 2026 ACC/AHA Dyslipidemia Guideline. *Cardiovasc Drugs Ther* 2026. doi:10.1007/s10557-026-07898-z
 - PMID 42579320 — Comparison of the 2025 ESC/EAS and 2026 ACC/AHA Guidelines for Dyslipidemia Management. *Eur J Prev Cardiol* 2026. doi:10.1093/eurjpc/zwag413

@@ -43,6 +43,10 @@ sources_verifiees: partielle
 ## Produits notables
 Aucun. Voir [aliments fermentés](aliments-fermentes-kefir-yaourt-kimchi.md), [calcium](calcium.md), [protéines](proteines.md), [régime méditerranéen](regime-mediterraneen.md).
 
+## Voir aussi
+
+- [Bisphosphonates et dénosumab (ostéoporose)](bisphosphonates-et-denosumab.md) : apport calcique et ostéoporose.
+
 ## Sources
 1. Guo et al. *Eur J Epidemiol* 2017 — PMID 28374228 — [DOI](https://doi.org/10.1007/s10654-017-0243-1)
 2. Soedamah-Muthu et al. *Am J Clin Nutr* 2011 — PMID 21068345 — [DOI](https://doi.org/10.3945/ajcn.2010.29866)

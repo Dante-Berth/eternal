@@ -56,6 +56,10 @@ Voir aussi : [Tabac et alcool](tabac-et-alcool.md).
 
 À voir aussi : [Dépression](depression.md) · [Audition et perte auditive](audition-et-perte-auditive.md) · [Dents et parodontite](dents-et-parodontite.md).
 
+## Voir aussi
+
+- [Sieste](../actifs/sieste.md) : sommeil et cognition.
+
 ## Sources
 - PMID 41016407 — Mendes et al., Lancet Healthy Longev 2025 (NMA, 109 RCT, 23 010 participants).
 - PMID 40049759 — Singh et al., Br J Sports Med 2025 (umbrella review).

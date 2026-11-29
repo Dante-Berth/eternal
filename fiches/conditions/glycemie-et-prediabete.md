@@ -127,6 +127,8 @@ Fiches « examen » liées : [glycémie à jeun et HGPO](../biomarqueurs/biomarq
 
 ## Voir aussi
 
+- [Syndrome métabolique](syndrome-metabolique.md) : cadre diagnostique voisin.
+- [Rétinopathie diabétique et dépistage](retinopathie-diabetique.md) : complication du diabète à dépister.
 - [Chrome (chrome trivalent, picolinate de chrome)](../actifs/chrome.md) : oligo-élément étudié sur la glycémie.
 - [Amidon résistant](../actifs/amidon-resistant.md) : effet sur la glycémie postprandiale.
 

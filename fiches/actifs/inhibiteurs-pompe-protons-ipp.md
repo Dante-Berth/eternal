@@ -74,6 +74,10 @@ Dose de l'ECR de sécurité : pantoprazole 40 mg/jour (PMID 31152740). Doses d'A
 ## Produits notables
 Aucune fiche produit (médicaments génériques et spécialités : pas de classement prix/preuve dans ce dépôt).
 
+## Voir aussi
+
+- [Dyspepsie fonctionnelle : IPP, antidépresseurs tricycliques, Helicobacter pylori, plantes](../conditions/dyspepsie-fonctionnelle.md) : IPP évalués dans la dyspepsie.
+
 ## Sources
 - PMID 41768276 — Al Hayek M et al., *EClinicalMedicine* 2026 (P-CAB et IPP pour l'œsophagite érosive, réseau de 39 ECR). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 30921222 — Liao S et al., *Medicine (Baltimore)* 2019 (IPP et hypomagnésémie, méta-analyse de 14 études). Titre et auteurs vérifiés le 2026-11-20.

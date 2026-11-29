@@ -45,6 +45,10 @@ Aucun protocole chiffré hormis les paramètres des essais ci-dessus (intermitte
 ## Quand consulter
 Essoufflement, douleur thoracique, malaises ou symptômes neurologiques persistants après une infection : avis médical ; critères d'orientation non repris des résumés lus [?].
 
+## Voir aussi
+
+- [Syndrome de fatigue chronique / encéphalomyélite myalgique : TCC, gestion de l'activité, exercice gradué contesté](syndrome-fatigue-chronique-encephalomyelite.md) : fatigue persistante, autre cadre.
+
 ## Sources
 - PMID 39603702 — Zeraatkar D. et al., *BMJ* 2024. doi:10.1136/bmj-2024-081318
 - PMID 37725376 — Pouliopoulou D.V. et al., *JAMA Netw Open* 2023. doi:10.1001/jamanetworkopen.2023.33838

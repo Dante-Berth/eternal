@@ -74,6 +74,10 @@ Voir aussi : [Glycémie et prédiabète](../conditions/glycemie-et-prediabete.md
 
 Fiches « examen » liées : [poids, IMC, tour de taille](../biomarqueurs/biomarqueur-poids-imc-tour-de-taille.md)
 
+## Voir aussi
+
+- [Cagrilintide et CagriSema (cagrilintide + sémaglutide)](cagrilintide.md) : autre molécule associée au sémaglutide.
+
 ## Sources
 - PMID 33567185 — Wilding JPH et al., STEP 1, *N Engl J Med* 2021. doi:10.1056/NEJMoa2032183 (résumé relu).
 - PMID 35658024 — Jastreboff AM et al., SURMOUNT-1, *N Engl J Med* 2022. doi:10.1056/NEJMoa2206038 (résumé relu).
