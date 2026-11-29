@@ -103,6 +103,10 @@ Voir aussi : [Tension artérielle](../conditions/tension-arterielle.md) · [ApoB
 
 À voir aussi : [Stress chronique et cortisol](../conditions/stress-chronique-et-cortisol.md) · [Anxiété](../conditions/anxiete.md) · [Dépression](../conditions/depression.md).
 
+## Voir aussi
+
+- [Course à pied](course-a-pied.md) : type d'activité d'endurance.
+
 ## Sources
 - PMID 37057640 — Shen Y et al., *J Cachexia Sarcopenia Muscle* 2023 (exercice et sarcopénie chez la personne âgée, méta-analyse en réseau de 42 ECR). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 42570706 — Ohta T. et al., *Ageing Res Rev* 2026 (force spécifique, 41 ECR). doi:10.1016/j.arr.2026.103271

@@ -105,6 +105,10 @@ Avant de démarrer si sédentaire de longue date et d'âge moyen ou plus, diabè
 
 Voir aussi : [mitochondries et vieillissement](../conditions/mitochondries.md).
 
+## Voir aussi
+
+- [Course à pied](course-a-pied.md) : mode d'entraînement d'endurance.
+
 ## Sources
 - PMID 11153730 — Tanaka H et al., *J Am Coll Cardiol* 2001. doi:10.1016/s0735-1097(00)01054-8
 - PMID 26920596 — Arena R et al., *Am Heart J* 2016. doi:10.1016/j.ahj.2015.12.006
