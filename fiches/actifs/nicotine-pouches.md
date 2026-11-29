@@ -41,6 +41,10 @@ sources_verifiees: partielle
 ## Produits notables
 - Aucun produit vérifié dans cette session.
 
+## Voir aussi
+
+- [Vapotage (cigarette électronique)](vapotage.md) : autre forme de nicotine hors combustion.
+
 ## Sources
 - PMID 39097712 : What is the impact of nicotine pouches on oral health: a systematic review (BMC Oral Health, 2024). Lu sur résumé.
 - PMID 40293136 : Oral Nicotine Pouches: Rising Popularity and State of the Science (Public Health Rep, 2026). Lu sur résumé.

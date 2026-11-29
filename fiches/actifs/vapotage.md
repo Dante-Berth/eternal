@@ -43,6 +43,10 @@ sources_verifiees: partielle
 ## Produits notables
 - Aucun produit vérifié dans cette session. Les sites de marques ne sont pas une preuve d'efficacité.
 
+## Voir aussi
+
+- [Sachets de nicotine](nicotine-pouches.md) : autre forme de nicotine hors combustion.
+
 ## Sources
 - PMID 37696529 : Pharmacological and electronic cigarette interventions for smoking cessation in adults: component network meta-analyses (Cochrane Database Syst Rev, 2023). Lu sur résumé.
 - PMID 40624045 : Association of electronic cigarette use and risk of COPD: a systematic review and meta-analysis (NPJ Prim Care Respir Med, 2025). Lu sur résumé.

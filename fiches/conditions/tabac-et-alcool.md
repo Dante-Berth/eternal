@@ -113,6 +113,10 @@ Non rédigés : les médicaments d'aide à l'arrêt et au sevrage (varénicline,
 
 Voir aussi : [Anxiété](anxiete.md) · [Dépression](depression.md) · [Vue : DMLA et cataracte](vue-dmla-et-cataracte.md) · [Audition et perte auditive](audition-et-perte-auditive.md) · [Dents et parodontite](dents-et-parodontite.md) · [Dépistage du cancer du poumon](depistage-cancer-poumon.md) · [Dépistage du cancer du sein](depistage-cancer-sein.md).
 
+## Voir aussi
+
+- [Sachets de nicotine](../actifs/nicotine-pouches.md) : formes de nicotine sans fumée.
+
 ## Sources
 - PMID 33411338 — Hartmann-Boyce J et al., *Cochrane Database Syst Rev* 2021 (interventions comportementales pour l'arrêt du tabac, vue d'ensemble et méta-analyse en réseau). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 37696529 — Lindson et al., Cochrane Database Syst Rev 2023 (NMA par composantes, 319 ECR, 157 179 participants ; 118 études financées par l'industrie).
