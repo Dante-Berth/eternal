@@ -75,6 +75,10 @@ Top selon CLAUDE.md (1. preuve de l'actif principal, 2. concentration efficace, 
 2. [Nooance Sérum Jeunesse 2 % peptides de cuivre](../produits/nooance-serum-jeunesse-peptides-cuivre.md) : % de cuivre plus élevé mais sans lien démontré avec un effet, environ 15–30 €/mois.
 3. Pas de troisième fiche : aucune autre formule n'apporterait plus de preuve. Alternative mieux prouvée pour les rides : rétinoïdes (voir [rides](../conditions/rides-et-sillons-nasogeniens.md)).
 
+## Voir aussi
+
+- [Palmitoyl tripeptide-1 et palmitoyl tripeptide-38 (Matrixyl 3000, Matrixyl Synthe'6)](palmitoyl-tripeptide-1-et-38.md) : autre peptide cosmétique.
+
 ## Sources
 1. Mortazavi SM et al. *Bioimpacts* 2024 — PMID 39963574 — [DOI](https://doi.org/10.34172/bi.30071)
 2. Miller TR et al. *Arch Facial Plast Surg* 2006 — PMID 16847171 — [DOI](https://doi.org/10.1001/archfaci.8.4.252)

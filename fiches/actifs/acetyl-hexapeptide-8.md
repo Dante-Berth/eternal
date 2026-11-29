@@ -54,6 +54,12 @@ sources_verifiees: partielle
 - [The Ordinary Multi-Peptide + Copper Peptides 1 %](../produits/the-ordinary-multi-peptide-copper-peptides-1.md) : contient l'AH-8 à concentration non déclarée, associé à d'autres peptides (effet isolé impossible à attribuer).
 - Alternative mieux prouvée pour les rides : rétinoïdes ([rides](../conditions/rides-et-sillons-nasogeniens.md)).
 
+## Voir aussi
+
+- [Palmitoyl tripeptide-1 et palmitoyl tripeptide-38 (Matrixyl 3000, Matrixyl Synthe'6)](palmitoyl-tripeptide-1-et-38.md) : autre peptide cosmétique.
+- [Syn-Ake (dipeptide diaminobutyroyl benzylamide diacétate)](syn-ake.md) : autre peptide « anti-rides » à preuves similaires.
+- [SNAP-8 (acétyl octapeptide-3)](snap-8.md) : autre peptide « anti-rides » à preuves similaires.
+
 ## Sources
 1. Raikou V et al. *J Cosmet Dermatol* 2017 — PMID 28150423 — [DOI](https://doi.org/10.1111/jocd.12314)
 2. Aruan RR et al. *J Clin Aesthet Dermatol* 2023 — PMID 36909866 (pas de DOI)
