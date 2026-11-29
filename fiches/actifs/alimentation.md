@@ -69,6 +69,8 @@ Voir aussi : [Tension artérielle](../conditions/tension-arterielle.md) · [ApoB
 
 ## Voir aussi
 
+- [Huile de coco](huile-de-coco.md) : graisses saturées d'origine végétale.
+- [Graines de lin et graines de chia](graines-de-lin-et-chia.md) : sources végétales d'oméga-3.
 - [Produits laitiers](produits-laitiers.md) : lait, yaourt, fromage.
 - [Viande rouge et viande transformée](viande-rouge-et-transformee.md) : viandes rouges et charcuteries.
 - [Amidon résistant](amidon-resistant.md) : fibres fermentescibles.

@@ -90,6 +90,10 @@ Si le but est de choisir un modèle global pour le cœur et le métabolisme, c'e
 
 Voir aussi : [alimentation, synthèse transversale](alimentation.md), [alimentation et cerveau](alimentation-cerveau.md), [déclin cognitif et neurodégénérescence](../conditions/declin-cognitif-et-neurodegenerescence.md), [dépression](../conditions/depression.md), [légumineuses](legumineuses.md), [céréales complètes](cereales-completes-et-raffinees.md), [légumes : tier list](legumes-comparatif-et-tier-list.md), [oméga-3](omega-3.md), [tension artérielle](../conditions/tension-arterielle.md), [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md).
 
+## Voir aussi
+
+- [Hydroxytyrosol](hydroxytyrosol.md) : polyphénol de l'huile d'olive.
+
 ## Sources
 - PMID 29897866 — Estruch R et al., *N Engl J Med* 2018 (republication corrigée de PREDIMED). doi:10.1056/NEJMoa1800389
 - PMID 23432189 — Estruch R et al., *N Engl J Med* 2013 (publication retirée). doi:10.1056/NEJMoa1200303

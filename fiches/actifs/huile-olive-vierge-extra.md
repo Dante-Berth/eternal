@@ -60,6 +60,10 @@ Fiche d'aliment générique, aucun produit fiché.
 
 Voir aussi : [graisses saturées et remplacement](graisses-saturees-et-remplacement.md) · [stérols et stanols](sterols-et-stanols-vegetaux.md) · [noix et fruits à coque](noix-et-fruits-a-coque.md) (l'autre bras de PREDIMED) · [alimentation : synthèse](alimentation.md) · [lipides et ApoB](../conditions/apob-lipides-et-statines.md) · [glycémie et prédiabète](../conditions/glycemie-et-prediabete.md) · [alimentation et cerveau](alimentation-cerveau.md).
 
+## Voir aussi
+
+- [Hydroxytyrosol](hydroxytyrosol.md) : polyphénol de l'huile d'olive.
+
 ## Sources
 - PMID 39080785 — Abdollahi S et al., *BMC Nutr* 2024 (effet des huiles alimentaires sur le poids, méta-analyse en réseau de 42 essais). Titre et auteur vérifiés sur PubMed le 2026-11-20. doi:10.1186/s40795-024-00907-0
 - PMID 29897866 — Estruch et al., *N Engl J Med* 2018 (PREDIMED, publication corrigée). doi:10.1056/NEJMoa1800389
