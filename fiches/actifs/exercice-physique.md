@@ -105,6 +105,7 @@ Voir aussi : [Tension artérielle](../conditions/tension-arterielle.md) · [ApoB
 
 ## Voir aussi
 
+- [Sédentarité et position assise](sedentarite-et-position-assise.md) : le risque lié au temps assis.
 - [Course à pied](course-a-pied.md) : type d'activité d'endurance.
 
 ## Sources

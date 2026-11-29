@@ -54,6 +54,7 @@ Voir aussi [sciatique](sciatique-hernie-discale.md) si la douleur descend dans l
 
 ## Voir aussi
 
+- [Sédentarité et position assise](../actifs/sedentarite-et-position-assise.md) : position assise prolongée.
 - [Kinésithérapie](../actes/kinesitherapie.md) : rééducation, premier choix avec l'exercice.
 - [Ostéopathie (manipulation ostéopathique)](../actes/osteopathie.md) : manipulation ostéopathique.
 - [Chiropraxie (manipulation vertébrale)](../actes/chiropractie.md) : manipulation vertébrale, données dans la fiche.
