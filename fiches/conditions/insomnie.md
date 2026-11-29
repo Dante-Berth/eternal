@@ -96,6 +96,7 @@ Insomnie depuis 3 mois ou plus avec retentissement ; ronflements forts, pauses r
 
 ## Voir aussi
 
+- [Valériane](../actifs/valeriane.md) : plante étudiée sur le sommeil.
 - [Hypnose](../actes/hypnose.md) : approche non médicamenteuse.
 
 ## Sources

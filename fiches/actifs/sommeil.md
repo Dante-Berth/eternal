@@ -103,6 +103,11 @@ Voir aussi : [Sommeil profond (N3) : leviers et preuves](sommeil-profond.md) · 
 
 À voir aussi : [Stress chronique et cortisol](../conditions/stress-chronique-et-cortisol.md) · [Anxiété](../conditions/anxiete.md) · [Dépression](../conditions/depression.md).
 
+## Voir aussi
+
+- [Valériane](valeriane.md) : plante étudiée sur le sommeil.
+- [Sieste](sieste.md) : sieste et dette de sommeil.
+
 ## Sources
 - PMID 42679410 — Dawson S et al., *Geriatr Nurs* 2026 (couverture lestée, essai croisé pilote, démence). doi:10.1016/j.gerinurse.2026.104269
 - PMID 43060647 — Shan J et al., *Front Aging Neurosci* 2026 (protocole LIFECODES, essai randomisé en cours). doi:10.3389/fnagi.2026.1837717
