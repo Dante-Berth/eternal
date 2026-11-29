@@ -94,6 +94,10 @@ Insomnie chronique = difficultés d'endormissement ou de maintien du sommeil ave
 ## Quand consulter
 Insomnie depuis 3 mois ou plus avec retentissement ; ronflements forts, pauses respiratoires, somnolence au volant ; idées dépressives ou anxiété ; prise de somnifères depuis plus de 4 semaines ; chutes ou confusion chez une personne âgée.
 
+## Voir aussi
+
+- [Hypnose](../actes/hypnose.md) : approche non médicamenteuse.
+
 ## Sources
 - PMID 40555730 — Kishi T et al., *Transl Psychiatry* 2025 (méta-analyse en réseau, daridorexant, lemborexant, suvorexant). doi:10.1038/s41398-025-03439-8
 - PMID 37677076 — Cheng JY et al., *J Clin Sleep Med* 2024 (lemborexant et apnée obstructive, essai croisé). Titre et auteurs vérifiés sur PubMed le 2026-11-20.

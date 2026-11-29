@@ -114,6 +114,10 @@ Pas de dose : ce qu'un médecin évalue et dans quel ordre.
 
 Voir aussi : [Stress chronique et cortisol](stress-chronique-et-cortisol.md) · [Dépression](depression.md).
 
+## Voir aussi
+
+- [Hypnose](../actes/hypnose.md) : approche non médicamenteuse.
+
 ## Sources
 - PMID 29451967 — Carpenter JK et al., *Depress Anxiety* 2018. doi:10.1002/da.22728 (résumé relu ; financement NIH).
 - PMID 36534317 — Bhattacharya S et al., *Curr Psychiatry Rep* 2022. doi:10.1007/s11920-022-01402-8 (résumé relu).
