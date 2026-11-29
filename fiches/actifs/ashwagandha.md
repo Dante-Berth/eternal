@@ -66,6 +66,10 @@ Aucune fiche produit pour l'instant. Avant tout achat : vérifier la partie de p
 
 Voir aussi : [Stress chronique et cortisol](../conditions/stress-chronique-et-cortisol.md) · [Anxiété](../conditions/anxiete.md).
 
+## Voir aussi
+
+- [Amoseeds Ashwagandha KSM-66 Bio 5 % withanolides](../produits/amoseeds-ashwagandha-ksm-66-bio.md) : produit vendu à base d'ashwagandha.
+
 ## Sources
 - PMID 42199854 — Zhu X et al., *Front Pharmacol* 2026 (ashwagandha, cognition et fonction physique, revue systématique et méta-analyse de 20 études). Titre et auteurs vérifiés sur PubMed le 2026-11-20.
 - PMID 36017529 — Akhgarjand C et al., *Phytother Res* 2022. doi:10.1002/ptr.7598 (résumé relu).
