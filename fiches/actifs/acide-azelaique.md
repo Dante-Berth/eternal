@@ -58,6 +58,10 @@ Aucune fiche produit à ce jour.
 
 Voir aussi : [niacinamide](niacinamide.md), [rétinoïdes](retinoides.md), [vitamine C](vitamine-c.md), [peelings](../actes/peelings.md).
 
+## Voir aussi
+
+- [Hydroquinone (mélasma)](hydroquinone.md) : autre éclaircissant topique.
+
 ## Sources
 - PMID 38734843 — Shucheng H et al., *Dermatol Ther (Heidelb)* 2024. doi:10.1007/s13555-024-01176-2
 1. King S et al. *J Cosmet Dermatol* 2023 — PMID 37550898 — [DOI](https://doi.org/10.1111/jocd.15923)

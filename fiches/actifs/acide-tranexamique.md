@@ -57,6 +57,10 @@ Aucune fiche produit à ce jour.
 
 Voir aussi : [microneedling](../actes/microneedling.md), [lasers fractionnés](../actes/lasers-fractionnes.md), [vitamine C](vitamine-c.md), [acide azélaïque](acide-azelaique.md), [protection solaire](protection-solaire.md).
 
+## Voir aussi
+
+- [Hydroquinone (mélasma)](hydroquinone.md) : éclaircissant du mélasma, statut réglementaire.
+
 ## Sources
 1. Calacattawi R et al. *J Dermatolog Treat* 2024 — PMID 38843906 — [DOI](https://doi.org/10.1080/09546634.2024.2361106)
 2. Chen LY et al. *Facial Plast Surg Aesthet Med* 2025 — PMID 39574359 — [DOI](https://doi.org/10.1089/fpsam.2024.0187)
