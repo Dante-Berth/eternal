@@ -58,6 +58,10 @@ Le PRP augmente modestement la densité capillaire dans l'alopécie androgénét
 - **« Le PRP épaissit le cheveu »** [M] : les méta-analyses de 2023, 2024 et 2025 ne trouvent pas d'effet significatif sur le diamètre [A] (PMID 37533146, 39013743, 40944844). Les gains d'épaisseur spectaculaires (+26,8 %) viennent d'une étude avant/après sans groupe témoin [B] (PMID 42682108).
 - **« 90 % de satisfaction »** : chiffres d'essais individuels courts, non poolés [A, faible certitude] (PMID 42799286).
 
+## Voir aussi
+
+- [PRP (plasma riche en plaquettes) pour les lésions aiguës des ischio-jambiers : retour au sport](../actifs/prp-lesion-ischio-aigue.md) : usage du PRP dans les lésions aiguës.
+
 ## Sources
 - Anitua E et al., *Dermatol Ther (Heidelb)* 2025 — PMID 40944844 — [DOI](https://doi.org/10.1007/s13555-025-01542-8)
 - Kieling L et al., *An Bras Dermatol* 2024 — PMID 39013743 — [DOI](https://doi.org/10.1016/j.abd.2024.01.002)

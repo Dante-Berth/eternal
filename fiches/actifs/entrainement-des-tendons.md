@@ -96,6 +96,10 @@ Résumé : plausible pour la force **explosive**, **non démontré pour la force
 - Événements indésirables sous BFR et électrolyse : rares et non graves, estimation précise impossible [A, faible à modérée certitude pour l'électrolyse ; B pour le BFR].
 - Douleur croissante, gonflement, claquement : consulter ([tendinopathies.md](../conditions/tendinopathies.md)).
 
+## Voir aussi
+
+- [Retour au sport après une tendinopathie : critères de reprise](retour-au-sport-tendon.md) : critères de reprise après tendinopathie.
+
 ## Sources
 - Cooper K. et al., *Health Technol Assess* 2023. doi:10.3310/TFWS2748
 - Beyer R. et al., *Am J Sports Med* 2015. doi:10.1177/0363546515584760
