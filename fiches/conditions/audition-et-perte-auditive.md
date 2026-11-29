@@ -138,6 +138,11 @@ sources_verifiees: partielle
 - Ginkgo : pas de saignement ni de convulsion grave dans 4 études, 1 154 participants, certitude faible (PMID 36383762).
 - Ginkgo et anticoagulants ou antiplaquettaires : risque de saignement signalé (PMID 32478963) ; le RCP de Tanakan demande l'avis d'un médecin avant l'association (ANSM/BDPM, consulté le 2026-10-13). Contre-indiqué pendant la grossesse (même RCP).
 
+## Voir aussi
+
+- [Bruit, casque et écouteurs](bruit-casque-ecouteurs.md) : exposition au bruit.
+- [Acouphènes persistants : TCC, aides auditives, ce qui n'a pas de preuve](acouphenes.md) : symptôme fréquent de l'atteinte auditive.
+
 ## Sources
 - PMID 26747711 — Kurata N et al., *JAMA Otolaryngol Head Neck Surg* 2016.
 - PMID 38324255 — Elmazoska I et al., *J Speech Lang Hear Res* 2024.

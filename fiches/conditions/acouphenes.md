@@ -49,6 +49,10 @@ Pas de dose. Ordre logique d'après la recommandation 2026 : examen clinique cib
 ## Quand consulter
 Acouphène unilatéral, pulsatile, associé à une perte d'audition brutale ou à des vertiges : avis médical rapide ; critères précis non repris ici [?]. Propos suicidaires : urgence.
 
+## Voir aussi
+
+- [VPPB (vertige positionnel paroxystique bénin) : manœuvre d'Epley et récidives](vppb-vertige-positionnel.md) : vertige, à distinguer des acouphènes.
+
 ## Sources
 - PMID 42861423 — Adams ME et al., *Otolaryngol Head Neck Surg* 2026 (recommandation, mise à jour). doi:10.1002/ohn.70417
 - PMID 31912887 — Fuller T et al., *Cochrane Database Syst Rev* 2020 (TCC). doi:10.1002/14651858.CD012614.pub2
