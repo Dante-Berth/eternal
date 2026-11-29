@@ -67,6 +67,11 @@ Voir aussi : [Tension artérielle](../conditions/tension-arterielle.md) · [ApoB
 
 À voir aussi : [Stress chronique et cortisol](../conditions/stress-chronique-et-cortisol.md) · [Dépression](../conditions/depression.md) · [Vue : DMLA et cataracte](../conditions/vue-dmla-et-cataracte.md) · [Dents et parodontite](../conditions/dents-et-parodontite.md).
 
+## Voir aussi
+
+- [Amidon résistant](amidon-resistant.md) : fibres fermentescibles.
+- [AGEs alimentaires (produits de glycation avancée) : réduire l'exposition](ages-glycation-alimentaire.md) : produits de glycation alimentaires.
+
 ## Sources
 - PMID 39797935 — Fekete et al., *Geroscience* 2025 (régime méditerranéen et cognition). doi:10.1007/s11357-024-01488-3
 - PMID 42145807 — Nwaopara A., Woolery-Lloyd H., *Am J Lifestyle Med* 2026 (mode de vie et vieillissement cutané). doi:10.1177/15598276261450495
