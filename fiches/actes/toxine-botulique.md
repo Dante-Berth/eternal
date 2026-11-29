@@ -55,6 +55,10 @@ L'acte esthétique le mieux prouvé pour les rides d'expression du tiers supéri
 - **« Baby botox / micro-botox = lifting sans chirurgie »** [M] : aucune preuve exploitable [B] (PMID 35560135).
 - **« Crèmes et peptides effet botox »** [M] : voir la fiche [rides](../conditions/rides-et-sillons-nasogeniens.md).
 
+## Voir aussi
+
+- [Bruxisme du sommeil : gouttières, biofeedback, toxine botulique](../conditions/bruxisme.md) : option évaluée pour le bruxisme.
+
 ## Sources
 - Camargo CP et al., *Cochrane Database Syst Rev* 2021 — PMID 34224576 — [DOI](https://doi.org/10.1002/14651858.CD011301.pub2)
 - Rahman E et al., *Aesthet Surg J* 2023 — PMID 36099476 — [DOI](https://doi.org/10.1093/asj/sjac253)

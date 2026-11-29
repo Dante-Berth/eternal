@@ -118,6 +118,12 @@ Recherche limitée : les revues trouvées portent sur des détails de prothèse 
 - Diabète mal contrôlé avec gencives abîmées : traiter la parodontite fait partie du suivi [A] (PMID 35420698).
 - Enfants et adolescents : examen annuel M'T dents jusqu'à 24 ans.
 
+## Voir aussi
+
+- [Cancer de la bouche et dépistage oral](cancer-de-la-bouche-depistage.md) : examen de la cavité buccale.
+- [Propolis](../actifs/propolis.md) : usage bucco-dentaire, données limitées.
+- [Bruxisme du sommeil : gouttières, biofeedback, toxine botulique](bruxisme.md) : usure et douleur dentaires.
+
 ## Sources
 - PMID 40024264 — GBD 2021, oral conditions, *Lancet* 2025. doi:10.1016/S0140-6736(24)02811-3 (résumé relu ; financement Fondation Gates).
 - PMID 39192495 — Nascimento GG et al., sévère périodontite et édentement 2021, *J Periodontal Res* 2024. doi:10.1111/jre.13337 (résumé relu).
