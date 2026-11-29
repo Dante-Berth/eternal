@@ -79,6 +79,11 @@ Repères tirés des fiches existantes, sans posologie médicamenteuse :
 
 Fiches « examen » liées : [poids, IMC, tour de taille](../biomarqueurs/biomarqueur-poids-imc-tour-de-taille.md)
 
+## Voir aussi
+
+- [Acide phosphatidique (phosphatidic acid)](../actifs/acide-phosphatidique.md) : signalisation de l'hypertrophie.
+- [Acide ursolique](../actifs/acide-ursolique.md) : étudié sur le muscle, données surtout animales.
+
 ## Sources
 - PMID 30312372 — Cruz-Jentoft AJ et al., EWGSOP2, *Age Ageing* 2019. doi:10.1093/ageing/afy169 (résumé et tableau des seuils du texte intégral relus).
 - PMID 38520141 — Kirk B et al., GLIS, *Age Ageing* 2024. doi:10.1093/ageing/afae052 (résumé relu).
