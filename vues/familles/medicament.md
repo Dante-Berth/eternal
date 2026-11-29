@@ -1,16 +1,18 @@
 # Famille : medicament
 
-Molécule pharmaceutique, autorisée ou expérimentale (hors peptides). 53 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
+Molécule pharmaceutique, autorisée ou expérimentale (hors peptides). 56 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main.
 
-## Actifs (41)
+## Actifs (44)
 
 - [Acarbose (usage longévité)](../../fiches/actifs/acarbose.md) [B] — coeur-metabolisme, longevite
 - [Acide azélaïque](../../fiches/actifs/acide-azelaique.md) [A] — peau
 - [Acide tranexamique (mélasma)](../../fiches/actifs/acide-tranexamique.md) [A] — peau
+- [Adrénaline](../../fiches/actifs/adrenaline.md) [A] — coeur-metabolisme, sante-mentale, prevention
 - [Aspirine faible dose (prévention cardiovasculaire)](../../fiches/actifs/aspirine-prevention-cardiovasculaire.md) [A] — coeur-metabolisme, prevention
 - [Bisphosphonates et dénosumab (ostéoporose)](../../fiches/actifs/bisphosphonates-et-denosumab.md) [A] — muscle-os, prevention
 - [Colchicine à faible dose (prévention cardiovasculaire secondaire)](../../fiches/actifs/colchicine-prevention-cardiovasculaire.md) [A] — coeur-metabolisme, prevention
 - [DHEA (déhydroépiandrostérone, prastérone)](../../fiches/actifs/dhea.md) [B] — longevite, hormones-sexualite
+- [Dopamine](../../fiches/actifs/dopamine.md) [A] — cerveau, sante-mentale, coeur-metabolisme
 - [Dutastéride](../../fiches/actifs/dutasteride.md) [A] — cheveux
 - [Finastéride](../../fiches/actifs/finasteride.md) [A] — cheveux
 - [Flibansérine](../../fiches/actifs/flibanserine.md) [A] — hormones-sexualite
@@ -27,6 +29,7 @@ Molécule pharmaceutique, autorisée ou expérimentale (hors peptides). 53 fiche
 - [Minoxidil](../../fiches/actifs/minoxidil.md) [A] — cheveux
 - [Minoxidil oral à faible dose](../../fiches/actifs/minoxidil-oral.md) [B] — cheveux
 - [Nicotinamide orale (vitamine B3) et cancers cutanés](../../fiches/actifs/nicotinamide-orale.md) [A] — peau, prevention
+- [Noradrénaline](../../fiches/actifs/noradrenaline.md) [A] — coeur-metabolisme, cerveau, sante-mentale
 - [Peroxyde de benzoyle (acné)](../../fiches/actifs/peroxyde-de-benzoyle.md) [A] — peau
 - [PRP (plasma riche en plaquettes) pour les lésions aiguës des ischio-jambiers : retour au sport](../../fiches/actifs/prp-lesion-ischio-aigue.md) [A] — muscle-os
 - [Psilocybine](../../fiches/actifs/psilocybine.md) [A] — sante-mentale, cerveau, longevite

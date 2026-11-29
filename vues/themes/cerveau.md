@@ -29,6 +29,9 @@
 - [Exercice physique](../../fiches/actifs/exercice-physique.md) · [Sommeil](../../fiches/actifs/sommeil.md) · [Sommeil profond](../../fiches/actifs/sommeil-profond.md) · [Thermorégulation du sommeil](../../fiches/actifs/thermoregulation-du-sommeil.md) · [Alimentation : synthèse](../../fiches/actifs/alimentation.md)
 - [Créatine](../../fiches/actifs/creatine.md) · [Oméga-3 (EPA/DHA)](../../fiches/actifs/omega-3.md)
 
+## Neurotransmetteurs et catécholamines
+- [Noradrénaline](../../fiches/actifs/noradrenaline.md) · [Dopamine](../../fiches/actifs/dopamine.md) · [Adrénaline (et « adrénaline maxxing »)](../../fiches/actifs/adrenaline.md)
+
 ## Ajouts récents (2026-11-27)
 - [Vitamine B1 (thiamine)](../../fiches/actifs/vitamine-b1-thiamine.md)
 - [Vitamine B2 (riboflavine)](../../fiches/actifs/vitamine-b2.md)

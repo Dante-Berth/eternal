@@ -27,6 +27,9 @@ Périmètre : stress chronique et cortisol, anxiété, dépression, et ce qui es
 - [Safran](../../fiches/actifs/safran.md)
 - [Valériane](../../fiches/actifs/valeriane.md)
 
+## Catécholamines (fiches liées)
+- [Adrénaline (et « adrénaline maxxing »)](../../fiches/actifs/adrenaline.md) · [Noradrénaline](../../fiches/actifs/noradrenaline.md) · [Dopamine](../../fiches/actifs/dopamine.md)
+
 ## À écrire (non commencé)
 Psychothérapies (TCC, pleine conscience) en fiche acte, antidépresseurs et anxiolytiques (benzodiazépines : dépendance), burn-out, solitude et lien social, millepertuis, oméga-3 et dépression, autres psychédéliques (LSD, MDMA, kétamine), TDAH.
 

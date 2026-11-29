@@ -1,6 +1,6 @@
 # Cible : sante-mentale
 
-Stress, anxiété, humeur, sommeil psychique. 57 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Stress, anxiété, humeur, sommeil psychique. 60 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
 ## Conditions (14)
 
@@ -10,9 +10,9 @@ Stress, anxiété, humeur, sommeil psychique. 57 fiches. Page générée par `py
 
 [Biomarqueur : cortisol (sérique, salivaire, urinaire, réponse au réveil)](../../fiches/biomarqueurs/biomarqueur-cortisol.md) [A] (aussi : hormones-sexualite, coeur-metabolisme) · [Sommeil profond : polysomnographie et trackers (mesure du N3)](../../fiches/biomarqueurs/biomarqueur-sommeil-profond-polysomnographie-et-trackers.md) [A] (aussi : cerveau, longevite)
 
-## Actifs (36)
+## Actifs (39)
 
-**medicament** : [Lithium à faible dose (carbonate, orotate)](../../fiches/actifs/lithium-faible-dose.md) [B] (aussi : cerveau) · [Psilocybine](../../fiches/actifs/psilocybine.md) [A] (aussi : cerveau, longevite)
+**medicament** : [Adrénaline](../../fiches/actifs/adrenaline.md) [A] (aussi : coeur-metabolisme, prevention) · [Dopamine](../../fiches/actifs/dopamine.md) [A] (aussi : cerveau, coeur-metabolisme) · [Lithium à faible dose (carbonate, orotate)](../../fiches/actifs/lithium-faible-dose.md) [B] (aussi : cerveau) · [Noradrénaline](../../fiches/actifs/noradrenaline.md) [A] (aussi : coeur-metabolisme, cerveau) · [Psilocybine](../../fiches/actifs/psilocybine.md) [A] (aussi : cerveau, longevite)
 
 **complement** : [5-HTP (5-hydroxytryptophane, Griffonia)](../../fiches/actifs/5-htp.md) [B] · [Ashwagandha (Withania somnifera)](../../fiches/actifs/ashwagandha.md) [A] · [Bacopa (Bacopa monnieri, brahmi)](../../fiches/actifs/bacopa.md) [A] (aussi : cerveau) · [Cannabidiol (CBD)](../../fiches/actifs/cannabidiol-cbd.md) [B] (aussi : muscle-os) · [Inositol (myo-inositol, D-chiro-inositol)](../../fiches/actifs/inositol.md) [A] (aussi : hormones-sexualite, coeur-metabolisme) · [L-théanine](../../fiches/actifs/l-theanine.md) [A] (aussi : cerveau) · [Maca (Lepidium meyenii)](../../fiches/actifs/maca.md) [B] (aussi : hormones-sexualite) · [Magnésium](../../fiches/actifs/magnesium.md) [A] (aussi : muscle-os) · [Millepertuis (Hypericum perforatum)](../../fiches/actifs/millepertuis.md) [A] · [Mélatonine](../../fiches/actifs/melatonine.md) [A] (aussi : cerveau, cheveux) · [N-acétylcystéine (NAC)](../../fiches/actifs/n-acetylcysteine.md) [A] (aussi : prevention) · [Phosphatidylsérine](../../fiches/actifs/phosphatidylserine.md) [B] (aussi : cerveau) · [Probiotiques](../../fiches/actifs/probiotiques.md) [A] (aussi : prevention) · [Rhodiola (Rhodiola rosea)](../../fiches/actifs/rhodiola.md) [A] (aussi : cerveau) · [Safran (Crocus sativus)](../../fiches/actifs/safran.md) [A] · [Valériane](../../fiches/actifs/valeriane.md) [B] (aussi : cerveau) · [Vitamine B1 (thiamine)](../../fiches/actifs/vitamine-b1-thiamine.md) [B] (aussi : cerveau) · [Vitamine B2 (riboflavine)](../../fiches/actifs/vitamine-b2.md) [A] (aussi : cerveau) · [Vitamine B6 (pyridoxine)](../../fiches/actifs/vitamine-b6.md) [B] (aussi : cerveau, prevention, hormones-sexualite)
 
