@@ -13,7 +13,7 @@ sources_verifiees: partielle
 ## TL;DR
 - **Ce qui est prouvé** : l'adrénaline (épinéphrine) intramusculaire est le traitement de première intention de l'anaphylaxie, selon la mise à jour 2020 de la pratique clinique de l'American Academy of Allergy, Asthma and Immunology (méta-analyse GRADE) [A, recommandation fondée sur revue systématique] (doi:10.1016/j.jaci.2020.01.017).
 - **« Adrénaline maxxing »** (recherche de sensations fortes, bains froids, stimulants pour « sentir » l'adrénaline) : le terme n'a pas de définition médicale. Le seul essai retrouvé qui relie une pratique (respiration, exposition au froid, méditation) à l'adrénaline mesure une hausse d'adrénaline plasmatique et une réponse inflammatoire réduite, sur 24 volontaires sains [B, ECR unique n=24] (doi:10.1073/pnas.1322174111). Pas de données sur la performance ou le bien-être.
-- **Caféine** (qui stimule la libération d'adrénaline) : voir [Caféine](cafeine.md), la fiche la plus documentée sur ce point.
+- **Caféine** : son effet sur l'adrénaline n'est pas vérifié ici ([?]). Pour le sommeil, voir [Caféine](cafeine.md).
 - **Statut FR** : auto-injecteur d'adrénaline sur ordonnance ; BDPM non consultée à cette date.
 
 ## Mécanisme
@@ -29,6 +29,11 @@ L'adrénaline est à la fois hormone (médullosurrénale) et neurotransmetteur. 
 | Arrêt cardiaque | [?] non recherché dans cette fiche | à compléter |
 
 Détail de l'essai de Kox et al. (2014) : 12 volontaires entraînés 10 jours (méditation, hyperventilation suivie d'apnée, immersions en eau glacée) contre 12 témoins, puis injection d'endotoxine. Groupe entraîné : adrénaline plasmatique nettement plus élevée, IL-10 plus haute, TNF-α, IL-6 et IL-8 plus basses, symptômes grippaux moindres (doi:10.1073/pnas.1322174111). Effet sur l'inflammation mesuré après une injection bactérienne contrôlée, pas sur une maladie : à ne pas extrapoler.
+
+## Ressenti de l'effort et leviers naturels (vérifié le 2026-11-29)
+- **Endocannabinoïdes et course** : chez 16 adultes, une course de 60 min augmente l'anandamide et le 2-AG plasmatiques, et améliore l'humeur (Weiermair et al., [doi:10.3390/sports12090232](https://doi.org/10.3390/sports12090232)) [B, étude unique n=16].
+- **Rôle des endocannabinoïdes dans le « runner's high » chez l'humain** : non établi ; une revue de 2023 le dit (Matei et al., [doi:10.3390/ijms24031989](https://doi.org/10.3390/ijms24031989)) [B, revue]. L'effet « apaisant » après effort reste une hypothèse : [?].
+- **Échauffement, progression des charges, hydratation** : [?] non recherché.
 
 ## Concentrations étudiées vs concentrations vendues
 Anaphylaxie : dose IM fixe de l'auto-injecteur (dose précise non relevée ici). Pour les « boosters » d'adrénaline (compléments, pré-workout) : aucune dose efficace documentée : [?].
@@ -50,5 +55,7 @@ Aucun produit fiché.
 ## Sources
 - doi:10.1016/j.jaci.2020.01.017 (Shaker et al., *J Allergy Clin Immunol* 2020, consultée sur PubMed le 2026-11-29)
 - doi:10.1073/pnas.1322174111 (Kox et al., *PNAS* 2014, consultée sur PubMed le 2026-11-29)
+- doi:10.3390/sports12090232 (Weiermair et al., *Sports* 2024, consultée sur PubMed le 2026-11-29)
+- doi:10.3390/ijms24031989 (Matei et al., *Int J Mol Sci* 2023, revue, consultée sur PubMed le 2026-11-29)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

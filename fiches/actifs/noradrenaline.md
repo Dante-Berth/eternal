@@ -18,7 +18,15 @@ sources_verifiees: partielle
 - **Statut FR** : médicament sur ordonnance en milieu hospitalier (injectable). Non consulté dans la BDPM à cette date.
 
 ## Mécanisme
-La noradrénaline est un neurotransmetteur du système nerveux sympathique et du locus coeruleus, et une hormone de la médullosurrénale. Elle agit sur les récepteurs alpha et bêta : vasoconstriction, fréquence cardiaque, éveil et attention. Ce mécanisme est décrit en médecine de référence ; il n'est pas sourcé ici par une étude précise.
+La noradrénaline est libérée par le locus coeruleus (tronc cérébral) et par les terminaisons du système sympathique ; une revue la décrit comme modulant l'attention, l'éveil et la cognition (Schwarz et Luo, [doi:10.1016/j.cub.2015.09.039](https://doi.org/10.1016/j.cub.2015.09.039)) [B, revue]. Elle agit sur les récepteurs alpha et bêta : vasoconstriction, fréquence cardiaque (mécanisme de référence, non sourcé ici par une étude précise).
+
+## Vigilance, ressenti et leviers naturels (vérifié le 2026-11-29)
+- **Éveil et attention** : rôle établi dans les revues, surtout chez l'animal ; [B, revue].
+- **« Sentiment de puissance » attribué à la noradrénaline** : aucun article trouvé qui attribue ce ressenti à une molécule. Le ressenti combine plusieurs signaux (corps, motivation, éveil) : [?]. L'affirmation du texte source n'est pas reprise telle quelle.
+- **Lumière vive le matin** : un essai croisé randomisé (Te Kulve et al., [doi:10.1016/j.physbeh.2017.03.043](https://doi.org/10.1016/j.physbeh.2017.03.043)) montre que la lumière vive le matin réduit la somnolence ressentie et le cortisol plasmatique ; la noradrénaline n'est pas mesurée [B, ECR croisé]. Un essai au travail (Avery et al., [doi:10.1034/j.1600-0447.2001.00078.x](https://doi.org/10.1034/j.1600-0447.2001.00078.x), n=30) trouve une énergie et une vigilance ressenties meilleures, matin ou après-midi [B, ECR n=30]. Ce sont des lumières artificielles (1 200 à 2 500 lux), pas la lumière du jour : la conclusion ne s'étend pas directement à la lumière naturelle.
+- **Caféine** : le café réduit le sommeil s'il est pris trop tard ; voir [Caféine](cafeine.md) [A].
+- **Sommeil et manque de sommeil** : [?] non vérifié.
+- **Activité physique variée** : [?] non vérifié pour la noradrénaline.
 
 ## Preuves par indication
 
@@ -52,5 +60,8 @@ Aucun produit fiché. Les médicaments injectables et le droxidopa ne sont pas d
 - doi:10.1097/SHK.0000000000002193 (Jia et al., *Shock* 2023, méta-analyse en réseau, consultée sur PubMed le 2026-11-29)
 - doi:10.1212/WNL.0000000000000615 (Kaufmann et al., *Neurology* 2014, consultée sur PubMed le 2026-11-29)
 - doi:10.1016/j.jpeds.2025.114599 (Mazhari et al., *J Pediatr* 2025, consultée sur PubMed le 2026-11-29)
+- doi:10.1016/j.cub.2015.09.039 (Schwarz et Luo, *Curr Biol* 2015, revue, consultée sur PubMed le 2026-11-29)
+- doi:10.1016/j.physbeh.2017.03.043 (Te Kulve et al., *Physiol Behav* 2017, consultée sur PubMed le 2026-11-29)
+- doi:10.1034/j.1600-0447.2001.00078.x (Avery et al., *Acta Psychiatr Scand* 2001, consultée sur PubMed le 2026-11-29)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.

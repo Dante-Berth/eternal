@@ -21,6 +21,13 @@ La dopamine est un neurotransmetteur impliqué dans le circuit de la récompense
 
 Le terme « dopamine » dans les discours grand public (« dopamine detox », « reset dopaminergique ») désigne une métaphore, pas une grandeur mesurée. Aucune étude sur un « jeûne de dopamine » n'a été recherchée systématiquement ici : [?].
 
+## Motivation, plaisir et réseaux (vérifié le 2026-11-29)
+- **Motivation et effort** : une revue de modèles animaux (Salamone et Correa, [doi:10.1042/ETLS20220008](https://doi.org/10.1042/ETLS20220008)) montre que la dopamine intervient dans le choix d'un effort, chez l'animal [C].
+- **« Confiance » et « sensation que tout est possible »** : aucune étude humaine trouvée. Affirmation non sourcée du texte source : [?].
+- **Réseaux sociaux et plaisir** : un éditorial de 2025 décrit une « anhédonie numérique » (Lakhan, [doi:10.7759/cureus.83256](https://doi.org/10.7759/cureus.83256)). C'est une hypothèse, sans mesure du plaisir ni de la dopamine : [?].
+- **Une semaine sans réseaux sociaux** (Lambert et al., [doi:10.1089/cyber.2021.0324](https://doi.org/10.1089/cyber.2021.0324), n=154) : bien-être amélioré, mais aucune mesure de plaisir ou de dopamine [B, ECR unique].
+- **Pauses, objectifs précis, listes de tâches** : [?] non recherché.
+
 ## Preuves par indication
 
 | Indication | Niveau | Source |
@@ -53,5 +60,8 @@ Aucun produit fiché.
 ## Sources
 - doi:10.1097/SHK.0000000000002193 (Jia et al., *Shock* 2023, méta-analyse en réseau, consultée sur PubMed le 2026-11-29)
 - doi:10.1016/j.jpeds.2025.114599 (Mazhari et al., *J Pediatr* 2025, consultée sur PubMed le 2026-11-29)
+- doi:10.1042/ETLS20220008 (Salamone et Correa, *Emerg Top Life Sci* 2022, consultée sur PubMed le 2026-11-29)
+- doi:10.7759/cureus.83256 (Lakhan, *Cureus* 2025, éditorial, consulté sur PubMed le 2026-11-29)
+- doi:10.1089/cyber.2021.0324 (Lambert et al., *Cyberpsychol Behav Soc Netw* 2022, consultée sur PubMed le 2026-11-29)
 
 Fiche éducative à usage personnel. Pas un avis médical. Consulter un médecin ou un dermatologue avant tout traitement.
