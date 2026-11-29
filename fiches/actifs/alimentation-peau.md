@@ -41,6 +41,10 @@ Si vous voulez agir sans risque : régime riche en végétaux variés dont **tom
 ## Sécurité
 Lycopène en complément : doses des essais non extraites [?]. Chocolat : calories/sucre. Complément ≠ aliment : statut France = complément alimentaire (à vérifier). AMA : non concerné.
 
+## Voir aussi
+
+- [Psoriasis](../conditions/psoriasis.md) : alimentation et maladies inflammatoires de la peau.
+
 ## Sources (PubMed)
 - Zhang X et al., Crit Rev Food Sci Nutr 2023 — PMID 36606553 — [DOI](https://doi.org/10.1080/10408398.2022.2164557)
 - Mogollon JA et al., Nutr J 2014 — PMID 24970388 — [DOI](https://doi.org/10.1186/1475-2891-13-66)
