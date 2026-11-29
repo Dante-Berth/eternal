@@ -57,6 +57,11 @@ Aucune fiche produit.
 
 À voir aussi : [citicoline](citicoline.md) · [Déclin cognitif et neurodégénérescence](../conditions/declin-cognitif-et-neurodegenerescence.md) · [ginkgo](ginkgo.md) · [huperzine A](huperzine-a.md) · [créatine](creatine.md).
 
+## Voir aussi
+
+- [Hericium erinaceus (crinière de lion)](lions-mane-hericium.md) : autre nootropique à preuves humaines faibles.
+- [Dihexa (analogue de l'angiotensine IV, « nootropique » HGF/c-Met)](dihexa.md) : autre « nootropique » à preuves humaines faibles.
+
 ## Sources
 - PMID 34817582 — Lee G et al., *JAMA Netw Open* 2021. doi:10.1001/jamanetworkopen.2021.36008 (résumé relu).
 - PMID 40155153 — Kim HK et al., *J Prev Alzheimers Dis* 2025. doi:10.1016/j.tjpad.2025.100059 (résumé relu).

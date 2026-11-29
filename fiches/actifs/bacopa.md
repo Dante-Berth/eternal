@@ -62,6 +62,10 @@ Aucune fiche produit.
 
 À voir aussi : [Déclin cognitif et neurodégénérescence](../conditions/declin-cognitif-et-neurodegenerescence.md) · [ginkgo](ginkgo.md) · [ashwagandha](ashwagandha.md) · [L-théanine](l-theanine.md) · [caféine](cafeine.md) · [rhodiola](rhodiola.md).
 
+## Voir aussi
+
+- [Hericium erinaceus (crinière de lion)](lions-mane-hericium.md) : autre nootropique à preuves humaines faibles.
+
 ## Sources
 - PMID 24252493 — Kongkeaw C et al., *J Ethnopharmacol* 2014. doi:10.1016/j.jep.2013.11.008 (résumé relu).
 - PMID 22747190 — Pase MP et al., *J Altern Complement Med* 2012. doi:10.1089/acm.2011.0367 (résumé relu).
