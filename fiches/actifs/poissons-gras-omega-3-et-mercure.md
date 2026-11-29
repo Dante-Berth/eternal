@@ -60,6 +60,10 @@ Fiche d'aliment générique, aucun produit fiché.
 
 Voir aussi : [oméga-3 (EPA/DHA)](omega-3.md) · [alimentation : synthèse](alimentation.md) · [alimentation et cerveau](alimentation-cerveau.md) · [lipides et ApoB](../conditions/apob-lipides-et-statines.md) · [huile d'olive vierge extra](huile-olive-vierge-extra.md).
 
+## Voir aussi
+
+- [Métaux lourds : exposition et comment la réduire](../conditions/metaux-lourds-exposition-et-reduction.md) : exposition et réduction.
+
 ## Sources
 - PMID 32488249 — Lee JY et al., *Adv Nutr* 2020. doi:10.1093/advances/nmaa055
 - PMID 35758202 — Jurek J et al., *Int J Food Sci Nutr* 2022. doi:10.1080/09637486.2022.2090520
