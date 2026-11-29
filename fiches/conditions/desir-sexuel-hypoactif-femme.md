@@ -62,6 +62,10 @@ Non rédigés.
 ## Quand consulter
 Baisse de désir gênante, douleurs aux rapports, ménopause, ou changement après un médicament : gynécologue ou médecin traitant.
 
+## Voir aussi
+
+- [Maca (Lepidium meyenii)](../actifs/maca.md) : plante souvent vendue pour la libido.
+
 ## Sources
 - PMID 37619252 — Lara LA et al., *Cochrane Database Syst Rev* 2023 (traitement hormonal et fonction sexuelle). doi:10.1002/14651858.CD009672.pub3
 - PMID 39446648 — Velten J et al., *J Consult Clin Psychol* 2024 (TCC et thérapie par la pleine conscience en ligne, désir hypoactif). doi:10.1037/ccp0000922

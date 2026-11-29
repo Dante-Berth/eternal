@@ -77,6 +77,11 @@ Pour le muscle : [protéines](proteines.md), [créatine](creatine.md), [leucine,
 ## Produits notables
 Aucune fiche produit « booster de testostérone » dans le dépôt. Fiches dédiées aux ingrédients populaires hors de cette revue : [tongkat ali](tongkat-ali.md) (avis EFSA défavorable sur la sécurité), [fadogia agrestis](fadogia-agrestis.md) (aucune donnée humaine), [ecdystérone](ecdysterone.md) (surveillée par l'AMA).
 
+## Voir aussi
+
+- [Gelée royale](gelee-royale.md) : complément « booster » sans preuve forte.
+- [Maca (Lepidium meyenii)](maca.md) : « booster » de testostérone.
+
 ## Sources
 - PMID 37697053 — Morgado et al., *Int J Impot Res* 2024. doi:10.1038/s41443-023-00763-9
 - PMID 31385468 — Clemesha CG et al., *World J Mens Health* 2020. doi:10.5534/wjmh.190043
