@@ -127,6 +127,7 @@ Fiches « examen » liées : [glycémie à jeun et HGPO](../biomarqueurs/biomarq
 
 ## Voir aussi
 
+- [Chrome (chrome trivalent, picolinate de chrome)](../actifs/chrome.md) : oligo-élément étudié sur la glycémie.
 - [Amidon résistant](../actifs/amidon-resistant.md) : effet sur la glycémie postprandiale.
 
 ## Sources

@@ -56,6 +56,10 @@ Aucune fiche produit à ce jour.
 
 Voir aussi : [fer et ferritine](fer-et-ferritine.md) (bilan de carence), [magnésium](magnesium.md), [alimentation et cheveux](alimentation-cheveux.md).
 
+## Voir aussi
+
+- [Cuivre (oligo-élément, compléments)](cuivre.md) : autre oligo-élément, interactions avec le zinc.
+
 ## Sources
 - PMID 2610494 — Polk RE et al., *Antimicrob Agents Chemother* 1989. doi:10.1128/AAC.33.11.1841
 - PMID 1749294 — Walker RC, Wright AJ, *Mayo Clin Proc* 1991 (revue). doi:10.1016/s0025-6196(12)62477-x
