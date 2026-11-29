@@ -57,6 +57,10 @@ sources_verifiees: partielle
 
 Voir aussi : [carnosine et ansérine](carnosine-et-anserine.md) (le dipeptide lui-même, preuves cognitives et métaboliques), [créatine](creatine.md), [taurine](taurine.md), [L-carnitine](l-carnitine.md), [protéines](proteines.md).
 
+## Voir aussi
+
+- [Bicarbonate de sodium (performance sportive, tamponnage)](bicarbonate-de-sodium.md) : autre tampon du pH musculaire.
+
 ## Sources
 1. Gu J et al. *Front Nutr* 2026 — PMID 42370349 — [DOI](https://doi.org/10.3389/fnut.2026.1857513)
 2. Liang W et al. *Front Nutr* 2026 — PMID 41971372 — [DOI](https://doi.org/10.3389/fnut.2026.1818755)
