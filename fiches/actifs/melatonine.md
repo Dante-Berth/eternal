@@ -157,6 +157,10 @@ Cause de l'insomnie (apnée, anxiété, dépression, médicaments, horaires), in
 ## Produits notables
 Aucune fiche produit. Préférer, si un médecin l'estime utile, une forme médicamenteuse dont la dose est garantie.
 
+## Voir aussi
+
+- [Écran et sommeil](../conditions/ecran-et-sommeil.md) : lumière du soir et mélatonine.
+
 ## Sources
 - PMID 33189083 — McCleery J, Sharpley AL, *Cochrane Database Syst Rev* 2020 (CD009178). doi:10.1002/14651858.CD009178.pub4
 - PMID 38791203, Greco et al., Int J Mol Sci 2024, doi:10.3390/ijms25105167 (résumé relu).
