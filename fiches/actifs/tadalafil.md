@@ -5,7 +5,7 @@ famille: medicament
 cibles: [hormones-sexualite, coeur-metabolisme]
 preuve_globale: A
 statut_fr: medicament_ordonnance
-derniere_maj: 2026-10-08
+derniere_maj: 2026-12-06
 sources_verifiees: partielle
 ---
 # Tadalafil
@@ -37,6 +37,10 @@ Cellules musculaires humaines fœtales en culture : le tadalafil active des gèn
 | Inflammation (tous inhibiteurs PDE5) | [A] | 20 ECR, n=1549 : IL-6 plus bas à long terme (SMD -0,64) mais pas d'effet à court terme sur TNF-α, IL-6, CRP (PMID 40806281). |
 | Insuffisance cardiaque à fraction d'éjection préservée avec HTP | [B, ECR unique n=125, arrêté prématurément] | Pas de bénéfice (HR 1,02 ; IC95 0,52-2,01) ; mortalité toutes causes HR 5,10 (IC95 1,10-23,69), signal exploratoire (PMID 38939948). Une revue de 2026 conclut que les médicaments de la voie NO-GMPc n'ont pas apporté de bénéfice dans l'insuffisance cardiaque à fraction d'éjection préservée (PMID 42833572). |
 | Mortalité et événements cardiovasculaires | [B, cohortes] | Méta-analyse de 16 cohortes (n=1 257 759, 10,5 % traités) : événements cardiovasculaires majeurs RR 0,78 (IC95 0,69-0,89) ; mortalité RR 0,70 (IC95 0,56-0,87), surtout des hommes avec dysfonction érectile (PMID 38777751). |
+| Mortalité, transplantés rénaux (hommes ≥ 40 ans, dysfonction érectile ou HBP) | [B, cohorte rétrospective TriNetX] | Mortalité toutes causes plus basse sous inhibiteurs PDE5 (HR 0,574-0,697 selon les strates) ; événements cardiovasculaires plus bas seulement dans la strate dysfonction érectile sous tadalafil (HR 0,620), pas sous sildénafil ni dans la strate HBP. Même biais d'indication que les autres cohortes ; population très particulière (PMID 42133261, résumé lu). |
+| Fibrose pulmonaire / ILD avancée (tous inhibiteurs PDE5) | [A, méta-analyse, population restreinte] | 6 études dont 3 ECR (n=1800) : mortalité toutes causes non significative (HR 0,76 ; IC95 0,31-1,90 ; I² 96 %). Sous-groupe avec hypertension pulmonaire : HR 0,51 (IC95 0,37-0,71), interaction non significative (p=0,23) : piste, pas résultat (PMID 42722592, résumé lu). |
+| Hypertension pulmonaire liée à une cardiopathie gauche (inhibiteurs PDE5 et antagonistes de l'endothéline mélangés) | [A, méta-analyse d'ECR, population malade] | 8 ECR (n=775) : mortalité sans différence significative en fréquentiste ; en bayésien, probabilité de 79,9 % d'une hausse de mortalité (RR 1,55 ; intervalle crédible 0,51-4,36) ; événements indésirables en hausse (RR 1,15 ; IC95 1,04-1,28). Ne sépare pas le tadalafil (PMID 42551818, résumé lu). |
+| Femme ménopausée | [?] | Texte d'opinion proposant le tadalafil comme « polypill » ; les auteurs notent que les études sont petites, centrées sur des indications précises, et réclament des ECR (PMID 43075992). Aucune donnée de longévité. |
 | Démence / Alzheimer | [B, cohortes] | Méta-analyse (5 études, n=885 380) centrée sur le sildénafil : HR 0,47 ; tous inhibiteurs PDE5 RR 0,55 (PMID 40096550). Cohorte Medicare (1,1 M d'hommes avec HBP) : le tadalafil est associé à 27-40 % de risque en moins pour mortalité, Parkinson et Alzheimer, versus tamsulosine (PMID 39172922). |
 | Cancers | [B, cohortes] | Mélanome : risque plus élevé chez les utilisateurs d'inhibiteurs PDE5 (OR 1,60 ; HR 1,10), non significatif séparément pour le tadalafil (OR 1,54 ; IC95 0,79-3,00) ; hétérogénéité très forte (PMID 40478908). Autres cancers : [?], non étudiés ici. |
 
@@ -67,7 +71,7 @@ Les éléments réglementaires et de sécurité ci-dessous sont relus contre le 
 ## Mythes marketing démontés
 - « Le tadalafil augmente la masse musculaire / le flux sanguin musculaire donc la prise de muscle » : aucun ECR trouvé ; le seul grand ECR musculaire (Duchenne) est négatif [B] ; chez le sujet sain, le tadalafil a augmenté les marqueurs de dommage musculaire après effort [B] (PMID 25381629).
 - « Booster de récupération » : contredit par PMID 25381629 [B].
-- « Les utilisateurs vivent plus longtemps » : association en cohortes sujette au biais d'indication [B] ; l'ECR en insuffisance cardiaque n'a pas confirmé le bénéfice et a vu un signal de surmortalité exploratoire (PMID 38939948).
+- « Les utilisateurs vivent plus longtemps » : association en cohortes sujette au biais d'indication [B] ; l'ECR en insuffisance cardiaque n'a pas confirmé le bénéfice et a vu un signal de surmortalité exploratoire (PMID 38939948) ; une méta-analyse de 2026 sur l'hypertension pulmonaire liée à une cardiopathie gauche ne montre pas de bénéfice de mortalité (PMID 42551818) [A].
 - « Compléments naturels pour l'érection » : en Émirats arabes unis, 3,8 % de 158 compléments contenaient du tadalafil non déclaré, 13,9 % au moins un inhibiteur PDE5 (PMID 36235271) ; adultération documentée en revue (PMID 27338710). Données étrangères ; situation française non vérifiée [?]. Danger : un consommateur de nitrates ou sous alpha-bloquant ignore qu'il prend un inhibiteur PDE5.
 - « Cialis sans ordonnance, livraison discrète » : circuit illégitime, contrefaçons et dosage incertains (qualité des produits : non vérifiée en France [?]).
 
@@ -96,6 +100,10 @@ Voir aussi : [hyperplasie bénigne de la prostate](../conditions/hyperplasie-ben
 - PMID 38777751 — Soulaidopoulos S et al., *Eur Heart J Cardiovasc Pharmacother* 2024. doi:10.1093/ehjcvp/pvae029
 - PMID 40096550 — Chua et al., *Aging (Albany NY)* 2025. doi:10.18632/aging.206222
 - PMID 39172922 — Fung et al., *PLoS One* 2024. doi:10.1371/journal.pone.0309222
+- PMID 42133261 — Hsu JY et al., *Int Urol Nephrol* 2026. doi:10.1007/s11255-026-05192-3
+- PMID 42722592 — Lee J et al., *Clin Ther* 2026. doi:10.1016/j.clinthera.2026.08.010
+- PMID 42551818 — Kiyohara Y et al., *Am J Cardiol* 2026. doi:10.1016/j.amjcard.2026.07.022
+- PMID 43075992 — Maraghi S et al., *Menopause* 2026. doi:10.1097/GME.0000000000002937
 - PMID 40478908 — Kreuz et al., *Melanoma Res* 2025. doi:10.1097/CMR.0000000000001049
 - PMID 31559705 — Penedones A et al., *Acta Ophthalmol* 2019. doi:10.1111/aos.14253
 - PMID 36235271 — Jairoun AA et al., *Molecules* 2022. doi:10.3390/molecules27196737
