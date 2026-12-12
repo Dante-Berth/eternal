@@ -45,6 +45,7 @@ Périmètre : ce qui est proposé pour « ralentir le vieillissement ». Règle 
 - [Auto-expérimentation (N-of-1)](../../fiches/protocoles/auto-experimentation.md)
 - [Empiler des molécules, interactions et rotation par cycles](../../fiches/protocoles/empiler-des-molecules-et-rotation.md)
 - [Maximiser l'espérance de vie : leviers classés par poids de preuve](../../fiches/protocoles/maximiser-esperance-de-vie.md)
+- [Devenir supercentenaire : ce qui dépend de vous et ce qui n'en dépend pas](../../fiches/protocoles/devenir-supercentenaire.md)
 - [Nutrition pour la longévité et le muscle : aliments d'abord, compléments ciblés](../../fiches/protocoles/nutrition-longevite-et-muscle.md)
 
 ## Fiches transversales

@@ -23,6 +23,8 @@ Fiche de synthèse : elle ordonne les leviers du dépôt par gain démontré, et
 9. **Alimentation** : pas d'aliment miracle ; le signal constant est un pattern (méditerranéen) [B, observationnel] : [alimentation](../actifs/alimentation.md), [régime méditerranéen](../actifs/regime-mediterraneen.md).
 10. **Molécules « anti-âge »** : aucune n'a de preuve d'allongement de la vie humaine (voir plus bas).
 
+Pour l'objectif 110 ans et plus (rareté, hérédité, limite de vie) : [devenir supercentenaire](devenir-supercentenaire.md).
+
 ## Pour qui (et pour qui pas)
 - Pour : adulte qui veut hiérarchiser ses efforts. L'ordre ci-dessus est un ordre de preuve et d'ampleur chiffrée, pas un classement personnalisé : l'effet dépend du point de départ (un non-fumeur ne gagne rien du levier n° 1).
 - Pas pour : remplacer un suivi médical ; toute maladie connue (cardiaque, rénale, diabète) change les priorités.

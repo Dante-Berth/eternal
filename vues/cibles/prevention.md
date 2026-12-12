@@ -1,6 +1,6 @@
 # Cible : prevention
 
-Dépistage, vaccins, cancers, risques. 194 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
+Dépistage, vaccins, cancers, risques. 195 fiches. Page générée par `python3 scripts/graphe.py` à partir du frontmatter : ne pas l'éditer à la main. « aussi : » signale les autres systèmes touchés par la même fiche.
 
 ## Conditions (64)
 
@@ -30,6 +30,6 @@ Dépistage, vaccins, cancers, risques. 194 fiches. Page générée par `python3 
 
 **alimentation** : [Solutés de réhydratation orale en sachets (France)](../../fiches/produits/solutes-de-rehydratation-orale-sachets.md) [A]
 
-## Protocoles (2)
+## Protocoles (3)
 
-[Empiler des molécules « anti-âge » : interactions, rotation par cycles, « compenser ce que le corps produit moins »](../../fiches/protocoles/empiler-des-molecules-et-rotation.md) [?] (aussi : longevite) · [Maximiser l'espérance de vie : leviers classés par poids de preuve](../../fiches/protocoles/maximiser-esperance-de-vie.md) [B] (aussi : longevite)
+[Devenir supercentenaire (110 ans et plus) : ce qui dépend de vous et ce qui n'en dépend pas](../../fiches/protocoles/devenir-supercentenaire.md) [B] (aussi : longevite) · [Empiler des molécules « anti-âge » : interactions, rotation par cycles, « compenser ce que le corps produit moins »](../../fiches/protocoles/empiler-des-molecules-et-rotation.md) [?] (aussi : longevite) · [Maximiser l'espérance de vie : leviers classés par poids de preuve](../../fiches/protocoles/maximiser-esperance-de-vie.md) [B] (aussi : longevite)
